@@ -128,7 +128,7 @@ function render(){
     list.appendChild(b);
   });
   count.textContent=VIEW.length+' موضوع';
-  foot.textContent='52 SEITEN · 50 THEMEN · DEUTSCH · ARABISCH';
+  foot.textContent='52 SEITEN · '+DATA.length+' THEMEN · DEUTSCH · ARABISCH';
 }
 function open_(i){
   if(i<0||i>=DATA.length)return;
