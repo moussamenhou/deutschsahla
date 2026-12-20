@@ -154,7 +154,7 @@ q.addEventListener('input',()=>{
   VIEW=!s?DATA.slice():DATA.filter(d=>d.title.toLowerCase().includes(s)||String(d.p)===s||('seite '+d.p)===s);
   render();
 });
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   DATA=d;VIEW=d.slice();render();
   const h=(location.hash||'').replace('#','');
   if(h){const i=DATA.findIndex(x=>String(x.p)===h);if(i>=0)open_(i);}
