@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1F26">
+<title>DeutschSahla · TELC B2 Sprechen</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#0C1F26; --bg2:#08161c; --card:#F6F2E7; --ink:#0C1F26;
+  --teal:#1B6E63; --teal-l:#2b8d80; --slate:#5E6F75; --line:rgba(246,242,231,.14);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:linear-gradient(180deg,#0C1F26 0%,#0A1B21 55%,#08161c 100%);
+  min-height:100vh;color:#F6F2E7;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic","Noto Sans",sans-serif;
+  padding:0 0 env(safe-area-inset-bottom);
+}
+header{padding:26px 20px 10px;text-align:center}
+.brand{font-size:13px;letter-spacing:.34em;font-weight:700;color:#F6F2E7}
+.sub{margin-top:8px;font-size:11px;letter-spacing:.24em;color:#8fa3a8;text-transform:uppercase}
+.ar{margin-top:14px;font-size:15px;line-height:1.7;color:#cfd8d5}
+.searchwrap{padding:16px 20px 6px;max-width:760px;margin:0 auto}
+input[type=search]{
+  width:100%;padding:14px 18px;border-radius:18px;border:1px solid var(--line);
+  background:rgba(246,242,231,.06);color:#F6F2E7;font-size:15px;outline:none;
+  font-family:inherit;
+}
+input[type=search]::placeholder{color:#7d8f94}
+input[type=search]:focus{border-color:var(--teal-l);background:rgba(246,242,231,.09)}
+.count{max-width:760px;margin:0 auto;padding:8px 22px 2px;font-size:12px;color:#7d8f94;letter-spacing:.06em}
+main{max-width:760px;margin:0 auto;padding:8px 14px 40px;display:grid;gap:10px}
+.card{
+  display:flex;align-items:center;gap:14px;background:var(--card);color:var(--ink);
+  border-radius:20px;padding:16px 16px 16px 18px;cursor:pointer;border:0;width:100%;
+  text-align:right;font-family:inherit;box-shadow:0 6px 22px rgba(0,0,0,.22);
+  transition:transform .12s ease;
+}
+.card:active{transform:scale(.985)}
+.pg{
+  flex:0 0 auto;min-width:58px;height:52px;padding:0 6px;border-radius:14px;background:var(--teal);
+  color:#F6F2E7;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-weight:700;font-size:17px;line-height:1
+}
+.pg small{font-size:7px;letter-spacing:.06em;font-weight:600;opacity:.85;margin-bottom:3px}
+.cardtext{flex:1 1 auto;min-width:0}
+.cardtext .t{font-size:16px;font-weight:700;line-height:1.35;direction:ltr;text-align:right}
+.cardtext .m{margin-top:5px;font-size:12px;color:var(--slate);direction:ltr;text-align:right}
+.play{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:rgba(27,110,99,.12);
+  display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:13px}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;font-size:11px;color:#6f8288;letter-spacing:.14em}
+/* player */
+#player{
+  position:fixed;inset:0;background:#061014;z-index:50;display:none;flex-direction:column;
+  padding:calc(10px + env(safe-area-inset-top)) 0 0;
+}
+#player.open{display:flex}
+.pbar{display:flex;align-items:center;gap:10px;padding:6px 14px 10px}
+.pbar button{
+  background:rgba(246,242,231,.08);border:0;color:#F6F2E7;border-radius:12px;
+  padding:9px 14px;font-size:13px;font-family:inherit;cursor:pointer
+}
+.pbar .grow{flex:1}
+.vwrap{flex:1;display:flex;align-items:center;justify-content:center;background:#000;overflow:hidden}
+video{width:100%;max-height:100%;background:#000;display:block}
+.pinfo{padding:14px 18px calc(22px + env(safe-area-inset-bottom));background:#0A1B21}
+.pinfo h2{margin:0;font-size:17px;line-height:1.35;direction:ltr;text-align:right}
+.pinfo p{margin:6px 0 0;font-size:12px;color:#8fa3a8;letter-spacing:.04em}
+.nav{display:flex;gap:10px;margin-top:12px}
+.nav button{
+  flex:1;background:rgba(246,242,231,.08);border:0;color:#F6F2E7;border-radius:14px;
+  padding:12px;font-size:14px;font-family:inherit;cursor:pointer
+}
+.nav button:disabled{opacity:.35}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">DEUTSCHSAHLA</div>
+  <div class="sub">TELC B2 · Sprechen</div>
+  <div class="ar">كل موضوع فيديو واحد فيه Teil 2 و Teil 3</div>
+</header>
+<div class="searchwrap"><input id="q" type="search" placeholder="قلّب على موضوع…" autocomplete="off"></div>
+<div class="count" id="count"></div>
+<main id="list"></main>
+<footer id="foot"></footer>
+
+<div id="player">
+  <div class="pbar">
+    <button id="close">رجوع</button>
+    <div class="grow"></div>
+    <button id="prev">السابق</button>
+    <button id="next">التالي</button>
+  </div>
+  <div class="vwrap"><video id="vid" controls playsinline preload="metadata"></video></div>
+  <div class="pinfo">
+    <h2 id="ptitle"></h2>
+    <p id="pmeta"></p>
+    <div class="nav">
+      <button id="prev2">الموضوع السابق</button>
+      <button id="next2">الموضوع التالي</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA=[], VIEW=[], CUR=-1;
+const list=document.getElementById('list'), count=document.getElementById('count'),
+      foot=document.getElementById('foot'), q=document.getElementById('q'),
+      player=document.getElementById('player'), vid=document.getElementById('vid'),
+      ptitle=document.getElementById('ptitle'), pmeta=document.getElementById('pmeta');
+
+function mmss(s){const m=Math.floor(s/60),x=s%60;return m+':'+String(x).padStart(2,'0');}
+function render(){
+  list.innerHTML='';
+  VIEW.forEach((item,i)=>{
+    const b=document.createElement('button');
+    b.className='card';
+    b.innerHTML='<div class="pg"><small>SEITE</small>'+item.p+'</div>'+
+      '<div class="cardtext"><div class="t">'+item.title+'</div>'+
+      '<div class="m">Teil 2 + Teil 3 · '+mmss(item.dur)+'</div></div>'+
+      '<div class="play">▶</div>';
+    b.onclick=()=>open_(DATA.indexOf(item));
+    list.appendChild(b);
+  });
+  count.textContent=VIEW.length+' موضوع';
+  foot.textContent='52 SEITEN · 50 THEMEN · DEUTSCH · ARABISCH';
+}
+function open_(i){
+  if(i<0||i>=DATA.length)return;
+  CUR=i;const d=DATA[i];
+  vid.src=d.file;vid.play().catch(()=>{});
+  ptitle.textContent=d.title;
+  pmeta.textContent='Seite '+d.p+' · Teil 2 + Teil 3 · '+mmss(d.dur);
+  document.getElementById('prev').disabled=document.getElementById('prev2').disabled=(i===0);
+  document.getElementById('next').disabled=document.getElementById('next2').disabled=(i===DATA.length-1);
+  player.classList.add('open');
+  try{history.replaceState(null,'','#'+d.p);}catch(e){}
+}
+function close_(){player.classList.remove('open');vid.pause();vid.removeAttribute('src');vid.load();
+  try{history.replaceState(null,'',location.pathname);}catch(e){}}
+document.getElementById('close').onclick=close_;
+document.getElementById('prev').onclick=()=>open_(CUR-1);
+document.getElementById('next').onclick=()=>open_(CUR+1);
+document.getElementById('prev2').onclick=()=>open_(CUR-1);
+document.getElementById('next2').onclick=()=>open_(CUR+1);
+window.addEventListener('popstate',()=>{if(player.classList.contains('open'))close_();});
+q.addEventListener('input',()=>{
+  const s=q.value.trim().toLowerCase();
+  VIEW=!s?DATA.slice():DATA.filter(d=>d.title.toLowerCase().includes(s)||String(d.p)===s||('seite '+d.p)===s);
+  render();
+});
+fetch('data.json').then(r=>r.json()).then(d=>{
+  DATA=d;VIEW=d.slice();render();
+  const h=(location.hash||'').replace('#','');
+  if(h){const i=DATA.findIndex(x=>String(x.p)===h);if(i>=0)open_(i);}
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}).catch(()=>{count.textContent='ما قدرناش نقراو اللائحة';});
+</script>
+</body>
+</html>
