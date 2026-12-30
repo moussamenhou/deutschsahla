@@ -24,7 +24,6 @@ import html
 import json
 import os
 import re
-import re
 import sys
 from datetime import datetime, timezone
 
@@ -80,9 +79,18 @@ def levels_view(course):
     return out
 
 
+def root_of(base):
+    """Assets live once at the Pages root while the pages sit in /de/, /en/, /fr/.
+    Every stylesheet, font, icon and manifest link has to resolve from the language
+    folder back to the root, or the page loads with no CSS at all."""
+    m = re.match(r'^(.*/)(?:de|en|fr)/$', base)
+    return m.group(1) if m else base
+
+
 def head(*, base, title, desc, path, jsonld=None, og_type='article'):
     url = base + path
-    image = base + 'assets/img/og-cover.png'
+    root = root_of(base)
+    image = root + 'assets/img/og-cover.png'
     blocks = [
         '<!doctype html>',
         '<html lang="ar" dir="rtl" data-theme="light">',
@@ -95,10 +103,10 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         f'<link rel="canonical" href="{esc(url)}">',
         '<meta name="theme-color" content="#0A1730">',
         '<meta name="color-scheme" content="light dark">',
-        f'<link rel="icon" href="{esc(base)}favicon.ico" sizes="any">',
-        f'<link rel="icon" href="{esc(base)}assets/img/favicon-32.png" type="image/png" sizes="32x32">',
-        f'<link rel="apple-touch-icon" href="{esc(base)}assets/img/apple-touch-icon.png" sizes="180x180">',
-        f'<link rel="manifest" href="{esc(base)}manifest.webmanifest">',
+        f'<link rel="icon" href="{esc(root)}favicon.ico" sizes="any">',
+        f'<link rel="icon" href="{esc(root)}assets/img/favicon-32.png" type="image/png" sizes="32x32">',
+        f'<link rel="apple-touch-icon" href="{esc(root)}assets/img/apple-touch-icon.png" sizes="180x180">',
+        f'<link rel="manifest" href="{esc(root)}manifest.webmanifest">',
         f'<meta property="og:type" content="{esc(og_type)}">',
         '<meta property="og:site_name" content="ألمانيتي">',
         '<meta property="og:locale" content="ar_MA">',
@@ -115,8 +123,8 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{esc(image)}">',
         '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
-        f'<link rel="stylesheet" href="{esc(base)}assets/fonts/fonts.css">',
-        f'<link rel="stylesheet" href="{esc(base)}assets/css/prerender.css">',
+        f'<link rel="stylesheet" href="{esc(root)}assets/fonts/fonts.css">',
+        f'<link rel="stylesheet" href="{esc(root)}assets/css/prerender.css">',
     ]
     if jsonld:
         blocks.append('<script type="application/ld+json">' +
@@ -412,7 +420,7 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 'name': 'ألمانيتي',
                 'alternateName': 'Almaniti',
                 'url': base,
-                'logo': {'@type': 'ImageObject', 'url': base + 'assets/img/icon-512.png',
+                'logo': {'@type': 'ImageObject', 'url': root_of(base) + 'assets/img/icon-512.png',
                          'width': 512, 'height': 512},
             },
             {
