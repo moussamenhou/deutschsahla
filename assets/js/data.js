@@ -1,7 +1,7 @@
 /* Almaniti — content loading
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
-import {store} from './core.js';
+import {store,norm} from './core.js';
 /* English content lives in data/en/ with exactly the same file names.
    The chosen language is a stored setting, so every link keeps working. */
 export const getLang=()=>((store.s&&store.s.lang)==='en')?'en':'de';
@@ -58,13 +58,21 @@ export async function levelsView(){
 export async function stats(){
   const [c,d,e,pl]=await Promise.all([course(),dict(),exams(),placement()]);
   const l=await allLessons();
-  let vocab=0,ex=0,q=0;
-  for(const x of l){vocab+=(x.vocab||[]).length;ex+=(x.exercises||[]).length;q+=(x.quiz||[]).length;}
+  let ex=0,q=0;
+  /* one word counted once: the lesson rows repeat the same headword across lessons,
+     and the dictionary is the full list of those words, so rows + dictionary double-counts.
+     The honest number is the union of both, normalised the same way the audio lookup is. */
+  const seen=new Set();
+  for(const x of l){
+    for(const v of (x.vocab||[])){if(v&&v.de)seen.add(norm(v.de));}
+    ex+=(x.exercises||[]).length;q+=(x.quiz||[]).length;
+  }
+  for(const w of (d||[])){if(w&&w.de)seen.add(norm(w.de));}
   const eq=(e.exams||[]).reduce((n,x)=>n+(x.items||0),0);
   return {
     lessons:l.length,
     modules:c.modules.filter(m=>m.status==='ready').length,
-    vocab:vocab+d.length,
+    vocab:seen.size,
     exercises:ex+q+eq+(pl.questions||[]).length,
     words:d.length, examItems:eq, exams:(e.exams||[]).length,
     questions:eq+(pl.questions||[]).length,

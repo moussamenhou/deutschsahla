@@ -42,8 +42,9 @@ const OTHER = {
     desc: 'خمسة نماذج امتحان telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية (الأجزاء، الوقت، النقط، ومعدل النجاح).'
   },
   stories: {
-    title: 'قصص قصيرة بالألمانية — أربع أفلام تعليمية A2 إلى B1',
-    desc: 'أربع قصص أصلية بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.'
+    /* the count in the title comes from data/stories.json in storiesView() below, never from here */
+    title: 'قصص قصيرة بالألمانية',
+    desc: 'قصص أصلية بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.'
   },
   trainer: {
     title: 'تدريب على جزء واحد من الامتحان — دريل قصير بتصحيح فوري',
@@ -107,9 +108,20 @@ async function levelView(id) {
     lv = c.levels.find(x => x.id === id) || null;
   } catch (e) {}
   return {
-    title: text.title + (lv ? ' — ' + lv.name : '') + ' | ألمانيتي',
+    title: text.title + (lv && !text.title.startsWith(lv.name) ? ' — ' + lv.name : '') + ' | ألمانيتي',
     desc: text.desc + levelLine(lv),
     url: SITE + 'learn/' + id + '/'
+  };
+}
+
+async function storiesView() {
+  let n = 0;
+  try { const d = await D.stories(); n = (d.films || []).length; } catch (e) {}
+  const count = n ? n + ' أفلام تعليمية' : 'أفلام تعليمية';
+  return {
+    title: 'قصص قصيرة بالألمانية — ' + count + ' A2 إلى B1 | ألمانيتي',
+    desc: (n ? n + ' قصص أصلية' : 'قصص أصلية') + ' بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.',
+    url: SITE + 'stories'
   };
 }
 
@@ -157,6 +169,8 @@ export async function applyMeta(path) {
       m = (await levelView(p.split('/')[2])) || null;
     } else if (p.startsWith('/lesson/')) {
       m = await lessonView(p.split('/')[2]);
+    } else if (p === '/stories') {
+      m = await storiesView();
     } else if (p === '/exam') {
       m = { title: OTHER.exam.title + ' | ألمانيتي', desc: OTHER.exam.desc, url: SITE + 'exam/' };
     } else if (p.startsWith('/exam/')) {

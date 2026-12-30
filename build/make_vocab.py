@@ -20,7 +20,8 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-LEVELS = [('a1', 'A1'), ('a2', 'A2'), ('b1', 'B1'), ('b2', 'B2')]
+# keep this in step with data/course.json: a new level here means its words join the deck
+LEVELS = [('a1', 'A1'), ('a2', 'A2'), ('b1', 'B1'), ('b2', 'B2'), ('c1', 'C1')]
 
 THEME_LABELS = {
     'greet': 'تحيات', 'people': 'ناس', 'family': 'عائلة', 'time': 'وقت',

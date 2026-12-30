@@ -2721,5 +2721,2014 @@
 "pl": "",
 "theme": "q",
 "pos": "n"
+},
+{
+"de": "stayed",
+"ar": "بقيت / بتّ",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "walked",
+"ar": "تمشيت على رجليا",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "cooked",
+"ar": "طيبت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "studied",
+"ar": "قريت / درست",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "stopped",
+"ar": "وقف",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "watched",
+"ar": "تبعت / شفت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "did",
+"ar": "واش (أداة السؤال فالماضي)",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "didn't",
+"ar": "ما ... ش (نفي الماضي)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "last night",
+"ar": "البارح فالليل",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "two days ago",
+"ar": "جوج أيام هادي",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "weekend",
+"ar": "الويكاند",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "took",
+"ar": "خديت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "met",
+"ar": "تلاقيت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "after that",
+"ar": "من بعد هادشي",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "finally",
+"ar": "فالأخير",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "suddenly",
+"ar": "بغتة",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "luckily",
+"ar": "الحمد لله / بالزهر",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "in the end",
+"ar": "فالآخر",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "happen",
+"ar": "وقع",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "was watching",
+"ar": "كنت كنتفرج",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "were playing",
+"ar": "كانو كيلعبو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "was raining",
+"ar": "كانت كتشتي",
+"pl": "",
+"theme": "weather",
+"pos": "v"
+},
+{
+"de": "was working",
+"ar": "كنت كنخدم",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "was sleeping",
+"ar": "كنت كنعس",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "while",
+"ar": "بينما",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "all day",
+"ar": "النهار كامل",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "at that moment",
+"ar": "فداك الوقت",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "rang",
+"ar": "ضرب (التليفون)",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "fell",
+"ar": "طاح",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "broke",
+"ar": "تحل / خسر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "heard",
+"ar": "سمعت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "started",
+"ar": "بدا",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "came in",
+"ar": "دخل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "noise",
+"ar": "صوت / ضجة",
+"pl": "noises",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "cheaper",
+"ar": "أرخص",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "more expensive",
+"ar": "أغلى",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "bigger",
+"ar": "كبر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "smaller",
+"ar": "صغر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "better",
+"ar": "حسن",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "worse",
+"ar": "خيب / أسوأ",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "than",
+"ar": "من (فالمقارنة)",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "comfortable",
+"ar": "مريح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "the best",
+"ar": "الأحسن",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "the worst",
+"ar": "الأخيب",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "the biggest",
+"ar": "الأكبر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "the most popular",
+"ar": "الأكثر شعبية",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "as ... as",
+"ar": "بحال / قد",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "not as ... as",
+"ar": "ماشي بحال",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "too",
+"ar": "بزاف (أكثر من اللازم)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "enough",
+"ar": "كفاية",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "going to",
+"ar": "غادي (لخطة)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "plan",
+"ar": "خطة",
+"pl": "plans",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "tomorrow morning",
+"ar": "غدا فالصباح",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "visit",
+"ar": "يزور",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "invite",
+"ar": "يعرض / يدعو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "travel",
+"ar": "يسافر",
+"pl": "",
+"theme": "travel",
+"pos": "v"
+},
+{
+"de": "cloudy",
+"ar": "غيم / مغيم",
+"pl": "",
+"theme": "weather",
+"pos": "adj"
+},
+{
+"de": "will",
+"ar": "غادي (قرار دابا / تكهن)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "I'll help",
+"ar": "غانعاون",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "promise",
+"ar": "نواعد / وعد",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "I think",
+"ar": "كنظن",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "probably",
+"ar": "غالبًا",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "sure",
+"ar": "متأكد",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "Shall I ...?",
+"ar": "نعاونك؟ / نبدا؟",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "tonight",
+"ar": "الليلة",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "have been",
+"ar": "زرت / كنت فـ (فعمري)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "ever",
+"ar": "عمرك (فالسؤال)",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "twice",
+"ar": "جوج مرات",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "been to",
+"ar": "كنت فـ",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "lately",
+"ar": "هاد الأيام",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "just",
+"ar": "غير دابا / دابا غير",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "already",
+"ar": "ديجا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "yet",
+"ar": "مازال (فالسؤال والنفي)",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "not ... yet",
+"ar": "مازال ما",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "finished",
+"ar": "كمل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "arrived",
+"ar": "وصل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "homework",
+"ar": "واجب",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "have to",
+"ar": "خاصني / لازم",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "has to",
+"ar": "خاصو / لازم عليه",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "must",
+"ar": "لازم (قاعدة قوية)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "mustn't",
+"ar": "ممنوع",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "rules",
+"ar": "قوانين",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "uniform",
+"ar": "لباس موحد",
+"pl": "uniforms",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "permission",
+"ar": "إذن",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "should",
+"ar": "خاصك / من الأحسن",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "shouldn't",
+"ar": "ما خاصكش / من الأحسن لا",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "don't have to",
+"ar": "ما خاصكش (ماشي ضروري)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "advice",
+"ar": "نصيحة",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "rest",
+"ar": "يرتاح",
+"pl": "",
+"theme": "health",
+"pos": "v"
+},
+{
+"de": "tired",
+"ar": "عيان",
+"pl": "",
+"theme": "health",
+"pos": "adj"
+},
+{
+"de": "much",
+"ar": "بزاف (مع غير المعدود)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "many",
+"ar": "بزاف (مع المعدود)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "some",
+"ar": "شي (فالمثبت)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "any",
+"ar": "حتى شي (فالسؤال والنفي)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "a few",
+"ar": "شوية (معدود)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "a little",
+"ar": "شوية (غير معدود)",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "a bottle of",
+"ar": "قارورة ديال",
+"pl": "",
+"theme": "shop",
+"pos": "x"
+},
+{
+"de": "a packet of",
+"ar": "باكية ديال",
+"pl": "",
+"theme": "shop",
+"pos": "x"
+},
+{
+"de": "a kilo of",
+"ar": "كيلو ديال",
+"pl": "",
+"theme": "shop",
+"pos": "x"
+},
+{
+"de": "a cup of",
+"ar": "كاس ديال",
+"pl": "",
+"theme": "shop",
+"pos": "x"
+},
+{
+"de": "in the morning",
+"ar": "فالصباح",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "on Monday",
+"ar": "نهار الاثنين",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "at night",
+"ar": "فالليل",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "at the weekend",
+"ar": "فالويكاند",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "in 2026",
+"ar": "فعام 2026",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "on Friday morning",
+"ar": "الجمعة فالصباح",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "during",
+"ar": "خلال",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "until",
+"ar": "حتى",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "in front of",
+"ar": "قدّام",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "through",
+"ar": "من داخل / عبر",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "across",
+"ar": "عبر (لجهة أخرى)",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "along",
+"ar": "على طول",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "fitting room",
+"ar": "بيت القياس",
+"pl": "fitting rooms",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "receipt",
+"ar": "الوصل",
+"pl": "receipts",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "cash",
+"ar": "كاش",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "discount",
+"ar": "تخفيض",
+"pl": "discounts",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "refund",
+"ar": "يرجع الفلوس",
+"pl": "refunds",
+"theme": "shop",
+"pos": "v"
+},
+{
+"de": "exchange",
+"ar": "يبدل",
+"pl": "",
+"theme": "shop",
+"pos": "v"
+},
+{
+"de": "broken",
+"ar": "مهرّس",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "faulty",
+"ar": "فيه عيب",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "complain",
+"ar": "يشكي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "guarantee",
+"ar": "الضمانة",
+"pl": "guarantees",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "platform",
+"ar": "الرصيف",
+"pl": "platforms",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "single",
+"ar": "ذهاب فقط",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "return ticket",
+"ar": "تيكي ذهاب وإياب",
+"pl": "return tickets",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "delayed",
+"ar": "متأخر",
+"pl": "",
+"theme": "travel",
+"pos": "adj"
+},
+{
+"de": "luggage",
+"ar": "الأمتعة",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "check-in",
+"ar": "التسجيل",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "boarding pass",
+"ar": "بطاقة الصعود",
+"pl": "boarding passes",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "go straight on",
+"ar": "مشي نيشان",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "crossroads",
+"ar": "ملتقى الطرق",
+"pl": "",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "roundabout",
+"ar": "الدوار",
+"pl": "roundabouts",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "landmark",
+"ar": "معلم",
+"pl": "landmarks",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "sore throat",
+"ar": "حلق موجع",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "temperature",
+"ar": "سخانة",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "cough",
+"ar": "كحة",
+"pl": "coughs",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "painkiller",
+"ar": "دوا ضد الألم",
+"pl": "painkillers",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "take a message",
+"ar": "ياخد رسالة",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "call back",
+"ar": "يعاود يعيّط",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "meeting",
+"ar": "اجتماع",
+"pl": "meetings",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "available",
+"ar": "متوفر / فاضي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "arrange",
+"ar": "يرتب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "confirm",
+"ar": "يأكد",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "since",
+"ar": "من (وقت محدد)",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "how long",
+"ar": "شحال هادي",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "recently",
+"ar": "مؤخرًا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "so far",
+"ar": "حتى دابا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "experience",
+"ar": "تجربة",
+"pl": "experiences",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "have been waiting",
+"ar": "كنت كنتسنى (ومازال)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "all morning",
+"ar": "الصباح كامل",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "for hours",
+"ar": "لساعات",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "since Monday",
+"ar": "من نهار الاثنين",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "had left",
+"ar": "كان مشى / خرج",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "had finished",
+"ar": "كان كمل",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "by the time",
+"ar": "حتى منين",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "realise",
+"ar": "يفطن / يدرك",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "had never seen",
+"ar": "عمري ما شفت (قبل ديك اللحظة)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "had been waiting",
+"ar": "كان كيتسنى",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "nobody",
+"ar": "حتى واحد",
+"pl": "",
+"theme": "people",
+"pos": "x"
+},
+{
+"de": "as soon as",
+"ar": "غير منين",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "if",
+"ar": "إلا / واش",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "unless",
+"ar": "إلا ما",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "hurry",
+"ar": "يعجل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "miss",
+"ar": "يفوت",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "depend on",
+"ar": "يتوقف على",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "would",
+"ar": "كنت غادي (شرط غير حقيقي)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "if I were",
+"ar": "لو كنت",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "could",
+"ar": "كنت نقدر",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "rich",
+"ar": "غني",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "imagine",
+"ar": "تخيل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "dream",
+"ar": "حلم",
+"pl": "dreams",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "instead",
+"ar": "بدلاً",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "where",
+"ar": "فين (للبلاصة)",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "somebody",
+"ar": "شي واحد",
+"pl": "",
+"theme": "people",
+"pos": "x"
+},
+{
+"de": "something",
+"ar": "شي حاجة",
+"pl": "",
+"theme": "people",
+"pos": "x"
+},
+{
+"de": "colleague",
+"ar": "زميل",
+"pl": "colleagues",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "whose",
+"ar": "اللي ديالو / ديالها",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "my brother, who ...",
+"ar": "خويا، اللي ...",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "which",
+"ar": "اللي (لجملة كاملة)",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "commas",
+"ar": "الفاصلة",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "extra information",
+"ar": "معلومة زايدة",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "essential",
+"ar": "ضروري",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "identity",
+"ar": "هوية",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "pilot",
+"ar": "طيار",
+"pl": "pilots",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "said",
+"ar": "قال",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "the day before",
+"ar": "النهار اللي قبل",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "the next day",
+"ar": "النهار اللي من بعد",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "explain",
+"ar": "يشرح",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "warn",
+"ar": "يحذر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "asked",
+"ar": "سول",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wanted to know",
+"ar": "بغا يعرف",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "whether",
+"ar": "واش (بديل if)",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "asked me to",
+"ar": "طلب مني ندير",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "told me to",
+"ar": "قال ليا ندير",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "refused",
+"ar": "رفض",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "remind",
+"ar": "يفكر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "apologise",
+"ar": "يعتذر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "is made",
+"ar": "كيتصنع",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "was built",
+"ar": "تبنى",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "was written",
+"ar": "تكتب",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "produce",
+"ar": "ينتج",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "invent",
+"ar": "يخترع",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "grow",
+"ar": "يزرع / ينمو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "factory",
+"ar": "المعلمة",
+"pl": "factories",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "must be",
+"ar": "خاصو يكون",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "can be",
+"ar": "يمكن يكون",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "should be",
+"ar": "من الأحسن يكون",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "has been",
+"ar": "تبنى / تعمر (حتى دابا)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "deliver",
+"ar": "يوصل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "repair",
+"ar": "يصلح",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "fill in",
+"ar": "يعمر",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "enjoy",
+"ar": "يعشق / يتلذذ",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "decide",
+"ar": "يقرر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "avoid",
+"ar": "يتجنب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "hope",
+"ar": "يتمنى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "mind",
+"ar": "يفرق / يضايقو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "to get",
+"ar": "باش يحصل",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "in order to",
+"ar": "باش (رسمي)",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "good at",
+"ar": "مزيان فـ",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "interested in",
+"ar": "مهتم بـ",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "instead of",
+"ar": "بدل ما",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "make",
+"ar": "يخلي (بالزور)",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "let",
+"ar": "يخلي (بالإذن)",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "afraid of",
+"ar": "خايف من",
+"pl": "",
+"theme": "adj",
+"pos": "x"
+},
+{
+"de": "turn on",
+"ar": "يشعل",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "turn off",
+"ar": "يطفى",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "pick up",
+"ar": "يدير / يجيب",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "give up",
+"ar": "يحبس / يستسلم",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "look after",
+"ar": "يعتني بـ",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "find out",
+"ar": "يكتشف / يعرف",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "put off",
+"ar": "يأجل",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "look for",
+"ar": "يقلب على",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "check in",
+"ar": "يسجل (فالمطار / الفندق)",
+"pl": "",
+"theme": "travel",
+"pos": "x"
+},
+{
+"de": "set off",
+"ar": "يقلع / يبدا الطريق",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "get on",
+"ar": "يركب",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "take off",
+"ar": "تقلع (الطيارة)",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "deal with",
+"ar": "يتعامل مع",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "get on with",
+"ar": "يتفاهم مع",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "look forward to",
+"ar": "كتشوق لـ",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "in my opinion",
+"ar": "فنظري",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "it seems to me",
+"ar": "كيبان ليا",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "as far as I know",
+"ar": "على حساب ما نعرف",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "I would say",
+"ar": "كنقول",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "point",
+"ar": "نقطة / فكرة",
+"pl": "points",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "reason",
+"ar": "سبب",
+"pl": "reasons",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "I agree",
+"ar": "موافق",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "I see your point",
+"ar": "كنفهم الفكرة ديالك",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "I'm not sure I agree",
+"ar": "ماشي متأكد بلي موافق",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "exactly",
+"ar": "بالضبط",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "that's true",
+"ar": "هادا صحيح",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "however",
+"ar": "ولكن / مع ذلك",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "on the other hand",
+"ar": "من جهة أخرى",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "disagree",
+"ar": "يختلف",
+"pl": "",
+"theme": "conn",
+"pos": "v"
+},
+{
+"de": "I'm afraid",
+"ar": "سمح ليا (تلطيف)",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "not acceptable",
+"ar": "ما مقبولش",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "sort out",
+"ar": "يحل / يرتب",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "disappointed",
+"ar": "متحسر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "immediately",
+"ar": "دغيا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "would you consider",
+"ar": "واش كنتي غادي تفكر فـ",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "if you ... , we could ...",
+"ar": "إلا درت ... ، نقدرو ...",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "deal",
+"ar": "اتفاق",
+"pl": "deals",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "compromise",
+"ar": "حل وسط",
+"pl": "compromises",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "deadline",
+"ar": "آخر أجل",
+"pl": "deadlines",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "agree on",
+"ar": "يتفقو على",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "meet halfway",
+"ar": "نتلاقاو فنص الطريق",
+"pl": "",
+"theme": "verb",
+"pos": "x"
+},
+{
+"de": "Dear Sir or Madam",
+"ar": "إلى السيد أو السيدة (بلا اسم)",
+"pl": "",
+"theme": "work",
+"pos": "x"
+},
+{
+"de": "I am writing to",
+"ar": "كنكتب باش",
+"pl": "",
+"theme": "work",
+"pos": "x"
+},
+{
+"de": "enquiry",
+"ar": "استفسار",
+"pl": "enquiries",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "attach",
+"ar": "يلحق",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "regards",
+"ar": "تحياتي",
+"pl": "",
+"theme": "work",
+"pos": "x"
+},
+{
+"de": "reply",
+"ar": "يجاوب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "formal",
+"ar": "رسمي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "interview",
+"ar": "مقابلة",
+"pl": "interviews",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "strength",
+"ar": "نقطة قوة",
+"pl": "strengths",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "weakness",
+"ar": "نقطة ضعف",
+"pl": "weaknesses",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "teamwork",
+"ar": "العمل فالجماعة",
+"pl": "",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "challenge",
+"ar": "تحدي",
+"pl": "challenges",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "position",
+"ar": "المنصب",
+"pl": "positions",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "next",
+"ar": "من بعد",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "once",
+"ar": "غير منين",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "process",
+"ar": "عملية",
+"pl": "processes",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "step",
+"ar": "خطوة",
+"pl": "steps",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "machine",
+"ar": "ماكينة",
+"pl": "machines",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "you won't believe",
+"ar": "ما غاديش تصدق",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "anyway",
+"ar": "على كل حال",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "embarrassed",
+"ar": "محرج",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "turn out",
+"ar": "يتبين / يطلع",
+"pl": "",
+"theme": "verb",
+"pos": "x"
 }
 ]

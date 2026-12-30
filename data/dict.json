@@ -2795,7 +2795,7 @@
  {
   "de": "die Beschwerden",
   "ar": "الأعراض (الشكاوى)",
-  "pl": "die Beschwerden",
+  "pl": "",
   "theme": "health",
   "pos": "n"
  },
@@ -5717,5 +5717,1244 @@
   "pl": "",
   "theme": "study",
   "pos": "x"
+ },
+ {
+  "de": "kommen aus",
+  "ar": "يجي من",
+  "pl": "",
+  "theme": "verb",
+  "pos": "v"
+ },
+ {
+  "de": "die Postleitzahl",
+  "ar": "الرمز البريدي",
+  "pl": "die Postleitzahlen",
+  "theme": "city",
+  "pos": "n"
+ },
+ {
+  "de": "kosten",
+  "ar": "يتكلف / الثمن",
+  "pl": "",
+  "theme": "verb",
+  "pos": "v"
+ },
+ {
+  "de": "halb",
+  "ar": "نص",
+  "pl": "",
+  "theme": "time",
+  "pos": "x"
+ },
+ {
+  "de": "die Million",
+  "ar": "المليون",
+  "pl": "die Millionen",
+  "theme": "numbers",
+  "pos": "n"
+ },
+ {
+  "de": "verheiratet",
+  "ar": "متزوج",
+  "pl": "",
+  "theme": "family",
+  "pos": "adj"
+ },
+ {
+  "de": "ledig",
+  "ar": "عازب/غير متزوج",
+  "pl": "",
+  "theme": "family",
+  "pos": "adj"
+ },
+ {
+  "de": "jung",
+  "ar": "صغير فالسن",
+  "pl": "",
+  "theme": "adj",
+  "pos": "adj"
+ },
+ {
+  "de": "die Haare",
+  "ar": "الشعر",
+  "pl": "",
+  "theme": "body",
+  "pos": "n"
+ },
+ {
+  "de": "die Augen",
+  "ar": "العينين",
+  "pl": "",
+  "theme": "body",
+  "pos": "n"
+ },
+ {
+  "de": "möbliert",
+  "ar": "مفروشة",
+  "pl": "",
+  "theme": "home",
+  "pos": "adj"
+ },
+ {
+  "de": "leise",
+  "ar": "بهدوء",
+  "pl": "",
+  "theme": "adj",
+  "pos": "adj"
+ },
+ {
+  "de": "frühstücken",
+  "ar": "يتفطر",
+  "pl": "",
+  "theme": "verb",
+  "pos": "v"
+ },
+ {
+  "de": "die Entschuldigung",
+  "ar": "الاعتذار",
+  "pl": "die Entschuldigungen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "satt",
+  "ar": "شبعان",
+  "pl": "",
+  "theme": "food",
+  "pos": "adj"
+ },
+ {
+  "de": "möchten",
+  "ar": "يبغي (بأدب)",
+  "pl": "",
+  "theme": "verb",
+  "pos": "v"
+ },
+ {
+  "de": "der Kellner",
+  "ar": "الجرسون",
+  "pl": "die Kellner",
+  "theme": "food",
+  "pos": "n"
+ },
+ {
+  "de": "zu Fuß",
+  "ar": "على رجليه",
+  "pl": "",
+  "theme": "travel",
+  "pos": "x"
+ },
+ {
+  "de": "abbiegen",
+  "ar": "يلف",
+  "pl": "",
+  "theme": "dir",
+  "pos": "v"
+ },
+ {
+  "de": "der Kollege",
+  "ar": "الزميل",
+  "pl": "die Kollegen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "die Unterlagen",
+  "ar": "الوثائق",
+  "pl": "",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "dreimal täglich",
+  "ar": "ثلاث مرات فالنهار",
+  "pl": "",
+  "theme": "health",
+  "pos": "x"
+ },
+ {
+  "de": "letzte Woche",
+  "ar": "الأسبوع اللي فات",
+  "pl": "",
+  "theme": "time",
+  "pos": "x"
+ },
+ {
+  "de": "das Leseverstehen",
+  "ar": "فهم المقروء",
+  "pl": "",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "das Hörverstehen",
+  "ar": "فهم المسموع",
+  "pl": "",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Punkte",
+  "ar": "النقط",
+  "pl": "",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Durchführung",
+  "ar": "التنفيذ، الإجراء",
+  "pl": "die Durchführungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "die Berücksichtigung",
+  "ar": "المراعاة، الأخذ بعين الاعتبار",
+  "pl": "die Berücksichtigungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "die Zunahme",
+  "ar": "الزيادة، التزايد",
+  "pl": "die Zunahmen",
+  "theme": "economy",
+  "pos": "n"
+ },
+ {
+  "de": "die Erhebung",
+  "ar": "جمع البيانات، الاستقصاء",
+  "pl": "die Erhebungen",
+  "theme": "science",
+  "pos": "n"
+ },
+ {
+  "de": "die Senkung",
+  "ar": "التخفيض",
+  "pl": "die Senkungen",
+  "theme": "economy",
+  "pos": "n"
+ },
+ {
+  "de": "die Auseinandersetzung",
+  "ar": "التعامل مع، النقاش، المواجهة",
+  "pl": "die Auseinandersetzungen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "das Bestreben",
+  "ar": "السعي، المجهود",
+  "pl": "die Bestrebungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "das Verfahren",
+  "ar": "المسطرة، الطريقة، الإجراء",
+  "pl": "die Verfahren",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "der Vorgang",
+  "ar": "العملية، الواقعة",
+  "pl": "die Vorgänge",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "erfolgen",
+  "ar": "يتم، يقع",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "vorsehen",
+  "ar": "ينص على، كيخطط ل",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "die Stellungnahme",
+  "ar": "الرأي المكتوب، البيان",
+  "pl": "die Stellungnahmen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "in Frage stellen",
+  "ar": "يشكك ف، كيطرح للسؤال",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "zur Anwendung kommen",
+  "ar": "كيتطبق، كيتستعمل",
+  "pl": "",
+  "theme": "society",
+  "pos": "x"
+ },
+ {
+  "de": "die Behauptung",
+  "ar": "الادعاء",
+  "pl": "die Behauptungen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "behaupten",
+  "ar": "يدّعي",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "angeben",
+  "ar": "يصرّح، يذكر",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "widerlegen",
+  "ar": "يفنّد، يبطل",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "einräumen",
+  "ar": "يعترف ب، يقرّ",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "das Protokoll",
+  "ar": "المحضر",
+  "pl": "die Protokolle",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "zitieren",
+  "ar": "يقتبس",
+  "pl": "",
+  "theme": "science",
+  "pos": "v"
+ },
+ {
+  "de": "wörtlich",
+  "ar": "حرفياً",
+  "pl": "",
+  "theme": "style",
+  "pos": "x"
+ },
+ {
+  "de": "sinngemäß",
+  "ar": "بالمعنى",
+  "pl": "",
+  "theme": "style",
+  "pos": "x"
+ },
+ {
+  "de": "dementieren",
+  "ar": "ينفي",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "bestätigen",
+  "ar": "يؤكد",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "die Erklärung",
+  "ar": "البيان، التوضيح",
+  "pl": "die Erklärungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "der Befund",
+  "ar": "النتيجة، المعطى العلمي",
+  "pl": "die Befunde",
+  "theme": "science",
+  "pos": "n"
+ },
+ {
+  "de": "der Vorwurf",
+  "ar": "العتاب، اللوم",
+  "pl": "die Vorwürfe",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "bereuen",
+  "ar": "يندم على",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "versäumen",
+  "ar": "يفوّت، يضيّع",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "die Unterlassung",
+  "ar": "الإهمال، الامتناع",
+  "pl": "die Unterlassungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "unterlassen",
+  "ar": "يمتنع عن، يحيد",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "die Konsequenz",
+  "ar": "النتيجة، التبعة",
+  "pl": "die Konsequenzen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "vermeidbar",
+  "ar": "قابل للتجنب",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "die Fahrlässigkeit",
+  "ar": "الإهمال، التقصير",
+  "pl": "die Fahrlässigkeiten",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "die Aufforderung",
+  "ar": "الطلب الملزم، الدعوة",
+  "pl": "die Aufforderungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "nahelegen",
+  "ar": "يقترح بقوة، ينصح",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "angebracht",
+  "ar": "مستحسن، مناسب",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "die Zurückhaltung",
+  "ar": "التحفظ",
+  "pl": "",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "der Vorbehalt",
+  "ar": "التحفظ، الشرط",
+  "pl": "die Vorbehalte",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "es sei denn",
+  "ar": "إلا إذا",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "andernfalls",
+  "ar": "وإلا، فالحالة الأخرى",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "die Rücksicht",
+  "ar": "المراعاة، الاعتبار",
+  "pl": "",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "die Genehmigung",
+  "ar": "الترخيص، الموافقة الرسمية",
+  "pl": "die Genehmigungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "bewilligen",
+  "ar": "يوافق على، يمنح",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "vorlegen",
+  "ar": "يقدم للمراجعة",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "die Auflage",
+  "ar": "الشرط الملزم، التحميل",
+  "pl": "die Auflagen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "nachvollziehbar",
+  "ar": "قابل للفهم والتتبع",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "sich lassen",
+  "ar": "يمكن، كيتقبل",
+  "pl": "",
+  "theme": "verb",
+  "pos": "x"
+ },
+ {
+  "de": "es gilt",
+  "ar": "يجب، كيستوجب",
+  "pl": "",
+  "theme": "society",
+  "pos": "x"
+ },
+ {
+  "de": "erstattet bekommen",
+  "ar": "يسترجع (الفلوس)",
+  "pl": "",
+  "theme": "society",
+  "pos": "x"
+ },
+ {
+  "de": "unvermeidbar",
+  "ar": "لا مفر منه",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "die Überprüfung",
+  "ar": "المراجعة، التدقيق",
+  "pl": "die Überprüfungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "entfallen",
+  "ar": "يسقط، يلغى",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "sofern",
+  "ar": "بشرط أن، إذا",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "sobald",
+  "ar": "بمجرد أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "wobei",
+  "ar": "مع أن، حيث",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "insofern als",
+  "ar": "من حيث أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "hinzukommt, dass",
+  "ar": "ويضاف إلى ذلك أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "davon ausgehen",
+  "ar": "ينطلق من، كيعتبر",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "das Vorfeld",
+  "ar": "الموضع الأول فالجملة",
+  "pl": "die Vorfelder",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "das Mittelfeld",
+  "ar": "وسط الجملة",
+  "pl": "die Mittelfelder",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Ausklammerung",
+  "ar": "الإخراج من الجملة (التأخير)",
+  "pl": "die Ausklammerungen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Hervorhebung",
+  "ar": "الإبراز",
+  "pl": "die Hervorhebungen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Reihenfolge",
+  "ar": "الترتيب",
+  "pl": "die Reihenfolgen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "der Fokus",
+  "ar": "التركيز",
+  "pl": "",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "hervorheben",
+  "ar": "يبرز",
+  "pl": "",
+  "theme": "style",
+  "pos": "v"
+ },
+ {
+  "de": "die Satzglieder",
+  "ar": "مكونات الجملة",
+  "pl": "",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Regelung",
+  "ar": "التنظيم، القرار التنظيمي",
+  "pl": "die Regelungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "beschließen",
+  "ar": "يقرر",
+  "pl": "",
+  "theme": "society",
+  "pos": "v"
+ },
+ {
+  "de": "zunehmend",
+  "ar": "بشكل متزايد",
+  "pl": "",
+  "theme": "adj",
+  "pos": "x"
+ },
+ {
+  "de": "betroffen",
+  "ar": "معني، متضرر",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "die Entwicklung",
+  "ar": "التطور",
+  "pl": "die Entwicklungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "die Gleichzeitigkeit",
+  "ar": "التزامن",
+  "pl": "",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Vorzeitigkeit",
+  "ar": "التقدم الزمني",
+  "pl": "",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "missverständlich",
+  "ar": "قابل لسوء الفهم",
+  "pl": "",
+  "theme": "style",
+  "pos": "adj"
+ },
+ {
+  "de": "die Konstruktion",
+  "ar": "البنية، التركيب",
+  "pl": "die Konstruktionen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "umformen",
+  "ar": "يعيد الصياغة",
+  "pl": "",
+  "theme": "style",
+  "pos": "v"
+ },
+ {
+  "de": "die Verkürzung",
+  "ar": "الاختصار",
+  "pl": "die Verkürzungen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "gleichwohl",
+  "ar": "ومع ذلك (رسمي)",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "infolgedessen",
+  "ar": "ونتيجة لذلك",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "insofern",
+  "ar": "من هذه الناحية، إلى هذا الحد",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "zumal",
+  "ar": "خاصة أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "wenngleich",
+  "ar": "ولو أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "somit",
+  "ar": "وهكذا، بذلك",
+  "pl": "",
+  "theme": "conn",
+  "pos": "x"
+ },
+ {
+  "de": "die Abwägung",
+  "ar": "الموازنة بين الخيارات",
+  "pl": "die Abwägungen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "ausschlaggebend",
+  "ar": "حاسم، مرجّح",
+  "pl": "",
+  "theme": "argue",
+  "pos": "adj"
+ },
+ {
+  "de": "das Kriterium",
+  "ar": "المعيار",
+  "pl": "die Kriterien",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "das Register",
+  "ar": "المستوى اللغوي",
+  "pl": "die Register",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "die Ellipse",
+  "ar": "الحذف (جملة ناقصة)",
+  "pl": "die Ellipsen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "salopp",
+  "ar": "غير متكلف، مرخي",
+  "pl": "",
+  "theme": "style",
+  "pos": "adj"
+ },
+ {
+  "de": "distanziert",
+  "ar": "متحفظ، بمسافة",
+  "pl": "",
+  "theme": "style",
+  "pos": "adj"
+ },
+ {
+  "de": "die Betreffzeile",
+  "ar": "سطر الموضوع",
+  "pl": "die Betreffzeilen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "das Anliegen",
+  "ar": "الطلب، الشأن",
+  "pl": "die Anliegen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "verbindlich",
+  "ar": "ملزم، مؤكد",
+  "pl": "",
+  "theme": "society",
+  "pos": "adj"
+ },
+ {
+  "de": "die Fristsetzung",
+  "ar": "تحديد الأجل",
+  "pl": "die Fristsetzungen",
+  "theme": "society",
+  "pos": "n"
+ },
+ {
+  "de": "um Verständnis bitten",
+  "ar": "يلتمس التفهم",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "mit freundlichen Grüßen",
+  "ar": "مع تحياتي (ختام رسمي)",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "die Erörterung",
+  "ar": "المقالة الحجاجية",
+  "pl": "die Erörterungen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "der Gesichtspunkt",
+  "ar": "وجه النظر، الجانب",
+  "pl": "die Gesichtspunkte",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "der rote Faden",
+  "ar": "الخط الناظم",
+  "pl": "",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "das Argument entkräften",
+  "ar": "يبطل الحجة",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "die Einleitung",
+  "ar": "المقدمة",
+  "pl": "die Einleitungen",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "der Schluss",
+  "ar": "الخاتمة",
+  "pl": "die Schlüsse",
+  "theme": "style",
+  "pos": "n"
+ },
+ {
+  "de": "der Kern",
+  "ar": "الجوهر، اللب",
+  "pl": "die Kerne",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "zuspitzen",
+  "ar": "يشدد، يبالغ فالتشديد",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "die Hauptaussage",
+  "ar": "الفكرة الأساسية",
+  "pl": "die Hauptaussagen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "weglassen",
+  "ar": "يحيد، يتجاهل",
+  "pl": "",
+  "theme": "style",
+  "pos": "v"
+ },
+ {
+  "de": "die Wertung",
+  "ar": "التقييم",
+  "pl": "die Wertungen",
+  "theme": "argue",
+  "pos": "n"
+ },
+ {
+  "de": "hervorgehen aus",
+  "ar": "يتبين من",
+  "pl": "",
+  "theme": "verb",
+  "pos": "x"
+ },
+ {
+  "de": "das Verlaufsprotokoll",
+  "ar": "محضر سير الاجتماع",
+  "pl": "die Verlaufsprotokolle",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "das Ergebnisprotokoll",
+  "ar": "محضر النتائج",
+  "pl": "die Ergebnisprotokolle",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "festhalten",
+  "ar": "يثبت، يسجل",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "die Tagesordnung",
+  "ar": "جدول الأعمال",
+  "pl": "die Tagesordnungen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "der Beschluss",
+  "ar": "القرار",
+  "pl": "die Beschlüsse",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "vertagen",
+  "ar": "يؤجل",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "vermerken",
+  "ar": "يدوّن، يلاحظ",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "der Leserbrief",
+  "ar": "رسالة القارئ",
+  "pl": "die Leserbriefe",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "Bezug nehmen auf",
+  "ar": "يرجع إلى، يشير إلى",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "die Zuschrift",
+  "ar": "الرسالة الواردة",
+  "pl": "die Zuschriften",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "das Anschreiben",
+  "ar": "رسالة التقديم",
+  "pl": "die Anschreiben",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "die Anforderung",
+  "ar": "المتطلب",
+  "pl": "die Anforderungen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "nachweisen",
+  "ar": "يثبت، يبرهن",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "die Stelle antreten",
+  "ar": "يلتحق بالمنصب",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "entkräften",
+  "ar": "يبطل، يفند",
+  "pl": "",
+  "theme": "argue",
+  "pos": "v"
+ },
+ {
+  "de": "es lässt sich zeigen",
+  "ar": "يمكن أن نبين",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "hindeuten auf",
+  "ar": "يشير إلى، يدل على",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "gemäß",
+  "ar": "وفقاً ل",
+  "pl": "",
+  "theme": "prep",
+  "pos": "x"
+ },
+ {
+  "de": "zufolge",
+  "ar": "حسب (بعد الاسم)",
+  "pl": "",
+  "theme": "prep",
+  "pos": "x"
+ },
+ {
+  "de": "die Signifikanz",
+  "ar": "الدلالة الإحصائية",
+  "pl": "",
+  "theme": "science",
+  "pos": "n"
+ },
+ {
+  "de": "der Stand der Forschung",
+  "ar": "حالة البحث",
+  "pl": "",
+  "theme": "science",
+  "pos": "x"
+ },
+ {
+  "de": "auf den Punkt kommen",
+  "ar": "يدخل فالموضوع مباشرة",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "der Spielraum",
+  "ar": "هامش المناورة",
+  "pl": "die Spielräume",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "entgegenkommen",
+  "ar": "يتنازل، يجي فالطريق",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "die Zusage",
+  "ar": "التعهد، الموافقة",
+  "pl": "die Zusagen",
+  "theme": "work",
+  "pos": "n"
+ },
+ {
+  "de": "unterbrechen",
+  "ar": "يقاطع",
+  "pl": "",
+  "theme": "work",
+  "pos": "v"
+ },
+ {
+  "de": "eine Entscheidung treffen",
+  "ar": "يتخذ قراراً",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "Kritik üben an",
+  "ar": "ينتقد",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "zur Verfügung stellen",
+  "ar": "يضع تحت التصرف",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "in Kauf nehmen",
+  "ar": "يتقبل التبعات",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "eine Rolle spielen",
+  "ar": "يلعب دوراً",
+  "pl": "",
+  "theme": "work",
+  "pos": "x"
+ },
+ {
+  "de": "auf Widerstand stoßen",
+  "ar": "يواجه مقاومة",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "den Rahmen sprengen",
+  "ar": "يخرج عن الإطار",
+  "pl": "",
+  "theme": "argue",
+  "pos": "x"
+ },
+ {
+  "de": "ins Gewicht fallen",
+  "ar": "يكون له وزن",
+  "pl": "",
+  "theme": "economy",
+  "pos": "x"
+ },
+ {
+  "de": "die Prüfungsordnung",
+  "ar": "نظام الامتحان",
+  "pl": "die Prüfungsordnungen",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Aufgabenstellung",
+  "ar": "صياغة المهمة",
+  "pl": "die Aufgabenstellungen",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "der Lösungsbogen",
+  "ar": "ورقة الأجوبة",
+  "pl": "die Lösungsbögen",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Gewichtung",
+  "ar": "التوزين، النقط",
+  "pl": "die Gewichtungen",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Bestehensgrenze",
+  "ar": "عتبة النجاح",
+  "pl": "die Bestehensgrenzen",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Zeitvorgabe",
+  "ar": "الوقت المحدد",
+  "pl": "die Zeitvorgaben",
+  "theme": "exam",
+  "pos": "n"
+ },
+ {
+  "de": "die Sprachbausteine",
+  "ar": "تمارين اللغة (قواعد ومفردات)",
+  "pl": "",
+  "theme": "exam",
+  "pos": "n"
  }
 ]

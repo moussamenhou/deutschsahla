@@ -1,489 +1,489 @@
 {
-  "id": "en-b1-m04",
-  "level": "en-b1",
-  "lessons": [
+ "id": "en-b1-m04",
+ "level": "en-b1",
+ "lessons": [
+  {
+   "id": "en-b1-m04-l1",
+   "title": "الواحد اللي ...",
+   "de": "The man who called you is my uncle.",
+   "minutes": 17,
+   "goals": [
+    "توصل بـ who / which / that / where",
+    "تحيد الضمير إلا كان مفعول",
+    "توصف الناس والحوايج فجملة وحدة"
+   ],
+   "vocab": [
     {
-      "id": "en-b1-m04-l1",
-      "title": "الواحد اللي ...",
-      "de": "The man who called you is my uncle.",
-      "minutes": 17,
-      "goals": [
-        "توصل بـ who / which / that / where",
-        "تحيد الضمير إلا كان مفعول",
-        "توصف الناس والحوايج فجملة وحدة"
-      ],
-      "vocab": [
-        {
-          "de": "who",
-          "ar": "اللي (للناس)",
-          "pl": "",
-          "ex": "The man who called you is my uncle.",
-          "exAr": "الراجل اللي عيط ليك هو عمي."
-        },
-        {
-          "de": "which",
-          "ar": "اللي (للحوايج)",
-          "pl": "",
-          "ex": "The phone which I bought is broken.",
-          "exAr": "التيليفون اللي شريت مهرّس."
-        },
-        {
-          "de": "that",
-          "ar": "اللي (للجوج)",
-          "pl": "",
-          "ex": "The book that you gave me is excellent.",
-          "exAr": "الكتاب اللي عطيتيني زوين بزاف."
-        },
-        {
-          "de": "where",
-          "ar": "فين (للبلاصة)",
-          "pl": "",
-          "ex": "The café where we met is closed.",
-          "exAr": "القهوة اللي تلاقينا فيها مسدودة."
-        },
-        {
-          "de": "somebody",
-          "ar": "شي واحد",
-          "pl": "",
-          "ex": "I need somebody who speaks English.",
-          "exAr": "خاصني شي واحد كيهدر الإنجليزية."
-        },
-        {
-          "de": "something",
-          "ar": "شي حاجة",
-          "pl": "",
-          "ex": "This is something that helps a lot.",
-          "exAr": "هادي شي حاجة كتعاون بزاف."
-        },
-        {
-          "de": "colleague",
-          "ar": "زميل",
-          "pl": "colleagues",
-          "ex": "The colleague who sits next to me is Moroccan.",
-          "exAr": "الزميل اللي كيقعد حداي مغربي."
-        },
-        {
-          "de": "neighbour",
-          "ar": "جار",
-          "pl": "neighbours",
-          "ex": "My neighbour, who is a nurse, helped me.",
-          "exAr": "جاري، اللي هو مومرض، عاوني."
-        }
-      ],
-      "grammar": {
-        "title": "who / which / that / where: وصل الجمل",
-        "body": "الجملة الوصلية كتوصف الاسم بلا ما تعاودو. who للناس، which للحوايج، that للجوج فالهدرة العادية، و where للبلاصة. وإلا كان الضمير مفعول، كتقدر تحيدو بالمرة: The book (that) you gave me is great.",
-        "table": {
-          "cols": [
-            "الضمير",
-            "مع شنو",
-            "مثال"
-          ],
-          "rows": [
-            [
-              "who",
-              "ناس (فاعل)",
-              "the man who called"
-            ],
-            [
-              "who",
-              "ناس (مفعول)",
-              "the man who I met"
-            ],
-            [
-              "which",
-              "حوايج",
-              "the film which we saw"
-            ],
-            [
-              "that",
-              "ناس / حوايج",
-              "the book that I read"
-            ],
-            [
-              "where",
-              "بلاصة",
-              "the shop where I work"
-            ],
-            [
-              "بلا ضمير",
-              "مفعول",
-              "the book you gave me"
-            ]
-          ]
-        },
-        "tip": "ما كتستعملش what فبلاصة that مع الاسم: the thing that I want، ماشي the thing what I want. و what كتستعمل بوحدها: What I want is a holiday.",
-        "examples": [
-          {
-            "de": "The woman who works at the pharmacy is my cousin.",
-            "ar": "المرأة اللي كتخدم فالصيدلية هي بنت خالتي."
-          },
-          {
-            "de": "The restaurant where we ate last night was very good.",
-            "ar": "المطعم اللي كلينا فيه البارح كان زوين بزاف."
-          }
-        ]
-      },
-      "dialog": [
-        {
-          "who": "Omar",
-          "de": "Who is the man who called you?",
-          "ar": "شكون هو الراجل اللي عيط ليك؟"
-        },
-        {
-          "who": "Leila",
-          "de": "That is Mr Alami, the neighbour who lives upstairs.",
-          "ar": "هادا السيد العلمي، الجار اللي كيسكن الفوق."
-        },
-        {
-          "who": "Omar",
-          "de": "And the woman who was with him?",
-          "ar": "والمرأة اللي كانت معاه؟"
-        },
-        {
-          "who": "Leila",
-          "de": "She is the colleague that I told you about. She works in the bank which is opposite the market.",
-          "ar": "هي الزميلة اللي هضرت ليك عليها. كتخدم فالبنكة اللي قبالة السوق."
-        },
-        {
-          "who": "Omar",
-          "de": "I see. Is that the bank where you opened your account?",
-          "ar": "فهمت. واش هي البنكة اللي حلتي فيها الحساب؟"
-        },
-        {
-          "who": "Leila",
-          "de": "Exactly. And the man who fixed my car works there too.",
-          "ar": "بالضبط. والراجل اللي صلح ليا الطوموبيل كيخدم تما حتى هو."
-        }
-      ],
-      "exercises": [
-        {
-          "type": "mcq",
-          "q": "⁦„The woman ___ lives next door is a teacher.“⁩",
-          "opts": [
-            "⁦which⁩",
-            "⁦who⁩",
-            "⁦where⁩"
-          ],
-          "a": 1,
-          "why": "للناس → who."
-        },
-        {
-          "type": "fill",
-          "q": "⁦This is the café ___ we had breakfast. (where / which)⁩",
-          "a": "where",
-          "why": "للبلاصة → where."
-        },
-        {
-          "type": "mcq",
-          "q": "⁦„The film ___ we watched was boring.“⁩",
-          "opts": [
-            "⁦who⁩",
-            "⁦which⁩",
-            "⁦where⁩"
-          ],
-          "a": 1,
-          "why": "للحوايج → which."
-        },
-        {
-          "type": "fill",
-          "q": "⁦I need somebody ___ can drive. (who)⁩",
-          "a": "who",
-          "why": "somebody كتاخد who: somebody who can drive."
-        },
-        {
-          "type": "order",
-          "q": "رتّب: التيليفون اللي شريت مهرّس.",
-          "a": "The phone that I bought is broken.",
-          "why": "that + جملة وصلية."
-        },
-        {
-          "type": "listen",
-          "q": "سمع واختار شنو كيخدم",
-          "say": "The man who called you is my uncle.",
-          "opts": [
-            "الراجل اللي عيط ليك هو عمي",
-            "الراجل اللي عيط ليك هو خويا",
-            "الراجل اللي عيط ليك هو جاري"
-          ],
-          "a": 0,
-          "why": "uncle = عمي."
-        }
-      ],
-      "quiz": [
-        {
-          "type": "mcq",
-          "q": "⁦„The shop ___ sells bread is closed today.“⁩",
-          "opts": [
-            "⁦who⁩",
-            "⁦which⁩",
-            "⁦where⁩"
-          ],
-          "a": 1,
-          "why": "للحانوت → which."
-        },
-        {
-          "type": "mcq",
-          "q": "⁦„That is the house ___ my parents were born.“⁩",
-          "opts": [
-            "⁦which⁩",
-            "⁦where⁩",
-            "⁦who⁩"
-          ],
-          "a": 1,
-          "why": "للبلاصة → where."
-        },
-        {
-          "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
-          "opts": [
-            "⁦The thing what I need is a job.⁩",
-            "⁦The thing that I need is a job.⁩",
-            "⁦The thing who I need is a job.⁩"
-          ],
-          "a": 1,
-          "why": "that مع الاسم، و what بوحدها."
-        }
-      ]
+     "de": "who",
+     "ar": "اللي (للناس)",
+     "pl": "",
+     "ex": "The man who called you is my uncle.",
+     "exAr": "الراجل اللي عيط ليك هو عمي."
     },
     {
-      "id": "en-b1-m04-l2",
-      "title": "المعلومة الزايدة",
-      "de": "My brother, who lives in Fez, is a doctor.",
-      "minutes": 18,
-      "goals": [
-        "تفرّق بين الجملة الوصلية المحددة وغير المحددة",
-        "تستعمل الفاصلة مع المعلومة الزايدة",
-        "تستعمل whose للملكية"
-      ],
-      "vocab": [
-        {
-          "de": "whose",
-          "ar": "اللي ديالو / ديالها",
-          "pl": "",
-          "ex": "That is the girl whose father is a pilot.",
-          "exAr": "هادي هي البنت اللي باباها طيار."
-        },
-        {
-          "de": "my brother, who ...",
-          "ar": "خويا، اللي ...",
-          "pl": "",
-          "ex": "My brother, who lives in Fez, is a doctor.",
-          "exAr": "خويا، اللي كيسكن ففاس، طبيب."
-        },
-        {
-          "de": "which (جملة كاملة)",
-          "ar": "اللي (لجملة كاملة)",
-          "pl": "",
-          "ex": "He arrived late, which annoyed everybody.",
-          "exAr": "وصل متأخر، وهادشي ضايق الجميع."
-        },
-        {
-          "de": "commas",
-          "ar": "الفاصلة",
-          "pl": "",
-          "ex": "Use commas when the information is extra.",
-          "exAr": "استعمل الفاصلة إلا كانت المعلومة زايدة."
-        },
-        {
-          "de": "extra information",
-          "ar": "معلومة زايدة",
-          "pl": "",
-          "ex": "The extra information is not essential.",
-          "exAr": "المعلومة الزايدة ماشي ضرورية."
-        },
-        {
-          "de": "essential",
-          "ar": "ضروري",
-          "pl": "",
-          "ex": "Essential information changes the meaning.",
-          "exAr": "المعلومة الضرورية كتبدل المعنى."
-        },
-        {
-          "de": "identity",
-          "ar": "هوية",
-          "pl": "",
-          "ex": "This clause defines the identity.",
-          "exAr": "هاد الجملة كتحدد الهوية."
-        },
-        {
-          "de": "pilot",
-          "ar": "طيار",
-          "pl": "pilots",
-          "ex": "Her father is a pilot.",
-          "exAr": "باباها طيار."
-        }
-      ],
-      "grammar": {
-        "title": "الجملة الوصلية غير المحددة و whose",
-        "body": "إلا كانت الجملة الوصلية ضرورية باش نعرفو شكون بالضبط، كتبنى بلا فواصل: The students who failed must repeat the test. وإلا كانت معلومة زايدة، كتحطها بين جوج فواصل: My brother, who lives in Fez, is a doctor. و whose كتعني «اللي ديالو»: the man whose car was stolen.",
-        "table": {
-          "cols": [
-            "النوع",
-            "الفاصلة",
-            "مثال"
-          ],
-          "rows": [
-            [
-              "محددة",
-              "بلا فاصلة",
-              "The man who called is my uncle."
-            ],
-            [
-              "غير محددة",
-              "بين جوج فواصل",
-              "My uncle, who called, is here."
-            ],
-            [
-              "whose",
-              "الملكية",
-              "the girl whose father is a pilot"
-            ],
-            [
-              "which",
-              "جملة كاملة",
-              "He was late, which was a problem."
-            ],
-            [
-              "that",
-              "غير مسموح",
-              "My uncle, that called, is here."
-            ]
-          ]
-        },
-        "tip": "فالجملة غير المحددة ما كتستعملش that، وكتستعمل who ولا which. والفواصل ماشي زوينة: كتبدل المعنى.",
-        "examples": [
-          {
-            "de": "My sister, who works in a hospital, is coming tomorrow.",
-            "ar": "خوتي، اللي كتخدم فالمستشفى، غادية تجي غدا."
-          },
-          {
-            "de": "The teacher whose class I enjoyed most was Mrs Bennani.",
-            "ar": "الأستاذة اللي عجبني القسم ديالها كتر هي السيدة بناني."
-          }
-        ]
-      },
-      "dialog": [
-        {
-          "who": "Tourist",
-          "de": "Who is that man?",
-          "ar": "شكون هاد الراجل؟"
-        },
-        {
-          "who": "Hicham",
-          "de": "That is Mr Idrissi, whose son plays in our team.",
-          "ar": "هادا السيد الإدريسي، اللي ولدو كيلعب فالفريق ديالنا."
-        },
-        {
-          "who": "Tourist",
-          "de": "And the tall woman, who is she?",
-          "ar": "والمرأة الطويلة، شكون هي؟"
-        },
-        {
-          "who": "Hicham",
-          "de": "My aunt, who lives in Paris, is visiting us this week.",
-          "ar": "خالتي، اللي كتسكن فباريس، كتزورنا هاد السيمانة."
-        },
-        {
-          "who": "Tourist",
-          "de": "It must be nice to have family abroad.",
-          "ar": "خاصو يكون زوين يكون عندك عائلة برا."
-        },
-        {
-          "who": "Hicham",
-          "de": "It is, but the flight was expensive, which is why she stays for a month.",
-          "ar": "إيه، ولكن الطيارة كانت غالية، وهادشي علاش غادي تبقى شهر."
-        }
-      ],
-      "exercises": [
-        {
-          "type": "mcq",
-          "q": "⁦„My cousin, ___ lives in Agadir, is a nurse.“⁩",
-          "opts": [
-            "⁦that⁩",
-            "⁦who⁩",
-            "⁦which⁩"
-          ],
-          "a": 1,
-          "why": "فالجملة غير المحددة كتستعمل who، ماشي that."
-        },
-        {
-          "type": "fill",
-          "q": "⁦That is the boy ___ mother is a teacher. (اللي ديالو)⁩",
-          "a": "whose",
-          "why": "whose = اللي ديالو."
-        },
-        {
-          "type": "mcq",
-          "q": "⁦„The book, ___ I read last month, was excellent.“⁩",
-          "opts": [
-            "⁦that⁩",
-            "⁦which⁩",
-            "⁦who⁩"
-          ],
-          "a": 1,
-          "why": "بين جوج فواصل → which."
-        },
-        {
-          "type": "fill",
-          "q": "⁦He was late, ___ annoyed the manager. (which / who)⁩",
-          "a": "which",
-          "why": "which للجملة كاملة."
-        },
-        {
-          "type": "order",
-          "q": "رتّب: خويا اللي كيسكن ففاس طبيب.",
-          "a": "My brother, who lives in Fez, is a doctor.",
-          "why": "جوج فواصل + who."
-        },
-        {
-          "type": "listen",
-          "q": "سمع واختار فين كيسكن",
-          "say": "My aunt, who lives in Paris, is visiting us this week.",
-          "opts": [
-            "خالتي اللي كتسكن فباريس كتزورنا هاد السيمانة",
-            "خالتي اللي كتسكن ففاس كتزورنا هاد السيمانة",
-            "خالتي اللي كتخدم فباريس غادية تجي الشهر الجاي"
-          ],
-          "a": 0,
-          "why": "who lives in Paris = اللي كتسكن فباريس."
-        }
-      ],
-      "quiz": [
-        {
-          "type": "mcq",
-          "q": "⁦„The students ___ failed must repeat the test.“⁩",
-          "opts": [
-            "⁦who⁩",
-            "⁦, who,⁩",
-            "⁦which⁩"
-          ],
-          "a": 0,
-          "why": "جملة محددة، بلا فاصلة."
-        },
-        {
-          "type": "mcq",
-          "q": "⁦„Mr Alami, ___ car is outside, is waiting.“⁩",
-          "opts": [
-            "⁦who⁩",
-            "⁦whose⁩",
-            "⁦which⁩"
-          ],
-          "a": 1,
-          "why": "الملكية → whose."
-        },
-        {
-          "type": "mcq",
-          "q": "أشمن جملة فيها معلومة زايدة؟",
-          "opts": [
-            "⁦The man who called is my uncle.⁩",
-            "⁦My uncle, who called, is here.⁩",
-            "⁦The man that called is my uncle.⁩"
-          ],
-          "a": 1,
-          "why": "الفواصل كتدل على معلومة زايدة."
-        }
-      ]
+     "de": "which",
+     "ar": "اللي (للحوايج)",
+     "pl": "",
+     "ex": "The phone which I bought is broken.",
+     "exAr": "التيليفون اللي شريت مهرّس."
+    },
+    {
+     "de": "that",
+     "ar": "اللي (للجوج)",
+     "pl": "",
+     "ex": "The book that you gave me is excellent.",
+     "exAr": "الكتاب اللي عطيتيني زوين بزاف."
+    },
+    {
+     "de": "where",
+     "ar": "فين (للبلاصة)",
+     "pl": "",
+     "ex": "The café where we met is closed.",
+     "exAr": "القهوة اللي تلاقينا فيها مسدودة."
+    },
+    {
+     "de": "somebody",
+     "ar": "شي واحد",
+     "pl": "",
+     "ex": "I need somebody who speaks English.",
+     "exAr": "خاصني شي واحد كيهدر الإنجليزية."
+    },
+    {
+     "de": "something",
+     "ar": "شي حاجة",
+     "pl": "",
+     "ex": "This is something that helps a lot.",
+     "exAr": "هادي شي حاجة كتعاون بزاف."
+    },
+    {
+     "de": "colleague",
+     "ar": "زميل",
+     "pl": "colleagues",
+     "ex": "The colleague who sits next to me is Moroccan.",
+     "exAr": "الزميل اللي كيقعد حداي مغربي."
+    },
+    {
+     "de": "neighbour",
+     "ar": "جار",
+     "pl": "neighbours",
+     "ex": "My neighbour, who is a nurse, helped me.",
+     "exAr": "جاري، اللي هو مومرض، عاوني."
     }
-  ]
+   ],
+   "grammar": {
+    "title": "who / which / that / where: وصل الجمل",
+    "body": "الجملة الوصلية كتوصف الاسم بلا ما تعاودو. who للناس، which للحوايج، that للجوج فالهدرة العادية، و where للبلاصة. وإلا كان الضمير مفعول، كتقدر تحيدو بالمرة: The book (that) you gave me is great.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "مع شنو",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "who",
+       "ناس (فاعل)",
+       "the man who called"
+      ],
+      [
+       "who",
+       "ناس (مفعول)",
+       "the man who I met"
+      ],
+      [
+       "which",
+       "حوايج",
+       "the film which we saw"
+      ],
+      [
+       "that",
+       "ناس / حوايج",
+       "the book that I read"
+      ],
+      [
+       "where",
+       "بلاصة",
+       "the shop where I work"
+      ],
+      [
+       "بلا ضمير",
+       "مفعول",
+       "the book you gave me"
+      ]
+     ]
+    },
+    "tip": "ما كتستعملش what فبلاصة that مع الاسم: the thing that I want، ماشي the thing what I want. و what كتستعمل بوحدها: What I want is a holiday.",
+    "examples": [
+     {
+      "de": "The woman who works at the pharmacy is my cousin.",
+      "ar": "المرأة اللي كتخدم فالصيدلية هي بنت خالتي."
+     },
+     {
+      "de": "The restaurant where we ate last night was very good.",
+      "ar": "المطعم اللي كلينا فيه البارح كان زوين بزاف."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Omar",
+     "de": "Who is the man who called you?",
+     "ar": "شكون هو الراجل اللي عيط ليك؟"
+    },
+    {
+     "who": "Leila",
+     "de": "That is Mr Alami, the neighbour who lives upstairs.",
+     "ar": "هادا السيد العلمي، الجار اللي كيسكن الفوق."
+    },
+    {
+     "who": "Omar",
+     "de": "And the woman who was with him?",
+     "ar": "والمرأة اللي كانت معاه؟"
+    },
+    {
+     "who": "Leila",
+     "de": "She is the colleague that I told you about. She works in the bank which is opposite the market.",
+     "ar": "هي الزميلة اللي هضرت ليك عليها. كتخدم فالبنكة اللي قبالة السوق."
+    },
+    {
+     "who": "Omar",
+     "de": "I see. Is that the bank where you opened your account?",
+     "ar": "فهمت. واش هي البنكة اللي حلتي فيها الحساب؟"
+    },
+    {
+     "who": "Leila",
+     "de": "Exactly. And the man who fixed my car works there too.",
+     "ar": "بالضبط. والراجل اللي صلح ليا الطوموبيل كيخدم تما حتى هو."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„The woman ___ lives next door is a teacher.“⁩",
+     "opts": [
+      "⁦which⁩",
+      "⁦who⁩",
+      "⁦where⁩"
+     ],
+     "a": 1,
+     "why": "للناس → who."
+    },
+    {
+     "type": "fill",
+     "q": "⁦This is the café ___ we had breakfast. (where / which)⁩",
+     "a": "where",
+     "why": "للبلاصة → where."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„The film ___ we watched was boring.“⁩",
+     "opts": [
+      "⁦who⁩",
+      "⁦which⁩",
+      "⁦where⁩"
+     ],
+     "a": 1,
+     "why": "للحوايج → which."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I need somebody ___ can drive. (who)⁩",
+     "a": "who",
+     "why": "somebody كتاخد who: somebody who can drive."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: التيليفون اللي شريت مهرّس.",
+     "a": "The phone that I bought is broken.",
+     "why": "that + جملة وصلية."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو كيخدم",
+     "say": "The man who called you is my uncle.",
+     "opts": [
+      "الراجل اللي عيط ليك هو عمي",
+      "الراجل اللي عيط ليك هو خويا",
+      "الراجل اللي عيط ليك هو جاري"
+     ],
+     "a": 0,
+     "why": "uncle = عمي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„The shop ___ sells bread is closed today.“⁩",
+     "opts": [
+      "⁦who⁩",
+      "⁦which⁩",
+      "⁦where⁩"
+     ],
+     "a": 1,
+     "why": "للحانوت → which."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„That is the house ___ my parents were born.“⁩",
+     "opts": [
+      "⁦which⁩",
+      "⁦where⁩",
+      "⁦who⁩"
+     ],
+     "a": 1,
+     "why": "للبلاصة → where."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة صحيحة؟",
+     "opts": [
+      "⁦The thing what I need is a job.⁩",
+      "⁦The thing that I need is a job.⁩",
+      "⁦The thing who I need is a job.⁩"
+     ],
+     "a": 1,
+     "why": "that مع الاسم، و what بوحدها."
+    }
+   ]
+  },
+  {
+   "id": "en-b1-m04-l2",
+   "title": "المعلومة الزايدة",
+   "de": "My brother, who lives in Fez, is a doctor.",
+   "minutes": 18,
+   "goals": [
+    "تفرّق بين الجملة الوصلية المحددة وغير المحددة",
+    "تستعمل الفاصلة مع المعلومة الزايدة",
+    "تستعمل whose للملكية"
+   ],
+   "vocab": [
+    {
+     "de": "whose",
+     "ar": "اللي ديالو / ديالها",
+     "pl": "",
+     "ex": "That is the girl whose father is a pilot.",
+     "exAr": "هادي هي البنت اللي باباها طيار."
+    },
+    {
+     "de": "my brother, who ...",
+     "ar": "خويا، اللي ...",
+     "pl": "",
+     "ex": "My brother, who lives in Fez, is a doctor.",
+     "exAr": "خويا، اللي كيسكن ففاس، طبيب."
+    },
+    {
+     "de": "which",
+     "ar": "اللي (لجملة كاملة)",
+     "pl": "",
+     "ex": "He arrived late, which annoyed everybody.",
+     "exAr": "وصل متأخر، وهادشي ضايق الجميع."
+    },
+    {
+     "de": "commas",
+     "ar": "الفاصلة",
+     "pl": "",
+     "ex": "Use commas when the information is extra.",
+     "exAr": "استعمل الفاصلة إلا كانت المعلومة زايدة."
+    },
+    {
+     "de": "extra information",
+     "ar": "معلومة زايدة",
+     "pl": "",
+     "ex": "The extra information is not essential.",
+     "exAr": "المعلومة الزايدة ماشي ضرورية."
+    },
+    {
+     "de": "essential",
+     "ar": "ضروري",
+     "pl": "",
+     "ex": "Essential information changes the meaning.",
+     "exAr": "المعلومة الضرورية كتبدل المعنى."
+    },
+    {
+     "de": "identity",
+     "ar": "هوية",
+     "pl": "",
+     "ex": "This clause defines the identity.",
+     "exAr": "هاد الجملة كتحدد الهوية."
+    },
+    {
+     "de": "pilot",
+     "ar": "طيار",
+     "pl": "pilots",
+     "ex": "Her father is a pilot.",
+     "exAr": "باباها طيار."
+    }
+   ],
+   "grammar": {
+    "title": "الجملة الوصلية غير المحددة و whose",
+    "body": "إلا كانت الجملة الوصلية ضرورية باش نعرفو شكون بالضبط، كتبنى بلا فواصل: The students who failed must repeat the test. وإلا كانت معلومة زايدة، كتحطها بين جوج فواصل: My brother, who lives in Fez, is a doctor. و whose كتعني «اللي ديالو»: the man whose car was stolen.",
+    "table": {
+     "cols": [
+      "النوع",
+      "الفاصلة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "محددة",
+       "بلا فاصلة",
+       "The man who called is my uncle."
+      ],
+      [
+       "غير محددة",
+       "بين جوج فواصل",
+       "My uncle, who called, is here."
+      ],
+      [
+       "whose",
+       "الملكية",
+       "the girl whose father is a pilot"
+      ],
+      [
+       "which",
+       "جملة كاملة",
+       "He was late, which was a problem."
+      ],
+      [
+       "that",
+       "غير مسموح",
+       "My uncle, that called, is here."
+      ]
+     ]
+    },
+    "tip": "فالجملة غير المحددة ما كتستعملش that، وكتستعمل who ولا which. والفواصل ماشي زوينة: كتبدل المعنى.",
+    "examples": [
+     {
+      "de": "My sister, who works in a hospital, is coming tomorrow.",
+      "ar": "خوتي، اللي كتخدم فالمستشفى، غادية تجي غدا."
+     },
+     {
+      "de": "The teacher whose class I enjoyed most was Mrs Bennani.",
+      "ar": "الأستاذة اللي عجبني القسم ديالها كتر هي السيدة بناني."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Tourist",
+     "de": "Who is that man?",
+     "ar": "شكون هاد الراجل؟"
+    },
+    {
+     "who": "Hicham",
+     "de": "That is Mr Idrissi, whose son plays in our team.",
+     "ar": "هادا السيد الإدريسي، اللي ولدو كيلعب فالفريق ديالنا."
+    },
+    {
+     "who": "Tourist",
+     "de": "And the tall woman, who is she?",
+     "ar": "والمرأة الطويلة، شكون هي؟"
+    },
+    {
+     "who": "Hicham",
+     "de": "My aunt, who lives in Paris, is visiting us this week.",
+     "ar": "خالتي، اللي كتسكن فباريس، كتزورنا هاد السيمانة."
+    },
+    {
+     "who": "Tourist",
+     "de": "It must be nice to have family abroad.",
+     "ar": "خاصو يكون زوين يكون عندك عائلة برا."
+    },
+    {
+     "who": "Hicham",
+     "de": "It is, but the flight was expensive, which is why she stays for a month.",
+     "ar": "إيه، ولكن الطيارة كانت غالية، وهادشي علاش غادي تبقى شهر."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„My cousin, ___ lives in Agadir, is a nurse.“⁩",
+     "opts": [
+      "⁦that⁩",
+      "⁦who⁩",
+      "⁦which⁩"
+     ],
+     "a": 1,
+     "why": "فالجملة غير المحددة كتستعمل who، ماشي that."
+    },
+    {
+     "type": "fill",
+     "q": "⁦That is the boy ___ mother is a teacher. (اللي ديالو)⁩",
+     "a": "whose",
+     "why": "whose = اللي ديالو."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„The book, ___ I read last month, was excellent.“⁩",
+     "opts": [
+      "⁦that⁩",
+      "⁦which⁩",
+      "⁦who⁩"
+     ],
+     "a": 1,
+     "why": "بين جوج فواصل → which."
+    },
+    {
+     "type": "fill",
+     "q": "⁦He was late, ___ annoyed the manager. (which / who)⁩",
+     "a": "which",
+     "why": "which للجملة كاملة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: خويا اللي كيسكن ففاس طبيب.",
+     "a": "My brother, who lives in Fez, is a doctor.",
+     "why": "جوج فواصل + who."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار فين كيسكن",
+     "say": "My aunt, who lives in Paris, is visiting us this week.",
+     "opts": [
+      "خالتي اللي كتسكن فباريس كتزورنا هاد السيمانة",
+      "خالتي اللي كتسكن ففاس كتزورنا هاد السيمانة",
+      "خالتي اللي كتخدم فباريس غادية تجي الشهر الجاي"
+     ],
+     "a": 0,
+     "why": "who lives in Paris = اللي كتسكن فباريس."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„The students ___ failed must repeat the test.“⁩",
+     "opts": [
+      "⁦who⁩",
+      "⁦, who,⁩",
+      "⁦which⁩"
+     ],
+     "a": 0,
+     "why": "جملة محددة، بلا فاصلة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Mr Alami, ___ car is outside, is waiting.“⁩",
+     "opts": [
+      "⁦who⁩",
+      "⁦whose⁩",
+      "⁦which⁩"
+     ],
+     "a": 1,
+     "why": "الملكية → whose."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة فيها معلومة زايدة؟",
+     "opts": [
+      "⁦The man who called is my uncle.⁩",
+      "⁦My uncle, who called, is here.⁩",
+      "⁦The man that called is my uncle.⁩"
+     ],
+     "a": 1,
+     "why": "الفواصل كتدل على معلومة زايدة."
+    }
+   ]
+  }
+ ]
 }
