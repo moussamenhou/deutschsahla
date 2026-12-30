@@ -480,6 +480,14 @@ SHELL_FILES = [
     'assets/js/meta.js', 'assets/js/srs.js', 'assets/js/pages/home.js', 'assets/js/pages/learn.js',
     'assets/js/pages/lesson.js', 'assets/js/pages/study.js', 'assets/js/pages/exam.js',
     'assets/js/pages/me.js',
+    # pages and modules added by the workshop wave: without them a change to one of these
+    # would not move the stamp, and a deploy would sit in the old cache
+    'assets/js/pages/cards.js', 'assets/js/pages/trainer.js', 'assets/js/pages/games.js',
+    'assets/js/pages/listen.js', 'assets/js/pages/stories.js', 'assets/js/pages/check.js',
+    'assets/js/games/kit.js', 'assets/js/games/bank.js', 'assets/js/games/pairs.js',
+    'assets/js/games/listen.js', 'assets/js/games/build.js', 'assets/js/games/blitz.js',
+    'assets/js/listen.js',
+    'assets/css/cards.css', 'assets/css/trainer.css', 'assets/css/games.css',
 ]
 
 
