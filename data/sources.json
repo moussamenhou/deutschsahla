@@ -163,6 +163,13 @@
    "title": "ملف التراخيص — C1",
    "file": "data/licences/c1-licences.md",
    "licence": "LICENCES.md"
+  },
+  {
+   "id": "almaniti-stories-pack2",
+   "title": "Almaniti stories pack 2 — six further original German short stories (36 scene stills, 6 covers)",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Original work and generated illustrations created for Almaniti; speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); no third-party text, image or music used",
+   "author": "Almaniti"
   }
  ]
 }
