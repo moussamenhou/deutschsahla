@@ -12,11 +12,20 @@ export const getSite=()=>SITE;
 export const idLang=id=>/^en-/.test(id||'')?'en':/^fr-/.test(id||'')?'fr':'de';
 export const getLang=()=>SITE||(()=>{const l=(store.s&&store.s.lang)||'de';return (l==='en'||l==='fr')?l:'de';})();
 export function setLang(l){if(SITE)return;const v=(l==='en'||l==='fr')?l:'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
+/* Media (films, covers, story stills) stays shared at the Pages root while the data that
+   names it moved under /de/, /en/, /fr/. A path written in the data is site-relative, so it is
+   resolved against the site root here, in one place: the data stays portable and the media
+   stays in one copy. */
+export const media=path=>{
+  if(!path)return path;
+  if(/^(https?:)?\/\//.test(path)||path.startsWith('/'))return path;
+  return SITE?('../'+path):path;
+};
 const root=()=>{if(SITE)return 'data/';const l=getLang();return l==='en'?'data/en/':l==='fr'?'data/fr/':'data/';};
 const cache=new Map();
 async function getJSON(path){
   if(cache.has(path))return cache.get(path);
-  const p=fetch(path).then(r=>{if(!r.ok)throw new Error(path+' '+r.status);return r.json()});
+  const p=fetch(path).then(r=>{if(!r.ok){const e=new Error(path+' '+r.status);e.status=r.status;e.path=path;throw e;}return r.json()});
   cache.set(path,p);return p;
 }
 function normalize(c){

@@ -126,6 +126,15 @@ export async function render(){
     watchReveals(app);
   }catch(err){
     console.error(err);
+    /* a file this site does not carry is not a connection problem, and must not be
+       reported as one: the learner would go and check their wifi for our gap. */
+    if(err&&err.status===404){
+      app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
+        <h1 class="h2">هذا القسم غير متوفر في هذا الموقع بعد</h1>
+        <p class="small">هذا الموقع لا يحتوي بعد على مواد هذا القسم الخاصة بلغته. وما هو موجود يعمل عادياً.</p>
+        <a class="btn btn-navy" href="#/learn">إلى الدروس</a></div>`;
+      return;
+    }
     app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
       <h1 class="h2">تعذّر تحميل هذه الصفحة</h1>
       <p class="small">لم نتمكن من تحميل هذه الصفحة. تحقّق من اتصالك بالإنترنت ثم أعد المحاولة.</p>

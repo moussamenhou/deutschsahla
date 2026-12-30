@@ -19,7 +19,7 @@ export async function storiesShelf(){
     </div>
     <div class="story-grid">
       ${films.map(f=>`<a class="story-tile" href="#/stories/${esc(f.id)}" aria-label="${esc(f.title_ar)} — قصة صوتية بالألمانية">
-        <img src="${esc(f.cover)}" alt="" loading="lazy" width="720" height="1280">
+        <img src="${esc(D.media(f.cover))}" alt="" loading="lazy" width="720" height="1280">
         <span class="story-chip">${esc(f.level)}</span>
         <span class="story-scrim">
           <b>${esc(f.title_ar)}</b>
@@ -58,9 +58,9 @@ export async function storyPage(id){
       </div>
       <p class="tiny" style="margin:.4rem 0 0">${esc(f.kicker_ar||'')}</p>
     </div>
-    <video class="story-video" controls playsinline preload="metadata" poster="${esc(f.cover)}"
+    <video class="story-video" controls playsinline preload="metadata" poster="${esc(D.media(f.cover))}"
       aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}" aria-describedby="story-text">
-      <source src="${esc(f.video)}" type="video/mp4">
+      <source src="${esc(D.media(f.video))}" type="video/mp4">
     </video>
     <a class="btn btn-primary btn-block" href="#/watch/${esc(f.id)}" style="margin-top:.9rem">شاهد وتصفّح الكلمات في السطر</a>
     <p class="tiny center" style="margin:.45rem 0 0">اضغط على أي كلمة في السطر الألماني: المعنى، والنطق، وتُضاف إلى البطاقات.</p>
@@ -78,7 +78,7 @@ export async function storyPage(id){
       <div class="lat story-transcript" data-de hidden style="margin-top:.6rem">${esc(f.transcript_de)}</div>
     </div>
     <a class="card card-pad" href="#/stories/${esc(next.id)}" style="display:flex;gap:.8rem;align-items:center;margin-top:1rem;text-decoration:none">
-      <img src="${esc(next.cover)}" alt="" width="54" height="96" style="width:54px;height:96px;object-fit:cover;border-radius:10px">
+      <img src="${esc(D.media(next.cover))}" alt="" width="54" height="96" style="width:54px;height:96px;object-fit:cover;border-radius:10px">
       <span><span class="tiny">القصة التالية</span><b class="h4" style="display:block">${esc(next.title_ar)}</b><i class="lat tiny" style="color:var(--muted)">${esc(next.title_de)}</i></span>
     </a>
   </div>`,{active:'stories'});

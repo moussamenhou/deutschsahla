@@ -75,8 +75,8 @@ export async function watchPage(id){
     <div class="w-grid">
       <div class="w-screen">
         <div class="w-stage">
-          <video id="v" playsinline preload="metadata" poster="${esc(f.cover)}" aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}">
-            <source src="${esc(f.video)}" type="video/mp4">
+          <video id="v" playsinline preload="metadata" poster="${esc(D.media(f.cover))}" aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}">
+            <source src="${esc(D.media(f.video))}" type="video/mp4">
           </video>
           <button class="w-bigplay" id="big" aria-label="شغّل الفيلم">${ICON.play}</button>
           <div class="w-off" id="off" hidden>
@@ -116,7 +116,7 @@ export async function watchPage(id){
           </button>`).join('')}
         </div>
         <a class="card w-next" href="#/watch/${esc(next.id)}">
-          <img src="${esc(next.cover)}" alt="" width="48" height="86" loading="lazy">
+          <img src="${esc(D.media(next.cover))}" alt="" width="48" height="86" loading="lazy">
           <span><span class="tiny">الفيلم التالي</span><b>${esc(next.title_ar)}</b><i class="lat tiny">${esc(next.title_de)}</i></span>
         </a>
         <p class="tiny w-credit">الفيلم والصوت والمفردات كلها من ألمانيتي. ويعمل بلا إنترنت بعد مشاهدته مرة.</p>
@@ -371,7 +371,7 @@ export async function watchShelf(){
       ${films.map(f=>{
         const n=rows.filter(r=>r&&r.fid===f.id).length;
         return `<a class="story-tile" href="#/watch/${esc(f.id)}" aria-label="${esc(f.title_ar)} — شاهد وتصفّح الكلمات">
-          <img src="${esc(f.cover)}" alt="" loading="lazy" width="720" height="1280">
+          <img src="${esc(D.media(f.cover))}" alt="" loading="lazy" width="720" height="1280">
           <span class="story-chip">${esc(f.level||'')}</span>
           <span class="story-scrim"><b>${esc(f.title_ar)}</b><i class="lat">${esc(f.title_de)}</i>
           <em>${n?n+' كلمة مجمّعة':mmss(f.duration_s)}</em></span>
