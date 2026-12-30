@@ -1632,7 +1632,7 @@
 ],
 [
 "Der Zug hat zwanzig Minuten Verspätung.",
-"الطرين لديه عشرين دقيقة تأخير.",
+"القطار متأخر عشرين دقيقة.",
 "a1",
 "a1-m08-l1",
 "gra"
@@ -1646,7 +1646,7 @@
 ],
 [
 "Um neun Uhr zwanzig, Gleis fünf.",
-"فتسعة وعشرين، الرصيف خمسة.",
+"في التاسعة والعشرين، الرصيف خمسة.",
 "a1",
 "a1-m08-l1",
 "dlg"
@@ -2388,7 +2388,7 @@
 ],
 [
 "Ich bin drei Tage in Köln geblieben.",
-"بقيت ثلاثة أيام فكولونيا.",
+"بقيت ثلاثة أيام في كولونيا.",
 "a1",
 "a1-m11-l2",
 "gra"
@@ -2444,7 +2444,7 @@
 ],
 [
 "Die Prüfung ist im März.",
-"الامتحان فمارس.",
+"الامتحان في مارس.",
 "a1",
 "a1-m12-l1",
 "vex"
@@ -2899,7 +2899,7 @@
 ],
 [
 "Die Miete ist 780 Euro warm.",
-"السومة 780 يورو بالصوارد.",
+"الإيجار 780 يورو بالعربون.",
 "a2",
 "a2-m02-l1",
 "vex"
@@ -2934,7 +2934,7 @@
 ],
 [
 "Wir sitzen auf dem Balkon.",
-"نجلس في البلكون.",
+"نجلس في الشرفة.",
 "a2",
 "a2-m02-l1",
 "gra"
@@ -3431,7 +3431,7 @@
 ],
 [
 "Ich habe den Anschluss verpasst.",
-"فوت على القطار الموصل.",
+"فوّت القطار الموصل.",
 "a2",
 "a2-m04-l2",
 "vex"
@@ -3760,7 +3760,7 @@
 ],
 [
 "Am Wochenende war ich in Bonn.",
-"فآخر الأسبوع كنت فبون.",
+"في نهاية الأسبوع كنت في بون.",
 "a2",
 "a2-m06-l1",
 "vex"
@@ -3865,7 +3865,7 @@
 ],
 [
 "Nein, ich bin früh aufgestanden. Ich habe für die Prüfung gelernt.",
-"لا، فيقت مبكراً. قريت للامتحان.",
+"لا، استيقظت مبكراً. قرأت للامتحان.",
 "a2",
 "a2-m06-l1",
 "dlg"
@@ -3907,7 +3907,7 @@
 ],
 [
 "Wir wohnten in einem kleinen Dorf.",
-"كنا ساكنين فدوار صغير.",
+"كنا نسكن في قرية صغيرة.",
 "a2",
 "a2-m06-l2",
 "vex"
@@ -4502,7 +4502,7 @@
 ],
 [
 "Hast du den Bericht über die Mieten in Köln gelesen?",
-"قرأت التقرير على السومة فكولونيا؟",
+"قرأت التقرير عن الإيجار في كولونيا؟",
 "a2",
 "a2-m09-l1",
 "dlg"
@@ -6616,7 +6616,7 @@
 ],
 [
 "In Deutschland ist Mülltrennung wichtig.",
-"فألمانيا فرز النفايات مهم.",
+"في ألمانيا، فرز النفايات مهم.",
 "b1",
 "b1-m07-l1",
 "vex"
@@ -8254,7 +8254,7 @@
 ],
 [
 "Beim Datenschutz dürfen wir keine Fehler machen.",
-"فحماية المعطيات ما عندناش الحق نغلطو.",
+"في حماية المعطيات ليس لنا الحق أن نخطئ.",
 "b2",
 "b2-m02-l1",
 "vex"
@@ -8590,7 +8590,7 @@
 ],
 [
 "Die Studie wurde an zwölf Schulen durchgeführt.",
-"الدراسة تدارت فاثنعش مدرسة.",
+"أُجريت الدراسة في اثنتي عشرة مدرسة.",
 "b2",
 "b2-m03-l1",
 "vex"
@@ -10207,7 +10207,7 @@
 ],
 [
 "Das Angebot ist sowohl günstig als auch nachhaltig.",
-"العرض رخيص ومستدام فحال فحال.",
+"العرض رخيص ومستدام على حد سواء.",
 "b2",
 "b2-m07-l3",
 "gra"
@@ -10403,7 +10403,7 @@
 ],
 [
 "Wegen der Verspätung habe ich den Zug verpasst.",
-"بسبب التأخير فوت القطار.",
+"بسبب التأخير فوّت القطار.",
 "b2",
 "b2-m08-l2",
 "vex"
@@ -10550,7 +10550,7 @@
 ],
 [
 "Meiner Meinung nach sollte die Stadt mehr Wohnungen bauen.",
-"فرأيي، خاص المدينة تبني شقق أكثر.",
+"في رأيي، يجب أن تبني المدينة شققاً أكثر.",
 "b2",
 "b2-m08-l3",
 "gra"
@@ -10998,7 +10998,7 @@
 ],
 [
 "In einer Erklärung hieß es, der Fehler sei bedauerlich.",
-"فبيان قيل أن الخطأ مؤسف.",
+"في بيان قيل إن الخطأ مؤسف.",
 "c1",
 "c1-m02-l2",
 "vex"
@@ -11320,7 +11320,7 @@
 ],
 [
 "Die Mittel wurden im März bewilligt.",
-"الموارد تمت الموافقة عليها فمارس.",
+"تمت الموافقة على الموارد في مارس.",
 "c1",
 "c1-m04-l1",
 "vex"
@@ -11439,7 +11439,7 @@
 ],
 [
 "Das Problem lässt sich in zwei Schritten lösen.",
-"المشكل يمكن يتحل فجوج خطوات.",
+"يمكن حل المشكلة في خطوتين.",
 "c1",
 "c1-m04-l2",
 "vex"
@@ -11726,7 +11726,7 @@
 ],
 [
 "Die Behörde hat den Antrag im März wegen formaler Mängel abgelehnt.",
-"الإدارة رفضت الطلب فمارس بسبب نقائص شكلية.",
+"رفضت الإدارة الطلب في مارس بسبب نقائص شكلية.",
 "c1",
 "c1-m05-l2",
 "gra"
@@ -11768,7 +11768,7 @@
 ],
 [
 "Also: Im März lehnte die Behörde den Antrag ab. Die Begründung waren formale Mängel.",
-"إذن: فمارس رفضت الإدارة الطلب. التعليل كان نقائص شكلية.",
+"إذن: رفضت الإدارة الطلب في مارس، وكان التعليل نقائص شكلية.",
 "c1",
 "c1-m05-l2",
 "dlg"
@@ -11782,7 +11782,7 @@
 ],
 [
 "Verstanden: Die Behörde lehnte im März ab, und zwar wegen formaler Mängel.",
-"مفهوم: الإدارة رفضت فمارس، والسبب نقائص شكلية.",
+"مفهوم: رفضت الإدارة الطلب في مارس، والسبب نقائص شكلية.",
 "c1",
 "c1-m05-l2",
 "dlg"
@@ -13119,7 +13119,7 @@
 ],
 [
 "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen.",
-"نقدرو نتنازلو ليك فآجال التسليم.",
+"يمكننا أن نتنازل لك في آجال التسليم.",
 "c1",
 "c1-m11-l2",
 "vex"
@@ -13154,7 +13154,7 @@
 ],
 [
 "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen, wenn Sie die Menge erhöhen.",
-"نقدرو نتنازلو ليك فآجال التسليم إلا زدتي الكمية.",
+"يمكننا أن نتنازل لك في آجال التسليم إذا زدت الكمية.",
 "c1",
 "c1-m11-l2",
 "gra"
@@ -13350,7 +13350,7 @@
 ],
 [
 "Die Lösungen werden auf den Lösungsbogen übertragen.",
-"الأجوبة كتنقل لورقة الأجوبة.",
+"تُنقل الأجوبة إلى ورقة الإجابات.",
 "c1",
 "c1-m12-l2",
 "vex"
