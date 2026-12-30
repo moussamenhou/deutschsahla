@@ -9,7 +9,7 @@ function lvHref(id){const l=D.getLang();if(l==='de')return id;return new RegExp(
 
 
 const DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
-const DAYS_SHORT=['أحد','اثن','ثلا','أرب','خمي','جمع','سبت'];
+const DAYS_SHORT=['أحد','اثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'];
 const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
 
 export async function progressPage(){
@@ -47,12 +47,12 @@ export async function progressPage(){
     <div class="stat-grid">
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
-      <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أحسن نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'مازال ما جربتي'}</div></div>
-      <div class="stat"><div class="k">الهدف</div><b style="font-size:1.1rem;font-family:var(--f-disp)">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'ما محددش'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'بدل الخطة':'حدد خطة'}</a></div></div>
+      <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أحسن نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
+      <div class="stat"><div class="k">الهدف</div><b style="font-size:1.1rem;font-family:var(--f-disp)">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
     </div>
 
     <div class="card card-pad" style="margin-top:1rem">
-      <div class="row-between"><div class="h4">هادا الأسبوع</div><span class="tiny">${store.s.streak.best} أحسن سلسلة</span></div>
+      <div class="row-between"><div class="h4">هذا الأسبوع</div><span class="tiny">${store.s.streak.best} أحسن سلسلة</span></div>
       <div class="week">${week.map(d=>{const act=store.s.days[d];const on=act&&act.xp>0;
         return `<i><b class="${on?'done':''} ${d===todayStr()?'today':''}">${new Date(d+'T12:00').getDate()}</b>${DAYS_SHORT[new Date(d+'T12:00').getDay()]}</i>`}).join('')}</div>
       <hr class="divider">
@@ -102,7 +102,7 @@ export async function progressPage(){
       ${exams.length?`<div class="list-plain" style="margin-top:.6rem">${exams.map(([id,v])=>`<div class="row-between card card-pad" style="padding:.7rem .9rem">
         <div><b style="font-family:var(--f-lat)">${id}</b><div class="tiny">${fmtDate(v.at)} · ${v.right}/${v.max}</div></div>
         <div class="row"><span class="chip ${v.pct>=60?'chip-ok':''}">${v.pct}%</span><a class="btn btn-sm btn-ghost" href="#/exam/${id}/result">التفصيل</a></div>
-      </div>`).join('')}</div>`:`<p class="small">مازال ما جربتي حتى امتحان. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
+      </div>`).join('')}</div>`:`<p class="small">لم تجرّب أي امتحان بعد. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
     </div>
 
     ${pct>=80?`<div class="callout" style="margin-top:1.4rem">
@@ -134,7 +134,7 @@ export async function planPage(){
       <p class="tiny" style="margin:.3rem 0 0">أربع قصص قصيرة بالألمانية بترجمة عربية ومفردات.</p>
     </div>
     <form class="card card-pad" id="planForm">
-      <label class="field"><span>سميتك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
+      <label class="field"><span>اسمك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">
         <label class="field"><span>دقائق في اليوم</span><select class="input" name="minutes">${[10,15,20,30,45,60].map(m=>`<option value="${m}" ${p.minutes==m?'selected':''}>${m} دقيقة</option>`).join('')}</select></label>
         <label class="field"><span>أيام في الأسبوع</span><select class="input" name="days">${[2,3,4,5,6,7].map(d=>`<option value="${d}" ${p.days==d?'selected':''}>${d} أيام</option>`).join('')}</select></label>

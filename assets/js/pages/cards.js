@@ -297,7 +297,7 @@ export async function vocabProgress(){
         <span><i class="l"></i> في التعلم ${num(cov.learning)}</span>
         <span><i class="f"></i> باقية ${num(cov.fresh)}</span>
       </div>
-      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة فيها ${num(deck.unique)} كلمة فريدة، المكرر مدموج فبطاقة وحدة. «متقنة» = جاوبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات ولا أكثر.</p>
+      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة تضم ${num(deck.unique)} كلمة فريدة، والمكرر مدموج في بطاقة واحدة. «متقنة» = أجبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات أو أكثر.</p>
     </div>
 
     <div class="rv-block">
@@ -311,7 +311,7 @@ export async function vocabProgress(){
     </div>
 
     <div class="rv-block">
-      <div class="h3">كلمات صعيبة عليك</div>
+      <div class="h3">كلمات صعبة عليك</div>
       ${hard.length?`<div class="rv-hard">${hard.map(c2=>{
         const w=words.get(c2.k)||{de:c2.k};
         return `<span class="chip rv-hardc"><b class="de">${esc(head(w.de))}</b><i>${num(c2.l)}</i></span>`;

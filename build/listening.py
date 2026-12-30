@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/listening.json — the item index for the listening lab.
+"""Build de/data/listening.json — the item index for the listening lab.
 
 The lab never invents audio. Every item here points at a sentence or a word
 that already has an mp3 in assets/audio/v/ (mapped in data/audio.json), and
@@ -14,14 +14,14 @@ Output is a compact index, not a copy of the content:
   sent  = [[de, ar, level, lessonId, src], ...]
   words = [[de, ar, level, theme], ...]
 Audio file names are not stored: the app resolves them at runtime through the
-existing data/audio.json map, so the audio manifest stays the single source.
+existing de/data/audio.json map, so the audio manifest stays the single source.
 
 Run:  python3 build/listening.py
 """
 import json, os, re, glob, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEVELS = ['a1', 'a2', 'b1', 'b2']
+LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1']
 ARABIC = re.compile(r'[\u0600-\u06FF]')
 
 
@@ -49,7 +49,7 @@ def clean_ar(t):
 
 
 def main():
-    audio = json.load(open(os.path.join(ROOT, 'data/audio.json')))
+    audio = json.load(open(os.path.join(ROOT, 'de/data/audio.json')))
     has_audio = lambda t: norm(t) in audio
 
     sent, seen_sent = [], set()
@@ -77,7 +77,7 @@ def main():
         seen_word.add(k)
         words.append([de, ar, level, theme])
 
-    files = sorted(glob.glob(os.path.join(ROOT, 'data/lessons/*.json')),
+    files = sorted(glob.glob(os.path.join(ROOT, 'de/data/lessons/*.json')),
                    key=lambda p: (LEVELS.index(os.path.basename(p).split('-')[0]), p))
     for path in files:
         mod = json.load(open(path))
@@ -94,7 +94,7 @@ def main():
 
     # dictionary words carry no level; they stay unlevelled ('') and only join
     # sessions when the learner picks "all levels".
-    for w in json.load(open(os.path.join(ROOT, 'data/dict.json'))):
+    for w in json.load(open(os.path.join(ROOT, 'de/data/dict.json'))):
         add_word(w.get('de'), w.get('ar'), '', w.get('theme', ''))
 
     by_lvl = lambda rows: dict(collections.Counter(r[2] or 'all' for r in rows))
@@ -110,7 +110,7 @@ def main():
         'sent': sent,
         'words': words,
     }
-    dst = os.path.join(ROOT, 'data/listening.json')
+    dst = os.path.join(ROOT, 'de/data/listening.json')
     json.dump(out, open(dst, 'w'), ensure_ascii=False, indent=0, separators=(',', ':'))
     print('sent', len(sent), 'words', len(words))
     print('sentByLevel', out['counts']['sentByLevel'])

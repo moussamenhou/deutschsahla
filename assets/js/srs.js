@@ -24,11 +24,15 @@ const blank=()=>({v:1,mig:0,cfg:{goal:20,fresh:8,audio:true},w:{},day:{date:'',d
    its own slice. A page that only shows one language's content says which one
    with setSrsLang() before it touches a card (the film player is German-only). */
 let deckLang=null;
-export function setSrsLang(l){deckLang=(l==='fr')?'fr':'de';}
+export function setSrsLang(l){deckLang=(l==='fr')?'fr':(l==='en'?'en':'de');}
 const lang=()=>deckLang||(typeof window!=='undefined'&&window.ALMANITI_SITE)||((store.s&&store.s.lang)==='fr'?'fr':'de');
+/* One deck, one queue and one day counter per site. The three sites share one origin and
+   therefore one localStorage object, so a shared bucket means the German site deals the
+   English words a learner met on /en/ a minute earlier. */
 const root=()=>{
-  const s=store.s;
-  if(lang()==='fr'){if(!s.srsFr||s.srsFr.v!==1)s.srsFr=blank();return s.srsFr;}
+  const s=store.s, l=lang();
+  if(l==='fr'){if(!s.srsFr||s.srsFr.v!==1)s.srsFr=blank();return s.srsFr;}
+  if(l==='en'){if(!s.srsEn||s.srsEn.v!==1)s.srsEn=blank();return s.srsEn;}
   if(!s.srs||s.srs.v!==1)s.srs=blank();
   return s.srs;
 };

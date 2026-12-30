@@ -156,4 +156,11 @@ export function download(name,text,type='text/plain'){
   const b=new Blob([text],{type:type+';charset=utf-8'});const u=URL.createObjectURL(b);
   const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
 }
-export const fmtDate=(d)=>new Date(d+'T12:00').toLocaleDateString('ar-MA',{weekday:'short',day:'numeric',month:'short'});
+/* Moroccan Arabic month names (دجنبر، يوليوز، غشت) are not Fusha: build the date by hand */
+const MONTHS_AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const WEEKDAYS_AR=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+export const fmtDate=(d)=>{
+  const x=new Date(d+'T12:00');
+  if(isNaN(x))return '';
+  return `${WEEKDAYS_AR[x.getDay()]}، ${x.getDate()} ${MONTHS_AR[x.getMonth()]}`;
+};
