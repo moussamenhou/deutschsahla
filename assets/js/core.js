@@ -91,10 +91,14 @@ export async function loadAudioManifest(){
   try{const r=await fetch(src);manifest=await r.json();manifestLang=want;}catch(e){manifest={};manifestLang=want;}
   return manifest;
 }
+/* The clips live in one shared folder at the Pages root while the pages sit one level
+   down in /de/, /en/, /fr/. Resolve against the site root, the same way film media does. */
 export function audioUrl(text){
   if(!manifest||!text)return null;
   const k=norm(text);const f=manifest[k];
-  return f?`assets/audio/v/${f}`:null;
+  if(!f)return null;
+  const site=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
+  return (site?'../':'')+`assets/audio/v/${f}`;
 }
 export function norm(t){return String(t||'').toLowerCase().replace(/[.,!?;:„“"'’()\[\]]/g,'').replace(/\s+/g,' ').trim();}
 export async function playText(text,btn){

@@ -11,12 +11,16 @@ import * as LS from '../listen.js';
 const MODE={d:{name:'إملاء',icon:'pen',href:'#/listen/dictate',title:'استمع واكتب'},
             w:{name:'المعنى',icon:'ear',href:'#/listen/ear',title:'سمع وختار'}};
 const LV_AR={a1:'A1',a2:'A2',b1:'B1',b2:'B2',all:'كل المستويات','':'بلا مستوى'};
-/* French runs the same lab on its own index; the voice is French, the levels are
-   the ones that index actually has (fr-a1 in the course, a1 in the index). */
-const FR=()=>D.getLang()==='fr';
-const VOICE=()=>FR()?'فرنسي':'ألماني';
-const SPELL=()=>FR()?'é / è / ê / à / ç / ù / œ':'ä / ö / ü / ß';
-const levelsOf=(idx,c)=>FR()
+/* Every site runs the same lab on its own index, and the index carries the levels the
+   course actually has: the course calls them fr-a1 / en-a1, the index stores a1. */
+const LANG=()=>D.getLang();
+const FR=()=>LANG()==='fr';
+const OWN=()=>LANG()!=='de';                 /* the site ships its own listening index */
+const VOICE=()=>({de:'ألماني',en:'إنجليزي',fr:'فرنسي'})[LANG()]||'ألماني';
+const SPELL=()=>LANG()==='fr'?'é / è / ê / à / ç / ù / œ'
+                :LANG()==='en'?'الانتباه إلى الإملاء'
+                :'ä / ö / ü / ß';
+const levelsOf=(idx,c)=>OWN()
   ? [...new Set([...Object.keys((idx.counts&&idx.counts.sentByLevel)||{}),
                  ...Object.keys((idx.counts&&idx.counts.wordsByLevel)||{}).filter(x=>x!=='all')]),'all']
   : [...c.levels.map(x=>x.id),'all'];
