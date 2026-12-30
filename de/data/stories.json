@@ -22,7 +22,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro. Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B. Am nächsten Tag fuhr Ali mit der U-Bahn dorthin. Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an. Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte. Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner. Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof. Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub. Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift. Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise. Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal. Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät. Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
-   "translation_ar": "كان ديسمبر في برلين، وكان علي يتجمد من البرد. في السوق المستعمل اشترى معطفاً قديماً باثني عشر يورو. في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الدار 4B. في اليوم التالي ذهب علي بالمترو إلى هناك. امرأة كبيرة فتحت الباب. اسمها السيدة بيرغر، ونظرت إليه بعينين متعبتين. أعطاها علي المفتاح. سكتت المرأة تماماً. بدأت يدها ترتجف. قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. هذا المعطف كان له. تخلّصت من المعطف دون أن أنظر في الجيوب. الورشة ما زالت موجودة، تحت في الفناء. نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار. على الطاولة كان مقعد صغير، نصف مصنوع. بجانبه مبرد وقلم رصاص قديم. كان علي يعمل في النجارة من قبل. قال بصوت خافت: أستطيع أن أكمله. بقيت المرأة تنظر إليه مدة. ثم ابتسمت أول مرة. بعد أسبوعين، أصبح المقعد في صالونها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى المساء. بقي علي يلبس المعطف كثيراً. ولكن في تلك الليلة لم يعد غريباً.",
+   "translation_ar": "كان ديسمبر في برلين، وكان علي يتجمد من البرد. في السوق المستعمل اشترى معطفاً قديماً باثني عشر يورو. في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الشقة 4B. في اليوم التالي ذهب علي بالمترو إلى هناك. امرأة كبيرة فتحت الباب. اسمها السيدة بيرغر، ونظرت إليه بعينين متعبتين. أعطاها علي المفتاح. سكتت المرأة تماماً. بدأت يدها ترتجف. قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. هذا المعطف كان له. تخلّصت من المعطف دون أن أنظر في الجيوب. الورشة ما زالت موجودة، تحت في الفناء. نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار. على الطاولة كان مقعد صغير، نصف مصنوع. بجانبه مبرد وقلم رصاص قديم. كان علي يعمل في النجارة من قبل. قال بصوت خافت: أستطيع أن أكمله. بقيت المرأة تنظر إليه مدة. ثم ابتسمت أول مرة. بعد أسبوعين، أصبح المقعد في صالونها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى المساء. بقي علي يلبس المعطف كثيراً. ولكن في تلك الليلة لم يعد غريباً.",
    "vocab": [
     {
      "de": "der Mantel",
@@ -85,7 +85,7 @@
      "start": 13.34,
      "end": 23.76,
      "de": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-     "ar": "في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الدار 4B."
+     "ar": "في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الشقة 4B."
     },
     {
      "start": 24.056,
@@ -796,7 +796,7 @@
   {
    "id": "omas-rezept",
    "title_de": "Omas Rezept",
-   "title_ar": "وصفة نانتي",
+   "title_ar": "وصفة الجدة",
    "kicker_ar": "قصة قصيرة · A2",
    "level": "A2",
    "duration_s": 108.2,
@@ -809,7 +809,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig. Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis. Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen. Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln? Oder vier große Karotten? Omas Handschrift ist wirklich schwer. Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher. Tim kauft zwanzig Karotten. Die Suppe ist orange und süß. Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe! Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa. Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig! Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen. Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen. Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-   "translation_ar": "نانتي روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ. نانتي تطبخ دائماً حريرتها المشهورة بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حريرة وحلوى. أراد أن يطبخ الحريرة للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط نانتي صعب حقاً. اتصل بأخوته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبحت الحريرة برتقالية وحلوة. مع السادسة جاءت العائلة. قال عمه بيتر: هذه ليست حريرة بالبطاطا! ضحك الجميع. احمرّ وجه تيم. ثم جاءت نانتي روزا. نظرت في الطنجرة وضحكت: وصفة حريرة الجزر! الصفحة أربعين! قال تيم بصوت خافت: أريد أن أطبخ حريرة البطاطا. لم أستطع قراءة خطك. أرته نانتي الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحريرة لذيذة كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى نانتي. الصفحة واحد وأربعين.",
+   "translation_ar": "الجدة روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ. الجدة تطبخ دائماً حساءها الشهير بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حساء وحلوى. أراد أن يطبخ الحساء للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط الجدة صعب حقاً. اتصل بأخوته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبح الحساء برتقالياً وحلواً. مع السادسة جاءت العائلة. قال عمه بيتر: هذا ليس حساء البطاطا! ضحك الجميع. احمرّ وجه تيم. ثم جاءت الجدة روزا. نظرت في القدر وضحكت: وصفة حساء الجزر! الصفحة أربعين! قال تيم بصوت خافت: أريد أن أطبخ حساء البطاطا. لم أستطع قراءة خطك. أرته الجدة الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحساء لذيذ كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
    "vocab": [
     {
      "de": "das Rezept",
@@ -823,7 +823,7 @@
      "ar": "الخط",
      "pl": "die Handschriften",
      "ex": "Omas Handschrift ist schwer zu lesen.",
-     "exAr": "خط نانتي صعب القراءة."
+     "exAr": "خط الجدة صعب القراءة."
     },
     {
      "de": "die Kartoffel",
@@ -837,7 +837,7 @@
      "ar": "الجزر",
      "pl": "die Karotten",
      "ex": "Die Suppe mit Karotten ist orange.",
-     "exAr": "الحريرة بالجزر برتقالية."
+     "exAr": "الحساء بالجزر برتقالي."
     },
     {
      "de": "schneiden",
@@ -848,10 +848,10 @@
     },
     {
      "de": "der Topf",
-     "ar": "الطنجرة",
+     "ar": "القدر",
      "pl": "die Töpfe",
      "ex": "Die Suppe ist im Topf.",
-     "exAr": "الحريرة في الطنجرة."
+     "exAr": "الحساء في القدر."
     },
     {
      "de": "zusammen",
@@ -866,31 +866,31 @@
      "start": 3.2,
      "end": 10.14,
      "de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-     "ar": "نانتي روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ."
+     "ar": "الجدة روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ."
     },
     {
      "start": 10.44,
      "end": 17.9,
      "de": "Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis.",
-     "ar": "نانتي تطبخ دائماً حريرتها المشهورة بالبطاطا. ولكن الوصفة سر."
+     "ar": "الجدة تطبخ دائماً حساءها الشهير بالبطاطا. ولكن الوصفة سر."
     },
     {
      "start": 18.2,
      "end": 25.88,
      "de": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
-     "ar": "يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حريرة وحلوى."
+     "ar": "يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حساء وحلوى."
     },
     {
      "start": 26.18,
      "end": 33.45,
      "de": "Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln?",
-     "ar": "أراد أن يطبخ الحريرة للحفلة. قرأ: أربع حبات بطاطا كبيرة؟"
+     "ar": "أراد أن يطبخ الحساء للحفلة. قرأ: أربع حبات بطاطا كبيرة؟"
     },
     {
      "start": 33.75,
      "end": 40.18,
      "de": "Oder vier große Karotten? Omas Handschrift ist wirklich schwer.",
-     "ar": "أو أربع حبات جزر كبيرة؟ خط نانتي صعب حقاً."
+     "ar": "أو أربع حبات جزر كبيرة؟ خط الجدة صعب حقاً."
     },
     {
      "start": 40.48,
@@ -902,43 +902,43 @@
      "start": 48.9,
      "end": 55.57,
      "de": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
-     "ar": "اشترى تيم عشرين حبة جزر. أصبحت الحريرة برتقالية وحلوة."
+     "ar": "اشترى تيم عشرين حبة جزر. أصبح الحساء برتقالياً وحلواً."
     },
     {
      "start": 55.87,
      "end": 63.21,
      "de": "Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe!",
-     "ar": "مع السادسة جاءت العائلة. قال عمه بيتر: هذه ليست حريرة بالبطاطا!"
+     "ar": "مع السادسة جاءت العائلة. قال عمه بيتر: هذا ليس حساء البطاطا!"
     },
     {
      "start": 63.51,
      "end": 70.9,
      "de": "Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa.",
-     "ar": "ضحك الجميع. احمرّ وجه تيم. ثم جاءت نانتي روزا."
+     "ar": "ضحك الجميع. احمرّ وجه تيم. ثم جاءت الجدة روزا."
     },
     {
      "start": 71.2,
      "end": 78.88,
      "de": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
-     "ar": "نظرت في الطنجرة وضحكت: وصفة حريرة الجزر! الصفحة أربعين!"
+     "ar": "نظرت في القدر وضحكت: وصفة حساء الجزر! الصفحة أربعين!"
     },
     {
      "start": 79.18,
      "end": 87.51,
      "de": "Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen.",
-     "ar": "قال تيم بصوت خافت: أريد أن أطبخ حريرة البطاطا. لم أستطع قراءة خطك."
+     "ar": "قال تيم بصوت خافت: أريد أن أطبخ حساء البطاطا. لم أستطع قراءة خطك."
     },
     {
      "start": 87.81,
      "end": 94.2,
      "de": "Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen.",
-     "ar": "أرته نانتي الصفحة ثمانية وثلاثين. ثم طبخا معاً."
+     "ar": "أرته الجدة الصفحة ثمانية وثلاثين. ثم طبخا معاً."
     },
     {
      "start": 94.5,
      "end": 105.2,
      "de": "Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-     "ar": "الحريرة لذيذة كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى نانتي. الصفحة واحد وأربعين."
+     "ar": "الحساء لذيذ كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى الجدة. الصفحة واحد وأربعين."
     }
    ],
    "credits": {
@@ -1274,7 +1274,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock. Jeden Tag sitzt sie am Fenster und schaut auf die Straße. Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt. Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück. Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer. Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe. Meine Mutter sagt, du bist krank. Die Suppe ist warm. In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie. Emre schaut aus dem Fenster: Dein Fenster geht nicht auf. Es ist kaputt. Seit fünf Jahren, sagt sie. Ich habe keine Kraft mehr. Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es. Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel. Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
-   "translation_ar": "السيدة ألبرخت عمرها ثمانون عاماً وتسكن في فرانكفورت في الطابق الثالث. كل يوم تجلس عند النافذة وتنظر إلى الزقاق. في البيت تسكن عائلة جديدة. أمره الصغير عمره تسع سنوات. كل صباح يذهب إلى المدرسة ويُسلّم برفع يده. وهي ترد عليه. في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة خاوية. في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحريرة. قال: أمي قالت لي إنك مريضة. الحريرة ساخنة. في البيت صورة قديمة معلّقة. قالت: هذا زوجي. نظر أمره من النافذة: نافذتك لا تُفتح. خسارة. قالت: منذ خمس سنوات. لم تبقَ لديّ القوة. يوم السبت جاء أبو أمره بصندوق أدوات. عمل ساعتين. ثم قال: جرّبي. فتحت السيدة ألبرخت النافذة. دخل الهواء النقي. سمعت السيارات والطيور. في الصيف قالت بصوت عالٍ: صباح الخير، أمره! ونادى: صباح الخير، السيدة ألبرخت!",
+   "translation_ar": "السيدة ألبرخت عمرها ثمانون عاماً وتسكن في فرانكفورت في الطابق الثالث. كل يوم تجلس عند النافذة وتنظر إلى الزقاق. في البيت تسكن عائلة جديدة. أمره الصغير عمره تسع سنوات. كل صباح يذهب إلى المدرسة ويُسلّم برفع يده. وهي ترد عليه. في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة خاوية. في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحساء. قال: أمي قالت لي إنك مريضة. الحساء ساخن. في البيت صورة قديمة معلّقة. قالت: هذا زوجي. نظر أمره من النافذة: نافذتك لا تُفتح. خسارة. قالت: منذ خمس سنوات. لم تبقَ لديّ القوة. يوم السبت جاء أبو أمره بصندوق أدوات. عمل ساعتين. ثم قال: جرّبي. فتحت السيدة ألبرخت النافذة. دخل الهواء النقي. سمعت السيارات والطيور. في الصيف قالت بصوت عالٍ: صباح الخير، أمره! ونادى: صباح الخير، السيدة ألبرخت!",
    "vocab": [
     {
      "de": "der Stock",
@@ -1299,10 +1299,10 @@
     },
     {
      "de": "die Suppe",
-     "ar": "الحريرة",
+     "ar": "الحساء",
      "pl": "die Suppen",
      "ex": "Die Suppe ist noch warm.",
-     "exAr": "الحريرة ما زالت ساخنة."
+     "exAr": "الحساء ما زال ساخناً."
     },
     {
      "de": "kaputt",
@@ -1361,13 +1361,13 @@
      "start": 36.36,
      "end": 42.81,
      "de": "Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe.",
-     "ar": "في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحريرة."
+     "ar": "في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحساء."
     },
     {
      "start": 43.11,
      "end": 49.04,
      "de": "Meine Mutter sagt, du bist krank. Die Suppe ist warm.",
-     "ar": "قال: أمي قالت لي إنك مريضة. الحريرة ساخنة."
+     "ar": "قال: أمي قالت لي إنك مريضة. الحساء ساخن."
     },
     {
      "start": 49.34,
