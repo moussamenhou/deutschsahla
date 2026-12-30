@@ -172,11 +172,9 @@ render();
    learner sees a blank page with the right title. Nothing may stay invisible. */
 function revealStuck(){
   document.querySelectorAll('.fade-in,.hero-in>*,.stats-strip,.rv').forEach(el=>{
-    if(parseFloat(getComputedStyle(el).opacity)!==0)return;
-    /* an animation with fill:both outranks a plain inline style, so the override
-       has to be important; it is removed the moment the animation really ends */
-    el.style.setProperty('opacity','1','important');
-    el.addEventListener('animationend',()=>el.style.removeProperty('opacity'),{once:true});
+    /* the animation origin outranks the inline style origin, so opacity:1 cannot
+       win: the animation itself has to go, and only then is the page visible */
+    if(parseFloat(getComputedStyle(el).opacity)===0)el.style.setProperty('animation','none','important');
   });
 }
 setTimeout(revealStuck,700);
