@@ -451,3 +451,15 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - Measured with the real images, worst single pixel in the text bands (corners excluded), text hidden: 390 code row A1 6.87, A2 7.57, B1 7.87, B2 9.89, C1 14.52; meta row 14.39 / 13.93 / 14.95 / 13.15 / 15.63. 320: A2 7.46, B1 8.03, B2 9.74, C1 14.65; the 320 A1 sample caught the card before its image decoded (18.19, i.e. pure navy), so the 390 figure is the one that counts for A1. Worst overall 6.87:1 where small text needs 4.5:1.
 - Muddy check, edge energy of the raw files: a1 8.0, a2 11.8, b1 3.6, b2 14.7, c1 8.9. B1 is the flattest (two speech bubbles on a sky) and reads as one gold blob at card size; B2 and C1 keep structure through the blur. Nothing unreadable, B1 is the weakest as a picture.
 - Screenshots: /downloads/lv/final-{320,390}-{light,dark}.png (viewport crops of the picker, fixed bar hidden during capture).
+
+### Level cards, second pass: let the pictures show (live base 71a8925)
+
+- His note: «نقصو يبانو تصاور شوية» — lighten it so each picture reads as its scene. Blur 12 -> 6px, card min-height 11.6 -> 12.4rem (198px at 390), and the scrim rebuilt around where the text actually sits: code + tag 8-26% of the card, title 43-65%, description 66-76%, counts 79-91%.
+- New scrim: a corner shadow `radial-gradient(120% 95% at 92% 12%, .52 -> .30 38% -> 0 66%)` under the level code, over a vertical ramp `.87 0% / .70 22% / .10 28% / .10 38% / .66 43% / .68 66% / .70 78% / .82 94% / .90 100%`. The clear window is 28-38% of the card; everything the text touches is dark.
+- Contrast, worst single pixel per text region, measured with the real images at 320 and 390 (text hidden, images forced to decode):
+  small text (tag, description, counts): worst 8.10:1, needs 4.5:1
+  large text (level code, title): worst 6.05:1, needs 3:1
+  Per card at 390: A1 6.92 / A2 8.68 / B1 6.05 / B2 8.73 / C1 10.32 (code), and 11.15 / 8.64 / 8.10 / 8.87 / 12.45 (description and counts).
+- The first attempt at blur 6 with a wider window failed: A1 and B1 put the level code at 2.64:1 and 2.65:1 because their brightest light sits at the top-right corner, which is exactly where the code is in RTL. The corner shadow is what fixed it without touching the middle.
+- Window luminance (proof the picture is now visible): 390 A1 rgb(30,37,54), A2 (21,31,49), B1 (100,87,59), B2 (51,54,57), C1 (76,65,53) — before this pass the same band sat at 10-20 grey.
+- Screenshots: /downloads/lv/light-{320,390}-{light,dark}.png.

@@ -784,19 +784,24 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .lvx{display:grid;gap:var(--sp-4)}
 @media(min-width:760px){.lvx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lvx-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
-  gap:var(--sp-6);min-height:11.6rem;padding:1rem 1.05rem 1.05rem;border-radius:var(--r-xl);
+  gap:var(--sp-6);min-height:12.4rem;padding:1rem 1.05rem 1.05rem;border-radius:var(--r-xl);
   background:var(--navy-900);color:#F7F4EC;text-decoration:none;border:1px solid rgba(247,244,236,.16);
   box-shadow:0 18px 40px -28px rgba(5,12,27,.7)}
 /* the field: a real <img>, inset past the card edges and scaled so the blur has no
    seam and no hard border, blurred in place. A missing file paints nothing (alt="")
    and the card's own navy shows through. */
 .lvx-img{position:absolute;inset:-9%;width:118%;height:118%;object-fit:cover;object-position:center;z-index:0;
-  filter:blur(12px) saturate(1.06);pointer-events:none;user-select:none}
+  filter:blur(6px) saturate(1.06);pointer-events:none;user-select:none}
 /* the scrim: the top stop carries the level code and its tag, the bottom stop the
    name, the one line and the counts; the middle stop is the only place the picture
    is allowed to show through, and no text sits there. */
 .lvx-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(180deg,rgba(5,12,27,.80) 0%,rgba(5,12,27,.55) 22%,rgba(5,12,27,.30) 44%,rgba(5,12,27,.74) 74%,rgba(5,12,27,.92) 100%)}
+  background:
+    /* a corner shadow exactly under the level code (top-right in RTL, top-left in LTR):
+       the code is the one piece of text an image can wash out, and A1's doorway light
+       sits right there. It costs nothing in the middle, where the picture shows. */
+    radial-gradient(120% 95% at 92% 12%,rgba(5,12,27,.52) 0%,rgba(5,12,27,.30) 38%,rgba(5,12,27,0) 66%),
+    linear-gradient(180deg,rgba(5,12,27,.87) 0%,rgba(5,12,27,.70) 22%,rgba(5,12,27,.10) 28%,rgba(5,12,27,.10) 38%,rgba(5,12,27,.66) 43%,rgba(5,12,27,.68) 66%,rgba(5,12,27,.70) 78%,rgba(5,12,27,.82) 94%,rgba(5,12,27,.90) 100%)}
 .lvx-top,.lvx-body{position:relative;z-index:2}
 .lvx-card:hover{border-color:rgba(201,155,46,.55)}
 .lvx-card.is-soon{opacity:.92}
