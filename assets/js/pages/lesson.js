@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {addCard,hasCard,keyOf,removeCard} from '../srs.js';
@@ -70,6 +70,10 @@ export default async function lessonPage(id){
   const total=les.exercises.length+les.quiz.length;
   const lvl=(mod.level||'a1');
 
+  /* the example row gets a speaker only when the manifest really has that sentence:
+     a button that toasts "الملف الصوتي ما لقيناهش" is worse than no button */
+  const man=await loadAudioManifest();
+  const hasClip=t=>!!t&&!!man[norm(t)];
   const html=shell(`
   <div class="lesson-top"><div class="wrap">
     <a class="icon-btn" href="#/learn/${lvl}" aria-label="ارجع للمسار">${ICON.arrowR}</a>
@@ -119,7 +123,7 @@ export default async function lessonPage(id){
             </div>
             <div class="v-ar">${esc(v.ar)}</div>
             ${v.pl?`<div class="v-pl"><span>الجمع:</span><bdi>${esc(v.pl)}</bdi></div>`:''}
-            ${v.ex?`<div class="v-ex"><span class="de">${esc(v.ex)}</span>${v.exAr?`<span class="v-exar">${esc(v.exAr)}</span>`:''}</div>`:''}
+            ${v.ex?`<div class="v-ex"><span class="de">${esc(v.ex)}</span>${hasClip(v.ex)?`<button class="audio-btn v-ex-audio" data-say="${esc(v.ex)}" aria-label="اسمع الجملة">${ICON.speaker}</button>`:''}${v.exAr?`<span class="v-exar">${esc(v.exAr)}</span>`:''}</div>`:''}
           </div>`).join('')}
         </div>
       </section>

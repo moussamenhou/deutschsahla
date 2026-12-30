@@ -554,3 +554,8 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 /* tab bar: any number of tabs (cards, trainer, stories, games, listening) without overflow */
 .tabbar{grid-auto-flow:column;grid-auto-columns:1fr}
 .tabbar a{padding-inline:.1rem}
+
+/* vocabulary example row: the sentence's speaker sits inline, after the German text */
+.v-ex{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.v-ex-audio{width:26px;height:26px;min-height:0;padding:0;flex:0 0 auto}
+.v-ex-audio svg{width:14px;height:14px}
