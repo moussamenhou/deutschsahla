@@ -112,8 +112,8 @@
      "teilTitle": "Anzeigen",
      "q": "متى الدورة؟",
      "opts": [
-      "الاثنين والأربعاء بالليل",
-      "الثلاثاء والخميس بالصباح",
+      "الاثنين والأربعاء مساءً",
+      "الثلاثاء والخميس صباحاً",
       "كل نهار"
      ],
      "a": 0,
@@ -183,7 +183,7 @@
       "meinen"
      ],
      "a": 0,
-     "why": "Bruder مذكر، والملكية قبله فحالة الرفع: mein Bruder."
+     "why": "Bruder مذكر، والملكية قبله في حالة الرفع: mein Bruder."
     },
     {
      "teil": 1,
@@ -231,7 +231,7 @@
       "ein"
      ],
      "a": 0,
-     "why": "Kaffee مذكر، ومن بعد möchte كيجي Akkusativ: einen Kaffee."
+     "why": "Kaffee مذكر، ثم möchte يأتي مع Akkusativ: einen Kaffee."
     },
     {
      "teil": 1,
@@ -297,7 +297,7 @@
      ],
      "points": 5,
      "checklist": [
-      "كتبت الاسم العائلي والاسم الشخصي فبلايصهم",
+      "كتبت الاسم العائلي والاسم الشخصي في مكانيهما",
       "تاريخ الميلاد بالشكل 12.07.1999",
       "كتبت الشارع مع رقم الدار",
       "كتبت التيليفون كامل"
@@ -317,10 +317,10 @@
      ],
      "points": 5,
      "checklist": [
-      "عمّرت الاسم العائلي والاسم الشخصي",
+      "ملأت الاسم العائلي والاسم الشخصي",
       "كتبت اسم الدورة كما هو مكتوب في السؤال",
       "كتبت التيليفون",
-      "وقّعت فالخانة الأخيرة"
+      "وقّعت في الخانة الأخيرة"
      ]
     },
     {
@@ -337,11 +337,11 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية وسميت صاحبك",
+      "بدأت بالتحية وذكرت اسم صديقك",
       "قلت بوضوح إنك لن تأتي يوم السبت",
       "شرحت السبب بجملة كاملة",
-      "اقترحتي نهار آخر",
-      "سالي بتحية الختام"
+      "اقترحت يوماً آخر",
+      "اختم بتحية الختام"
      ]
     },
     {
@@ -358,10 +358,10 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية الرسمية (Sehr geehrte …)",
-      "قلتي النهار والسبب",
-      "سولتي على الواجب",
-      "سالي بتحية رسمية"
+      "بدأت بالتحية الرسمية (Sehr geehrte …)",
+      "ذكرت النهار والسبب",
+      "سألت عن الواجب",
+      "اختم بتحية رسمية"
      ]
     },
     {
@@ -378,11 +378,11 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية",
+      "بدأت بالتحية",
       "كتبت أين أنت",
-      "حكيتي على الجو",
+      "تحدثت عن الجو",
       "تحدثت عما تفعله",
-      "سالي بتحية"
+      "اختم بتحية"
      ]
     },
     {
@@ -399,17 +399,17 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية الرسمية",
-      "شرحتي المشكل بدقة (الحنفية، الما)",
-      "طلبتي الصانع بجملة فيها bitte",
-      "سالي بالشكر والتحية"
+      "بدأت بالتحية الرسمية",
+      "شرحت المشكلة بدقة (الحنفية، الماء)",
+      "طلبت الصانع بجملة فيها bitte",
+      "اختم بالشكر والتحية"
      ]
     }
    ],
    "sprechen": [
     {
      "teil": 1,
-     "title": "الجزء 1: عرّف على راسك",
+     "title": "الجزء 1: عرّف عن نفسك",
      "prompt": "أجب عن هذه الأسئلة بجمل كاملة: Wie heißt du? Wie alt bist du? Woher kommst du? Wo wohnst du? Was machst du? Welche Sprachen sprichst du? (5-6 جمل)",
      "model": "Ich heiße Youssef El Amrani. Ich bin vierundzwanzig Jahre alt. Ich komme aus Marokko und wohne in Frankfurt. Ich arbeite als Verkäufer. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.",
      "redemittel": [
@@ -422,7 +422,7 @@
      ],
      "points": 5,
      "checklist": [
-      "قلتي سميتك وعمرك",
+      "ذكرت اسمك وعمرك",
       "ذكرت من أين أنت وأين تسكن",
       "ذكرت ما تعمله",
       "ذكرت أي اللغات تتحدث"
@@ -444,15 +444,15 @@
      "points": 5,
      "checklist": [
       "أجبت عن كل سؤال بجملة كاملة",
-      "استعملتي gern وam Morgen",
-      "سولتي الشريك سؤال"
+      "استعملت gern وam Morgen",
+      "سألت الشريك سؤالاً"
      ],
      "teilTitle": "Teil 2 — Themenkarte"
     },
     {
      "teil": 2,
      "title": "الجزء 2: بطاقة Einkaufen",
-     "prompt": "جاوب على: Wo kaufst du Lebensmittel? Wie oft gehst du einkaufen? Kaufst du online? Was ist teuer in Deutschland? وسول الشريك سؤالين.",
+     "prompt": "أجب عن: Wo kaufst du Lebensmittel? Wie oft gehst du einkaufen? Kaufst du online? Was ist teuer in Deutschland? واسأل الشريك سؤالين.",
      "model": "Ich kaufe Lebensmittel im Supermarkt, manchmal auch auf dem Markt. Ich gehe zweimal pro Woche einkaufen. Kleidung kaufe ich manchmal online. Ich finde Fleisch und Käse teuer in Deutschland. — Und du? Wo kaufst du ein?",
      "redemittel": [
       "Ich kaufe … im Supermarkt",
@@ -464,13 +464,13 @@
      "checklist": [
       "أجبت عن الأسئلة كاملة",
       "استعملت كلمات التردد (zweimal pro Woche, manchmal)",
-      "سولتي الشريك"
+      "سألت الشريك"
      ],
      "teilTitle": "Teil 2 — Themenkarte"
     },
     {
      "teil": 3,
-     "title": "الجزء 3: طلب فالمقهى",
+     "title": "الجزء 3: طلب في المقهى",
      "prompt": "مع الشريك في مقهى: اطلب شيئاً تشربه وشيئاً تأكله، اسأل عن الثمن، ثم ادفع. استعمل: Ich möchte …, bitte / Was kostet …? / Zahlen, bitte.",
      "model": "A: Guten Tag, ich möchte einen Kaffee und ein Stück Kuchen, bitte.\nB: Ich möchte einen Tee, bitte. Was kostet der Kuchen?\nA: Zusammen bitte. Zahlen, bitte!\nB: Danke, stimmt so.",
      "redemittel": [
@@ -482,10 +482,10 @@
      ],
      "points": 5,
      "checklist": [
-      "طلبتي الحاجة بـIch möchte … bitte",
-      "سولتي على الثمن",
-      "طلبتي الحساب",
-      "جاوبتي على الشريك"
+      "طلبت الشيء بـIch möchte … bitte",
+      "سألت عن الثمن",
+      "طلبت الحساب",
+      "أجبت عن أسئلة الشريك"
      ],
      "teilTitle": "Teil 3 — Im Café"
     }
@@ -538,7 +538,7 @@
      "q": "ماذا تبحث في المكتبة؟",
      "opts": [
       "متطوعين للقراءة نهار السبت",
-      "فلوس للكتب",
+      "مال للكتب",
       "كتب جديدة"
      ],
      "a": 0,
@@ -565,7 +565,7 @@
      "opts": [
       "اثنان",
       "وحدة",
-      "ولا حتى واحدة"
+      "ولا واحدة"
      ],
      "a": 0,
      "why": "ich nehme beide = سآخذ الاثنين. بقي اثنان فقط في الصف الأخير.",
@@ -633,7 +633,7 @@
       "Buchhandlung Leselust — Bücher und Zeitschriften"
      ],
      "a": 0,
-     "why": "Volkshochschule = مركز التعليم للكبار، وفيها Deutschkurse فالليل (Abendkurse).",
+     "why": "Volkshochschule = مركز التعليم للكبار، وفيها Deutschkurse في الليل (Abendkurse).",
      "text": "a) Volkshochschule — Deutschkurse A1 bis B2, Abendkurse\nb) Fitnessstudio Aktiv — Training bis 23 Uhr\nc) Buchhandlung Leselust — Bücher und Zeitschriften"
     },
     {
@@ -661,7 +661,7 @@
       "auf"
      ],
      "a": 0,
-     "why": "الفعل sich interessieren كيجي مع für: sich für etwas interessieren."
+     "why": "الفعل sich interessieren يأتي مع für: sich für etwas interessieren."
     },
     {
      "teil": 1,
@@ -757,7 +757,7 @@
       "eine"
      ],
      "a": 0,
-     "why": "Termin مذكر، ومن بعد möchte كيجي Akkusativ: einen Termin."
+     "why": "Termin مذكر، ثم möchte يأتي مع Akkusativ: einen Termin."
     },
     {
      "teil": 1,
@@ -775,8 +775,8 @@
    "schreiben": [
     {
      "teil": 1,
-     "title": "الجزء 1: استمارة التسجيل فالبلدية",
-     "prompt": "صاحبك Omar بغا يسجل فالبلدية. عمّر الخمسة الخانات: Familienname Benali، Vorname Omar، Geburtsdatum 14.03.1998، Staatsangehörigkeit marokkanisch، Straße und Hausnummer Lindenstraße 22.\n\nFormular (Anmeldung):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStaatsangehörigkeit: ______\nStraße und Hausnummer: ______",
+     "title": "الجزء 1: استمارة التسجيل في البلدية",
+     "prompt": "صديقك Omar يريد أن يسجل في البلدية. املأ الخانات الخمس: Familienname Benali، Vorname Omar، Geburtsdatum 14.03.1998، Staatsangehörigkeit marokkanisch، Straße und Hausnummer Lindenstraße 22.\n\nFormular (Anmeldung):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStaatsangehörigkeit: ______\nStraße und Hausnummer: ______",
      "model": "Familienname: Benali\nVorname: Omar\nGeburtsdatum: 14.03.1998\nStaatsangehörigkeit: marokkanisch\nStraße und Hausnummer: Lindenstraße 22",
      "redemittel": [
       "Familienname: …",
@@ -787,7 +787,7 @@
      ],
      "points": 5,
      "checklist": [
-      "كتبت الاسم العائلي والاسم الشخصي فبلايصهم",
+      "كتبت الاسم العائلي والاسم الشخصي في مكانيهما",
       "كتبت تاريخ الميلاد بالشكل 14.03.1998",
       "كتبت الجنسية كصفة (marokkanisch)",
       "كتبت الشارع مع رقم الدار"
@@ -809,7 +809,7 @@
      "checklist": [
       "ملأت الخانات الخمس كاملة",
       "كتبت مكان الميلاد لا تاريخ الميلاد",
-      "كتبت المهنة فخانتها"
+      "كتبت المهنة في خانتها"
      ]
     },
     {
@@ -827,10 +827,10 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية وسميت صاحبك",
+      "بدأت بالتحية وذكرت اسم صديقك",
       "شرحت لماذا اتصلت",
-      "اقترحتي موعد محدد بالنهار والساعة",
-      "سالي بتحية الختام",
+      "اقترحت موعداً محدداً بالنهار والساعة",
+      "اختم بتحية الختام",
       "عدد الكلمات قريب من 40"
      ]
     },
@@ -848,11 +848,11 @@
      ],
      "points": 10,
      "checklist": [
-      "بديت بالتحية الرسمية",
+      "بدأت بالتحية الرسمية",
       "ذكرت ماذا اشتريت ومتى",
-      "شرحتي المشكل بوضوح",
-      "طلبتي حل محدد (تبديل ولا استرجاع)",
-      "سالي بتحية رسمية"
+      "شرحت المشكلة بوضوح",
+      "طلبت حل محدد (تبديل أو استرجاع)",
+      "اختم بتحية رسمية"
      ]
     },
     {
@@ -870,11 +870,11 @@
      ],
      "points": 10,
      "checklist": [
-      "دعوتي صاحبك بوضوح",
-      "قلتي النهار والوقت",
+      "دعوت صديقك بوضوح",
+      "ذكرت النهار والوقت",
       "ذكرت ما سيكون في العشاء",
       "سألت هل يجيب شيئاً",
-      "سالي بتحية"
+      "اختم بتحية"
      ]
     },
     {
@@ -891,11 +891,11 @@
      ],
      "points": 10,
      "checklist": [
-      "طلبتي العطلة بالتحية الرسمية",
-      "قلتي النهار بالضبط",
-      "شرحتي السبب",
+      "طلبت العطلة بالتحية الرسمية",
+      "ذكرت النهار بالضبط",
+      "شرحت السبب",
       "اقترحت من يعوضك",
-      "سالي بتحية رسمية"
+      "اختم بتحية رسمية"
      ]
     }
    ],
@@ -917,7 +917,7 @@
      "checklist": [
       "عرّفت عن نفسك بجمل كاملة",
       "تحدثت عن العمل ووقت الفراغ",
-      "سولتي الشريك 3 أسئلة على الأقل"
+      "سألت الشريك 3 أسئلة على الأقل"
      ],
      "teilTitle": "Teil 1"
     },
@@ -936,8 +936,8 @@
      "points": 6,
      "checklist": [
       "طلبت الطعام بجملة كاملة",
-      "سولتي على توصية",
-      "طلبتي الحساب",
+      "سألت عن توصية",
+      "طلبت الحساب",
       "قسمو الفلوس (getrennt)"
      ],
      "teilTitle": "Teil 2"
@@ -956,8 +956,8 @@
      ],
      "points": 6,
      "checklist": [
-      "اقترحتي اقتراح واضح",
-      "سولتي الشريك على رأيه",
+      "قدّمت اقتراحاً واضحاً",
+      "سألت الشريك على رأيه",
       "اتفقتو على الثمن",
       "وزّعوا المهام (من يشتري)"
      ],
@@ -966,7 +966,7 @@
     {
      "teil": 2,
      "title": "Teil 2: بطاقة Arbeit und Beruf",
-     "prompt": "جاوب على: Was machst du? Wie lange arbeitest du schon? Was gefällt dir an deiner Arbeit? Was ist schwierig? وسول الشريك سؤالين.",
+     "prompt": "أجب عن: Was machst du? Wie lange arbeitest du schon? Was gefällt dir an deiner Arbeit? Was ist schwierig? واسأل الشريك سؤالين.",
      "model": "Ich arbeite als Verkäufer in einem Supermarkt. Ich arbeite dort seit zwei Jahren. Mir gefällt der Kontakt mit den Kunden. Schwierig ist die Arbeit am Wochenende, weil ich dann keine Zeit für meine Familie habe. — Und du? Was machst du beruflich?",
      "redemittel": [
       "Ich arbeite als …",
@@ -977,9 +977,9 @@
      ],
      "points": 6,
      "checklist": [
-      "جاوبتي على الأسئلة الأربعة",
-      "استعملتي seit مع المدة",
-      "سولتي الشريك"
+      "أجبت عن الأسئلة الأربعة",
+      "استعملت seit مع المدة",
+      "سألت الشريك"
      ],
      "teilTitle": "Teil 2"
     }
@@ -1044,7 +1044,7 @@
       "falsch"
      ],
      "a": 0,
-     "why": "Bitte sammeln Sie Ihre Fragen und stellen Sie sie am Ende = يجمعو الأسئلة ويطرحوها فالنهاية.",
+     "why": "Bitte sammeln Sie Ihre Fragen und stellen Sie sie am Ende = يجمعون الأسئلة ويطرحونها في النهاية.",
      "say": "Zum Ablauf: Zuerst stelle ich das Programm vor, danach machen wir eine kurze Pause. Bitte sammeln Sie Ihre Fragen und stellen Sie sie am Ende der Veranstaltung."
     },
     {
@@ -1157,7 +1157,7 @@
       "habe"
      ],
      "a": 0,
-     "why": "الشرط غير الواقعي فالماضي: wenn + hätte + Partizip."
+     "why": "الشرط غير الواقعي في الماضي: wenn + hätte + Partizip."
     },
     {
      "teil": 1,
@@ -1169,7 +1169,7 @@
       "das"
      ],
      "a": 0,
-     "why": "Sekretärin مؤنث، والجملة الواصلة فحالة الفاعل: die … spricht."
+     "why": "Sekretärin مؤنث، والجملة الواصلة في حالة الفاعل: die … spricht."
     },
     {
      "teil": 1,
@@ -1205,7 +1205,7 @@
       "wird"
      ],
      "a": 0,
-     "why": "Passiv فالماضي: wurde + Partizip (geliefert)."
+     "why": "Passiv في الماضي: wurde + Partizip (geliefert)."
     },
     {
      "teil": 1,
@@ -1263,15 +1263,15 @@
      "checklist": [
       "كتبت Betreff واضح",
       "غطيت النقطة 1: ماذا اشتريت ومتى",
-      "غطيتي النقطة 2: المشكل بالتفصيل",
+      "غطيت النقطة 2: المشكلة بالتفصيل",
       "غطيت النقطة 3: ماذا تريد",
-      "غطيتي النقطة 4: سولتي على الوقت",
-      "ختمتي بالتحية الرسمية والاسم"
+      "غطيت النقطة 4: سألت عن الوقت",
+      "ختمت بالتحية الرسمية والاسم"
      ]
     },
     {
      "teil": 1,
-     "title": "إيميل لصاحب البيت: تسريب الما",
+     "title": "إيميل لصاحب البيت: تسريب الماء",
      "prompt": "الماء يقطر من السقف في غرفة النوم منذ يومين. اكتب إيميلاً لصاحب البيت: (1) وصف المشكلة، (2) متى بدأت، (3) ما فعلته لإيقافها، (4) اطلب إصلاحاً عاجلاً واقترح وقتاً يكون فيه الصانع في البيت. 80–100 كلمة.",
      "model": "Betreff: Wasserschaden im Schlafzimmer\n\nSehr geehrter Herr Neumann,\n\nseit zwei Tagen tropft Wasser von der Decke in meinem Schlafzimmer. Der Fleck wird jeden Tag größer, und ein Eimer ist schon fast voll. Ich habe die Stelle fotografiert und den Haupthahn für die Küche abgedreht, aber das Wasser kommt weiter.\n\nBitte schicken Sie so schnell wie möglich einen Handwerker. Ich bin am Dienstag und Mittwoch ab 16 Uhr zu Hause, am Wochenende den ganzen Tag.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
      "redemittel": [
@@ -1284,12 +1284,12 @@
      ],
      "points": 45,
      "checklist": [
-      "وصفتي المشكل بوضوح",
+      "وصفت المشكلة بوضوح",
       "ذكرت متى بدأ",
       "ذكرت ما فعلته لإيقافه",
-      "طلبتي إصلاح عاجل",
-      "اقترحتي وقت محدد",
-      "استعملتي التحية الرسمية"
+      "طلبت إصلاح عاجل",
+      "اقترحت وقتاً محدداً",
+      "استعملت التحية الرسمية"
      ]
     },
     {
@@ -1308,10 +1308,10 @@
      "points": 45,
      "checklist": [
       "ذكرت لماذا هذه الشركة",
-      "قلتي المدة بالضبط",
+      "ذكرت المدة بالضبط",
       "تحدثت عن خبرتك",
-      "سولتي على الشروط",
-      "ختمتي بالتحية الرسمية"
+      "سألت عن الشروط",
+      "ختمت بالتحية الرسمية"
      ]
     },
     {
@@ -1329,11 +1329,11 @@
      ],
      "points": 45,
      "checklist": [
-      "عتذرتي بوضوح",
-      "شرحتي السبب",
+      "اعتذرت بوضوح",
+      "شرحت السبب",
       "سألت هل يمكن أن تعيد",
-      "طلبتي المواد",
-      "ختمتي بالتحية"
+      "طلبت المواد",
+      "ختمت بالتحية"
      ]
     },
     {
@@ -1352,10 +1352,10 @@
      "points": 45,
      "checklist": [
       "أجبت عن سؤاله",
-      "حكيتي على الإيجار والمواصلات",
+      "تحدثت عن الإيجار والمواصلات",
       "تحدثت عن العمل",
-      "عطيتي نصيحة واضحة",
-      "ختمتي بتحية غير رسمية"
+      "أعطيت نصيحة واضحة",
+      "ختمت بتحية غير رسمية"
      ]
     },
     {
@@ -1373,11 +1373,11 @@
      ],
      "points": 45,
      "checklist": [
-      "وصفتي المشكل بالتفصيل",
+      "وصفت المشكلة بالتفصيل",
       "ذكرت أين ومتى يحدث",
       "شرحت الأثر (العمل)",
-      "اقترحتي حل عملي",
-      "ختمتي بالتحية الرسمية"
+      "اقترحت حلاً عملياً",
+      "ختمت بالتحية الرسمية"
      ]
     }
    ],
@@ -1396,9 +1396,9 @@
      ],
      "points": 25,
      "checklist": [
-      "عرّفتي على راسك بجملتين",
-      "سولتي 5 أسئلة على الأقل",
-      "جاوبتي على أسئلة الشريك",
+      "عرّفت عن نفسك بجملتين",
+      "سألت 5 أسئلة على الأقل",
+      "أجبت عن أسئلة الشريك",
       "حافظت على الحوار لا على أسئلة فقط"
      ],
      "teilTitle": "Teil 1"
@@ -1417,11 +1417,11 @@
      ],
      "points": 25,
      "checklist": [
-      "قدّمتي الموضوع فجملة",
-      "غطيتي المنافع والمشاكل",
-      "عطيتي رأيك الشخصي",
-      "ختمتي بجملة ختام",
-      "جاوبتي على أسئلة الشريك"
+      "قدّمت الموضوع في جملة",
+      "غطيت المنافع والمشاكل",
+      "أعطيت رأيك الشخصي",
+      "ختمت بجملة ختام",
+      "أجبت عن أسئلة الشريك"
      ],
      "teilTitle": "Teil 2"
     },
@@ -1440,9 +1440,9 @@
      ],
      "points": 25,
      "checklist": [
-      "اقترحتي مكان",
-      "تناقشتي على المواصلات",
-      "تناقشتي على الفلوس",
+      "اقترحت مكاناً",
+      "تناقشت على المواصلات",
+      "تناقشت على المال",
       "وصلتو لاتفاق واضح",
       "قسمو المهام"
      ],
@@ -1521,7 +1521,7 @@
       "falsch"
      ],
      "a": 0,
-     "why": "Die Einteilung hängt an der Tür = لائحة التقسيم معلقة فالباب.",
+     "why": "Die Einteilung hängt an der Tür = لائحة التقسيم معلقة في الباب.",
      "say": "Bevor wir zum Programm kommen, eine organisatorische Information: Die Workshops am Nachmittag finden in zwei Gruppen statt. Die Einteilung hängt an der Tür."
     }
    ],
@@ -1622,7 +1622,7 @@
       "hätte"
      ],
      "a": 0,
-     "why": "الشرط غير الواقعي فالماضي مع passieren (فعل حركة/تغيير حالة): wäre … passiert."
+     "why": "الشرط غير الواقعي في الماضي مع passieren (فعل حركة/تغيير حالة): wäre … passiert."
     },
     {
      "teil": 1,
@@ -1670,7 +1670,7 @@
       "prüft"
      ],
      "a": 0,
-     "why": "مع lassen كيجي المصدر فآخر الجملة: prüfen lassen."
+     "why": "مع lassen يأتي المصدر في آخر الجملة: prüfen lassen."
     },
     {
      "teil": 1,
@@ -1728,11 +1728,11 @@
      "checklist": [
       "كتبت Betreff مناسب",
       "غطيت النقطة 1: لماذا اخترت الدورة",
-      "غطيتي النقطة 2: المشاكل بالتفصيل",
+      "غطيت النقطة 2: المشاكل بالتفصيل",
       "غطيت النقطة 3: ماذا تطلب",
-      "استعملتي صيغ رسمية (Sehr geehrte, Ich bitte um)",
-      "وصلتي 150 كلمة",
-      "ختمتي بالاسم"
+      "استعملت صيغ رسمية (Sehr geehrte, Ich bitte um)",
+      "بلغت 150 كلمة",
+      "ختمت بالاسم"
      ]
     },
     {
@@ -1750,12 +1750,12 @@
      ],
      "points": 45,
      "checklist": [
-      "وصفتي المشكل الحالي بالتفصيل",
-      "قدّمتي اقتراح واضح",
-      "شرحتي الفايدة المتوقعة",
-      "طلبتي تجربة محددة بالوقت",
-      "استعملتي أسلوب رسمي مناسب",
-      "وصلتي 150 كلمة"
+      "وصفت المشكلة الحالية بالتفصيل",
+      "قدّمت اقتراحاً واضحاً",
+      "شرحت الفايدة المتوقعة",
+      "طلبت تجربة محددة بالوقت",
+      "استعملت أسلوب رسمي مناسب",
+      "بلغت 150 كلمة"
      ]
     },
     {
@@ -1774,11 +1774,11 @@
      "points": 45,
      "checklist": [
       "اعتذرت بدون مبالغة",
-      "شرحتي السبب بصدق",
+      "شرحت السبب بصدق",
       "ذكرت ما ستفعله لتنهي",
-      "اقترحتي تاريخ جديد واضح",
-      "عرضتي حوار ولا تواصل",
-      "وصلتي 150 كلمة"
+      "اقترحت تاريخاً جديداً واضحاً",
+      "عرضت حواراً أو تواصلاً",
+      "بلغت 150 كلمة"
      ]
     },
     {
@@ -1797,11 +1797,11 @@
      "points": 45,
      "checklist": [
       "شرحت ما هو التكوين",
-      "ربطتي الفايدة بالشركة",
-      "قلتي الوقت والفلوس",
+      "ربطت الفائدة بالشركة",
+      "ذكرت الوقت والمال",
       "قدّمتي مقترح عملي للتقسيم",
-      "ختمتي بطلب حوار",
-      "وصلتي 150 كلمة"
+      "ختمت بطلب حوار",
+      "بلغت 150 كلمة"
      ]
     },
     {
@@ -1819,18 +1819,18 @@
      ],
      "points": 45,
      "checklist": [
-      "وصفتي المشكل بالتواريخ",
+      "وصفت المشكلة بالتواريخ",
       "ذكرت ما فعلته من قبل",
-      "شرحتي الأثر عليك",
-      "طلبتي حل محدد",
-      "حافظتي على نبرة رسمية",
-      "وصلتي 150 كلمة"
+      "شرحت الأثر عليك",
+      "طلبت حل محدد",
+      "حافظت على نبرة رسمية",
+      "بلغت 150 كلمة"
      ]
     },
     {
      "teil": 1,
      "title": "إيميل: رد على عرض خدمة",
-     "prompt": "شركة عيّطات ليك على منصب، وبغيتي ترد: (1) شكر على العرض، (2) تأكيد الاهتمام، (3) سؤال على التفاصيل (الوقت، الفريق، التكوين)، (4) اقتراح موعد للمقابلة. 150 كلمة.",
+     "prompt": "شركة اتصلت بك بخصوص منصب، وتريد أن ترد: (1) شكر على العرض، (2) تأكيد الاهتمام، (3) سؤال على التفاصيل (الوقت، الفريق، التكوين)، (4) اقتراح موعد للمقابلة. 150 كلمة.",
      "model": "Betreff: Ihre Nachricht vom 4. Juli — Stelle als Lagermitarbeiter\n\nSehr geehrte Frau Kaya,\n\nvielen Dank für Ihre Nachricht und für das Interesse an meiner Bewerbung. Ich freue mich sehr über das Angebot, in Ihrem Unternehmen als Lagermitarbeiter zu arbeiten.\n\nIhre Beschreibung der Stelle passt gut zu meiner Erfahrung: Ich arbeite seit zwei Jahren in der Warenannahme eines Supermarkts und kenne die Abläufe mit Scanner und Lieferscheinen. Besonders interessiert mich die Möglichkeit, den Staplerschein bei Ihnen zu machen.\n\nBevor ich zusage, hätte ich noch zwei Fragen: Wie sieht die Schichtplanung in den ersten Monaten aus, und in welchem Team würde ich arbeiten? Außerdem würde mich interessieren, ob eine Einarbeitung durch einen Kollegen vorgesehen ist.\n\nFür ein Gespräch stehe ich Ihnen gern zur Verfügung, am besten am Montag oder Dienstag ab 16 Uhr. Sie erreichen mich unter 0176 2211 445.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
      "redemittel": [
       "Betreff: …",
@@ -1842,12 +1842,12 @@
      ],
      "points": 45,
      "checklist": [
-      "شكرتي على العرض",
-      "أكدتي الاهتمام بالمنصب",
-      "ربطتي خبرتك بالمنصب",
-      "سولتي على تفاصيل محددة",
-      "اقترحتي موعد للمقابلة",
-      "وصلتي 150 كلمة"
+      "شكرت على العرض",
+      "أكدت الاهتمام بالمنصب",
+      "ربطت خبرتك بالمنصب",
+      "سألت عن تفاصيل محددة",
+      "اقترحت موعداً للمقابلة",
+      "بلغت 150 كلمة"
      ]
     }
    ],
@@ -1866,11 +1866,11 @@
      ],
      "points": 25,
      "checklist": [
-      "حكيتي على تجربة محددة",
-      "وصفتي الصعوبة بالتفصيل",
+      "تحدثت عن تجربة محددة",
+      "وصفت الصعوبة بالتفصيل",
       "ذكرت ما تعلمته",
-      "استعملتي جمل مركبة (weil, dass)",
-      "جاوبتي على أسئلة الشريك"
+      "استعملت جمل مركبة (weil, dass)",
+      "أجبت عن أسئلة الشريك"
      ],
      "teilTitle": "Teil 1"
     },
@@ -1889,11 +1889,11 @@
      ],
      "points": 25,
      "checklist": [
-      "لخصتي النص فجملتين",
+      "لخصت النص في جملتين",
       "ذكرت حجج الطرفين",
-      "علّقتي برأيك",
-      "استعملتي روابط (allerdings, deshalb)",
-      "حافظتي على الوقت (~دقيقة ونص)"
+      "علّقت برأيك",
+      "استعملت روابط (allerdings, deshalb)",
+      "حافظت على الوقت (~دقيقة ونص)"
      ],
      "teilTitle": "Teil 2"
     },
@@ -1912,10 +1912,10 @@
      ],
      "points": 25,
      "checklist": [
-      "اقترحتي خطة واضحة",
-      "تناقشتي على الفلوس",
-      "قسمو المهام بيناتكم",
-      "استعملتي صيغ النقاش",
+      "اقترحت خطة واضحة",
+      "تناقشت على المال",
+      "وزّعوا المهام بينكم",
+      "استعملت صيغ النقاش",
       "وصلتو لاتفاق نهائي"
      ],
      "teilTitle": "Teil 3"

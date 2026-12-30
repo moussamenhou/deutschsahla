@@ -290,9 +290,9 @@
        "teil": 2,
        "q": "أين يُدفع؟",
        "opts": [
-        "فالكاشير",
-        "فالباب",
-        "فالمكتب"
+        "في الكاشير",
+        "في الباب",
+        "في المكتب"
        ],
        "a": 0,
        "why": "die Kasse = الكاشير.",
@@ -395,8 +395,8 @@
        "q": "أين سيلتقون؟",
        "opts": [
         "قدام السينما",
-        "فالسينما",
-        "فالمطعم"
+        "في السينما",
+        "في المطعم"
        ],
        "a": 0,
        "why": "vor dem Kino = قدام السينما.",
@@ -432,7 +432,7 @@
        "teil": 1,
        "title": "الجزء 1: استمارة",
        "points": 5,
-       "prompt": "عمّر الاستمارة بمعطياتك: الاسم، السن، البلاد، اللغة، ورقم الهاتف. (5 أسطر)",
+       "prompt": "املأ الاستمارة بمعطياتك: الاسم، السن، البلاد، اللغة، ورقم الهاتف. (5 أسطر)",
        "model": "Name: Youssef El Amrani\nAlter: 24 Jahre\nLand: Marokko\nSprache: Arabisch, Französisch, ein bisschen Deutsch\nTelefon: 0176 45 89 12",
        "redemittel": [
         "Name: …",
@@ -466,12 +466,12 @@
      "type": "speak",
      "minutes": 15,
      "points": 15,
-     "intro": "3 أجزاء · مع زميل ولا مع الأستاذ",
+     "intro": "3 أجزاء · مع زميل أو مع الأستاذ",
      "tasks": [
       {
        "id": "a1-s1",
        "teil": 1,
-       "title": "الجزء 1: عرّف على راسك",
+       "title": "الجزء 1: عرّف عن نفسك",
        "points": 5,
        "prompt": "اسمك، عمرك، من أين أنت، أين تسكن، وماذا تعمل. (5 جمل)",
        "model": "Ich heiße Youssef El Amrani. Ich bin 24 Jahre alt. Ich komme aus Marokko und wohne in Köln. Ich arbeite als Lagerhelfer. Ich lerne Deutsch."
@@ -549,11 +549,11 @@
        "say": "Hallo, hier ist Dimitri. Ich kann heute nicht kommen. Treffen wir uns morgen um vier Uhr vor dem Kino?",
        "opts": [
         "اليوم في الرابعة",
-        "غدا فالربعة",
-        "غدا فالستة"
+        "غداً في الرابعة",
+        "غداً في السادسة"
        ],
        "a": 1,
-       "why": "morgen um vier = غدا فالربعة."
+       "why": "morgen um vier = غداً في الرابعة."
       },
       {
        "teil": 1,
@@ -563,7 +563,7 @@
        "opts": [
         "حدا المحطة",
         "حدا المكتبة",
-        "فالكافي"
+        "في المقهى"
        ],
        "a": 1,
        "why": "nicht am Bahnhof, sondern vor der Bibliothek."
@@ -587,12 +587,12 @@
        "q": "ماذا يوجد بعد الظهر في الثالثة؟",
        "say": "Und jetzt das Programm: Um drei Uhr kommt eine Sendung für Kinder, danach um vier die Nachrichten.",
        "opts": [
-        "برنامج للدراري",
+        "برنامج للأطفال",
         "الأخبار",
         "برنامج رياضي"
        ],
        "a": 0,
-       "why": "eine Sendung für Kinder = برنامج للدراري."
+       "why": "eine Sendung für Kinder = برنامج للأطفال."
       },
       {
        "teil": 2,
@@ -652,9 +652,9 @@
        "q": "الحوار: أين أرادوا أن يلتقوا؟",
        "say": "Also, ich schlage vor, wir treffen uns um sechs vor dem Restaurant. Aber lieber am Eingang, nicht drinnen.",
        "opts": [
-        "فداخل المطعم",
+        "داخل المطعم",
         "حدا باب المطعم",
-        "فالمحطة"
+        "في المحطة"
        ],
        "a": 1,
        "why": "am Eingang = حدا الباب."
@@ -704,12 +704,12 @@
        "q": "الحوار: كم عليهم أن يدفعوا؟",
        "say": "Zusammen macht das vierzig Euro fünfzig, aber mit der Karte sind es nur achtunddreißig.",
        "opts": [
-        "38 يورو بالكارت",
-        "40,50 بالكارت",
-        "38 يورو بالكاش"
+        "38 يورو بالبطاقة",
+        "40,50 بالبطاقة",
+        "38 يورو نقداً"
        ],
        "a": 0,
-       "why": "mit der Karte achtunddreißig = 38 بالكارت."
+       "why": "mit der Karte achtunddreißig = 38 بالبطاقة."
       }
      ],
      "name": "Hören — السمع"
@@ -776,7 +776,7 @@
        "q": "«Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen.» متى يمكنك أن تسأل عن شيء ضاع؟",
        "opts": [
         "نهار السبت",
-        "من الاثنين للجمعة فالصباح",
+        "من الاثنين إلى الجمعة صباحاً",
         "نهار الأحد"
        ],
        "a": 1,
@@ -843,8 +843,8 @@
        "q": "دراجتك معطلة، وتريد إصلاحها اليوم قبل السادسة مساءً.",
        "opts": [
         "a — ورشة تصليح الدراجات، من 15 يورو، الاثنين للجمعة 9–18",
-        "b — حانوت بيع الدراجات فقط",
-        "c — كرا الدراجات، 10 يورو فالنهار",
+        "b — دكان بيع الدراجات فقط",
+        "c — استأجر الدراجات، 10 يورو في اليوم",
         "X — لا يوجد إعلان مناسب"
        ],
        "a": 0,
@@ -856,8 +856,8 @@
        "q": "تريد أن تتعلم الألمانية مساءً بعد العمل.",
        "opts": [
         "c — كرا الدراجات",
-        "d — مدرسة لغات، دورات من A1 حتى B2 فالعشية",
-        "g — حانوت الخبز",
+        "d — مدرسة لغات، دورات من A1 حتى B2 في المساء",
+        "g — دكان الخبز",
         "X — لا يوجد إعلان مناسب"
        ],
        "a": 1,
@@ -881,13 +881,13 @@
        "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
        "q": "تريد الانتقال إلى بيت جديد يوم الأحد وتحتاج شخصاً يساعدك في الأشياء الثقيلة.",
        "opts": [
-        "f — مساعدين النقل: نقل الأثاث، حتى فآخر الأسبوع",
+        "f — مساعدين النقل: نقل الأثاث، حتى آخر الأسبوع",
         "h — فتح الأبواب 24 ساعة",
         "b — بيع الدراجات",
         "X — لا يوجد إعلان مناسب"
        ],
        "a": 0,
-       "why": "f = Umzugshelfer، وكيخدمو حتى فآخر الأسبوع."
+       "why": "f = Umzugshelfer، ويعملون حتى في آخر الأسبوع."
       },
       {
        "teil": 3,
@@ -917,7 +917,7 @@
        "id": "a2-w1",
        "teil": 1,
        "teilTitle": "Teil 1 — Formular ausfüllen (5 Punkte)",
-       "title": "استمارة التسجيل فالبلدية",
+       "title": "استمارة التسجيل في البلدية",
        "prompt": "صديقك عمر يريد أن يسجل في البلدية ولم يفهم الاستمارة. املأ له الخانات الخمس الناقصة. المعلومات: اسمه بالكامل Omar Benali، وُلد في 14 مارس 1998، مغربي، يسكن في Lindenstraße 22, 50823 Köln، هاتف 0176 4432 889.\n\nFormular (Anmeldung):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStaatsangehörigkeit: ______\nStraße und Hausnummer: ______",
        "model": "Familienname: Benali\nVorname: Omar\nGeburtsdatum: 14.03.1998\nStaatsangehörigkeit: marokkanisch\nStraße und Hausnummer: Lindenstraße 22",
        "redemittel": [
@@ -959,7 +959,7 @@
        "id": "a2-s1",
        "teil": 1,
        "teilTitle": "Teil 1 — Sich vorstellen (3 Punkte)",
-       "title": "الجزء 1: عرّف على راسك",
+       "title": "الجزء 1: عرّف عن نفسك",
        "prompt": "أجب عن هذه الأسئلة: Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby? (حوالي 3 دقائق، وأنت تسأل أيضاً صديقك).",
        "model": "Ich heiße Youssef El Amrani. Ich bin vierundzwanzig Jahre alt. Ich komme aus Marokko und wohne seit zwei Jahren in Köln. Ich spreche Arabisch, Französisch und ein bisschen Deutsch. Ich arbeite als Verkäufer. In meiner Freizeit spiele ich Fußball und lerne Deutsch.",
        "redemittel": [
@@ -1126,7 +1126,7 @@
         "سيارة صغيرة",
         "رومورك",
         "پيكالة كبيرة (Lastenrad)",
-        "طوبيس صغير"
+        "حافلة صغيرة"
        ],
        "a": 2,
        "why": "ein Lastenrad, mit dem sie größere Einkäufe transportiert.",
@@ -1168,7 +1168,7 @@
         "Möbelbörse: gebrauchte Schränke und Tische"
        ],
        "a": 0,
-       "why": "Hallenbad = مسبح، ومحلول فالويكاند.",
+       "why": "Hallenbad = مسبح، ومفتوح في عطلة نهاية الأسبوع.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen"
       },
@@ -1308,7 +1308,7 @@
         "kommt"
        ],
        "a": 0,
-       "why": "مع können الفعل فالمصدر فآخر الجملة.",
+       "why": "مع können الفعل في المصدر في آخر الجملة.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -1320,7 +1320,7 @@
         "nach"
        ],
        "a": 1,
-       "why": "zu Hause bleiben = يبقى فالدار.",
+       "why": "zu Hause bleiben = يبقى في البيت.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -1332,7 +1332,7 @@
         "schickt"
        ],
        "a": 1,
-       "why": "Könnten Sie + Infinitiv فآخر الجملة.",
+       "why": "Könnten Sie + Infinitiv في آخر الجملة.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -1344,7 +1344,7 @@
         "kein"
        ],
        "a": 0,
-       "why": "noch nicht = مازال ما…ش.",
+       "why": "noch nicht = ليس بعد.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -1392,7 +1392,7 @@
         "Dass"
        ],
        "a": 1,
-       "why": "شرط فالمستقبل → wenn.",
+       "why": "شرط في المستقبل → wenn.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -1428,7 +1428,7 @@
         "obwohl"
        ],
        "a": 0,
-       "why": "zu Hause = فالدار.",
+       "why": "zu Hause = في البيت.",
        "teil": 2,
        "teilTitle": "Lexik"
       },
@@ -1452,7 +1452,7 @@
         "Einen"
        ],
        "a": 0,
-       "why": "تناقض فبداية الجملة → Aber.",
+       "why": "تناقض في بداية الجملة → Aber.",
        "teil": 2,
        "teilTitle": "Lexik"
       },
@@ -1631,7 +1631,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "am Abend = فالعشية.",
+       "why": "am Abend = في المساء.",
        "teil": 2,
        "teilTitle": "Detailverstehen"
       },
@@ -1655,7 +1655,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "inklusive = داخلين فالثمن.",
+       "why": "inklusive = داخلان في الثمن.",
        "teil": 2,
        "teilTitle": "Detailverstehen"
       },
@@ -1852,7 +1852,7 @@
        "teil": 2,
        "teilTitle": "Über ein Thema sprechen",
        "title": "Teil 2 · Handy im Unterricht: erlauben oder verbieten?",
-       "prompt": "قدم الموضوع فجملة، قول رأيك، عطي حجتين، ومن بعد خاتمة. (حوالي دقيقة ونصف)",
+       "prompt": "قدّم الموضوع في جملة، قل رأيك، أعطِ حجتين، ثم خاتمة. (حوالي دقيقة ونصف)",
        "model": "Es geht um die Frage, ob Handys im Unterricht erlaubt sein sollten. Meiner Meinung nach sollte man Handys nur für Aufgaben benutzen. Einerseits kann man mit dem Handy Wörter übersetzen und Informationen suchen, andererseits stören Nachrichten den Unterricht. Ich finde, dass klare Regeln besser sind als ein totales Verbot. Deshalb wäre mein Vorschlag: Handys in der Pause, aber nicht während des Unterrichts.",
        "redemittel": [
         "Es geht um die Frage, ob …",
@@ -2085,7 +2085,7 @@
         "D"
        ],
        "a": 2,
-       "why": "C: مجاني + فالصباح.",
+       "why": "C: مجاني + في الصباح.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen"
       },
@@ -2098,7 +2098,7 @@
         "D"
        ],
        "a": 0,
-       "why": "A: أونلاين + مرتين فالسيمانة.",
+       "why": "A: أونلاين + مرتين في الأسبوع.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen"
       },
@@ -2111,7 +2111,7 @@
         "D"
        ],
        "a": 1,
-       "why": "B: تدريب على الترشح فنهار واحد.",
+       "why": "B: تدريب على الترشح في يوم واحد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen"
       },
@@ -2209,7 +2209,7 @@
         "Deshalb"
        ],
        "a": 1,
-       "why": "الفعل فالأخير = obwohl.",
+       "why": "الفعل في الآخر = obwohl.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -2269,7 +2269,7 @@
         "geprüft"
        ],
        "a": 1,
-       "why": "بعد nach كيجي اسم: die Prüfung.",
+       "why": "بعد nach يأتي اسم: die Prüfung.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -2281,7 +2281,7 @@
         "machen"
        ],
        "a": 2,
-       "why": "ohne … zu + Infinitiv فالأخير.",
+       "why": "ohne … zu + Infinitiv في الآخر.",
        "teil": 1,
        "teilTitle": "Grammatik"
       },
@@ -2353,7 +2353,7 @@
         "vor"
        ],
        "a": 1,
-       "why": "من بعد الأسبوع الثاني = nach der zweiten Woche.",
+       "why": "بعد الأسبوع الثاني = nach der zweiten Woche.",
        "teil": 2,
        "teilTitle": "Lexik"
       },
@@ -2484,7 +2484,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "gleichzeitig = فنفس الوقت.",
+       "why": "gleichzeitig = في الوقت نفسه.",
        "teil": 2,
        "teilTitle": "Detailverstehen"
       },
@@ -2537,7 +2537,7 @@
        "teilTitle": "Detailverstehen"
       },
       {
-       "q": "Teil 2 · Detailverstehen — الشغل فالدار مقسوم بين الجوج.",
+       "q": "Teil 2 · Detailverstehen — العمل في البيت مقسوم بين الاثنين.",
        "say": "Meine Frau arbeitet auch, deshalb teilen wir die Hausarbeit.",
        "opts": [
         "richtig — صحيح",
@@ -2561,7 +2561,7 @@
        "teilTitle": "Detailverstehen"
       },
       {
-       "q": "Teil 2 · Detailverstehen — الشخص باغي مسؤولية أكبر فالمستقبل.",
+       "q": "Teil 2 · Detailverstehen — الشخص يريد مسؤولية أكبر في المستقبل.",
        "say": "Für die Zukunft plane ich, mich als Teamleiter zu bewerben.",
        "opts": [
         "richtig — صحيح",
@@ -2715,7 +2715,7 @@
       {
        "id": "b2-s2",
        "title": "Teil 2: Diskussion",
-       "prompt": "النص: «Handys sollten in Schulen verboten werden. Studien zeigen, dass Schüler mit Handy unkonzentrierter arbeiten.» لخص النص فجوج جمل، عطي رأيك، ورد على الشريك.",
+       "prompt": "النص: «Handys sollten in Schulen verboten werden. Studien zeigen, dass Schüler mit Handy unkonzentrierter arbeiten.» لخّص النص في جملتين، أعطِ رأيك، وردّ على الشريك.",
        "model": "Der Text fordert ein Handyverbot in Schulen. Die Hauptaussage ist, dass Schüler mit Handy unkonzentrierter arbeiten. Ich sehe das teilweise anders. Einerseits stimmt es, dass Handys ablenken, das merke ich auch in meinem Kurs. Andererseits brauchen Jugendliche digitale Kompetenz, und die lernt man nicht, wenn man die Geräte einfach verbietet. Meiner Meinung nach wäre ein Kompromiss besser: Handys in den Pausen, aber nicht im Unterricht. Wichtig ist außerdem, dass die Regeln klar sind und für alle gleich gelten. Wie sehen Sie das?",
        "redemittel": [
         "Der Text fordert …",
@@ -2754,7 +2754,7 @@
    "level": "c1",
    "title": "نموذج امتحان telc C1 Hochschule",
    "sub": "telc Deutsch C1 Hochschule · نموذج ألمانيتي",
-   "desc": "امتحان تجريبي بنفس بنية telc Deutsch C1 Hochschule: Leseverstehen 3 Teile (24 سؤال، 48 نقطة)، Sprachbausteine (22 فراغ، 22 نقطة)، Hörverstehen 3 Teile (28 سؤال، 48 نقطة)، Schriftlicher Ausdruck مقالة 350 كلمة (48 نقطة)، Mündlicher Ausdruck 3 مهام (48 نقطة). المجموع 214 نقطة، والنجاح بـ60 فالمية من المجموع ومن كل شق. 90 دقيقة للقراءة والقواعد، 20 دقيقة راحة، 40 للسمع، و70 للكتابة.",
+   "desc": "امتحان تجريبي بنفس بنية telc Deutsch C1 Hochschule: Leseverstehen 3 Teile (24 سؤال، 48 نقطة)، Sprachbausteine (22 فراغ، 22 نقطة)، Hörverstehen 3 Teile (28 سؤال، 48 نقطة)، Schriftlicher Ausdruck مقالة 350 كلمة (48 نقطة)، Mündlicher Ausdruck 3 مهام (48 نقطة). المجموع 214 نقطة، والنجاح بـ60 في المئة من المجموع ومن كل شق. 90 دقيقة للقراءة والقواعد، 20 دقيقة راحة، 40 للسمع، و70 للكتابة.",
    "format": "telc Deutsch C1 Hochschule",
    "duration": 200,
    "items": 74,
@@ -3178,7 +3178,7 @@
         "würden"
        ],
        "a": 0,
-       "why": "Passiv مع modalverb: abgeschlossen werden (المصدر فالأخير).",
+       "why": "Passiv مع modalverb: abgeschlossen werden (المصدر في الآخر).",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik"
       },
@@ -3243,7 +3243,7 @@
         "statt"
        ],
        "a": 0,
-       "why": "nahelegen, etwas zu tun: الفعل فالمصدر بـzu.",
+       "why": "nahelegen, etwas zu tun: الفعل في المصدر بـzu.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik"
       },
@@ -3501,9 +3501,9 @@
        "q": "2. ماذا حدث في الإنتاجية؟",
        "say": "Interviewerin: Und die Produktivität? — Ostrowski: Wir haben sie gemessen, monatlich, über achtzehn Monate. Die Produktion pro Kopf ist um neun Prozent gestiegen. Das klingt nach wenig, ist aber erheblich, weil wir vorher zwei Jahre Stagnation hatten.",
        "opts": [
-        "زادت بـ9 فالمية",
+        "زادت بـ9 في المئة",
         "بقيت كما كانت",
-        "نقصات بـ9 فالمية"
+        "نقصت بـ9 في المئة"
        ],
        "a": 0,
        "why": "um neun Prozent gestiegen.",
@@ -3553,8 +3553,8 @@
        "q": "6. ماذا تقول عن Krankheitsquote؟",
        "say": "Ostrowski: Die Krankheitstage sind um dreißig Prozent gesunken. Das ist der Effekt, der uns selbst überrascht hat. Allerdings stieg die Zahl der kurzen Erkrankungen, während die langen zurückgingen.",
        "opts": [
-        "نقصو بـ30 فالمية",
-        "زادو بـ30 فالمية",
+        "نقصوا بـ30 في المئة",
+        "زادوا بـ30 في المئة",
         "لم يتغير"
        ],
        "a": 0,
@@ -3675,7 +3675,7 @@
         "حوالي 5 سنوات"
        ],
        "a": 0,
-       "why": "etwa dreißig Jahren مقابل hundert Jahre فال countryside.",
+       "why": "etwa dreißig Jahren مقابل hundert Jahre في الريف.",
        "teil": 3,
        "teilTitle": "Informationstransfer"
       },
@@ -3800,7 +3800,7 @@
      "minutes": 16,
      "points": 48,
      "teile": 2,
-     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة (زواج). Teil 1A: Präsentation على موضوع من جوج (6 نقط). Teil 1B: تلخيص عرض الشريك + أسئلة (4 نقط). Teil 2: مناقشة اقتباس (6 نقط). و32 نقطة على الجودة اللغوية فالمجموع. هنا تدريب: سمع النموذج، من بعد عاود بصوتك وقارن.",
+     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة (في ثنائيات). Teil 1A: Präsentation على موضوع من موضوعين (6 نقط). Teil 1B: تلخيص عرض الشريك + أسئلة (4 نقط). Teil 2: مناقشة اقتباس (6 نقط). و32 نقطة على الجودة اللغوية في المجموع. هنا تدريب: استمع إلى النموذج، ثم أعد بصوتك وقارن.",
      "tasks": [
       {
        "id": "c1-s1a",
