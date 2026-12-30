@@ -22,7 +22,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro. Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B. Am nächsten Tag fuhr Ali mit der U-Bahn dorthin. Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an. Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte. Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner. Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof. Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub. Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift. Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise. Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal. Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät. Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
-   "translation_ar": "كان ديسمبر في برلين، وكان علي يتجمد من البرد. في السوق المستعمل اشترى معطفاً قديماً باثني عشر يورو. في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الشقة 4B. في اليوم التالي ذهب علي بالمترو إلى هناك. امرأة كبيرة فتحت الباب. اسمها السيدة بيرغر، ونظرت إليه بعينين متعبتين. أعطاها علي المفتاح. سكتت المرأة تماماً. بدأت يدها ترتجف. قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. هذا المعطف كان له. تخلّصت من المعطف دون أن أنظر في الجيوب. الورشة ما زالت موجودة، تحت في الفناء. نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار. على الطاولة كان مقعد صغير، نصف مصنوع. بجانبه مبرد وقلم رصاص قديم. كان علي يعمل في النجارة من قبل. قال بصوت خافت: أستطيع أن أكمله. بقيت المرأة تنظر إليه مدة. ثم ابتسمت أول مرة. بعد أسبوعين، أصبح المقعد في صالونها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى المساء. بقي علي يلبس المعطف كثيراً. ولكن في تلك الليلة لم يعد غريباً.",
+   "translation_ar": "كان ذلك في ديسمبر في برلين، وكان علي يشعر بالبرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو. وفي البيت وجد في الجيب مفتاحاً صغيراً، ومعه ورقة معلّقة: ليندنشتراسه 12، الشقة 4B. في اليوم التالي ذهب علي بالمترو إلى هناك. امرأة كبيرة فتحت الباب. اسمها السيدة بيرغر، ونظرت إليه بعينين متعبتين. أعطاها علي المفتاح. سكتت المرأة تماماً. بدأت يدها ترتجف. قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. وهذا المعطف كان معطفه. تبرّعت بالمعطف دون أن أنظر في الجيوب. والورشة ما زالت هناك، في الفناء. نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار. على الطاولة كان مقعد خشبي صغير، نصف منتهٍ. وبجانبه مِسحج وقلم رصاص. كان علي يعمل في النجارة من قبل. قال بصوت خافت: أستطيع أن أكمله. بقيت المرأة تنظر إليه مدة. ثم ابتسمت أول مرة. بعد أسبوعين، صار المقعد في صالونها. وأعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر. بقي علي يلبس المعطف كثيراً. ولكن في تلك الليلة لم يعد غريباً.",
    "vocab": [
     {
      "de": "der Mantel",
@@ -79,13 +79,13 @@
      "start": 3.2,
      "end": 13.04,
      "de": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-     "ar": "كان ديسمبر في برلين، وكان علي يتجمد من البرد. في السوق المستعمل اشترى معطفاً قديماً باثني عشر يورو."
+     "ar": "كان ذلك في ديسمبر في برلين، وكان علي يشعر بالبرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو."
     },
     {
      "start": 13.34,
      "end": 23.76,
      "de": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-     "ar": "في البيت وجد في الجيب مفتاحاً صغيراً. معلّقة معه ورقة: ليندِنشتراسه 12، الشقة 4B."
+     "ar": "وفي البيت وجد في الجيب مفتاحاً صغيراً، ومعه ورقة معلّقة: ليندنشتراسه 12، الشقة 4B."
     },
     {
      "start": 24.056,
@@ -109,13 +109,13 @@
      "start": 44.18,
      "end": 54.26,
      "de": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-     "ar": "قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. هذا المعطف كان له."
+     "ar": "قالت: هذا المفتاح مفتاح زوجي. مات قبل ثلاث سنوات. وهذا المعطف كان معطفه."
     },
     {
      "start": 54.56,
      "end": 63.58,
      "de": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-     "ar": "تخلّصت من المعطف دون أن أنظر في الجيوب. الورشة ما زالت موجودة، تحت في الفناء."
+     "ar": "تبرّعت بالمعطف دون أن أنظر في الجيوب. والورشة ما زالت هناك، في الفناء."
     },
     {
      "start": 63.884,
@@ -127,7 +127,7 @@
      "start": 73.424,
      "end": 81.7,
      "de": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
-     "ar": "على الطاولة كان مقعد صغير، نصف مصنوع. بجانبه مبرد وقلم رصاص قديم."
+     "ar": "على الطاولة كان مقعد خشبي صغير، نصف منتهٍ. وبجانبه مِسحج وقلم رصاص."
     },
     {
      "start": 82.004,
@@ -145,7 +145,7 @@
      "start": 97.1,
      "end": 106.44,
      "de": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-     "ar": "بعد أسبوعين، أصبح المقعد في صالونها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى المساء."
+     "ar": "بعد أسبوعين، صار المقعد في صالونها. وأعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر."
     },
     {
      "start": 106.736,
@@ -177,7 +177,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten. Morgen hatte er ein Vorstellungsgespräch. Er durfte diesen Zug nicht verpassen. Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit. Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf. Sie kamen zusammen am Gleis an. Die Türen waren schon zu. Karim schloss die Augen. Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal. Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet. Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten. Und wo willst du morgen hin, fragte sie. Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr. Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster. Am nächsten Tag saß Karim im Büro. Die Tür ging auf. Nina kam herein. Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
-   "translation_ar": "كانت الساعة 23:35. جرى كريم إلى المحطة. القطار الأخير إلى هامبورغ كان سيمشي في خمس دقائق. غداً لديه مقابلة عمل. لم يكن مسموحاً له أن يفوّت هذا القطار. عند الباب سقطت محفظته من الجيب. أخذتها هبّة ريح. قالت امرأة: توقف! جرت خلف المحفظة وأخذتها. وصلا معاً إلى الرصيف. كانت الأبواب مغلقة. أغمض كريم عينيه. ثم رآهما رجل بالزي الرسمي وفتح لهما الباب مرة أخرى. جلسا في مقعديهما. قال كريم: شكراً. أنت أنقذت حياتي. ضحكت المرأة. اسمها نينا، وشربا قهوة من الماكينة. سألته: وإلى أين ستذهب غداً؟ إلى نورتليخت ديزاين. لديّ مقابلة. أريد هذه الوظيفة كثيراً. لم تقل نينا شيئاً. فقط ابتسمت وبقيت تنظر من النافذة. في اليوم التالي، كان كريم جالساً في المكتب. انفتح الباب. دخلت نينا. قالت: قلت لك إننا سنلتقي غداً. مرحباً بك في الفريق.",
+   "translation_ar": "كانت الساعة 23:35. جرى كريم إلى المحطة. القطار الأخير إلى هامبورغ كان سيمشي في خمس دقائق. غداً لديه مقابلة عمل. لم يكن مسموحاً له أن يفوّت هذا القطار. عند الباب سقطت تذكرته من الجيب. وأخذتها هبّة ريح. صاحت امرأة: توقف! وجرت خلف التذكرة والتقطتها. وصلا معاً إلى الرصيف. كانت الأبواب مغلقة. أغمض كريم عينيه. ثم رآهما رجل بالزي الرسمي وفتح لهما الباب مرة أخرى. جلسا في مقعديهما. قال كريم: شكراً لك. لقد أنقذت حياتي. ضحكت المرأة. اسمها نينا، وشربا قهوة من الماكينة. سألته: وإلى أين ستذهب غداً؟ إلى نورتليخت ديزاين. لديّ مقابلة. أريد هذه الوظيفة كثيراً. لم تقل نينا شيئاً. فقط ابتسمت وبقيت تنظر من النافذة. في اليوم التالي، كان كريم جالساً في المكتب. انفتح الباب. دخلت نينا. قالت: قلت لك إننا سنلتقي غداً. مرحباً بك في الفريق.",
    "vocab": [
     {
      "de": "der Zug",
@@ -246,13 +246,13 @@
      "start": 22.952,
      "end": 30.01,
      "de": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
-     "ar": "عند الباب سقطت محفظته من الجيب. أخذتها هبّة ريح."
+     "ar": "عند الباب سقطت تذكرته من الجيب. وأخذتها هبّة ريح."
     },
     {
      "start": 30.308,
      "end": 37.27,
      "de": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-     "ar": "قالت امرأة: توقف! جرت خلف المحفظة وأخذتها."
+     "ar": "صاحت امرأة: توقف! وجرت خلف التذكرة والتقطتها."
     },
     {
      "start": 37.568,
@@ -270,7 +270,7 @@
      "start": 52.28,
      "end": 60.85,
      "de": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
-     "ar": "جلسا في مقعديهما. قال كريم: شكراً. أنت أنقذت حياتي."
+     "ar": "جلسا في مقعديهما. قال كريم: شكراً لك. لقد أنقذت حياتي."
     },
     {
      "start": 61.148,
@@ -332,7 +332,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber. Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete. Herr Sahli nahm das Paket mit. Es war schwer und klapperte leise. Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht. Er fragte im Haus. Frau Weber liegt im Krankenhaus, sagte ein Nachbar. Herr Sahli packte das Paket in eine Tasche und fuhr mit dem Bus. Frau Weber lag im Bett und sah müde aus. Ein Paket, sagte sie. Ich habe nichts bestellt. Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel. Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig. Warum vierundzwanzig, fragte Herr Sahli. Für jedes Zimmer hier. Er weiß, dass ich mit allen rede. Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen. Als er ging, sagte eine Frau am Fenster: Der Herr aus dem dritten Stock ist ein guter Mensch. Das Paket war nie für ihn. Aber dieser Tag war der beste seit langem.",
-   "translation_ar": "السيد سحلي كان يسكن في الطابق الثالث. فوقه كانت تسكن السيدة فيبر. يوم الاثنين قرع عامل التوصيل الجرس. الطرد للسيدة فيبر. لم يفتح أحد. أخذه السيد سحلي معه. كان ثقيلاً ويُصدر قرقعة خفيفة. في المساء لم يكن هناك ضوء في بيت السيدة فيبر. ولا حتى يوم الثلاثاء. سأل في العمارة. قال جار: السيدة فيبر راقدة في المستشفى. وضع السيد سحلي الطرد في حقيبة وصعد إلى الحافلة. كانت السيدة فيبر راقدة في المستشفى وتبدو متعبة. قالت: طرد؟ أنا لم أطلب شيئاً. فتحت الكرتونة ببطء. في الداخل كانت طيور صغيرة كثيرة من الخشب. قالت: ابني نجّار. كل عام يرسل لي طيراً. هذه السنة وصلت أربعة وعشرين. سألها السيد سحلي: لماذا أربعة وعشرين؟ لكل بيت هنا. يعرف أنني أتحدث مع الجميع. في المساء وزّع السيد سحلي الطيور. كل بيت أخذ واحداً. عندما كان ذاهباً، قالت امرأة من النافذة: سيد الطابق الثالث رجل طيب. الطرد لم يكن له أبداً. ولكن هذا اليوم كان أفضل يوم منذ مدة.",
+   "translation_ar": "كان السيد سحلي يسكن في الطابق الثالث. فوقه كانت تسكن السيدة فيبر. يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. ولم يفتح أحد. أخذه السيد سحلي معه. كان ثقيلاً ويُصدر قرقعة خفيفة. في المساء لم يكن في شقة السيدة فيبر ضوء. ولا يوم الثلاثاء أيضاً. سأل في العمارة. قال جار: السيدة فيبر راقدة في المستشفى. وضع السيد سحلي الطرد في حقيبة وركب الحافلة. كانت السيدة فيبر راقدة في المستشفى وتبدو متعبة. قالت: طرد؟ أنا لم أطلب شيئاً. فتحت الكرتونة ببطء. في الداخل كانت طيور صغيرة كثيرة من الخشب. قالت: ابني نجّار. كل عام يرسل لي طيراً. وهذه السنة وصلت أربعة وعشرين طيراً. سألها السيد سحلي: لماذا أربعة وعشرين؟ لكل بيت هنا. يعرف أنني أتحدث مع الجميع. بعد الظهر وزّع السيد سحلي الطيور. وكل شقة أخذت واحداً. عندما كان ذاهباً، قالت امرأة من النافذة: سيد الطابق الثالث رجل طيب. الطرد لم يكن له أبداً. ولكن هذا اليوم كان أفضل يوم منذ مدة.",
    "vocab": [
     {
      "de": "das Paket",
@@ -395,7 +395,7 @@
      "start": 9.644,
      "end": 17.83,
      "de": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
-     "ar": "يوم الاثنين قرع عامل التوصيل الجرس. الطرد لالسيدة فيبر. لم يفتح أحد."
+     "ar": "يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. ولم يفتح أحد."
     },
     {
      "start": 18.128,
@@ -407,7 +407,7 @@
      "start": 25.004,
      "end": 32.25,
      "de": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
-     "ar": "في المساء لم يكن ضوء في بيت السيدة فيبر. ولا حتى يوم الثلاثاء."
+     "ar": "في المساء لم يكن في شقة السيدة فيبر ضوء. ولا يوم الثلاثاء أيضاً."
     },
     {
      "start": 32.552,
@@ -419,7 +419,7 @@
      "start": 40.196,
      "end": 45.33,
      "de": "Herr Sahli packte das Paket in eine Tasche und fuhr mit dem Bus.",
-     "ar": "وضع السيد سحلي الطرد في حقيبة وصعد إلى الحافلة."
+     "ar": "وضع السيد سحلي الطرد في حقيبة وركب الحافلة."
     },
     {
      "start": 45.632,
@@ -437,7 +437,7 @@
      "start": 62.504,
      "end": 72.66,
      "de": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-     "ar": "قالت: ابني نجّار. كل عام يرسل لي طيراً. هذه السنة وصلت أربعة وعشرين."
+     "ar": "قالت: ابني نجّار. كل عام يرسل لي طيراً. وهذه السنة وصلت أربعة وعشرين طيراً."
     },
     {
      "start": 72.956,
@@ -455,7 +455,7 @@
      "start": 84.236,
      "end": 91.44,
      "de": "Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen.",
-     "ar": "في المساء وزّع السيد سحلي الطيور. كل بيت أخذ واحداً."
+     "ar": "بعد الظهر وزّع السيد سحلي الطيور. وكل شقة أخذت واحداً."
     },
     {
      "start": 91.736,
@@ -480,7 +480,7 @@
   {
    "id": "der-hund",
    "title_de": "Der Hund vor der Bäckerei",
-   "title_ar": "الكلب الذي أمام المخبزة",
+   "title_ar": "الكلب أمام المخبزة",
    "kicker_ar": "قصة قصيرة · A2–B1",
    "level": "A2–B1",
    "duration_s": 118.0,
@@ -493,7 +493,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei. Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder. Niemand wusste, wo er wohnte. Aber jeden Tag um Viertel nach sieben war er da. Am Dienstag kam der Hund nicht. Der Bäcker wartete und schaute auf die Straße. Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise. Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte. Die Tür war verschlossen. Der Bäcker klingelte. Nichts. Aber im Haus hörte er ein leises Geräusch. Er rief die Feuerwehr. Die Männer öffneten die Tür sehr schnell. Im Flur lag ein alter Mann auf dem Boden. Er war seit dem Morgen allein und konnte nicht aufstehen. Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max. Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden. Eine Woche später kam der Hund wieder. Aber diesmal nicht allein. Otto ging langsam, und Max ging neben ihm. Der Bäcker lachte und schnitt zwei Stück Brot. Seitdem kommen sie jeden Morgen. Und das Brot ist immer für zwei.",
-   "translation_ar": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبزة. كان ينتظر بهدوء. كان الفرّان يعطيه قطعة خبز، والكلب يمشي. لم يكن أحد يعرف أين يسكن. ولكن كل يوم في السابعة والربع كان موجوداً. يوم الثلاثاء لم يأتِ الكلب. بقي الفرّان ينتظر وينظر في الزقاق. في الثامنة أغلق المخبزة مبكراً. قال بهدوء: أين أنت؟ ذهب إلى أسفل الزقاق. في النهاية وجده. كان الكلب جالساً أمام بيت قديم وينبح. كان الباب مغلقاً. قرع الفرّان الجرس. لا شيء. ولكن سمع صوتاً خفيفاً في الداخل. اتصل بالحماية المدنية. فتح الرجال الباب بسرعة. في الممر كان رجل كبير راقداً على الأرض. كان وحده منذ الصباح ولم يكن قادراً على النهوض. الرجل اسمه أوتو. كان يسكن هناك مع كلبه ماكس. في المستشفى قال أوتو: ماكس هو الذي وجدني. لولاه لكنت ما زلت على الأرض. بعد أسبوع رجع الكلب. ولكن هذه المرة ليس وحده. كان أوتو يمشي ببطء، وماكس بجانبه. ضحك الفرّان وقطع قطعتَي خبز. منذ ذلك الوقت يأتون كل صباح. والخبز دائماً لاثنين.",
+   "translation_ar": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبزة. كان ينتظر بهدوء. وكان الفرّان يعطيه قطعة خبز، ثم ينصرف الكلب. لم يكن أحد يعرف أين يسكن. ولكن كل يوم في السابعة والربع كان موجوداً. يوم الثلاثاء لم يأتِ الكلب. بقي الفرّان ينتظر وينظر إلى الشارع. في الثامنة أغلق المخبزة مبكراً. قال بهدوء: أين أنت؟ نزل الشارع. وأخيراً وجده. كان الكلب جالساً أمام بيت قديم وينبح. كان الباب مغلقاً. قرع الفرّان الجرس. لا شيء. ولكن سمع صوتاً خفيفاً في الداخل. اتصل بالمطافئ. وفتح الرجال الباب بسرعة كبيرة. في الممر كان رجل كبير راقداً على الأرض. كان وحده منذ الصباح ولم يكن قادراً على النهوض. الرجل اسمه أوتو. كان يسكن هناك مع كلبه ماكس. في المستشفى قال أوتو: ماكس هو الذي وجدني. لولاه لكنت ما زلت على الأرض. بعد أسبوع رجع الكلب. ولكن هذه المرة ليس وحده. كان أوتو يمشي ببطء، وماكس بجانبه. ضحك الفرّان وقطع قطعتَي خبز. منذ ذلك الوقت يأتون كل صباح. والخبز دائماً لاثنين.",
    "vocab": [
     {
      "de": "die Bäckerei",
@@ -556,7 +556,7 @@
      "start": 9.356,
      "end": 16.87,
      "de": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
-     "ar": "كان ينتظر بهدوء. كان الفرّان يعطيه قطعة خبز، والكلب يمشي."
+     "ar": "كان ينتظر بهدوء. وكان الفرّان يعطيه قطعة خبز، ثم ينصرف الكلب."
     },
     {
      "start": 17.168,
@@ -568,7 +568,7 @@
      "start": 25.148,
      "end": 32.56,
      "de": "Am Dienstag kam der Hund nicht. Der Bäcker wartete und schaute auf die Straße.",
-     "ar": "يوم الثلاثاء لم يأتِ الكلب. بقي الفرّان ينتظر وينظر في الزقاق."
+     "ar": "يوم الثلاثاء لم يأتِ الكلب. بقي الفرّان ينتظر وينظر إلى الشارع."
     },
     {
      "start": 32.864,
@@ -580,7 +580,7 @@
      "start": 40.436,
      "end": 50.01,
      "de": "Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte.",
-     "ar": "ذهب إلى أسفل الزقاق. في النهاية وجده. كان الكلب جالساً أمام بيت قديم وينبح."
+     "ar": "نزل الشارع. وأخيراً وجده. كان الكلب جالساً أمام بيت قديم وينبح."
     },
     {
      "start": 50.312,
@@ -592,7 +592,7 @@
      "start": 61.22,
      "end": 67.39,
      "de": "Er rief die Feuerwehr. Die Männer öffneten die Tür sehr schnell.",
-     "ar": "اتصل بالحماية المدنية. فتح الرجال الباب بسرعة."
+     "ar": "اتصل بالمطافئ. وفتح الرجال الباب بسرعة كبيرة."
     },
     {
      "start": 67.688,
@@ -641,7 +641,7 @@
   {
    "id": "der-eistee",
    "title_de": "Der Eistee am Kanal",
-   "title_ar": "شاي بارد عند الساقية",
+   "title_ar": "شاي مثلج عند القناة",
    "kicker_ar": "قصة قصيرة · A2",
    "level": "A2",
    "duration_s": 104.2,
@@ -654,7 +654,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk. Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis. Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht. Der Mann sitzt auf der Bank am Wasser und trinkt langsam. Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia. Sie gibt ihm immer mehr Eis. Er sagt nichts. Eines Tages regnet es. Der Mann steht im Regen und wartet. Nadia ruft: Kommen Sie rein! Sie werden ganz nass! Er ist nass. Sie gibt ihm ein Handtuch und einen Eistee ohne Eis. Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack. Am nächsten Tag steht der Becher zehn Minuten in der Sonne. Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber. Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-   "translation_ar": "يوليوز في كولونيا. عند الساقية الحر قاتل. نادية تعمل في كشك صغير. كل يوم مع الثالثة يأتي رجل. يقول: شاي بارد، من فضلك. بدون ثلج. نادية تضحك في سرها. شاي بارد بدون ثلج؟ لماذا؟ لا تسأله. الرجل يجلس على المقعد عند الماء ويشرب ببطء. لم يقل شكراً أبداً. نادية تفكر: ربما هو حزين. تزيد له الثلج دائماً. وهو لا يقول شيئاً. في أحد الأيام بدأ المطر. الرجل واقف في المطر وينتظر. نادية نادت: ادخل! سيمر الماء! كان مبلولاً. أعطته منشفة وشاياً بارداً بدون ثلج. ثم قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم. في اليوم التالي، بقي الكأس عشر دقائق في الشمس. الشاي بارد، ولكن ليس مثلجاً. قال السيد فيبر: هذا أفضل شاي في كولونيا. في غشت جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
+   "translation_ar": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير. كل يوم في الثالثة يأتي رجل. يقول: شاي مثلج من فضلك. بدون ثلج. تجد نادية في ذلك طرافة. شاي مثلج بدون ثلج؟ لماذا؟ لكنها لا تسأل. يجلس الرجل على المقعد قرب الماء ويشرب ببطء. لا يقول شكراً أبداً. ربما هو حزين، تفكر نادية. تضع له مزيداً من الثلج في كل مرة. ولا يقول شيئاً. في أحد الأيام أمطرت. يقف الرجل في المطر وينتظر. تنادي نادية: ادخل! ستبتلّ تماماً! إنه مبتل. تعطيه منشفة وشاياً مثلجاً بدون ثلج. حينها يقول: شكراً. أسناني حساسة. لكنني أحب الطعم. في اليوم التالي يبقى الكأس عشر دقائق في الشمس. الشاي بارد لكنه ليس مثلجاً. هذا أفضل شاي مثلج في كولونيا، يقول السيد فيبر. في أغسطس يجلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. ويعرف اسمها.",
    "vocab": [
     {
      "de": "der Kiosk",
@@ -711,79 +711,79 @@
      "start": 3.2,
      "end": 12.44,
      "de": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
-     "ar": "يوليوز في كولونيا. عند الساقية الحر قاتل. نادية تعمل في كشك صغير."
+     "ar": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير."
     },
     {
      "start": 12.74,
      "end": 21.6,
      "de": "Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis.",
-     "ar": "كل يوم مع الثالثة يأتي رجل. يقول: شاي بارد، من فضلك. بدون ثلج."
+     "ar": "كل يوم في الثالثة يأتي رجل. يقول: شاي مثلج من فضلك. بدون ثلج."
     },
     {
      "start": 21.9,
      "end": 30.78,
      "de": "Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht.",
-     "ar": "نادية تضحك في سرها. شاي بارد بدون ثلج؟ لماذا؟ لا تسأله."
+     "ar": "تجد نادية في ذلك طرافة. شاي مثلج بدون ثلج؟ لماذا؟ لكنها لا تسأل."
     },
     {
      "start": 31.08,
      "end": 35.9,
      "de": "Der Mann sitzt auf der Bank am Wasser und trinkt langsam.",
-     "ar": "الرجل يجلس على المقعد عند الماء ويشرب ببطء."
+     "ar": "يجلس الرجل على المقعد قرب الماء ويشرب ببطء."
     },
     {
      "start": 36.2,
      "end": 42.8,
      "de": "Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia.",
-     "ar": "لم يقل شكراً أبداً. نادية تفكر: ربما هو حزين."
+     "ar": "لا يقول شكراً أبداً. ربما هو حزين، تفكر نادية."
     },
     {
      "start": 43.1,
      "end": 48.07,
      "de": "Sie gibt ihm immer mehr Eis. Er sagt nichts.",
-     "ar": "تزيد له الثلج دائماً. وهو لا يقول شيئاً."
+     "ar": "تضع له مزيداً من الثلج في كل مرة. ولا يقول شيئاً."
     },
     {
      "start": 48.37,
      "end": 54.82,
      "de": "Eines Tages regnet es. Der Mann steht im Regen und wartet.",
-     "ar": "في أحد الأيام بدأ المطر. الرجل واقف في المطر وينتظر."
+     "ar": "في أحد الأيام أمطرت. يقف الرجل في المطر وينتظر."
     },
     {
      "start": 55.12,
      "end": 60.91,
      "de": "Nadia ruft: Kommen Sie rein! Sie werden ganz nass!",
-     "ar": "نادية نادت: ادخل! سيمر الماء!"
+     "ar": "تنادي نادية: ادخل! ستبتلّ تماماً!"
     },
     {
      "start": 61.21,
      "end": 67.81,
      "de": "Er ist nass. Sie gibt ihm ein Handtuch und einen Eistee ohne Eis.",
-     "ar": "كان مبلولاً. أعطته منشفة وشاياً بارداً بدون ثلج."
+     "ar": "إنه مبتل. تعطيه منشفة وشاياً مثلجاً بدون ثلج."
     },
     {
      "start": 68.11,
      "end": 76.94,
      "de": "Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack.",
-     "ar": "ثم قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم."
+     "ar": "حينها يقول: شكراً. أسناني حساسة. لكنني أحب الطعم."
     },
     {
      "start": 77.24,
      "end": 82.21,
      "de": "Am nächsten Tag steht der Becher zehn Minuten in der Sonne.",
-     "ar": "في اليوم التالي، بقي الكأس عشر دقائق في الشمس."
+     "ar": "في اليوم التالي يبقى الكأس عشر دقائق في الشمس."
     },
     {
      "start": 82.51,
      "end": 90.81,
      "de": "Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber.",
-     "ar": "الشاي بارد، ولكن ليس مثلجاً. قال السيد فيبر: هذا أفضل شاي في كولونيا."
+     "ar": "الشاي بارد لكنه ليس مثلجاً. هذا أفضل شاي مثلج في كولونيا، يقول السيد فيبر."
     },
     {
      "start": 91.11,
      "end": 101.19,
      "de": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-     "ar": "في غشت جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها."
+     "ar": "في أغسطس يجلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. ويعرف اسمها."
     }
    ],
    "credits": {
@@ -809,7 +809,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig. Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis. Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen. Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln? Oder vier große Karotten? Omas Handschrift ist wirklich schwer. Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher. Tim kauft zwanzig Karotten. Die Suppe ist orange und süß. Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe! Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa. Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig! Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen. Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen. Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-   "translation_ar": "الجدة روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ. الجدة تطبخ دائماً حساءها الشهير بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حساء وحلوى. أراد أن يطبخ الحساء للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط الجدة صعب حقاً. اتصل بأخوته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبح الحساء برتقالياً وحلواً. مع السادسة جاءت العائلة. قال عمه بيتر: هذا ليس حساء البطاطا! ضحك الجميع. احمرّ وجه تيم. ثم جاءت الجدة روزا. نظرت في القدر وضحكت: وصفة حساء الجزر! الصفحة أربعين! قال تيم بصوت خافت: أريد أن أطبخ حساء البطاطا. لم أستطع قراءة خطك. أرته الجدة الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحساء لذيذ كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
+   "translation_ar": "الجدة روزا ستبلغ الثمانين. والعائلة ستقيم حفلة في ليبزيغ. الجدة تطبخ دائماً حساءها الشهير بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المطبخ: روزا. حساء وحلوى. أراد أن يطبخ الحساء للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط الجدة صعب حقاً. اتصل بأخته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبح الحساء برتقالياً وحلواً. مع السادسة جاءت العائلة. قال عمه بيتر: هذا ليس حساء البطاطا! ضحك الجميع. احمرّ وجه تيم. ثم جاءت الجدة روزا. نظرت في القدر وضحكت: وصفة حساء الجزر! الصفحة أربعين! قال تيم بصوت خافت: أردت أن أطبخ حساء البطاطا. لم أستطع قراءة خطك. أرته الجدة الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحساء لذيذ كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
    "vocab": [
     {
      "de": "das Rezept",
@@ -866,7 +866,7 @@
      "start": 3.2,
      "end": 10.14,
      "de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-     "ar": "الجدة روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ."
+     "ar": "الجدة روزا ستبلغ الثمانين. والعائلة ستقيم حفلة في ليبزيغ."
     },
     {
      "start": 10.44,
@@ -878,7 +878,7 @@
      "start": 18.2,
      "end": 25.88,
      "de": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
-     "ar": "يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حساء وحلوى."
+     "ar": "يوم السبت وجد تيم كرّاسة في المطبخ: روزا. حساء وحلوى."
     },
     {
      "start": 26.18,
@@ -896,7 +896,7 @@
      "start": 40.48,
      "end": 48.6,
      "de": "Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher.",
-     "ar": "اتصل بأخوته. قالت ميا: جزر! بلا شك."
+     "ar": "اتصل بأخته. قالت ميا: جزر! بلا شك."
     },
     {
      "start": 48.9,
@@ -926,7 +926,7 @@
      "start": 79.18,
      "end": 87.51,
      "de": "Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen.",
-     "ar": "قال تيم بصوت خافت: أريد أن أطبخ حساء البطاطا. لم أستطع قراءة خطك."
+     "ar": "قال تيم بصوت خافت: أردت أن أطبخ حساء البطاطا. لم أستطع قراءة خطك."
     },
     {
      "start": 87.81,
@@ -951,7 +951,7 @@
   {
    "id": "die-erste-schicht",
    "title_de": "Die erste Schicht",
-   "title_ar": "أول شيفت",
+   "title_ar": "أول نوبة عمل",
    "kicker_ar": "قصة قصيرة · B1",
    "level": "B1",
    "duration_s": 104.7,
@@ -964,7 +964,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden. Die Arbeit beginnt um vier. Am ersten Tag ist er zehn Minuten zu früh. Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen. Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell. Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker. Dann klingelt eine Kundin an der Tür und er vergisst den Wecker. Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz. Er könnte sie in den Müll werfen. Frau Ott würde es vielleicht nicht merken. Aber er geht zu ihr und sagt: Es tut mir leid. Ich habe den Wecker vergessen. Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken. Sie arbeiten zusammen, bis es hell wird. Mert stellt drei Wecker. Um sieben stehen die neuen Brötchen warm im Regal. Die erste Kundin ist eine alte Frau. Um acht kommt Merts Mutter. Frau Ott sagt: Der erste Tag war schwer. Aber er ist geblieben.",
-   "translation_ar": "ميرت عمره اثنان وعشرون عاماً ولديه وظيفة جديدة في مخبزة في درسدن. العمل يبدأ مع الرابعة. أول يوم جاء عشر دقائق قبل الوقت. صاحبة المخبزة اسمها السيدة أوت. فقط قالت: اغسل يديك. ثم بدأ. أرته العجين، الفرن والصواني. شرحت كل شيء بسرعة. مع الرابعة والنصف كان عليه أن يُدخل الخبز إلى الفرن. ضبط منبّهاً. ثم قرعت إحدى الزبونات الباب ونسي المنبّه. بعد عشرين دقيقة، أصبحت الرائحة رائحة محروق. ستون خبزة أصبحت سوداء. يمكنه أن يرميها في القمامة. ربما لا تلاحظ السيدة أوت. ولكنه ذهب إليها وقال: عفواً. نسيت المنبّه. نظرت إليه السيدة أوت مدة: من لا يحرق شيئاً لا يطبخ أبداً. عملا معاً حتى طلعت الشمس. ضبط ميرت ثلاثة منبّهات. مع السابعة، الخبز الجديد ساخن في الرف. أول زبونة امرأة كبيرة. مع الثامنة جاءت أمه. قالت السيدة أوت: أول يوم كان صعباً. ولكن بقي.",
+   "translation_ar": "ميرت عمره اثنان وعشرون عاماً ولديه وظيفة جديدة في مخبزة في درسدن. العمل يبدأ في الرابعة. وفي أول يوم جاء عشر دقائق قبل الوقت. صاحبة المخبزة اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ. أرته العجين، الفرن والصواني. شرحت كل شيء بسرعة. مع الرابعة والنصف كان عليه أن يُدخل الخبز إلى الفرن. ضبط منبّهاً. ثم قرعت إحدى الزبونات الباب ونسي المنبّه. بعد عشرين دقيقة، أصبحت الرائحة رائحة محروق. ستون خبزة أصبحت سوداء. يمكنه أن يرميها في القمامة. ربما لا تلاحظ السيدة أوت. ولكنه ذهب إليها وقال: عفواً. نسيت المنبّه. نظرت إليه السيدة أوت طويلاً: من لا يحرق شيئاً لم يخبز قط. عملا معاً حتى طلعت الشمس. ميرت ضبط ثلاثة منبّهات. مع السابعة، الخبز الجديد ساخن في الرف. أول زبونة امرأة كبيرة. مع الثامنة جاءت أمه. قالت السيدة أوت: أول يوم كان صعباً. ولكن بقي.",
    "vocab": [
     {
      "de": "die Schicht",
@@ -1027,13 +1027,13 @@
      "start": 10.05,
      "end": 17.54,
      "de": "Die Arbeit beginnt um vier. Am ersten Tag ist er zehn Minuten zu früh.",
-     "ar": "العمل يبدأ مع الرابعة. أول يوم جاء عشر دقائق قبل الوقت."
+     "ar": "العمل يبدأ في الرابعة. وفي أول يوم جاء عشر دقائق قبل الوقت."
     },
     {
      "start": 17.84,
      "end": 26.53,
      "de": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
-     "ar": "صاحبة المخبزة اسمها السيدة أوت. فقط قالت: اغسل يديك. ثم بدأ."
+     "ar": "صاحبة المخبزة اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ."
     },
     {
      "start": 26.83,
@@ -1075,7 +1075,7 @@
      "start": 70.29,
      "end": 76.27,
      "de": "Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken.",
-     "ar": "نظرت إليه السيدة أوت مدة: من لا يحرق شيئاً لا يطبخ أبداً."
+     "ar": "نظرت إليه السيدة أوت طويلاً: من لا يحرق شيئاً لم يخبز قط."
     },
     {
      "start": 76.57,
@@ -1106,7 +1106,7 @@
   {
    "id": "der-falsche-koffer",
    "title_de": "Der falsche Koffer",
-   "title_ar": "الحقيبة التي ليست حقيبتي",
+   "title_ar": "الحقيبة الخطأ",
    "kicker_ar": "قصة قصيرة · B1",
    "level": "B1",
    "duration_s": 101.9,
@@ -1119,7 +1119,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde. Am Gepäckband nimmt er seinen schwarzen Koffer und fährt nach Hause. Zu Hause öffnet er den Koffer. Darin sind keine Hemden. Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade. Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg. Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend. Am nächsten Morgen steht eine kleine Frau am Band drei. Sie hält seinen Koffer. Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig. Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe. Die Frau sagt: Mein Koffer war auch schwarz. Ich habe auch nicht geschaut. Sie lachen. Sie heißt Frau Klein und gibt ihm das Glas Marmelade. Zu Hause isst er Brot mit Marmelade. Es ist die beste Marmelade seines Lebens. Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
-   "translation_ar": "طار السيد بيتروف من إستنبول إلى هامبورغ. كان متعباً جداً. عند حزام الحقائب أخذ حقيبته السوداء وذهب إلى البيت. في البيت فتح الحقيبة. لم يجد القمصان. وجد معطفاً أحمر، ثلاثة كتب وبرطمان مربى. أخذ الحقيبة التي ليست حقيبته. حقيبته بقي مكانها في هامبورغ. اتصل بالمطار. قالوا له: هناك امرأة تبحث عن حقيبتك. غاضبة جداً. في صباح اليوم التالي، امرأة صغيرة واقفة عند الحزام ثلاثة. تحمل حقيبته. قالت: أخذت حقيبتي! أمي تنتظر في الكونفيتر. عمرها تسعين عاماً. سامحها السيد بيتروف وشرح كل شيء: الطائرة، التعب، نفس اللون. قالت المرأة: حتى حقيبتي كانت سوداء. أنا أيضاً لم أرَ. ضحكا معاً. اسمها السيدة كلاين وأعطته برطمان المربى. في البيت أكل الخبز بالمربى. كان أفضل مربى في حياته. يوم الأحد جلس في مكتبتها. قالت المرأة الكبيرة: أنت تشبه زوجي.",
+   "translation_ar": "سافر السيد بيتروف من إسطنبول إلى هامبورغ. وكان متعباً جداً. عند حزام الحقائب أخذ حقيبته السوداء وذهب إلى البيت. في البيت فتح الحقيبة. لم يجد القمصان. وجد معطفاً أحمر وثلاثة كتب وبرطمان مربى. أخذ الحقيبة الخطأ. وحقيبته في مكان ما في هامبورغ. اتصل بالمطار. قالوا له: هناك سيدة تبحث عن حقيبة. وهي غاضبة جداً. في صباح اليوم التالي، امرأة صغيرة واقفة عند الحزام ثلاثة. تحمل حقيبته. قالت: لقد أخذت حقيبتي! أمي تنتظر المربى. عمرها تسعون سنة. اعتذر السيد بيتروف وشرح كل شيء: الرحلة، والتعب، واللون نفسه. قالت المرأة: حتى حقيبتي كانت سوداء. أنا أيضاً لم أرَ. ضحكا معاً. اسمها السيدة كلاين وأعطته برطمان المربى. في البيت أكل الخبز بالمربى. كان أفضل مربى في حياته. يوم الأحد جلس في مطبخها. وقالت السيدة العجوز: أنت تشبه زوجي.",
    "vocab": [
     {
      "de": "der Koffer",
@@ -1176,7 +1176,7 @@
      "start": 3.2,
      "end": 9.73,
      "de": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde.",
-     "ar": "طار السيد بيتروف من إستنبول إلى هامبورغ. كان متعباً جداً."
+     "ar": "سافر السيد بيتروف من إسطنبول إلى هامبورغ. وكان متعباً جداً."
     },
     {
      "start": 10.03,
@@ -1194,19 +1194,19 @@
      "start": 22.27,
      "end": 28.0,
      "de": "Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade.",
-     "ar": "وجد معطفاً أحمر، ثلاثة كتب وبرطمان مربى."
+     "ar": "وجد معطفاً أحمر وثلاثة كتب وبرطمان مربى."
     },
     {
      "start": 28.3,
      "end": 35.34,
      "de": "Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg.",
-     "ar": "أخذ الحقيبة التي ليست حقيبته. حقيبته بقي مكانها في هامبورغ."
+     "ar": "أخذ الحقيبة الخطأ. وحقيبته في مكان ما في هامبورغ."
     },
     {
      "start": 35.64,
      "end": 44.16,
      "de": "Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend.",
-     "ar": "اتصل بالمطار. قالوا له: هناك امرأة تبحث عن حقيبتك. غاضبة جداً."
+     "ar": "اتصل بالمطار. قالوا له: هناك سيدة تبحث عن حقيبة. وهي غاضبة جداً."
     },
     {
      "start": 44.46,
@@ -1218,13 +1218,13 @@
      "start": 52.2,
      "end": 60.43,
      "de": "Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig.",
-     "ar": "قالت: أخذت حقيبتي! أمي تنتظر في الكونفيتر. عمرها تسعين عاماً."
+     "ar": "قالت: لقد أخذت حقيبتي! أمي تنتظر المربى. عمرها تسعون سنة."
     },
     {
      "start": 60.73,
      "end": 68.65,
      "de": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-     "ar": "سامحها السيد بيتروف وشرح كل شيء: الطائرة، التعب، نفس اللون."
+     "ar": "اعتذر السيد بيتروف وشرح كل شيء: الرحلة، والتعب، واللون نفسه."
     },
     {
      "start": 68.95,
@@ -1248,7 +1248,7 @@
      "start": 90.92,
      "end": 98.89,
      "de": "Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
-     "ar": "يوم الأحد جلس في مكتبتها. قالت المرأة الكبيرة: أنت تشبه زوجي."
+     "ar": "يوم الأحد جلس في مطبخها. وقالت السيدة العجوز: أنت تشبه زوجي."
     }
    ],
    "credits": {
@@ -1274,7 +1274,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock. Jeden Tag sitzt sie am Fenster und schaut auf die Straße. Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt. Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück. Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer. Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe. Meine Mutter sagt, du bist krank. Die Suppe ist warm. In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie. Emre schaut aus dem Fenster: Dein Fenster geht nicht auf. Es ist kaputt. Seit fünf Jahren, sagt sie. Ich habe keine Kraft mehr. Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es. Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel. Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
-   "translation_ar": "السيدة ألبرخت عمرها ثمانون عاماً وتسكن في فرانكفورت في الطابق الثالث. كل يوم تجلس عند النافذة وتنظر إلى الزقاق. في البيت تسكن عائلة جديدة. أمره الصغير عمره تسع سنوات. كل صباح يذهب إلى المدرسة ويُسلّم برفع يده. وهي ترد عليه. في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة خاوية. في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحساء. قال: أمي قالت لي إنك مريضة. الحساء ساخن. في البيت صورة قديمة معلّقة. قالت: هذا زوجي. نظر أمره من النافذة: نافذتك لا تُفتح. خسارة. قالت: منذ خمس سنوات. لم تبقَ لديّ القوة. يوم السبت جاء أبو أمره بصندوق أدوات. عمل ساعتين. ثم قال: جرّبي. فتحت السيدة ألبرخت النافذة. دخل الهواء النقي. سمعت السيارات والطيور. في الصيف قالت بصوت عالٍ: صباح الخير، أمره! ونادى: صباح الخير، السيدة ألبرخت!",
+   "translation_ar": "السيدة ألبرخت عمرها ثمانون عاماً وتسكن في فرانكفورت في الطابق الثالث. كل يوم تجلس عند النافذة وتنظر إلى الشارع. في البيت تسكن عائلة جديدة. أمره الصغير عمره تسع سنوات. كل صباح يذهب إلى المدرسة ويُلوّح لها. وهي تلوّح له. في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة خاوية. في اليوم الرابع قرع الجرس. أمره واقف هناك بطبق حساء. قال: أمي قالت لي إنك مريضة. الحساء ساخن. في الشقة صورة قديمة معلّقة. قالت: هذا زوجي. نظر أمره من النافذة: نافذتك لا تُفتح. إنها معطّلة. قالت: منذ خمس سنوات. لم تبقَ لديّ القوة. يوم السبت جاء أبو أمره بصندوق أدوات. عمل ساعتين. ثم قال: جرّبي. فتحت السيدة ألبرخت النافذة. دخل الهواء النقي. سمعت السيارات والطيور. في الصيف قالت بصوت عالٍ: صباح الخير، أمره! ونادى: صباح الخير، السيدة ألبرخت!",
    "vocab": [
     {
      "de": "der Stock",
@@ -1337,7 +1337,7 @@
      "start": 8.97,
      "end": 13.77,
      "de": "Jeden Tag sitzt sie am Fenster und schaut auf die Straße.",
-     "ar": "كل يوم تجلس عند النافذة وتنظر إلى الزقاق."
+     "ar": "كل يوم تجلس عند النافذة وتنظر إلى الشارع."
     },
     {
      "start": 14.07,
@@ -1349,7 +1349,7 @@
      "start": 21.81,
      "end": 28.77,
      "de": "Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück.",
-     "ar": "كل صباح يذهب إلى المدرسة ويُسلّم برفع يده. وهي ترد عليه."
+     "ar": "كل صباح يذهب إلى المدرسة ويُلوّح لها. وهي تلوّح له."
     },
     {
      "start": 29.07,
@@ -1361,7 +1361,7 @@
      "start": 36.36,
      "end": 42.81,
      "de": "Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe.",
-     "ar": "في اليوم الرابع، قرع الباب. أمره واقف هناك بطبق من الحساء."
+     "ar": "في اليوم الرابع قرع الجرس. أمره واقف هناك بطبق حساء."
     },
     {
      "start": 43.11,
@@ -1373,13 +1373,13 @@
      "start": 49.34,
      "end": 55.87,
      "de": "In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie.",
-     "ar": "في البيت صورة قديمة معلّقة. قالت: هذا زوجي."
+     "ar": "في الشقة صورة قديمة معلّقة. قالت: هذا زوجي."
     },
     {
      "start": 56.17,
      "end": 63.06,
      "de": "Emre schaut aus dem Fenster: Dein Fenster geht nicht auf. Es ist kaputt.",
-     "ar": "أمره نظر من النافذة: نافذتك لا تُفتح. خسارة."
+     "ar": "نظر أمره من النافذة: نافذتك لا تُفتح. إنها معطّلة."
     },
     {
      "start": 63.36,
@@ -1429,7 +1429,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig. Lea muss am Samstag arbeiten. Kannst du die Torte abholen? Die Konditorei ist in der Nähe. Du musst nur den Karton tragen. Jonas nimmt die Straßenbahn. Der Karton ist groß und schwer. An der Haltestelle steigt er aus. Der Karton bleibt in der Straßenbahn. Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt! Die Bahn hält. Der Karton ist da. Aber die Torte ist halb auf einer Seite. Er ruft die Konditorei an. Um sechs? Unmöglich, sagt die Frau. Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung. Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin. Sie arbeiten zusammen. Um halb sechs steht eine neue Torte auf dem Tisch. Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe. Nächste Woche bringst du die Nachbarin mit, sagt sie. Jonas sagt: Sehr gern.",
-   "translation_ar": "يوناس يسكن في فيينا. أم لييا لديها عيد ميلاد وستصبح ستين. على لييا أن تعمل يوم السبت. قالت: هل يمكنك أن تجلب الكعكة؟ محل الحلوى قريب. عليك فقط أن تحمل الكرتونة. ركب يوناس في الترامواي. الكرتونة كبيرة وثقيلة. عند المحطة نزل. الكرتونة بقيت في الترامواي. جرى محطتين خلف الترامواي وينادي: توقف! توقف الترامواي. الكرتونة موجودة. ولكن نصف الكعكة سقط على الجانب. اتصل بمحل الحلوى. قالت المرأة: مع السادسة؟ مستحيل. لديه الدقيق، البيض، الزبدة والفراولة. ولكن ليس لديه الوقت ولا الفكرة. ثم قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات. عملا معاً. مع الخامسة والنصف، كانت هناك كعكة جديدة على الطاولة. في الحفلة قالت السيدة شاهين: هذه الكعكة أفضل واحدة أكلتها في حياتي. قالت: الأسبوع القادم أحضر معك الجارة. وقال يوناس: بكل سرور.",
+   "translation_ar": "يوناس يسكن في فيينا. عيد ميلاد أم ليا، وستبلغ الستين. على لييا أن تعمل يوم السبت. قالت: هل يمكنك أن تجلب الكعكة؟ محل الحلوى قريب. عليك فقط أن تحمل الكرتونة. ركب يوناس في الترامواي. الكرتونة كبيرة وثقيلة. عند المحطة نزل. الكرتونة بقيت في الترامواي. جرى محطتين خلف الترامواي وينادي: توقف! الترامواي توقف. والكرتونة موجودة. ولكن نصف الكعكة انزاح إلى جانب واحد. اتصل بمحل الحلوى. قالت المرأة: مع السادسة؟ مستحيل. لديه الدقيق والبيض والزبدة والفراولة. ولكن ليس لديه الوقت ولا يعرف كيف. ثم قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات. عملا معاً. مع الخامسة والنصف، كانت هناك كعكة جديدة على الطاولة. في الحفلة قالت السيدة شاهين: هذه الكعكة أفضل واحدة أكلتها في حياتي. قالت: الأسبوع القادم أحضر معك الجارة. وقال يوناس: بكل سرور.",
    "vocab": [
     {
      "de": "die Torte",
@@ -1486,7 +1486,7 @@
      "start": 3.2,
      "end": 10.64,
      "de": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig.",
-     "ar": "يوناس يسكن في فيينا. أم لييا لديها عيد ميلاد وستصبح ستين."
+     "ar": "يوناس يسكن في فيينا. عيد ميلاد أم ليا، وستبلغ الستين."
     },
     {
      "start": 10.94,
@@ -1522,7 +1522,7 @@
      "start": 44.7,
      "end": 53.14,
      "de": "Die Bahn hält. Der Karton ist da. Aber die Torte ist halb auf einer Seite.",
-     "ar": "الترامواي توقف. الكرتونة موجودة. ولكن نصف الكعكة سقط على الجانب."
+     "ar": "الترامواي توقف. والكرتونة موجودة. ولكن نصف الكعكة انزاح إلى جانب واحد."
     },
     {
      "start": 53.44,
@@ -1534,7 +1534,7 @@
      "start": 61.86,
      "end": 70.33,
      "de": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
-     "ar": "لديه الدقيق، البيض، الزبدة والفراولة. ولكن ليس لديه الوقت ولا الفكرة."
+     "ar": "لديه الدقيق والبيض والزبدة والفراولة. ولكن ليس لديه الوقت ولا يعرف كيف."
     },
     {
      "start": 70.63,
