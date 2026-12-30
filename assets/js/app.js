@@ -1,3 +1,4 @@
+
 /* Almaniti — router + global behaviour */
 import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc} from './core.js';
 import home from './pages/home.js';
@@ -16,6 +17,24 @@ import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
 import {watchPage,watchShelf} from './pages/watch.js';
+
+/* a shell cached before the three-site split boots without ALMANITI_SITE and then
+   runs today's assets underneath yesterday's document. Under /almaniti/ that is a
+   stale shell by definition: drop the worker and its caches, reload once. */
+if(!window.ALMANITI_SITE && /\/almaniti\//.test(location.pathname) && !sessionStorage.getItem('almaniti.healed')){
+  sessionStorage.setItem('almaniti.healed','1');
+  (async()=>{
+    try{
+      if('serviceWorker' in navigator){
+        const rs=await navigator.serviceWorker.getRegistrations();
+        await Promise.all(rs.map(r=>r.unregister()));
+      }
+      const ks=await caches.keys();
+      await Promise.all(ks.map(k=>caches.delete(k)));
+    }catch(e){}
+    location.replace(location.pathname+'?h='+Date.now()+location.hash);
+  })();
+}
 
 document.documentElement.classList.add('anim');
 applyTheme();
