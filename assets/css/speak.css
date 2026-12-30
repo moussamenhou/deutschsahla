@@ -1,0 +1,196 @@
+/* ==========================================================================
+   Almaniti — النطق (speak)
+   Recording, the word-by-word result, and the honest fallback cards.
+   Same rules as the rest of the app: one gold accent, hairlines, no shadows
+   beyond the existing two, and everything readable at 390px.
+   ========================================================================== */
+
+/* ---------- privacy + environment notes ---------- */
+.sp-privacy{display:flex;align-items:flex-start;gap:.55rem;margin-top:1rem;padding:.6rem .8rem;
+  border:1px solid var(--line);border-radius:var(--r);background:var(--card);font-size:.8rem;color:var(--muted);line-height:1.6}
+.sp-privacy svg{width:15px;height:15px;flex:none;margin-top:.18rem;stroke:var(--gold)}
+html[data-theme="dark"] .sp-privacy svg{stroke:var(--gold-2)}
+
+.sp-note{display:flex;align-items:flex-start;gap:.5rem;margin-top:.7rem;font-size:.8rem;color:var(--muted);line-height:1.7}
+.sp-note svg{width:16px;height:16px;flex:none;margin-top:.2rem;stroke:var(--gold)}
+
+.sp-state{display:flex;flex-direction:column;gap:.25rem;padding:.8rem .9rem;border-radius:var(--r);
+  border:1px solid var(--line);background:var(--paper);font-size:.86rem;line-height:1.7}
+.sp-state b{font-family:var(--f-disp);font-size:.95rem}
+.sp-state span{color:var(--muted)}
+.sp-state.info{border-inline-start:2px solid var(--gold)}
+.sp-state.warn{background:var(--warn-soft);border-color:rgba(201,155,46,.35)}
+.sp-state.warn b{color:var(--warn)}
+.sp-state.err{background:var(--err-soft);border-color:rgba(178,58,42,.3)}
+.sp-state.err b{color:var(--err)}
+.sp-state .sp-sub{font-size:.75rem;color:var(--muted-2)}
+
+/* ---------- the recognition choice (asked once per device) ---------- */
+.sp-consent{display:flex;flex-direction:column;gap:.1rem;padding:.85rem .95rem;border-radius:var(--r);
+  border:1px solid rgba(201,155,46,.42);background:var(--gold-soft)}
+.sp-consent .h4,.sp-consent-t{font-family:var(--f-disp);font-weight:700;font-size:.98rem;color:var(--ink)}
+.sp-consent p{margin:.25rem 0 0;font-size:.82rem;color:var(--muted);line-height:1.7}
+.sp-consent .tiny{color:var(--muted-2)}
+html[data-theme="dark"] .sp-consent{background:rgba(201,155,46,.1)}
+
+/* ---------- level chips (same shape as the listening lab) ---------- */
+.sp-chips{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.6rem}
+.sp-chips button{padding:.34rem .7rem;border-radius:99px;border:1px solid var(--line);background:var(--card);
+  font-family:var(--f-lat);font-size:.76rem;font-weight:600;color:var(--muted);letter-spacing:.02em;transition:.15s}
+.sp-chips button:hover{border-color:var(--muted-2);color:var(--ink)}
+.sp-chips button.on{background:var(--navy-900);color:#F5F1E6;border-color:var(--navy-900)}
+html[data-theme="dark"] .sp-chips button.on{background:var(--gold);color:#1A1204;border-color:var(--gold)}
+
+/* ---------- session head ---------- */
+.sp-top{display:flex;align-items:center;gap:.7rem;margin:.2rem 0 1rem}
+.sp-top .bar{flex:1}
+.sp-top .num{min-width:2.6rem}
+
+/* ---------- the sentence card ---------- */
+.sp-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-1);
+  padding:clamp(1rem,3.4vw,1.5rem);display:flex;flex-direction:column;gap:.7rem}
+.sp-meta{display:flex;gap:.3rem;flex-wrap:wrap}
+.sp-meta .chip{font-size:.7rem;padding:.2rem .5rem}
+.sp-sentence{font-size:clamp(1.12rem,4.4vw,1.42rem);line-height:1.6;font-weight:500;color:var(--ink);
+  padding:.7rem .8rem;background:var(--line-2);border-radius:var(--r);border-inline-start:2px solid var(--gold)}
+.sp-ar{font-size:.88rem;color:var(--muted);line-height:1.7;margin-top:-.15rem}
+
+.sp-listen{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding-top:.2rem}
+.sp-play{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .9rem;border-radius:var(--r);
+  border:1px solid var(--line);background:transparent;font-family:var(--f-disp);font-weight:700;font-size:.86rem;color:var(--ink-2);transition:.16s}
+.sp-play svg{width:16px;height:16px}
+.sp-play:hover{border-color:var(--gold);color:var(--gold-ink)}
+.sp-play.playing{background:var(--gold-soft);border-color:rgba(201,155,46,.55);color:var(--gold-ink)}
+.sp-listen .tiny{margin-inline-start:auto}
+
+/* ---------- the record button ---------- */
+.sp-rec-zone{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:1rem 0 .4rem}
+.sp-rec{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;
+  background:var(--gold);color:#16120A;border:1px solid transparent;box-shadow:var(--sh-gold);transition:.16s var(--ease)}
+.sp-rec svg{width:28px;height:28px}
+.sp-rec:hover{background:var(--gold-2);transform:translateY(-1px)}
+.sp-rec:active{transform:scale(.97)}
+.sp-rec.on{background:var(--navy-900);color:#F7F4EC;animation:spPulse 1.4s var(--ease) infinite}
+@keyframes spPulse{0%,100%{box-shadow:0 0 0 0 rgba(201,155,46,.45)}50%{box-shadow:0 0 0 14px rgba(201,155,46,0)}}
+.sp-rec-hint{font-size:.76rem;color:var(--muted-2);text-align:center;line-height:1.6}
+
+.sp-rec-live{display:flex;align-items:center;gap:.9rem;width:100%;max-width:340px}
+.sp-rec-side{flex:1;min-width:0;display:flex;flex-direction:column;gap:.35rem}
+.sp-timer{font-size:1.1rem;font-weight:600;color:var(--ink)}
+.sp-meter{height:5px;border-radius:99px;background:var(--line);overflow:hidden}
+.sp-meter i{display:block;height:100%;background:var(--gold);border-radius:99px;transition:width .08s linear}
+.sp-live{font-size:.75rem;color:var(--muted-2);line-height:1.5;min-height:1.2em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.sp-working{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--muted);padding:.9rem 0}
+.sp-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:spBlink 1s var(--ease) infinite}
+@keyframes spBlink{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* ---------- result ---------- */
+.sp-result{display:flex;flex-direction:column;gap:.9rem;border-top:1px solid var(--line);margin-top:.4rem;padding-top:1rem}
+.sp-verdict{display:flex;align-items:center;gap:.9rem;padding:.8rem .9rem;border-radius:var(--r);border:1px solid var(--line);background:var(--paper)}
+.sp-verdict .score-ring span{background:var(--card)}
+.sp-verdict-txt{min-width:0}
+.sp-verdict-txt b{display:block;font-family:var(--f-disp);font-size:1rem;line-height:1.4}
+.sp-verdict-txt span{display:block;font-size:.8rem;color:var(--muted);line-height:1.6}
+.sp-verdict.great{border-color:rgba(28,122,78,.3);background:var(--ok-soft)}
+.sp-verdict.great .score-ring{background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}
+.sp-verdict.great b{color:var(--ok)}
+.sp-verdict.good{border-color:rgba(201,155,46,.4);background:var(--gold-soft)}
+.sp-verdict.good b{color:var(--gold-ink)}
+html[data-theme="dark"] .sp-verdict.good b{color:var(--gold-2)}
+.sp-verdict.mid,.sp-verdict.low{border-color:rgba(178,58,42,.22)}
+.sp-verdict.mid b{color:var(--warn)}
+.sp-verdict.low b{color:var(--err)}
+
+.sp-block{min-width:0}
+.sp-lbl{display:block;font-family:var(--f-lat);font-size:.66rem;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted-2);margin-bottom:.35rem}
+
+/* the word-by-word marking (same language as the listening lab, own names) */
+.sp-marked{display:block;font-family:var(--f-lat);font-size:1.02rem;line-height:1.95;direction:ltr;
+  text-align:left;overflow-wrap:anywhere;unicode-bidi:isolate}
+.sp-marked .w{padding:.02rem .1rem;border-radius:5px;margin:0 .05rem}
+.sp-marked .w.hit{color:var(--ink-2)}
+.sp-marked .w.miss{background:var(--err-soft);color:var(--err);font-weight:600;
+  text-decoration:underline wavy rgba(178,58,42,.55);text-underline-offset:3px}
+.sp-marked .w.extra{background:var(--warn-soft);color:var(--warn);
+  text-decoration:underline dotted rgba(138,90,18,.5);text-underline-offset:3px}
+.sp-marked .w.gap{opacity:.45}
+.sp-key{display:flex;align-items:center;gap:.3rem;font-size:.72rem;color:var(--muted-2);margin-top:.35rem;flex-wrap:wrap}
+.sp-k{display:inline-block;width:12px;height:8px;border-radius:3px;margin-inline-start:.5rem}
+.sp-k.hit{background:var(--line)}
+.sp-k.miss{background:var(--err-soft);border:1px solid rgba(178,58,42,.4)}
+
+.sp-words{display:flex;gap:.3rem;flex-wrap:wrap}
+.sp-words .chip{font-size:.78rem}
+.sp-words .sp-num{font-family:var(--f-lat);font-size:.68rem;opacity:.75;margin-inline-start:.15rem}
+.sp-pairs{margin:.5rem 0 0;display:grid;gap:.2rem;font-size:.8rem;color:var(--muted);line-height:1.7}
+.sp-pairs b{font-weight:600;color:var(--ink-2)}
+.sp-tips{margin:.5rem 0 0;display:grid;gap:.35rem}
+.sp-tips li{display:flex;gap:.5rem;align-items:baseline;font-size:.8rem;color:var(--muted);line-height:1.65;
+  padding:.4rem .55rem;border:1px solid var(--line-2);border-radius:var(--r-sm);background:var(--paper)}
+.sp-tips b{font-weight:600;color:var(--gold-ink);flex:none}
+html[data-theme="dark"] .sp-tips b{color:var(--gold-2)}
+.sp-oknote{display:flex;align-items:center;gap:.4rem;font-size:.82rem;color:var(--ok);font-weight:600}
+.sp-oknote svg{width:15px;height:15px}
+
+.sp-fix{display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap;padding:.6rem .75rem;border-radius:var(--r-sm);
+  background:var(--gold-soft);border:1px solid rgba(201,155,46,.35);font-size:.82rem;color:var(--gold-ink);line-height:1.7}
+html[data-theme="dark"] .sp-fix{color:var(--gold-2)}
+.sp-fix-w{font-weight:600;font-size:.92rem;flex:none}
+
+.sp-players{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.sp-mine{display:flex;flex-direction:column;gap:.3rem;margin-top:.5rem}
+.sp-mine-lbl{font-size:.72rem;color:var(--muted-2);font-weight:600}
+.sp-audio{width:100%;max-width:320px;height:36px}
+.sp-players .sp-audio{max-width:240px}
+
+.sp-actions{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;
+  padding-top:.6rem;border-top:1px solid var(--line-2)}
+.sp-fine{color:var(--muted-2)}
+
+.sp-selfq{display:flex;flex-direction:column;gap:.45rem;padding:.75rem .85rem;border-radius:var(--r);
+  border:1px solid var(--line);background:var(--paper)}
+.sp-selfq .btn.on{border-color:var(--ok);color:var(--ok);background:var(--ok-soft)}
+.sp-selfq p{margin:0}
+
+/* ---------- summary ---------- */
+.sp-summary{gap:.6rem}
+.sp-big{font-family:var(--f-lat);font-size:clamp(2.6rem,10vw,3.4rem);font-weight:600;line-height:1;
+  letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink);display:flex;align-items:baseline;gap:.2rem}
+.sp-big small{font-size:.9rem;color:var(--muted-2);font-weight:500}
+.sp-sub{font-size:.86rem;color:var(--muted);line-height:1.7}
+.sp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.7rem 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.sp-stats>div{display:flex;flex-direction:column;gap:.1rem}
+.sp-stats b{font-size:1.15rem;font-weight:600;color:var(--ink)}
+.sp-stats span{font-size:.72rem;color:var(--muted-2)}
+
+/* ---------- history + weak words on the index ---------- */
+.sp-hist{display:grid;gap:.35rem;margin-top:.6rem}
+.sp-hist-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.45rem .6rem;
+  border:1px solid var(--line-2);border-radius:var(--r-sm);background:var(--paper)}
+.sp-hist-row .de{font-size:.85rem;min-width:0;flex:1;overflow-wrap:anywhere}
+.sp-hist-meta{font-size:.7rem;color:var(--muted-2);white-space:nowrap}
+.sp-weak{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.6rem}
+.sp-weak .chip{font-size:.78rem}
+
+@media(max-width:560px){
+  .sp-rec{width:68px;height:68px}
+  .sp-sentence{font-size:1.06rem;padding:.6rem .65rem}
+  .sp-listen .tiny{margin-inline-start:0;width:100%}
+  .sp-stats{grid-template-columns:repeat(3,1fr);gap:.35rem}
+  .sp-stats b{font-size:1rem}
+  .sp-audio{max-width:100%}
+  .sp-verdict{gap:.7rem;padding:.7rem}
+  .sp-verdict .score-ring{width:52px;height:52px;font-size:.8rem}
+  .sp-verdict .score-ring span{width:41px;height:41px}
+  .sp-actions .btn{flex:1;justify-content:center}
+}
+
+/* reduced motion: no pulse, no blink, no meter sweep — the state is written out */
+@media(prefers-reduced-motion:reduce){
+  .sp-rec.on{animation:none;box-shadow:none;outline:2px solid var(--gold);outline-offset:3px}
+  .sp-dot{animation:none;opacity:1}
+  .sp-meter i{transition:none}
+}

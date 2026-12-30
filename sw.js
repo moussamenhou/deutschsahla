@@ -6,7 +6,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-e30379aff9'; /* seo:stamp */
+const VERSION = 'v2-2319d3fc4d'; /* seo:stamp */
 const SHELL = 'almaniti-shell-' + VERSION;
 const AUDIO = 'almaniti-audio-v1';
 const MEDIA = 'almaniti-media-v1';
@@ -23,6 +23,8 @@ const PRECACHE = [
   './assets/css/cards.css',
   './assets/css/trainer.css',
   './assets/css/games.css',
+  './assets/css/speak.css',
+  './assets/css/watch.css',
   './assets/css/prerender.css',
   './assets/fonts/fonts.css',
   './assets/js/app.js',
@@ -34,6 +36,10 @@ const PRECACHE = [
   './assets/js/pages/home.js',
   './assets/js/pages/learn.js',
   './assets/js/pages/lesson.js',
+  './assets/js/pages/speak.js',
+  './assets/js/speak.js',
+  './assets/js/words.js',
+  './assets/js/pages/watch.js',
   './assets/js/pages/study.js',
   './assets/js/pages/exam.js',
   './assets/js/pages/me.js',

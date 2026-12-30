@@ -42,8 +42,8 @@ export async function cardsHub(){
   const streak=store.s.streak||{count:0};
 
   const rows=ses.q.slice(ses.i,ses.i+40).map((k,i)=>{
-    const w=words.get(k)||{de:k,theme:'other'};
     const rec=wordState(k);
+    const w=words.get(k)||{de:(rec&&rec.de)||k,theme:'other'};
     const tag=!rec?'جديدة':(rec.l>=2?`عاودتيها ${num(rec.l)}`:rec.b>=3?'متقنة':rec.b>0?'فالتعلم':'مستحقة');
     return `<li class="rv-li">
       <span class="rv-li-n num">${num(i+1)}</span>
@@ -165,13 +165,16 @@ export async function reviewPage(){
       if(ses.i>=ses.q.length){showSummary(ses.q.length===0);return;}
       revealed=false;busy=false;
       const key=ses.q[ses.i];
-      const w=words.get(key)||{k:key,de:key,ar:'',pl:'',theme:'other',lv:[]};
       const rec=wordState(key);
+      /* a word kept from a film carries its own meaning and sentence */
+      const w=words.get(key)||{k:key,de:(rec&&rec.de)||key,ar:(rec&&rec.ar)||'',
+        pl:(rec&&rec.pl)||'',theme:'other',lv:[],ex:rec&&rec.ex,exAr:rec&&rec.exAr};
       countEl.textContent=`${num(ses.i+1)}/${num(ses.q.length)}`;
       progEl.style.width=Math.round(ses.i/Math.max(1,ses.q.length)*100)+'%';
       const art=article(w.de);
       metaEl.innerHTML=`<span class="chip">${esc(levelName(deck,(w.lv&&w.lv[0])||''))}</span>
         <span class="chip">${esc(themeName(deck,w.theme))}</span>
+        ${rec&&rec.src?`<span class="chip">${esc(rec.src)}</span>`:''}
         ${rec&&rec.l>=2?`<span class="chip chip-gold">عاودتيها ${num(rec.l)}</span>`:''}`;
       wordEl.innerHTML=esc(head(w.de));
       ansEl.hidden=true;acts.hidden=true;tapEl.hidden=false;
@@ -182,11 +185,12 @@ export async function reviewPage(){
       ].filter(Boolean).join('<span class="rv-dot">·</span>');
       gramEl.hidden=!(art||w.pl);
       arEl.textContent=w.ar||'—';
-      const hasEx=!!w.ex;
-      const exAudio=hasEx&&audioUrl(w.ex);
+      const ex=(rec&&rec.ex)||w.ex, exAr=(rec&&rec.exAr)||w.exAr;
+      const hasEx=!!ex;
+      const exAudio=hasEx&&audioUrl(ex);
       exEl.innerHTML=hasEx?`<div class="rv-ex">
-        <div class="rv-ex-de de">${esc(w.ex)}${exAudio?`<button class="audio-btn rv-ex-say" data-ex="${esc(w.ex)}" aria-label="اسمع المثال">${ICON.speaker}</button>`:''}</div>
-        <div class="rv-ex-ar">${esc(w.exAr||'')}</div></div>`
+        <div class="rv-ex-de de">${esc(ex)}${exAudio?`<button class="audio-btn rv-ex-say" data-ex="${esc(ex)}" aria-label="اسمع المثال">${ICON.speaker}</button>`:''}</div>
+        <div class="rv-ex-ar">${esc(exAr||'')}</div></div>`
         :`<p class="rv-noex">بلا مثال: هاد الكلمة ما عندهاش جملة فالمحتوى دابا.</p>`;
       if(cfg().audio)say(w.de,sayBtn);
     };

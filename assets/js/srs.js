@@ -53,7 +53,18 @@ export function hasCard(de){return !!srs().w[keyOf(de)];}
 export function addCard(w){
   const x=srs(),k=keyOf(w.de);
   if(x.w[k])return false;
-  x.w[k]={b:0,d:today(),r:0,l:0,s:'',intro:today()};
+  const rec={b:0,d:today(),r:0,l:0,s:'',intro:today()};
+  /* A word saved from a film keeps its own meaning and sentence: the review
+     deck does not list every word the films teach, and a card without them
+     would come up empty. */
+  if(w.de)rec.de=w.de;
+  if(w.ar)rec.ar=w.ar;
+  if(w.pl)rec.pl=w.pl;
+  if(w.ex)rec.ex=w.ex;
+  if(w.exAr)rec.exAr=w.exAr;
+  if(w.src)rec.src=w.src;
+  if(w.fid)rec.fid=w.fid;
+  x.w[k]=rec;
   store.save();checkBadges();return true;
 }
 export function removeCard(k){delete srs().w[k];store.save();}
@@ -87,6 +98,11 @@ export function plan(deck){
     const r=x.w[c.k];
     if(!r){fresh.push(c.k);continue;}
     if(r.d<=t)due.push({k:c.k,d:r.d,l:r.l||0});
+  }
+  /* a card saved from a film may not be in the deck; it still comes up */
+  const listed=new Set(deck.words.map(c=>c.k));
+  for(const [k,r] of Object.entries(x.w)){
+    if(!listed.has(k)&&r&&r.d<=t)due.push({k,d:r.d,l:r.l||0});
   }
   due.sort((a,b)=>(a.d<b.d?-1:a.d>b.d?1:0)||(b.l-a.l));
   const quota=Math.max(0,(x.cfg.fresh||8)-(day.intro||0));

@@ -10,6 +10,7 @@ const NAV=[
   {href:'#/stories',label:'قصص',icon:'book',id:'stories'},
   {href:'#/play',label:'الألعاب',icon:'target',id:'play'},
   {href:'#/listen',label:'السمع',icon:'ear',id:'listen'},
+  {href:'#/speak',label:'النطق',icon:'mic',id:'speak'},
   {href:'#/me',label:'تقدمي',icon:'chart',id:'me'}
 ];
 const TABS=[

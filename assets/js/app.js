@@ -14,6 +14,8 @@ import {setLang,getLang} from './data.js';
 import {applyMeta} from './meta.js';
 import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
+import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
+import {watchPage,watchShelf} from './pages/watch.js';
 
 document.documentElement.classList.add('anim');
 applyTheme();
@@ -40,11 +42,16 @@ const routes=[
   [/^\/listen\/result\/?$/,listenResult],
   [/^\/stories\/?$/,storiesShelf],
   [/^\/stories\/([a-z0-9-]+)\/?$/,storyPage],
+  [/^\/watch\/?$/,watchShelf],
+  [/^\/watch\/([a-z0-9-]+)\/?$/,watchPage],
   [/^\/check\/?$/,checkPage],
   [/^\/exam\/?$/,examIndex],
   [/^\/exam\/([a-z0-9-]+)\/result\/?$/,examResult],
   [/^\/exam\/([a-z0-9-]+)\/?$/,examRun],
   [/^\/me\/?$/,progressPage],
+  [/^\/speak\/?$/,speakIndex],
+  [/^\/speak\/run\/?$/,speakRun],
+  [/^\/speak\/lesson\/([a-z0-9-]+)\/?$/,speakLesson],
   [/^\/plan\/?$/,planPage],
   [/^\/placement\/?$/,placementPage],
   [/^\/premium\/?$/,premiumPage],

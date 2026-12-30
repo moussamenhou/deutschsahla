@@ -2,6 +2,7 @@ import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download
 import * as D from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
+import * as SPK from '../speak.js';
 
 /* level ids are language-prefixed in English (en-a1 …); German ones are bare (a1 …) */
 function lvHref(id){const en=D.getLang()==='en';return en&&!/^en-/.test(id)?'en-'+id:id;}
@@ -30,6 +31,7 @@ export async function progressPage(){
   const writing=Object.keys(store.s.writing||{}).length;
   const skills=[['القراءة',avg('lesen')],['السمع',avg('hoeren')],['القواعد',grammar],['المفردات',cs.total?Math.round(cs.known/cs.total*100):null]];
   const earned=store.s.badges;
+  const sp=SPK.summary();
 
   return shell(`<div class="page">
     <div class="page-head">
@@ -74,6 +76,18 @@ export async function progressPage(){
         ${skills.every(([,v])=>v===null)&&!writing?`<p class="small" style="margin-top:.5rem;color:var(--muted)">هاد الأرقام كتعمر منين تبدا الدروس والامتحانات. دير درس ولا امتحان وتعال شوف.</p>`:''}
         <p class="tiny" style="margin-top:.6rem">القراءة والسمع من نتائج الامتحانات. القواعد من تمارين الدروس. الكتابة = عدد النصوص اللي كتبتي.</p>
       </div>
+    </div>
+
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">النطق</div><a class="btn btn-sm btn-ghost" href="#/speak">${sp.attempts?'افتح':'جرّب'}</a></div>
+      ${sp.attempts?`<div class="stat-grid" style="grid-template-columns:repeat(3,1fr);margin-top:.6rem">
+        <div class="stat"><div class="k">جمل جرّبتيها</div><b>${sp.sentences}</b></div>
+        <div class="stat"><div class="k">متوسط النتيجة</div><b>${sp.avg===null?'—':sp.avg+'%'}</b><div class="sub">${sp.scored} محاولة مصححة</div></div>
+        <div class="stat"><div class="k">أحسن نتيجة</div><b>${sp.scored?sp.best+'%':'—'}</b></div>
+      </div>
+      ${sp.weak.length?`<div class="row" style="gap:.3rem;flex-wrap:wrap;margin-top:.7rem"><span class="tiny">كلمات كتغلط فيها:</span>${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}</span>`).join('')}</div>`
+        :`<p class="tiny" style="margin:.5rem 0 0">${sp.scored?'ما كايناش كلمة واحدة كتغلط فيها بزاف.':'النتيجة كتظهر منين المتصفح كيدعم التعرّف على الكلام.'}</p>`}`
+      :`<p class="small" style="margin:.4rem 0 0">سمع الجملة، عاودها بصوتك، وشوف الكلمات اللي فاتوك — والتسجيل كيبقى فالجهاز.</p>`}
     </div>
 
     <div style="margin-top:1.2rem">

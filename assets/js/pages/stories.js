@@ -62,6 +62,8 @@ export async function storyPage(id){
       aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}" aria-describedby="story-text">
       <source src="${esc(f.video)}" type="video/mp4">
     </video>
+    <a class="btn btn-primary btn-block" href="#/watch/${esc(f.id)}" style="margin-top:.9rem">شوف وقلّب الكلمات فالسطر</a>
+    <p class="tiny center" style="margin:.45rem 0 0">ضغط على أي كلمة فالسطر الألماني: المعنى، النطق، وكتتزاد فالبطاقات.</p>
     <div class="card card-pad" style="margin-top:1rem">
       <div class="h4">الترجمة</div>
       <p class="tiny" style="margin:.1rem 0 .7rem">نفس الترجمة اللي مكتوبة فالقصة، جملة بجملة.</p>

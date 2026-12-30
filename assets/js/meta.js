@@ -66,6 +66,11 @@ const OTHER = {
     title: 'المسار الكامل: دروس الألمانية من A1 إلى C1',
     desc: 'المسار كامل من A1 حتى C1: وحدات مرتبة، كل درس فيه مفردات وقاعدة وحوار وتمارين كتصحح راسها.'
   },
+  speak: { title: 'تمرين النطق — سجّل صوتك وقارن مع الألماني', desc: 'سمع الجملة بصوت ألماني، عاودها بالميكرو ديالك، وشوف كل كلمة وقعات ولا فاتت — والتسجيل ما كيخرجش من الجهاز.' },
+  watch: {
+    title: 'شوف فيلم وضغط على الكلمات — ألمانية بالعربية',
+    desc: 'شوف الأفلام الألمانية ديال ألمانيتي وضغط على أي كلمة فالسطر: المعنى بالعربية، النطق، والكلمة كتتزاد فالبطاقات مع الجملة اللي جات فيها.'
+  },
   me: { title: 'تقدّمي — النقط والأيام والشارات', desc: 'تقدمك فـ ألمانيتي: النقط، الأيام المتتالية، الدروس المكملة، والشارات.' },
   plan: { title: 'خطة التعلّم — وقتك اليومي حتى الامتحان', desc: 'خطة تعلّم على قد وقتك: شحال من دقيقة فالنهار، وأشمن درس اليوم، حتى تاريخ الامتحان.' },
   placement: { title: 'اختبار تحديد المستوى — من A1 حتى C1', desc: 'اختبار قصير كيحدد المستوى اللي تبدا منو فالألمانية: من A1 حتى C1.' },
@@ -126,6 +131,20 @@ async function storiesView() {
   };
 }
 
+async function watchView(id) {
+  let t = '', de = '';
+  try {
+    const d = await D.stories();
+    const f = (d.films || []).find(x => x.id === id);
+    if (f) { t = f.title_ar; de = f.title_de; }
+  } catch (e) {}
+  return {
+    title: (t ? t + ' — ' : '') + 'شوف وقلّب الكلمات فالألمانية | ألمانيتي',
+    desc: (t ? t + ' (' + de + '): ' : '') + 'شوف الفيلم الألماني وضغط على أي كلمة فالسطر: المعنى بالعربية، النطق، والكلمة كتتزاد فالبطاقات مع الجملة اللي جات فيها.',
+    url: SITE + 'stories'
+  };
+}
+
 async function lessonView(id) {
   /* the lesson id carries the language: en-a1-… is English, a1-… is German */
   const en = /^en-/.test(id || '');
@@ -170,6 +189,10 @@ export async function applyMeta(path) {
       m = (await levelView(p.split('/')[2])) || null;
     } else if (p.startsWith('/lesson/')) {
       m = await lessonView(p.split('/')[2]);
+    } else if (p === '/watch') {
+      m = { title: OTHER.watch.title + ' | ألمانيتي', desc: OTHER.watch.desc, url: SITE + 'stories' };
+    } else if (p.startsWith('/watch/')) {
+      m = await watchView(p.split('/')[2]);
     } else if (p === '/stories') {
       m = await storiesView();
     } else if (p === '/exam') {

@@ -155,6 +155,7 @@ export default async function lessonPage(id){
           <button class="btn btn-sm btn-navy" id="playDlg">${ICON.play} سمع الحوار كامل</button>
           <button class="btn btn-sm btn-ghost" data-toggle-ar>خفي الترجمة</button>
           <a class="btn btn-sm btn-ghost" href="#/listen/dictate">تمرّن على السمع ${ICON.arrow}</a>
+          <a class="btn btn-sm btn-ghost" href="#/speak/lesson/${les.id}">${ICON.mic} تمرّن على النطق</a>
           <span class="tiny">${les.dialog.length} جمل · كل جملة بصوتها</span>
         </div>
       </section>
