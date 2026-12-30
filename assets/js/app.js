@@ -168,6 +168,17 @@ window.addEventListener('hashchange',render);
 loadAudioManifest();
 render();
 
+/* an entrance animation that never starts leaves the page at opacity 0, and the
+   learner sees a blank page with the right title. Nothing may stay invisible. */
+function revealStuck(){
+  document.querySelectorAll('.fade-in,.hero-in>*,.stats-strip,.rv').forEach(el=>{
+    if(parseFloat(getComputedStyle(el).opacity)===0)el.style.opacity='1';
+  });
+}
+setTimeout(revealStuck,700);
+setTimeout(revealStuck,2500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(revealStuck,300);});
+
 /* service worker */
 if('serviceWorker' in navigator){
   window.addEventListener('load',()=>navigator.serviceWorker.register('../sw.js',{updateViaCache:'none'}).catch(()=>{}));
