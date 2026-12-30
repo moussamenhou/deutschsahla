@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-e2e1c1fc73'; /* seo:stamp */
+const VERSION = 'v2-42179c8e2c'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 const LANGS = ['de', 'en', 'fr'];
 const shellName = lang => 'almaniti-shell-' + lang + '-' + VERSION;

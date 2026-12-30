@@ -256,7 +256,7 @@ def main():
 
     total_entries = sum(l['entries'] for l in levels)
     data = {
-        'built': 'make_vocab_fr.py',
+        'built': 'make_vocab_en.py',
         'total': total_entries,
         'unique': len(out_words),
         'levels': levels,

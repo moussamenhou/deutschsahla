@@ -442,6 +442,153 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
     }
 
 
+# ---------------------------------------------------------------- English site pages
+# Same shape as the French pair, but the English course has three levels, so the home page
+# lists them and each level gets its own page under en/learn/<id>/.
+
+def en_home_page(base, course, words):
+    levels = course['levels']
+    mods = course['modules']
+    lessons_total = sum(len(m.get('lessons', [])) for m in mods)
+    first_name = levels[0]['name'] if levels else 'A1'
+    last_name = levels[-1]['name'] if levels else 'B1'
+    title = f"مسار الإنجليزية — {lessons_total} درساً بالعربية من {first_name} إلى {last_name} | ألمانيتي"
+    desc = (f"مسار الإنجليزية من {first_name} إلى {last_name}: {lessons_total} درساً في {len(mods)} وحدة، "
+            'بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، وحوارات، وتمارين تصحح نفسها. '
+            f'وقاموس من {words} كلمة. مجاناً وبلا تسجيل.')
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Course',
+                '@id': base + '#course',
+                'name': f'الإنجليزية من {first_name} إلى {last_name} — بالعربية',
+                'alternateName': 'English A1 to B1 for Arabic speakers',
+                'description': desc,
+                'url': base,
+                'inLanguage': 'ar',
+                'teaches': [f'الإنجليزية {l["name"]}' for l in levels],
+                'educationalLevel': first_name,
+                'isAccessibleForFree': True,
+                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
+                           'availability': 'https://schema.org/InStock', 'url': base},
+            },
+            {
+                '@type': 'BreadcrumbList',
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'المسار', 'item': base + 'learn/'},
+                ],
+            },
+        ],
+    }
+    cards = ''.join(f"""<div class="lvlcard">
+  <h3><span class="lvl">{esc(l['name'])}</span> {esc(l.get('title', ''))}</h3>
+  <p>{esc(l.get('desc', ''))}</p>
+  <p class="meta">{esc(l.get('lessons', 0))} درس · {esc(l.get('hours', 0))} ساعة</p>
+  <a class="more" href="{esc(base)}learn/{esc(l['id'])}/">شاهد دروس {esc(l['name'])} ←</a>
+</div>""" for l in levels)
+    body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn', flat=True)
+    body += f'''
+  <h1><span class="lvl">{esc(first_name)} – {esc(last_name)}</span> — الإنجليزية بالعربية</h1>
+  <p class="lead">{esc(desc)}</p>
+  <p class="de">English A1 to B1 for Arabic speakers — vocabulary with audio, grammar explained in Arabic, dialogues and self-correcting exercises.</p>
+  <div class="cta">
+    <a class="btn" href="{esc(base)}#/learn">افتح الإنجليزية في التطبيق</a>
+  </div>
+  <ul class="facts">
+    <li><b>{lessons_total}</b><span>درس</span></li>
+    <li><b>{len(mods)}</b><span>وحدة</span></li>
+    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{len(levels)}</b><span>مستويات</span></li>
+  </ul>
+  <h2 class="sect">المستويات</h2>
+  {cards}
+'''
+    body += chrome_bottom(base, flat=True)
+    return head(base=base, title=title, desc=desc, path='learn/', jsonld=jsonld, og_type='website') + '\n<body>\n' + body
+
+
+def en_level_page(base, course, words, lv):
+    name = lv['name']
+    # each level owns its modules: en-a1 has its own twelve, and so on
+    mods = [m for m in course['modules'] if m.get('level') == lv['id']] or course['modules']
+    lessons = [l for m in mods for l in m.get('lessons', [])]
+    title = f"{name}: {lv.get('title', '')} — دروس الإنجليزية بالعربية ({len(lessons)} درس) | ألمانيتي"
+    desc = (f"مستوى الإنجليزية {name} من ألمانيتي: {esc(lv.get('desc', ''))} "
+            f"{len(lessons)} درساً في {len(mods)} وحدة، بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، "
+            'وحوارات، وتمارين تصحح نفسها.')
+    mods_html = ''.join(f"""<div class="mod">
+  <h3><span class="n">{i:02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
+  <p class="mdesc">{esc(m.get('desc', ''))}</p>
+  <ul class="lessons">{''.join(
+      f'<li><a href="{esc(base)}#/lesson/{esc(l["id"])}">{esc(l["title"])}<span class="de">{esc(l.get("de", ""))}</span>'
+      f'<span class="min">{esc(l.get("minutes", 12))} د</span></a></li>' for l in m.get('lessons', []))}</ul>
+</div>""" for i, m in enumerate(mods, 1))
+    first = lessons[0]['id'] if lessons else ''
+    others = [l for l in course['levels'] if l['id'] != lv['id']]
+    other_links = ' · '.join(f'<a href="{esc(base)}learn/{esc(o["id"])}/">{esc(o["name"])}</a>' for o in others)
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Course',
+                '@id': base + f'learn/{lv["id"]}/#course',
+                'name': f'الإنجليزية {name} — بالعربية',
+                'alternateName': f'English {name} for Arabic speakers',
+                'description': desc,
+                'url': base + f'learn/{lv["id"]}/',
+                'inLanguage': 'ar',
+                'educationalLevel': name,
+                'teaches': [f'الإنجليزية {name}', f'Vocabulary {name}', f'Grammar {name}'],
+                'isAccessibleForFree': True,
+                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
+                           'availability': 'https://schema.org/InStock', 'url': base + f'learn/{lv["id"]}/'},
+                'isPartOf': {'@id': base + '#course'},
+            },
+            {
+                '@type': 'BreadcrumbList',
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'المسار', 'item': base + 'learn/'},
+                    {'@type': 'ListItem', 'position': 3, 'name': name, 'item': base + f'learn/{lv["id"]}/'},
+                ],
+            },
+        ],
+    }
+    body = chrome_top(base, [('الرئيسية', base), ('الإنجليزية', base + 'learn/'), (name, None)], 'learn', flat=True)
+    body += f'''
+  <h1><span class="lvl">{esc(name)}</span> — {esc(lv.get('title', ''))}</h1>
+  <p class="lead">{esc(lv.get('desc', ''))} كل درس فيه مفردات بالنطق الإنجليزي، قاعدة مشروحة بالعربية، حوار، وتمارين تصحح نفسها.</p>
+  <p class="de">English {esc(name)} — vocabulary with audio, grammar explained in Arabic, dialogues and self-correcting exercises.</p>
+  <div class="cta">
+    <a class="btn" href="{esc(base)}#/learn/{esc(lv['id'])}">افتح مستوى {esc(name)} في التطبيق</a>
+    {f'<a class="btn alt" href="{esc(base)}#/lesson/{esc(first)}">جرّب أول درس</a>' if first else ''}
+  </div>
+  <ul class="facts">
+    <li><b>{len(lessons)}</b><span>درس</span></li>
+    <li><b>{len(mods)}</b><span>وحدة</span></li>
+    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{esc(name)}</b><span>المستوى (CEFR)</span></li>
+  </ul>
+  <h2 class="sect">الوحدات والدروس</h2>
+  {mods_html}
+  <div class="note">{'هل تبحث عن مستوى آخر؟ ' + other_links if other_links else ''}</div>
+'''
+    body += chrome_bottom(base, flat=True)
+    return head(base=base, title=title, desc=desc, path=f'learn/{lv["id"]}/',
+                jsonld=strip_none(jsonld)) + '\n<body>\n' + body
+
+
+def load_en():
+    """English course + dictionary, from en/data with the same file names."""
+    course = load('course.json', 'en')
+    words = len(load('dict.json', 'en'))
+    return course, words
+
+
 def load_fr():
     """French course + dictionary. French lives in data/fr/ with the same file names as German."""
     course = load('course.json', 'fr')
@@ -704,9 +851,17 @@ def main():
     files['fr/learn/index.html'] = fr_home_page(fr_base, fr_course, fr_words)
     files['fr/learn/fr-a1/index.html'] = fr_level_page(fr_base, fr_course, fr_words)
 
+    en_course, en_words = load_en()
+    en_base = base + 'en/'
+    files['en/learn/index.html'] = en_home_page(en_base, en_course, en_words)
+    for lv in en_course['levels']:
+        files[f"en/learn/{lv['id']}/index.html"] = en_level_page(en_base, en_course, en_words, lv)
+
     paths = [('de/', '1.0'), ('de/learn/', '0.9')]
     paths += [(f"de/learn/{lv['id']}/", '0.9') for lv in levels]
     paths += [('fr/', '0.8'), ('fr/learn/', '0.8'), ('fr/learn/fr-a1/', '0.8')]
+    paths += [('en/', '0.9'), ('en/learn/', '0.9')]
+    paths += [(f"en/learn/{lv['id']}/", '0.9') for lv in en_course['levels']]
     paths += [('de/exam/', '0.8')]
     files['sitemap.xml'] = sitemap(base, paths, lastmod)
     files['robots.txt'] = robots(base)

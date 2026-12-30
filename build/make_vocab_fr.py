@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Almaniti — build data/fr/vocab.json (the French review deck) from content that exists.
+"""Almaniti — build fr/data/vocab.json (the French review deck) from content that exists.
 
 Sources (read-only, never modified):
-  data/fr/dict.json            426 French dictionary entries  {de, ar, pl, theme, pos}
-  data/fr/lessons/*.json       20 lessons, 160 vocabulary entries {de, ar, pl, ex, exAr}
+  fr/data/dict.json            426 French dictionary entries  {de, ar, pl, theme, pos}
+  fr/data/lessons/*.json       20 lessons, 160 vocabulary entries {de, ar, pl, ex, exAr}
 
 Output: one card per unique French headword, plus the coverage buckets the
 progress view reads. Nothing is invented: Arabic glosses, plurals and example
@@ -24,18 +24,39 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# keep this in step with data/fr/course.json
+# keep this in step with fr/data/course.json
 LEVELS = [('fr-a1', 'A1')]
 
 THEME_LABELS = {
-    'greet': 'تحيات', 'people': 'ناس', 'family': 'عائلة', 'time': 'وقت',
-    'food': 'ماكلة', 'shop': 'تسوق', 'clothes': 'لبسة', 'home': 'سكن',
-    'work': 'خدمة', 'travel': 'سفر', 'health': 'صحة', 'body': 'الجسم',
-    'study': 'دراسة', 'city': 'مدينة', 'weather': 'طقس', 'adj': 'صفات',
-    'verb': 'أفعال', 'q': 'سؤال', 'conn': 'ربط', 'prep': 'حروف',
-    'dir': 'اتجاه', 'culture': 'ثقافة وأدب', 'exam': 'الامتحان',
-    'science': 'علم', 'society': 'إدارة ومجتمع', 'argue': 'مناقشة',
-    'economy': 'اقتصاد', 'style': 'أسلوب', 'numbers': 'أرقام',
+    'greet': 'تحيات',
+    'people': 'أشخاص',
+    'family': 'عائلة',
+    'time': 'وقت',
+    'food': 'طعام',
+    'shop': 'تسوق',
+    'clothes': 'ملابس',
+    'home': 'سكن',
+    'work': 'عمل',
+    'travel': 'سفر',
+    'health': 'صحة',
+    'body': 'الجسم',
+    'study': 'دراسة',
+    'city': 'مدينة',
+    'weather': 'طقس',
+    'adj': 'صفات',
+    'verb': 'أفعال',
+    'q': 'سؤال',
+    'conn': 'ربط',
+    'prep': 'حروف',
+    'dir': 'اتجاه',
+    'culture': 'ثقافة وأدب',
+    'exam': 'الامتحان',
+    'science': 'علم',
+    'society': 'إدارة ومجتمع',
+    'argue': 'مناقشة',
+    'economy': 'اقتصاد',
+    'style': 'أسلوب',
+    'numbers': 'أرقام',
     'other': 'بلا تصنيف',
 }
 THEME_ORDER = ['verb', 'adj', 'work', 'study', 'city', 'people', 'travel', 'shop',
@@ -77,7 +98,7 @@ def matchers(card):
 
 def load_lessons():
     out = []
-    for path in sorted(glob.glob(os.path.join(ROOT, 'data/fr/lessons/*.json'))):
+    for path in sorted(glob.glob(os.path.join(ROOT, 'fr/data/lessons/*.json'))):
         with open(path, encoding='utf-8') as fh:
             data = json.load(fh)
         level = 'fr-a1'
@@ -87,7 +108,7 @@ def load_lessons():
 
 
 def main():
-    with open(os.path.join(ROOT, 'data/fr/dict.json'), encoding='utf-8') as fh:
+    with open(os.path.join(ROOT, 'fr/data/dict.json'), encoding='utf-8') as fh:
         dictionary = json.load(fh)
     lessons = load_lessons()
 
@@ -242,7 +263,7 @@ def main():
         'themes': themes,
         'words': out_words,
     }
-    path = os.path.join(ROOT, 'data/fr/vocab.json')
+    path = os.path.join(ROOT, 'fr/data/vocab.json')
     with open(path, 'w', encoding='utf-8') as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
 
