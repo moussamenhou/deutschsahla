@@ -1,0 +1,474 @@
+{
+ "id": "en-a1-m05",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m05-l1",
+   "title": "نهاري",
+   "de": "I get up at seven",
+   "minutes": 15,
+   "goals": [
+    "تحكي على النهار ديالك من الصباح حتى الليل",
+    "تصرف الأفعال فالحاضر البسيط (present simple)",
+    "تستعمل always / sometimes / never"
+   ],
+   "vocab": [
+    {
+     "de": "get up",
+     "ar": "ينوض من النعاس",
+     "pl": "",
+     "ex": "I get up at seven o'clock.",
+     "exAr": "كنوض فسبعة."
+    },
+    {
+     "de": "have breakfast",
+     "ar": "يفطر",
+     "pl": "",
+     "ex": "She has breakfast at home.",
+     "exAr": "هي كتفطر فالدار."
+    },
+    {
+     "de": "go to work",
+     "ar": "يمشي للخدمة",
+     "pl": "",
+     "ex": "I go to work by bus.",
+     "exAr": "كنمشي للخدمة بالطوبيس."
+    },
+    {
+     "de": "start",
+     "ar": "يبدا",
+     "pl": "",
+     "ex": "My work starts at nine.",
+     "exAr": "الخدمة ديالي كتبدا فالتسعة."
+    },
+    {
+     "de": "finish",
+     "ar": "يسالي",
+     "pl": "",
+     "ex": "I finish at six in the evening.",
+     "exAr": "كنسالي فستة ديال العشية."
+    },
+    {
+     "de": "always",
+     "ar": "دايمًا",
+     "pl": "",
+     "ex": "I always drink tea in the morning.",
+     "exAr": "دايمًا كنشرب أتاي فالصباح."
+    },
+    {
+     "de": "sometimes",
+     "ar": "شي مرات",
+     "pl": "",
+     "ex": "Sometimes I study at night.",
+     "exAr": "شي مرات كنقرا فالليل."
+    },
+    {
+     "de": "never",
+     "ar": "أبدا / عمرو",
+     "pl": "",
+     "ex": "He never eats in the morning.",
+     "exAr": "عمرو ما كيفطر فالصباح."
+    }
+   ],
+   "grammar": {
+    "title": "الحاضر البسيط: الفعل كيزيد s مع he/she/it",
+    "body": "فالحاضر البسيط الفعل كيبقى بحالو مع I / you / we / they، ولكن مع he / she / it كيزيد s: I work → he works. وكل النهار كتحكي بيه: I get up, I have breakfast, I go to work. الظروف (always, sometimes, never) كتجي قبل الفعل الرئيسي ولكن مورا to be.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "الفعل",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "I / you / we / they",
+       "work",
+       "I work in an office."
+      ],
+      [
+       "he / she / it",
+       "works",
+       "She works in a bank."
+      ],
+      [
+       "he / she / it (نفي)",
+       "doesn't work",
+       "He doesn't work on Sunday."
+      ],
+      [
+       "—",
+       "always / sometimes / never",
+       "I always drink tea. She never smokes."
+      ]
+     ]
+    },
+    "tip": "s ديال he/she/it كتنساها بزاف. تذكّر: هو/هي/هو(شيء) → الفعل فيه s. وإلا كان الفعل كيسالي بـ y (study → studies) ولا بـ o/ch/sh (go → goes, watch → watches) كيتبدل شوية.",
+    "examples": [
+     {
+      "de": "I get up at seven and I have breakfast.",
+      "ar": "كنوض فسبعة وكنفطر."
+     },
+     {
+      "de": "My brother works in a bank. He finishes at five.",
+      "ar": "خويا كيخدم فبنكة. كيسالي فخمسة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "What time do you get up?",
+     "ar": "فوقتاش كتنوض؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I get up at six. I have breakfast and I go to work.",
+     "ar": "كنوض فستة. كنفطر وكنمشي للخدمة."
+    },
+    {
+     "who": "Anna",
+     "de": "Do you work in an office?",
+     "ar": "واش كتخدم فمكتب؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "No, I work in a shop. It starts at eight.",
+     "ar": "لا، كنخدم فحانوت. كيبدا فالثمانية."
+    },
+    {
+     "who": "Anna",
+     "de": "And your brother?",
+     "ar": "وخوك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "He works at night. He never gets up early.",
+     "ar": "هو كيخدم فالليل. عمرو ما كينوض بكري."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„She ___ in a bank.“⁩",
+     "opts": [
+      "⁦work⁩",
+      "⁦works⁩",
+      "⁦working⁩"
+     ],
+     "a": 1,
+     "why": "she + الفعل + s."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I ___ up at seven. (get)⁩",
+     "a": "get",
+     "why": "I بلا s."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„He ___ drinks coffee.“ (⁩عمرو)",
+     "opts": [
+      "⁦always⁩",
+      "⁦never⁩",
+      "⁦sometimes⁩"
+     ],
+     "a": 1,
+     "why": "never = عمرو، ومعاها الفعل فالإثبات."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My work ___ at nine. (start)⁩",
+     "a": "starts",
+     "why": "my work = it → starts."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: كنسالي فستة ديال العشية.",
+     "a": "I finish at six in the evening.",
+     "why": "I + finish + at + الساعة + in the evening."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو كيدير",
+     "say": "I have breakfast at home and I go to work by bus.",
+     "opts": [
+      "كيفطر فالدار وكيمشي للخدمة بالطوبيس",
+      "كيفطر فالخدمة وكيمشي مشي",
+      "كينوض وكيمشي ديركت للخدمة"
+     ],
+     "a": 0,
+     "why": "have breakfast = يفطر، by bus = بالطوبيس."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„My sister ___ up at five.“⁩",
+     "opts": [
+      "⁦get⁩",
+      "⁦gets⁩",
+      "⁦getting⁩"
+     ],
+     "a": 1,
+     "why": "my sister = she → gets."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ drink tea in the evening.“⁩",
+     "opts": [
+      "⁦always⁩",
+      "⁦always am⁩",
+      "⁦am always drink⁩"
+     ],
+     "a": 0,
+     "why": "always كتجي قبل الفعل الرئيسي."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„They ___ in a big shop.“⁩",
+     "opts": [
+      "⁦works⁩",
+      "⁦work⁩",
+      "⁦is work⁩"
+     ],
+     "a": 1,
+     "why": "they بلا s."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m05-l2",
+   "title": "المواعيد والتأجيل",
+   "de": "Can we meet on Tuesday?",
+   "minutes": 15,
+   "goals": [
+    "تطلب موعد وتبدلو",
+    "تسأل أسئلة بـ Do you …? و What time …?",
+    "تستعمل كلمات ديال الوقت: next week, this afternoon, late"
+   ],
+   "vocab": [
+    {
+     "de": "meet",
+     "ar": "يتلاقى",
+     "pl": "",
+     "ex": "Can we meet on Tuesday?",
+     "exAr": "واش نقدر نتلاقى نهار الثلاثاء؟"
+    },
+    {
+     "de": "free",
+     "ar": "فارغ / عندو الوقت",
+     "pl": "",
+     "ex": "Are you free this afternoon?",
+     "exAr": "واش نتا فارغ هاد العشية؟"
+    },
+    {
+     "de": "busy",
+     "ar": "مشغول",
+     "pl": "",
+     "ex": "Sorry, I am busy on Monday.",
+     "exAr": "سوري، أنا مشغول نهار الاثنين."
+    },
+    {
+     "de": "cancel",
+     "ar": "يلغي",
+     "pl": "",
+     "ex": "I want to cancel my appointment.",
+     "exAr": "بغيت نلغي الموعد ديالي."
+    },
+    {
+     "de": "change",
+     "ar": "يبدل",
+     "pl": "",
+     "ex": "Can I change the time?",
+     "exAr": "واش نقدر نبدل الوقت؟"
+    },
+    {
+     "de": "next week",
+     "ar": "الأسبوع الجاي",
+     "pl": "",
+     "ex": "I am not here next week.",
+     "exAr": "ما كنكونش هنا الأسبوع الجاي."
+    },
+    {
+     "de": "this afternoon",
+     "ar": "هاد العشية",
+     "pl": "",
+     "ex": "The doctor is free this afternoon.",
+     "exAr": "الطبيب فارغ هاد العشية."
+    },
+    {
+     "de": "late",
+     "ar": "متأخر",
+     "pl": "",
+     "ex": "Sorry, I am late.",
+     "exAr": "سوري، أنا متأخر."
+    }
+   ],
+   "grammar": {
+    "title": "أسئلة الحاضر البسيط: Do you …?",
+    "body": "باش تسأل سؤال فالحاضر البسيط كتزيد Do فالأول: Do you work here? و he/she/it كتستعمل Does: Does she live in Fez? والجواب القصير: Yes, I do / No, I don't. و Can we meet? = واش نقدرو نتلاقاو؟ — فيها طلب ماشي غير سؤال.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "السؤال",
+      "الجواب القصير"
+     ],
+     "rows": [
+      [
+       "You work here.",
+       "Do you work here?",
+       "Yes, I do. / No, I don't."
+      ],
+      [
+       "She lives in Fez.",
+       "Does she live in Fez?",
+       "Yes, she does. / No, she doesn't."
+      ],
+      [
+       "We meet on Monday.",
+       "Can we meet on Tuesday?",
+       "Yes, sure. / Sorry, I can't."
+      ],
+      [
+       "—",
+       "What time do you start?",
+       "At eight o'clock."
+      ]
+     ]
+    },
+    "tip": "منين كتزيد Does، الفعل كيرجع بلا s: Does she works؟ لا — Does she work? الـ s كتنتقل للـ does.",
+    "examples": [
+     {
+      "de": "Do you have time on Thursday?",
+      "ar": "واش عندك الوقت نهار الخميس؟"
+     },
+     {
+      "de": "Can we change the appointment to Friday?",
+      "ar": "واش نقدرو نبدلو الموعد للجمعة؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Receptionist",
+     "de": "Good morning. Can I help you?",
+     "ar": "صباح الخير. نقدر نعاونك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, I want to change my appointment.",
+     "ar": "إيه، بغيت نبدل الموعد ديالي."
+    },
+    {
+     "who": "Receptionist",
+     "de": "Are you free on Thursday afternoon?",
+     "ar": "واش نتا فارغ نهار الخميس العشية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Sorry, I am busy on Thursday. Can we meet on Friday?",
+     "ar": "سوري، أنا مشغول نهار الخميس. واش نقدرو نتلاقاو نهار الجمعة؟"
+    },
+    {
+     "who": "Receptionist",
+     "de": "Yes, we can. Does ten o'clock work for you?",
+     "ar": "إيه، نقدرو. واش عشرة مناسبة ليك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Perfect. Thank you very much!",
+     "ar": "زوين. شكرا بزاف!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ you work on Sunday?“⁩",
+     "opts": [
+      "⁦Do⁩",
+      "⁦Does⁩",
+      "⁦Are⁩"
+     ],
+     "a": 0,
+     "why": "you + do."
+    },
+    {
+     "type": "fill",
+     "q": "⁦___ she live in Fez? (⁩فعل السؤال)",
+     "a": "Does",
+     "why": "she → does، والفعل كيرجع بلا s."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Can we ___ on Tuesday?“⁩",
+     "opts": [
+      "⁦meet⁩",
+      "⁦meets⁩",
+      "⁦meeting⁩"
+     ],
+     "a": 0,
+     "why": "مورا can الفعل بلا s وبلا to."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Sorry, I am ___ on Monday. (⁩مشغول)",
+     "a": "busy",
+     "why": "busy = مشغول."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت نلغي الموعد ديالي.",
+     "a": "I want to cancel my appointment.",
+     "why": "want to + الفعل."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الجواب",
+     "say": "Sorry, I am busy this afternoon. Can we meet next week?",
+     "opts": [
+      "مشغول هاد العشية، واش نتلاقاو الأسبوع الجاي؟",
+      "فارغ هاد العشية، نتلاقاو دابا",
+      "مشغول الأسبوع الجاي، نتلاقاو هاد العشية"
+     ],
+     "a": 0,
+     "why": "busy = مشغول، next week = الأسبوع الجاي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ he work here?“⁩",
+     "opts": [
+      "⁦Do⁩",
+      "⁦Does⁩",
+      "⁦Is⁩"
+     ],
+     "a": 1,
+     "why": "he → does."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Does she ___ English?“⁩",
+     "opts": [
+      "⁦speaks⁩",
+      "⁦speak⁩",
+      "⁦speaking⁩"
+     ],
+     "a": 1,
+     "why": "مورا does الفعل بلا s."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I am free ___ Friday.“⁩",
+     "opts": [
+      "⁦in⁩",
+      "⁦at⁩",
+      "⁦on⁩"
+     ],
+     "a": 2,
+     "why": "الأيام بـ on."
+    }
+   ]
+  }
+ ]
+}

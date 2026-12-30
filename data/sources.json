@@ -101,6 +101,34 @@
    "url": "https://tatoeba.org/de/sentences/show/1039096",
    "licence": "CC BY 2.0 FR",
    "author": "Sudajaengi"
+  },
+  {
+   "id": "almaniti-stories-original",
+   "title": "Almaniti stories & films — four original German short stories with Arabic translation and vocabulary",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Original work created for Almaniti; no third-party text reused",
+   "author": "Almaniti"
+  },
+  {
+   "id": "almaniti-stories-illustrations",
+   "title": "Story film illustrations and covers (24 scene stills, 4 covers)",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Generated for Almaniti from prompts written for this pack; no stock or third-party image used",
+   "author": "Almaniti"
+  },
+  {
+   "id": "almaniti-stories-audio",
+   "title": "Story narration and music bed",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); music synthesised for Almaniti",
+   "author": "Almaniti"
+  },
+  {
+   "id": "cairo-font",
+   "title": "Cairo (Arabic/Latin typeface) — used for burned-in titles and subtitles",
+   "url": "https://github.com/googlefonts/cairo",
+   "licence": "SIL Open Font License 1.1 — already bundled with the site in assets/fonts/",
+   "author": "Mohamed Gaber, Accademia di Belle Arti di Urbino"
   }
  ]
 }

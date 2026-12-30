@@ -1,0 +1,309 @@
+{
+ "id": "en-a1-check",
+ "title": "تقييم A1 · الإنجليزية",
+ "sub": "A1 · CHECK",
+ "desc": "تقييم قصير كيقيس السمع والقراءة والقواعد والكتابة. ماشي امتحان رسمي، وما كاينش نجاح ورسوب.",
+ "intro": "هادا تقييم داخلي ديال ألمانيتي على محتوى الإنجليزية A1. كل جواب كيتصحح ديركت مع الشرح، والكتابة والمحادثة كتقارنهم بنموذج جواب.",
+ "duration": 25,
+ "notice": "التقييم ماشي امتحان معتمد. ما كاينش شهادة، وما كاينش نجاح ورسوب: النتيجة كتوريك فين نتا واجد وفين خاصك تمرين.",
+ "bands": [
+  {
+   "min": 85,
+   "label": "واجد بزاف",
+   "text": "السمع والقراءة والقواعد كلهم مزيانين. دوز لـ A2 منين تتفتح، ودابا راجع البطاقات باش ما تنساش."
+  },
+  {
+   "min": 65,
+   "label": "واجد",
+   "text": "الأساسيات واقفين. بقا ليك تمرين فالجزء اللي جبت فيه أقل نقطة، ودير الدرس ديالو مرة أخرى."
+  },
+  {
+   "min": 45,
+   "label": "فالطريق",
+   "text": "فاهم الأساسيات ولكن كاين ثغرات. عاود الوحدات اللي فيها القواعد اللي غلطتي فيها، وراجع 10 كلمات كل نهار."
+  },
+  {
+   "min": 0,
+   "label": "خاصك تعاود",
+   "text": "ما كفاش بعد. رجع للوحدات 1 حتى 5، ودير درس كل نهار، ومن بعد عاود هاد التقييم."
+  }
+ ],
+ "parts": [
+  {
+   "id": "listen",
+   "name": "Listening",
+   "type": "listen",
+   "intro": "غادي تسمع جملة وتختار المعنى. قرا الاختيارات قبل ما تسمع.",
+   "questions": [
+    {
+     "say": "Good morning, my name is Sara.",
+     "q": "شنو قالت فالبداية؟",
+     "opts": [
+      "مسا الخير",
+      "صباح الخير",
+      "بالسلامة"
+     ],
+     "a": 1,
+     "why": "Good morning = صباح الخير."
+    },
+    {
+     "say": "I live in a small flat near the station.",
+     "q": "فين كتسكن؟",
+     "opts": [
+      "فدار كبيرة قريب من السوق",
+      "فأبارتمان صغير قريب من المحطة",
+      "فلوطيل حدا البنكة"
+     ],
+     "a": 1,
+     "why": "small flat = أبارتمان صغير، near the station = قريب من المحطة."
+    },
+    {
+     "say": "Can I have the bill, please?",
+     "q": "شنو بغا؟",
+     "opts": [
+      "المنيو",
+      "الحساب",
+      "الطاولة"
+     ],
+     "a": 1,
+     "why": "the bill = الحساب."
+    },
+    {
+     "say": "The train leaves at half past eight.",
+     "q": "فوقتاش كيخرج الطرين؟",
+     "opts": [
+      "8:00",
+      "8:30",
+      "9:30"
+     ],
+     "a": 1,
+     "why": "half past eight = الثمانية والنص = 8:30."
+    },
+    {
+     "say": "I have a headache and I feel sick.",
+     "q": "شنو كيوجعو؟",
+     "opts": [
+      "كرشو",
+      "راسو",
+      "سنّو"
+     ],
+     "a": 1,
+     "why": "headache = وجع الراس."
+    },
+    {
+     "say": "I'd like to make an appointment for Monday.",
+     "q": "شنو بغا يدير؟",
+     "opts": [
+      "موعد نهار الاثنين",
+      "تذكرة للطرين",
+      "طلب فالمطعم"
+     ],
+     "a": 0,
+     "why": "make an appointment = ياخد موعد."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "Reading",
+   "type": "mcq",
+   "intro": "قرا النص القصير وجاوب على الأسئلة.",
+   "questions": [
+    {
+     "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. The hotel is cheap and very clean. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
+     "q": "فين كاين يوسف؟",
+     "opts": [
+      "فمكناس",
+      "ففاس",
+      "فالرباط"
+     ],
+     "a": 1,
+     "why": "I am in Fez = أنا ففاس."
+    },
+    {
+     "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. The hotel is cheap and very clean. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
+     "q": "كيفاش هو اللوطيل؟",
+     "opts": [
+      "غالي ومزيان",
+      "رخيص ونقي",
+      "كبير وبعيد"
+     ],
+     "a": 1,
+     "why": "cheap and very clean = رخيص ونقي."
+    },
+    {
+     "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
+     "q": "شنو شرا يوسف؟",
+     "opts": [
+      "تذكرة",
+      "هدية لأمه",
+      "تيليفون"
+     ],
+     "a": 1,
+     "why": "a gift for my mother = هدية لأمه."
+    },
+    {
+     "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
+     "q": "شنو الخدمة اللي كيقلبو عليها؟",
+     "opts": [
+      "بياع فحانوت",
+      "سواق طاكسي",
+      "مهندس"
+     ],
+     "a": 0,
+     "why": "shop assistant = بياع فحانوت."
+    },
+    {
+     "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
+     "q": "فوقتاش كتبدا الخدمة؟",
+     "opts": [
+      "فالثمانية",
+      "فالتسعة",
+      "فالستة"
+     ],
+     "a": 1,
+     "why": "starts at nine = كتبدا فالتسعة."
+    },
+    {
+     "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
+     "q": "شنو خاصك تهدر؟",
+     "opts": [
+      "غير العربية",
+      "العربية وشوية إنجليزية",
+      "الإنجليزية والفرنسية"
+     ],
+     "a": 1,
+     "why": "Arabic and a little English."
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "name": "Grammar and vocabulary",
+   "type": "mcq",
+   "intro": "اختار الكلمة الصحيحة. شوف الفعل والوقت قبل ما تجاوب.",
+   "questions": [
+    {
+     "q": "⁦„She ___ in a bank.“⁩",
+     "opts": [
+      "⁦work⁩",
+      "⁦works⁩",
+      "⁦working⁩"
+     ],
+     "a": 1,
+     "why": "she + الفعل + s."
+    },
+    {
+     "q": "⁦„I ___ twenty years old.“⁩",
+     "opts": [
+      "⁦have⁩",
+      "⁦am⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "العمر بـ to be: I am twenty years old."
+    },
+    {
+     "q": "⁦„___ you go to Fez last week?“⁩",
+     "opts": [
+      "⁦Do⁩",
+      "⁦Did⁩",
+      "⁦Are⁩"
+     ],
+     "a": 1,
+     "why": "الماضي: Did you go."
+    },
+    {
+     "q": "⁦„There ___ two bedrooms in the flat.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦are⁩",
+      "⁦have⁩"
+     ],
+     "a": 1,
+     "why": "الجمع + there are."
+    },
+    {
+     "q": "⁦„How ___ is a kilo of tomatoes?“⁩",
+     "opts": [
+      "⁦many⁩",
+      "⁦much⁩",
+      "⁦old⁩"
+     ],
+     "a": 1,
+     "why": "الثمن: How much."
+    },
+    {
+     "q": "⁦„I'd like ___ coffee, please.“⁩",
+     "opts": [
+      "⁦a⁩",
+      "⁦an⁩",
+      "—"
+     ],
+     "a": 0,
+     "why": "a coffee = كاس قهوة."
+    },
+    {
+     "q": "⁦„My brother ___ got two children.“⁩",
+     "opts": [
+      "⁦have⁩",
+      "⁦has⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "he + has got."
+    },
+    {
+     "q": "⁦„Take the medicine ___ a day.“⁩",
+     "opts": [
+      "⁦twice⁩",
+      "⁦two times day⁩",
+      "⁦twice times⁩"
+     ],
+     "a": 0,
+     "why": "twice a day = جوج مرات فالنهار."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "name": "Writing",
+   "type": "write",
+   "intro": "كتب جمل قصيرة وصحيحة. من بعد قارن مع النموذج، وما تحاولش تكتب جمل طويلة بزاف.",
+   "tasks": [
+    {
+     "id": "w1",
+     "title": "عرف على راسك",
+     "prompt": "كتب 5 جمل: سميتك، منين نتا، فين كتسكن، شنو كتخدم، وشنو كيعجبك.",
+     "model": "My name is Youssef. I am from Morocco. I live in Meknes. I work in a small shop. I like football and I study English."
+    },
+    {
+     "id": "w2",
+     "title": "موعد",
+     "prompt": "كتب رسالة قصيرة (3 ولا 4 جمل) لواحد: بغيت تبدل الموعد ديالك من الاثنين للجمعة.",
+     "model": "Hello Anna, I am sorry. I am busy on Monday. Can we meet on Friday at ten o'clock? Thank you. Youssef."
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "name": "Speaking",
+   "type": "speak",
+   "intro": "سمع النموذج، ومن بعد عاود بصوتك. سجل راسك فالتيليفون وقارن.",
+   "tasks": [
+    {
+     "id": "s1",
+     "title": "حوار قصير",
+     "prompt": "عرف على راسك فالحوار: سلام، الاسم، منين نتا، وشنو كتخدم.",
+     "model": "Hello! My name is Youssef. I am from Morocco and I live in Meknes. I work in a shop."
+    },
+    {
+     "id": "s2",
+     "title": "طلب فالمطعم",
+     "prompt": "طلب ماكلة ومشروب فالمطعم، ومن بعد طلب الحساب.",
+     "model": "Good evening. A table for one, please. I'd like the chicken salad and a glass of water. Can I have the bill, please?"
+    }
+   ]
+  }
+ ]
+}

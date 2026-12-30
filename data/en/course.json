@@ -1,0 +1,292 @@
+{
+ "levels": [
+  {
+   "id": "en-a1",
+   "name": "A1",
+   "title": "الإنجليزية · البداية",
+   "status": "ready",
+   "desc": "الأساسيات ديال الإنجليزية للمغاربة: التحيات، الأرقام، السكن، التسوق، الخدمة، والماضي البسيط.",
+   "modules": 12,
+   "lessons": 24,
+   "hours": 6.1
+  }
+ ],
+ "modules": [
+  {
+   "id": "en-a1-m01",
+   "level": "en-a1",
+   "n": 1,
+   "title": "التحيات والتعريف بالنفس",
+   "titleDe": "Greetings and introducing yourself",
+   "desc": "أول كلمات كتحتاجها فكل حوار: السلام، الاسم، منين نتا، وفين كتسكن.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m01-l1",
+     "title": "السلام والتعريف بالاسم",
+     "de": "Hello! My name is …",
+     "minutes": 14
+    },
+    {
+     "id": "en-a1-m01-l2",
+     "title": "منين نتا وفين كتسكن",
+     "de": "Where are you from?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m02",
+   "level": "en-a1",
+   "n": 2,
+   "title": "الأرقام والوقت",
+   "titleDe": "Numbers, time and dates",
+   "desc": "من 0 حتى 100، والساعة، والأيام: باش تحجز موعد وما تتأخرش.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m02-l1",
+     "title": "الأرقام والهاتف",
+     "de": "Numbers and phone numbers",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m02-l2",
+     "title": "الساعة والمواعيد",
+     "de": "What time is it?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m03",
+   "level": "en-a1",
+   "n": 3,
+   "title": "العائلة والناس",
+   "titleDe": "Family and people",
+   "desc": "تحكي على عائلتك، وعلى الحالة الاجتماعية، وكتوصف الناس بالصفات.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m03-l1",
+     "title": "عائلتي",
+     "de": "This is my family",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m03-l2",
+     "title": "كيفاش كتشوف الناس",
+     "de": "She is tall and friendly",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m04",
+   "level": "en-a1",
+   "n": 4,
+   "title": "السكن والبيت",
+   "titleDe": "Home and living",
+   "desc": "تقلّب على أبارتمان، تفهم الأنونس، وتهدر مع الجيران والمالك.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m04-l1",
+     "title": "الدار والبيوت",
+     "de": "There is a kitchen",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m04-l2",
+     "title": "النقل والجيران",
+     "de": "Next to the window",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m05",
+   "level": "en-a1",
+   "n": 5,
+   "title": "اليوم والمواعيد",
+   "titleDe": "Daily routine and appointments",
+   "desc": "نهارك من الصباح حتى الليل، والمواعيد اللي كتحتاج فالإدارة والخدمة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m05-l1",
+     "title": "نهاري",
+     "de": "I get up at seven",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m05-l2",
+     "title": "المواعيد والتأجيل",
+     "de": "Can we meet on Tuesday?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m06",
+   "level": "en-a1",
+   "n": 6,
+   "title": "التسوق",
+   "titleDe": "Shopping",
+   "desc": "السوبيرماركي، اللبسة، المقاسات، والثمن بلغة بسيطة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m06-l1",
+     "title": "فالسوبيرماركي",
+     "de": "How much is it?",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m06-l2",
+     "title": "اللبسة والمقاس",
+     "de": "Can I try it on?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m07",
+   "level": "en-a1",
+   "n": 7,
+   "title": "الأكل والمطعم",
+   "titleDe": "Food and restaurant",
+   "desc": "تفطر، تطلب فالمطعم، وتخلص الحساب بلا حشمة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m07-l1",
+     "title": "الوجبات والطلب",
+     "de": "I would like a coffee",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m07-l2",
+     "title": "فالمطعم",
+     "de": "Can I have the bill, please?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m08",
+   "level": "en-a1",
+   "n": 8,
+   "title": "التنقل والمواصلات",
+   "titleDe": "Getting around",
+   "desc": "الطوبيس، الطرين، التذكرة، والطريق من غير ما تضيع.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m08-l1",
+     "title": "التذكرة والطرين",
+     "de": "A ticket to London, please",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m08-l2",
+     "title": "الطريق والسؤال",
+     "de": "How do I get to the station?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m09",
+   "level": "en-a1",
+   "n": 9,
+   "title": "الخدمة والمهنة",
+   "titleDe": "Work and jobs",
+   "desc": "تعرف على المهنة ديالك، وتحكي فالتليفون، وتكتب رسالة قصيرة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m09-l1",
+     "title": "المهنة والخدمة",
+     "de": "What do you do?",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m09-l2",
+     "title": "التليفون والبريفي",
+     "de": "Can I speak to Mr Brown?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m10",
+   "level": "en-a1",
+   "n": 10,
+   "title": "الصحة والطبيب",
+   "titleDe": "Health and the doctor",
+   "desc": "عند الطبيب: تقول فين كتحس بالوجع، تفهم الجرعة، وتحجز موعد.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m10-l1",
+     "title": "عند الطبيب",
+     "de": "I have a headache",
+     "minutes": 15
+    },
+    {
+     "id": "en-a1-m10-l2",
+     "title": "الموعد والصيدلية",
+     "de": "I'd like to make an appointment",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m11",
+   "level": "en-a1",
+   "n": 11,
+   "title": "الماضي",
+   "titleDe": "The past",
+   "desc": "تحكي على البارح والأسبوع اللي فات: شنو درت، فين مشيت.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m11-l1",
+     "title": "شنو درت البارح",
+     "de": "Yesterday I worked",
+     "minutes": 16
+    },
+    {
+     "id": "en-a1-m11-l2",
+     "title": "مشيت وجيت",
+     "de": "Did you go to Fez?",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m12",
+   "level": "en-a1",
+   "n": 12,
+   "title": "المراجعة والتقييم",
+   "titleDe": "Review and the A1 check",
+   "desc": "مراجعة شاملة، الأغلاط الشائعة، والتحضير للتقييم ديال A1.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "en-a1-m12-l1",
+     "title": "مراجعة شاملة",
+     "de": "Everything from A1",
+     "minutes": 18
+    },
+    {
+     "id": "en-a1-m12-l2",
+     "title": "التحضير للتقييم",
+     "de": "Ready for the A1 check",
+     "minutes": 18
+    }
+   ]
+  }
+ ]
+}

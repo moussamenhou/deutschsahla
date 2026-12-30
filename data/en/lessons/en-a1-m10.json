@@ -1,0 +1,474 @@
+{
+ "id": "en-a1-m10",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m10-l1",
+   "title": "عند الطبيب",
+   "de": "I have a headache",
+   "minutes": 15,
+   "goals": [
+    "تسمّي أعضاء الجسم الأساسية",
+    "تقول فين كتحس بالوجع",
+    "تفهم أسئلة الطبيب البسيطة"
+   ],
+   "vocab": [
+    {
+     "de": "headache",
+     "ar": "وجع الراس",
+     "pl": "headaches",
+     "ex": "I have a headache.",
+     "exAr": "عندي وجع فالراس."
+    },
+    {
+     "de": "stomach",
+     "ar": "المعدة / الكرش",
+     "pl": "stomachs",
+     "ex": "My stomach hurts.",
+     "exAr": "كرشي كيوجعني."
+    },
+    {
+     "de": "tooth",
+     "ar": "السنّة",
+     "pl": "teeth",
+     "ex": "I have toothache.",
+     "exAr": "عندي وجع فالسنّة."
+    },
+    {
+     "de": "back",
+     "ar": "الظهر",
+     "pl": "backs",
+     "ex": "My back hurts after work.",
+     "exAr": "ظهري كيوجعني من بعد الخدمة."
+    },
+    {
+     "de": "sick",
+     "ar": "مريض",
+     "pl": "",
+     "ex": "I feel sick today.",
+     "exAr": "كنحس راسي مريض اليوم."
+    },
+    {
+     "de": "hurt",
+     "ar": "يوجع",
+     "pl": "",
+     "ex": "My leg hurts.",
+     "exAr": "رجلي كتوجعني."
+    },
+    {
+     "de": "medicine",
+     "ar": "الدواء",
+     "pl": "medicines",
+     "ex": "Take this medicine after food.",
+     "exAr": "خد هاد الدواء من بعد الماكلة."
+    },
+    {
+     "de": "doctor",
+     "ar": "الطبيب",
+     "pl": "doctors",
+     "ex": "You need a doctor.",
+     "exAr": "خاصك طبيب."
+    }
+   ],
+   "grammar": {
+    "title": "I have a … / My … hurts",
+    "body": "باش تقول فين كتحس بالوجع عندك جوج طرق: I have a headache / I have a stomach ache، ولا My head hurts. الفرق: مع have كتستعمل الاسم (headache, toothache, backache)، ومع hurt كتقول العضو + hurts. و I feel sick = كنحس راسي مريض.",
+    "table": {
+     "cols": [
+      "العربية",
+      "الإنجليزية",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "عندي وجع فالراس",
+       "I have a headache.",
+       "a + headache"
+      ],
+      [
+       "كرشي كيوجعني",
+       "My stomach hurts.",
+       "العضو + hurts"
+      ],
+      [
+       "رجليا كيوجعوني",
+       "My legs hurt.",
+       "الجمع بلا s فالفلع"
+      ],
+      [
+       "كنحس راسي مريض",
+       "I feel sick.",
+       "feel + صفة"
+      ]
+     ]
+    },
+    "tip": "hurts مع المفرد، و hurt مع الجمع: My leg hurts / My legs hurt. وtoothache و headache و stomach ache كيتكتبو كلمة وحدة.",
+    "examples": [
+     {
+      "de": "I have a headache and I feel sick.",
+      "ar": "عندي وجع فالراس وكنحس راسي مريض."
+     },
+     {
+      "de": "My back hurts. I need a doctor.",
+      "ar": "ظهري كيوجعني. خاصني طبيب."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Doctor",
+     "de": "Good morning. What is the problem?",
+     "ar": "صباح الخير. شنو المشكل؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I have a headache and my stomach hurts.",
+     "ar": "عندي وجع فالراس وكرشي كيوجعني."
+    },
+    {
+     "who": "Doctor",
+     "de": "When did it start?",
+     "ar": "إمتى بدا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yesterday evening. I feel sick.",
+     "ar": "البارح بالعشية. كنحس راسي مريض."
+    },
+    {
+     "who": "Doctor",
+     "de": "OK. Take this medicine after food, two times a day.",
+     "ar": "واخا. خد هاد الدواء من بعد الماكلة، جوج مرات فالنهار."
+    },
+    {
+     "who": "Youssef",
+     "de": "Thank you, doctor.",
+     "ar": "شكرا دكتور."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„I have a ___.“ (⁩وجع الراس)",
+     "opts": [
+      "⁦headache⁩",
+      "⁦head⁩",
+      "⁦tooth⁩"
+     ],
+     "a": 0,
+     "why": "headache = وجع الراس."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My leg ___. (⁩يوجع)",
+     "a": "hurts",
+     "why": "المفرد + hurts."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„My legs ___.“⁩",
+     "opts": [
+      "⁦hurts⁩",
+      "⁦hurt⁩",
+      "⁦is hurt⁩"
+     ],
+     "a": 1,
+     "why": "الجمع + hurt بلا s."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I ___ sick today. (⁩كنحس)",
+     "a": "feel",
+     "why": "feel sick = كنحس راسي مريض."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: كرشي كيوجعني.",
+     "a": "My stomach hurts.",
+     "why": "My + stomach + hurts."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو كيوجعو",
+     "say": "I have a headache and my back hurts.",
+     "opts": [
+      "راسو وظهره",
+      "كرشو وسنّو",
+      "رجليه وظهره"
+     ],
+     "a": 0,
+     "why": "headache = الراس، back = الظهر."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„Take this ___ after food.“⁩",
+     "opts": [
+      "⁦medicine⁩",
+      "⁦doctor⁩",
+      "⁦sick⁩"
+     ],
+     "a": 0,
+     "why": "medicine = الدواء."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ a stomach ache.“⁩",
+     "opts": [
+      "⁦have⁩",
+      "⁦am⁩",
+      "⁦feel⁩"
+     ],
+     "a": 0,
+     "why": "have + اسم الوجع."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ do you feel?“⁩",
+     "opts": [
+      "⁦How⁩",
+      "⁦What⁩",
+      "⁦Where⁩"
+     ],
+     "a": 0,
+     "why": "How do you feel? = كيفاش كتحس؟"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m10-l2",
+   "title": "الموعد والصيدلية",
+   "de": "I'd like to make an appointment",
+   "minutes": 15,
+   "goals": [
+    "تحجز موعد عند الطبيب بالتليفون",
+    "تطلب دواء من الصيدلية",
+    "تفهم الجرعة: twice a day, after food"
+   ],
+   "vocab": [
+    {
+     "de": "appointment",
+     "ar": "الموعد",
+     "pl": "appointments",
+     "ex": "I'd like to make an appointment.",
+     "exAr": "بغيت ناخد موعد."
+    },
+    {
+     "de": "pharmacy",
+     "ar": "الصيدلية",
+     "pl": "pharmacies",
+     "ex": "The pharmacy is next to the hospital.",
+     "exAr": "الصيدلية حدا المستشفى."
+    },
+    {
+     "de": "prescription",
+     "ar": "الوصفة الطبية",
+     "pl": "prescriptions",
+     "ex": "Here is my prescription.",
+     "exAr": "ها هي الوصفة ديالي."
+    },
+    {
+     "de": "twice a day",
+     "ar": "جوج مرات فالنهار",
+     "pl": "",
+     "ex": "Take it twice a day.",
+     "exAr": "خدو جوج مرات فالنهار."
+    },
+    {
+     "de": "after food",
+     "ar": "من بعد الماكلة",
+     "pl": "",
+     "ex": "Take the tablets after food.",
+     "exAr": "خد الحبات من بعد الماكلة."
+    },
+    {
+     "de": "pain",
+     "ar": "الوجع",
+     "pl": "pains",
+     "ex": "Do you have any pain?",
+     "exAr": "واش عندك شي وجع؟"
+    },
+    {
+     "de": "hospital",
+     "ar": "المستشفى",
+     "pl": "hospitals",
+     "ex": "The hospital is far from here.",
+     "exAr": "المستشفى بعيد من هنا."
+    },
+    {
+     "de": "open",
+     "ar": "محلول / يفتح",
+     "pl": "",
+     "ex": "Is the pharmacy open on Sunday?",
+     "exAr": "واش الصيدلية محلولة نهار الأحد؟"
+    }
+   ],
+   "grammar": {
+    "title": "I'd like to … و الجرعة",
+    "body": "باش تحجز موعد: I'd like to make an appointment, please. و I'd like to = بغيت (بأدب) + فعل. والجرعة كتقال هكا: twice a day (جوج مرات)، three times a day (ثلاث مرات)، once a day (مرة فالنهار)، and after food (من بعد الماكلة).",
+    "table": {
+     "cols": [
+      "التركيب",
+      "المعنى",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "I'd like to + فعل",
+       "بغيت ندير حاجة",
+       "I'd like to make an appointment."
+      ],
+      [
+       "once / twice / three times",
+       "مرة / جوج / ثلاث",
+       "twice a day"
+      ],
+      [
+       "after / before food",
+       "من بعد / قبل الماكلة",
+       "Take it after food."
+      ],
+      [
+       "Is the pharmacy open?",
+       "واش الصيدلية محلولة؟",
+       "open = محلول"
+      ]
+     ]
+    },
+    "tip": "once = مرة وحدة، twice = جوج مرات، ومن بعد كتقول three times, four times. ما كاينش «twice times».",
+    "examples": [
+     {
+      "de": "I'd like to make an appointment with the doctor.",
+      "ar": "بغيت ناخد موعد مع الطبيب."
+     },
+     {
+      "de": "Take these tablets twice a day after food.",
+      "ar": "خد هاد الحبات جوج مرات فالنهار من بعد الماكلة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Receptionist",
+     "de": "Good morning, medical centre.",
+     "ar": "صباح الخير، المركز الطبي."
+    },
+    {
+     "who": "Youssef",
+     "de": "Hello. I'd like to make an appointment, please.",
+     "ar": "ألو. بغيت ناخد موعد عافاك."
+    },
+    {
+     "who": "Receptionist",
+     "de": "Of course. Are you free tomorrow at four?",
+     "ar": "بالتأكيد. واش نتا فارغ غدا فالربعة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, that is fine. Do I need a prescription?",
+     "ar": "إيه، واخا. وواش خاصني وصفة؟"
+    },
+    {
+     "who": "Receptionist",
+     "de": "The doctor can give you one. The pharmacy next to the hospital is open.",
+     "ar": "الطبيب يقدر يعطيك وحدة. الصيدلية اللي حدا المستشفى محلولة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Perfect, thank you. See you tomorrow.",
+     "ar": "زوين، شكرا. نتلاقاو غدا."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„I'd like to ___ an appointment.“⁩",
+     "opts": [
+      "⁦make⁩",
+      "⁦do⁩",
+      "⁦take⁩"
+     ],
+     "a": 0,
+     "why": "make an appointment."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Take the medicine ___ a day. (⁩جوج مرات)",
+     "a": "twice",
+     "why": "twice = جوج مرات."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Take it ___ food.“ (⁩من بعد الماكلة)",
+     "opts": [
+      "⁦after⁩",
+      "⁦before⁩",
+      "⁦under⁩"
+     ],
+     "a": 0,
+     "why": "after food = من بعد الماكلة."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Is the pharmacy ___ today? (⁩محلولة)",
+     "a": "open",
+     "why": "open = محلولة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت ناخد موعد مع الطبيب.",
+     "a": "I'd like to make an appointment with the doctor.",
+     "why": "with + الشخص."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الجرعة",
+     "say": "Take these tablets twice a day after food.",
+     "opts": [
+      "جوج مرات فالنهار من بعد الماكلة",
+      "مرة فالنهار قبل الماكلة",
+      "ثلاث مرات فالنهار"
+     ],
+     "a": 0,
+     "why": "twice = جوج مرات، after food = من بعد الماكلة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ a day“ =⁩ مرة فالنهار",
+     "opts": [
+      "⁦once⁩",
+      "⁦twice⁩",
+      "⁦one time⁩"
+     ],
+     "a": 0,
+     "why": "once = مرة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Here is my ___.“ (⁩الوصفة)",
+     "opts": [
+      "⁦prescription⁩",
+      "⁦pharmacy⁩",
+      "⁦pain⁩"
+     ],
+     "a": 0,
+     "why": "prescription = الوصفة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„The pharmacy is ___ to the hospital.“⁩",
+     "opts": [
+      "⁦next⁩",
+      "⁦near⁩",
+      "⁦between⁩"
+     ],
+     "a": 0,
+     "why": "next to = حدا."
+    }
+   ]
+  }
+ ]
+}

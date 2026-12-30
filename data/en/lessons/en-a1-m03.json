@@ -1,0 +1,483 @@
+{
+ "id": "en-a1-m03",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m03-l1",
+   "title": "عائلتي",
+   "de": "This is my family",
+   "minutes": 15,
+   "goals": [
+    "تسمّي أفراد العائلة بالإنجليزية",
+    "تستعمل have got باش تقول شنو عندك",
+    "تستعمل 's ديال الملكية (my sister's name)"
+   ],
+   "vocab": [
+    {
+     "de": "family",
+     "ar": "العائلة",
+     "pl": "families",
+     "ex": "My family is small.",
+     "exAr": "العائلة ديالي صغيرة."
+    },
+    {
+     "de": "mother",
+     "ar": "الأم",
+     "pl": "mothers",
+     "ex": "My mother is a nurse.",
+     "exAr": "أمي ممرضة."
+    },
+    {
+     "de": "father",
+     "ar": "الأب",
+     "pl": "fathers",
+     "ex": "His father works in a bank.",
+     "exAr": "باه كيخدم فبنكة."
+    },
+    {
+     "de": "brother",
+     "ar": "الأخ",
+     "pl": "brothers",
+     "ex": "I have two brothers.",
+     "exAr": "عندي جوج خوت."
+    },
+    {
+     "de": "sister",
+     "ar": "الأخت",
+     "pl": "sisters",
+     "ex": "My sister lives in Fez.",
+     "exAr": "خوتي كتسكن ففاس."
+    },
+    {
+     "de": "son",
+     "ar": "الابن",
+     "pl": "sons",
+     "ex": "Their son is five years old.",
+     "exAr": "ولدهم عندو خمس سنين."
+    },
+    {
+     "de": "daughter",
+     "ar": "البنت",
+     "pl": "daughters",
+     "ex": "She has one daughter.",
+     "exAr": "عندها بنت وحدة."
+    },
+    {
+     "de": "married",
+     "ar": "متزوج",
+     "pl": "",
+     "ex": "My brother is married.",
+     "exAr": "خويا متزوج."
+    }
+   ],
+   "grammar": {
+    "title": "have got و 's ديال الملكية",
+    "body": "باش تقول «عندي» كتستعمل have got: I have got two brothers. و«عندو/عندها» = he has got / she has got. و' s كتحطها على الاسم باش تقول ديال شكون: my sister's name = سميت خوتي. النقطة المهمة: 's كتجي مورا الاسم، ماشي قبلو بحال العربية.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "have got",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "I / you",
+       "have got",
+       "I have got one sister."
+      ],
+      [
+       "he / she / it",
+       "has got",
+       "She has got two sons."
+      ],
+      [
+       "we / they",
+       "have got",
+       "They have got a big family."
+      ],
+      [
+       "—",
+       "my sister's name",
+       "سميت خوتي"
+      ],
+      [
+       "—",
+       "my parents' house",
+       "دار الوالدين (الجمع: غير ')"
+      ]
+     ]
+    },
+    "tip": "he/she/it كياخدو has، ماشي have. و«عندي خو» = I have got a brother، ما تقولش I have got brother بلا a.",
+    "examples": [
+     {
+      "de": "I have got two brothers and one sister.",
+      "ar": "عندي جوج خوت وأخت وحدة."
+     },
+     {
+      "de": "My father's name is Ahmed.",
+      "ar": "سميت با هو أحمد."
+     },
+     {
+      "de": "She has got a small family.",
+      "ar": "عندها عائلة صغيرة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Have you got brothers or sisters?",
+     "ar": "واش عندك خوت ولا خواتات؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I have got two brothers and one sister.",
+     "ar": "عندي جوج خوت وأخت وحدة."
+    },
+    {
+     "who": "Anna",
+     "de": "Is your sister married?",
+     "ar": "واش خوتك متزوجة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, she is. She has got two children.",
+     "ar": "إيه. عندها جوج دراري."
+    },
+    {
+     "who": "Anna",
+     "de": "What is her husband's name?",
+     "ar": "شنو سميت راجلها؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "His name is Karim. They live in Fez.",
+     "ar": "سميتو كريم. كيسكنو ففاس."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„She ___ got two children.“⁩",
+     "opts": [
+      "⁦have⁩",
+      "⁦has⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "she + has got."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My ___ is a nurse. (⁩الأم)",
+     "a": "mother",
+     "why": "mother = الأم."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„This is my ___ name.“ (⁩سميت خويا)",
+     "opts": [
+      "⁦brother⁩",
+      "⁦brother's⁩",
+      "⁦brothers⁩"
+     ],
+     "a": 1,
+     "why": "الملكية: brother's name."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I have ___ one sister. (got)⁩",
+     "a": "got",
+     "why": "have got، و have بوحدها ماشي كافية فهاد التركيب."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: عندي جوج خوت.",
+     "a": "I have got two brothers.",
+     "why": "I + have got + العدد + الاسم بالجمع."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار المعنى",
+     "say": "My sister has got two children.",
+     "opts": [
+      "خوتي عندها جوج دراري",
+      "خويا عندو جوج دراري",
+      "عندي جوج خواتات"
+     ],
+     "a": 0,
+     "why": "sister = الأخت، children = دراري."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„They ___ got a big family.“⁩",
+     "opts": [
+      "⁦has⁩",
+      "⁦have⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "they + have got."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ father works in a bank.“ (⁩باه)",
+     "opts": [
+      "⁦He⁩",
+      "⁦His⁩",
+      "⁦Him⁩"
+     ],
+     "a": 1,
+     "why": "His = ديالو، قبل الاسم."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„My parents ___ married.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦are⁩",
+      "⁦am⁩"
+     ],
+     "a": 1,
+     "why": "parents جمع + are."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m03-l2",
+   "title": "كيفاش كتشوف الناس",
+   "de": "She is tall and friendly",
+   "minutes": 15,
+   "goals": [
+    "توصف الناس بالصفات (tall, short, kind, funny)",
+    "تحط الصفة فبلاصتها الصحيحة فالجملة",
+    "تحكي على الحالة الاجتماعية ديال الناس"
+   ],
+   "vocab": [
+    {
+     "de": "tall",
+     "ar": "طويل",
+     "pl": "",
+     "ex": "My brother is very tall.",
+     "exAr": "خويا طويل بزاف."
+    },
+    {
+     "de": "short",
+     "ar": "قصير",
+     "pl": "",
+     "ex": "She is short but strong.",
+     "exAr": "هي قصيرة ولكن قوية."
+    },
+    {
+     "de": "young",
+     "ar": "صغير فالعمر",
+     "pl": "",
+     "ex": "My parents are not young.",
+     "exAr": "الوالدين ديالي ماشي صغار."
+    },
+    {
+     "de": "old",
+     "ar": "كبير فالعمر / قديم",
+     "pl": "",
+     "ex": "My grandfather is eighty years old.",
+     "exAr": "جدي عندو ثمانين عام."
+    },
+    {
+     "de": "kind",
+     "ar": "طيب / لطيف",
+     "pl": "",
+     "ex": "Our neighbour is very kind.",
+     "exAr": "جارنا طيب بزاف."
+    },
+    {
+     "de": "funny",
+     "ar": "مضحك",
+     "pl": "",
+     "ex": "My friend is funny.",
+     "exAr": "صاحبي مضحك."
+    },
+    {
+     "de": "friendly",
+     "ar": "ودود / اجتماعي",
+     "pl": "",
+     "ex": "The teacher is friendly.",
+     "exAr": "الأستاذ ودود."
+    },
+    {
+     "de": "quiet",
+     "ar": "هادي / ساكت",
+     "pl": "",
+     "ex": "He is a quiet man.",
+     "exAr": "هو راجل هادي."
+    }
+   ],
+   "grammar": {
+    "title": "الصفة بعد الفعل to be",
+    "body": "فالإنجليزية الصفة كتجي مورا الفعل، ماشي قبل الاسم بحال العربية: «خويا طويل» = My brother is tall. التركيب دايمًا: الضمير + to be + الصفة. وإلا حطيت الصفة قبل الاسم كتحتاج a: a tall man.",
+    "table": {
+     "cols": [
+      "العربية",
+      "الإنجليزية",
+      "الملاحظة"
+     ],
+     "rows": [
+      [
+       "هو طويل",
+       "He is tall.",
+       "صفة مورا الفعل"
+      ],
+      [
+       "هو راجل طويل",
+       "He is a tall man.",
+       "صفة قبل الاسم + a"
+      ],
+      [
+       "هي ماشي قصيرة",
+       "She is not short.",
+       "النفي: not مورا to be"
+      ],
+      [
+       "واش هو طيب؟",
+       "Is he kind?",
+       "السؤال: to be قبل الضمير"
+      ]
+     ]
+    },
+    "tip": "ما تقولش He tall ولا He is a tall — خاصك إما الفعل، وإما a + اسم. و not دايمًا مورا am/is/are: She is not old.",
+    "examples": [
+     {
+      "de": "My sister is young and funny.",
+      "ar": "خوتي صغيرة ومضحكة."
+     },
+     {
+      "de": "Is your teacher friendly? — Yes, she is.",
+      "ar": "واش الأستاذة ديالك ودودة؟ — إيه."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Who is in this photo?",
+     "ar": "شكون فهاد التصويرة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "This is my brother Omar and his wife.",
+     "ar": "هذا خويا عمر ومراتو."
+    },
+    {
+     "who": "Anna",
+     "de": "He is tall! Is he older than you?",
+     "ar": "طويل! واش هو أكبر منك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, he is thirty. He is very quiet, but kind.",
+     "ar": "إيه، عندو ثلاثين. هو هادي بزاف، ولكن طيب."
+    },
+    {
+     "who": "Anna",
+     "de": "And his wife?",
+     "ar": "ومراتو؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "She is short and very funny. Everybody likes her.",
+     "ar": "هي قصيرة ومضحكة بزاف. كل الناس كيحبوها."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اختار الجملة الصحيحة:",
+     "opts": [
+      "⁦My father is kind.⁩",
+      "⁦My father kind is.⁩",
+      "⁦My father is a kind.⁩"
+     ],
+     "a": 0,
+     "why": "to be + الصفة، وبلا a حيت ما كاينش اسم مورا الصفة."
+    },
+    {
+     "type": "fill",
+     "q": "⁦She is not ___. She is very short. (⁩طويل)",
+     "a": "tall",
+     "why": "tall = طويل."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„He is ___ old man.“⁩",
+     "opts": [
+      "⁦a⁩",
+      "⁦an⁩",
+      "—"
+     ],
+     "a": 1,
+     "why": "old كتبدا بصوت علّة → an."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My neighbour is very ___. He always says hello. (⁩ودود)",
+     "a": "friendly",
+     "why": "friendly = ودود."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: خوتي صغيرة ومضحكة.",
+     "a": "My sister is young and funny.",
+     "why": "الضمير + is + صفة + and + صفة."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الوصف الصحيح",
+     "say": "He is a quiet man, but he is very kind.",
+     "opts": [
+      "راجل هادي ولكن طيب بزاف",
+      "راجل مضحك ولكن قصير",
+      "راجل طويل وهادي"
+     ],
+     "a": 0,
+     "why": "quiet = هادي، kind = طيب."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„They ___ very friendly.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦are⁩",
+      "⁦am⁩"
+     ],
+     "a": 1,
+     "why": "they + are."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Is she funny? — No, she ___.“⁩",
+     "opts": [
+      "⁦isn't⁩",
+      "⁦aren't⁩",
+      "⁦don't⁩"
+     ],
+     "a": 0,
+     "why": "she + is → isn't."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„a ___ woman“ (⁩قصيرة)",
+     "opts": [
+      "⁦short⁩",
+      "⁦a short⁩",
+      "⁦shorts⁩"
+     ],
+     "a": 0,
+     "why": "a كافية قبل الصفة + الاسم."
+    }
+   ]
+  }
+ ]
+}

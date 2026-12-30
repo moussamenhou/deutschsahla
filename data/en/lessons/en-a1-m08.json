@@ -1,0 +1,473 @@
+{
+ "id": "en-a1-m08",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m08-l1",
+   "title": "التذكرة والطرين",
+   "de": "A ticket to London, please",
+   "minutes": 15,
+   "goals": [
+    "تشري تذكرة للطوبيس ولا الطرين",
+    "تسأل على الثمن والوقت ديال الخروج",
+    "تحكي كيفاش كتمشي: by bus, by train, on foot"
+   ],
+   "vocab": [
+    {
+     "de": "ticket",
+     "ar": "التذكرة",
+     "pl": "tickets",
+     "ex": "A ticket to London, please.",
+     "exAr": "تذكرة للندن عافاك."
+    },
+    {
+     "de": "train",
+     "ar": "الطرين",
+     "pl": "trains",
+     "ex": "The train leaves at nine.",
+     "exAr": "الطرين كيخرج فالتسعة."
+    },
+    {
+     "de": "bus",
+     "ar": "الطوبيس",
+     "pl": "buses",
+     "ex": "I go to work by bus.",
+     "exAr": "كنمشي للخدمة بالطوبيس."
+    },
+    {
+     "de": "station",
+     "ar": "المحطة",
+     "pl": "stations",
+     "ex": "The station is near the centre.",
+     "exAr": "المحطة قريبة من الوسط."
+    },
+    {
+     "de": "leave",
+     "ar": "يخرج / يمشي",
+     "pl": "",
+     "ex": "What time does the train leave?",
+     "exAr": "فوقتاش كيخرج الطرين؟"
+    },
+    {
+     "de": "arrive",
+     "ar": "يوصل",
+     "pl": "",
+     "ex": "We arrive at ten.",
+     "exAr": "كنوصلو فالعشرة."
+    },
+    {
+     "de": "on foot",
+     "ar": "مشي على رجليا",
+     "pl": "",
+     "ex": "I go to the market on foot.",
+     "exAr": "كنمشي للسوق على رجليا."
+    },
+    {
+     "de": "return",
+     "ar": "الرجوع / يرجع",
+     "pl": "returns",
+     "ex": "A return ticket, please.",
+     "exAr": "تذكرة رجوع عافاك."
+    }
+   ],
+   "grammar": {
+    "title": "كيفاش كتمشي: by / on / take",
+    "body": "باش تقول كيفاش كتنتقل: by bus, by train, by car, by plane — ولكن on foot. و take كتعني «تاخد» وسيلة: I take the bus. والسؤال على الوقت: What time does the train leave? — كتستعمل does مع he/she/it.",
+    "table": {
+     "cols": [
+      "الوسيلة",
+      "التركيب",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "طوبيس / طرين / طيارة",
+       "by + الوسيلة",
+       "I go by train."
+      ],
+      [
+       "مشي",
+       "on foot",
+       "I go on foot."
+      ],
+      [
+       "تاخد الوسيلة",
+       "take the + وسيلة",
+       "I take the bus at eight."
+      ],
+      [
+       "السؤال",
+       "What time does … leave?",
+       "What time does the bus leave?"
+      ]
+     ]
+    },
+    "tip": "on foot دايمًا بلا a وبلا by. و«تذكرة ذهاب ورجوع» = a return ticket، و«ذهاب فقط» = a single ticket.",
+    "examples": [
+     {
+      "de": "I take the train to Rabat every Monday.",
+      "ar": "كناخد الطرين للرباط كل اثنين."
+     },
+     {
+      "de": "What time does the bus arrive?",
+      "ar": "فوقتاش كيوصل الطوبيس؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Good morning. A ticket to Rabat, please.",
+     "ar": "صباح الخير. تذكرة للرباط عافاك."
+    },
+    {
+     "who": "Clerk",
+     "de": "Single or return?",
+     "ar": "ذهاب فقط ولا ذهاب ورجوع؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Return, please. How much is it?",
+     "ar": "ذهاب ورجوع عافاك. شحال هي؟"
+    },
+    {
+     "who": "Clerk",
+     "de": "Ninety dirhams. The train leaves at nine fifteen.",
+     "ar": "تسعين درهم. الطرين كيخرج فالتسعة والربع."
+    },
+    {
+     "who": "Youssef",
+     "de": "And what time does it arrive?",
+     "ar": "وفوقتاش كيوصل؟"
+    },
+    {
+     "who": "Clerk",
+     "de": "At eleven. Platform three.",
+     "ar": "فحداش. الرصيف ثلاثة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„I go to school ___ foot.“⁩",
+     "opts": [
+      "⁦by⁩",
+      "⁦on⁩",
+      "⁦with⁩"
+     ],
+     "a": 1,
+     "why": "on foot = مشي."
+    },
+    {
+     "type": "fill",
+     "q": "⁦A ___ to London, please. (⁩تذكرة)",
+     "a": "ticket",
+     "why": "ticket = تذكرة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„What time ___ the train leave?“⁩",
+     "opts": [
+      "⁦do⁩",
+      "⁦does⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "the train = it → does."
+    },
+    {
+     "type": "fill",
+     "q": "⁦The bus ___ at eight in the morning. (⁩يخرج)",
+     "a": "leaves",
+     "why": "the bus = it → leaves."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: كنمشي للخدمة بالطوبيس.",
+     "a": "I go to work by bus.",
+     "why": "by + الوسيلة بلا a."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الوقت",
+     "say": "The train leaves at nine fifteen and arrives at eleven.",
+     "opts": [
+      "كيخرج فـ9:15 وكيوصل فـ11:00",
+      "كيخرج فـ9:00 وكيوصل فـ11:15",
+      "كيخرج فـ11:00 وكيوصل فـ9:15"
+     ],
+     "a": 0,
+     "why": "nine fifteen = 9:15، eleven = 11:00."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„I take the train ___ Rabat.“⁩",
+     "opts": [
+      "⁦at⁩",
+      "⁦to⁩",
+      "⁦in⁩"
+     ],
+     "a": 1,
+     "why": "to = للوجهة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„We arrive ___ ten o'clock.“⁩",
+     "opts": [
+      "⁦at⁩",
+      "⁦on⁩",
+      "⁦in⁩"
+     ],
+     "a": 0,
+     "why": "الساعة بـ at."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„She goes to work ___ car.“⁩",
+     "opts": [
+      "⁦on⁩",
+      "⁦by⁩",
+      "⁦in⁩"
+     ],
+     "a": 1,
+     "why": "by car."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m08-l2",
+   "title": "الطريق والسؤال",
+   "de": "How do I get to the station?",
+   "minutes": 15,
+   "goals": [
+    "تسأل على الطريق بـ How do I get to …?",
+    "تفهم الإرشادات: turn left, go straight, next to",
+    "تعطي إرشادات بسيطة بنفسك"
+   ],
+   "vocab": [
+    {
+     "de": "turn left",
+     "ar": "دور على اليسار",
+     "pl": "",
+     "ex": "Turn left at the bank.",
+     "exAr": "دور على اليسار عند البنكة."
+    },
+    {
+     "de": "turn right",
+     "ar": "دور على اليمين",
+     "pl": "",
+     "ex": "Turn right after the school.",
+     "exAr": "دور على اليمين من بعد المدرسة."
+    },
+    {
+     "de": "go straight",
+     "ar": "دوز ديركت / كمّل نيشان",
+     "pl": "",
+     "ex": "Go straight for 200 metres.",
+     "exAr": "دوز نيشان 200 متر."
+    },
+    {
+     "de": "corner",
+     "ar": "الركن / الكورني",
+     "pl": "corners",
+     "ex": "The cafe is on the corner.",
+     "exAr": "القهوة فالركن."
+    },
+    {
+     "de": "traffic lights",
+     "ar": "ضو الضو / السينيال",
+     "pl": "",
+     "ex": "Turn left at the traffic lights.",
+     "exAr": "دور على اليسار عند السينيال."
+    },
+    {
+     "de": "opposite",
+     "ar": "قبالة",
+     "pl": "",
+     "ex": "The bank is opposite the mosque.",
+     "exAr": "البنكة قبالة الجامع."
+    },
+    {
+     "de": "map",
+     "ar": "الخريطة",
+     "pl": "maps",
+     "ex": "Do you have a map?",
+     "exAr": "واش عندك خريطة؟"
+    },
+    {
+     "de": "far",
+     "ar": "بعيد",
+     "pl": "",
+     "ex": "Is it far from here?",
+     "exAr": "واش بعيد من هنا؟"
+    }
+   ],
+   "grammar": {
+    "title": "إرشادات الطريق (الأمر) و How do I get to …?",
+    "body": "منين كتعطي إرشادات كتستعمل الفعل بلا ضمير: Turn left. Go straight. Take the second street. هادي هي صيغة الأمر. والسؤال: How do I get to the station? = كيفاش نوصل للمحطة؟ والجواب كيبدا بـ Go … ولا Take …",
+    "table": {
+     "cols": [
+      "الإرشاد",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Go straight.",
+       "دوز نيشان"
+      ],
+      [
+       "Turn left / right.",
+       "دور على اليسار / اليمين"
+      ],
+      [
+       "Take the first street.",
+       "خد الزنقة الأولى"
+      ],
+      [
+       "It is next to the bank.",
+       "حدا البنكة"
+      ],
+      [
+       "It is opposite the cafe.",
+       "قبالة القهوة"
+      ]
+     ]
+    },
+    "tip": "الأمر فالإنجليزية بلا you وبلا to: Turn left، ماشي You turn left. وإلا بغيت تكون مؤدب زيد please: Turn left, please.",
+    "examples": [
+     {
+      "de": "How do I get to the station? — Go straight and turn right.",
+      "ar": "كيفاش نوصل للمحطة؟ — دوز نيشان ودور على اليمين."
+     },
+     {
+      "de": "Is it far? — No, five minutes on foot.",
+      "ar": "واش بعيد؟ — لا، خمس دقايق على رجليك."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Excuse me, how do I get to the station?",
+     "ar": "سمح ليا، كيفاش نوصل للمحطة؟"
+    },
+    {
+     "who": "Man",
+     "de": "Go straight and turn left at the traffic lights.",
+     "ar": "دوز نيشان ودور على اليسار عند السينيال."
+    },
+    {
+     "who": "Youssef",
+     "de": "Left at the traffic lights. Is it far?",
+     "ar": "على اليسار عند السينيال. واش بعيد؟"
+    },
+    {
+     "who": "Man",
+     "de": "No, five minutes on foot. The station is opposite a big mosque.",
+     "ar": "لا، خمس دقايق على رجليك. المحطة قبالة جامع كبير."
+    },
+    {
+     "who": "Youssef",
+     "de": "Thank you. And is there a cafe near the station?",
+     "ar": "شكرا. وواش كاينة قهوة قريب من المحطة؟"
+    },
+    {
+     "who": "Man",
+     "de": "Yes, on the corner, next to the bank.",
+     "ar": "إيه، فالركن، حدا البنكة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ do I get to the station?“⁩",
+     "opts": [
+      "⁦How⁩",
+      "⁦What⁩",
+      "⁦Where⁩"
+     ],
+     "a": 0,
+     "why": "How do I get to = كيفاش نوصل لـ."
+    },
+    {
+     "type": "fill",
+     "q": "⁦___ left at the bank. (⁩دور)",
+     "a": "Turn",
+     "why": "Turn left = دور على اليسار."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Go ___ for 200 metres.“⁩",
+     "opts": [
+      "⁦straight⁩",
+      "⁦left⁩",
+      "⁦far⁩"
+     ],
+     "a": 0,
+     "why": "go straight = دوز نيشان."
+    },
+    {
+     "type": "fill",
+     "q": "⁦The cafe is ___ the bank. (⁩قبالة)",
+     "a": "opposite",
+     "why": "opposite = قبالة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: دور على اليمين من بعد المدرسة.",
+     "a": "Turn right after the school.",
+     "why": "الأمر + الاتجاه + after."
+    },
+    {
+     "type": "listen",
+     "q": "سمع الإرشاد واختار الطريق",
+     "say": "Go straight and turn left at the traffic lights.",
+     "opts": [
+      "دوز نيشان ودور على اليسار عند السينيال",
+      "دور على اليمين ودوز نيشان",
+      "دور على اليسار من بعد البنكة"
+     ],
+     "a": 0,
+     "why": "straight = نيشان، traffic lights = السينيال."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„Is it ___ from here?“⁩",
+     "opts": [
+      "⁦far⁩",
+      "⁦long⁩",
+      "⁦much⁩"
+     ],
+     "a": 0,
+     "why": "far = بعيد."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„The station is ___ to the bank.“⁩",
+     "opts": [
+      "⁦next⁩",
+      "⁦near⁩",
+      "⁦opposite⁩"
+     ],
+     "a": 0,
+     "why": "next to = حدا."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ the first street on the right.“⁩",
+     "opts": [
+      "⁦Take⁩",
+      "⁦Turn⁩",
+      "⁦Go⁩"
+     ],
+     "a": 0,
+     "why": "Take the first street = خد الزنقة الأولى."
+    }
+   ]
+  }
+ ]
+}

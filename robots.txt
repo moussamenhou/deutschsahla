@@ -1,0 +1,5 @@
+# Almaniti
+User-agent: *
+Allow: /
+
+Sitemap: https://moussamenhou.github.io/almaniti/sitemap.xml

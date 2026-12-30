@@ -1,0 +1,479 @@
+{
+ "id": "en-a1-m12",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m12-l1",
+   "title": "مراجعة شاملة",
+   "de": "Everything from A1",
+   "minutes": 18,
+   "goals": [
+    "تراجع الأساسيات: to be، الحاضر، الماضي، الأسئلة",
+    "تعرف الأغلاط اللي كيديروها الناطقين بالعربية",
+    "تصلح الجمل ديالك بسرعة"
+   ],
+   "vocab": [
+    {
+     "de": "because",
+     "ar": "حيت / لأن",
+     "pl": "",
+     "ex": "I am tired because I worked a lot.",
+     "exAr": "أنا عيان حيت خدمت بزاف."
+    },
+    {
+     "de": "but",
+     "ar": "ولكن",
+     "pl": "",
+     "ex": "It is small but nice.",
+     "exAr": "صغيرة ولكن زوينة."
+    },
+    {
+     "de": "also",
+     "ar": "حتى / زيد",
+     "pl": "",
+     "ex": "She also speaks English.",
+     "exAr": "هي حتى هي كتهدر الإنجليزية."
+    },
+    {
+     "de": "very",
+     "ar": "بزاف",
+     "pl": "",
+     "ex": "The food is very good.",
+     "exAr": "الماكلة بنينة بزاف."
+    },
+    {
+     "de": "a lot of",
+     "ar": "بزاف من",
+     "pl": "",
+     "ex": "I have a lot of work.",
+     "exAr": "عندي بزاف من الخدمة."
+    },
+    {
+     "de": "correct",
+     "ar": "صحيح / يصحح",
+     "pl": "",
+     "ex": "Is this sentence correct?",
+     "exAr": "واش هاد الجملة صحيحة؟"
+    },
+    {
+     "de": "mistake",
+     "ar": "الغلط",
+     "pl": "mistakes",
+     "ex": "I make mistakes with spelling.",
+     "exAr": "كنغلط فالإملاء."
+    },
+    {
+     "de": "practise",
+     "ar": "يتمرن",
+     "pl": "",
+     "ex": "Practise English every day.",
+     "exAr": "تمرن على الإنجليزية كل نهار."
+    }
+   ],
+   "grammar": {
+    "title": "الأغلاط اللي كيديروها الناطقين بالعربية",
+    "body": "أغلب الأغلاط فـ A1 كتجي من الفرق بين العربية والإنجليزية: العربية كتقول «أنا طالب» بلا فعل، ولكن الإنجليزية كتحتاج to be. والعربية ما كتعرفش s ديال he/she/it. و«عندي» ماشي have بوحدها فـ A1 بل have got ولا have حسب الحالة.",
+    "table": {
+     "cols": [
+      "الغلط",
+      "الصحيح",
+      "علاش"
+     ],
+     "rows": [
+      [
+       "I student.",
+       "I am a student.",
+       "خاصك to be + a"
+      ],
+      [
+       "She work in a bank.",
+       "She works in a bank.",
+       "he/she/it + s"
+      ],
+      [
+       "Did you went?",
+       "Did you go?",
+       "مورا did الفعل الأصلي"
+      ],
+      [
+       "I have 20 years.",
+       "I am 20 years old.",
+       "العمر بـ to be"
+      ],
+      [
+       "He tall.",
+       "He is tall.",
+       "الصفة كتحتاج to be"
+      ]
+     ]
+    },
+    "tip": "قاعدة وحدة كتحل بزاف من المشاكل: كل جملة إنجليزية خاصها فعل. إلا ما لقيتيش فعل، حط to be: I am, she is, they are.",
+    "examples": [
+     {
+      "de": "I am a student and I also work in a shop.",
+      "ar": "أنا طالب وحتى أنا كنخدم فحانوت."
+     },
+     {
+      "de": "She works in a bank because the salary is good.",
+      "ar": "هي كتخدم فبنكة حيت الراتب مزيان."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "How was your first month of English?",
+     "ar": "كيفاش كان الشهر الأول ديال الإنجليزية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Good, but I make mistakes.",
+     "ar": "مزيان، ولكن كنغلط."
+    },
+    {
+     "who": "Anna",
+     "de": "What kind of mistakes?",
+     "ar": "شنو نوع الأغلاط؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I forget the s with he and she. And I say I have twenty years.",
+     "ar": "كننسى s مع he و she. وكنقول I have twenty years."
+    },
+    {
+     "who": "Anna",
+     "de": "Ah, we say I am twenty years old. It is easy to fix.",
+     "ar": "آه، كنتقولو I am twenty years old. ساهل تصلحو."
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes. I practise every day, so it is better now.",
+     "ar": "إيه. كنتمرن كل نهار، ودابا ولى أحسن."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اختار الجملة الصحيحة:",
+     "opts": [
+      "⁦She work in a bank.⁩",
+      "⁦She works in a bank.⁩",
+      "⁦She is work in a bank.⁩"
+     ],
+     "a": 1,
+     "why": "she + الفعل + s."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I ___ twenty years old. (to be)⁩",
+     "a": "am",
+     "why": "العمر بـ to be، ماشي have."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ you go to Fez?“⁩",
+     "opts": [
+      "⁦Did⁩",
+      "⁦Do⁩",
+      "⁦Was⁩"
+     ],
+     "a": 0,
+     "why": "الماضي: Did you go."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I am tired ___ I worked a lot. (⁩حيت)",
+     "a": "because",
+     "why": "because = حيت."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: أنا طالب وكنخدم فحانوت.",
+     "a": "I am a student and I work in a shop.",
+     "why": "to be + a، وand كتربط جوج جمل."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الغلط اللي كيهدر عليه",
+     "say": "I forget the s with he and she.",
+     "opts": [
+      "كينسى ⁦s⁩ مع ⁦he⁩ و ⁦she⁩",
+      "كينسى الماضي ديال الأفعال",
+      "ما كيعرفش الأرقام"
+     ],
+     "a": 0,
+     "why": "forget = ينسى، the s with he and she = s ديال he/she."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„They ___ a lot of work.“⁩",
+     "opts": [
+      "⁦has⁩",
+      "⁦have⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "they + have."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„He is tall ___ he is not strong.“⁩",
+     "opts": [
+      "⁦because⁩",
+      "⁦but⁩",
+      "⁦also⁩"
+     ],
+     "a": 1,
+     "why": "التناقض بـ but."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ she live in Meknes?“⁩",
+     "opts": [
+      "⁦Do⁩",
+      "⁦Does⁩",
+      "⁦Is⁩"
+     ],
+     "a": 1,
+     "why": "she → does."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m12-l2",
+   "title": "التحضير للتقييم",
+   "de": "Ready for the A1 check",
+   "minutes": 18,
+   "goals": [
+    "تعرف شكل التقييم ديال A1 وشنو كيتسالى فيه",
+    "تحضر راسك للسمع والقراءة والكتابة",
+    "تستعمل استراتيجية بسيطة فالوقت ديال التقييم"
+   ],
+   "vocab": [
+    {
+     "de": "check",
+     "ar": "التقييم / التحقق",
+     "pl": "checks",
+     "ex": "The check has four parts.",
+     "exAr": "التقييم فيه ربعة أجزاء."
+    },
+    {
+     "de": "listen",
+     "ar": "يسمع",
+     "pl": "",
+     "ex": "Listen to the sentence two times.",
+     "exAr": "سمع الجملة جوج مرات."
+    },
+    {
+     "de": "read",
+     "ar": "يقرا",
+     "pl": "",
+     "ex": "Read the question first.",
+     "exAr": "قرا السؤال قبل."
+    },
+    {
+     "de": "write",
+     "ar": "يكتب",
+     "pl": "",
+     "ex": "Write five sentences about your family.",
+     "exAr": "كتب خمس جمل على العائلة ديالك."
+    },
+    {
+     "de": "answer",
+     "ar": "الجواب / يجوب",
+     "pl": "answers",
+     "ex": "Choose the correct answer.",
+     "exAr": "اختار الجواب الصحيح."
+    },
+    {
+     "de": "question",
+     "ar": "السؤال",
+     "pl": "questions",
+     "ex": "This question is easy.",
+     "exAr": "هاد السؤال ساهل."
+    },
+    {
+     "de": "ready",
+     "ar": "واجد",
+     "pl": "",
+     "ex": "I am ready for the check.",
+     "exAr": "أنا واجد للتقييم."
+    },
+    {
+     "de": "slowly",
+     "ar": "بشوية",
+     "pl": "",
+     "ex": "Read slowly and carefully.",
+     "exAr": "قرا بشوية وبتركيز."
+    }
+   ],
+   "grammar": {
+    "title": "كيفاش تدوز تقييم A1",
+    "body": "التقييم ديال A1 فيه ربعة أجزاء: السمع، القراءة، القواعد والمفردات، والكتابة. ماشي امتحان رسمي، وما كاينش نجاح ورسوب: كتوريك فين نتا واجد وفين خاصك تمرين. الاستراتيجية: قرا السؤال قبل ما تسمع، وإلا ما فهمتيش شي كلمة كمّل، وما توقفش.",
+    "table": {
+     "cols": [
+      "الجزء",
+      "شنو كيتسالى",
+      "نصيحة"
+     ],
+     "rows": [
+      [
+       "Listening",
+       "تسمع جمل وتختار المعنى",
+       "قرا الاختيارات قبل الصوت"
+      ],
+      [
+       "Reading",
+       "نصوص قصيرة وأسئلة",
+       "قلّب على الأسماء والأرقام"
+      ],
+      [
+       "Grammar & vocabulary",
+       "اختيار الكلمة الصحيحة",
+       "شوف الفعل والوقت"
+      ],
+      [
+       "Writing",
+       "5 جمل على موضوع",
+       "استعمل جمل قصيرة وصحيحة"
+      ]
+     ]
+    },
+    "tip": "فالكتابة، جمل قصيرة صحيحة أحسن من جمل طويلة مغلوطة. استعمل الكلمات اللي تعرفها مزيان: I live, I work, I like.",
+    "examples": [
+     {
+      "de": "Read the question before you listen.",
+      "ar": "قرا السؤال قبل ما تسمع."
+     },
+     {
+      "de": "Write five short sentences about your family.",
+      "ar": "كتب خمس جمل قصيرة على العائلة ديالك."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Are you ready for the A1 check?",
+     "ar": "واش واجد للتقييم ديال A1؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I think so. I am a little nervous.",
+     "ar": "كنظن إيه. أنا متوتر شوية."
+    },
+    {
+     "who": "Anna",
+     "de": "Don't worry. It is short and there is no pass or fail.",
+     "ar": "ما تقلقش. قصير وما كاينش نجاح ورسوب."
+    },
+    {
+     "who": "Youssef",
+     "de": "The listening part is difficult for me.",
+     "ar": "جزء السمع صعيب عليا."
+    },
+    {
+     "who": "Anna",
+     "de": "Read the answers first, then listen. You can play it again.",
+     "ar": "قرا الأجوبة قبل، ومن بعد سمع. تقدر تعاود الصوت."
+    },
+    {
+     "who": "Youssef",
+     "de": "Good idea. I will do that.",
+     "ar": "فكرة مزيانة. غادي ندير هكاك."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ the question before you listen.“⁩",
+     "opts": [
+      "⁦Read⁩",
+      "⁦Reading⁩",
+      "⁦Reads⁩"
+     ],
+     "a": 0,
+     "why": "الأمر: الفعل بلا ضمير."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I am ___ for the check. (⁩واجد)",
+     "a": "ready",
+     "why": "ready = واجد."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Choose the correct ___.“⁩",
+     "opts": [
+      "⁦answer⁩",
+      "⁦answers⁩",
+      "⁦answering⁩"
+     ],
+     "a": 0,
+     "why": "المفرد بعد the correct."
+    },
+    {
+     "type": "fill",
+     "q": "⁦___ five sentences about your family. (⁩كتب)",
+     "a": "Write",
+     "why": "الأمر: Write."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: قرا بشوية وبتركيز.",
+     "a": "Read slowly and carefully.",
+     "why": "الأمر + الظرف + and + الظرف."
+    },
+    {
+     "type": "listen",
+     "q": "سمع النصيحة واختارها",
+     "say": "Read the answers first, then listen to the audio.",
+     "opts": [
+      "قرا الأجوبة قبل، ومن بعد سمع",
+      "سمع قبل وقرا من بعد",
+      "كتب الأجوبة قبل ما تسمع"
+     ],
+     "a": 0,
+     "why": "first = قبل، then = من بعد."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„Don't ___. It is only a check.“⁩",
+     "opts": [
+      "⁦worry⁩",
+      "⁦worried⁩",
+      "⁦worrying⁩"
+     ],
+     "a": 0,
+     "why": "Don't + الفعل الأصلي."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„You can ___ it again.“⁩",
+     "opts": [
+      "⁦play⁩",
+      "⁦playing⁩",
+      "⁦played⁩"
+     ],
+     "a": 0,
+     "why": "مورا can الفعل الأصلي."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„There is no pass or ___.“⁩",
+     "opts": [
+      "⁦fail⁩",
+      "⁦fails⁩",
+      "⁦failing⁩"
+     ],
+     "a": 0,
+     "why": "pass or fail، جوج أسماء."
+    }
+   ]
+  }
+ ]
+}

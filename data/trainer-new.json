@@ -1,0 +1,1926 @@
+{
+ "notice": "أسئلة إضافية مكتوبة عندنا فألمانيتي، على بنية telc. ماشي من امتحانات telc وماشي مواد ديال telc.",
+ "levels": {
+  "a1": {
+   "hoeren": [
+    {
+     "teil": 1,
+     "teilTitle": "kurze Ansagen",
+     "q": "من أي رصيف كيمشي التران لـ Bonn؟",
+     "opts": [
+      "9",
+      "19",
+      "6"
+     ],
+     "a": 0,
+     "why": "Gleis neun = الرصيف 9. الرقم تسعة كيتسمع واضح فالجملة.",
+     "say": "Der Zug nach Bonn fährt heute von Gleis neun."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "kurze Ansagen",
+     "q": "حتى إيمتى الباكيري مفتوحة نهار السبت؟",
+     "opts": [
+      "حتى 14:00",
+      "حتى 16:00",
+      "حتى 12:00"
+     ],
+     "a": 0,
+     "why": "bis vierzehn Uhr = حتى الساعة 14:00. الرقم 14 هو الجواب، ماشي 16.",
+     "say": "Guten Tag, hier ist die Bäckerei Krause. Am Samstag sind wir nur bis vierzehn Uhr geöffnet."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "kurze Informationen",
+     "q": "كيفاش غادي يكون الجو بعد الظهر؟",
+     "opts": [
+      "الشمس",
+      "الشطا",
+      "البرد"
+     ],
+     "a": 0,
+     "why": "am Nachmittag scheint die Sonne = بعد الظهر كتطلع الشمس. الشطا غير فالصباح (am Vormittag).",
+     "say": "Und jetzt das Wetter für morgen: Am Vormittag regnet es, am Nachmittag scheint die Sonne."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "kurze Informationen",
+     "q": "من إيمتى العيادة مسدودة اليوم؟",
+     "opts": [
+      "من 19:00",
+      "من 9:00",
+      "من 8:00"
+     ],
+     "a": 0,
+     "why": "ab neunzehn Uhr = من الساعة 19:00. تسعة عشر ماشي تسعة.",
+     "say": "Die Praxis Doktor Klein ist heute ab neunzehn Uhr geschlossen. Morgen sind wir wieder ab acht Uhr für Sie da."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Dialog",
+     "q": "شنو بغات المرا؟",
+     "opts": [
+      "بيت لواحد",
+      "بيت لجوج",
+      "جوج بيوت"
+     ],
+     "a": 0,
+     "why": "Ein Einzelzimmer = بيت لواحد. Doppelzimmer هي اللي لجوج، وهي السؤال اللي سولها الراجل.",
+     "say": "Frau: Guten Tag, ich möchte ein Zimmer für zwei Nächte. Mann: Ein Einzelzimmer oder ein Doppelzimmer? Frau: Ein Einzelzimmer, bitte."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Dialog",
+     "q": "شنو غادي يدير الراجل من بعد؟",
+     "opts": [
+      "غادي يشري التذكرة",
+      "غادي يشرب قهوة",
+      "غادي يعيّط لصاحبو"
+     ],
+     "a": 0,
+     "why": "dann kaufe ich jetzt die Fahrkarte = إذن غادي نشري التذكرة دابا.",
+     "say": "Mann: Wann fährt der nächste Zug nach Köln? Frau: Um acht Uhr vierzig von Gleis drei. Mann: Danke, dann kaufe ich jetzt die Fahrkarte."
+    }
+   ],
+   "lesen": [
+    {
+     "teil": 1,
+     "teilTitle": "kurze Texte",
+     "q": "واش الجملة صحيحة؟",
+     "opts": [
+      "صحيح",
+      "غلط"
+     ],
+     "a": 0,
+     "why": "الإعلان كيقول am Dienstag = نهار الثلاثاء، والجملة كتبات نفس النهار.",
+     "text": "Liebe Nachbarn, am Dienstag kommt der Schornsteinfeger zwischen acht und zehn Uhr. Bitte lassen Sie die Wohnungstür offen.\n(الجملة: Der Schornsteinfeger kommt am Dienstag.)"
+    },
+    {
+     "teil": 1,
+     "teilTitle": "kurze Texte",
+     "q": "واش الجملة صحيحة؟",
+     "opts": [
+      "صحيح",
+      "غلط"
+     ],
+     "a": 1,
+     "why": "in der Nähe vom Bahnhof = قريب من المحطة. الجملة كتقول weit weg (بعيد)، إذن غالطة.",
+     "text": "Ich heiße Sofia und arbeite in einem Restaurant. Ich wohne in der Nähe vom Bahnhof, das ist sehr praktisch.\n(الجملة: Sofia wohnt weit weg vom Bahnhof.)"
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Anzeigen",
+     "q": "إيمتى الكورس؟",
+     "opts": [
+      "الاثنين والأربعاء بالليل",
+      "الثلاثاء والخميس بالصباح",
+      "كل نهار"
+     ],
+     "a": 0,
+     "why": "Montag und Mittwoch von 18 bis 19:30 = الاثنين والأربعاء من 18:00 حتى 19:30.",
+     "text": "Deutschkurs für Anfänger: Montag und Mittwoch von 18 bis 19:30 Uhr, 12 Wochen, 120 Euro. Anmeldung im Büro oder per E-Mail."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Anzeigen",
+     "q": "شنو ممنوع فالدار؟",
+     "opts": [
+      "الحيوانات",
+      "الطبخ",
+      "الطلوع للطابق 3"
+     ],
+     "a": 0,
+     "why": "keine Haustiere = بلا حيوانات فالدار.",
+     "text": "Wohnung frei: 2 Zimmer, Küche, Bad, 3. Stock. Keine Haustiere. Miete 650 Euro plus Nebenkosten. Frei ab 1. Mai."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Situationszuordnung",
+     "q": "بغيتي تشري خبز. فين تمشي؟",
+     "opts": [
+      "Bäckerei Sonne — Brot, Brötchen und Kuchen",
+      "Metzgerei Klein — Fleisch und Wurst",
+      "Apotheke am Markt — Medikamente"
+     ],
+     "a": 0,
+     "why": "Bäckerei = باكيري، وهي اللي فيها الخبز (Brot).",
+     "text": "a) Bäckerei Sonne — Brot, Brötchen und Kuchen\nb) Metzgerei Klein — Fleisch und Wurst\nc) Apotheke am Markt — Medikamente"
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Situationszuordnung",
+     "q": "بغيتي تغسل وتطوي الحوايج ديالك. فين تمشي؟",
+     "opts": [
+      "Reinigung Blitz — Waschen und Bügeln",
+      "Schuhmacher Meier — Schuhe reparieren",
+      "Friseur Haarglück — Haare schneiden"
+     ],
+     "a": 0,
+     "why": "Waschen und Bügeln = الغسيل والطي، وهي خدمة Reinigung (التبييض).",
+     "text": "a) Reinigung Blitz — Waschen und Bügeln\nb) Schuhmacher Meier — Schuhe reparieren\nc) Friseur Haarglück — Haare schneiden"
+    }
+   ],
+   "sprachbausteine": [
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich ___ aus Marokko.",
+     "opts": [
+      "komme",
+      "kommt",
+      "kommen"
+     ],
+     "a": 0,
+     "why": "مع ich الفعل كياخد -e: ich komme."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Das ist ___ Bruder.",
+     "opts": [
+      "mein",
+      "meine",
+      "meinen"
+     ],
+     "a": 0,
+     "why": "Bruder مذكر، والملكية قبله فحالة الرفع: mein Bruder."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich wohne ___ Berlin.",
+     "opts": [
+      "in",
+      "nach",
+      "aus"
+     ],
+     "a": 0,
+     "why": "باش تقول فين كتسكن: wohnen in + مدينة."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "___ heißt du?",
+     "opts": [
+      "Wie",
+      "Wo",
+      "Was"
+     ],
+     "a": 0,
+     "why": "السؤال على الاسم كيبدا بـ Wie: Wie heißt du?"
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Der Kurs beginnt ___ Montag.",
+     "opts": [
+      "am",
+      "im",
+      "um"
+     ],
+     "a": 0,
+     "why": "مع الأيام كنستعملو am: am Montag."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich möchte ___ Kaffee, bitte.",
+     "opts": [
+      "einen",
+      "eine",
+      "ein"
+     ],
+     "a": 0,
+     "why": "Kaffee مذكر، ومن بعد möchte كيجي Akkusativ: einen Kaffee."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Sie ___ Lehrerin.",
+     "opts": [
+      "ist",
+      "sind",
+      "bist"
+     ],
+     "a": 0,
+     "why": "sie (هي) كتاخد ist: Sie ist Lehrerin."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Mein Vater ___ 60 Jahre alt.",
+     "opts": [
+      "ist",
+      "hat",
+      "wird"
+     ],
+     "a": 0,
+     "why": "العمر بالألمانية كيتقال بـ sein: Er ist 60 Jahre alt."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "___ Sie bitte langsam!",
+     "opts": [
+      "Sprechen",
+      "Sprich",
+      "Sprichst"
+     ],
+     "a": 0,
+     "why": "مع Sie (رسمي) الفعل كيجي فالصيغة ديال المصدر: Sprechen Sie bitte langsam."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich habe ___ Apfel gekauft.",
+     "opts": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "a": 0,
+     "why": "Apfel مذكر، ومفعول بيه (Akkusativ) = einen Apfel."
+    }
+   ],
+   "schreiben": [
+    {
+     "teil": 1,
+     "title": "الجزء 1: استمارة المكتبة",
+     "prompt": "بغيتي تسجل فمكتبة المدينة. عمّر الخمسة الخانات بالمعلومات التالية: الاسم العائلي El Amrani، الاسم Youssef، تاريخ الميلاد 12.07.1999، العنوان Hauptstraße 14، 60311 Frankfurt، التيليفون 0176 2211 445.\n\nFormular (Anmeldung Stadtbibliothek):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStraße: ______\nTelefon: ______",
+     "model": "Familienname: El Amrani\nVorname: Youssef\nGeburtsdatum: 12.07.1999\nStraße: Hauptstraße 14, 60311 Frankfurt\nTelefon: 0176 2211 445",
+     "redemittel": [
+      "Familienname: …",
+      "Vorname: …",
+      "Geburtsdatum: …",
+      "Straße: …",
+      "Telefon: …"
+     ],
+     "points": 5,
+     "checklist": [
+      "كتبت الاسم العائلي والاسم الشخصي فبلايصهم",
+      "تاريخ الميلاد بالشكل 12.07.1999",
+      "كتبت الشارع مع رقم الدار",
+      "كتبت التيليفون كامل"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "الجزء 1: استمارة دورة",
+     "prompt": "بغيتي تسجل فدورة ألمانية فـVolkshochschule. عمّر الاستمارة: الاسم العائلي Benali، الاسم Yara، الدورة Deutsch A1 Abendkurs، التيليفون 0176 8834 210، ووقّع (كتب سميتك فالخانة الأخيرة).\n\nKursanmeldung:\nFamilienname: ______\nVorname: ______\nKurs: ______\nTelefon: ______\nUnterschrift: ______",
+     "model": "Familienname: Benali\nVorname: Yara\nKurs: Deutsch A1, Abendkurs\nTelefon: 0176 8834 210\nUnterschrift: Yara Benali",
+     "redemittel": [
+      "Familienname: …",
+      "Vorname: …",
+      "Kurs: …",
+      "Telefon: …",
+      "Unterschrift: …"
+     ],
+     "points": 5,
+     "checklist": [
+      "عمّرت الاسم العائلي والاسم الشخصي",
+      "كتبت اسم الدورة بحال ما هو مكتوب فالسؤال",
+      "كتبت التيليفون",
+      "وقّعت فالخانة الأخيرة"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: رسالة قصيرة لصاحبك",
+     "prompt": "كتب رسالة قصيرة (SMS) لصاحبك يوسف: عتذر ليه بلي ما تقدرش تجي للعشا نهار السبت، قول ليه علاش، واقترح نهار آخر. (3 جمل قصيرة، وبدا بـHallo وسالي بـViele Grüße)",
+     "model": "Hallo Youssef,\nleider kann ich am Samstag nicht zum Essen kommen, weil ich an diesem Tag arbeiten muss.\nKönnen wir uns am Sonntag treffen?\nViele Grüße\nYoussef",
+     "redemittel": [
+      "Hallo …",
+      "leider kann ich nicht …",
+      "weil ich … muss",
+      "Können wir …?",
+      "Viele Grüße"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية وسميت صاحبك",
+      "قلتي بوضوح بلي ما غاديش تجي نهار السبت",
+      "شرحتي السبب بجملة كاملة",
+      "اقترحتي نهار آخر",
+      "سالي بتحية الختام"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: رسالة للمدرسة",
+     "prompt": "كتب رسالة قصيرة لمدرسة اللغات: ما تقدرش تحضر حصة نهار الجمعة، شرح السبب، وسول على الواجب ديال هاد السيمانة. (4 جمل)",
+     "model": "Sehr geehrte Frau Lang,\nleider kann ich am Freitag nicht in den Unterricht kommen, weil ich einen Termin beim Arzt habe.\nKönnen Sie mir bitte sagen, welche Hausaufgaben wir machen sollen?\nVielen Dank und freundliche Grüße\nYoussef El Amrani",
+     "redemittel": [
+      "Sehr geehrte …",
+      "leider kann ich am Freitag nicht …",
+      "weil …",
+      "Können Sie mir bitte sagen …?",
+      "Freundliche Grüße"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية الرسمية (Sehr geehrte …)",
+      "قلتي النهار والسبب",
+      "سولتي على الواجب",
+      "سالي بتحية رسمية"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: بطاقة من العطلة",
+     "prompt": "نتا فالعطلة فمدينة ألمانية. كتب بطاقة بريدية لصاحبك: فين نتا، كيفاش الجو، وشنو كتدير. (4 جمل قصيرة)",
+     "model": "Liebe Sara,\nich bin jetzt in Hamburg. Das Wetter ist gut, aber ein bisschen kalt.\nAm Morgen besuche ich den Hafen, am Abend esse ich Fisch.\nBis bald\nYoussef",
+     "redemittel": [
+      "Liebe/Lieber …",
+      "Ich bin in …",
+      "Das Wetter ist …",
+      "Am Morgen/Am Abend …",
+      "Bis bald"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية",
+      "كتبتي فين نتا",
+      "حكيتي على الجو",
+      "حكيتي على شنو كتدير",
+      "سالي بتحية"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: رسالة لصاحب البيت",
+     "prompt": "الحنفية (Wasserhahn) فالحمام خاسرة والما كيقطر. كتب رسالة قصيرة لصاحب البيت: قول ليه المشكل، وطلب منو يجيب الصانع. (4 جمل)",
+     "model": "Sehr geehrter Herr Wolf,\nim Badezimmer ist der Wasserhahn kaputt. Das Wasser tropft die ganze Zeit.\nKönnen Sie bitte einen Handwerker schicken?\nVielen Dank\nYoussef El Amrani",
+     "redemittel": [
+      "Sehr geehrter …",
+      "Im Badezimmer ist … kaputt",
+      "Das Wasser tropft …",
+      "Können Sie bitte …?",
+      "Vielen Dank"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية الرسمية",
+      "شرحتي المشكل بدقة (الحنفية، الما)",
+      "طلبتي الصانع بجملة فيها bitte",
+      "سالي بالشكر والتحية"
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "teil": 1,
+     "title": "الجزء 1: عرّف على راسك",
+     "prompt": "جاوب على هاد الأسئلة بجمل كاملة: Wie heißt du? Wie alt bist du? Woher kommst du? Wo wohnst du? Was machst du? Welche Sprachen sprichst du? (5-6 جمل)",
+     "model": "Ich heiße Youssef El Amrani. Ich bin vierundzwanzig Jahre alt. Ich komme aus Marokko und wohne in Frankfurt. Ich arbeite als Verkäufer. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.",
+     "redemittel": [
+      "Ich heiße …",
+      "Ich bin … Jahre alt.",
+      "Ich komme aus …",
+      "Ich wohne in …",
+      "Ich arbeite als …",
+      "Ich spreche …"
+     ],
+     "points": 5,
+     "checklist": [
+      "قلتي سميتك وعمرك",
+      "قلتي منين نتا وفين كتسكن",
+      "قلتي شنو كتخدم",
+      "قلتي شمن لغات كتهضر"
+     ],
+     "teilTitle": "Teil 1 — Sich vorstellen"
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: بطاقة Essen und Trinken",
+     "prompt": "جاوب على أسئلة البطاقة بجمل كاملة، ومن بعد سول الشريك: Was isst du gern? Was trinkst du am Morgen? Kochst du selbst? Wann isst du zu Mittag? Was ist dein Lieblingsessen?",
+     "model": "Ich esse gern Couscous und Fisch. Am Morgen trinke ich Tee mit Milch. Ja, ich koche selbst, aber nur einfache Gerichte. Ich esse um dreizehn Uhr zu Mittag. Mein Lieblingsessen ist Tajine. — Und du? Was isst du gern?",
+     "redemittel": [
+      "Ich esse gern …",
+      "Am Morgen trinke ich …",
+      "Ich koche (nicht) selbst",
+      "Mein Lieblingsessen ist …",
+      "Und du?"
+     ],
+     "points": 5,
+     "checklist": [
+      "جاوبتي على كل سؤال بجملة كاملة",
+      "استعملتي gern وam Morgen",
+      "سولتي الشريك سؤال"
+     ],
+     "teilTitle": "Teil 2 — Themenkarte"
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: بطاقة Einkaufen",
+     "prompt": "جاوب على: Wo kaufst du Lebensmittel? Wie oft gehst du einkaufen? Kaufst du online? Was ist teuer in Deutschland? وسول الشريك سؤالين.",
+     "model": "Ich kaufe Lebensmittel im Supermarkt, manchmal auch auf dem Markt. Ich gehe zweimal pro Woche einkaufen. Kleidung kaufe ich manchmal online. Ich finde Fleisch und Käse teuer in Deutschland. — Und du? Wo kaufst du ein?",
+     "redemittel": [
+      "Ich kaufe … im Supermarkt",
+      "Ich gehe … einkaufen",
+      "Ich kaufe online/manchmal online",
+      "Ich finde … teuer"
+     ],
+     "points": 5,
+     "checklist": [
+      "جاوبتي على الأسئلة كاملة",
+      "استعملتي كلمات ديال التردد (zweimal pro Woche, manchmal)",
+      "سولتي الشريك"
+     ],
+     "teilTitle": "Teil 2 — Themenkarte"
+    },
+    {
+     "teil": 3,
+     "title": "الجزء 3: طلب فالمقهى",
+     "prompt": "مع الشريك فمقهى: طلب حاجة تشربها وحاجة تاكلها، سول على الثمن، ومن بعد خلّص. استعمل: Ich möchte …, bitte / Was kostet …? / Zahlen, bitte.",
+     "model": "A: Guten Tag, ich möchte einen Kaffee und ein Stück Kuchen, bitte.\nB: Ich möchte einen Tee, bitte. Was kostet der Kuchen?\nA: Zusammen bitte. Zahlen, bitte!\nB: Danke, stimmt so.",
+     "redemittel": [
+      "Ich möchte …, bitte",
+      "Was kostet …?",
+      "Zusammen, bitte",
+      "Zahlen, bitte",
+      "Stimmt so"
+     ],
+     "points": 5,
+     "checklist": [
+      "طلبتي الحاجة بـIch möchte … bitte",
+      "سولتي على الثمن",
+      "طلبتي الحساب",
+      "جاوبتي على الشريك"
+     ],
+     "teilTitle": "Teil 3 — Im Café"
+    }
+   ]
+  },
+  "a2": {
+   "hoeren": [
+    {
+     "teil": 1,
+     "teilTitle": "Telefonansagen",
+     "q": "إيمتى الموعد الجديد؟",
+     "opts": [
+      "الجمعة 17:00",
+      "الأربعاء 16:00",
+      "الجمعة 16:00"
+     ],
+     "a": 0,
+     "why": "am Freitag um siebzehn Uhr = نهار الجمعة فـ17:00. الموعد القديم ديال الأربعاء تلغى (ausfallen).",
+     "say": "Guten Tag, hier ist die Fahrschule Werner. Ihr Termin am Mittwoch um sechzehn Uhr muss leider ausfallen. Wir haben am Freitag um siebzehn Uhr einen neuen Termin für Sie."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Telefonansagen",
+     "q": "شنو خاصك دير فحالة الطوارئ؟",
+     "opts": [
+      "تعيّط على 112",
+      "تمشي للعيادة",
+      "تسنى حتى 3 يونيو"
+     ],
+     "a": 0,
+     "why": "In Notfällen rufen Sie bitte die 112 an = فحالة الطوارئ عيّط على 112.",
+     "say": "Praxis Doktor Berg: Am zweiten und dritten Juni bleibt die Praxis geschlossen. In Notfällen rufen Sie bitte die 112 an."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Ansagen",
+     "q": "شحال التأخير ديال التران؟",
+     "opts": [
+      "15 دقيقة",
+      "5 دقايق",
+      "50 دقيقة"
+     ],
+     "a": 0,
+     "why": "fünfzehn Minuten Verspätung = 15 دقيقة تأخير.",
+     "say": "Sehr geehrte Fahrgäste, der Zug nach München hat heute fünfzehn Minuten Verspätung. Wir bitten um Ihr Verständnis."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Ansagen",
+     "q": "شنو كتقلب المكتبة؟",
+     "opts": [
+      "متطوعين للقراءة نهار السبت",
+      "فلوس للكتب",
+      "كتب جديدة"
+     ],
+     "a": 0,
+     "why": "sucht ehrenamtliche Helfer für das Vorlesen am Samstagvormittag = كتقلب متطوعين يقراو بصوت عالي نهار السبت.",
+     "say": "Die Stadtbibliothek sucht ehrenamtliche Helfer für das Vorlesen am Samstagvormittag. Interessierte melden sich bis Freitag an der Information."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Dialog",
+     "q": "علاش بغا يبدل الكورس؟",
+     "opts": [
+      "حيت ساهل بزاف عليه",
+      "حيت غالي",
+      "حيت مريض"
+     ],
+     "a": 0,
+     "why": "zu leicht für mich = ساهل بزاف عليا، وهادشي علاش بغا يطلع مستوى.",
+     "say": "A: Ich möchte den Kurs tauschen, der Anfängerkurs ist zu leicht für mich. B: Dann gehen Sie in den Kurs am Dienstag und Donnerstag, der ist eine Stufe höher."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Dialog",
+     "q": "شحال من تذكرة غادي ياخد؟",
+     "opts": [
+      "جوج",
+      "وحدة",
+      "ولا حتى واحدة"
+     ],
+     "a": 0,
+     "why": "ich nehme beide = غادي ناخد بجوجهم. بقاو غير جوج فالصف الأخير.",
+     "say": "A: Haben Sie noch Karten für das Konzert am Samstag? B: Leider nur noch zwei Karten, und zwar in der letzten Reihe. A: Das ist in Ordnung, ich nehme beide."
+    }
+   ],
+   "lesen": [
+    {
+     "teil": 1,
+     "teilTitle": "kurze Texte",
+     "q": "واش الجملة صحيحة؟",
+     "opts": [
+      "صحيح",
+      "غلط"
+     ],
+     "a": 0,
+     "why": "Am Samstag wird das Wasser von 9 bis 13 Uhr abgestellt = نهار السبت الما كيتقطع من 9 حتى 13.",
+     "text": "Aushang im Haus: Am Samstag wird das Wasser von neun bis dreizehn Uhr abgestellt. Bitte füllen Sie am Freitagabend Wasser in Flaschen.\n(الجملة: Am Samstag gibt es von 9 bis 13 Uhr kein Wasser.)"
+    },
+    {
+     "teil": 1,
+     "teilTitle": "kurze Texte",
+     "q": "واش الجملة صحيحة؟",
+     "opts": [
+      "صحيح",
+      "غلط"
+     ],
+     "a": 0,
+     "why": "Nur Abholung am Wochenende = غير التسليم نهار الويكاند، بلا إرسال.",
+     "text": "Verkaufe Fahrrad, drei Jahre alt, guter Zustand, 120 Euro. Nur Abholung am Wochenende. Tel. 0176 555 21 44.\n(الجملة: Das Fahrrad kann man nur am Wochenende abholen.)"
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Anzeigen",
+     "q": "شنو خاصك باش تشارك فـSprachcafé؟",
+     "opts": [
+      "ما خاصكش تسجل، الدخول مجاني",
+      "خاصك تخلص 10 يورو",
+      "خاصك تسجل قبل بجوج أسابيع"
+     ],
+     "a": 0,
+     "why": "Kostenlos, keine Anmeldung = مجاني وبلا تسجيل.",
+     "text": "Sprachcafé im Kulturhaus: Jeden Donnerstag von 18:30 bis 20:00 Uhr. Muttersprachler und Lernende sprechen bei Kaffee und Kuchen. Kostenlos, keine Anmeldung nötig."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Anzeigen",
+     "q": "شنو ممنوع من 22:00؟",
+     "opts": [
+      "الموسيقى والتلفاز بالصوت العالي",
+      "الطلوع للسطح",
+      "الطبخ"
+     ],
+     "a": 0,
+     "why": "Ab 22 Uhr bitte keine Musik und kein Fernsehen laut = من 22:00 بلا موسيقى وبلا تلفاز بالصوت العالي.",
+     "text": "Hausordnung: Ab 22 Uhr bitte keine Musik und kein lautes Fernsehen. Mülltrennung: Papier, Plastik, Restmüll. Fahrräder bitte in den Keller."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Situationszuordnung",
+     "q": "بغيتي تسجل فدورة ألمانية بالليل. فين تمشي؟",
+     "opts": [
+      "Volkshochschule — Deutschkurse A1 bis B2, Abendkurse",
+      "Fitnessstudio Aktiv — Training bis 23 Uhr",
+      "Buchhandlung Leselust — Bücher und Zeitschriften"
+     ],
+     "a": 0,
+     "why": "Volkshochschule = مركز التعليم للكبار، وفيها Deutschkurse فالليل (Abendkurse).",
+     "text": "a) Volkshochschule — Deutschkurse A1 bis B2, Abendkurse\nb) Fitnessstudio Aktiv — Training bis 23 Uhr\nc) Buchhandlung Leselust — Bücher und Zeitschriften"
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Situationszuordnung",
+     "q": "عندك وجع فالبطن وبغيتي طبيب. فين تمشي؟",
+     "opts": [
+      "Praxis Doktor Yilmaz — Allgemeinmedizin, Termine nach Vereinbarung",
+      "Zahnarzt Doktor Peters — Zähne und Prophylaxe",
+      "Apotheke am Markt — Medikamente ohne Rezept"
+     ],
+     "a": 0,
+     "why": "Allgemeinmedizin = الطب العام، وهو اللي كتشوف معاه وجع البطن. الـApotheke غير للأدوية.",
+     "text": "a) Praxis Doktor Yilmaz — Allgemeinmedizin, Termine nach Vereinbarung\nb) Zahnarzt Doktor Peters — Zähne und Prophylaxe\nc) Apotheke am Markt — Medikamente ohne Rezept"
+    }
+   ],
+   "sprachbausteine": [
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich interessiere mich ___ Sport.",
+     "opts": [
+      "für",
+      "an",
+      "auf"
+     ],
+     "a": 0,
+     "why": "الفعل sich interessieren كيجي مع für: sich für etwas interessieren."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Wenn ich Zeit ___, komme ich mit.",
+     "opts": [
+      "habe",
+      "hab",
+      "hätte"
+     ],
+     "a": 0,
+     "why": "فجملة wenn الفعل كيمشي فآخر الجملة: wenn ich Zeit habe."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Er hat ___ Buch gestern gelesen.",
+     "opts": [
+      "das",
+      "dem",
+      "der"
+     ],
+     "a": 0,
+     "why": "Buch محايد (das)، وهو مفعول بيه: das Buch."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich fahre ___ dem Bus zur Arbeit.",
+     "opts": [
+      "mit",
+      "in",
+      "auf"
+     ],
+     "a": 0,
+     "why": "المواصلات كتجي مع mit + Dativ: mit dem Bus."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Wir haben ___ 20 Uhr geöffnet.",
+     "opts": [
+      "bis",
+      "seit",
+      "für"
+     ],
+     "a": 0,
+     "why": "bis = حتى: مفتوح حتى 20:00."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "___ du am Wochenende Zeit?",
+     "opts": [
+      "Hast",
+      "Habt",
+      "Hat"
+     ],
+     "a": 0,
+     "why": "مع du الفعل كياخد -st: hast du."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich bleibe heute zu Hause, ___ ich krank bin.",
+     "opts": [
+      "weil",
+      "dass",
+      "wenn"
+     ],
+     "a": 0,
+     "why": "weil = حيت، والفعل كيمشي فآخر الجملة: weil ich krank bin."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Können Sie mir bitte ___ zehn Uhr anrufen?",
+     "opts": [
+      "um",
+      "in",
+      "an"
+     ],
+     "a": 0,
+     "why": "مع الساعة كنستعملو um: um zehn Uhr."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Ich möchte ___ Termin machen.",
+     "opts": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "a": 0,
+     "why": "Termin مذكر، ومن بعد möchte كيجي Akkusativ: einen Termin."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Es ist wichtig, dass du ___ kommst.",
+     "opts": [
+      "pünktlich",
+      "Pünktlichkeit",
+      "pünktlichen"
+     ],
+     "a": 0,
+     "why": "هنا خاصنا ظرف (Adverb) كيوصف الفعل: pünktlich kommen."
+    }
+   ],
+   "schreiben": [
+    {
+     "teil": 1,
+     "title": "الجزء 1: استمارة التسجيل فالبلدية",
+     "prompt": "صاحبك Omar بغا يسجل فالبلدية. عمّر الخمسة الخانات: Familienname Benali، Vorname Omar، Geburtsdatum 14.03.1998، Staatsangehörigkeit marokkanisch، Straße und Hausnummer Lindenstraße 22.\n\nFormular (Anmeldung):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStaatsangehörigkeit: ______\nStraße und Hausnummer: ______",
+     "model": "Familienname: Benali\nVorname: Omar\nGeburtsdatum: 14.03.1998\nStaatsangehörigkeit: marokkanisch\nStraße und Hausnummer: Lindenstraße 22",
+     "redemittel": [
+      "Familienname: …",
+      "Vorname: …",
+      "Geburtsdatum: …",
+      "Staatsangehörigkeit: …",
+      "Straße und Hausnummer: …"
+     ],
+     "points": 5,
+     "checklist": [
+      "كتبت الاسم العائلي والاسم الشخصي فبلايصهم",
+      "كتبت تاريخ الميلاد بالشكل 14.03.1998",
+      "كتبتي الجنسية كصفة (marokkanisch)",
+      "كتبت الشارع مع رقم الدار"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "الجزء 1: استمارة بنك",
+     "prompt": "بغيتي تفتح حساب فبنك. عمّر الاستمارة: Familienname El Amrani، Vorname Yara، Geburtsort Casablanca، Beruf Verkäuferin، Telefon 0176 4420 118.\n\nFormular (Kontoeröffnung):\nFamilienname: ______\nVorname: ______\nGeburtsort: ______\nBeruf: ______\nTelefon: ______",
+     "model": "Familienname: El Amrani\nVorname: Yara\nGeburtsort: Casablanca\nBeruf: Verkäuferin\nTelefon: 0176 4420 118",
+     "redemittel": [
+      "Familienname: …",
+      "Vorname: …",
+      "Geburtsort: …",
+      "Beruf: …",
+      "Telefon: …"
+     ],
+     "points": 5,
+     "checklist": [
+      "عمّرت الخمسة الخانات كاملة",
+      "كتبت مكان الميلاد ماشي تاريخ الميلاد",
+      "كتبت المهنة فخانتها"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: خطاب قصير لصاحبك",
+     "prompt": "كتب خطاب قصير (حوالي 40 كلمة) لصاحبك: عيّطتيه لدارو وما كانش، علاش بغيتي تشوفو، واقترح موعد. بدا بـLiebe/Lieber وسالي بـViele Grüße.",
+     "model": "Liebe Sara,\nich habe dich gestern besucht, aber du warst nicht zu Hause. Ich wollte dir das Buch von unserem Kurs geben. Hast du am Donnerstagabend Zeit? Wir können uns um sieben Uhr im Café treffen.\nViele Grüße\nYoussef",
+     "redemittel": [
+      "Liebe/Lieber …",
+      "Ich habe dich besucht, aber …",
+      "Ich wollte …",
+      "Hast du am … Zeit?",
+      "Wir können uns … treffen",
+      "Viele Grüße"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية وسميت صاحبك",
+      "شرحتي علاش عيّطتي",
+      "اقترحتي موعد محدد بالنهار والساعة",
+      "سالي بتحية الختام",
+      "عدد الكلمات قريب من 40"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: شكاية قصيرة",
+     "prompt": "شريتي حوايج من الأنترنت ووصلو متأخرين وعندهم عيب. كتب خطاب قصير (حوالي 40 كلمة) للشركة: قول شنو شريتي، شنو المشكل، وشنو بغيتي (بدل ولا استرجاع الفلوس).",
+     "model": "Sehr geehrte Damen und Herren,\nich habe am 5. Mai bei Ihnen eine Jacke bestellt. Die Jacke ist erst nach drei Wochen gekommen und hat einen Fleck. Ich möchte die Jacke zurückschicken und mein Geld zurückbekommen.\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Sehr geehrte Damen und Herren,",
+      "Ich habe … bestellt",
+      "Leider ist …",
+      "Ich möchte …",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 10,
+     "checklist": [
+      "بديت بالتحية الرسمية",
+      "قلتي شنو شريتي وامتى",
+      "شرحتي المشكل بوضوح",
+      "طلبتي حل محدد (تبديل ولا استرجاع)",
+      "سالي بتحية رسمية"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: دعوة",
+     "prompt": "بغيتي تدعو صاحبك للعشا فدارك نهار السبت. كتب رسالة قصيرة: الدعوة، الوقت، شنو غادي يكون فالعشا، وسول واش غادي يجيب شي حاجة.",
+     "model": "Hallo Youssef,\nam Samstag koche ich für meine Familie und Freunde. Wir essen um neunzehn Uhr Tajine und Salat.\nKommst du auch? Kannst du vielleicht einen Kuchen mitbringen?\nBis Samstag\nYoussef",
+     "redemittel": [
+      "Hallo …",
+      "Am Samstag …",
+      "Wir essen um …",
+      "Kommst du auch?",
+      "Kannst du … mitbringen?",
+      "Bis …"
+     ],
+     "points": 10,
+     "checklist": [
+      "دعوتي صاحبك بوضوح",
+      "قلتي النهار والوقت",
+      "قلتي شنو غادي يكون فالعشا",
+      "سولتي واش يجيب حاجة",
+      "سالي بتحية"
+     ]
+    },
+    {
+     "teil": 2,
+     "title": "الجزء 2: رسالة للمدير",
+     "prompt": "بغيتي طلب يوم عطلة نهار الجمعة الجاي. كتب رسالة قصيرة للمدير: اطلب العطلة، قول علاش، واقترح شكون يقدر يعوضك.",
+     "model": "Sehr geehrter Herr Schmitt,\nich möchte Sie um einen Tag Urlaub am nächsten Freitag bitten. Ich muss mit meiner Familie zu einem Termin in eine andere Stadt fahren.\nHerr Kaya kann in dieser Zeit meine Aufgaben übernehmen. Vielen Dank im Voraus.\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Sehr geehrter …",
+      "Ich möchte Sie um … bitten",
+      "Ich muss …",
+      "… kann meine Aufgaben übernehmen",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 10,
+     "checklist": [
+      "طلبتي العطلة بالتحية الرسمية",
+      "قلتي النهار بالضبط",
+      "شرحتي السبب",
+      "اقترحتي شكون يعوضك",
+      "سالي بتحية رسمية"
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "teil": 1,
+     "title": "Teil 1: Sich vorstellen",
+     "prompt": "عرّف على راسك (الاسم، العمر، البلاد، السكن، اللغات، الخدمة، وقت الفراغ)، ومن بعد سول الشريك على نفس الحوايج. (حوالي 3 دقايق)",
+     "model": "Ich heiße Youssef El Amrani und komme aus Marokko. Ich wohne seit zwei Jahren in Frankfurt. Ich spreche Arabisch, Französisch und ein bisschen Deutsch. Ich arbeite als Verkäufer. In meiner Freizeit spiele ich Fußball und lerne Deutsch. — Und du? Woher kommst du? Was machst du beruflich?",
+     "redemittel": [
+      "Ich heiße …",
+      "Ich komme aus …",
+      "Ich wohne seit … in …",
+      "Ich arbeite als …",
+      "In meiner Freizeit …",
+      "Und du? Woher kommst du?"
+     ],
+     "points": 3,
+     "checklist": [
+      "عرّفتي على راسك بجمل كاملة",
+      "حكيتي على الخدمة ووقت الفراغ",
+      "سولتي الشريك 3 أسئلة على الأقل"
+     ],
+     "teilTitle": "Teil 1"
+    },
+    {
+     "teil": 2,
+     "title": "Teil 2: Im Restaurant bestellen",
+     "prompt": "مع الشريك فالريستوران: طلبو الماكلة والشراب، سولو على حاجة من المينو، ومن بعد طلبو الحساب وقسمو الفلوس. استعمل: Ich nehme …, Was empfehlen Sie?, Die Rechnung, bitte.",
+     "model": "A: Guten Abend, wir hätten gern die Karte. B: Ich nehme die Suppe und ein Wasser. A: Was empfehlen Sie heute? — Kellner: Der Fisch ist sehr gut. B: Dann nehme ich den Fisch. A: Die Rechnung, bitte. Zusammen oder getrennt? B: Getrennt, bitte.",
+     "redemittel": [
+      "Wir hätten gern …",
+      "Ich nehme …",
+      "Was empfehlen Sie?",
+      "Die Rechnung, bitte",
+      "Zusammen / getrennt"
+     ],
+     "points": 6,
+     "checklist": [
+      "طلبتي الماكلة بجملة كاملة",
+      "سولتي على توصية",
+      "طلبتي الحساب",
+      "قسمو الفلوس (getrennt)"
+     ],
+     "teilTitle": "Teil 2"
+    },
+    {
+     "teil": 3,
+     "title": "Teil 3: هدية للزميل",
+     "prompt": "نتا والشريك بغيتو تشريو هدية لزميل غادي يسالي الخدمة. اتفقو على: شنو الهدية، شحال الفلوس، شكون كيشري. استعمل: Ich schlage vor …, Was hältst du davon?, Einverstanden.",
+     "model": "A: Unser Kollege hört nächsten Monat auf. Ich schlage vor, wir kaufen ihm ein Buch über Deutschland. B: Gute Idee, aber vielleicht lieber ein Gutschein für ein Restaurant? A: Was hältst du davon: Wir sammeln 30 Euro und kaufen einen Gutschein. B: Einverstanden. Ich kaufe ihn am Freitag.",
+     "redemittel": [
+      "Ich schlage vor, …",
+      "Was hältst du davon?",
+      "Das ist eine gute Idee",
+      "Einverstanden",
+      "Dann mache ich …"
+     ],
+     "points": 6,
+     "checklist": [
+      "اقترحتي اقتراح واضح",
+      "سولتي الشريك على رأيه",
+      "اتفقتو على الثمن",
+      "قسمو المهام (شكون كيشري)"
+     ],
+     "teilTitle": "Teil 3"
+    },
+    {
+     "teil": 2,
+     "title": "Teil 2: بطاقة Arbeit und Beruf",
+     "prompt": "جاوب على: Was machst du? Wie lange arbeitest du schon? Was gefällt dir an deiner Arbeit? Was ist schwierig? وسول الشريك سؤالين.",
+     "model": "Ich arbeite als Verkäufer in einem Supermarkt. Ich arbeite dort seit zwei Jahren. Mir gefällt der Kontakt mit den Kunden. Schwierig ist die Arbeit am Wochenende, weil ich dann keine Zeit für meine Familie habe. — Und du? Was machst du beruflich?",
+     "redemittel": [
+      "Ich arbeite als …",
+      "Ich arbeite seit …",
+      "Mir gefällt …",
+      "Schwierig ist …",
+      "Und du?"
+     ],
+     "points": 6,
+     "checklist": [
+      "جاوبتي على الأسئلة الأربعة",
+      "استعملتي seit مع المدة",
+      "سولتي الشريك"
+     ],
+     "teilTitle": "Teil 2"
+    }
+   ]
+  },
+  "b1": {
+   "hoeren": [
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Der Handwerker kommt am Donnerstagvormittag.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 1,
+     "why": "er sagt zwischen vierzehn und sechzehn Uhr = بين 14 و16، يعني بعد الظهر ماشي الصباح.",
+     "say": "Guten Tag, hier ist die Hausverwaltung Meier. Der Handwerker kommt am Donnerstag zwischen vierzehn und sechzehn Uhr. Bitte lassen Sie den Schlüssel bei der Nachbarin."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Der Deutschkurs findet ab nächster Woche in einem anderen Raum statt.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "nicht mehr in Raum 112, sondern in Raum 204 = ماشي فـ112، ولكن فـ204.",
+     "say": "Achtung, eine Information zum Deutschkurs: Ab nächster Woche treffen wir uns nicht mehr in Raum einhundertzwölf, sondern in Raum zweihundertvier."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Die Kundin möchte das Gerät reparieren lassen.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 1,
+     "why": "ich möchte es nicht mehr reparieren lassen = ما بغاتش تصْلحو، بغات واحد جديد.",
+     "say": "Kundin: Das Gerät ist schon wieder kaputt, aber ich möchte es nicht mehr reparieren lassen. Ich brauche ein neues. Verkäufer: Dann zeige ich Ihnen unsere neuen Modelle."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Die Frau findet die Öffnungszeiten am Samstag zu kurz.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "zu kurz, ich schaffe es nie rechtzeitig = قصيرة بزاف، وهي كتشكي منها.",
+     "say": "Frau: Am Samstag nur bis zwölf? Das ist wirklich zu kurz, ich schaffe es nie rechtzeitig nach der Arbeit."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Die Teilnehmer sollen ihre Fragen am Ende stellen.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "Bitte sammeln Sie Ihre Fragen und stellen Sie sie am Ende = يجمعو الأسئلة ويطرحوها فالنهاية.",
+     "say": "Zum Ablauf: Zuerst stelle ich das Programm vor, danach machen wir eine kurze Pause. Bitte sammeln Sie Ihre Fragen und stellen Sie sie am Ende der Veranstaltung."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Der Vortrag am Mittwoch wird nicht verschoben.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 1,
+     "why": "muss leider verschoben werden = تأجل، إذن الجملة غالطة.",
+     "say": "Der Vortrag am Mittwoch muss leider verschoben werden. Der neue Termin ist der zwölfte Mai, gleiche Uhrzeit, gleicher Raum."
+    }
+   ],
+   "lesen": [
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Welche Überschrift passt?",
+     "opts": [
+      "Geschäft zwei Tage geschlossen",
+      "Neue Öffnungszeiten ab September",
+      "Umzug in ein neues Gebäude",
+      "Personal für den Umbau gesucht"
+     ],
+     "a": 0,
+     "why": "wegen einer Inventur schließen wir am 30. und 31. August = مسدود نهارين بسبب الجرد.",
+     "text": "Sehr geehrte Kundinnen und Kunden, wegen einer Inventur schließen wir unser Geschäft am 30. und 31. August. Ab dem 1. September sind wir wieder wie gewohnt für Sie da."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Welche Überschrift passt?",
+     "opts": [
+      "Ersatzhaltestelle wegen Bauarbeiten",
+      "Buslinie 5 fährt ab Juni nicht mehr",
+      "Fahrkarten werden teurer",
+      "Das Rathaus bleibt geschlossen"
+     ],
+     "a": 0,
+     "why": "Ersatzhaltestelle in der Goethestraße = محطة بديلة بسبب الأشغال.",
+     "text": "Die Stadt baut die Haltestelle am Rathaus um. Vom 4. bis 18. Juni hält der Bus 5 an der Ersatzhaltestelle in der Goethestraße, etwa 200 Meter weiter."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Warum engagieren sich laut Text die meisten Menschen ehrenamtlich?",
+     "opts": [
+      "Weil sie Kontakt zu anderen Menschen suchen",
+      "Weil sie Geld verdienen wollen",
+      "Weil der Verein es verlangt",
+      "Weil sie eine Bescheinigung brauchen"
+     ],
+     "a": 0,
+     "why": "Die wichtigste Motivation ist der Kontakt zu anderen Menschen; Geld spielt nur eine kleine Rolle.",
+     "text": "Immer mehr Menschen in Deutschland arbeiten ehrenamtlich. Eine Umfrage unter 1500 Personen zeigt: Rund 40 Prozent der Befragten engagieren sich mindestens einmal im Monat, die meisten von ihnen in Sportvereinen oder in der Nachbarschaftshilfe. Die wichtigste Motivation ist für viele der Kontakt zu anderen Menschen; Geld spielt nur eine kleine Rolle. Allerdings klagen viele Ehrenamtliche über zu wenig Zeit. Wer berufstätig ist und Kinder hat, findet selten regelmäßige Termine. Die Autoren der Studie empfehlen deshalb flexiblere Angebote, zum Beispiel Einsätze am Wochenende oder kurze Projekte von zwei bis drei Stunden."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Was empfehlen die Autoren der Studie?",
+     "opts": [
+      "Flexiblere Angebote, zum Beispiel am Wochenende",
+      "Mehr Geld für Ehrenamtliche",
+      "Weniger Vereine in der Stadt",
+      "Längere Einsätze unter der Woche"
+     ],
+     "a": 0,
+     "why": "flexiblere Angebote … Einsätze am Wochenende oder kurze Projekte = عروض مرنة، بحال الويكاند ولا مشاريع قصيرة.",
+     "text": "Immer mehr Menschen in Deutschland arbeiten ehrenamtlich. Eine Umfrage unter 1500 Personen zeigt: Rund 40 Prozent der Befragten engagieren sich mindestens einmal im Monat, die meisten von ihnen in Sportvereinen oder in der Nachbarschaftshilfe. Die wichtigste Motivation ist für viele der Kontakt zu anderen Menschen; Geld spielt nur eine kleine Rolle. Allerdings klagen viele Ehrenamtliche über zu wenig Zeit. Wer berufstätig ist und Kinder hat, findet selten regelmäßige Termine. Die Autoren der Studie empfehlen deshalb flexiblere Angebote, zum Beispiel Einsätze am Wochenende oder kurze Projekte von zwei bis drei Stunden."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Sie möchten lernen, wie man vor Publikum präsentiert.",
+     "opts": [
+      "d) Präsentieren auf Deutsch — Wochenendseminar für Fortgeschrittene, 90 Euro",
+      "a) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online",
+      "b) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Vorstellungsgespräch",
+      "c) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+     ],
+     "a": 0,
+     "why": "Präsentieren auf Deutsch = التقديم قدام الناس، وهو العرض (d).",
+     "text": "a) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online\nb) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Vorstellungsgespräch\nc) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos\nd) Präsentieren auf Deutsch — Wochenendseminar für Fortgeschrittene, 90 Euro"
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Sie suchen Hilfe für Ihre Bewerbung und haben nur am Samstag Zeit.",
+     "opts": [
+      "b) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Vorstellungsgespräch",
+      "d) Präsentieren auf Deutsch — Wochenendseminar für Fortgeschrittene, 90 Euro",
+      "a) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online",
+      "c) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+     ],
+     "a": 0,
+     "why": "Bewerbungstraining am Samstag = تدريب على الترشح نهار السبت.",
+     "text": "a) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online\nb) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Vorstellungsgespräch\nc) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos\nd) Präsentieren auf Deutsch — Wochenendseminar für Fortgeschrittene, 90 Euro"
+    }
+   ],
+   "sprachbausteine": [
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Wenn ich das gewusst ___, wäre ich früher gekommen.",
+     "opts": [
+      "hätte",
+      "hatte",
+      "habe"
+     ],
+     "a": 0,
+     "why": "الشرط غير الواقعي فالماضي: wenn + hätte + Partizip."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Die Firma sucht eine Sekretärin, ___ gut Englisch spricht.",
+     "opts": [
+      "die",
+      "der",
+      "das"
+     ],
+     "a": 0,
+     "why": "Sekretärin مؤنث، والجملة الواصلة فحالة الفاعل: die … spricht."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Ich freue mich ___ deine Antwort.",
+     "opts": [
+      "auf",
+      "für",
+      "an"
+     ],
+     "a": 0,
+     "why": "sich freuen auf + Akkusativ = كتسنى حاجة بفرحة."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Er hat sich ___ die Stelle beworben.",
+     "opts": [
+      "um",
+      "auf",
+      "für"
+     ],
+     "a": 0,
+     "why": "sich bewerben um + Akkusativ = يترشح على منصب."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Das Paket ___ gestern geliefert.",
+     "opts": [
+      "wurde",
+      "ward",
+      "wird"
+     ],
+     "a": 0,
+     "why": "Passiv فالماضي: wurde + Partizip (geliefert)."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Sie ist ___ ihrer Chefin sehr zufrieden.",
+     "opts": [
+      "mit",
+      "über",
+      "an"
+     ],
+     "a": 0,
+     "why": "zufrieden mit + Dativ = راضي على حاجة/شخص."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · ___ ich früher Feierabend mache, gehe ich noch einkaufen.",
+     "opts": [
+      "Wenn",
+      "Als",
+      "Ob"
+     ],
+     "a": 0,
+     "why": "حالة متكررة فالحاضر = wenn. Als غير للماضي."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Lexik",
+     "q": "Teil 2 · Immer mehr Menschen arbeiten ___ zu Hause.",
+     "opts": [
+      "zu",
+      "für",
+      "obwohl"
+     ],
+     "a": 0,
+     "why": "zu Hause = فالدار، بلا حركة."
+    }
+   ],
+   "schreiben": [
+    {
+     "teil": 1,
+     "title": "شكاية: سماعات خسرانة",
+     "prompt": "شريتي سماعات (Kopfhörer) من متجر أونلاين، وصلو متأخرين وبعد أسبوع خسرو. كتب إيميل رسمي للخدمة ديال الزبناء: (1) شنو شريتي وامتى، (2) شنو المشكل، (3) شنو بغيتي (تبديل ولا استرجاع الفلوس)، (4) سول شحال كياخد الوقت. 80–100 كلمة، سالي بـMit freundlichen Grüßen.",
+     "model": "Betreff: Reklamation Bestellung 4471 — Kopfhörer\n\nSehr geehrte Damen und Herren,\n\nam 12. April habe ich in Ihrem Onlineshop die Kopfhörer «SoundPro 3» für 59 Euro bestellt. Die Lieferung kam erst nach zwei Wochen an. Nach einer Woche funktioniert der rechte Lautsprecher nicht mehr: Es kommt kein Ton heraus.\n\nIch bitte Sie deshalb um einen Ersatz oder um die Rückzahlung des Kaufpreises. Bitte teilen Sie mir mit, wie lange die Bearbeitung dauern wird und ob ich die Kopfhörer zurückschicken soll.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrte Damen und Herren,",
+      "am … habe ich … bestellt",
+      "Leider funktioniert … nicht",
+      "Ich bitte Sie um …",
+      "Bitte teilen Sie mir mit, …",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 45,
+     "checklist": [
+      "كتبت Betreff واضح",
+      "غطيتي النقطة 1: شنو شريتي وامتى",
+      "غطيتي النقطة 2: المشكل بالتفصيل",
+      "غطيتي النقطة 3: شنو بغيتي",
+      "غطيتي النقطة 4: سولتي على الوقت",
+      "ختمتي بالتحية الرسمية والاسم"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل لصاحب البيت: تسريب الما",
+     "prompt": "الما كيقطر من السقف فالغرفة ديال النوم من جوج أيام. كتب إيميل لصاحب البيت: (1) وصف المشكل، (2) منين بدا، (3) شنو ديرتي باش توقفيه، (4) طلب إصلاح عاجل واقترح وقت باش يكون الصانع فالدار. 80–100 كلمة.",
+     "model": "Betreff: Wasserschaden im Schlafzimmer\n\nSehr geehrter Herr Neumann,\n\nseit zwei Tagen tropft Wasser von der Decke in meinem Schlafzimmer. Der Fleck wird jeden Tag größer, und ein Eimer ist schon fast voll. Ich habe die Stelle fotografiert und den Haupthahn für die Küche abgedreht, aber das Wasser kommt weiter.\n\nBitte schicken Sie so schnell wie möglich einen Handwerker. Ich bin am Dienstag und Mittwoch ab 16 Uhr zu Hause, am Wochenende den ganzen Tag.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrter Herr …",
+      "seit zwei Tagen …",
+      "Ich habe … abgedreht",
+      "Bitte schicken Sie …",
+      "Ich bin am … zu Hause"
+     ],
+     "points": 45,
+     "checklist": [
+      "وصفتي المشكل بوضوح",
+      "قلتي منين بدا",
+      "قلتي شنو ديرتي باش توقفه",
+      "طلبتي إصلاح عاجل",
+      "اقترحتي وقت محدد",
+      "استعملتي التحية الرسمية"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: طلب تدريب (Praktikum)",
+     "prompt": "بغيتي تدريب فشركة لوجستيك. كتب إيميل لمسؤول الموارد البشرية: (1) علاش كتختار هاد الشركة، (2) شحال من وقت بغيتي، (3) شنو عندك من خبرة، (4) طلب معلومات على الشروط. 80–100 كلمة.",
+     "model": "Betreff: Anfrage Praktikum im Bereich Lagerlogistik\n\nSehr geehrter Herr Aydin,\n\nich habe auf Ihrer Internetseite gelesen, dass Ihre Firma Praktikanten im Lager sucht. Ich interessiere mich sehr für Logistik, weil ich zwei Jahre in einem Supermarkt im Lager gearbeitet habe und dort die Warenannahme betreut habe.\n\nIch möchte gern drei Monate bei Ihnen praktisch arbeiten, am liebsten ab September. Ich lerne Deutsch seit einem Jahr und spreche außerdem Arabisch und Französisch.\n\nKönnten Sie mir bitte mitteilen, welche Voraussetzungen Sie erwarten und ob eine Vergütung vorgesehen ist?\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: Anfrage Praktikum",
+      "Sehr geehrter Herr …",
+      "Ich habe gelesen, dass …",
+      "Ich interessiere mich für …",
+      "Ich möchte gern … Monate",
+      "Könnten Sie mir bitte mitteilen, …?"
+     ],
+     "points": 45,
+     "checklist": [
+      "قلتي علاش هاد الشركة",
+      "قلتي المدة بالضبط",
+      "حكيتي على الخبرة ديالك",
+      "سولتي على الشروط",
+      "ختمتي بالتحية الرسمية"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل اعتذار للأستاذ",
+     "prompt": "ما قدرتيش تحضر الامتحان التجريبي نهار الاثنين. كتب إيميل للأستاذ: (1) عتذر، (2) شرح السبب، (3) سول واش ممكن تعاود، (4) طلب المواد اللي فاتوك. 80–100 كلمة.",
+     "model": "Betreff: Fehlen beim Probeexam am Montag\n\nSehr geehrter Herr Lang,\n\nleider konnte ich am Montag nicht am Probeexam teilnehmen. Meine Tochter war krank, und ich musste mit ihr zum Kinderarzt. Ich habe erst am Abend gesehen, dass Sie eine E-Mail geschrieben hatten.\n\nIch möchte den Test gern nachholen. Könnten Sie mir bitte sagen, ob ein neuer Termin möglich ist? Außerdem wäre es hilfreich, wenn Sie mir die Aufgaben und die Lösungen zuschicken könnten.\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrter …",
+      "leider konnte ich nicht …",
+      "Meine Tochter war krank",
+      "Könnten Sie mir bitte sagen, …?",
+      "Vielen Dank für Ihr Verständnis"
+     ],
+     "points": 45,
+     "checklist": [
+      "عتذرتي بوضوح",
+      "شرحتي السبب",
+      "سولتي واش ممكن تعاود",
+      "طلبتي المواد",
+      "ختمتي بالتحية"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل لصاحبك: نصيحة على مدينة",
+     "prompt": "صاحبك بغا ينتقل لمدينة ألمانية باش يلقى خدمة. كتب ليه إيميل: (1) شنو كتعرف على المدينة، (2) الإيجار والمواصلات، (3) فرص الخدمة، (4) نصيحة ديالك. 80–100 كلمة، غير رسمي.",
+     "model": "Betreff: Umzug nach Köln — meine Erfahrungen\n\nHallo Youssef,\n\ndu hast gefragt, wie es in Köln ist. Ich wohne seit zwei Jahren hier und fühle mich wohl. Die Stadt ist groß, aber nicht zu teuer: Für ein Zimmer zahlst du etwa 450 Euro, im Zentrum mehr.\n\nDie Straßenbahn fährt die ganze Nacht, das ist praktisch für die Arbeit. Im Bereich Logistik gibt es viele Stellen, besonders im Hafen. Meine Empfehlung: Suche die Wohnung erst, wenn du einen Vertrag hast, und nimm eine Wohnung in der Nähe einer Bahnlinie.\n\nViele Grüße\nYoussef",
+     "redemittel": [
+      "Hallo …",
+      "du hast gefragt, wie …",
+      "Ich wohne seit …",
+      "Die Miete ist …",
+      "Meine Empfehlung: …",
+      "Viele Grüße"
+     ],
+     "points": 45,
+     "checklist": [
+      "جاوبتي على السؤال ديالو",
+      "حكيتي على الإيجار والمواصلات",
+      "حكيتي على الخدمة",
+      "عطيتي نصيحة واضحة",
+      "ختمتي بتحية غير رسمية"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل شكاية: تأخر الباص",
+     "prompt": "الباص ديال الخط 5 كيتأخر كل نهار فأوقات الذروة، وهادشي كيخليك تتأخر للخدمة. كتب إيميل لشركة النقل: (1) وصف المشكل، (2) منين كيوقع، (3) الأثر عليك، (4) اقترح حل. 80–100 كلمة.",
+     "model": "Betreff: Verspätungen der Buslinie 5\n\nSehr geehrte Damen und Herren,\n\nseit etwa drei Wochen kommt der Bus der Linie 5 morgens regelmäßig zu spät. Ich warte an der Haltestelle Marktplatz, und der Bus um 7:20 Uhr kommt oft erst um 7:45 Uhr. Zweimal habe ich dadurch meinen Arbeitsbeginn verpasst.\n\nIch verstehe, dass Baustellen schwierig sind, aber ein Fahrplan, der nicht stimmt, hilft niemandem. Ich schlage vor, die Fahrzeiten während der Bauarbeiten anzupassen und die Fahrgäste in der App zu informieren.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrte Damen und Herren,",
+      "seit etwa drei Wochen …",
+      "Ich warte an der Haltestelle …",
+      "Ich schlage vor, …",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 45,
+     "checklist": [
+      "وصفتي المشكل بالتفصيل",
+      "قلتي فين وامتى كيوقع",
+      "شرحتي الأثر (الخدمة)",
+      "اقترحتي حل عملي",
+      "ختمتي بالتحية الرسمية"
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "teil": 1,
+     "title": "Teil 1 · Kontaktaufnahme",
+     "prompt": "عرّف على راسك فجملتين، ومن بعد سول الشريك على: البلاد، السكن، الخدمة، وقت الفراغ، وعلاش كيتعلم الألمانية. (5-6 أسئلة)",
+     "model": "Ich heiße Youssef und komme aus Marokko. Ich wohne seit zwei Jahren in Frankfurt und arbeite in einem Supermarkt. — Und woher kommst du? Wie lange wohnst du schon in Deutschland? Was machst du beruflich? Was machst du in deiner Freizeit? Warum lernst du Deutsch?",
+     "redemittel": [
+      "Ich heiße … und komme aus …",
+      "Ich wohne seit … in …",
+      "Und du? Woher kommst du?",
+      "Wie lange wohnst du schon …?",
+      "Warum lernst du Deutsch?"
+     ],
+     "points": 25,
+     "checklist": [
+      "عرّفتي على راسك بجملتين",
+      "سولتي 5 أسئلة على الأقل",
+      "جاوبتي على أسئلة الشريك",
+      "حافظتي على الحوار ماشي غير أسئلة"
+     ],
+     "teilTitle": "Teil 1"
+    },
+    {
+     "teil": 2,
+     "title": "Teil 2 · Präsentation: Handy im Alltag",
+     "prompt": "قدّم عرض قصير (حوالي دقيقة ونص) على الموضوع: «Handy im Alltag». غطي: كيفاش كنستعملو، المنافع، المشاكل، ورأيك. من بعد جاوب على سؤالين من الشريك.",
+     "model": "Ich möchte über das Handy im Alltag sprechen. Ich benutze mein Handy jeden Tag: für Nachrichten, für die Arbeit und für die Karten. Der größte Vorteil ist, dass ich immer erreichbar bin und schnell Informationen finde. Es gibt aber auch Probleme: Viele Leute schauen ständig auf das Display, auch im Restaurant oder im Bus. Ich persönlich versuche, abends eine Stunde ohne Handy zu verbringen. Meiner Meinung nach ist das Handy nützlich, aber man muss Grenzen setzen.",
+     "redemittel": [
+      "Ich möchte über … sprechen",
+      "Ein Vorteil ist, dass …",
+      "Es gibt aber auch Probleme",
+      "Meiner Meinung nach …",
+      "Zum Schluss möchte ich sagen, …"
+     ],
+     "points": 25,
+     "checklist": [
+      "قدّمتي الموضوع فجملة",
+      "غطيتي المنافع والمشاكل",
+      "عطيتي رأيك الشخصي",
+      "ختمتي بجملة ختام",
+      "جاوبتي على أسئلة الشريك"
+     ],
+     "teilTitle": "Teil 2"
+    },
+    {
+     "teil": 3,
+     "title": "Teil 3 · Gemeinsam etwas planen",
+     "prompt": "نتا والشريك بغيتو تنظمّو رحلة نهاية الأسبوع للفصل. اتفقو على: فين، كيفاش تروحو، شحال الفلوس، وشنو تديرو. استعمل: Ich schlage vor …, Wie wäre es mit …?, Das ist mir zu teuer, Einverstanden.",
+     "model": "A: Wir möchten am Wochenende mit der Klasse einen Ausflug machen. Ich schlage vor, wir fahren nach Heidelberg. B: Wie wäre es mit dem Zug? Das ist billiger als der Bus. A: Einverstanden. Aber die Jugendherberge kostet 40 Euro pro Nacht, das ist mir zu teuer. B: Dann suchen wir eine Ferienwohnung für die ganze Gruppe. A: Gute Idee, ich frage die anderen.",
+     "redemittel": [
+      "Ich schlage vor, …",
+      "Wie wäre es mit …?",
+      "Das ist mir zu teuer",
+      "Einverstanden",
+      "Dann suchen wir …",
+      "Ich frage die anderen"
+     ],
+     "points": 25,
+     "checklist": [
+      "اقترحتي مكان",
+      "تناقشتي على المواصلات",
+      "تناقشتي على الفلوس",
+      "وصلتو لاتفاق واضح",
+      "قسمو المهام"
+     ],
+     "teilTitle": "Teil 3"
+    }
+   ]
+  },
+  "b2": {
+   "hoeren": [
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Die Reservierung im Hotel ist bestätigt.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "Ihre Reservierung … ist bestätigt = الحجز مؤكد، وغادي يوصل من 15:00.",
+     "say": "Guten Tag, hier ist das Hotel Sonnenhof. Ihre Reservierung für Donnerstag ist bestätigt. Wir erwarten Sie ab fünfzehn Uhr, das Zimmer ist im dritten Stock."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Die S-Bahn fährt heute bis zum Hauptbahnhof.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 1,
+     "why": "nur bis zur Station Ostpark = غير حتى Ostpark، ومن بعد كيتبدلو الباصات.",
+     "say": "Achtung, liebe Fahrgäste: Wegen einer Signalstörung fährt die S-Bahn heute nur bis zur Station Ostpark. Von dort fahren Busse weiter Richtung Hauptbahnhof."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Die Kollegin braucht noch Zahlen für die Präsentation.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "mir fehlen noch die Zahlen aus dem letzten Quartal = مازال ناقصينها الأرقام ديال الربع الأخير.",
+     "say": "Kollege: Hast du die Präsentation für morgen fertig? Kollegin: Fast, mir fehlen noch die Zahlen aus dem letzten Quartal. Ich schicke sie dir heute Abend."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Der Mann möchte eine kürzere Kündigungsfrist.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "eine Klausel gefällt mir nicht: die Kündigungsfrist von sechs Monaten … drei Monate wären möglich = بغا مدة إشعار أقصر.",
+     "say": "Mann: Ich hätte den Vertrag gern unterschrieben zurück, aber eine Klausel gefällt mir nicht: die Kündigungsfrist von sechs Monaten. Frau: Darüber können wir sprechen, drei Monate wären möglich."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Der Redner will vor allem Statistiken vorstellen.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 1,
+     "why": "Auf Statistiken verzichte ich bewusst = بلا إحصائيات بوعي، إذن الجملة غالطة.",
+     "say": "In meinem Vortrag möchte ich drei Punkte ansprechen: die Entwicklung der Mieten, die Folgen für Familien und mögliche Lösungen. Auf Statistiken verzichte ich bewusst, weil die Zeit knapp ist."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Die Einteilung der Workshops hängt an der Tür.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "Die Einteilung hängt an der Tür = لائحة التقسيم معلقة فالباب.",
+     "say": "Bevor wir zum Programm kommen, eine organisatorische Information: Die Workshops am Nachmittag finden in zwei Gruppen statt. Die Einteilung hängt an der Tür."
+    }
+   ],
+   "lesen": [
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Welche Überschrift passt?",
+     "opts": [
+      "Weniger Neubau trotz hoher Nachfrage",
+      "Mieten sinken in allen Großstädten",
+      "Handwerker verdienen zu wenig",
+      "Ausländische Investoren kaufen alle Wohnungen"
+     ],
+     "a": 0,
+     "why": "النص: الميطات طالعين، والبناء الجديد قل حيت ناقصين المواد والصناع. العنوان الأول كيجمع الفكرة.",
+     "text": "Trotz steigender Nachfrage wurden im letzten Jahr weniger Wohnungen fertiggestellt als geplant. Als Gründe nennen die Baufirmen fehlende Materialien und zu wenige Handwerker. In mehreren Städten warten Familien deshalb über ein Jahr auf eine Wohnung."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Globalverstehen",
+     "q": "Teil 1 · Welche Überschrift passt?",
+     "opts": [
+      "Kurs bringt Frauen zurück in den Beruf",
+      "Neue Öffnungszeiten im Rathaus",
+      "Kita-Plätze werden teurer",
+      "Stadt sucht Busfahrer"
+     ],
+     "a": 0,
+     "why": "النص على دورة كتعاون النساء يرجعو للخدمة بعد انقطاع.",
+     "text": "Die Volkshochschule startet im Herbst einen Kurs für Frauen, die nach einer Familienpause wieder arbeiten möchten. In zwölf Wochen werden Bewerbung, Computerkenntnisse und Deutsch für den Beruf trainiert. Die Teilnahme ist kostenlos, eine Kinderbetreuung wird angeboten."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Warum sind die Unternehmen beim Homeoffice zurückhaltend?",
+     "opts": [
+      "Weil die Einarbeitung neuer Kollegen schwierig ist",
+      "Weil die Mitarbeiter unzufrieden sind",
+      "Weil die Mieten zu hoch sind",
+      "Weil es keine Regeln gibt"
+     ],
+     "a": 0,
+     "why": "fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten = صعوبة تأطير الجدد.",
+     "text": "Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Detailverstehen",
+     "q": "Teil 2 · Was empfehlen die Autoren der Studie?",
+     "opts": [
+      "Klare Regeln für die Erreichbarkeit",
+      "Fünf Tage Homeoffice",
+      "Mehr Kontrolle der Mitarbeiter",
+      "Kürzere Arbeitszeiten"
+     ],
+     "a": 0,
+     "why": "nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit = قواعد واضحة على التواصل، ماشي عدد الأيام.",
+     "text": "Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft."
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Sie möchten lernen, vor Publikum zu präsentieren und haben schon Erfahrung.",
+     "opts": [
+      "D) Präsentieren auf Deutsch — Wochenendseminar, für Fortgeschrittene, 90 Euro",
+      "A) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online, 240 Euro",
+      "B) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf, Anschreiben und Vorstellungsgespräch",
+      "C) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+     ],
+     "a": 0,
+     "why": "Präsentieren auf Deutsch، für Fortgeschrittene = للمتقدمين، وهو (D).",
+     "text": "A) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online, 240 Euro\nB) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf, Anschreiben und Vorstellungsgespräch\nC) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos\nD) Präsentieren auf Deutsch — Wochenendseminar, für Fortgeschrittene, 90 Euro"
+    },
+    {
+     "teil": 3,
+     "teilTitle": "Selektives Verstehen",
+     "q": "Teil 3 · Sie brauchen Hilfe beim Anschreiben und haben nur am Samstag Zeit.",
+     "opts": [
+      "B) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf, Anschreiben und Vorstellungsgespräch",
+      "D) Präsentieren auf Deutsch — Wochenendseminar, für Fortgeschrittene, 90 Euro",
+      "A) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online, 240 Euro",
+      "C) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+     ],
+     "a": 0,
+     "why": "Bewerbungstraining، Samstag، Anschreiben = (B).",
+     "text": "A) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online, 240 Euro\nB) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf, Anschreiben und Vorstellungsgespräch\nC) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos\nD) Präsentieren auf Deutsch — Wochenendseminar, für Fortgeschrittene, 90 Euro"
+    }
+   ],
+   "sprachbausteine": [
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Hätte ich die Zahlen früher geprüft, ___ der Fehler nicht passiert.",
+     "opts": [
+      "wäre",
+      "würde",
+      "hätte"
+     ],
+     "a": 0,
+     "why": "الشرط غير الواقعي فالماضي مع passieren (فعل حركة/تغيير حالة): wäre … passiert."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Die Maßnahme, ___ die Stadt beschlossen hat, kostet mehrere Millionen.",
+     "opts": [
+      "die",
+      "der",
+      "das"
+     ],
+     "a": 0,
+     "why": "Maßnahme مؤنث، وهي مفعول بيه ديال beschließen: die … beschlossen hat."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Es wird davon ___, dass die Preise weiter steigen.",
+     "opts": [
+      "ausgegangen",
+      "ausgehen",
+      "ausgeht"
+     ],
+     "a": 0,
+     "why": "التعبير: von etwas ausgehen → Passiv: Es wird davon ausgegangen, dass …"
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Der Bericht, auf ___ sich die Kritik bezieht, ist intern.",
+     "opts": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "a": 0,
+     "why": "sich beziehen auf + Akkusativ: auf den Bericht → auf den sich die Kritik bezieht."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · Sie hat die Unterlagen ___ lassen.",
+     "opts": [
+      "prüfen",
+      "geprüft",
+      "prüft"
+     ],
+     "a": 0,
+     "why": "مع lassen كيجي المصدر فآخر الجملة: prüfen lassen."
+    },
+    {
+     "teil": 1,
+     "teilTitle": "Grammatik",
+     "q": "Teil 1 · ___ der hohen Kosten wurde das Projekt gestoppt.",
+     "opts": [
+      "Wegen",
+      "Trotz",
+      "Obwohl"
+     ],
+     "a": 0,
+     "why": "wegen + Genitiv = بسبب. وTrotz = بالرغم من."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Lexik",
+     "q": "Teil 2 · Leider ___ der Kurs nicht wie beschrieben.",
+     "opts": [
+      "verlief",
+      "verliefen",
+      "verlaufen"
+     ],
+     "a": 0,
+     "why": "der Kurs مفرد، والماضي: verlief."
+    },
+    {
+     "teil": 2,
+     "teilTitle": "Lexik",
+     "q": "Teil 2 · Ich möchte mich für die Unannehmlichkeiten ___ entschuldigen.",
+     "opts": [
+      "aufrichtig",
+      "aufrichtige",
+      "Aufrichtigkeit"
+     ],
+     "a": 0,
+     "why": "هنا خاصنا ظرف كيوصف الفعل: sich aufrichtig entschuldigen."
+    }
+   ],
+   "schreiben": [
+    {
+     "teil": 1,
+     "title": "شكاية: دورة أونلاين ما كانتش بحال ما وصفتوها",
+     "prompt": "كتبتي دورة ألمانية أونلاين فمدرسة لغات، والدورة ما كانتش بحال الإعلان. كتب شكاية للمسؤولة Frau Berger: (1) علاش اخترتي هاد الدورة، (2) المشاكل بالتفصيل، (3) شنو كتطلب دابا. 150 كلمة على الأقل، مع Betreff والتحية والختام.",
+     "model": "Betreff: Beschwerde über den Online-Kurs «Deutsch im Beruf»\n\nSehr geehrte Frau Berger,\n\nam 3. Mai habe ich bei Ihnen den Online-Kurs «Deutsch im Beruf» gebucht. Ich habe mich für Ihr Angebot entschieden, weil Sie mit kleinen Gruppen von maximal acht Teilnehmern und mit zwei Live-Abenden pro Woche geworben haben.\n\nLeider entsprach der Kurs dieser Beschreibung nicht. Die Lernplattform war an drei Abenden nicht erreichbar, und die Tutorin hat auf meine Fragen erst nach einer Woche geantwortet. Die angekündigten Materialien wurden nicht bereitgestellt, obwohl sie in der Anzeige ausdrücklich genannt waren. In der zweiten Woche waren wir außerdem sechzehn Teilnehmer, also doppelt so viele wie versprochen.\n\nDa die Leistung nicht erbracht wurde, kündige ich den Vertrag hiermit und bitte um Rückzahlung der Gebühr von 240 Euro. Bitte bestätigen Sie mir die Aufhebung des Vertrags bis Ende des Monats schriftlich.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: Beschwerde über …",
+      "Sehr geehrte Frau …,",
+      "Ich habe mich für Ihr Angebot entschieden, weil …",
+      "Leider entsprach der Kurs … nicht",
+      "Da die Leistung nicht erbracht wurde, …",
+      "Ich bitte um …",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 45,
+     "checklist": [
+      "كتبت Betreff مناسب",
+      "غطيتي النقطة 1: علاش اخترتي الدورة",
+      "غطيتي النقطة 2: المشاكل بالتفصيل",
+      "غطيتي النقطة 3: شنو كتطلب",
+      "استعملتي صيغ رسمية (Sehr geehrte, Ich bitte um)",
+      "وصلتي 150 كلمة",
+      "ختمتي بالاسم"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: اقتراح مشروع للفريق",
+     "prompt": "نتا ففريق فشركة، وبغيتي تقترح تغيير طريقة تنظيم الاجتماعات. كتب إيميل للمدير: (1) شنو المشكل دابا، (2) الاقتراح ديالك، (3) الفايدة المتوقعة، (4) طلب تجربة لشهر. 150 كلمة على الأقل.",
+     "model": "Betreff: Vorschlag zur Neustrukturierung unserer Teamsitzungen\n\nSehr geehrter Herr Wolf,\n\nin den letzten Wochen sind unsere Teamsitzungen am Montag deutlich länger geworden: Aus den geplanten 45 Minuten werden oft zwei Stunden. Ich habe den Eindruck, dass wir viel Zeit mit organisatorischen Details verbringen und die inhaltlichen Themen erst am Ende besprechen, wenn alle schon müde sind.\n\nIch möchte deshalb vorschlagen, die Sitzung in zwei Teile zu teilen: eine kurze Runde von fünfzehn Minuten für Informationen und einen zweiten Termin am Mittwoch für Entscheidungen. Die Unterlagen könnten wir vorher schriftlich verschicken, damit niemand während der Sitzung lange Berichte vorlesen muss.\n\nIch erwarte davon kürzere Sitzungen und mehr Zeit für die eigentliche Arbeit. Mein Vorschlag wäre, das Modell einen Monat lang zu testen und danach gemeinsam zu bewerten.\n\nÜber eine Rückmeldung würde ich mich freuen.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: Vorschlag zur …",
+      "Sehr geehrter Herr …,",
+      "Ich habe den Eindruck, dass …",
+      "Ich möchte deshalb vorschlagen, …",
+      "Ich erwarte davon …",
+      "Über eine Rückmeldung würde ich mich freuen"
+     ],
+     "points": 45,
+     "checklist": [
+      "وصفتي المشكل الحالي بالتفصيل",
+      "قدّمتي اقتراح واضح",
+      "شرحتي الفايدة المتوقعة",
+      "طلبتي تجربة محددة بالوقت",
+      "استعملتي أسلوب رسمي مناسب",
+      "وصلتي 150 كلمة"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: اعتذار عن تأخر التسليم",
+     "prompt": "مشروع كان خاصو يتسلم نهار الجمعة، وما سالاش. كتب إيميل للموكل (Kunde): (1) عتذر، (2) شرح السبب بصدق، (3) شنو غادي دير باش تسالي، (4) اقترح تاريخ جديد. 150 كلمة.",
+     "model": "Betreff: Verzögerung bei der Lieferung des Projekts «Website Nord»\n\nSehr geehrter Herr Klein,\n\nleider muss ich Ihnen mitteilen, dass wir das Projekt «Website Nord» nicht wie vereinbart am Freitag abgeben können. Der Grund ist ein technischer Fehler in der Datenbank, der erst bei den letzten Tests sichtbar wurde. Wir hätten diese Tests früher durchführen müssen; dafür möchte ich mich bei Ihnen entschuldigen.\n\nWir haben den Fehler inzwischen gefunden und arbeiten mit zwei zusätzlichen Kollegen an der Lösung. Die Texte und Bilder sind fertig, es fehlt nur noch die Überarbeitung der Bestellfunktion.\n\nIch schlage vor, dass wir Ihnen die Seite am kommenden Mittwoch vollständig übergeben und Ihnen die Gelegenheit geben, sie bis Freitag zu prüfen. Falls Sie ein persönliches Gespräch wünschen, stehe ich Ihnen morgen ab zehn Uhr zur Verfügung.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: Verzögerung bei …",
+      "Sehr geehrter Herr …,",
+      "leider muss ich Ihnen mitteilen, dass …",
+      "Der Grund ist …",
+      "Ich schlage vor, dass …",
+      "Ich stehe Ihnen … zur Verfügung"
+     ],
+     "points": 45,
+     "checklist": [
+      "عتذرتي بلا مبالغة",
+      "شرحتي السبب بصدق",
+      "قلتي شنو غادي دير باش تسالي",
+      "اقترحتي تاريخ جديد واضح",
+      "عرضتي حوار ولا تواصل",
+      "وصلتي 150 كلمة"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: طلب منحة/دعم تكوين",
+     "prompt": "بغيتي تتبع تكوين مهني غالي وبغيتي الشركة تعاونك. كتب إيميل للمدير: (1) شنو التكوين وعلاش، (2) الفايدة للشركة، (3) شحال من وقت وفلوس، (4) شنو مقترح ديالك (تقسيم المصاريف ولا التزام). 150 كلمة.",
+     "model": "Betreff: Anfrage zur Unterstützung einer Weiterbildung\n\nSehr geehrter Herr Aydin,\n\nich möchte mich gern im Bereich Lagerlogistik weiterbilden. Die Industrie- und Handelskammer bietet ab Oktober einen Kurs «Logistikmanagement» an, der an zwölf Wochenenden stattfindet und 1200 Euro kostet.\n\nFür unsere Abteilung wäre der Kurs meiner Meinung nach ein klarer Gewinn: Ich könnte die Warenannahme und die Bestellplanung übernehmen, Aufgaben, die zurzeit extern vergeben werden. Der Kurs findet samstags statt, sodass keine Arbeitszeit verloren geht.\n\nIch möchte vorschlagen, dass die Firma zwei Drittel der Kosten übernimmt und ich den Rest selbst zahle. Im Gegenzug würde ich mich verpflichten, nach dem Abschluss mindestens zwei Jahre im Unternehmen zu bleiben und mein Wissen im Team weiterzugeben.\n\nÜber ein Gespräch würde ich mich freuen.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: Anfrage zur …",
+      "Sehr geehrter Herr …,",
+      "ich möchte mich gern … weiterbilden",
+      "Für unsere Abteilung wäre … ein Gewinn",
+      "Ich möchte vorschlagen, dass …",
+      "Über ein Gespräch würde ich mich freuen"
+     ],
+     "points": 45,
+     "checklist": [
+      "شرحتي شنو هو التكوين",
+      "ربطتي الفايدة بالشركة",
+      "قلتي الوقت والفلوس",
+      "قدّمتي مقترح عملي للتقسيم",
+      "ختمتي بطلب حوار",
+      "وصلتي 150 كلمة"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: شكاية على جار مزعج (لباس رسمي)",
+     "prompt": "ساكن فدار وكتشكي على ضجيج متكرر من جار. كتبتي قبل للإدارة وما تبدل والو. كتب إيميل رسمي للإدارة: (1) المشكل بالتفصيل مع التواريخ، (2) شنو ديرتي قبل، (3) الأثر على صحتك/خدمتك، (4) شنو كتطلب دابا. 150 كلمة.",
+     "model": "Betreff: Wiederholte Lärmbelästigung in der Wohnung 3B\n\nSehr geehrte Frau Sommer,\n\nseit etwa sechs Wochen wird es in der Wohnung über mir fast jeden Abend sehr laut. Zwischen 23 und 2 Uhr wird Musik gehört, und am Wochenende kommen Gäste, die im Treppenhaus rauchen und laut sprechen. Am 12. und 19. Juni konnte ich deshalb erst gegen drei Uhr schlafen.\n\nIch habe den Nachbarn bereits zweimal persönlich angesprochen und Ihnen den Vorfall am 20. Juni per E-Mail gemeldet. Seitdem hat sich nichts geändert.\n\nDie Situation belastet mich inzwischen stark: Ich arbeite im Schichtdienst und habe bereits zweimal verschlafen. Ich möchte nicht, dass das Verhältnis im Haus weiter schlechter wird, aber ich brauche eine Lösung.\n\nIch bitte Sie deshalb um ein Gespräch mit allen Beteiligten und um eine schriftliche Information zur Hausordnung. Falls sich nichts ändert, werde ich mich an den Mieterverein wenden müssen.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrte Frau …,",
+      "seit etwa sechs Wochen …",
+      "Ich habe … bereits zweimal angesprochen",
+      "Ich bitte Sie deshalb um …",
+      "Mit freundlichen Grüßen"
+     ],
+     "points": 45,
+     "checklist": [
+      "وصفتي المشكل بالتواريخ",
+      "قلتي شنو ديرتي قبل",
+      "شرحتي الأثر عليك",
+      "طلبتي حل محدد",
+      "حافظتي على نبرة رسمية",
+      "وصلتي 150 كلمة"
+     ]
+    },
+    {
+     "teil": 1,
+     "title": "إيميل: رد على عرض خدمة",
+     "prompt": "شركة عيّطات ليك على منصب، وبغيتي ترد: (1) شكر على العرض، (2) تأكيد الاهتمام، (3) سؤال على التفاصيل (الوقت، الفريق، التكوين)، (4) اقتراح موعد للمقابلة. 150 كلمة.",
+     "model": "Betreff: Ihre Nachricht vom 4. Juli — Stelle als Lagermitarbeiter\n\nSehr geehrte Frau Kaya,\n\nvielen Dank für Ihre Nachricht und für das Interesse an meiner Bewerbung. Ich freue mich sehr über das Angebot, in Ihrem Unternehmen als Lagermitarbeiter zu arbeiten.\n\nIhre Beschreibung der Stelle passt gut zu meiner Erfahrung: Ich arbeite seit zwei Jahren in der Warenannahme eines Supermarkts und kenne die Abläufe mit Scanner und Lieferscheinen. Besonders interessiert mich die Möglichkeit, den Staplerschein bei Ihnen zu machen.\n\nBevor ich zusage, hätte ich noch zwei Fragen: Wie sieht die Schichtplanung in den ersten Monaten aus, und in welchem Team würde ich arbeiten? Außerdem würde mich interessieren, ob eine Einarbeitung durch einen Kollegen vorgesehen ist.\n\nFür ein Gespräch stehe ich Ihnen gern zur Verfügung, am besten am Montag oder Dienstag ab 16 Uhr. Sie erreichen mich unter 0176 2211 445.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+     "redemittel": [
+      "Betreff: …",
+      "Sehr geehrte Frau …,",
+      "vielen Dank für …",
+      "Ihre Beschreibung der Stelle passt …",
+      "Ich hätte noch zwei Fragen: …",
+      "Für ein Gespräch stehe ich Ihnen gern zur Verfügung"
+     ],
+     "points": 45,
+     "checklist": [
+      "شكرتي على العرض",
+      "أكدتي الاهتمام بالمنصب",
+      "ربطتي خبرتك بالمنصب",
+      "سولتي على تفاصيل محددة",
+      "اقترحتي موعد للمقابلة",
+      "وصلتي 150 كلمة"
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "teil": 1,
+     "title": "Teil 1 · Über Erfahrungen sprechen",
+     "prompt": "حكي على تجربة خدمة ولا تدريب كان صعيب فالأول ومن بعد تعلمتي منو. (~1.5 دقيقة) غطي: شنو كانت التجربة، شنو كان الصعيب، شنو تعلمتي. من بعد جاوب على سؤالين من الشريك.",
+     "model": "Ich möchte über meine erste Stelle in Deutschland sprechen. Ich habe vor zwei Jahren in einem Supermarkt angefangen, und die erste Woche war sehr schwierig: Ich habe die Kundengespräche kaum verstanden, weil alle schnell gesprochen haben. Am dritten Tag habe ich einen Fehler bei der Warenannahme gemacht und musste die Lieferung neu prüfen. Was mir geholfen hat, war ein Kollege, der mir jeden Morgen die wichtigsten Wörter erklärt hat. Heute arbeite ich selbstständig und bilde neue Kollegen ein. Daraus habe ich gelernt, dass man Fragen stellen muss, auch wenn es unangenehm ist.",
+     "redemittel": [
+      "Ich möchte über … sprechen",
+      "Die erste Zeit war …",
+      "Was mir geholfen hat, war …",
+      "Heute …",
+      "Daraus habe ich gelernt, dass …"
+     ],
+     "points": 25,
+     "checklist": [
+      "حكيتي على تجربة محددة",
+      "وصفتي الصعوبة بالتفصيل",
+      "قلتي شنو تعلمتي",
+      "استعملتي جمل مركبة (weil, dass)",
+      "جاوبتي على أسئلة الشريك"
+     ],
+     "teilTitle": "Teil 1"
+    },
+    {
+     "teil": 2,
+     "title": "Teil 2 · Text zusammenfassen und diskutieren",
+     "prompt": "قرا هاد النص بسرعة (دقيقة)، من بعد لخصو شفهيا فجملتين وعلّق عليه: واش كتوافق؟ علاش؟\n\n«Immer mehr Städte sperren bestimmte Straßen für Autos. In Barcelona dürfen Autos das Zentrum nur noch an Werktagen nutzen, in Mailand gibt es Zonen, in denen Fußgänger Vorrang haben. Die Stadtverwaltungen argumentieren mit Luftqualität und Lärm. Kritiker weisen darauf hin, dass Lieferanten und Handwerker weiterhin Zugang brauchen und dass Geschäfte in den gesperrten Straßen Umsatz verlieren.»",
+     "model": "Der Text beschreibt, dass immer mehr Städte Straßen für Autos sperren, zum Beispiel Barcelona und Mailand. Die Städte begründen das mit besserer Luft und weniger Lärm. Kritiker sagen, dass Lieferanten und Handwerker weiterhin Zugang brauchen und dass Geschäfte Umsatz verlieren.\n\nIch stimme der Idee grundsätzlich zu, weil die Luft in vielen Städten wirklich schlecht ist. Allerdings finde ich Ausnahmen für Lieferverkehr und Handwerker notwendig. Meiner Meinung nach sollte man zuerst den öffentlichen Verkehr verbessern, bevor man Straßen sperrt, sonst sind die Menschen auf das Auto angewiesen.",
+     "redemittel": [
+      "Der Text beschreibt, dass …",
+      "Die Städte begründen das mit …",
+      "Kritiker weisen darauf hin, dass …",
+      "Ich stimme … zu, weil …",
+      "Allerdings finde ich …",
+      "Meiner Meinung nach sollte man …"
+     ],
+     "points": 25,
+     "checklist": [
+      "لخصتي النص فجملتين",
+      "قلتي الحجج ديال الجوج جهات",
+      "علّقتي برأيك",
+      "استعملتي روابط (allerdings, deshalb)",
+      "حافظتي على الوقت (~دقيقة ونص)"
+     ],
+     "teilTitle": "Teil 2"
+    },
+    {
+     "teil": 3,
+     "title": "Teil 3 · Gemeinsam etwas planen",
+     "prompt": "نتا والشريك مكلّفين بتنظيم حفلة نهاية السنة فمركز اجتماعي. اتفقو على: النهار، الفلوس، شكون كيجيب شنو، والبرنامج. استعمل: Ich würde vorschlagen …, Wäre es nicht sinnvoll, …?, Das sehe ich anders, weil …",
+     "model": "A: Wir sollen die Abschlussfeier für unser Zentrum organisieren. Ich würde vorschlagen, dass wir sie an einem Samstag im Dezember machen, weil dann die meisten Zeit haben. B: Wäre es nicht sinnvoll, mit dem Budget anzufangen? Wir haben 300 Euro, das ist wenig. A: Das sehe ich anders: Das Geld reicht für Getränke, das Essen bringen die Familien mit. B: Einverstanden. Dann kümmere ich mich um den Raum und du fragst die Familien, wer was kocht.",
+     "redemittel": [
+      "Ich würde vorschlagen, dass …",
+      "Wäre es nicht sinnvoll, …?",
+      "Das sehe ich anders, weil …",
+      "Einverstanden",
+      "Dann kümmere ich mich um …",
+      "Und du fragst …"
+     ],
+     "points": 25,
+     "checklist": [
+      "اقترحتي خطة واضحة",
+      "تناقشتي على الفلوس",
+      "قسمو المهام بيناتكم",
+      "استعملتي صيغ النقاش",
+      "وصلتو لاتفاق نهائي"
+     ],
+     "teilTitle": "Teil 3"
+    }
+   ]
+  }
+ }
+}

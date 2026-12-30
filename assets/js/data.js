@@ -1,6 +1,12 @@
 /* Almaniti — content loading
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
+import {store} from './core.js';
+/* English content lives in data/en/ with exactly the same file names.
+   The chosen language is a stored setting, so every link keeps working. */
+export const getLang=()=>((store.s&&store.s.lang)==='en')?'en':'de';
+export function setLang(l){const v=l==='en'?'en':'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
+const root=()=>getLang()==='en'?'data/en/':'data/';
 const cache=new Map();
 async function getJSON(path){
   if(cache.has(path))return cache.get(path);
@@ -25,12 +31,17 @@ function normalize(c){
   c.__norm=1;
   return c;
 }
-export const course=async()=>normalize(await getJSON('data/course.json'));
-export const lessons=(m)=>getJSON(`data/lessons/${m}.json`);
-export const dict=()=>getJSON('data/dict.json');
-export const exams=()=>getJSON('data/exams.json');
-export const placement=()=>getJSON('data/placement.json');
-export const site=()=>getJSON('data/site.json');
+export const course=async()=>normalize(await getJSON(root()+'course.json'));
+export const lessons=(m)=>getJSON(root()+`lessons/${m}.json`);
+export const dict=()=>getJSON(root()+'dict.json');
+export const exams=()=>getJSON(root()+'exams.json');
+export const placement=()=>getJSON(root()+'placement.json');
+export const vocab=()=>getJSON('data/vocab.json');
+export const trainer=()=>getJSON('data/trainer.json');
+export const listening=()=>getJSON('data/listening.json');
+export const stories=()=>getJSON('data/stories.json');
+export const site=()=>getJSON(root()+'site.json');
+export const check=()=>getJSON(root()+'check.json');
 
 export async function allLessons(level){
   const c=await course();const out=[];

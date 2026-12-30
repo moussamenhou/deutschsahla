@@ -1,0 +1,642 @@
+{
+ "version": 1,
+ "updated": "2026-12-30",
+ "level": "A2–B1",
+ "count": 4,
+ "aspect_ratio": "9:16",
+ "resolution": "720x1280",
+ "films": [
+  {
+   "id": "der-schluessel",
+   "title_de": "Der Schlüssel im Mantel",
+   "title_ar": "المفتاح فالمعطف",
+   "kicker_ar": "قصة قصيرة · A2–B1",
+   "level": "A2–B1",
+   "duration_s": 118.7,
+   "video": "assets/film/der-schluessel.mp4",
+   "cover": "assets/img/stories/der-schluessel.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro. Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B. Am nächsten Tag fuhr Ali mit der U-Bahn dorthin. Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an. Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte. Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner. Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof. Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub. Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift. Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise. Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal. Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät. Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
+   "translation_ar": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو. فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B. نهار من بعد مشى علي بالمتّرو لهناك. مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين. علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف. قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو. وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش. هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة. فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم. علي كان خدّام فالنجارة بكري. قال بصوت واطي: نقدر نكمّلها. المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة. جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية. علي بقا كيلبس المعطف بزاف. ولكن فداك الليل ما بقاش غريب.",
+   "vocab": [
+    {
+     "de": "der Mantel",
+     "ar": "المعطف",
+     "pl": "die Mäntel",
+     "ex": "Er trägt einen alten Mantel.",
+     "exAr": "كيلبس معطف قديم."
+    },
+    {
+     "de": "der Schlüssel",
+     "ar": "المفتاح (السّاروت)",
+     "pl": "die Schlüssel",
+     "ex": "Der Schlüssel passt nicht.",
+     "exAr": "المفتاح ما كيدخلش."
+    },
+    {
+     "de": "die Werkstatt",
+     "ar": "الورشة",
+     "pl": "die Werkstätten",
+     "ex": "Mein Vater arbeitet in einer Werkstatt.",
+     "exAr": "بّاتي كيخدم فورشة."
+    },
+    {
+     "de": "der Schreiner",
+     "ar": "النجّار",
+     "pl": "die Schreiner",
+     "ex": "Der Schreiner macht Tische und Bänke.",
+     "exAr": "النجّار كيدير الطبالي والبنكات."
+    },
+    {
+     "de": "spenden",
+     "ar": "يتبرّع",
+     "pl": "",
+     "ex": "Ich habe die alten Kleider gespendet.",
+     "exAr": "تبرّعت بالحوايج القديمة."
+    },
+    {
+     "de": "zittern",
+     "ar": "يترجف",
+     "pl": "",
+     "ex": "Ihre Hand zitterte ein bisschen.",
+     "exAr": "يدها كانت كترجف شوية."
+    },
+    {
+     "de": "halb fertig",
+     "ar": "نص مصنوع",
+     "pl": "",
+     "ex": "Die Bank ist noch halb fertig.",
+     "exAr": "البنكة مازال نص مصنوعة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 13.04,
+     "de": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
+     "ar": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو."
+    },
+    {
+     "start": 13.34,
+     "end": 23.76,
+     "de": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
+     "ar": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B."
+    },
+    {
+     "start": 24.056,
+     "end": 28.26,
+     "de": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
+     "ar": "نهار من بعد مشى علي بالمتّرو لهناك."
+    },
+    {
+     "start": 28.556,
+     "end": 35.76,
+     "de": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
+     "ar": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين."
+    },
+    {
+     "start": 36.056,
+     "end": 43.88,
+     "de": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
+     "ar": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف."
+    },
+    {
+     "start": 44.18,
+     "end": 54.26,
+     "de": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
+     "ar": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو."
+    },
+    {
+     "start": 54.56,
+     "end": 63.58,
+     "de": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
+     "ar": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش."
+    },
+    {
+     "start": 63.884,
+     "end": 73.12,
+     "de": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
+     "ar": "هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة."
+    },
+    {
+     "start": 73.424,
+     "end": 81.7,
+     "de": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
+     "ar": "فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم."
+    },
+    {
+     "start": 82.004,
+     "end": 90.31,
+     "de": "Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise.",
+     "ar": "علي كان خدّام فالنجارة بكري. قال بصوت واطي: نقدر نكمّلها."
+    },
+    {
+     "start": 90.608,
+     "end": 96.8,
+     "de": "Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal.",
+     "ar": "المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة."
+    },
+    {
+     "start": 97.1,
+     "end": 106.44,
+     "de": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
+     "ar": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية."
+    },
+    {
+     "start": 106.736,
+     "end": 113.84,
+     "de": "Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
+     "ar": "علي بقا كيلبس المعطف بزاف. ولكن فداك الليل ما بقاش غريب."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised)"
+   }
+  },
+  {
+   "id": "der-letzte-zug",
+   "title_de": "Der letzte Zug",
+   "title_ar": "التران الأخير",
+   "kicker_ar": "قصة قصيرة · A2–B1",
+   "level": "A2–B1",
+   "duration_s": 108.9,
+   "video": "assets/film/der-letzte-zug.mp4",
+   "cover": "assets/img/stories/der-letzte-zug.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten. Morgen hatte er ein Vorstellungsgespräch. Er durfte diesen Zug nicht verpassen. Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit. Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf. Sie kamen zusammen am Gleis an. Die Türen waren schon zu. Karim schloss die Augen. Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal. Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet. Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten. Und wo willst du morgen hin, fragte sie. Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr. Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster. Am nächsten Tag saß Karim im Büro. Die Tür ging auf. Nina kam herein. Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
+   "translation_ar": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق. غدا عندو مقابلة عمل. ما كانش مسموح ليه يفوّت هاد التران. فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها. قالت مرا: وقف! جرات مورا البيلّي وشدّاتها. وصلو بجوج للرصيف. البيبان كانو مسدودين. كريم سدّ عينيه. من بعد شافهم واحد الراجل بالزي الرسمي وحلّ ليهم الباب مرة أخرى. طاحو فالبلايص ديالهم. قال كريم: شكراً. نتيا نجّاتي حياتي. المرا ضحكات. سميتها نينا، وشربو قهوة من الماكينة. سقاتو: وفين غادي غدا؟ لـ نورتليخت ديزاين. عندي مقابلة. بغيت هاد الخدمة بزاف. نينا ما قالت والو. غير تبسّمت وبقات كتشوف من الشرجم. نهار من بعد، كريم كان كالس فالمكتب. الباب تحلّ. دخلت نينا. قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق.",
+   "vocab": [
+    {
+     "de": "der Zug",
+     "ar": "التران (القطار)",
+     "pl": "die Züge",
+     "ex": "Der Zug fährt um acht Uhr.",
+     "exAr": "التران كيمشي فالثمانية."
+    },
+    {
+     "de": "die Fahrkarte",
+     "ar": "التذكرة (البيلّي)",
+     "pl": "die Fahrkarten",
+     "ex": "Ich habe meine Fahrkarte verloren.",
+     "exAr": "ضيّعت البيلّي ديالي."
+    },
+    {
+     "de": "verpassen",
+     "ar": "يفوّت",
+     "pl": "",
+     "ex": "Ich habe den Bus verpasst.",
+     "exAr": "فاتني الطوبيس."
+    },
+    {
+     "de": "das Vorstellungsgespräch",
+     "ar": "مقابلة العمل",
+     "pl": "die Vorstellungsgespräche",
+     "ex": "Morgen habe ich ein Vorstellungsgespräch.",
+     "exAr": "غدا عندي مقابلة عمل."
+    },
+    {
+     "de": "das Gleis",
+     "ar": "الرصيف / السكة",
+     "pl": "die Gleise",
+     "ex": "Der Zug kommt an Gleis drei an.",
+     "exAr": "التران كيوصل فالرصيف تلاتة."
+    },
+    {
+     "de": "retten",
+     "ar": "ينقذ",
+     "pl": "",
+     "ex": "Du hast mein Leben gerettet.",
+     "exAr": "نتا نجّاتي حياتي."
+    },
+    {
+     "de": "die Chefin",
+     "ar": "المديرة",
+     "pl": "die Chefinnen",
+     "ex": "Die Chefin kommt gleich.",
+     "exAr": "المديرة غادي تجي دابا."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 15.01,
+     "de": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
+     "ar": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق."
+    },
+    {
+     "start": 15.308,
+     "end": 22.65,
+     "de": "Morgen hatte er ein Vorstellungsgespräch. Er durfte diesen Zug nicht verpassen.",
+     "ar": "غدا عندو مقابلة عمل. ما كانش مسموح ليه يفوّت هاد التران."
+    },
+    {
+     "start": 22.952,
+     "end": 30.01,
+     "de": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
+     "ar": "فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها."
+    },
+    {
+     "start": 30.308,
+     "end": 37.27,
+     "de": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
+     "ar": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها."
+    },
+    {
+     "start": 37.568,
+     "end": 46.21,
+     "de": "Sie kamen zusammen am Gleis an. Die Türen waren schon zu. Karim schloss die Augen.",
+     "ar": "وصلو بجوج للرصيف. البيبان كانو مسدودين. كريم سدّ عينيه."
+    },
+    {
+     "start": 46.508,
+     "end": 51.98,
+     "de": "Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal.",
+     "ar": "من بعد شافهم واحد الراجل بالزي الرسمي وحلّ ليهم الباب مرة أخرى."
+    },
+    {
+     "start": 52.28,
+     "end": 60.85,
+     "de": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
+     "ar": "طاحو فالبلايص ديالهم. قال كريم: شكراً. نتيا نجّاتي حياتي."
+    },
+    {
+     "start": 61.148,
+     "end": 68.37,
+     "de": "Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten.",
+     "ar": "المرا ضحكات. سميتها نينا، وشربو قهوة من الماكينة."
+    },
+    {
+     "start": 68.672,
+     "end": 72.61,
+     "de": "Und wo willst du morgen hin, fragte sie.",
+     "ar": "سقاتو: وفين غادي غدا؟"
+    },
+    {
+     "start": 72.908,
+     "end": 81.04,
+     "de": "Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr.",
+     "ar": "لـ نورتليخت ديزاين. عندي مقابلة. بغيت هاد الخدمة بزاف."
+    },
+    {
+     "start": 81.344,
+     "end": 87.66,
+     "de": "Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster.",
+     "ar": "نينا ما قالت والو. غير تبسّمت وبقات كتشوف من الشرجم."
+    },
+    {
+     "start": 87.956,
+     "end": 96.48,
+     "de": "Am nächsten Tag saß Karim im Büro. Die Tür ging auf. Nina kam herein.",
+     "ar": "نهار من بعد، كريم كان كالس فالمكتب. الباب تحلّ. دخلت نينا."
+    },
+    {
+     "start": 96.776,
+     "end": 104.0,
+     "de": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
+     "ar": "قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised)"
+   }
+  },
+  {
+   "id": "das-paket",
+   "title_de": "Das Paket für Frau Weber",
+   "title_ar": "الكولّي ديال مدام فيبر",
+   "kicker_ar": "قصة قصيرة · A2–B1",
+   "level": "A2–B1",
+   "duration_s": 111.2,
+   "video": "assets/film/das-paket.mp4",
+   "cover": "assets/img/stories/das-paket.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber. Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete. Herr Sahli nahm das Paket mit. Es war schwer und klapperte leise. Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht. Er fragte im Haus. Frau Weber liegt im Krankenhaus, sagte ein Nachbar. Herr Sahli packte das Paket in eine Tasche und fuhr mit dem Bus. Frau Weber lag im Bett und sah müde aus. Ein Paket, sagte sie. Ich habe nichts bestellt. Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel. Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig. Warum vierundzwanzig, fragte Herr Sahli. Für jedes Zimmer hier. Er weiß, dass ich mit allen rede. Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen. Als er ging, sagte eine Frau am Fenster: Der Herr aus dem dritten Stock ist ein guter Mensch. Das Paket war nie für ihn. Aber dieser Tag war der beste seit langem.",
+   "translation_ar": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر. نهار الاثنين ضرب عامل التوصيل الجرس. كولّي لمدام فيبر. حتى واحد ما حلّ. السيد سحلي خداه معاه. كان تقيل وكيقرقع بشوية. فالعشية ما كانش ضو فدار مدام فيبر. حتى نهار الثلاثاء. سقا فالعمارة. قال جار: مدام فيبر راقدة فالسّبيطار. السيد سحلي حط الكولّي فساك وطلع فالطوبيس. مدام فيبر كانت راقدة فالنمار وكاتبان تعبانة. قالت: كولّي؟ أنا ما طلبتش حتى حاجة. حلّت الكارطونة بشوية. لداخل كانو بزاف ديال الطيور الصغار من الخشب. قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين. سقاها السيد سحلي: علاش أربعة وعشرين؟ لكل بيط هنا. عارف بلي أنا كنهضر مع الجميع. فالعشية وزّع السيد سحلي الطيور. كل بيط خدا واحد. منين كان غادي، قالت مرا من الشرجم: السيد ديال الطابق التالت راجل مزيان. الكولّي عمره ما كان ليه. ولكن هاد النهار كان أحسن نهار من مدة.",
+   "vocab": [
+    {
+     "de": "das Paket",
+     "ar": "الطرد (الكولّي)",
+     "pl": "die Pakete",
+     "ex": "Das Paket ist heute angekommen.",
+     "exAr": "الكولّي وصل اليوم."
+    },
+    {
+     "de": "der Bote",
+     "ar": "عامل التوصيل",
+     "pl": "die Boten",
+     "ex": "Der Bote klingelt an der Tür.",
+     "exAr": "عامل التوصيل كيضرب الجرس."
+    },
+    {
+     "de": "klappern",
+     "ar": "يقرقع",
+     "pl": "",
+     "ex": "Im Karton klappert etwas.",
+     "exAr": "كاين شي حاجة كتقرقع فالكارطونة."
+    },
+    {
+     "de": "der Karton",
+     "ar": "الكارطونة",
+     "pl": "die Kartons",
+     "ex": "Der Karton ist schwer.",
+     "exAr": "الكارطونة تقيلة."
+    },
+    {
+     "de": "der Tischler",
+     "ar": "النجّار",
+     "pl": "die Tischler",
+     "ex": "Der Tischler arbeitet mit Holz.",
+     "exAr": "النجّار كيخدم بالخشب."
+    },
+    {
+     "de": "verteilen",
+     "ar": "يوزّع",
+     "pl": "",
+     "ex": "Wir verteilen die Vögel an die Kinder.",
+     "exAr": "كنوزّعو الطيور على الدراري."
+    },
+    {
+     "de": "das Krankenhaus",
+     "ar": "المستشفى (السّبيطار)",
+     "pl": "die Krankenhäuser",
+     "ex": "Sie liegt im Krankenhaus.",
+     "exAr": "راقدة فالسّبيطار."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 9.34,
+     "de": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
+     "ar": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر."
+    },
+    {
+     "start": 9.644,
+     "end": 17.83,
+     "de": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
+     "ar": "نهار الاثنين ضرب عامل التوصيل الجرس. كولّي لمدام فيبر. حتى واحد ما حلّ."
+    },
+    {
+     "start": 18.128,
+     "end": 24.7,
+     "de": "Herr Sahli nahm das Paket mit. Es war schwer und klapperte leise.",
+     "ar": "السيد سحلي خداه معاه. كان تقيل وكيقرقع بشوية."
+    },
+    {
+     "start": 25.004,
+     "end": 32.25,
+     "de": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
+     "ar": "فالعشية ما كانش ضو فدار مدام فيبر. حتى نهار الثلاثاء."
+    },
+    {
+     "start": 32.552,
+     "end": 39.9,
+     "de": "Er fragte im Haus. Frau Weber liegt im Krankenhaus, sagte ein Nachbar.",
+     "ar": "سقا فالعمارة. قال جار: مدام فيبر راقدة فالسّبيطار."
+    },
+    {
+     "start": 40.196,
+     "end": 45.33,
+     "de": "Herr Sahli packte das Paket in eine Tasche und fuhr mit dem Bus.",
+     "ar": "السيد سحلي حط الكولّي فساك وطلع فالطوبيس."
+    },
+    {
+     "start": 45.632,
+     "end": 55.18,
+     "de": "Frau Weber lag im Bett und sah müde aus. Ein Paket, sagte sie. Ich habe nichts bestellt.",
+     "ar": "مدام فيبر كانت راقدة فالنمار وكاتبان تعبانة. قالت: كولّي؟ أنا ما طلبتش حتى حاجة."
+    },
+    {
+     "start": 55.484,
+     "end": 62.2,
+     "de": "Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel.",
+     "ar": "حلّت الكارطونة بشوية. لداخل كانو بزاف ديال الطيور الصغار من الخشب."
+    },
+    {
+     "start": 62.504,
+     "end": 72.66,
+     "de": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
+     "ar": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين."
+    },
+    {
+     "start": 72.956,
+     "end": 77.35,
+     "de": "Warum vierundzwanzig, fragte Herr Sahli.",
+     "ar": "سقاها السيد سحلي: علاش أربعة وعشرين؟"
+    },
+    {
+     "start": 77.648,
+     "end": 83.94,
+     "de": "Für jedes Zimmer hier. Er weiß, dass ich mit allen rede.",
+     "ar": "لكل بيط هنا. عارف بلي أنا كنهضر مع الجميع."
+    },
+    {
+     "start": 84.236,
+     "end": 91.44,
+     "de": "Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen.",
+     "ar": "فالعشية وزّع السيد سحلي الطيور. كل بيط خدا واحد."
+    },
+    {
+     "start": 91.736,
+     "end": 99.13,
+     "de": "Als er ging, sagte eine Frau am Fenster: Der Herr aus dem dritten Stock ist ein guter Mensch.",
+     "ar": "منين كان غادي، قالت مرا من الشرجم: السيد ديال الطابق التالت راجل مزيان."
+    },
+    {
+     "start": 99.428,
+     "end": 106.34,
+     "de": "Das Paket war nie für ihn. Aber dieser Tag war der beste seit langem.",
+     "ar": "الكولّي عمره ما كان ليه. ولكن هاد النهار كان أحسن نهار من مدة."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised)"
+   }
+  },
+  {
+   "id": "der-hund",
+   "title_de": "Der Hund vor der Bäckerei",
+   "title_ar": "الكلب اللي قدام المخبزة",
+   "kicker_ar": "قصة قصيرة · A2–B1",
+   "level": "A2–B1",
+   "duration_s": 118.0,
+   "video": "assets/film/der-hund.mp4",
+   "cover": "assets/img/stories/der-hund.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei. Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder. Niemand wusste, wo er wohnte. Aber jeden Tag um Viertel nach sieben war er da. Am Dienstag kam der Hund nicht. Der Bäcker wartete und schaute auf die Straße. Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise. Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte. Die Tür war verschlossen. Der Bäcker klingelte. Nichts. Aber im Haus hörte er ein leises Geräusch. Er rief die Feuerwehr. Die Männer öffneten die Tür sehr schnell. Im Flur lag ein alter Mann auf dem Boden. Er war seit dem Morgen allein und konnte nicht aufstehen. Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max. Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden. Eine Woche später kam der Hund wieder. Aber diesmal nicht allein. Otto ging langsam, und Max ging neben ihm. Der Bäcker lachte und schnitt zwei Stück Brot. Seitdem kommen sie jeden Morgen. Und das Brot ist immer für zwei.",
+   "translation_ar": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة. كان كيتسنى بهدوء. الفرّان كان كيعطيه قطعة خبز، والكلب كان كيمشي. حتى واحد ما كان عارف فين ساكن. ولكن كل نهار فالسبعة والربع كان كاين. نهار الثلاثاء الكلب ما جاناش. الفرّان بقا كيتسنى وكيشوف فالزنقة. فالثمانية سدّ المخبزة بكري. قال بشوية: فين نتا؟ مشى لتحت فالزنقة. فالأخير لقاه. الكلب كان گالس قدام دار قديمة وكينبح. الباب كان مسدود. الفرّان ضرب الجرس. والو. ولكن سمع صوت خفيف لداخل. عيّط على الوقاية المدنية. الرجال حلّو الباب بسرعة. فالكورلوار كان راجل كبير راقد فالأرض. كان بوحدو من الصباح وما كانش قادر ينوض. الراجل سميتو أوتو. كان ساكن لهناك مع كلبو ماكس. فالسّبيطار قال أوتو: ماكس هو اللي لقاني. بلا منو كنت مازال فالأرض. سيمانة من بعد رجع الكلب. ولكن هاد المرة ماشي بوحدو. أوتو كان كيمشي بشوية، وماكس حدا. الفرّان ضحك وقطع جوج قطعان خبز. من ديك الساعة كيجيو كل صباح. والخبز ديما لجوج.",
+   "vocab": [
+    {
+     "de": "die Bäckerei",
+     "ar": "المخبزة (الفرّان)",
+     "pl": "die Bäckereien",
+     "ex": "Die Bäckerei öffnet um sechs Uhr.",
+     "exAr": "المخبزة كتحل فالستة."
+    },
+    {
+     "de": "warten",
+     "ar": "يتسنّى",
+     "pl": "",
+     "ex": "Ich warte auf den Bus.",
+     "exAr": "كنتسنى الطوبيس."
+    },
+    {
+     "de": "bellen",
+     "ar": "ينبح",
+     "pl": "",
+     "ex": "Der Hund bellt laut.",
+     "exAr": "الكلب كينبح بقوة."
+    },
+    {
+     "de": "die Feuerwehr",
+     "ar": "الوقاية المدنية",
+     "pl": "",
+     "ex": "Die Feuerwehr kommt in fünf Minuten.",
+     "exAr": "الوقاية المدنية كتوصل فخمس دقايق."
+    },
+    {
+     "de": "der Flur",
+     "ar": "الكورلوار",
+     "pl": "die Flure",
+     "ex": "Er liegt im Flur.",
+     "exAr": "راقد فالكورلوار."
+    },
+    {
+     "de": "der Boden",
+     "ar": "الأرض",
+     "pl": "die Böden",
+     "ex": "Er liegt auf dem Boden.",
+     "exAr": "راقد فالأرض."
+    },
+    {
+     "de": "seitdem",
+     "ar": "من ديك الساعة",
+     "pl": "",
+     "ex": "Seitdem kommt er jeden Tag.",
+     "exAr": "من ديك الساعة كيجي كل نهار."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 9.06,
+     "de": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
+     "ar": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة."
+    },
+    {
+     "start": 9.356,
+     "end": 16.87,
+     "de": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
+     "ar": "كان كيتسنى بهدوء. الفرّان كان كيعطيه قطعة خبز، والكلب كان كيمشي."
+    },
+    {
+     "start": 17.168,
+     "end": 24.85,
+     "de": "Niemand wusste, wo er wohnte. Aber jeden Tag um Viertel nach sieben war er da.",
+     "ar": "حتى واحد ما كان عارف فين ساكن. ولكن كل نهار فالسبعة والربع كان كاين."
+    },
+    {
+     "start": 25.148,
+     "end": 32.56,
+     "de": "Am Dienstag kam der Hund nicht. Der Bäcker wartete und schaute auf die Straße.",
+     "ar": "نهار الثلاثاء الكلب ما جاناش. الفرّان بقا كيتسنى وكيشوف فالزنقة."
+    },
+    {
+     "start": 32.864,
+     "end": 40.14,
+     "de": "Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise.",
+     "ar": "فالثمانية سدّ المخبزة بكري. قال بشوية: فين نتا؟"
+    },
+    {
+     "start": 40.436,
+     "end": 50.01,
+     "de": "Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte.",
+     "ar": "مشى لتحت فالزنقة. فالأخير لقاه. الكلب كان گالس قدام دار قديمة وكينبح."
+    },
+    {
+     "start": 50.312,
+     "end": 60.92,
+     "de": "Die Tür war verschlossen. Der Bäcker klingelte. Nichts. Aber im Haus hörte er ein leises Geräusch.",
+     "ar": "الباب كان مسدود. الفرّان ضرب الجرس. والو. ولكن سمع صوت خفيف لداخل."
+    },
+    {
+     "start": 61.22,
+     "end": 67.39,
+     "de": "Er rief die Feuerwehr. Die Männer öffneten die Tür sehr schnell.",
+     "ar": "عيّط على الوقاية المدنية. الرجال حلّو الباب بسرعة."
+    },
+    {
+     "start": 67.688,
+     "end": 75.9,
+     "de": "Im Flur lag ein alter Mann auf dem Boden. Er war seit dem Morgen allein und konnte nicht aufstehen.",
+     "ar": "فالكورلوار كان راجل كبير راقد فالأرض. كان بوحدو من الصباح وما كانش قادر ينوض."
+    },
+    {
+     "start": 76.196,
+     "end": 82.12,
+     "de": "Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max.",
+     "ar": "الراجل سميتو أوتو. كان ساكن لهناك مع كلبو ماكس."
+    },
+    {
+     "start": 82.424,
+     "end": 90.7,
+     "de": "Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden.",
+     "ar": "فالسّبيطار قال أوتو: ماكس هو اللي لقاني. بلا منو كنت مازال فالأرض."
+    },
+    {
+     "start": 91.004,
+     "end": 97.36,
+     "de": "Eine Woche später kam der Hund wieder. Aber diesmal nicht allein.",
+     "ar": "سيمانة من بعد رجع الكلب. ولكن هاد المرة ماشي بوحدو."
+    },
+    {
+     "start": 97.664,
+     "end": 106.02,
+     "de": "Otto ging langsam, und Max ging neben ihm. Der Bäcker lachte und schnitt zwei Stück Brot.",
+     "ar": "أوتو كان كيمشي بشوية، وماكس حدا. الفرّان ضحك وقطع جوج قطعان خبز."
+    },
+    {
+     "start": 106.316,
+     "end": 113.06,
+     "de": "Seitdem kommen sie jeden Morgen. Und das Brot ist immer für zwei.",
+     "ar": "من ديك الساعة كيجيو كل صباح. والخبز ديما لجوج."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised)"
+   }
+  }
+ ]
+}

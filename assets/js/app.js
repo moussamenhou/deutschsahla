@@ -3,10 +3,19 @@ import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc} 
 import home from './pages/home.js';
 import {learnIndex,levelPage} from './pages/learn.js';
 import lessonPage from './pages/lesson.js';
-import {dictPage,cardsPage} from './pages/study.js';
+import {dictPage} from './pages/study.js';
+import {cardsHub,reviewPage,vocabProgress} from './pages/cards.js';
+import {trainerIndex,trainerLevel,trainerRun,trainerResult} from './pages/trainer.js';
+import {gamesIndex,playPage} from './pages/games.js';
+import {listenIndex,dictatePage,earPage,listenResult} from './pages/listen.js';
+import {storiesShelf,storyPage} from './pages/stories.js';
+import {checkPage} from './pages/check.js';
+import {setLang,getLang} from './data.js';
+import {applyMeta} from './meta.js';
 import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 
+document.documentElement.classList.add('anim');
 applyTheme();
 const app=document.getElementById('app');
 
@@ -16,7 +25,22 @@ const routes=[
   [/^\/learn\/([a-z0-9]+)\/?$/,levelPage],
   [/^\/lesson\/([a-z0-9-]+)\/?$/,lessonPage],
   [/^\/dict\/?$/,dictPage],
-  [/^\/cards\/?$/,cardsPage],
+  [/^\/cards\/?$/,cardsHub],
+  [/^\/cards\/review\/?$/,reviewPage],
+  [/^\/cards\/progress\/?$/,vocabProgress],
+  [/^\/trainer\/?$/,trainerIndex],
+  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/result\/?$/,trainerResult],
+  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/?$/,trainerRun],
+  [/^\/trainer\/([a-z0-9]+)\/?$/,trainerLevel],
+  [/^\/play\/?$/,gamesIndex],
+  [/^\/play\/([a-z]+)\/?$/,playPage],
+  [/^\/listen\/?$/,listenIndex],
+  [/^\/listen\/dictate\/?$/,dictatePage],
+  [/^\/listen\/ear\/?$/,earPage],
+  [/^\/listen\/result\/?$/,listenResult],
+  [/^\/stories\/?$/,storiesShelf],
+  [/^\/stories\/([a-z0-9-]+)\/?$/,storyPage],
+  [/^\/check\/?$/,checkPage],
   [/^\/exam\/?$/,examIndex],
   [/^\/exam\/([a-z0-9-]+)\/result\/?$/,examResult],
   [/^\/exam\/([a-z0-9-]+)\/?$/,examRun],
@@ -29,9 +53,40 @@ const routes=[
 ];
 
 let currentCleanup=null;
+let revealIO=null;
+
+/* reveal-on-scroll: content fades up once, then stays. Elements above the
+   fold are released immediately so nothing is ever hidden behind a missing
+   observer. */
+function watchReveals(root){
+  const items=root.querySelectorAll('.rv');
+  if(!items.length)return;
+  if(!('IntersectionObserver' in window)){items.forEach(e=>e.classList.add('in'));return;}
+  if(revealIO)revealIO.disconnect();
+  revealIO=new IntersectionObserver((ents)=>{
+    for(const en of ents){if(en.isIntersecting){en.target.classList.add('in');revealIO.unobserve(en.target);}}
+  },{rootMargin:'0px 0px -6% 0px',threshold:.06});
+  items.forEach(e=>revealIO.observe(e));
+}
+
+function syncScroll(){
+  const y=window.scrollY||document.documentElement.scrollTop||0;
+  const tb=document.querySelector('.topbar');
+  if(tb)tb.classList.toggle('is-scrolled',y>4);
+  const lp=document.querySelector('.lp-nav');
+  if(lp)lp.classList.toggle('is-scrolled',y>28);
+}
+
+function syncLang(path){
+  if(/^\/check/.test(path)||/en-/.test(path))setLang('en');
+  else if(/\/(a1|a2|b1|b2)(-|\/|$)/.test(path))setLang('de');
+}
 export async function render(){
   const hash=location.hash.replace(/^#/,'')||'/';
-  const path=hash.split('?')[0];
+  let path=hash.split('?')[0];
+  syncLang(path);
+  applyMeta(path);
+  if(getLang()==='en'&&(path==='/'||path==='/placement'))path='/learn';
   let page=null,params=[];
   for(const [re,fn] of routes){const m=path.match(re);if(m){page=fn;params=m.slice(1);break;}}
   if(!page){page=home;params=[];}
@@ -43,7 +98,8 @@ export async function render(){
     app.innerHTML=html;
     app.classList.remove('fade-in');void app.offsetWidth;app.classList.add('fade-in');
     if(out&&out.mount)currentCleanup=await out.mount(app)||null;
-    document.title=document.title;
+    syncScroll();
+    watchReveals(app);
   }catch(err){
     console.error(err);
     app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
@@ -56,8 +112,16 @@ export async function render(){
 
 /* global click delegation */
 document.addEventListener('click',async e=>{
+  const jump=e.target.closest('[data-scroll]');
+  if(jump){
+    const t=document.querySelector(jump.dataset.scroll);
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+    return;
+  }
   const say=e.target.closest('[data-say]');
   if(say){e.preventDefault();playText(say.dataset.say,say);return;}
+  const lg=e.target.closest('[data-lang]');
+  if(lg){e.preventDefault();setLang(lg.dataset.lang);if(location.hash==='#/learn'||location.hash==='#/'){render();}else{location.hash='#/learn';}return;}
   const th=e.target.closest('[data-theme-toggle]');
   if(th){toggleTheme();render();return;}
   const rev=e.target.closest('[data-reveal]');
@@ -66,11 +130,12 @@ document.addEventListener('click',async e=>{
   if(ar){const p=ar.closest('.dline')||ar.closest('[data-ar-block]');if(p)p.classList.toggle('show-ar');return;}
 });
 
+window.addEventListener('scroll',syncScroll,{passive:true});
 window.addEventListener('hashchange',render);
 loadAudioManifest();
 render();
 
 /* service worker */
 if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{}));
 }

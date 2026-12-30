@@ -3,13 +3,20 @@ const KEY='almaniti.v1';
 export const todayStr=()=>new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD local
 export const dayDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Wrap Latin runs — with their own punctuation, arrows, digits — in <bdi> so a
+   German phrase keeps its internal order inside an Arabic sentence.
+   Input must already be escaped plain text, never markup. */
+const LATIN_RUN=/[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+(?:[ \u00A0]+[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+)*/g;
+export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.test(m)?`<bdi>${m}</bdi>`:m);
 export const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 export const uid=()=>Math.random().toString(36).slice(2,9);
 
 const fresh=()=>({
   v:1,profile:{name:'',level:'a1',targetDate:'',minutes:20,days:5,placement:null,startedAt:todayStr()},
   xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},
-  daily:{date:'',done:false,score:0},plan:null,writing:{},badges:[],theme:'light',seen:{}
+  daily:{date:'',done:false,score:0},plan:null,writing:{},badges:[],theme:'light',seen:{},lang:'de',checks:{},
+  listen:{pace:1,level:'',kind:'mix',weak:{},recent:[],last:null,
+    stats:{dict:{n:0,caught:0,total:0},ear:{n:0,caught:0,total:0}},best:{dict:0,ear:0},hist:[]}
 });
 
 export const store={
@@ -56,7 +63,10 @@ export const BADGES=[
   {id:'exampass',name:'ناجح',desc:'60% ولا أكثر فامتحان',ic:'star',check:s=>Object.values(s.exams).some(e=>e.pct>=60)},
   {id:'perfect',name:'بلا غلطة',desc:'درس بلا غلطة وحدة',ic:'check',check:s=>Object.values(s.lessons).some(l=>l.perfect)},
   {id:'xp500',name:'500 نقطة',desc:'500 XP',ic:'star',check:s=>s.xp>=500},
-  {id:'module',name:'وحدة كاملة',desc:'وحدة كاملة مكملة',ic:'lock',check:s=>s.seen.modules&&s.seen.modules.length>0}
+  {id:'module',name:'وحدة كاملة',desc:'وحدة كاملة مكملة',ic:'lock',check:s=>s.seen.modules&&s.seen.modules.length>0},
+  {id:'listen1',name:'ودن مفتوحة',desc:'أول جلسة فمختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=1;}},
+  {id:'listen10',name:'عشر جلسات سمع',desc:'10 جلسات فمختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=10;}},
+  {id:'listenclean',name:'ودن حادة',desc:'جلسة سمع كاملة بلا غلطة',ic:'star',check:s=>{const l=s.listen;return !!l&&Math.max(l.best.dict||0,l.best.ear||0)===100;}}
 ];
 export function checkBadges(){const s=store.s;let gained=[];
   for(const b of BADGES){if(!s.badges.includes(b.id)&&b.check(s)){s.badges.push(b.id);gained.push(b);}}
@@ -73,10 +83,11 @@ export function toast(msg){
 }
 
 /* ---------- audio ---------- */
-let manifest=null,curAudio=null,curBtn=null;
+let manifest=null,manifestLang=null,curAudio=null,curBtn=null;
 export async function loadAudioManifest(){
-  if(manifest)return manifest;
-  try{const r=await fetch('data/audio.json');manifest=await r.json();}catch(e){manifest={};}
+  const want=(store.s&&store.s.lang)==='en'?'en':'de';
+  if(manifest&&manifestLang===want)return manifest;
+  try{const r=await fetch(want==='en'?'data/en/audio.json':'data/audio.json');manifest=await r.json();manifestLang=want;}catch(e){manifest={};manifestLang=want;}
   return manifest;
 }
 export function audioUrl(text){
@@ -101,10 +112,13 @@ export const audioBtn=(text,size='')=>`<button class="audio-btn ${size}" data-sa
 
 /* ---------- icons ---------- */
 export const ICON={
+  plus:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   speaker:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
   play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
   check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
   arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+  /* mirrored: in an RTL interface "back" points right, "next" points left */
+  arrowR:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
   book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
   dict:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h7a3 3 0 0 1 3 3v11a2.5 2.5 0 0 0-2.5-2.5H4z"/><path d="M20 6h-3a3 3 0 0 0-3 3v11a2.5 2.5 0 0 1 2.5-2.5H20z"/></svg>',
   cards:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg>',
@@ -121,7 +135,10 @@ export const ICON={
   star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.4 1.2 6.1L12 17.2 6.4 20l1.2-6.1L3 9.5l6.3-.8z"/></svg>',
   pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
   mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
-  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
+  bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1 1 1.7V16h5v-.4c0-.7.4-1.3 1-1.7A6 6 0 0 0 12 3z"/></svg>',
+  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+  ear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 2.6-1.7 3.7-2.8 5-.8 1-1.2 1.9-1.2 3a2.5 2.5 0 0 1-4.6 1.3"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 0c0 1.3-.8 2-1.6 2.7"/></svg>',
+  replay:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.9-6.4"/><path d="M3.5 4v5h5"/></svg>'
 };
 
 /* ---------- theme ---------- */

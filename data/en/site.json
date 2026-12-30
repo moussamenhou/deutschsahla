@@ -1,0 +1,9 @@
+{
+ "name": "ألمانيتي",
+ "nameEn": "Almaniti English",
+ "tagline": "الإنجليزية A1 — بالعربية، وبمستوى واحد كامل.",
+ "whatsapp": "212639766974",
+ "whatsappText": "سلام، بغيت معلومات على الإنجليزية فـ ألمانيتي.",
+ "premium": {"price": 199, "currency": "درهم", "period": "السنة", "status": "soon"},
+ "levels": ["en-a1"]
+}

@@ -1,0 +1,474 @@
+{
+ "id": "en-a1-m06",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m06-l1",
+   "title": "فالسوبيرماركي",
+   "de": "How much is it?",
+   "minutes": 15,
+   "goals": [
+    "تشري من السوبيرماركي بلغة بسيطة",
+    "تفرّق بين How much و How many",
+    "تستعمل some / any / a lot of"
+   ],
+   "vocab": [
+    {
+     "de": "bread",
+     "ar": "الخبز",
+     "pl": "",
+     "ex": "I need some bread, please.",
+     "exAr": "بغيت شي خبز عافاك."
+    },
+    {
+     "de": "milk",
+     "ar": "الحليب",
+     "pl": "",
+     "ex": "There is no milk in the fridge.",
+     "exAr": "ما كاينش الحليب فالفرّيجيدير."
+    },
+    {
+     "de": "water",
+     "ar": "الماء",
+     "pl": "",
+     "ex": "A bottle of water, please.",
+     "exAr": "قنينة ماء عافاك."
+    },
+    {
+     "de": "money",
+     "ar": "الفلوس",
+     "pl": "",
+     "ex": "I don't have much money.",
+     "exAr": "ما عنديش فلوس بزاف."
+    },
+    {
+     "de": "cheap",
+     "ar": "رخيص",
+     "pl": "",
+     "ex": "The vegetables are cheap today.",
+     "exAr": "الخضرة رخيصة اليوم."
+    },
+    {
+     "de": "expensive",
+     "ar": "غالي",
+     "pl": "",
+     "ex": "This cheese is expensive.",
+     "exAr": "هاد الجبن غالي."
+    },
+    {
+     "de": "kilo",
+     "ar": "كيلو",
+     "pl": "kilos",
+     "ex": "One kilo of tomatoes, please.",
+     "exAr": "كيلو طماطم عافاك."
+    },
+    {
+     "de": "pay",
+     "ar": "يخلص",
+     "pl": "",
+     "ex": "Can I pay by card?",
+     "exAr": "واش نقدر نخلص بالكارت؟"
+    }
+   ],
+   "grammar": {
+    "title": "How much / How many و some / any",
+    "body": "How much للسؤال على الثمن وللأشياء اللي ما كتعدش (water, bread, money): How much is this? / How much water? و How many للأشياء اللي كتعد (eggs, kilos, bottles): How many eggs? و some فالإثبات، any فالنفي والسؤال.",
+    "table": {
+     "cols": [
+      "الحالة",
+      "ما كيتعدش",
+      "كيتعد"
+     ],
+     "rows": [
+      [
+       "إثبات",
+       "I need some bread.",
+       "I need some eggs."
+      ],
+      [
+       "نفي",
+       "There isn't any milk.",
+       "There aren't any eggs."
+      ],
+      [
+       "سؤال",
+       "Is there any water?",
+       "Are there any eggs?"
+      ],
+      [
+       "السؤال على الكمية",
+       "How much water?",
+       "How many eggs?"
+      ]
+     ]
+    },
+    "tip": "«شحال هادا؟» = How much is this? ماشي How many. و money دايمًا مفرد: How much money?",
+    "examples": [
+     {
+      "de": "How much is a kilo of tomatoes?",
+      "ar": "شحال الكيلو ديال الطماطم؟"
+     },
+     {
+      "de": "How many bottles of water do you need?",
+      "ar": "شحال من قنينة ماء خاصك؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Excuse me, how much is a kilo of tomatoes?",
+     "ar": "سمح ليا، شحال الكيلو ديال الطماطم؟"
+    },
+    {
+     "who": "Seller",
+     "de": "Twelve dirhams a kilo.",
+     "ar": "طناشر درهم الكيلو."
+    },
+    {
+     "who": "Youssef",
+     "de": "OK, one kilo, please. And is there any fresh bread?",
+     "ar": "واخا، كيلو عافاك. وواش كاين شي خبز طري؟"
+    },
+    {
+     "who": "Seller",
+     "de": "Yes, there is. How many do you want?",
+     "ar": "إيه، كاين. شحال بغيت؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Two, please. How much is everything?",
+     "ar": "جوج عافاك. شحال المجموع؟"
+    },
+    {
+     "who": "Seller",
+     "de": "That is twenty dirhams. Do you want a bag?",
+     "ar": "هوما عشرين درهم. واش بغيت ساشي؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ is this bag?“⁩",
+     "opts": [
+      "⁦How many⁩",
+      "⁦How much⁩",
+      "⁦How old⁩"
+     ],
+     "a": 1,
+     "why": "الثمن دايمًا How much."
+    },
+    {
+     "type": "fill",
+     "q": "⁦There isn't ___ milk in the fridge. (any)⁩",
+     "a": "any",
+     "why": "النفي بـ any."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„How ___ eggs do you need?“⁩",
+     "opts": [
+      "⁦much⁩",
+      "⁦many⁩",
+      "⁦old⁩"
+     ],
+     "a": 1,
+     "why": "eggs كيتعدو → many."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Can I ___ by card? (⁩يخلص)",
+     "a": "pay",
+     "why": "pay = يخلص."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت شي خبز عافاك.",
+     "a": "I need some bread, please.",
+     "why": "some فالإثبات."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الثمن",
+     "say": "The tomatoes are twelve dirhams a kilo.",
+     "opts": [
+      "الطماطم طناشر درهم الكيلو",
+      "الطماطم عشرين درهم الكيلو",
+      "الطماطم جوج دراهم"
+     ],
+     "a": 0,
+     "why": "twelve = 12."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ water do you drink?“⁩",
+     "opts": [
+      "⁦How many⁩",
+      "⁦How much⁩",
+      "⁦How much of⁩"
+     ],
+     "a": 1,
+     "why": "water ما كيتعدش → much."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I have ___ money.“⁩",
+     "opts": [
+      "⁦many⁩",
+      "⁦much⁩",
+      "⁦a⁩"
+     ],
+     "a": 1,
+     "why": "money مفرد غير معدود → much."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„This cheese is very ___.“⁩",
+     "opts": [
+      "⁦expensive⁩",
+      "⁦expensives⁩",
+      "⁦expense⁩"
+     ],
+     "a": 0,
+     "why": "الصفة ما كتاخدش s."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m06-l2",
+   "title": "اللبسة والمقاس",
+   "de": "Can I try it on?",
+   "minutes": 15,
+   "goals": [
+    "تشري حوايج وتقول المقاس واللون",
+    "تطلب باش تجرب شي حاجة",
+    "تستعمل this / that / these / those مع اللبسة"
+   ],
+   "vocab": [
+    {
+     "de": "shirt",
+     "ar": "قميص",
+     "pl": "shirts",
+     "ex": "I like this white shirt.",
+     "exAr": "كيعجبني هاد القميص البيض."
+    },
+    {
+     "de": "trousers",
+     "ar": "سروال",
+     "pl": "trousers",
+     "ex": "These trousers are too long.",
+     "exAr": "هاد السروال طويل بزاف."
+    },
+    {
+     "de": "shoes",
+     "ar": "صبابط",
+     "pl": "shoes",
+     "ex": "How much are these shoes?",
+     "exAr": "شحال هاد الصبابط؟"
+    },
+    {
+     "de": "size",
+     "ar": "المقاس",
+     "pl": "sizes",
+     "ex": "What size are you?",
+     "exAr": "شنو المقاس ديالك؟"
+    },
+    {
+     "de": "try on",
+     "ar": "يجرب (لبسة)",
+     "pl": "",
+     "ex": "Can I try it on, please?",
+     "exAr": "واش نقدر نجربو عافاك؟"
+    },
+    {
+     "de": "colour",
+     "ar": "اللون",
+     "pl": "colours",
+     "ex": "Do you have it in another colour?",
+     "exAr": "واش عندكم بلون آخر؟"
+    },
+    {
+     "de": "black",
+     "ar": "كحل",
+     "pl": "",
+     "ex": "I want a black jacket.",
+     "exAr": "بغيت جاكيط كحل."
+    },
+    {
+     "de": "small",
+     "ar": "صغير",
+     "pl": "",
+     "ex": "This size is too small for me.",
+     "exAr": "هاد المقاس صغير بزاف عليا."
+    }
+   ],
+   "grammar": {
+    "title": "this / these مع اللبسة و too + صفة",
+    "body": "اللبسة اللي كتلبس فجوج (trousers, shoes, jeans) كتاخد الفعل فالجمع: These trousers are long. والباقي مفرد: This shirt is nice. و too + صفة كتعني «بزاف على قياسي»: too big, too small, too expensive.",
+    "table": {
+     "cols": [
+      "الاسم",
+      "مفرد/جمع",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "shirt, jacket",
+       "مفرد",
+       "This shirt is nice."
+      ],
+      [
+       "trousers, shoes, jeans",
+       "جمع دايمًا",
+       "These shoes are new."
+      ],
+      [
+       "size",
+       "مفرد",
+       "What size are you?"
+      ],
+      [
+       "too + صفة",
+       "—",
+       "It is too small. / They are too long."
+      ]
+     ]
+    },
+    "tip": "trousers و shoes دايمًا بالجمع، حتى إلا كانو واحد: My trousers are black. ما تقولش My trouser is black.",
+    "examples": [
+     {
+      "de": "Can I try these shoes on? Size 42, please.",
+      "ar": "واش نقدر نجرب هاد الصبابط؟ مقاس 42 عافاك."
+     },
+     {
+      "de": "This jacket is too expensive.",
+      "ar": "هاد الجاكيط غالي بزاف."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Shop assistant",
+     "de": "Hello! Can I help you?",
+     "ar": "أهلا! نقدر نعاونك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, I like this blue shirt. What size is it?",
+     "ar": "إيه، كيعجبني هاد القميص الأزرق. شنو المقاس ديالو؟"
+    },
+    {
+     "who": "Shop assistant",
+     "de": "It is a medium. Do you want to try it on?",
+     "ar": "هو medium. واش بغيت تجربو؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, please. And do you have these trousers in black?",
+     "ar": "إيه عافاك. وواش عندكم هاد السروال بالكحل؟"
+    },
+    {
+     "who": "Shop assistant",
+     "de": "Yes, we do. Here you are. The changing room is there.",
+     "ar": "إيه، عندنا. ها هو. بيت القياس لهيه."
+    },
+    {
+     "who": "Youssef",
+     "de": "Thank you. The shirt is too small. Can I have a large?",
+     "ar": "شكرا. القميص صغير بزاف. واش نقدر ناخد large؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ trousers are new.“⁩",
+     "opts": [
+      "⁦This⁩",
+      "⁦These⁩",
+      "⁦A⁩"
+     ],
+     "a": 1,
+     "why": "trousers جمع → these."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Can I ___ it on? (⁩يجرب)",
+     "a": "try",
+     "why": "try on = يجرب لبسة."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„This jacket is ___ expensive.“ (⁩بزاف)",
+     "opts": [
+      "⁦too⁩",
+      "⁦much⁩",
+      "⁦very much⁩"
+     ],
+     "a": 0,
+     "why": "too + صفة = بزاف على القياس."
+    },
+    {
+     "type": "fill",
+     "q": "⁦What ___ are you? — 42. (⁩المقاس)",
+     "a": "size",
+     "why": "size = المقاس."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: واش عندكم بلون آخر؟",
+     "a": "Do you have it in another colour?",
+     "why": "Do you have + it + in + another colour."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو بغا",
+     "say": "I like this blue shirt, but it is too small.",
+     "opts": [
+      "كيعجبو القميص الأزرق ولكن صغير بزاف",
+      "كيعجبو السروال الكحل ولكن غالي",
+      "كيعجبو القميص الأبيض ولكن كبير"
+     ],
+     "a": 0,
+     "why": "too small = صغير بزاف."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„These shoes ___ nice.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦are⁩",
+      "⁦am⁩"
+     ],
+     "a": 1,
+     "why": "shoes جمع → are."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Do you have this ___ black?“⁩",
+     "opts": [
+      "⁦in⁩",
+      "⁦on⁩",
+      "⁦at⁩"
+     ],
+     "a": 0,
+     "why": "in + اللون."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I want ___ shirt.“⁩",
+     "opts": [
+      "⁦a⁩",
+      "⁦an⁩",
+      "—"
+     ],
+     "a": 0,
+     "why": "shirt كيبدا بحرف ساكن → a."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2725 @@
+[
+{
+"de": "hello",
+"ar": "أهلا / السلام",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "good morning",
+"ar": "صباح الخير",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "good evening",
+"ar": "مسا الخير",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "my name is",
+"ar": "سميتي هي",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "nice to meet you",
+"ar": "متشرفين",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "how are you",
+"ar": "كيف حالك",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "fine, thanks",
+"ar": "بخير، شكرا",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "goodbye",
+"ar": "بالسلامة",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "country",
+"ar": "البلاد",
+"pl": "countries",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "city",
+"ar": "المدينة",
+"pl": "cities",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "from",
+"ar": "من",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "live",
+"ar": "يسكن / يعيش",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "speak",
+"ar": "يهدر / كيهدر",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "language",
+"ar": "اللغة",
+"pl": "languages",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "student",
+"ar": "طالب",
+"pl": "students",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "teacher",
+"ar": "أستاذ",
+"pl": "teachers",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "one",
+"ar": "واحد",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "ten",
+"ar": "عشرة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "twenty",
+"ar": "عشرين",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "hundred",
+"ar": "مية",
+"pl": "hundreds",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "phone number",
+"ar": "رقم التيليفون",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "how old",
+"ar": "شحال فالعمر",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "year",
+"ar": "عام / سنة",
+"pl": "years",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "number",
+"ar": "رقم",
+"pl": "numbers",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "o'clock",
+"ar": "بالضبط (فالساعة)",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "half past",
+"ar": "والنص (9:30)",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "quarter past",
+"ar": "وربع (9:15)",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Monday",
+"ar": "الاثنين",
+"pl": "Mondays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "week",
+"ar": "الأسبوع",
+"pl": "weeks",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "month",
+"ar": "الشهر",
+"pl": "months",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "today",
+"ar": "اليوم",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "appointment",
+"ar": "موعد",
+"pl": "appointments",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "family",
+"ar": "العائلة",
+"pl": "families",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "mother",
+"ar": "الأم",
+"pl": "mothers",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "father",
+"ar": "الأب",
+"pl": "fathers",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "brother",
+"ar": "الأخ",
+"pl": "brothers",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "sister",
+"ar": "الأخت",
+"pl": "sisters",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "son",
+"ar": "الابن",
+"pl": "sons",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "daughter",
+"ar": "البنت",
+"pl": "daughters",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "married",
+"ar": "متزوج",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "tall",
+"ar": "طويل",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "short",
+"ar": "قصير",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "young",
+"ar": "صغير فالعمر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "old",
+"ar": "كبير فالعمر / قديم",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "kind",
+"ar": "طيب / لطيف",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "funny",
+"ar": "مضحك",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "friendly",
+"ar": "ودود / اجتماعي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "quiet",
+"ar": "هادي / ساكت",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "house",
+"ar": "دار",
+"pl": "houses",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "flat",
+"ar": "أبارتمان",
+"pl": "flats",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "kitchen",
+"ar": "الكوزينة",
+"pl": "kitchens",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "bedroom",
+"ar": "بيت النعاس",
+"pl": "bedrooms",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "bathroom",
+"ar": "الحمام",
+"pl": "bathrooms",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "furniture",
+"ar": "الأثاث",
+"pl": "",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "rent",
+"ar": "الكراء / كيكري",
+"pl": "",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "address",
+"ar": "العنوان",
+"pl": "addresses",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "next to",
+"ar": "حدا / قدام",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "between",
+"ar": "بين",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "under",
+"ar": "تحت",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "near",
+"ar": "قريب من",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "neighbour",
+"ar": "الجار",
+"pl": "neighbours",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "building",
+"ar": "العمارة",
+"pl": "buildings",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "floor",
+"ar": "الطابق",
+"pl": "floors",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "street",
+"ar": "الزنقة",
+"pl": "streets",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "get up",
+"ar": "ينوض من النعاس",
+"pl": "",
+"theme": "time",
+"pos": "v"
+},
+{
+"de": "have breakfast",
+"ar": "يفطر",
+"pl": "",
+"theme": "time",
+"pos": "v"
+},
+{
+"de": "go to work",
+"ar": "يمشي للخدمة",
+"pl": "",
+"theme": "time",
+"pos": "v"
+},
+{
+"de": "start",
+"ar": "يبدا",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "finish",
+"ar": "يسالي",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "always",
+"ar": "دايمًا",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "sometimes",
+"ar": "شي مرات",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "never",
+"ar": "أبدا / عمرو",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "meet",
+"ar": "يتلاقى",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "free",
+"ar": "فارغ / عندو الوقت",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "busy",
+"ar": "مشغول",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "cancel",
+"ar": "يلغي",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "change",
+"ar": "يبدل",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "next week",
+"ar": "الأسبوع الجاي",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "this afternoon",
+"ar": "هاد العشية",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "late",
+"ar": "متأخر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "bread",
+"ar": "الخبز",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "milk",
+"ar": "الحليب",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "water",
+"ar": "الماء",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "money",
+"ar": "الفلوس",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "cheap",
+"ar": "رخيص",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "expensive",
+"ar": "غالي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "kilo",
+"ar": "كيلو",
+"pl": "kilos",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "pay",
+"ar": "يخلص",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "shirt",
+"ar": "قميص",
+"pl": "shirts",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "trousers",
+"ar": "سروال",
+"pl": "trousers",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "shoes",
+"ar": "صبابط",
+"pl": "shoes",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "size",
+"ar": "المقاس",
+"pl": "sizes",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "try on",
+"ar": "يجرب (لبسة)",
+"pl": "",
+"theme": "clothes",
+"pos": "v"
+},
+{
+"de": "colour",
+"ar": "اللون",
+"pl": "colours",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "black",
+"ar": "كحل",
+"pl": "",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "small",
+"ar": "صغير",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "breakfast",
+"ar": "الفطور",
+"pl": "breakfasts",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "lunch",
+"ar": "الغدا",
+"pl": "lunches",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "dinner",
+"ar": "العشا",
+"pl": "dinners",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "chicken",
+"ar": "الدجاج",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "rice",
+"ar": "الرز",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "salad",
+"ar": "السلطة",
+"pl": "salads",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "hungry",
+"ar": "جيعان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "thirsty",
+"ar": "عطشان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "menu",
+"ar": "المنيو / القائمة",
+"pl": "menus",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "order",
+"ar": "يطلب / الطلب",
+"pl": "orders",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "bill",
+"ar": "الحساب",
+"pl": "bills",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "waiter",
+"ar": "الويتر / الخدّام",
+"pl": "waiters",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "table",
+"ar": "الطاولة",
+"pl": "tables",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "drink",
+"ar": "يشرب / مشروب",
+"pl": "drinks",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "tip",
+"ar": "البقشيش",
+"pl": "tips",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "delicious",
+"ar": "بنين",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "ticket",
+"ar": "التذكرة",
+"pl": "tickets",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "train",
+"ar": "الطرين",
+"pl": "trains",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "bus",
+"ar": "الطوبيس",
+"pl": "buses",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "station",
+"ar": "المحطة",
+"pl": "stations",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "leave",
+"ar": "يخرج / يمشي",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "arrive",
+"ar": "يوصل",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "on foot",
+"ar": "مشي على رجليا",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "return",
+"ar": "الرجوع / يرجع",
+"pl": "returns",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "turn left",
+"ar": "دور على اليسار",
+"pl": "",
+"theme": "dir",
+"pos": "v"
+},
+{
+"de": "turn right",
+"ar": "دور على اليمين",
+"pl": "",
+"theme": "dir",
+"pos": "v"
+},
+{
+"de": "go straight",
+"ar": "دوز ديركت / كمّل نيشان",
+"pl": "",
+"theme": "dir",
+"pos": "v"
+},
+{
+"de": "corner",
+"ar": "الركن / الكورني",
+"pl": "corners",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "traffic lights",
+"ar": "ضو الضو / السينيال",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "opposite",
+"ar": "قبالة",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "map",
+"ar": "الخريطة",
+"pl": "maps",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "far",
+"ar": "بعيد",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "job",
+"ar": "الخدمة / الوظيفة",
+"pl": "jobs",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "work",
+"ar": "يخدم / الخدمة",
+"pl": "",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "office",
+"ar": "المكتب",
+"pl": "offices",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "manager",
+"ar": "المدير",
+"pl": "managers",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "shop assistant",
+"ar": "البياع فالحانوت",
+"pl": "",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "driver",
+"ar": "السواق",
+"pl": "drivers",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "engineer",
+"ar": "المهندس",
+"pl": "engineers",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "salary",
+"ar": "الراتب / السالير",
+"pl": "salaries",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "speak to",
+"ar": "يهدر مع",
+"pl": "",
+"theme": "work",
+"pos": "v"
+},
+{
+"de": "call",
+"ar": "يعيط / اتصال",
+"pl": "calls",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "hold on",
+"ar": "تسنى شوية",
+"pl": "",
+"theme": "work",
+"pos": "v"
+},
+{
+"de": "message",
+"ar": "الرسالة",
+"pl": "messages",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "spell",
+"ar": "يتهجى",
+"pl": "",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "email",
+"ar": "البريفي الإلكتروني",
+"pl": "emails",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "letter",
+"ar": "الرسالة الورقية",
+"pl": "letters",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "sorry",
+"ar": "سوري / سمح ليا",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "headache",
+"ar": "وجع الراس",
+"pl": "headaches",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "stomach",
+"ar": "المعدة / الكرش",
+"pl": "stomachs",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "tooth",
+"ar": "السنّة",
+"pl": "teeth",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "back",
+"ar": "الظهر",
+"pl": "backs",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "sick",
+"ar": "مريض",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "hurt",
+"ar": "يوجع",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "medicine",
+"ar": "الدواء",
+"pl": "medicines",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "doctor",
+"ar": "الطبيب",
+"pl": "doctors",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "pharmacy",
+"ar": "الصيدلية",
+"pl": "pharmacies",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "prescription",
+"ar": "الوصفة الطبية",
+"pl": "prescriptions",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "twice a day",
+"ar": "جوج مرات فالنهار",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "after food",
+"ar": "من بعد الماكلة",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "pain",
+"ar": "الوجع",
+"pl": "pains",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "hospital",
+"ar": "المستشفى",
+"pl": "hospitals",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "open",
+"ar": "محلول / يفتح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "yesterday",
+"ar": "البارح",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "last week",
+"ar": "الأسبوع اللي فات",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "worked",
+"ar": "خدمت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "visited",
+"ar": "زرت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "played",
+"ar": "لعبت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "was",
+"ar": "كنت / كان",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "were",
+"ar": "كنتو / كانو",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "ago",
+"ar": "قبل",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "went",
+"ar": "مشيت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "had",
+"ar": "كان عندي / درت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "saw",
+"ar": "شفت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "ate",
+"ar": "كلت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "bought",
+"ar": "شريت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "came",
+"ar": "جيت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "told",
+"ar": "قلت / خبارت",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "night",
+"ar": "الليل",
+"pl": "nights",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "because",
+"ar": "حيت / لأن",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "but",
+"ar": "ولكن",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "also",
+"ar": "حتى / زيد",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "very",
+"ar": "بزاف",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "a lot of",
+"ar": "بزاف من",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "correct",
+"ar": "صحيح / يصحح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "mistake",
+"ar": "الغلط",
+"pl": "mistakes",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "practise",
+"ar": "يتمرن",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "check",
+"ar": "التقييم / التحقق",
+"pl": "checks",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "listen",
+"ar": "يسمع",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "read",
+"ar": "يقرا",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "write",
+"ar": "يكتب",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "answer",
+"ar": "الجواب / يجوب",
+"pl": "answers",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "question",
+"ar": "السؤال",
+"pl": "questions",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "ready",
+"ar": "واجد",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "slowly",
+"ar": "بشوية",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "yes",
+"ar": "إيه",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "no",
+"ar": "لا",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "please",
+"ar": "عافاك",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "thank you",
+"ar": "شكرا",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "excuse me",
+"ar": "سمح ليا",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "welcome",
+"ar": "مرحبا",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "see you",
+"ar": "نتلاقاو",
+"pl": "",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "sir",
+"ar": "سيدي",
+"pl": "sirs",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "madam",
+"ar": "مدام",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "man",
+"ar": "راجل",
+"pl": "men",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "woman",
+"ar": "مرا",
+"pl": "women",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "child",
+"ar": "درّي",
+"pl": "children",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "children",
+"ar": "دراري",
+"pl": "children",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "friend",
+"ar": "صاحب",
+"pl": "friends",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "people",
+"ar": "الناس",
+"pl": "people",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "boy",
+"ar": "ولد",
+"pl": "boys",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "girl",
+"ar": "بنت",
+"pl": "girls",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "name",
+"ar": "الاسم",
+"pl": "names",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "age",
+"ar": "العمر",
+"pl": "ages",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "birthday",
+"ar": "عيد الميلاد",
+"pl": "birthdays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "grandfather",
+"ar": "الجد",
+"pl": "grandfathers",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "grandmother",
+"ar": "الجدة",
+"pl": "grandmothers",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "parents",
+"ar": "الوالدين",
+"pl": "parents",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "uncle",
+"ar": "العم",
+"pl": "uncles",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "aunt",
+"ar": "الخالة",
+"pl": "aunts",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "wife",
+"ar": "المرا",
+"pl": "wives",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "husband",
+"ar": "الراجل",
+"pl": "husbands",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "baby",
+"ar": "البيبي",
+"pl": "babies",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "two",
+"ar": "جوج",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "three",
+"ar": "ثلاثة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "four",
+"ar": "أربعة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "five",
+"ar": "خمسة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "six",
+"ar": "ستة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "seven",
+"ar": "سبعة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "eight",
+"ar": "ثمانية",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "nine",
+"ar": "تسعة",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "eleven",
+"ar": "حداش",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "twelve",
+"ar": "طناشر",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "thirteen",
+"ar": "ثلاثطاش",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "twenty-one",
+"ar": "واحد وعشرين",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "thirty",
+"ar": "ثلاثين",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "forty",
+"ar": "ربعين",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "fifty",
+"ar": "خمسين",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "Sunday",
+"ar": "الأحد",
+"pl": "Sundays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Tuesday",
+"ar": "الثلاثاء",
+"pl": "Tuesdays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Wednesday",
+"ar": "الأربعاء",
+"pl": "Wednesdays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Thursday",
+"ar": "الخميس",
+"pl": "Thursdays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Friday",
+"ar": "الجمعة",
+"pl": "Fridays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "Saturday",
+"ar": "السبت",
+"pl": "Saturdays",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "January",
+"ar": "يناير",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "February",
+"ar": "فبراير",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "March",
+"ar": "مارس",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "April",
+"ar": "أبريل",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "May",
+"ar": "ماي",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "June",
+"ar": "يونيو",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "July",
+"ar": "يوليوز",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "August",
+"ar": "غشت",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "September",
+"ar": "شتنبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "October",
+"ar": "أكتوبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "November",
+"ar": "نونبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "December",
+"ar": "دجنبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "morning",
+"ar": "الصباح",
+"pl": "mornings",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "afternoon",
+"ar": "العشية",
+"pl": "afternoons",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "evening",
+"ar": "المسا",
+"pl": "evenings",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "hour",
+"ar": "الساعة (المدة)",
+"pl": "hours",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "minute",
+"ar": "الدقيقة",
+"pl": "minutes",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "day",
+"ar": "النهار",
+"pl": "days",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "early",
+"ar": "بكري",
+"pl": "",
+"theme": "time",
+"pos": "adj"
+},
+{
+"de": "soon",
+"ar": "قريب",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "now",
+"ar": "دابا",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "tomorrow",
+"ar": "غدا",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "often",
+"ar": "بالزاف / غالبا",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "room",
+"ar": "بيت",
+"pl": "rooms",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "door",
+"ar": "الباب",
+"pl": "doors",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "window",
+"ar": "الشرجم",
+"pl": "windows",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "chair",
+"ar": "الكرسي",
+"pl": "chairs",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "bed",
+"ar": "النعاس / السرير",
+"pl": "beds",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "fridge",
+"ar": "الفرّيجيدير",
+"pl": "fridges",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "key",
+"ar": "الساروت",
+"pl": "keys",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "garden",
+"ar": "الجنينة",
+"pl": "gardens",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "lift",
+"ar": "الأسونسير",
+"pl": "lifts",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "car",
+"ar": "الطوموبيل",
+"pl": "cars",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "plane",
+"ar": "الطيارة",
+"pl": "planes",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "taxi",
+"ar": "الطاكسي",
+"pl": "taxis",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "bike",
+"ar": "البيسكليت",
+"pl": "bikes",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "road",
+"ar": "الطريق",
+"pl": "roads",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "centre",
+"ar": "الوسط",
+"pl": "centres",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "market",
+"ar": "السوق",
+"pl": "markets",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "shop",
+"ar": "الحانوت",
+"pl": "shops",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "supermarket",
+"ar": "السوبيرماركي",
+"pl": "supermarkets",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "bank",
+"ar": "البنكة",
+"pl": "banks",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "cafe",
+"ar": "القهوة",
+"pl": "cafes",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "restaurant",
+"ar": "المطعم",
+"pl": "restaurants",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "hotel",
+"ar": "اللوطيل",
+"pl": "hotels",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "school",
+"ar": "المدرسة",
+"pl": "schools",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "university",
+"ar": "الجامعة",
+"pl": "universities",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "class",
+"ar": "الحصة",
+"pl": "classes",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "book",
+"ar": "الكتاب",
+"pl": "books",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "pen",
+"ar": "الستيلو",
+"pl": "pens",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "word",
+"ar": "الكلمة",
+"pl": "words",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "sentence",
+"ar": "الجملة",
+"pl": "sentences",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "English",
+"ar": "الإنجليزية",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "Arabic",
+"ar": "العربية",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "French",
+"ar": "الفرنسية",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "football",
+"ar": "الكورة",
+"pl": "football",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "music",
+"ar": "الموسيقى",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "tea",
+"ar": "الأتاي",
+"pl": "teas",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "coffee",
+"ar": "القهوة",
+"pl": "coffees",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "water bottle",
+"ar": "قنينة الماء",
+"pl": "water bottles",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "egg",
+"ar": "البيضة",
+"pl": "eggs",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "fish",
+"ar": "الحوت",
+"pl": "fish",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "meat",
+"ar": "اللحم",
+"pl": "meats",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "fruit",
+"ar": "الفاكهة",
+"pl": "fruits",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "vegetables",
+"ar": "الخضرة",
+"pl": "vegetables",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "sugar",
+"ar": "السكر",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "salt",
+"ar": "الملح",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "sandwich",
+"ar": "الساندويتش",
+"pl": "sandwiches",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "juice",
+"ar": "العصير",
+"pl": "juices",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "glass",
+"ar": "كاس",
+"pl": "glasses",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "bottle",
+"ar": "قنينة",
+"pl": "bottles",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "breakfast time",
+"ar": "وقت الفطور",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "jacket",
+"ar": "الجاكيط",
+"pl": "jackets",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "dress",
+"ar": "الروبة",
+"pl": "dresses",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "hat",
+"ar": "الشاربو",
+"pl": "hats",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "bag",
+"ar": "الساشي",
+"pl": "bags",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "white",
+"ar": "بيض",
+"pl": "",
+"theme": "clothes",
+"pos": "adj"
+},
+{
+"de": "blue",
+"ar": "أزرق",
+"pl": "",
+"theme": "clothes",
+"pos": "adj"
+},
+{
+"de": "red",
+"ar": "حمر",
+"pl": "",
+"theme": "clothes",
+"pos": "adj"
+},
+{
+"de": "green",
+"ar": "أخضر",
+"pl": "",
+"theme": "clothes",
+"pos": "adj"
+},
+{
+"de": "large",
+"ar": "كبير (مقاس)",
+"pl": "",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "medium",
+"ar": "متوسط (مقاس)",
+"pl": "",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "body",
+"ar": "الجسم",
+"pl": "bodies",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "head",
+"ar": "الراس",
+"pl": "heads",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "arm",
+"ar": "اليد",
+"pl": "arms",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "leg",
+"ar": "الرجل",
+"pl": "legs",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "eye",
+"ar": "العين",
+"pl": "eyes",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "ear",
+"ar": "الودن",
+"pl": "ears",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "nose",
+"ar": "النيف",
+"pl": "noses",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "hand",
+"ar": "اليد (الكف)",
+"pl": "hands",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "hair",
+"ar": "الشعر",
+"pl": "",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "mouth",
+"ar": "الفم",
+"pl": "mouths",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "sun",
+"ar": "الشمس",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "rain",
+"ar": "الشتا",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "hot",
+"ar": "سخون",
+"pl": "",
+"theme": "weather",
+"pos": "adj"
+},
+{
+"de": "cold",
+"ar": "برد",
+"pl": "",
+"theme": "weather",
+"pos": "adj"
+},
+{
+"de": "weather",
+"ar": "الطقس",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "do",
+"ar": "يدير",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "say",
+"ar": "يقول",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "know",
+"ar": "يعرف",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "want",
+"ar": "يبغي",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "need",
+"ar": "يحتاج",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "like",
+"ar": "يعجبو",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "love",
+"ar": "يحب / كيموت على",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "hate",
+"ar": "يكره",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "eat",
+"ar": "ياكل",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "sleep",
+"ar": "ينعس",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "walk",
+"ar": "يمشي",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "drive",
+"ar": "يسوق",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "help",
+"ar": "يعاون",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "wait",
+"ar": "يتسنى",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "think",
+"ar": "يفكر / كيظن",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "find",
+"ar": "يلقى",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "give",
+"ar": "يعطي",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "look",
+"ar": "يشوف",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "open the door",
+"ar": "حل الباب",
+"pl": "",
+"theme": "verb",
+"pos": "n"
+},
+{
+"de": "what",
+"ar": "شنو",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "who",
+"ar": "شكون",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "when",
+"ar": "إمتى",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "why",
+"ar": "علاش",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "how",
+"ar": "كيفاش",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "how much",
+"ar": "شحال",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "how many",
+"ar": "شحال (للمعدود)",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "which",
+"ar": "أشمن",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "in",
+"ar": "فـ",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "on",
+"ar": "فوق",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "at",
+"ar": "فـ (الساعة)",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "to",
+"ar": "لـ",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "for",
+"ar": "لـ / على",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "with",
+"ar": "مع",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "of",
+"ar": "ديال",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "by",
+"ar": "بـ (الوسيلة)",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "about",
+"ar": "على / بشأن",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "and",
+"ar": "و",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "or",
+"ar": "ولا",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "so",
+"ar": "إذن",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "then",
+"ar": "من بعد",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "first",
+"ar": "أولا",
+"pl": "",
+"theme": "conn",
+"pos": "n"
+},
+{
+"de": "after",
+"ar": "من بعد",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "before",
+"ar": "قبل",
+"pl": "",
+"theme": "prep",
+"pos": "n"
+},
+{
+"de": "left",
+"ar": "يسار",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "right",
+"ar": "يمين",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "straight",
+"ar": "نيشان",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "here",
+"ar": "هنا",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "there",
+"ar": "تماك",
+"pl": "",
+"theme": "dir",
+"pos": "n"
+},
+{
+"de": "this",
+"ar": "هادا",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "that",
+"ar": "هداك",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "these",
+"ar": "هادو",
+"pl": "",
+"theme": "q",
+"pos": "n"
+},
+{
+"de": "those",
+"ar": "هدوك",
+"pl": "",
+"theme": "q",
+"pos": "n"
+}
+]

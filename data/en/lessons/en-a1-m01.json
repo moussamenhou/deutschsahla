@@ -1,0 +1,493 @@
+{
+ "id": "en-a1-m01",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m01-l1",
+   "title": "السلام والتعريف بالاسم",
+   "de": "Hello! My name is …",
+   "minutes": 14,
+   "goals": [
+    "تسلّم على الناس فالوقت المناسب (morning / evening)",
+    "تعرف على الاسم بالسؤال What's your name?",
+    "تعرف نتا على راسك بجملة I am … / My name is …"
+   ],
+   "vocab": [
+    {
+     "de": "hello",
+     "ar": "أهلا / السلام",
+     "pl": "",
+     "ex": "Hello! I am Sara.",
+     "exAr": "أهلا! أنا سارة."
+    },
+    {
+     "de": "good morning",
+     "ar": "صباح الخير",
+     "pl": "",
+     "ex": "Good morning, Mr Brown.",
+     "exAr": "صباح الخير سيد براون."
+    },
+    {
+     "de": "good evening",
+     "ar": "مسا الخير",
+     "pl": "",
+     "ex": "Good evening, everyone.",
+     "exAr": "مسا الخير للجميع."
+    },
+    {
+     "de": "my name is",
+     "ar": "سميتي هي",
+     "pl": "",
+     "ex": "My name is Youssef.",
+     "exAr": "سميتي يوسف."
+    },
+    {
+     "de": "nice to meet you",
+     "ar": "متشرفين",
+     "pl": "",
+     "ex": "Nice to meet you, Anna.",
+     "exAr": "متشرفين آنا."
+    },
+    {
+     "de": "how are you",
+     "ar": "كيف حالك",
+     "pl": "",
+     "ex": "Hello Sam, how are you?",
+     "exAr": "أهلا سام، كيف حالك؟"
+    },
+    {
+     "de": "fine, thanks",
+     "ar": "بخير، شكرا",
+     "pl": "",
+     "ex": "I am fine, thanks.",
+     "exAr": "أنا بخير، شكرا."
+    },
+    {
+     "de": "goodbye",
+     "ar": "بالسلامة",
+     "pl": "",
+     "ex": "Goodbye, see you tomorrow!",
+     "exAr": "بالسلامة، نتلاقاو غدا!"
+    }
+   ],
+   "grammar": {
+    "title": "الفعل to be (am / is / are)",
+    "body": "الفعل to be هو أول فعل خاصك فالإنجليزية. كيعني (يكون)، وكتستعملو باش تعرف على راسك وواش نتا من شي بلاد. فالعربية كتقول «أنا يوسف» بلا فعل، ولكن فالإنجليزية الفعل ضروري: I am Youssef. ما كاينش جملة بلا فعل.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "to be",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "I",
+       "am",
+       "أنا"
+      ],
+      [
+       "you",
+       "are",
+       "نتا / نتوما"
+      ],
+      [
+       "he",
+       "is",
+       "هو"
+      ],
+      [
+       "she",
+       "is",
+       "هي"
+      ],
+      [
+       "it",
+       "is",
+       "هو/هي (للأشياء)"
+      ],
+      [
+       "we",
+       "are",
+       "حنا"
+      ],
+      [
+       "they",
+       "are",
+       "هم"
+      ]
+     ]
+    },
+    "tip": "I دايمًا معاها am، و he/she/it معاهم is، وباقي الضمائر (you / we / they) معاهم are. فالهدرة العادية كتقصر: I'm, you're, he's, she's, we're, they're.",
+    "examples": [
+     {
+      "de": "I am from Morocco.",
+      "ar": "أنا من المغرب."
+     },
+     {
+      "de": "She is my teacher.",
+      "ar": "هي الأستاذة ديالي."
+     },
+     {
+      "de": "We are students.",
+      "ar": "حنا طلبة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Hello! I am Anna. What's your name?",
+     "ar": "أهلا! أنا آنا. شنو سميتك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Hi Anna. My name is Youssef.",
+     "ar": "أهلا آنا. سميتي يوسف."
+    },
+    {
+     "who": "Anna",
+     "de": "Nice to meet you, Youssef.",
+     "ar": "متشرفين يوسف."
+    },
+    {
+     "who": "Youssef",
+     "de": "Nice to meet you too. How are you?",
+     "ar": "متشرفين حتى أنا. كيف حالك؟"
+    },
+    {
+     "who": "Anna",
+     "de": "I am fine, thanks. And you?",
+     "ar": "أنا بخير، شكرا. ونتا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I am fine. Goodbye, Anna!",
+     "ar": "أنا بخير. بالسلامة آنا!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ name is Youssef.“⁩",
+     "opts": [
+      "⁦My⁩",
+      "⁦I⁩",
+      "⁦Me⁩"
+     ],
+     "a": 0,
+     "why": "الملكية كتعطى بـ my: my name = سميتي."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I ___ from Morocco. (to be)⁩",
+     "a": "am",
+     "why": "I + to be = am."
+    },
+    {
+     "type": "mcq",
+     "q": "كيفاش تسلّم على واحد فالصباح؟",
+     "opts": [
+      "⁦Good evening!⁩",
+      "⁦Good morning!⁩",
+      "⁦Goodbye!⁩"
+     ],
+     "a": 1,
+     "why": "الصباح = good morning، والمسا = good evening."
+    },
+    {
+     "type": "fill",
+     "q": "⁦She ___ my teacher. (to be)⁩",
+     "a": "is",
+     "why": "she + to be = is."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: سميتي يوسف.",
+     "a": "My name is Youssef.",
+     "why": "فالإنجليزية الفعل is ضروري فالوسط."
+    },
+    {
+     "type": "listen",
+     "q": "سمع الجملة واختار المعنى",
+     "say": "Good evening, Mr Brown.",
+     "opts": [
+      "صباح الخير سيد براون",
+      "مسا الخير سيد براون",
+      "بالسلامة سيد براون"
+     ],
+     "a": 1,
+     "why": "Good evening = مسا الخير."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ Anna.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦am⁩",
+      "⁦are⁩"
+     ],
+     "a": 1,
+     "why": "I دايمًا معاها am."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„They ___ students.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦am⁩",
+      "⁦are⁩"
+     ],
+     "a": 2,
+     "why": "they + to be = are."
+    },
+    {
+     "type": "mcq",
+     "q": "واحد قال ليك ⁦Nice to meet you.⁩ شنو كتجيب؟",
+     "opts": [
+      "⁦Nice to meet you too.⁩",
+      "⁦Good morning.⁩",
+      "⁦I am fine, thanks.⁩"
+     ],
+     "a": 0,
+     "why": "الجواب الطبيعي هو نفس الجملة + too."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m01-l2",
+   "title": "منين نتا وفين كتسكن",
+   "de": "Where are you from?",
+   "minutes": 15,
+   "goals": [
+    "تسأل وتجاوب على البلاد والمدينة (Where are you from?)",
+    "تستعمل a / an قبل الأسماء",
+    "تفرّق بين السؤال والجواب فالفعل to be"
+   ],
+   "vocab": [
+    {
+     "de": "country",
+     "ar": "البلاد",
+     "pl": "countries",
+     "ex": "Morocco is a beautiful country.",
+     "exAr": "المغرب بلاد زوينة."
+    },
+    {
+     "de": "city",
+     "ar": "المدينة",
+     "pl": "cities",
+     "ex": "I live in a big city.",
+     "exAr": "كنسكن فمدينة كبيرة."
+    },
+    {
+     "de": "from",
+     "ar": "من",
+     "pl": "",
+     "ex": "I am from Casablanca.",
+     "exAr": "أنا من الدار البيضاء."
+    },
+    {
+     "de": "live",
+     "ar": "يسكن / يعيش",
+     "pl": "",
+     "ex": "We live in Rabat.",
+     "exAr": "حنا كنسكنو فالرباط."
+    },
+    {
+     "de": "speak",
+     "ar": "يهدر / كيهدر",
+     "pl": "",
+     "ex": "I speak Arabic and French.",
+     "exAr": "كنهدر العربية والفرنسية."
+    },
+    {
+     "de": "language",
+     "ar": "اللغة",
+     "pl": "languages",
+     "ex": "English is a world language.",
+     "exAr": "الإنجليزية لغة عالمية."
+    },
+    {
+     "de": "student",
+     "ar": "طالب",
+     "pl": "students",
+     "ex": "She is a student in Meknes.",
+     "exAr": "هي طالبة فمكناس."
+    },
+    {
+     "de": "teacher",
+     "ar": "أستاذ",
+     "pl": "teachers",
+     "ex": "My teacher is from England.",
+     "exAr": "الأستاذ ديالي من إنجلترا."
+    }
+   ],
+   "grammar": {
+    "title": "السؤال بـ to be و a / an",
+    "body": "باش تسأل، كتقدّم الفعل على الضمير: You are from Morocco → Are you from Morocco? و Where are you from? كتعني «منين نتا؟». و a / an كتحطها قبل الاسم المفرد اللي ما معروفش: a student, a city, a teacher.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "السؤال",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "You are from Spain.",
+       "Are you from Spain?",
+       "واش نتا من إسبانيا؟"
+      ],
+      [
+       "She is a teacher.",
+       "Is she a teacher?",
+       "واش هي أستاذة؟"
+      ],
+      [
+       "—",
+       "Where are you from?",
+       "منين نتا؟"
+      ],
+      [
+       "—",
+       "Where do you live?",
+       "فين كتسكن؟"
+      ]
+     ]
+    },
+    "tip": "a قبل الحرف الساكن (a city, a student)، و an قبل الصوت ديال حرف علّة (an apple, an English teacher). فالسؤال ما كاينش a فبلاصتها كتجي أي حاجة؟ لا: Are you a student? كتبقى a.",
+    "examples": [
+     {
+      "de": "Where are you from? — I am from Morocco.",
+      "ar": "منين نتا؟ — أنا من المغرب."
+     },
+     {
+      "de": "Is she a teacher? — Yes, she is.",
+      "ar": "واش هي أستاذة؟ — إيه، هي أستاذة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Where are you from, Youssef?",
+     "ar": "منين نتا يا يوسف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I am from Morocco. I live in Meknes.",
+     "ar": "أنا من المغرب. كنسكن فمكناس."
+    },
+    {
+     "who": "Anna",
+     "de": "Is Meknes a big city?",
+     "ar": "واش مكناس مدينة كبيرة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "No, it is not very big. It is a nice city.",
+     "ar": "لا، ماشي كبيرة بزاف. هي مدينة زوينة."
+    },
+    {
+     "who": "Anna",
+     "de": "Do you speak English?",
+     "ar": "واش كتهدر الإنجليزية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "A little. I speak Arabic and French, and now I learn English.",
+     "ar": "شوية. كنهدر العربية والفرنسية، ودابا كنتعلم الإنجليزية."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ are you from?“⁩",
+     "opts": [
+      "⁦What⁩",
+      "⁦Where⁩",
+      "⁦Who⁩"
+     ],
+     "a": 1,
+     "why": "Where = فين/منين، وWhat = شنو."
+    },
+    {
+     "type": "fill",
+     "q": "⁦We ___ in Rabat. (live)⁩",
+     "a": "live",
+     "why": "we + live بلا s."
+    },
+    {
+     "type": "mcq",
+     "q": "اختار الجملة الصحيحة:",
+     "opts": [
+      "⁦She is a teacher.⁩",
+      "⁦She is teacher.⁩",
+      "⁦She a is teacher.⁩"
+     ],
+     "a": 0,
+     "why": "خاصك a قبل الاسم المفرد اللي ما معروفش."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Are you ___ Morocco? (⁩من)",
+     "a": "from",
+     "why": "from = من."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: أنا كنسكن فمكناس.",
+     "a": "I live in Meknes.",
+     "why": "الترتيب: الضمير + الفعل + in + البلاصة."
+    },
+    {
+     "type": "listen",
+     "q": "سمع السؤال واختار المعنى",
+     "say": "Where do you live?",
+     "opts": [
+      "منين نتا؟",
+      "فين كتسكن؟",
+      "شنو سميتك؟"
+     ],
+     "a": 1,
+     "why": "Where do you live? = فين كتسكن؟"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„___ she a student?“⁩",
+     "opts": [
+      "⁦Are⁩",
+      "⁦Is⁩",
+      "⁦Am⁩"
+     ],
+     "a": 1,
+     "why": "she + is، وفالسؤال كتقدّم is."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I speak ___ English.“⁩",
+     "opts": [
+      "⁦a⁩",
+      "⁦an⁩",
+      "— (بلا حاجة)"
+     ],
+     "a": 2,
+     "why": "أسماء اللغات ما كياخدوش a/an."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„It ___ a small city.“⁩",
+     "opts": [
+      "⁦are⁩",
+      "⁦is⁩",
+      "⁦am⁩"
+     ],
+     "a": 1,
+     "why": "it + is."
+    }
+   ]
+  }
+ ]
+}

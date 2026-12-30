@@ -1,0 +1,484 @@
+{
+ "id": "en-a1-m11",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m11-l1",
+   "title": "شنو درت البارح",
+   "de": "Yesterday I worked",
+   "minutes": 16,
+   "goals": [
+    "تحكي على البارح والأسبوع اللي فات",
+    "تصرف الأفعال العادية فالماضي بـ -ed",
+    "تستعمل was / were"
+   ],
+   "vocab": [
+    {
+     "de": "yesterday",
+     "ar": "البارح",
+     "pl": "",
+     "ex": "Yesterday I worked all day.",
+     "exAr": "البارح خدمت النهار كامل."
+    },
+    {
+     "de": "last week",
+     "ar": "الأسبوع اللي فات",
+     "pl": "",
+     "ex": "Last week I visited my family.",
+     "exAr": "الأسبوع اللي فات زرت العائلة ديالي."
+    },
+    {
+     "de": "worked",
+     "ar": "خدمت",
+     "pl": "",
+     "ex": "I worked in the shop.",
+     "exAr": "خدمت فالحانوت."
+    },
+    {
+     "de": "visited",
+     "ar": "زرت",
+     "pl": "",
+     "ex": "She visited her mother.",
+     "exAr": "هي زارت أمها."
+    },
+    {
+     "de": "played",
+     "ar": "لعبت",
+     "pl": "",
+     "ex": "We played football.",
+     "exAr": "لعبنا الكورة."
+    },
+    {
+     "de": "was",
+     "ar": "كنت / كان",
+     "pl": "",
+     "ex": "I was at home.",
+     "exAr": "كنت فالدار."
+    },
+    {
+     "de": "were",
+     "ar": "كنتو / كانو",
+     "pl": "",
+     "ex": "They were very happy.",
+     "exAr": "كانو فرحانين بزاف."
+    },
+    {
+     "de": "ago",
+     "ar": "قبل",
+     "pl": "",
+     "ex": "I started two months ago.",
+     "exAr": "بديت قبل جوج شهور."
+    }
+   ],
+   "grammar": {
+    "title": "الماضي البسيط: -ed و was / were",
+    "body": "باش تحكي على حاجة وقعت وسالات، كتزيد -ed على الفعل العادي: work → worked, visit → visited, play → played. والفعل to be عندو شكل خاص: I/he/she/it was، و you/we/they were. الوقت كيتحدد بـ yesterday, last week, two days ago.",
+    "table": {
+     "cols": [
+      "الحاضر",
+      "الماضي",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "work",
+       "worked",
+       "+ed"
+      ],
+      [
+       "live",
+       "lived",
+       "كيسالي بـ e: غير +d"
+      ],
+      [
+       "study",
+       "studied",
+       "y كتولي ied"
+      ],
+      [
+       "stop",
+       "stopped",
+       "حرف ساكن مكرر + ed"
+      ],
+      [
+       "am / is / are",
+       "was / were",
+       "to be عندو شكل خاص"
+      ]
+     ]
+    },
+    "tip": "الماضي كيتحدد بالوقت اللي كتقول: yesterday, last week, in 2024, two days ago. وإلا ما كانش الوقت، القارئ كيحتار واش نتا كتحكي على البارح ولا على كل نهار.",
+    "examples": [
+     {
+      "de": "Yesterday I worked and then I visited my sister.",
+      "ar": "البارح خدمت ومن بعد زرت خوتي."
+     },
+     {
+      "de": "We were at home last night.",
+      "ar": "كنا فالدار البارح بالليل."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "What did you do yesterday?",
+     "ar": "شنو درت البارح؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I worked in the shop until six.",
+     "ar": "خدمت فالحانوت حتى ستة."
+    },
+    {
+     "who": "Anna",
+     "de": "And after that?",
+     "ar": "ومن بعد؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I visited my parents. We played cards and we talked a lot.",
+     "ar": "زرت الوالدين. لعبنا الكارطة وهدرنا بزاف."
+    },
+    {
+     "who": "Anna",
+     "de": "Nice. Was your brother there?",
+     "ar": "زوين. واش خوك كان هناک؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "No, he was at work. He worked last night.",
+     "ar": "لا، كان فالخدمة. خدم البارح بالليل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„Yesterday I ___ in the shop.“⁩",
+     "opts": [
+      "⁦work⁩",
+      "⁦worked⁩",
+      "⁦working⁩"
+     ],
+     "a": 1,
+     "why": "البارح → الماضي +ed."
+    },
+    {
+     "type": "fill",
+     "q": "⁦They ___ very happy. (was/were)⁩",
+     "a": "were",
+     "why": "they + were."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„She ___ her mother last week.“⁩",
+     "opts": [
+      "⁦visit⁩",
+      "⁦visited⁩",
+      "⁦visits⁩"
+     ],
+     "a": 1,
+     "why": "last week → visited."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I started two months ___. (⁩قبل)",
+     "a": "ago",
+     "why": "ago = قبل، كتجي مورا المدة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: البارح خدمت النهار كامل.",
+     "a": "Yesterday I worked all day.",
+     "why": "الوقت فالأول، ومن بعد الفاعل والفعل."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو وقع",
+     "say": "Last week I visited my parents and we played cards.",
+     "opts": [
+      "الأسبوع اللي فات زار الوالدين ولعبو الكارطة",
+      "البارح خدم ولعب الكورة",
+      "الأسبوع اللي فات مشى للخدمة ولعب الكارطة"
+     ],
+     "a": 0,
+     "why": "visited = زار، played cards = لعب الكارطة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ at home yesterday.“⁩",
+     "opts": [
+      "⁦was⁩",
+      "⁦were⁩",
+      "⁦am⁩"
+     ],
+     "a": 0,
+     "why": "I + was."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„study“⁩ فالماضي:",
+     "opts": [
+      "⁦studyed⁩",
+      "⁦studied⁩",
+      "⁦studed⁩"
+     ],
+     "a": 1,
+     "why": "y كتولي ied."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„We ___ football yesterday.“⁩",
+     "opts": [
+      "⁦play⁩",
+      "⁦played⁩",
+      "⁦plays⁩"
+     ],
+     "a": 1,
+     "why": "الماضي +ed."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m11-l2",
+   "title": "مشيت وجيت",
+   "de": "Did you go to Fez?",
+   "minutes": 16,
+   "goals": [
+    "تحكي على أفعال غير منتظمة (go → went)",
+    "تسأل أسئلة الماضي بـ Did you …?",
+    "تنفي الماضي بـ didn't"
+   ],
+   "vocab": [
+    {
+     "de": "went",
+     "ar": "مشيت",
+     "pl": "",
+     "ex": "I went to Fez last week.",
+     "exAr": "مشيت لفاس الأسبوع اللي فات."
+    },
+    {
+     "de": "had",
+     "ar": "كان عندي / درت",
+     "pl": "",
+     "ex": "We had a good time.",
+     "exAr": "دزنا وقت زوين."
+    },
+    {
+     "de": "saw",
+     "ar": "شفت",
+     "pl": "",
+     "ex": "I saw my old friend.",
+     "exAr": "شفت صاحبي القديم."
+    },
+    {
+     "de": "ate",
+     "ar": "كلت",
+     "pl": "",
+     "ex": "We ate in a small restaurant.",
+     "exAr": "كلينا فمطعم صغير."
+    },
+    {
+     "de": "bought",
+     "ar": "شريت",
+     "pl": "",
+     "ex": "I bought a new phone.",
+     "exAr": "شريت تيليفون جديد."
+    },
+    {
+     "de": "came",
+     "ar": "جيت",
+     "pl": "",
+     "ex": "She came by train.",
+     "exAr": "جات بالطرين."
+    },
+    {
+     "de": "told",
+     "ar": "قلت / خبارت",
+     "pl": "",
+     "ex": "He told me a story.",
+     "exAr": "حكا ليا قصة."
+    },
+    {
+     "de": "night",
+     "ar": "الليل",
+     "pl": "nights",
+     "ex": "We arrived at night.",
+     "exAr": "وصلنا فالليل."
+    }
+   ],
+   "grammar": {
+    "title": "أفعال الماضي غير المنتظمة و Did you …?",
+    "body": "بعض الأفعال ما كتاخدش -ed، كيتبدل شكلها: go → went, have → had, see → saw, eat → ate, buy → bought, come → came, tell → told. فالسؤال كتستعمل Did + الفعل فالأصل: Did you go? (ماشي Did you went). والنفي: I didn't go.",
+    "table": {
+     "cols": [
+      "الحاضر",
+      "الماضي",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "go",
+       "went",
+       "Did you go?"
+      ],
+      [
+       "have",
+       "had",
+       "Did you have?"
+      ],
+      [
+       "see",
+       "saw",
+       "Did you see?"
+      ],
+      [
+       "buy",
+       "bought",
+       "Did you buy?"
+      ],
+      [
+       "—",
+       "didn't + فعل أصلي",
+       "I didn't go."
+      ]
+     ]
+    },
+    "tip": "منين كتزيد did، الفعل كيرجع للحاضر: Did you went؟ لا — Did you go? الـ did كتحمل وحدها علامة الماضي.",
+    "examples": [
+     {
+      "de": "Did you go to Fez? — Yes, I did.",
+      "ar": "واش مشيت لفاس؟ — إيه، مشيت."
+     },
+     {
+      "de": "I didn't buy anything. I only looked.",
+      "ar": "ما شريت حتى حاجة. غير شفت."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Did you go to Fez last week?",
+     "ar": "واش مشيت لفاس الأسبوع اللي فات؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, I did. I went with my brother.",
+     "ar": "إيه، مشيت. مشيت مع خويا."
+    },
+    {
+     "who": "Anna",
+     "de": "What did you do there?",
+     "ar": "شنو درتو تماك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "We saw the old city and we ate in a small restaurant.",
+     "ar": "شفنا المدينة القديمة وكلينا فمطعم صغير."
+    },
+    {
+     "who": "Anna",
+     "de": "Did you buy anything?",
+     "ar": "واش شريتو شي حاجة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I bought a small gift for my mother. We came back at night.",
+     "ar": "شريت هدية صغيرة لأمي. رجعنا فالليل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„Yesterday I ___ to Fez.“⁩",
+     "opts": [
+      "⁦go⁩",
+      "⁦went⁩",
+      "⁦goed⁩"
+     ],
+     "a": 1,
+     "why": "go → went (غير منتظم)."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Did you ___ the film? (see)⁩",
+     "a": "see",
+     "why": "مورا did الفعل فالأصل."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ buy anything.“⁩",
+     "opts": [
+      "⁦didn't⁩",
+      "⁦don't⁩",
+      "⁦wasn't⁩"
+     ],
+     "a": 0,
+     "why": "نفي الماضي بـ didn't."
+    },
+    {
+     "type": "fill",
+     "q": "⁦We ___ in a small restaurant. (eat)⁩",
+     "a": "ate",
+     "why": "eat → ate."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: واش مشيت لفاس؟",
+     "a": "Did you go to Fez?",
+     "why": "Did + you + الفعل الأصلي."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو دار",
+     "say": "We saw the old city and we ate in a small restaurant.",
+     "opts": [
+      "شافو المدينة القديمة وكلاو فمطعم صغير",
+      "مشاو للسوق وشرو هدية",
+      "شافو صاحبهم ودارو قهوة"
+     ],
+     "a": 0,
+     "why": "old city = المدينة القديمة، ate = كلاو."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„She ___ by train.“⁩",
+     "opts": [
+      "⁦came⁩",
+      "⁦comed⁩",
+      "⁦come⁩"
+     ],
+     "a": 0,
+     "why": "come → came."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Did you ___ a good time?“⁩",
+     "opts": [
+      "⁦had⁩",
+      "⁦have⁩",
+      "⁦having⁩"
+     ],
+     "a": 1,
+     "why": "مورا did: have."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I ___ a new phone last month.“⁩",
+     "opts": [
+      "⁦buy⁩",
+      "⁦bought⁩",
+      "⁦buyed⁩"
+     ],
+     "a": 1,
+     "why": "buy → bought."
+    }
+   ]
+  }
+ ]
+}

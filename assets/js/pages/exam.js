@@ -1,4 +1,4 @@
-import {ICON,esc,store,toast,addXp,todayStr,checkBadges} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -20,26 +20,30 @@ export async function examIndex(){
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   return shell(`<div class="page">
+    <a class="callout" href="#/trainer" style="display:block;margin-bottom:1rem">
+      <div class="h4">تدريب على جزء واحد</div>
+      <p>ماشي واجب تدوز الامتحان كامل باش تتدرب. اختار جزء واحد ودير دريل قصير بتصحيح فوري وسبب الجواب.</p>
+      <span class="btn btn-primary btn-sm">افتح التدريب ${ICON.arrow}</span>
+    </a>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">بنفس بنية telc: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية كتصحح أوتوماتيكيا، والكتابة والمحادثة عندهم نموذج جواب كتقارن بيه.</p></div>
-    <div class="grid" style="grid-template-columns:1fr">
+    <div class="exam-grid">
       ${e.exams.map(x=>{
         const r=done[x.id];
         return `<div class="exam-card ready">
           <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
-            <div><div class="h3">${esc(x.title)}</div><div class="tag">${esc(x.sub)}</div></div>
+            <div style="min-width:0"><div class="h3">${esc(x.title)}</div><div class="tag" style="margin-top:.15rem">${esc(x.sub)}</div></div>
             ${r?`<span class="chip ${r.pct>=60?'chip-ok':''}">آخر نتيجة ${r.pct}%</span>`:'<span class="chip chip-gold">جديد</span>'}
           </div>
-          <p class="small" style="margin:.3rem 0">${esc(x.desc)}</p>
+          <p class="small" style="margin:.2rem 0 0;max-width:66ch">${mix(esc(x.desc))}</p>
           <div class="exam-meta">
             <span class="chip">${x.duration} دقيقة</span>
             <span class="chip">${x.items} سؤال موضوعي</span>
-            ${x.total?`<span class="chip chip-gold">${x.total} نقطة · النجاح ${x.pass}</span>`:''}
-            ${x.parts.map(p=>`<span class="chip">${esc(partLabel(p.id))}${p.points?` · ${p.points} ن`:''}</span>`).join('')}
+            ${x.total?`<span class="chip">${x.total} نقطة · النجاح ${x.pass}</span>`:''}
           </div>
-          <div class="tiny" style="margin-top:.2rem">بنية telc الرسمية: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
-          <div class="row" style="gap:.5rem;margin-top:.4rem;justify-content:flex-start">
+          <div class="tiny">بنية telc الرسمية: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
+          <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
             <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'عاود الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
             ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شوف النتيجة</a>`:''}
           </div>
@@ -95,7 +99,7 @@ function mountExam(el,ex,run){
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:1rem"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} نقطة</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${esc(p.intro||'')}${p.minutes?` · ${p.minutes} دقيقة`:''}</p>`;
+      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} دقيقة`:''}</p>`;
     if(p.type==='mcq'||p.type==='listen'){
       h+=p.questions.map((q,qi)=>{
         const k=p.id+':'+qi;
@@ -103,14 +107,14 @@ function mountExam(el,ex,run){
         const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:1rem;color:var(--gold)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
-          <div class="ex-q">${esc(q.q)}</div>
+          <div class="ex-q">${mix(esc(q.q))}</div>
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">سمع الجملة (تقدر تعاودها)</div></div>`:''}
           <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
       }).join('');
     }else if(p.type==='write'||p.type==='speak'){
       h+=p.tasks.map(t=>`<div class="q-block">
         <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} نقطة</span>`:''}</div>
-        <p class="small">${esc(t.prompt)}</p>
+        <p class="small">${mix(esc(t.prompt))}</p>
         ${p.type==='write'?`<textarea class="input" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج، من بعد عاود بصوتك</div></div>`}
         <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شوف نموذج الجواب</summary>
@@ -223,10 +227,10 @@ export async function examResult(id){
         ${p.questions.map((q,qi)=>{
           const a=run.answers[p.id+':'+qi];const ok=a===q.a;
           return `<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2)">
-            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${esc(q.q)}</div>
+            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${mix(esc(q.q))}</div>
             <div class="tiny" style="margin-top:.2rem">جوابك: <b style="color:${ok?'var(--ok)':'var(--err)'}">${a===undefined?'بلا جواب':esc(q.opts[a])}</b>
             ${ok?'':' · الصحيح: <b style="color:var(--ok)">'+esc(q.opts[q.a])+'</b>'}</div>
-            ${q.why?`<div class="tiny">${esc(q.why)}</div>`:''}
+            ${q.why?`<div class="tiny">${mix(esc(q.why))}</div>`:''}
           </div>`}).join('')}
       </div>`).join('')}
     </div>

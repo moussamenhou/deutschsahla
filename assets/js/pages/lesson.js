@@ -1,4 +1,4 @@
-import {ICON,esc,store,toast,addXp,checkBadges,playText,todayStr} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {addCard,hasCard,keyOf,removeCard} from '../srs.js';
@@ -6,12 +6,21 @@ import {addCard,hasCard,keyOf,removeCard} from '../srs.js';
 const art=w=>{const m=/^(der|die|das)\s/.exec(w||'');return m?`<span class="art ${m[1]}">${m[1]}</span>`:'';};
 const bare=w=>(w||'').replace(/^(der|die|das)\s+/,'');
 
+const SECTIONS=[
+  {id:'s1',n:'01',t:'شنو غادي تتعلم'},
+  {id:'s2',n:'02',t:'المفردات'},
+  {id:'s3',n:'03',t:'القاعدة'},
+  {id:'s4',n:'04',t:'الحوار'},
+  {id:'s5',n:'05',t:'تمارين'},
+  {id:'s6',n:'06',t:'اختبار قصير'}
+];
+
 function exBlock(x,i){
   const n=i+1;
   if(x.type==='mcq'||x.type==='listen'){
     return `<div class="ex" data-ex="${i}" data-type="${x.type}" data-a="${x.a}">
       <div class="q-num">${x.type==='listen'?'سمع':'سؤال'} ${n}</div>
-      <div class="ex-q">${esc(x.q)}</div>
+      <div class="ex-q">${mix(esc(x.q))}</div>
       ${x.type==='listen'?`<div class="listen-box"><button class="audio-btn" data-say="${esc(x.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط باش تسمع الجملة، وتقدر تعاود.</div></div>`:''}
       <div class="ex-opts">${x.opts.map((o,j)=>`<button class="opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
       <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
@@ -20,7 +29,7 @@ function exBlock(x,i){
   if(x.type==='fill'){
     return `<div class="ex" data-ex="${i}" data-type="fill" data-a="${esc(x.a)}">
       <div class="q-num">عمّر الفراغ ${n}</div>
-      <div class="ex-q de" style="direction:rtl;text-align:right;font-family:var(--f-ar)">${esc(x.q)}</div>
+      <div class="ex-q">${mix(esc(x.q))}</div>
       <div class="ex-fill"><input class="input" placeholder="اكتب الكلمة" aria-label="الجواب"><button class="btn btn-sm btn-navy" data-check>تحقق</button></div>
       <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
     </div>`;
@@ -29,7 +38,7 @@ function exBlock(x,i){
     const words=esc(x.a).replace(/[.!?]$/,'').split(/\s+/).sort(()=>Math.random()-.5);
     return `<div class="ex" data-ex="${i}" data-type="order" data-a="${esc(x.a)}">
       <div class="q-num">رتّب الجملة ${n}</div>
-      <div class="ex-q">${esc(x.q)}</div>
+      <div class="ex-q">${mix(esc(x.q))}</div>
       <div class="slot" data-slot></div>
       <div class="words">${words.map((w,j)=>`<button data-word="${j}">${w}</button>`).join('')}</div>
       <div class="row" style="gap:.4rem"><button class="btn btn-sm btn-navy" data-check>تحقق</button><button class="btn btn-sm btn-ghost" data-reset>عاود</button></div>
@@ -38,6 +47,8 @@ function exBlock(x,i){
   }
   return '';
 }
+
+function lvLabel(id){const m=/^(?:en-)?([a-z]\d)$/.exec(id||'');const code=(m?m[1]:id||'').toUpperCase();return /^en-/.test(id||'')?code+' · الإنجليزية':code;}
 
 export default async function lessonPage(id){
   const c=await D.course();
@@ -57,94 +68,120 @@ export default async function lessonPage(id){
   const prev=idx>0?mod.lessons[idx-1]:null;
   const done=store.s.lessons[les.id];
   const total=les.exercises.length+les.quiz.length;
+  const lvl=(mod.level||'a1');
 
   const html=shell(`
   <div class="lesson-top"><div class="wrap">
-    <a class="icon-btn" href="#/learn/${mod.level||'a1'}" aria-label="ارجع">${ICON.arrow}</a>
+    <a class="icon-btn" href="#/learn/${lvl}" aria-label="ارجع للمسار">${ICON.arrowR}</a>
+    <div class="lt-meta">
+      <span class="lt-lv">${lvl.toUpperCase()}</span>
+      <span class="lt-mod">${esc(mod.title||'')}</span>
+    </div>
     <div class="bar"><i id="lbar" style="width:0%"></i></div>
     <span class="tiny num" id="lcount">0/${total}</span>
   </div></div>
-  <div class="lesson-wrap">
-    <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><a href="#/learn/${mod.level||'a1'}">${(mod.level||'a1').toUpperCase()}</a><span class="sep">/</span><span>${esc(mod.title)}</span></div>
-    <h1 class="lesson-h1">${esc(les.title)}</h1>
-    <div class="lesson-de"><span class="de" style="display:inline">${esc(les.de)}</span> <span style="opacity:.5">·</span> ${les.minutes} دقيقة</div>
-    ${done?`<div class="chip chip-ok" style="margin-top:.6rem">✓ مكمّل — عاود منين بغيت</div>`:''}
 
-    <section class="block">
-      <div class="block-h"><span class="n">01</span><h2>شنو غادي تتعلم</h2></div>
-      <ul class="goals">${les.goals.map(g=>`<li>${esc(g)}</li>`).join('')}</ul>
-    </section>
+  <article class="lesson-wrap">
+    <aside class="lesson-toc" aria-label="أقسام الدرس">
+      <div class="toc-t">في هاد الدرس</div>
+      <ol>${SECTIONS.map(s=>`<li><a href="#${s.id}" data-scroll="#${s.id}" data-toc="${s.id}"><span class="num">${s.n}</span>${s.t}</a></li>`).join('')}</ol>
+    </aside>
 
-    <section class="block">
-      <div class="block-h"><span class="n">02</span><h2>المفردات</h2><span class="tiny">${les.vocab.length} كلمة</span></div>
-      <div class="vocab">
-        ${les.vocab.map(v=>`<div class="v-item">
-          <div class="txt">
-            <div class="w">${art(v.de)}<span>${esc(bare(v.de))}</span></div>
-            <div class="ar">${esc(v.ar)}</div>
-            ${v.pl?`<div class="pl">الجمع: ${esc(v.pl)}</div>`:''}
-            ${v.ex?`<div class="vex">${esc(v.ex)}</div><div class="vexAr">${esc(v.exAr||'')}</div>`:''}
-          </div>
-          <div class="v-actions">
-            <button class="audio-btn" data-say="${esc(v.de)}" aria-label="اسمع الكلمة">${ICON.speaker}</button>
-            <button class="add-card ${hasCard(v.de)?'on':''}" data-card="${esc(v.de)}" data-ar="${esc(v.ar)}" data-pl="${esc(v.pl||'')}" aria-label="زيد للبطاقات">${hasCard(v.de)?'✓':'+'}</button>
-          </div>
-        </div>`).join('')}
-      </div>
-    </section>
-
-    <section class="block">
-      <div class="block-h"><span class="n">03</span><h2>القاعدة</h2></div>
-      <div class="grammar">
-        <h3>${esc(les.grammar.title)}</h3>
-        <p>${esc(les.grammar.body)}</p>
-        ${les.grammar.table?`<table class="gtable"><thead><tr>${les.grammar.table.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead>
-          <tbody>${les.grammar.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
-        ${les.grammar.tip?`<div class="tip"><span>💡</span><span>${esc(les.grammar.tip)}</span></div>`:''}
-        ${les.grammar.examples?`<div style="margin-top:.7rem">${les.grammar.examples.map(e=>`<div class="row" style="gap:.5rem;align-items:flex-start;padding:.25rem 0">
-          <button class="audio-btn" data-say="${esc(e.de)}" aria-label="اسمع">${ICON.speaker}</button>
-          <div><div class="de">${esc(e.de)}</div><div class="tiny">${esc(e.ar)}</div></div></div>`).join('')}</div>`:''}
-      </div>
-    </section>
-
-    <section class="block">
-      <div class="block-h"><span class="n">04</span><h2>الحوار</h2></div>
-      <div class="dialog" data-ar-block>
-        ${les.dialog.map(d=>`<div class="dline show-ar">
-          <span class="who">${esc(d.who)}</span>
-          <div class="body"><div class="de">${esc(d.de)}</div><div class="ar">${esc(d.ar)}</div></div>
-          <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
-        </div>`).join('')}
-      </div>
-      <button class="btn btn-sm btn-ghost" data-toggle-ar style="margin-top:.5rem">خفي الترجمة</button>
-    </section>
-
-    <section class="block">
-      <div class="block-h"><span class="n">05</span><h2>تمارين</h2><span class="tiny">${les.exercises.length} تمارين</span></div>
-      ${les.exercises.map(exBlock).join('')}
-    </section>
-
-    <section class="block">
-      <div class="block-h"><span class="n">06</span><h2>اختبار قصير</h2><span class="tiny">${les.quiz.length} أسئلة</span></div>
-      ${les.quiz.map((q,i)=>exBlock({...q,type:q.type||'mcq'},les.exercises.length+i)).join('')}
-    </section>
-
-    <section class="block" id="finish">
-      <div class="quiz-foot">
-        <div class="row" style="gap:.8rem">
-          <div class="score-ring" id="ring" style="--p:0"><span id="ringtxt">0%</span></div>
-          <div><div class="h4">النتيجة ديالك</div><div class="tiny" id="scoretxt">جاوب على التمارين باش تشوف النتيجة</div></div>
+    <div class="lesson-body">
+      <header class="lesson-head">
+        <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><a href="#/learn/${lvl}">${lvLabel(lvl)}</a><span class="sep">/</span><span>${esc(mod.title||'')}</span></div>
+        <div class="eyebrow">الوحدة ${String(mod.n||1).padStart(2,'0')} · الدرس ${idx+1}</div>
+        <h1 class="lesson-h1">${esc(les.title)}</h1>
+        <div class="lesson-de"><span class="de" style="display:inline">${esc(les.de)}</span></div>
+        <div class="lesson-facts">
+          <span>${les.minutes} دقيقة</span><span class="dot"></span>
+          <span>${les.vocab.length} كلمة</span><span class="dot"></span>
+          <span>${total} تمرين</span>
+          ${done?`<span class="chip chip-ok">✓ مكمّل — عاود منين بغيت</span>`:''}
         </div>
-        <button class="btn btn-primary" id="finishBtn">${done?'سجّل مراجعة':'أنهِ الدرس'} ${ICON.arrow}</button>
-      </div>
-      <div id="doneBox" hidden style="margin-top:1rem"></div>
-    </section>
+      </header>
 
-    <div class="row-between" style="margin-top:2rem;border-top:1px solid var(--line);padding-top:1rem;gap:.6rem;flex-wrap:wrap">
-      ${prev?`<a class="btn btn-sm btn-ghost" href="#/lesson/${prev.id}">${ICON.arrow} الدرس السابق</a>`:'<span></span>'}
-      ${next?`<a class="btn btn-sm btn-navy" href="#/lesson/${next.lesson.id}">الدرس الجاي ${ICON.arrow}</a>`:`<a class="btn btn-sm btn-navy" href="#/learn/${mod.level||'a1'}">كمّل المسار</a>`}
+      <section class="block" id="s1">
+        <div class="block-h"><span class="n">01</span><h2>شنو غادي تتعلم</h2></div>
+        <ul class="goals">${les.goals.map(g=>`<li>${mix(esc(g))}</li>`).join('')}</ul>
+      </section>
+
+      <section class="block" id="s2">
+        <div class="block-h"><span class="n">02</span><h2>المفردات</h2><span class="tiny">${les.vocab.length} كلمة</span></div>
+        <div class="vocab">
+          ${les.vocab.map(v=>`<div class="v-item">
+            <div class="v-top">
+              <span class="v-term">${art(v.de)}<span class="v-word">${esc(bare(v.de))}</span></span>
+              <div class="v-tools">
+                <button class="audio-btn" data-say="${esc(v.de)}" aria-label="اسمع الكلمة">${ICON.speaker}</button>
+                <button class="add-card ${hasCard(v.de)?'on':''}" data-card="${esc(v.de)}" data-ar="${esc(v.ar)}" data-pl="${esc(v.pl||'')}" aria-label="زيد للبطاقات">${hasCard(v.de)?ICON.check:ICON.plus}</button>
+              </div>
+            </div>
+            <div class="v-ar">${esc(v.ar)}</div>
+            ${v.pl?`<div class="v-pl"><span>الجمع:</span><bdi>${esc(v.pl)}</bdi></div>`:''}
+            ${v.ex?`<div class="v-ex"><span class="de">${esc(v.ex)}</span>${v.exAr?`<span class="v-exar">${esc(v.exAr)}</span>`:''}</div>`:''}
+          </div>`).join('')}
+        </div>
+      </section>
+
+      <section class="block" id="s3">
+        <div class="block-h"><span class="n">03</span><h2>القاعدة</h2></div>
+        <div class="grammar">
+          <h3>${esc(les.grammar.title)}</h3>
+          <p>${mix(esc(les.grammar.body))}</p>
+          ${les.grammar.table?`<table class="gtable"><thead><tr>${les.grammar.table.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead>
+            <tbody>${les.grammar.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
+          ${les.grammar.tip?`<div class="tip"><span class="tip-ic">${ICON.bulb}</span><span>${mix(esc(les.grammar.tip))}</span></div>`:''}
+          ${les.grammar.examples?`<div class="g-ex">${les.grammar.examples.map(e=>`<div class="row" style="gap:.55rem">
+            <button class="audio-btn" data-say="${esc(e.de)}" aria-label="اسمع">${ICON.speaker}</button>
+            <div><div class="de">${esc(e.de)}</div><div class="tiny">${esc(e.ar)}</div></div></div>`).join('')}</div>`:''}
+        </div>
+      </section>
+
+      <section class="block" id="s4">
+        <div class="block-h"><span class="n">04</span><h2>الحوار</h2></div>
+        <div class="dialog" data-ar-block id="dlg">
+          ${les.dialog.map((d,i)=>`<div class="dline show-ar" data-line="${i}">
+            <span class="who">${esc(d.who)}</span>
+            <div class="body"><div class="de">${esc(d.de)}</div><div class="ar">${esc(d.ar)}</div></div>
+            <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
+          </div>`).join('')}
+        </div>
+        <div class="dialog-bar">
+          <button class="btn btn-sm btn-navy" id="playDlg">${ICON.play} سمع الحوار كامل</button>
+          <button class="btn btn-sm btn-ghost" data-toggle-ar>خفي الترجمة</button>
+          <a class="btn btn-sm btn-ghost" href="#/listen/dictate">تمرّن على السمع ${ICON.arrow}</a>
+          <span class="tiny">${les.dialog.length} جمل · كل جملة بصوتها</span>
+        </div>
+      </section>
+
+      <section class="block" id="s5">
+        <div class="block-h"><span class="n">05</span><h2>تمارين</h2><span class="tiny">${les.exercises.length} تمارين</span></div>
+        ${les.exercises.map(exBlock).join('')}
+      </section>
+
+      <section class="block" id="s6">
+        <div class="block-h"><span class="n">06</span><h2>اختبار قصير</h2><span class="tiny">${les.quiz.length} أسئلة</span></div>
+        ${les.quiz.map((q,i)=>exBlock({...q,type:q.type||'mcq'},les.exercises.length+i)).join('')}
+      </section>
+
+      <section class="block" id="finish">
+        <div class="quiz-foot">
+          <div class="row" style="gap:.85rem">
+            <div class="score-ring" id="ring" style="--p:0"><span id="ringtxt">0%</span></div>
+            <div><div class="h4">النتيجة ديالك</div><div class="tiny" id="scoretxt">جاوب على التمارين باش تشوف النتيجة</div></div>
+          </div>
+          <button class="btn btn-primary" id="finishBtn">${done?'سجّل مراجعة':'أنهِ الدرس'} ${ICON.arrow}</button>
+        </div>
+        <div id="doneBox" hidden style="margin-top:1rem"></div>
+      </section>
+
+      <nav class="lesson-nav" aria-label="التنقل بين الدروس">
+        ${prev?`<a class="btn btn-sm btn-ghost" href="#/lesson/${prev.id}">${ICON.arrowR} الدرس السابق</a>`:'<span></span>'}
+        ${next?`<a class="btn btn-sm btn-navy" href="#/lesson/${next.lesson.id}">الدرس الجاي ${ICON.arrow}</a>`:`<a class="btn btn-sm btn-navy" href="#/learn/${lvl}">كمّل المسار</a>`}
+      </nav>
     </div>
-  </div>`,{active:'learn'});
+  </article>`,{active:'learn'});
 
   return {html,mount:(el)=>mountLesson(el,les,total,next)};
 }
@@ -220,9 +257,54 @@ function mountLesson(el,les,total,next){
   });
   el.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{
     const de=b.dataset.card;
-    if(hasCard(de)){removeCard(keyOf(de));b.classList.remove('on');b.textContent='+';toast('تحيدت من البطاقات');}
-    else{addCard({de,ar:b.dataset.ar,pl:b.dataset.pl});b.classList.add('on');b.textContent='✓';toast('تزادت فالبطاقات');}
+    if(hasCard(de)){removeCard(keyOf(de));b.classList.remove('on');b.innerHTML=ICON.plus;toast('تحيدت من البطاقات');}
+    else{addCard({de,ar:b.dataset.ar,pl:b.dataset.pl});b.classList.add('on');b.innerHTML=ICON.check;toast('تزادت فالبطاقات');}
   }));
+
+  /* ---- dialogue: play the whole scene, highlight the line being spoken ---- */
+  const lines=[...el.querySelectorAll('.dline')];
+  const playBtn=el.querySelector('#playDlg');
+  let seqTimer=null,seqOn=false;
+  const stopSeq=()=>{
+    seqOn=false;
+    if(seqTimer){clearTimeout(seqTimer);seqTimer=null;}
+    lines.forEach(l=>l.classList.remove('on'));
+    if(playBtn)playBtn.innerHTML=`${ICON.play} سمع الحوار كامل`;
+  };
+  const playFrom=(i)=>{
+    if(!seqOn||i>=lines.length){stopSeq();return;}
+    const line=lines[i];
+    lines.forEach(l=>l.classList.remove('on'));
+    line.classList.add('on');
+    const btn=line.querySelector('[data-say]');
+    const txt=btn?btn.dataset.say:'';
+    Promise.resolve(playText(txt,btn)).then(a=>{
+      if(!seqOn)return;
+      if(a){const prevEnd=a.onended;a.onended=()=>{if(prevEnd)prevEnd();if(seqOn){clearTimeout(seqTimer);playFrom(i+1);}};}
+      else{seqTimer=setTimeout(()=>playFrom(i+1),1600);}
+    }).catch(()=>{if(seqOn)seqTimer=setTimeout(()=>playFrom(i+1),400);});
+  };
+  if(playBtn)playBtn.addEventListener('click',()=>{
+    if(seqOn){stopSeq();return;}
+    seqOn=true;
+    playBtn.innerHTML=`${ICON.check} وقّف`;
+    playFrom(0);
+  });
+
+  /* ---- section rail: highlight the section you are reading ---- */
+  let tocIO=null;
+  const tocLinks=[...el.querySelectorAll('[data-toc]')];
+  if(tocLinks.length&&'IntersectionObserver' in window){
+    tocIO=new IntersectionObserver((ents)=>{
+      for(const en of ents){
+        if(en.isIntersecting){
+          tocLinks.forEach(a=>a.classList.toggle('on',a.dataset.toc===en.target.id));
+        }
+      }
+    },{rootMargin:'-30% 0px -55% 0px',threshold:0});
+    SECTIONS.forEach(s=>{const node=el.querySelector('#'+s.id);if(node)tocIO.observe(node);});
+  }
+
   const finish=el.querySelector('#finishBtn'),box=el.querySelector('#doneBox');
   finish.addEventListener('click',()=>{
     const n=state.answered.size,pct=n?Math.round(state.correct/n*100):0;
@@ -237,15 +319,17 @@ function mountLesson(el,les,total,next){
     box.hidden=false;
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
-        <div><div class="h4" style="color:#F7F4EC">${pct>=80?'مزيان بزاف!':'مكمّل، ولكن باقي خاصك تمرين'}</div>
+        <div><div class="h4" style="color:#F8F6EF">${pct>=80?'مزيان بزاف!':'مكمّل، ولكن باقي خاصك تمرين'}</div>
         <p style="margin:.2rem 0 0">${state.correct} من ${n} صحيح (${pct}%). ${pct<80?'عاود التمارين اللي غلطتي فيهم، ولا استعمل البطاقات على الكلمات الجديدة.':'دوز للدرس الجاي، ولا راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}
-          <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F5F1E6;border-color:rgba(245,241,230,.3)">البطاقات</a>
+          <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F7F4EC;border-color:rgba(247,244,236,.3)">البطاقات</a>
         </div>
       </div></div>`;
     finish.textContent='تسجل ✓';finish.disabled=true;
     el.querySelector('#ring').scrollIntoView({behavior:'smooth',block:'center'});
   });
   upd();
+
+  return ()=>{stopSeq();if(tocIO)tocIO.disconnect();};
 }

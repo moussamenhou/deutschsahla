@@ -1,0 +1,469 @@
+{
+ "id": "en-a1-m09",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m09-l1",
+   "title": "المهنة والخدمة",
+   "de": "What do you do?",
+   "minutes": 15,
+   "goals": [
+    "تسمّي المهن وتقول شنو كتخدم",
+    "تسأل What do you do? و Where do you work?",
+    "تحكي على الخدمة ديالك بجمل قصيرة"
+   ],
+   "vocab": [
+    {
+     "de": "job",
+     "ar": "الخدمة / الوظيفة",
+     "pl": "jobs",
+     "ex": "My job is interesting.",
+     "exAr": "الخدمة ديالي مثيرة."
+    },
+    {
+     "de": "work",
+     "ar": "يخدم / الخدمة",
+     "pl": "",
+     "ex": "I work in a hotel.",
+     "exAr": "كنخدم فلوطيل."
+    },
+    {
+     "de": "office",
+     "ar": "المكتب",
+     "pl": "offices",
+     "ex": "She works in an office.",
+     "exAr": "هي كتخدم فمكتب."
+    },
+    {
+     "de": "manager",
+     "ar": "المدير",
+     "pl": "managers",
+     "ex": "My manager is very kind.",
+     "exAr": "المدير ديالي طيب بزاف."
+    },
+    {
+     "de": "shop assistant",
+     "ar": "البياع فالحانوت",
+     "pl": "",
+     "ex": "He is a shop assistant.",
+     "exAr": "هو بياع فحانوت."
+    },
+    {
+     "de": "driver",
+     "ar": "السواق",
+     "pl": "drivers",
+     "ex": "My uncle is a taxi driver.",
+     "exAr": "عمي سواق طاكسي."
+    },
+    {
+     "de": "engineer",
+     "ar": "المهندس",
+     "pl": "engineers",
+     "ex": "She is an engineer.",
+     "exAr": "هي مهندسة."
+    },
+    {
+     "de": "salary",
+     "ar": "الراتب / السالير",
+     "pl": "salaries",
+     "ex": "The salary is good.",
+     "exAr": "الراتب مزيان."
+    }
+   ],
+   "grammar": {
+    "title": "What do you do? — المهن مع a / an",
+    "body": "باش تسأل على الخدمة: What do you do? (حرفيا: شنو كدير؟) ولا What is your job? والجواب: I am a teacher / I work in a bank. المهن دايمًا كتاخد a ولا an: a driver, an engineer, a shop assistant.",
+    "table": {
+     "cols": [
+      "السؤال",
+      "الجواب",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "What do you do?",
+       "I am a driver.",
+       "a + المهنة"
+      ],
+      [
+       "Where do you work?",
+       "I work in a hotel.",
+       "in + البلاصة"
+      ],
+      [
+       "Who do you work for?",
+       "I work for a small company.",
+       "for + الشركة"
+      ],
+      [
+       "What does she do?",
+       "She is an engineer.",
+       "does مع she"
+      ]
+     ]
+    },
+    "tip": "a / an كتجي حسب الصوت: a driver (d ساكن)، an engineer (e صوت علّة)، a hotel (h كتنطق).",
+    "examples": [
+     {
+      "de": "What do you do? — I am a shop assistant.",
+      "ar": "شنو كتخدم؟ — أنا بياع فحانوت."
+     },
+     {
+      "de": "My sister is an engineer. She works in an office.",
+      "ar": "خوتي مهندسة. كتخدم فمكتب."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "What do you do, Youssef?",
+     "ar": "شنو كتخدم يا يوسف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I am a shop assistant. I work in a small shop.",
+     "ar": "أنا بياع فحانوت. كنخدم فحانوت صغير."
+    },
+    {
+     "who": "Anna",
+     "de": "Do you like your job?",
+     "ar": "واش كتعجبك الخدمة ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes, I like it. The salary is not very good, but the people are nice.",
+     "ar": "إيه، كتعجبني. الراتب ماشي مزيان بزاف، ولكن الناس ملاح."
+    },
+    {
+     "who": "Anna",
+     "de": "And what does your brother do?",
+     "ar": "وخوك شنو كيخدم؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "He is a driver. He works for a big company.",
+     "ar": "هو سواق. كيخدم فشركة كبيرة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„What ___ you do?“⁩",
+     "opts": [
+      "⁦do⁩",
+      "⁦does⁩",
+      "⁦are⁩"
+     ],
+     "a": 0,
+     "why": "you → do."
+    },
+    {
+     "type": "fill",
+     "q": "⁦She is ___ engineer. (a/an)⁩",
+     "a": "an",
+     "why": "engineer كتبدا بصوت علّة → an."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I work ___ a hotel.“⁩",
+     "opts": [
+      "⁦at⁩",
+      "⁦in⁩",
+      "⁦on⁩"
+     ],
+     "a": 1,
+     "why": "in a hotel / in a bank / in an office."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My father is a taxi ___. (⁩سواق)",
+     "a": "driver",
+     "why": "driver = سواق."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: كنخدم فمكتب صغير.",
+     "a": "I work in a small office.",
+     "why": "in + a + صفة + اسم."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار المهنة",
+     "say": "My sister is an engineer and she works in an office.",
+     "opts": [
+      "خوتي مهندسة وكتخدم فمكتب",
+      "خويا مهندس وكيخدم فشركة",
+      "خوتي بياعة فحانوت"
+     ],
+     "a": 0,
+     "why": "engineer = مهندس(ة)، office = مكتب."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„What ___ she do?“⁩",
+     "opts": [
+      "⁦do⁩",
+      "⁦does⁩",
+      "⁦is⁩"
+     ],
+     "a": 1,
+     "why": "she → does."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I am ___ shop assistant.“⁩",
+     "opts": [
+      "⁦a⁩",
+      "⁦an⁩",
+      "—"
+     ],
+     "a": 0,
+     "why": "shop كيبدا بحرف ساكن → a."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„He works ___ a big company.“⁩",
+     "opts": [
+      "⁦for⁩",
+      "⁦at⁩",
+      "⁦on⁩"
+     ],
+     "a": 0,
+     "why": "work for + شركة."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m09-l2",
+   "title": "التليفون والبريفي",
+   "de": "Can I speak to Mr Brown?",
+   "minutes": 15,
+   "goals": [
+    "تجاوب التليفون وتطلب واحد بالاسم",
+    "تتهجى الاسم بالإنجليزية",
+    "تكتب رسالة قصيرة ولا بريفي بسيط"
+   ],
+   "vocab": [
+    {
+     "de": "speak to",
+     "ar": "يهدر مع",
+     "pl": "",
+     "ex": "Can I speak to Mr Brown, please?",
+     "exAr": "واش نقدر نهدر مع السيد براون عافاك؟"
+    },
+    {
+     "de": "call",
+     "ar": "يعيط / اتصال",
+     "pl": "calls",
+     "ex": "I call my mother every day.",
+     "exAr": "كنعيط لأمي كل نهار."
+    },
+    {
+     "de": "hold on",
+     "ar": "تسنى شوية",
+     "pl": "",
+     "ex": "Hold on a moment, please.",
+     "exAr": "تسنى شوية عافاك."
+    },
+    {
+     "de": "message",
+     "ar": "الرسالة",
+     "pl": "messages",
+     "ex": "Can I leave a message?",
+     "exAr": "واش نقدر نخلي رسالة؟"
+    },
+    {
+     "de": "spell",
+     "ar": "يتهجى",
+     "pl": "",
+     "ex": "Can you spell your name, please?",
+     "exAr": "واش تقدر تتهجى سميتك عافاك؟"
+    },
+    {
+     "de": "email",
+     "ar": "البريفي الإلكتروني",
+     "pl": "emails",
+     "ex": "I send an email to my manager.",
+     "exAr": "كنصيفط بريفي للمدير ديالي."
+    },
+    {
+     "de": "letter",
+     "ar": "الرسالة الورقية",
+     "pl": "letters",
+     "ex": "I write a short letter.",
+     "exAr": "كنكتب رسالة قصيرة."
+    },
+    {
+     "de": "sorry",
+     "ar": "سوري / سمح ليا",
+     "pl": "",
+     "ex": "Sorry, he is not here.",
+     "exAr": "سوري، هو ماشي هنا."
+    }
+   ],
+   "grammar": {
+    "title": "التليفون: طلب واحد وترك رسالة",
+    "body": "فالتليفون كتستعمل Can I speak to …? باش تطلب شي واحد، و Hold on باش تقول «تسنى». وإلا ما كانش: Sorry, he is not here. Can I take a message? وكتتهجى الأسماء حرف بحرف: Y-O-U-S-S-E-F.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Hello, this is Youssef.",
+       "ألو، أنا يوسف (فالتليفون)"
+      ],
+      [
+       "Can I speak to Mr Brown?",
+       "واش نقدر نهدر مع السيد براون؟"
+      ],
+      [
+       "Hold on, please.",
+       "تسنى شوية عافاك"
+      ],
+      [
+       "Can I leave a message?",
+       "واش نقدر نخلي رسالة؟"
+      ]
+     ]
+    },
+    "tip": "فالتليفون ما كتقولش I am Youssef، كتقول This is Youssef. و Mr / Mrs / Ms كتجي قبل السميت: Mr Brown, Mrs Smith.",
+    "examples": [
+     {
+      "de": "Hello, this is Youssef. Can I speak to Mrs Smith?",
+      "ar": "ألو، أنا يوسف. واش نقدر نهدر مع مدام سميث؟"
+     },
+     {
+      "de": "Sorry, she is not here. Can I take a message?",
+      "ar": "سوري، هي ماشي هنا. واش نقدر ناخد رسالة؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Receptionist",
+     "de": "Good morning, company office. Can I help you?",
+     "ar": "صباح الخير، مكتب الشركة. نقدر نعاونك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Hello, this is Youssef Amrani. Can I speak to Mr Brown?",
+     "ar": "ألو، أنا يوسف العمراني. واش نقدر نهدر مع السيد براون؟"
+    },
+    {
+     "who": "Receptionist",
+     "de": "Hold on, please. … Sorry, he is in a meeting.",
+     "ar": "تسنى شوية عافاك. … سوري، هو فاجتماع."
+    },
+    {
+     "who": "Youssef",
+     "de": "Can I leave a message?",
+     "ar": "واش نقدر نخلي رسالة؟"
+    },
+    {
+     "who": "Receptionist",
+     "de": "Of course. Can you spell your name, please?",
+     "ar": "بالتأكيد. واش تقدر تتهجى سميتك عافاك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Yes: A-M-R-A-N-I. Thank you!",
+     "ar": "إيه: A-M-R-A-N-I. شكرا!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "⁦„Can I ___ to Mr Brown?“⁩",
+     "opts": [
+      "⁦speak⁩",
+      "⁦talk⁩",
+      "⁦say⁩"
+     ],
+     "a": 0,
+     "why": "speak to somebody."
+    },
+    {
+     "type": "fill",
+     "q": "⁦___ on a moment, please. (⁩تسنى)",
+     "a": "Hold",
+     "why": "hold on = تسنى."
+    },
+    {
+     "type": "mcq",
+     "q": "فالتليفون، كيفاش تعرف على راسك؟",
+     "opts": [
+      "⁦I am Youssef.⁩",
+      "⁦This is Youssef.⁩",
+      "⁦My name Youssef.⁩"
+     ],
+     "a": 1,
+     "why": "فالتليفون: This is …"
+    },
+    {
+     "type": "fill",
+     "q": "⁦Can I leave a ___? (⁩رسالة)",
+     "a": "message",
+     "why": "leave a message = يخلي رسالة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: واش نقدر نهدر مع المدير؟",
+     "a": "Can I speak to the manager?",
+     "why": "Can I speak to + الشخص."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار شنو وقع",
+     "say": "Sorry, he is in a meeting. Can I take a message?",
+     "opts": [
+      "هو فاجتماع، واش ناخد رسالة؟",
+      "هو ماشي هنا، عاود عيط من بعد",
+      "هو فارغ، غادي نهدر معاك دابا"
+     ],
+     "a": 0,
+     "why": "in a meeting = فاجتماع."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„Can I speak ___ Mrs Smith?“⁩",
+     "opts": [
+      "⁦at⁩",
+      "⁦to⁩",
+      "⁦with⁩"
+     ],
+     "a": 1,
+     "why": "speak to."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Sorry, she ___ here.“⁩",
+     "opts": [
+      "⁦is not⁩",
+      "⁦not is⁩",
+      "⁦no is⁩"
+     ],
+     "a": 0,
+     "why": "النفي: is not."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ is Youssef.“ (⁩فالتليفون)",
+     "opts": [
+      "⁦This⁩",
+      "⁦I⁩",
+      "⁦He⁩"
+     ],
+     "a": 0,
+     "why": "This is … فالتليفون."
+    }
+   ]
+  }
+ ]
+}

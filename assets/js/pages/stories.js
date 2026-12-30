@@ -1,0 +1,87 @@
+/* Almaniti — stories: the shelf and the film page (data/stories.json) */
+import {ICON,esc,loadAudioManifest,audioUrl} from '../core.js';
+import * as D from '../data.js';
+import {shell} from '../ui.js';
+
+const mmss=s=>{const t=Math.max(0,Math.round(s));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+
+async function hasAudio(){try{const m=await loadAudioManifest();return t=>!!m[t];}catch(e){return ()=>false;}}
+
+export async function storiesShelf(){
+  const d=await D.stories();
+  const films=d.films||[];
+  const html=shell(`
+  <div class="page">
+    <div class="page-head">
+      <div class="kicker">قصص قصيرة بالألمانية — A2 إلى B1</div>
+      <h1 class="h2">قصص</h1>
+      <p class="lead" style="margin:0">${films.length} قصص قصيرة بالألمانية. سمع، قرا، وتعلّم: كل قصة معاها الترجمة بالعربية، المفردات، والنص الألماني كامل.</p>
+    </div>
+    <div class="story-grid">
+      ${films.map(f=>`<a class="story-tile" href="#/stories/${esc(f.id)}" aria-label="${esc(f.title_ar)} — قصة صوتية بالألمانية">
+        <img src="${esc(f.cover)}" alt="" loading="lazy" width="720" height="1280">
+        <span class="story-chip">${esc(f.level)}</span>
+        <span class="story-scrim">
+          <b>${esc(f.title_ar)}</b>
+          <i class="lat">${esc(f.title_de)}</i>
+          <em>${mmss(f.duration_s)}</em>
+        </span>
+      </a>`).join('')}
+    </div>
+    <p class="tiny" style="margin-top:1rem">القصص أصلية، مكتوبة ومصوّرة لألمانيتي. التراخيص فصفحة <a href="#/sources">المصادر</a>.</p>
+  </div>`,{active:'stories'});
+  return {html,mount:()=>{}};
+}
+
+export async function storyPage(id){
+  const d=await D.stories();
+  const films=d.films||[];
+  const i=films.findIndex(f=>f.id===id);
+  if(i<0) return storiesShelf();
+  const f=films[i], next=films[(i+1)%films.length];
+  const has=await hasAudio();
+  const vocab=(f.vocab||[]).map(v=>`<div class="dict-row">
+      <div class="dw"><div class="w">${esc(v.de)}</div><div class="ar">${esc(v.ar)}</div></div>
+      <span class="pl">${v.pl?esc(v.pl):''}</span>
+      ${has(v.de)?`<button class="audio-btn" data-say="${esc(v.de)}" aria-label="اسمع">${ICON.speaker}</button>`:''}
+    </div>${v.ex?`<div class="tiny" style="margin:-.2rem 0 .7rem">${esc(v.ex)} — ${esc(v.exAr||'')}</div>`:''}`).join('');
+  const beats=(f.beats||[]).map(b=>`<p class="story-beat"><span>${esc(b.ar)}</span><i class="lat">${esc(b.de)}</i></p>`).join('');
+  const html=shell(`
+  <div class="page">
+    <div class="crumb"><a href="#/stories">قصص</a><span class="sep">/</span><span>${esc(f.title_ar)}</span></div>
+    <div class="page-head" style="margin-bottom:.8rem">
+      <h1 class="h2" style="margin:0">${esc(f.title_ar)}</h1>
+      <div class="row" style="gap:.5rem;align-items:center;margin-top:.3rem">
+        <span class="lat" style="color:var(--muted)">${esc(f.title_de)}</span>
+        <span class="chip">${esc(f.level)}</span>
+        <span class="tiny">${mmss(f.duration_s)}</span>
+      </div>
+      <p class="tiny" style="margin:.4rem 0 0">${esc(f.kicker_ar||'')}</p>
+    </div>
+    <video class="story-video" controls playsinline preload="metadata" poster="${esc(f.cover)}"
+      aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}" aria-describedby="story-text">
+      <source src="${esc(f.video)}" type="video/mp4">
+    </video>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="h4">الترجمة</div>
+      <p class="tiny" style="margin:.1rem 0 .7rem">نفس الترجمة اللي مكتوبة فالقصة، جملة بجملة.</p>
+      ${beats}
+    </div>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="h4">المفردات</div>
+      <div class="dict-list" style="margin-top:.6rem">${vocab||'<p class="tiny">بلا مفردات.</p>'}</div>
+    </div>
+    <div class="card card-pad" id="story-text" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">النص الألماني</div><button class="btn btn-sm btn-ghost" data-toggle-de>وري</button></div>
+      <div class="lat story-transcript" data-de hidden style="margin-top:.6rem">${esc(f.transcript_de)}</div>
+    </div>
+    <a class="card card-pad" href="#/stories/${esc(next.id)}" style="display:flex;gap:.8rem;align-items:center;margin-top:1rem;text-decoration:none">
+      <img src="${esc(next.cover)}" alt="" width="54" height="96" style="width:54px;height:96px;object-fit:cover;border-radius:10px">
+      <span><span class="tiny">القصة اللي من بعد</span><b class="h4" style="display:block">${esc(next.title_ar)}</b><i class="lat tiny" style="color:var(--muted)">${esc(next.title_de)}</i></span>
+    </a>
+  </div>`,{active:'stories'});
+  return {html,mount:(el)=>{
+    const b=el.querySelector('[data-toggle-de]'),t=el.querySelector('[data-de]');
+    if(b&&t)b.addEventListener('click',()=>{t.hidden=!t.hidden;b.textContent=t.hidden?'وري':'خفي';});
+  }};
+}

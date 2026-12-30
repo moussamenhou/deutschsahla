@@ -4,6 +4,7 @@ import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
 
 const DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const DAYS_SHORT=['أحد','اثن','ثلا','أرب','خمي','جمع','سبت'];
 const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
 
 export async function progressPage(){
@@ -33,7 +34,7 @@ export async function progressPage(){
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip chip-gold">${ICON[r.icon]||ICON.star} ${r.name}</span>
         <span class="chip">${store.s.xp} نقطة</span>
-        <span class="chip">🔥 ${store.s.streak.count} أيام متتالية</span>
+        <span class="chip">${ICON.flame} ${store.s.streak.count} أيام متتالية</span>
       </div>
     </div>
 
@@ -47,13 +48,13 @@ export async function progressPage(){
     <div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">هادا الأسبوع</div><span class="tiny">${store.s.streak.best} أحسن سلسلة</span></div>
       <div class="week">${week.map(d=>{const act=store.s.days[d];const on=act&&act.xp>0;
-        return `<i><b class="${on?'done':''} ${d===todayStr()?'today':''}">${new Date(d+'T12:00').getDate()}</b>${DAYS[new Date(d+'T12:00').getDay()].slice(0,3)}</i>`}).join('')}</div>
+        return `<i><b class="${on?'done':''} ${d===todayStr()?'today':''}">${new Date(d+'T12:00').getDate()}</b>${DAYS_SHORT[new Date(d+'T12:00').getDay()]}</i>`}).join('')}</div>
       <hr class="divider">
       <div class="h4">النقط فـ 14 يوم</div>
-      <div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-top:.6rem">
+      ${last14.some(d=>((store.s.days[d]||{}).xp||0)>0)?`<div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-top:.6rem">
         ${last14.map(d=>{const x=(store.s.days[d]||{}).xp||0;const h=Math.max(3,Math.round(x/maxXp*84));
           return `<div title="${d}: ${x} نقطة" style="flex:1;height:${h}px;background:${x?'var(--gold)':'var(--line)'};border-radius:4px 4px 2px 2px"></div>`}).join('')}
-      </div>
+      </div>`:`<div class="tiny" style="margin-top:.5rem;padding:.9rem 0;border-top:1px solid var(--line-2)">مازال ما تسجلت حتى نقطة فهاد 14 يوم. دير درس ولا امتحان وغادي تبان هنا.</div>`}
       <div class="row-between tiny" style="margin-top:.3rem"><span>${fmtDate(last14[0])}</span><span>اليوم</span></div>
     </div>
 
@@ -106,6 +107,14 @@ export async function planPage(){
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">خطة الدراسة</div><h1 class="h2">خطة على قد وقتك</h1>
       <p class="lead" style="margin:0">دخل الهدف ديالك والوقت اللي عندك، والمنصة كتقسم ليك الدروس على الأيام حسب المستويات اللي مفتوحة.</p></div>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">مختبر السمع</div><a class="btn btn-sm btn-ghost" href="#/listen">افتح</a></div>
+      <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — السمع هنا ماشي من امتحان telc.</p>
+    </div>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
+      <p class="tiny" style="margin:.3rem 0 0">أربع قصص قصيرة بالألمانية بترجمة عربية ومفردات.</p>
+    </div>
     <form class="card card-pad" id="planForm">
       <label class="field"><span>سميتك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">
@@ -289,7 +298,7 @@ export async function certPage(level){
   const html=shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
     <div class="cert">
-      <div class="seal">🎓</div>
+      <div class="seal"><svg viewBox="0 0 64 64" style="width:30px;height:30px" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg></div>
       <div class="tag" style="letter-spacing:.2em">ALMANITI · ألمانيتي</div>
       <h2>شهادة إتمام</h2>
       <p class="small" style="margin:.4rem 0 0">تشهد المنصة أن</p>

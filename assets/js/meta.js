@@ -1,0 +1,167 @@
+/* Almaniti — per-view head metadata
+   The app is one hash-routed page, so a view cannot have its own URL for a crawler.
+   What this module does is keep the tab, the bookmark, the shared link and the card honest:
+   every view sets its own title, description, canonical and Open Graph / Twitter tags.
+   The URLs a crawler can index are the generated pages in /learn/ and /exam/ (see build/seo_pages.py).
+*/
+import * as D from './data.js';
+
+const SITE = 'https://moussamenhou.github.io/almaniti/';
+const HOME = SITE;
+
+const LEVEL_TEXT = {
+  a1: {
+    title: 'A1: البداية — دروس الألمانية للمبتدئين بالعربية',
+    desc: 'مستوى A1 كامل بالعربية: التحيات والتعريف بالنفس، الأرقام والوقت، التسوق، السكن، والماضي القريب — مفردات بالنطق الألماني، قواعد مشروحة، وحوارات.'
+  },
+  a2: {
+    title: 'A2: الاستقلال — الألمانية للحياة اليومية والإدارة',
+    desc: 'مستوى A2 بالعربية: الخدمة والإدارة، الصحة، السفر، والعمل — دروس مكتوبة بتمارين وتصحيح فوري، ومنهج قريب من telc A2.'
+  },
+  b1: {
+    title: 'B1: الثقة — تحضير telc B1 والرأي والحجة',
+    desc: 'مستوى B1 بالعربية: تعبّر عن رأيك وتحتج، وتمتحن على مواضيع telc B1 Sprechen (Teil 2 وTeil 3) بتمارين وحوارات مسجّلة.'
+  },
+  b2: {
+    title: 'B2: الإتقان — تحضير telc B2 والنقاش المتقدم',
+    desc: 'مستوى B2 بالعربية: النقاش المتقدم، العمل في ألمانيا، والأسلوب — دروس مكتوبة وامتحانات telc B2 تجريبية بمؤقت.'
+  }
+};
+
+const OTHER = {
+  dict: {
+    title: 'قاموس ألماني عربي بالنطق — كلمات الدروس كاملة',
+    desc: 'قاموس ألماني عربي من داخل الدروس: الكلمة، الجمع، مثال ألماني وترجمته، والنطق الصوتي — بحث سريع وكتخدم بلا إنترنت.'
+  },
+  cards: {
+    title: 'بطاقات المفردات — مراجعة متباعدة للألمانية',
+    desc: 'راجع مفرداتك الألمانية ببطاقات ومراجعة متباعدة: الكلمات اللي كتغلط فيها كترجع ليك فأقرب وقت.'
+  },
+  exam: {
+    title: 'امتحانات telc تجريبية A1 A2 B1 B2 بمؤقت',
+    desc: 'أربعة نماذج امتحان telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية (الأجزاء، الوقت، النقط، ومعدل النجاح).'
+  },
+  stories: {
+    title: 'قصص قصيرة بالألمانية — أربع أفلام تعليمية A2 إلى B1',
+    desc: 'أربع قصص أصلية بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.'
+  },
+  trainer: {
+    title: 'تدريب على جزء واحد من الامتحان — دريل قصير بتصحيح فوري',
+    desc: 'درب جزء واحد من الامتحان (سمع، قراءة، قواعد، كتابة، محادثة) بدريل قصير من 5 حتى 10 أسئلة، بتصحيح فوري وسبب الجواب ونقطة الجزء.'
+  },
+  play: {
+    title: 'ألعاب المفردات — مطابقة، سمع، ترتيب الجملة، der/die/das',
+    desc: 'أربع جولات قصيرة كتخدم على محتوى الدروس: مطابقة الكلمات، سمع واختار، رتّب الجملة، و der/die/das بسرعة — بنقط وأحسن نتيجة.'
+  },
+  listen: {
+    title: 'مختبر السمع — إملاء واختيار المعنى على الصوت المسجل',
+    desc: 'جلسة سمع من 10 عناصر على الصوت المسجل: اكتب اللي سمعتي ولا اختار المعنى، وشوف كل كلمة فاتتك — مع سرعة التحكم والتكرار.'
+  },
+  check: {
+    title: 'تقييم A1 · الإنجليزية — 24 عنصر على أربع مهارات',
+    desc: 'تقييم قصير للإنجليزية A1: سمع، قراءة، قواعد ومفردات، كتابة ومحادثة — بتصحيح فوري ونقطة لكل مهارة.'
+  },
+  learn: {
+    title: 'المسار الكامل: دروس الألمانية من A1 إلى B2',
+    desc: 'المسار كامل من A1 حتى B2: وحدات مرتبة، كل درس فيه مفردات وقاعدة وحوار وتمارين كتصحح راسها.'
+  },
+  me: { title: 'تقدّمي — النقط والأيام والشارات', desc: 'تقدمك فـ ألمانيتي: النقط، الأيام المتتالية، الدروس المكملة، والشارات.' },
+  plan: { title: 'خطة التعلّم — وقتك اليومي حتى الامتحان', desc: 'خطة تعلّم على قد وقتك: شحال من دقيقة فالنهار، وأشمن درس اليوم، حتى تاريخ الامتحان.' },
+  placement: { title: 'اختبار تحديد المستوى — من A1 حتى B2', desc: 'اختبار قصير كيحدد المستوى اللي تبدا منو فالألمانية: من A1 حتى B2.' },
+  premium: { title: 'النسخة الكاملة', desc: 'النسخة الكاملة من ألمانيتي.' },
+  cert: { title: 'شهادة إتمام', desc: 'شهادة إتمام المستوى من ألمانيتي.' },
+  sources: { title: 'المصادر والتراخيص', desc: 'المصادر والتراخيص: شنو استعملنا كمرجع، وشنو الرخصة ديال كل شي.' }
+};
+
+function setTag(selector, attrs) {
+  let el = document.head.querySelector(selector);
+  if (!el) {
+    el = document.createElement(selector.startsWith('link') ? 'link' : 'meta');
+    document.head.appendChild(el);
+  }
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+}
+
+function apply({ title, desc, url }) {
+  document.title = title;
+  setTag('meta[name="description"]', { name: 'description', content: desc });
+  setTag('link[rel="canonical"]', { rel: 'canonical', href: url });
+  setTag('meta[property="og:title"]', { property: 'og:title', content: title });
+  setTag('meta[property="og:description"]', { property: 'og:description', content: desc });
+  setTag('meta[property="og:url"]', { property: 'og:url', content: url });
+  setTag('meta[name="twitter:title"]', { name: 'twitter:title', content: title });
+  setTag('meta[name="twitter:description"]', { name: 'twitter:description', content: desc });
+}
+
+function levelLine(lv) {
+  if (!lv) return '';
+  return ` ${lv.readyLessons || lv.lessons} درس ف${lv.modules} وحدة.`;
+}
+
+async function levelView(id) {
+  const text = LEVEL_TEXT[id];
+  if (!text) return null;
+  let lv = null;
+  try {
+    const c = await D.course();
+    lv = c.levels.find(x => x.id === id) || null;
+  } catch (e) {}
+  return {
+    title: text.title + (lv ? ' — ' + lv.name : '') + ' | ألمانيتي',
+    desc: text.desc + levelLine(lv),
+    url: SITE + 'learn/' + id + '/'
+  };
+}
+
+async function lessonView(id) {
+  let title = 'درس ألمانية', level = '';
+  try {
+    const c = await D.course();
+    for (const m of c.modules) {
+      const l = (m.lessons || []).find(x => x.id === id);
+      if (l) { title = l.title; level = m.level.toUpperCase(); break; }
+    }
+  } catch (e) {}
+  return {
+    title: title + ' — درس ألمانية ' + (level || '') + ' | ألمانيتي',
+    desc: title + ': مفردات، قاعدة، حوار بالصوت الألماني، وتمارين كتصحح راسها — من دروس ألمانيتي بالعربية.',
+    url: HOME
+  };
+}
+
+function examView(id) {
+  return {
+    title: 'نموذج امتحان telc بمؤقت | ألمانيتي',
+    desc: 'نموذج امتحان telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية.',
+    url: SITE + 'exam/'
+  };
+}
+
+export async function applyMeta(path) {
+  try {
+    const p = (path || '/').replace(/\/+$/, '') || '/';
+    let m;
+    if (p === '/') {
+      m = {
+        title: 'ألمانيتي | تعلّم الألمانية بالعربية من A1 إلى B2 — تحضير telc',
+        desc: 'دروس ألمانية مكتوبة بالعربية من A1 إلى B2 على منهج telc: مفردات بالنطق، قواعد، حوارات، وامتحانات telc تجريبية بمؤقت. مجاناً، بلا تسجيل، وكتخدم حتى بلا إنترنت.',
+        url: HOME
+      };
+    } else if (p === '/learn') {
+      m = { title: OTHER.learn.title + ' | ألمانيتي', desc: OTHER.learn.desc, url: SITE + 'learn/' };
+    } else if (p.startsWith('/learn/')) {
+      m = (await levelView(p.split('/')[2])) || null;
+    } else if (p.startsWith('/lesson/')) {
+      m = await lessonView(p.split('/')[2]);
+    } else if (p === '/exam') {
+      m = { title: OTHER.exam.title + ' | ألمانيتي', desc: OTHER.exam.desc, url: SITE + 'exam/' };
+    } else if (p.startsWith('/exam/')) {
+      m = examView(p.split('/')[2]);
+    } else {
+      const key = p.split('/')[1];
+      const o = OTHER[key];
+      m = o ? { title: o.title + ' | ألمانيتي', desc: o.desc, url: HOME } : null;
+    }
+    if (m) apply(m);
+  } catch (e) {}
+}

@@ -1,35 +1,162 @@
-/* Almaniti — vocabulary cards (spaced repetition, small SM-2) */
-import {store,norm,todayStr,dayDiff,addXp,checkBadges} from './core.js';
-const IV=[0,1,3,7,16,35,70];
+/* Almaniti — spaced repetition engine (vocabulary cards)
+   Two honest answers only: "knew it" or "show me again".
+   A missed word comes back inside the same session and is due again today;
+   a known word moves one box up the ladder, so every success pushes it
+   further out. State lives in the app store (localStorage), so it survives
+   a reload and works offline. */
+import {store,norm,todayStr,addXp,checkBadges} from './core.js';
+
+/* days until the next review, per box. box 0 = learning, due today. */
+const IV=[0,1,3,7,16,35,75,160,320];
+const MAXBOX=IV.length-1;
+export const KNOWN_BOX=3;          // box 3+ counts as "known" in the progress view
+const REQUEUE_GAP=3;               // a missed card returns after 3 more cards
+
 export const keyOf=de=>norm(de);
+const today=()=>todayStr();
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
+
+const blank=()=>({v:1,mig:0,cfg:{goal:20,fresh:8,audio:true},w:{},day:{date:'',done:0,knew:0,again:0,intro:0},ses:null});
+
+/* one place that owns the srs slice of the store */
+export function srs(){
+  const s=store.s;
+  if(!s.srs||s.srs.v!==1)s.srs=blank();
+  const x=s.srs;
+  if(!x.cfg)x.cfg={goal:20,fresh:8,audio:true};
+  if(!x.w)x.w={};
+  if(!x.day)x.day={date:'',done:0,knew:0,again:0,intro:0};
+  if(!x.mig)migrate(x);
+  return x;
+}
+/* words saved by the old dictionary "+" button become due-now cards */
+function migrate(x){
+  const old=store.s.cards||{};
+  for(const k of Object.keys(old)){
+    if(x.w[k])continue;
+    const c=old[k];
+    x.w[k]={b:0,d:today(),r:c.reps||0,l:c.lapses||0,s:'',intro:c.added||today()};
+  }
+  x.mig=1;store.save();
+}
+
+export function dayState(){
+  const x=srs(),t=today();
+  if(x.day.date!==t)x.day={date:t,done:0,knew:0,again:0,intro:0};
+  return x.day;
+}
+export function cfg(){return srs().cfg;}
+export function setCfg(patch){Object.assign(srs().cfg,patch);store.save();}
+
+/* ---------- per word ---------- */
+export function hasCard(de){return !!srs().w[keyOf(de)];}
 export function addCard(w){
-  const k=keyOf(w.de);const s=store.s;
-  if(s.cards[k])return false;
-  s.cards[k]={de:w.de,ar:w.ar||'',pl:w.pl||'',box:0,due:todayStr(),added:todayStr(),reps:0,lapses:0};
+  const x=srs(),k=keyOf(w.de);
+  if(x.w[k])return false;
+  x.w[k]={b:0,d:today(),r:0,l:0,s:'',intro:today()};
   store.save();checkBadges();return true;
 }
-export function removeCard(k){delete store.s.cards[k];store.save();}
-export const hasCard=de=>!!store.s.cards[keyOf(de)];
-export function allCards(){return Object.entries(store.s.cards).map(([k,v])=>({k,...v}));}
-export function dueCards(){
-  const t=todayStr();
-  return allCards().filter(c=>!c.due||dayDiff(c.due,t)>=0||c.due<=t).sort((a,b)=>(a.due||'').localeCompare(b.due||''));
-}
-export function review(k,grade){ // 0 again, 1 good, 2 easy
-  const c=store.s.cards[k];if(!c)return;
-  c.reps=(c.reps||0)+1;
-  if(grade===0){c.box=Math.max(0,c.box-1);c.lapses=(c.lapses||0)+1;c.due=todayStr();}
-  else{
-    c.box=Math.min(IV.length-1,c.box+(grade===2?2:1));
-    const d=new Date();d.setDate(d.getDate()+IV[c.box]);
-    c.due=d.toLocaleDateString('sv-SE');
-  }
-  store.save();addXp(grade===0?1:2);
-}
+export function removeCard(k){delete srs().w[k];store.save();}
+export function wordState(k){return srs().w[k]||null;}
+export const allCards=()=>Object.entries(srs().w).map(([k,v])=>({k,...v}));
+
 export function cardStats(){
-  const t=todayStr();
-  const all=allCards();
-  const due=all.filter(c=>!c.due||c.due<=t).length;
-  const known=all.filter(c=>c.box>=3).length;
-  return {total:all.length,due,known};
+  const x=srs(),t=today();
+  const all=Object.values(x.w);
+  return {
+    total:all.length,
+    due:all.filter(c=>c.d<=t).length,
+    known:all.filter(c=>c.b>=KNOWN_BOX).length,
+    learning:all.filter(c=>c.b>0&&c.b<KNOWN_BOX).length
+  };
+}
+export function leeches(n=8){
+  return allCards().filter(c=>(c.l||0)>=2)
+    .sort((a,b)=>(b.l-a.l)||((a.d||'').localeCompare(b.d||'')))
+    .slice(0,n);
+}
+
+/* ---------- the daily queue ---------- */
+/* due words first (oldest due date, most-missed first), then today's new
+   words, interleaved 3 due : 1 new so the session never feels like two
+   different sessions stapled together. */
+export function plan(deck){
+  const x=srs(),t=today(),day=dayState();
+  const due=[],fresh=[];
+  for(const c of deck.words){
+    const r=x.w[c.k];
+    if(!r){fresh.push(c.k);continue;}
+    if(r.d<=t)due.push({k:c.k,d:r.d,l:r.l||0});
+  }
+  due.sort((a,b)=>(a.d<b.d?-1:a.d>b.d?1:0)||(b.l-a.l));
+  const quota=Math.max(0,(x.cfg.fresh||8)-(day.intro||0));
+  const queue=[];let di=0,fi=0;
+  const nd=due.map(d=>d.k),nf=fresh.slice(0,quota);
+  while(di<nd.length||fi<nf.length){
+    for(let i=0;i<3&&di<nd.length;i++)queue.push(nd[di++]);
+    if(fi<nf.length)queue.push(nf[fi++]);
+  }
+  return {queue,due:nd,fresh:nf,quota};
+}
+
+/* the session is a snapshot, so a reload resumes where the learner stopped */
+export function session(deck){
+  const x=srs(),t=today();
+  if(x.ses&&x.ses.date===t&&x.ses.i<x.ses.q.length)return x.ses;
+  const p=plan(deck);
+  x.ses={date:t,q:p.queue,i:0,due:p.due.length,fresh:p.fresh.length,knew:0,again:0};
+  store.save();
+  return x.ses;
+}
+export function dropSession(){srs().ses=null;store.save();}
+
+/* answer(key, knew) — the only input the engine takes */
+export function answer(key,knew){
+  const x=srs(),t=today(),day=dayState();
+  let w=x.w[key];
+  const isNew=!w;
+  if(!w)w=x.w[key]={b:0,d:t,r:0,l:0,s:'',intro:t};
+  w.r=(w.r||0)+1;w.s=t;
+  if(knew){
+    w.b=Math.min(MAXBOX,(w.b||0)+1);
+    w.d=addDays(IV[w.b]);
+  }else{
+    w.l=(w.l||0)+1;w.b=0;w.d=t;         // relearn from the bottom, back today
+  }
+  day.done++; if(knew)day.knew++; else day.again++;
+  if(isNew||w.intro===t&&w.r===1)day.intro=(day.intro||0)+1;
+  const ses=x.ses;
+  if(ses&&ses.date===t){
+    if(!knew){                            // show it again later in this session
+      const at=Math.min(ses.q.length,ses.i+1+REQUEUE_GAP);
+      ses.q.splice(at,0,key);
+    }
+    if(knew)ses.knew=(ses.knew||0)+1;else ses.again=(ses.again||0)+1;
+    ses.i++;
+  }
+  addXp(knew?2:1);                        // xp + streak + badges come from core
+  store.save();
+  return {box:w.b,due:w.d,next:IV[w.b],isNew};
+}
+
+/* ---------- progress ---------- */
+/* Coverage counts entries, the way the site counts words: 817 dictionary
+   entries + 768 lesson vocabulary entries = 1585. A word that sits in both a
+   level and the dictionary counts once in each bucket, because it is part of
+   both sets. The review deck itself holds one card per unique word. */
+export function coverage(deck){
+  const x=srs();
+  const known=k=>{const w=x.w[k];return !!w&&w.b>=KNOWN_BOX;};
+  const learning=k=>{const w=x.w[k];return !!w&&w.b>0&&w.b<KNOWN_BOX;};
+  const tally=keys=>{
+    let k=0,l=0;
+    for(const key of keys){if(known(key))k++;else if(learning(key))l++;}
+    return {entries:keys.length,known:k,learning:l,fresh:keys.length-k-l};
+  };
+  const levels=deck.levels.map(b=>({...tally(b.keys),id:b.id,name:b.name}));
+  const themes=deck.themes.map(b=>({...tally(b.keys),id:b.id,name:b.name}));
+  const sum=(a,f)=>a.reduce((n,b)=>n+b[f],0);
+  const words=deck.words.filter(w=>{const r=x.w[w.k];return !!r&&r.b>=KNOWN_BOX;}).length;
+  return {levels,themes,total:deck.total,unique:deck.unique,words,
+    known:sum(levels,'known'),learning:sum(levels,'learning'),fresh:sum(levels,'fresh')};
 }

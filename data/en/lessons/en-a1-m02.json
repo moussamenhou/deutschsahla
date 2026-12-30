@@ -1,0 +1,479 @@
+{
+ "id": "en-a1-m02",
+ "level": "en-a1",
+ "lessons": [
+  {
+   "id": "en-a1-m02-l1",
+   "title": "الأرقام والهاتف",
+   "de": "Numbers and phone numbers",
+   "minutes": 15,
+   "goals": [
+    "تعد من 0 حتى 100 بالإنجليزية",
+    "تعطي رقم التيليفون ديالك كلمة بكلمة",
+    "تسأل على العمر بـ How old are you?"
+   ],
+   "vocab": [
+    {
+     "de": "one",
+     "ar": "واحد",
+     "pl": "",
+     "ex": "I have one brother.",
+     "exAr": "عندي خو واحد."
+    },
+    {
+     "de": "ten",
+     "ar": "عشرة",
+     "pl": "",
+     "ex": "Ten students are here.",
+     "exAr": "عشرة طلبة هنا."
+    },
+    {
+     "de": "twenty",
+     "ar": "عشرين",
+     "pl": "",
+     "ex": "My sister is twenty.",
+     "exAr": "خوتي عندها عشرين."
+    },
+    {
+     "de": "hundred",
+     "ar": "مية",
+     "pl": "hundreds",
+     "ex": "The book costs one hundred dirhams.",
+     "exAr": "الكتاب بمية درهم."
+    },
+    {
+     "de": "phone number",
+     "ar": "رقم التيليفون",
+     "pl": "",
+     "ex": "My phone number is 06 12 34 56 78.",
+     "exAr": "رقم التيليفون ديالي هو 06 12 34 56 78."
+    },
+    {
+     "de": "how old",
+     "ar": "شحال فالعمر",
+     "pl": "",
+     "ex": "How old are you?",
+     "exAr": "شحال عندك فالعمر؟"
+    },
+    {
+     "de": "year",
+     "ar": "عام / سنة",
+     "pl": "years",
+     "ex": "I am twenty years old.",
+     "exAr": "عندي عشرين عام."
+    },
+    {
+     "de": "number",
+     "ar": "رقم",
+     "pl": "numbers",
+     "ex": "What is your number?",
+     "exAr": "شنو الرقم ديالك؟"
+    }
+   ],
+   "grammar": {
+    "title": "الأرقام وطريقة النطق ديالها",
+    "body": "الأرقام من 0 حتى 12 خاصك تحفظهم: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve. من 13 حتى 19 كيزيد -teen: thirteen, fourteen … nineteen. والعشرات كتسالي بـ -ty: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. ومية = one hundred.",
+    "table": {
+     "cols": [
+      "الرقم",
+      "بالإنجليزية",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "0",
+       "zero (ولا oh فالتيليفون)",
+       "فالتيليفون كتقال oh"
+      ],
+      [
+       "13 / 30",
+       "thirteen / thirty",
+       "-teen عام، -ty عشرات"
+      ],
+      [
+       "21",
+       "twenty-one",
+       "شرطة صغيرة فالوسط"
+      ],
+      [
+       "100",
+       "one hundred",
+       "بلا s"
+      ],
+      [
+       "06 12 34",
+       "oh six, one two, three four",
+       "التيليفون كيتقرا رقم برقم"
+      ]
+     ]
+    },
+    "tip": "رقم التيليفون كيتقرا رقم برقم، ماشي كرقم كامل. و 0 فالتيليفون كتقراه oh ماشي zero.",
+    "examples": [
+     {
+      "de": "My phone number is oh six, one two, three four.",
+      "ar": "رقم التيليفون ديالي هو 06 12 34."
+     },
+     {
+      "de": "I am twenty years old.",
+      "ar": "عندي عشرين عام."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Clerk",
+     "de": "Good morning. What is your phone number?",
+     "ar": "صباح الخير. شنو رقم التيليفون ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "It is oh six, one two, three four, five six.",
+     "ar": "هو 06 12 34 56."
+    },
+    {
+     "who": "Clerk",
+     "de": "Sorry, again please. Slowly.",
+     "ar": "سوري، عاود عافاك. بشوية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Oh six. One two. Three four. Five six.",
+     "ar": "06. 12. 34. 56."
+    },
+    {
+     "who": "Clerk",
+     "de": "Thank you. And how old are you?",
+     "ar": "شكرا. وشحال عندك فالعمر؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "I am twenty years old.",
+     "ar": "عندي عشرين عام."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„12“ بالإنجليزية هي:",
+     "opts": [
+      "⁦twenty⁩",
+      "⁦twelve⁩",
+      "⁦two⁩"
+     ],
+     "a": 1,
+     "why": "twelve = 12، و twenty = 20."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My sister is twenty ___ old. (⁩عام)",
+     "a": "years",
+     "why": "years old = فالعمر، ودايمًا بالجمع."
+    },
+    {
+     "type": "mcq",
+     "q": "كيفاش كتقرا 0 فالتيليفون؟",
+     "opts": [
+      "⁦zero⁩",
+      "⁦oh⁩",
+      "⁦nothing⁩"
+     ],
+     "a": 1,
+     "why": "فالتيليفون 0 كتقرا oh."
+    },
+    {
+     "type": "fill",
+     "q": "⁦Three + four = ___ (⁩اكتب الرقم بالحروف)",
+     "a": "seven",
+     "why": "3 + 4 = 7 = seven."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: شحال عندك فالعمر؟",
+     "a": "How old are you?",
+     "why": "How old + are + you."
+    },
+    {
+     "type": "listen",
+     "q": "سمع الرقم واختار اللي سمعتي",
+     "say": "My phone number is oh six, one two, three four.",
+     "opts": [
+      "06 21 34",
+      "06 12 34",
+      "16 12 43"
+     ],
+     "a": 1,
+     "why": "oh six, one two, three four = 06 12 34."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„40“ بالإنجليزية هي:",
+     "opts": [
+      "⁦fourteen⁩",
+      "⁦forty⁩",
+      "⁦fourty⁩"
+     ],
+     "a": 1,
+     "why": "forty بلا u، و fourteen = 14."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„nineteen“⁩ هو:",
+     "opts": [
+      "19",
+      "90",
+      "9"
+     ],
+     "a": 0,
+     "why": "-teen من 13 حتى 19."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„I am ___ years old.“⁩",
+     "opts": [
+      "⁦twenty-one⁩",
+      "⁦twenty one years⁩",
+      "⁦twenty and one⁩"
+     ],
+     "a": 0,
+     "why": "21 = twenty-one بشرطة."
+    }
+   ]
+  },
+  {
+   "id": "en-a1-m02-l2",
+   "title": "الساعة والمواعيد",
+   "de": "What time is it?",
+   "minutes": 15,
+   "goals": [
+    "تقرا الساعة بالإنجليزية (o'clock, half past, quarter past)",
+    "تحكي على أيام الأسبوع والشهور",
+    "تستعمل at / on / in مع الوقت والتاريخ"
+   ],
+   "vocab": [
+    {
+     "de": "o'clock",
+     "ar": "بالضبط (فالساعة)",
+     "pl": "",
+     "ex": "The class starts at nine o'clock.",
+     "exAr": "الحصة كتبدا فالتسعة بالضبط."
+    },
+    {
+     "de": "half past",
+     "ar": "والنص (9:30)",
+     "pl": "",
+     "ex": "I have a meeting at half past ten.",
+     "exAr": "عندي اجتماع فنص وعشرة."
+    },
+    {
+     "de": "quarter past",
+     "ar": "وربع (9:15)",
+     "pl": "",
+     "ex": "The train leaves at quarter past six.",
+     "exAr": "الطرين كيخرج فالستة والربع."
+    },
+    {
+     "de": "Monday",
+     "ar": "الاثنين",
+     "pl": "Mondays",
+     "ex": "On Monday I work in the morning.",
+     "exAr": "نهار الاثنين كنخدم فالصباح."
+    },
+    {
+     "de": "week",
+     "ar": "الأسبوع",
+     "pl": "weeks",
+     "ex": "There are seven days in a week.",
+     "exAr": "كاينين سبعة أيام فالأسبوع."
+    },
+    {
+     "de": "month",
+     "ar": "الشهر",
+     "pl": "months",
+     "ex": "January is the first month.",
+     "exAr": "يناير هو أول شهر."
+    },
+    {
+     "de": "today",
+     "ar": "اليوم",
+     "pl": "",
+     "ex": "Today is Friday.",
+     "exAr": "اليوم الجمعة."
+    },
+    {
+     "de": "appointment",
+     "ar": "موعد",
+     "pl": "appointments",
+     "ex": "I have an appointment at two o'clock.",
+     "exAr": "عندي موعد فالجوج."
+    }
+   ],
+   "grammar": {
+    "title": "الساعة وحروف الوقت at / on / in",
+    "body": "باش تسأل على الساعة: What time is it? وكتجاوب: It is nine o'clock. النص ساعة = half past nine، والربع = quarter past nine، و«إلا ربع» = quarter to ten. وحروف الوقت: at للساعة، on لليوم، in للشهر وللعام.",
+    "table": {
+     "cols": [
+      "الحرف",
+      "مع شنو",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "at",
+       "الساعة",
+       "at 9 o'clock, at half past six"
+      ],
+      [
+       "on",
+       "اليوم والتاريخ",
+       "on Monday, on 5 May"
+      ],
+      [
+       "in",
+       "الشهر / العام / الصباح والمسا",
+       "in July, in 2027, in the morning"
+      ],
+      [
+       "—",
+       "بدون حرف",
+       "this morning, next week"
+      ]
+     ]
+    },
+    "tip": "ما تقولش in Monday ولا at the morning. اليوم دايمًا on، والساعة دايمًا at. وفالصباح in the morning، ولكن نهار الاثنين فالصباح = on Monday morning.",
+    "examples": [
+     {
+      "de": "What time is it? — It is half past eight.",
+      "ar": "شنو الساعة؟ — الثمانية والنص."
+     },
+     {
+      "de": "I have an appointment on Tuesday at ten o'clock.",
+      "ar": "عندي موعد نهار الثلاثاء فالعشرة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Excuse me, what time is it?",
+     "ar": "سمح ليا، شنو الساعة؟"
+    },
+    {
+     "who": "Anna",
+     "de": "It is half past nine.",
+     "ar": "التسعة والنص."
+    },
+    {
+     "who": "Youssef",
+     "de": "Thank you. My appointment is at ten o'clock.",
+     "ar": "شكرا. الموعد ديالي فالعشرة."
+    },
+    {
+     "who": "Anna",
+     "de": "Today is Monday, yes? The office opens at nine.",
+     "ar": "اليوم الاثنين، صحيح؟ الإدارة كتحل فالتسعة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Perfect. I have half an hour.",
+     "ar": "زوين. عندي نص ساعة."
+    },
+    {
+     "who": "Anna",
+     "de": "There is a cafe over there. See you later!",
+     "ar": "كاين قهوة لهيه. نتلاقاو من بعد!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„9:30“ كتقرا:",
+     "opts": [
+      "⁦half past nine⁩",
+      "⁦quarter past nine⁩",
+      "⁦nine to half⁩"
+     ],
+     "a": 0,
+     "why": "half past = والنص."
+    },
+    {
+     "type": "fill",
+     "q": "⁦I have a meeting ___ Monday. (⁩حرف اليوم)",
+     "a": "on",
+     "why": "الأيام دايمًا بـ on."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„The class starts ___ nine o'clock.“⁩",
+     "opts": [
+      "⁦on⁩",
+      "⁦in⁩",
+      "⁦at⁩"
+     ],
+     "a": 2,
+     "why": "الساعة دايمًا بـ at."
+    },
+    {
+     "type": "fill",
+     "q": "⁦My birthday is ___ May. (⁩حرف الشهر)",
+     "a": "in",
+     "why": "الشهور بـ in."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: شنو الساعة؟",
+     "a": "What time is it?",
+     "why": "What time + is + it."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الساعة",
+     "say": "The train leaves at quarter past six.",
+     "opts": [
+      "6:15",
+      "6:45",
+      "5:15"
+     ],
+     "a": 0,
+     "why": "quarter past six = الستة والربع = 6:15."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "⁦„quarter to ten“ =⁩",
+     "opts": [
+      "9:45",
+      "10:15",
+      "10:45"
+     ],
+     "a": 0,
+     "why": "quarter to = إلا ربع، يعني 9:45."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„___ the morning I drink coffee.“⁩",
+     "opts": [
+      "⁦On⁩",
+      "⁦At⁩",
+      "⁦In⁩"
+     ],
+     "a": 2,
+     "why": "in the morning."
+    },
+    {
+     "type": "mcq",
+     "q": "⁦„Today ___ Friday.“⁩",
+     "opts": [
+      "⁦is⁩",
+      "⁦are⁩",
+      "⁦am⁩"
+     ],
+     "a": 0,
+     "why": "today + is."
+    }
+   ]
+  }
+ ]
+}
