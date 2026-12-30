@@ -1,0 +1,2984 @@
+[
+{
+"de": "bonjour",
+"ar": "أهلا / صباح الخير",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "bonsoir",
+"ar": "مسا الخير",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "salut",
+"ar": "سلام (بين الأصحاب)",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "au revoir",
+"ar": "بالسلامة",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "à bientôt",
+"ar": "حتى قريب",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "à demain",
+"ar": "حتى غدا",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "bonne nuit",
+"ar": "تصبح على خير",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "merci",
+"ar": "شكرا",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "merci beaucoup",
+"ar": "شكرا بزاف",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "de rien",
+"ar": "بلا جميل",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "s'il vous plaît",
+"ar": "عافاك (رسمي)",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "s'il te plaît",
+"ar": "عافاك (مع صاحبك)",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "pardon",
+"ar": "سمح ليا",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "excusez-moi",
+"ar": "سمح ليا (رسمي)",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "enchanté",
+"ar": "متشرف",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "bienvenue",
+"ar": "مرحبا",
+"pl": "",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "oui",
+"ar": "إيه",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "non",
+"ar": "لا",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "d'accord",
+"ar": "واخا / متفق",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "peut-être",
+"ar": "يمكن",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "madame",
+"ar": "مدام",
+"pl": "mesdames",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "monsieur",
+"ar": "سيد",
+"pl": "messieurs",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "mademoiselle",
+"ar": "آنسة",
+"pl": "mesdemoiselles",
+"theme": "greet",
+"pos": "interj"
+},
+{
+"de": "je m'appelle",
+"ar": "سميتي",
+"pl": "",
+"theme": "greet",
+"pos": "verb"
+},
+{
+"de": "comment vous appelez-vous ?",
+"ar": "شنو سميتكم؟",
+"pl": "",
+"theme": "greet",
+"pos": "q"
+},
+{
+"de": "comment tu t'appelles ?",
+"ar": "شنو سميتك؟",
+"pl": "",
+"theme": "greet",
+"pos": "q"
+},
+{
+"de": "comment ça va ?",
+"ar": "كيفاش راك؟",
+"pl": "",
+"theme": "greet",
+"pos": "q"
+},
+{
+"de": "ça va bien",
+"ar": "بخير",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "ça va mal",
+"ar": "ماشي مزيان",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "comme ci comme ça",
+"ar": "لا باس لا خاس",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "et toi ?",
+"ar": "ونتا؟",
+"pl": "",
+"theme": "greet",
+"pos": "q"
+},
+{
+"de": "je suis marocain",
+"ar": "أنا مغربي",
+"pl": "",
+"theme": "people",
+"pos": "phrase"
+},
+{
+"de": "je viens de",
+"ar": "أنا من",
+"pl": "",
+"theme": "greet",
+"pos": "verb"
+},
+{
+"de": "un",
+"ar": "واحد",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "deux",
+"ar": "جوج",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "trois",
+"ar": "تلاتة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "quatre",
+"ar": "أربعة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "cinq",
+"ar": "خمسة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "six",
+"ar": "ستة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "sept",
+"ar": "سبعة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "huit",
+"ar": "تمنية",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "neuf",
+"ar": "تسعة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "dix",
+"ar": "عشرة",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "onze",
+"ar": "حداش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "douze",
+"ar": "طناش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "treize",
+"ar": "تلتاش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "quatorze",
+"ar": "ربعتاش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "quinze",
+"ar": "خمستاش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "seize",
+"ar": "ستاش",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "vingt",
+"ar": "عشرين",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "trente",
+"ar": "تلاتين",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "quarante",
+"ar": "ربعين",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "cinquante",
+"ar": "خمسين",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "soixante",
+"ar": "ستين",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "cent",
+"ar": "مية",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "mille",
+"ar": "ألف",
+"pl": "",
+"theme": "numbers",
+"pos": "num"
+},
+{
+"de": "un numéro",
+"ar": "رقم",
+"pl": "des numéros",
+"theme": "numbers",
+"pos": "n"
+},
+{
+"de": "premier",
+"ar": "الأول",
+"pl": "première",
+"theme": "numbers",
+"pos": "adj"
+},
+{
+"de": "un homme",
+"ar": "راجل",
+"pl": "des hommes",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "une femme",
+"ar": "مرا",
+"pl": "des femmes",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "un ami",
+"ar": "صاحب",
+"pl": "des amis",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "une amie",
+"ar": "صاحبة",
+"pl": "des amies",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "un enfant",
+"ar": "طفل",
+"pl": "des enfants",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "un voisin",
+"ar": "جار",
+"pl": "des voisins",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "une voisine",
+"ar": "جارة",
+"pl": "des voisines",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "un collègue",
+"ar": "زميل",
+"pl": "des collègues",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un professeur",
+"ar": "أستاذ",
+"pl": "des professeurs",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un étudiant",
+"ar": "طالب",
+"pl": "des étudiants",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "une étudiante",
+"ar": "طالبة",
+"pl": "des étudiantes",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un médecin",
+"ar": "طبيب",
+"pl": "des médecins",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "un ingénieur",
+"ar": "مهندس",
+"pl": "des ingénieurs",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un vendeur",
+"ar": "بيع",
+"pl": "des vendeurs",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "une vendeuse",
+"ar": "باعة",
+"pl": "des vendeuses",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "une personne",
+"ar": "واحد / شخص",
+"pl": "des personnes",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "le père",
+"ar": "الأب",
+"pl": "les pères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "la mère",
+"ar": "الأم",
+"pl": "les mères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "le frère",
+"ar": "الخو",
+"pl": "les frères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "la sœur",
+"ar": "الخوت",
+"pl": "les sœurs",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "les parents",
+"ar": "الوالدين",
+"pl": "",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "le fils",
+"ar": "الولد",
+"pl": "les fils",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "la fille",
+"ar": "البنت",
+"pl": "les filles",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "un frère",
+"ar": "خو",
+"pl": "des frères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "les enfants",
+"ar": "الدراري",
+"pl": "",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "un oncle",
+"ar": "عم / خال",
+"pl": "des oncles",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "une tante",
+"ar": "عمة / خالة",
+"pl": "des tantes",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "un cousin",
+"ar": "ولد العم",
+"pl": "des cousins",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "une cousine",
+"ar": "بنت العم",
+"pl": "des cousines",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "le mari",
+"ar": "الراجل (الزوج)",
+"pl": "les maris",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "un grand-père",
+"ar": "الجد",
+"pl": "des grands-pères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "une grand-mère",
+"ar": "الجدة",
+"pl": "des grands-mères",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "un bébé",
+"ar": "بيبي",
+"pl": "des bébés",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "une heure",
+"ar": "ساعة",
+"pl": "des heures",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "une minute",
+"ar": "دقيقة",
+"pl": "des minutes",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "le matin",
+"ar": "الصباح",
+"pl": "les matins",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "l'après-midi",
+"ar": "الزوال",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "le soir",
+"ar": "الليل (المسا)",
+"pl": "les soirs",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "la nuit",
+"ar": "الليل",
+"pl": "les nuits",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "midi",
+"ar": "النص النهار",
+"pl": "",
+"theme": "time",
+"pos": "phrase"
+},
+{
+"de": "minuit",
+"ar": "النص الليل",
+"pl": "",
+"theme": "time",
+"pos": "phrase"
+},
+{
+"de": "aujourd'hui",
+"ar": "اليوم",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "demain",
+"ar": "غدا",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "hier",
+"ar": "البارح",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "maintenant",
+"ar": "دابا",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "tôt",
+"ar": "بكري",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "tard",
+"ar": "بالعشية / متأخر",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "une semaine",
+"ar": "سيمانة",
+"pl": "des semaines",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "un mois",
+"ar": "شهر",
+"pl": "des mois",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "une année",
+"ar": "عام",
+"pl": "des années",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "le week-end",
+"ar": "نهاية السيمانة",
+"pl": "les week-ends",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "la semaine prochaine",
+"ar": "السيمانة الجاية",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "quelle heure est-il ?",
+"ar": "شحال فالساعة؟",
+"pl": "",
+"theme": "time",
+"pos": "q"
+},
+{
+"de": "il est une heure",
+"ar": "الساعة واحدة",
+"pl": "",
+"theme": "time",
+"pos": "phrase"
+},
+{
+"de": "et quart",
+"ar": "والربع",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "et demie",
+"ar": "والنص",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "moins le quart",
+"ar": "الا ربع",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "lundi",
+"ar": "الاثنين",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "mardi",
+"ar": "الثلاثاء",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "mercredi",
+"ar": "الأربعاء",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "jeudi",
+"ar": "الخميس",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "vendredi",
+"ar": "الجمعة",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "samedi",
+"ar": "السبت",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "dimanche",
+"ar": "الأحد",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "janvier",
+"ar": "يناير",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "février",
+"ar": "فبراير",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "mars",
+"ar": "مارس",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "avril",
+"ar": "أبريل",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "mai",
+"ar": "ماي",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "juin",
+"ar": "يونيو",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "juillet",
+"ar": "يوليوز",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "août",
+"ar": "غشت",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "septembre",
+"ar": "شتنبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "octobre",
+"ar": "أكتوبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "novembre",
+"ar": "نونبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "décembre",
+"ar": "دجنبر",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "le pain",
+"ar": "الخبز",
+"pl": "les pains",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le lait",
+"ar": "الحليب",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "l'eau",
+"ar": "الماء",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le thé",
+"ar": "أتاي",
+"pl": "les thés",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le café",
+"ar": "القهوة",
+"pl": "les cafés",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le sucre",
+"ar": "السكر",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le sel",
+"ar": "الملح",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le poisson",
+"ar": "الحوت",
+"pl": "les poissons",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "la viande",
+"ar": "اللحم",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le poulet",
+"ar": "الدجاج",
+"pl": "les poulets",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "les légumes",
+"ar": "الخضرة",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "les fruits",
+"ar": "الفواكه",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une tomate",
+"ar": "طماطم",
+"pl": "des tomates",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une pomme de terre",
+"ar": "بطاطا",
+"pl": "des pommes de terre",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "un oignon",
+"ar": "بصلة",
+"pl": "des oignons",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le riz",
+"ar": "الروز",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le couscous",
+"ar": "الكسكس",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une orange",
+"ar": "ليمونة",
+"pl": "des oranges",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une banane",
+"ar": "بنان",
+"pl": "des bananes",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le fromage",
+"ar": "الفرماج",
+"pl": "les fromages",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "un œuf",
+"ar": "بيضة",
+"pl": "des œufs",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "l'huile",
+"ar": "الزيت",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le petit-déjeuner",
+"ar": "الفطور",
+"pl": "les petits-déjeuners",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le déjeuner",
+"ar": "الغدا",
+"pl": "les déjeuners",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le dîner",
+"ar": "العشا",
+"pl": "les dîners",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une boisson",
+"ar": "مشروب",
+"pl": "des boissons",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "un plat",
+"ar": "طبق",
+"pl": "des plats",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le menu",
+"ar": "المنيو",
+"pl": "les menus",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "l'addition",
+"ar": "الفاتورة",
+"pl": "les additions",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le restaurant",
+"ar": "الريستو",
+"pl": "les restaurants",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une table",
+"ar": "طابلة",
+"pl": "des tables",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une table pour deux",
+"ar": "طابلة لجوج",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le jus",
+"ar": "العصير",
+"pl": "les jus",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "une glace",
+"ar": "گلاس",
+"pl": "des glaces",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "la soupe",
+"ar": "الحريرة / الشوربة",
+"pl": "les soupes",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "le poivre",
+"ar": "الابزار",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "je voudrais",
+"ar": "بغيت (بأدب)",
+"pl": "",
+"theme": "food",
+"pos": "verb"
+},
+{
+"de": "c'est combien",
+"ar": "بشحال",
+"pl": "",
+"theme": "shop",
+"pos": "q"
+},
+{
+"de": "sans",
+"ar": "بلا",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "avec",
+"ar": "مع",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "manger",
+"ar": "ياكل",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "boire",
+"ar": "يشرب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "prendre",
+"ar": "ياخد",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "commander",
+"ar": "يطلب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "le marché",
+"ar": "السوق",
+"pl": "les marchés",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "un magasin",
+"ar": "حانوت",
+"pl": "des magasins",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "le prix",
+"ar": "الثمن",
+"pl": "les prix",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "la monnaie",
+"ar": "الصرف",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "acheter",
+"ar": "يشري",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "payer",
+"ar": "يخلص",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "cher",
+"ar": "غالي",
+"pl": "chère",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "pas cher",
+"ar": "ماشي غالي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "un kilo",
+"ar": "كيلو",
+"pl": "des kilos",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "un litre",
+"ar": "ليتر",
+"pl": "des litres",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "une bouteille",
+"ar": "قربة",
+"pl": "des bouteilles",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "un sac",
+"ar": "ساك",
+"pl": "des sacs",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "l'argent",
+"ar": "الفلوس",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "une carte",
+"ar": "كارط",
+"pl": "des cartes",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "combien ça coûte ?",
+"ar": "بشحال هادا؟",
+"pl": "",
+"theme": "shop",
+"pos": "q"
+},
+{
+"de": "gratuit",
+"ar": "مجاني",
+"pl": "gratuite",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "un vêtement",
+"ar": "حاجة ديال اللبس",
+"pl": "des vêtements",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "une chemise",
+"ar": "قميجة",
+"pl": "des chemises",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "un pantalon",
+"ar": "سروال",
+"pl": "des pantalons",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "une robe",
+"ar": "روب",
+"pl": "des robes",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "des chaussures",
+"ar": "صبابط",
+"pl": "",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "un manteau",
+"ar": "مانطو",
+"pl": "des manteaux",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "un pull",
+"ar": "پولوفير",
+"pl": "des pulls",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "une casquette",
+"ar": "كاسكيطة",
+"pl": "des casquettes",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "la maison",
+"ar": "الدار",
+"pl": "les maisons",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "un appartement",
+"ar": "أبارتمان",
+"pl": "des appartements",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une chambre",
+"ar": "بيت",
+"pl": "des chambres",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une cuisine",
+"ar": "كوينة",
+"pl": "des cuisines",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une salle de bain",
+"ar": "حمام",
+"pl": "des salles de bain",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une porte",
+"ar": "باب",
+"pl": "des portes",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une fenêtre",
+"ar": "شرجم",
+"pl": "des fenêtres",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une chaise",
+"ar": "شالية",
+"pl": "des chaises",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "un lit",
+"ar": "ناموسية / سرير",
+"pl": "des lits",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "une clé",
+"ar": "ساروت",
+"pl": "des clés",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "le salon",
+"ar": "الصالون",
+"pl": "les salons",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "le jardin",
+"ar": "الجنينة",
+"pl": "les jardins",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "la rue",
+"ar": "الزقاق",
+"pl": "les rues",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "les amis",
+"ar": "الأصحاب",
+"pl": "",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "des livres",
+"ar": "كتب",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "le travail",
+"ar": "الخدمة",
+"pl": "les travaux",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un bureau",
+"ar": "مكتب",
+"pl": "des bureaux",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "une entreprise",
+"ar": "شركة",
+"pl": "des entreprises",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un patron",
+"ar": "شيخ الخدمة",
+"pl": "des patrons",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un salaire",
+"ar": "الشهرية",
+"pl": "des salaires",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "travailler",
+"ar": "يخدم",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "un entretien",
+"ar": "مقابلة",
+"pl": "des entretiens",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un contrat",
+"ar": "كونترا",
+"pl": "des contrats",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "un métier",
+"ar": "مهنة",
+"pl": "des métiers",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "l'école",
+"ar": "المدرسة",
+"pl": "les écoles",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "une classe",
+"ar": "قسم",
+"pl": "des classes",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un livre",
+"ar": "كتاب",
+"pl": "des livres",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un cahier",
+"ar": "كتاب ديال الكتابة",
+"pl": "des cahiers",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un stylo",
+"ar": "ستيلو",
+"pl": "des stylos",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "une leçon",
+"ar": "درس",
+"pl": "des leçons",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un exercice",
+"ar": "تمرين",
+"pl": "des exercices",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "la grammaire",
+"ar": "القواعد",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un mot",
+"ar": "كلمة",
+"pl": "des mots",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "une langue",
+"ar": "لغة",
+"pl": "des langues",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "apprendre",
+"ar": "يتعلم",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "étudier",
+"ar": "يقرا",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "un examen",
+"ar": "امتحان",
+"pl": "des examens",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "un professeur de français",
+"ar": "أستاذ الفرنسية",
+"pl": "des professeurs de français",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "la ville",
+"ar": "المدينة",
+"pl": "les villes",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "une place",
+"ar": "ساحة",
+"pl": "des places",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "une banque",
+"ar": "بنكة",
+"pl": "des banques",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "la poste",
+"ar": "البوسطة",
+"pl": "",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "la gare",
+"ar": "محطة القطار",
+"pl": "les gares",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "un bus",
+"ar": "طوبيس",
+"pl": "des bus",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "un train",
+"ar": "تران",
+"pl": "des trains",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "une voiture",
+"ar": "طوموبيل",
+"pl": "des voitures",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "un taxi",
+"ar": "طاكسي",
+"pl": "des taxis",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "un aéroport",
+"ar": "مطار",
+"pl": "des aéroports",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "la pharmacie",
+"ar": "الصيدلية",
+"pl": "les pharmacies",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "un hôpital",
+"ar": "سبيطار",
+"pl": "des hôpitaux",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "le centre",
+"ar": "المركز",
+"pl": "les centres",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "à droite",
+"ar": "على اليمين",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "à gauche",
+"ar": "على اليسار",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "tout droit",
+"ar": "نيشان",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "près de",
+"ar": "قريب من",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "loin de",
+"ar": "بعيد من",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "en face de",
+"ar": "قبالة",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "derrière",
+"ar": "من ورا",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "devant",
+"ar": "قدام",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "à côté de",
+"ar": "حدا",
+"pl": "",
+"theme": "dir",
+"pos": "prep"
+},
+{
+"de": "ici",
+"ar": "هنا",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "là-bas",
+"ar": "هناك",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "tout près",
+"ar": "قريب بزاف",
+"pl": "",
+"theme": "dir",
+"pos": "adv"
+},
+{
+"de": "il fait beau",
+"ar": "الطقس زوين",
+"pl": "",
+"theme": "weather",
+"pos": "verb"
+},
+{
+"de": "il fait froid",
+"ar": "كاين البرد",
+"pl": "",
+"theme": "weather",
+"pos": "verb"
+},
+{
+"de": "il fait chaud",
+"ar": "كاين السخانة",
+"pl": "",
+"theme": "weather",
+"pos": "verb"
+},
+{
+"de": "il pleut",
+"ar": "كتشتي",
+"pl": "",
+"theme": "weather",
+"pos": "verb"
+},
+{
+"de": "il neige",
+"ar": "كتثلج",
+"pl": "",
+"theme": "weather",
+"pos": "verb"
+},
+{
+"de": "le soleil",
+"ar": "الشمس",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "la pluie",
+"ar": "الشتا",
+"pl": "les pluies",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "le vent",
+"ar": "الريح",
+"pl": "les vents",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "la neige",
+"ar": "التلج",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "le ciel",
+"ar": "السما",
+"pl": "les ciels",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "un parapluie",
+"ar": "شمسية",
+"pl": "des parapluies",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "la température",
+"ar": "الحرارة",
+"pl": "les températures",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "grand",
+"ar": "كبير",
+"pl": "grande",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "petit",
+"ar": "صغير",
+"pl": "petite",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "petite",
+"ar": "صغيرة",
+"pl": "petit",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "beau",
+"ar": "زوين",
+"pl": "belle",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "nouveau",
+"ar": "جديد",
+"pl": "nouvelle",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "vieux",
+"ar": "قديم / كبير فالعمر",
+"pl": "vieille",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "jeune",
+"ar": "صغير فالعمر",
+"pl": "jeune",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "bon",
+"ar": "مزيان",
+"pl": "bonne",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "mauvais",
+"ar": "خايب",
+"pl": "mauvaise",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "chaud",
+"ar": "سخون",
+"pl": "chaude",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "froid",
+"ar": "بارد",
+"pl": "froide",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "facile",
+"ar": "ساهل",
+"pl": "facile",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "difficile",
+"ar": "صعيب",
+"pl": "difficile",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "content",
+"ar": "فرحان",
+"pl": "contente",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "fatigué",
+"ar": "عيان",
+"pl": "fatiguée",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "rapide",
+"ar": "سريع",
+"pl": "rapide",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "lent",
+"ar": "بطيء",
+"pl": "lente",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "propre",
+"ar": "نقي",
+"pl": "propre",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "plein",
+"ar": "عامر",
+"pl": "pleine",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "important",
+"ar": "مهم",
+"pl": "importante",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "parler",
+"ar": "يهدر",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "habiter",
+"ar": "يسكن",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "aimer",
+"ar": "يحب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "regarder",
+"ar": "يتفرج",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "écouter",
+"ar": "يسمع",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "arriver",
+"ar": "يوصل",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "aller",
+"ar": "يمشي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "venir",
+"ar": "يجي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "faire",
+"ar": "يدير",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "dire",
+"ar": "يقول",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "voir",
+"ar": "يشوف",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "vouloir",
+"ar": "يبغي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "pouvoir",
+"ar": "يقدر",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "savoir",
+"ar": "يعرف",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "connaître",
+"ar": "يعرف (شي حد)",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "commencer",
+"ar": "يبدا",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "finir",
+"ar": "يكمل",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "partir",
+"ar": "يمشي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "rester",
+"ar": "يبقى",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "chercher",
+"ar": "يقلب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "trouver",
+"ar": "يلقى",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "donner",
+"ar": "يعطي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "attendre",
+"ar": "يتسنى",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "aider",
+"ar": "يعاون",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "demander",
+"ar": "يسول",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "répondre",
+"ar": "يجاوب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "comprendre",
+"ar": "يفهم",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "écrire",
+"ar": "يكتب",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "lire",
+"ar": "يقرا",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "dormir",
+"ar": "ينعس",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "ouvrir",
+"ar": "يحل",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "fermer",
+"ar": "يسد",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "se lever",
+"ar": "ينوض",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "se coucher",
+"ar": "ينعس",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "s'appeler",
+"ar": "يتسمى",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "je vais",
+"ar": "غادي / كنمشي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "tu vas",
+"ar": "غادي / كتمشي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "il va",
+"ar": "غادي / كيمشي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "j'ai",
+"ar": "عندي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "tu as",
+"ar": "عندك",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "il a",
+"ar": "عندو",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "nous avons",
+"ar": "عندنا",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "vous avez",
+"ar": "عندكم",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "ils ont",
+"ar": "عندهم",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "il y a",
+"ar": "كاين",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "voici",
+"ar": "هادا هو",
+"pl": "",
+"theme": "verb",
+"pos": "adv"
+},
+{
+"de": "voilà",
+"ar": "هاداك",
+"pl": "",
+"theme": "verb",
+"pos": "adv"
+},
+{
+"de": "c'est",
+"ar": "هادا / هادي",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "être",
+"ar": "يكون",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "avoir",
+"ar": "عندو / يملك",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "avoir besoin de",
+"ar": "محتاج",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "avoir faim",
+"ar": "جاع",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "avoir soif",
+"ar": "عطشان",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "avoir vingt ans",
+"ar": "عندو عشرين عام",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "où",
+"ar": "فين",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "quand",
+"ar": "إيمتا",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "comment",
+"ar": "كيفاش",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "pourquoi",
+"ar": "علاش",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "qui",
+"ar": "شكون",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "combien",
+"ar": "شحال",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "qu'est-ce que",
+"ar": "شنو",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "est-ce que",
+"ar": "واش",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "quel",
+"ar": "أشمن (مذكر)",
+"pl": "quelle",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "quelle",
+"ar": "أشمن (مؤنث)",
+"pl": "quel",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "combien de",
+"ar": "شحال من",
+"pl": "",
+"theme": "q",
+"pos": "q"
+},
+{
+"de": "et",
+"ar": "و",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "ou",
+"ar": "ولا",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "mais",
+"ar": "ولكن",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "parce que",
+"ar": "حيت",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "donc",
+"ar": "إذن",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "aussi",
+"ar": "حتى هو / زادة",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "alors",
+"ar": "إذن / من بعد",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "puis",
+"ar": "من بعد",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "enfin",
+"ar": "أخيرا",
+"pl": "",
+"theme": "conn",
+"pos": "phrase"
+},
+{
+"de": "à",
+"ar": "فـ / لـ",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "de",
+"ar": "من / ديال",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "dans",
+"ar": "داخل",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "sur",
+"ar": "فوق",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "sous",
+"ar": "تحت",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "pour",
+"ar": "باش / على",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "chez",
+"ar": "عند",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "entre",
+"ar": "بين",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "avant",
+"ar": "قبل",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "après",
+"ar": "من بعد",
+"pl": "",
+"theme": "prep",
+"pos": "prep"
+},
+{
+"de": "ne … pas",
+"ar": "ماشي",
+"pl": "",
+"theme": "verb",
+"pos": "adv"
+},
+{
+"de": "je n'aime pas",
+"ar": "ما كنحبش",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "je ne sais pas",
+"ar": "ما عرفتش",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "il n'y a pas de",
+"ar": "ما كاينش",
+"pl": "",
+"theme": "verb",
+"pos": "verb"
+},
+{
+"de": "ne … jamais",
+"ar": "عمرك ما",
+"pl": "",
+"theme": "verb",
+"pos": "adv"
+},
+{
+"de": "non merci",
+"ar": "لا شكرا",
+"pl": "",
+"theme": "greet",
+"pos": "adv"
+},
+{
+"de": "pas encore",
+"ar": "مازال",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "du tout",
+"ar": "أبدا",
+"pl": "",
+"theme": "verb",
+"pos": "adv"
+},
+{
+"de": "bientôt",
+"ar": "قريب",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "ce soir",
+"ar": "هاد الليل",
+"pl": "",
+"theme": "time",
+"pos": "adv"
+},
+{
+"de": "la tête",
+"ar": "الراس",
+"pl": "les têtes",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "la main",
+"ar": "اليد",
+"pl": "les mains",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "le pied",
+"ar": "الرجل",
+"pl": "les pieds",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "le dos",
+"ar": "الظهر",
+"pl": "les dos",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "le ventre",
+"ar": "الكرش",
+"pl": "les ventres",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "l'œil",
+"ar": "العين",
+"pl": "les yeux",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "malade",
+"ar": "مريض",
+"pl": "malade",
+"theme": "health",
+"pos": "adj"
+},
+{
+"de": "la santé",
+"ar": "الصحة",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "un médicament",
+"ar": "دوا",
+"pl": "des médicaments",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "une ordonnance",
+"ar": "ورقة ديال الدوا",
+"pl": "des ordonnances",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "j'ai mal",
+"ar": "كنحس بالوجع",
+"pl": "",
+"theme": "health",
+"pos": "verb"
+},
+{
+"de": "un voyage",
+"ar": "سفر",
+"pl": "des voyages",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "un billet",
+"ar": "تذكرة",
+"pl": "des billets",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "l'hôtel",
+"ar": "أوتيل",
+"pl": "les hôtels",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "une valise",
+"ar": "فاليزة",
+"pl": "des valises",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "un passeport",
+"ar": "باسبور",
+"pl": "des passeports",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "la plage",
+"ar": "البحر",
+"pl": "les plages",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "la montagne",
+"ar": "الجبل",
+"pl": "les montagnes",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "un pays",
+"ar": "بلاد",
+"pl": "des pays",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "une ville",
+"ar": "مدينة",
+"pl": "des villes",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "le Maroc",
+"ar": "المغرب",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "la France",
+"ar": "فرنسا",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "marocain",
+"ar": "مغربي",
+"pl": "marocaine",
+"theme": "people",
+"pos": "adj"
+},
+{
+"de": "français",
+"ar": "فرنسي",
+"pl": "française",
+"theme": "people",
+"pos": "adj"
+},
+{
+"de": "arabe",
+"ar": "عربي",
+"pl": "arabe",
+"theme": "people",
+"pos": "adj"
+},
+{
+"de": "le français",
+"ar": "الفرنسية",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "l'arabe",
+"ar": "العربية",
+"pl": "",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "tu",
+"ar": "نتا",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "le chat",
+"ar": "القط",
+"pl": "les chats",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "je",
+"ar": "أنا",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "il",
+"ar": "هو",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "elle",
+"ar": "هي",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "nous",
+"ar": "حنا",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "vous",
+"ar": "نتوما",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+},
+{
+"de": "ils",
+"ar": "هوما",
+"pl": "",
+"theme": "greet",
+"pos": "pron"
+}
+]

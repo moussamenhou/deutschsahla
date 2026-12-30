@@ -2,11 +2,11 @@
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
 import {store,norm} from './core.js';
-/* English content lives in data/en/ with exactly the same file names.
+/* English content lives in data/en/ and French in data/fr/, with exactly the same file names.
    The chosen language is a stored setting, so every link keeps working. */
-export const getLang=()=>((store.s&&store.s.lang)==='en')?'en':'de';
-export function setLang(l){const v=l==='en'?'en':'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
-const root=()=>getLang()==='en'?'data/en/':'data/';
+export const getLang=()=>{const l=(store.s&&store.s.lang)||'de';return (l==='en'||l==='fr')?l:'de';};
+export function setLang(l){const v=(l==='en'||l==='fr')?l:'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
+const root=()=>{const l=getLang();return l==='en'?'data/en/':l==='fr'?'data/fr/':'data/';};
 const cache=new Map();
 async function getJSON(path){
   if(cache.has(path))return cache.get(path);

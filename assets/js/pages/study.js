@@ -13,10 +13,10 @@ export async function dictPage(){
   <div class="page">
     <div class="page-head">
       <div class="kicker">القاموس</div>
-      <h1 class="h2">${d.length} كلمة${D.getLang()==='en'?' بالإنجليزية':'، بالنطق الألماني'}</h1>
-      <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معاها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 باش تسمع.':'كل كلمة معاها الجنس ديالها (der/die/das)، الجمع، والترجمة. اضغط 🔊 باش تسمع، و + باش تزيدها للبطاقات.'}</p>
+      <h1 class="h2">${d.length} كلمة${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
+      <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معاها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 باش تسمع.':D.getLang()==='fr'?'كل كلمة معاها الجنس ديالها (le / la)، الجمع، والترجمة. اضغط 🔊 باش تسمع، و + باش تزيدها للبطاقات.':'كل كلمة معاها الجنس ديالها (der/die/das)، الجمع، والترجمة. اضغط 🔊 باش تسمع، و + باش تزيدها للبطاقات.'}</p>
     </div>
-    <div class="searchbar">${ICON.search}<input id="q" placeholder="${D.getLang()==='en'?'قلّب بالإنجليزية ولا بالعربية…':'قلّب بالألمانية ولا بالعربية…'}" autocomplete="off"></div>
+    <div class="searchbar">${ICON.search}<input id="q" placeholder="${D.getLang()==='en'?'قلّب بالإنجليزية ولا بالعربية…':D.getLang()==='fr'?'قلّب بالفرنسية ولا بالعربية…':'قلّب بالألمانية ولا بالعربية…'}" autocomplete="off"></div>
     <div class="filters" id="filters">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
     <div class="row-between" style="margin-top:.6rem"><span class="tiny" id="count">${d.length} كلمة</span>
       <a class="btn btn-sm btn-ghost" href="#/cards">البطاقات ديالي (${cardStats().total})</a></div>

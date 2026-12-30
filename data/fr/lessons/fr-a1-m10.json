@@ -1,0 +1,490 @@
+{
+ "id": "fr-a1-m10",
+ "level": "fr-a1",
+ "lessons": [
+  {
+   "id": "fr-a1-m10-l1",
+   "title": "الطقس والروتين اليومي",
+   "de": "La météo et la routine",
+   "minutes": 16,
+   "goals": [
+    "تهدر على الطقس بـ il fait",
+    "تحكي على نهارك بالأفعال الضمائرية",
+    "تستعمل le matin / l'après-midi / le soir"
+   ],
+   "vocab": [
+    {
+     "de": "il fait beau",
+     "ar": "الطقس زوين",
+     "pl": "",
+     "ex": "Aujourd'hui, il fait beau.",
+     "exAr": "اليوم الطقس زوين."
+    },
+    {
+     "de": "il fait froid",
+     "ar": "كاين البرد",
+     "pl": "",
+     "ex": "En janvier, il fait froid.",
+     "exAr": "فيناير كاين البرد."
+    },
+    {
+     "de": "il pleut",
+     "ar": "كتشتي",
+     "pl": "",
+     "ex": "Il pleut ce matin.",
+     "exAr": "كتشتي هاد الصباح."
+    },
+    {
+     "de": "il neige",
+     "ar": "كتثلج",
+     "pl": "",
+     "ex": "Il neige dans les montagnes.",
+     "exAr": "كتثلج فالجبال."
+    },
+    {
+     "de": "le soleil",
+     "ar": "الشمس",
+     "pl": "",
+     "ex": "Il y a du soleil.",
+     "exAr": "كاينة الشمس."
+    },
+    {
+     "de": "se lever",
+     "ar": "ينوض",
+     "pl": "",
+     "ex": "Je me lève à sept heures.",
+     "exAr": "كنوض فسبعة."
+    },
+    {
+     "de": "se coucher",
+     "ar": "ينعس",
+     "pl": "",
+     "ex": "Je me couche à onze heures.",
+     "exAr": "كنعس فحداش."
+    },
+    {
+     "de": "le travail",
+     "ar": "الخدمة",
+     "pl": "",
+     "ex": "Je vais au travail à huit heures.",
+     "exAr": "كنمشي للخدمة فتمنية."
+    }
+   ],
+   "grammar": {
+    "title": "الطقس والأفعال الضمائرية",
+    "body": "باش تهدر على الطقس كتستعمل il fait / il y a / il pleut: Il fait beau، Il fait froid، Il pleut. و il هنا ماشي شخص، هي صيغة محايدة (بحال «الدنيا كتسقط»). والأفعال الضمائرية بحال se lever كتحتاج ضمير زايد.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "se lever",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "je",
+       "me lève",
+       "كنوض"
+      ],
+      [
+       "tu",
+       "te lèves",
+       "كتنوض"
+      ],
+      [
+       "il / elle",
+       "se lève",
+       "كينوض / كتنوض"
+      ],
+      [
+       "nous",
+       "nous levons",
+       "كنوضو"
+      ],
+      [
+       "vous",
+       "vous levez",
+       "كتنوضو"
+      ],
+      [
+       "ils / elles",
+       "se lèvent",
+       "كينوضو"
+      ]
+     ]
+    },
+    "tip": "se lever كيتقلب فيه الحرف بحال acheter: me lève (è) ولكن nous levons (e). و il fait كتستعمل غير مع الطقس: il fait chaud، il fait froid، il fait beau.",
+    "examples": [
+     {
+      "de": "Il fait chaud à Marrakech en juillet.",
+      "ar": "كيسخن فمراكش في يوليوز."
+     },
+     {
+      "de": "Je me lève tôt le matin.",
+      "ar": "كنوض بكري فالصباح."
+     },
+     {
+      "de": "Il pleut, prends un parapluie.",
+      "ar": "كتشتي، خود شمسية."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Quel temps fait-il aujourd'hui ?",
+     "ar": "كيفاش الطقس اليوم؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Il fait beau, mais un peu froid le matin.",
+     "ar": "الطقس زوين، ولكن شوية البرد فالصباح."
+    },
+    {
+     "who": "Sara",
+     "de": "Tu te lèves tôt ?",
+     "ar": "كتنوض بكري؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, à six heures. Je travaille à huit heures.",
+     "ar": "إيه، فستة. كنخدم فتمنية."
+    },
+    {
+     "who": "Sara",
+     "de": "Et le soir ?",
+     "ar": "وفالليل؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Je me couche à dix heures. Il pleut ce soir.",
+     "ar": "كنعس فالعشرة. كتشتي هاد الليل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Il ___ froid.»",
+     "opts": [
+      "fait",
+      "est",
+      "a"
+     ],
+     "a": 0,
+     "why": "الطقس: il fait froid."
+    },
+    {
+     "type": "fill",
+     "q": "Je me ___ à sept heures. (se lever)",
+     "a": "lève",
+     "why": "se lever → je me lève."
+    },
+    {
+     "type": "mcq",
+     "q": "«il pleut» كتعني:",
+     "opts": [
+      "كتشتي",
+      "كتثلج",
+      "كيسخن"
+     ],
+     "a": 0,
+     "why": "pleuvoir = تشتي."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: اليوم الطقس زوين.",
+     "a": "Aujourd'hui, il fait beau.",
+     "why": "aujourd'hui + il fait beau."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: كيفاش الطقس؟",
+     "say": "Il pleut et il fait froid.",
+     "opts": [
+      "شتا وبرد",
+      "شمس وسخانة",
+      "تليج"
+     ],
+     "a": 0,
+     "why": "il pleut = كتشتي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«se coucher» كتعني:",
+     "opts": [
+      "ينوض",
+      "ينعس",
+      "يخدم"
+     ],
+     "a": 1,
+     "why": "se coucher = ينعس."
+    },
+    {
+     "type": "mcq",
+     "q": "«nous nous levons» — الحرف:",
+     "opts": [
+      "è",
+      "e",
+      "é"
+     ],
+     "a": 1,
+     "why": "فـ nous كيرجع e."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة صحيحة على الطقس؟",
+     "opts": [
+      "Il est beau.",
+      "Il fait beau.",
+      "Il a beau."
+     ],
+     "a": 1,
+     "why": "الطقس: il fait."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m10-l2",
+   "title": "المستقبل القريب: aller + فعل",
+   "de": "Le futur proche",
+   "minutes": 16,
+   "goals": [
+    "تصرف aller فالحاضر",
+    "تقول شنو غادي تدير بـ aller + المصدر",
+    "تفرّق بين الحاضر والمستقبل القريب"
+   ],
+   "vocab": [
+    {
+     "de": "aller",
+     "ar": "يمشي",
+     "pl": "",
+     "ex": "Je vais au marché.",
+     "exAr": "كنمشي للسوق."
+    },
+    {
+     "de": "je vais",
+     "ar": "غادي / كنمشي",
+     "pl": "",
+     "ex": "Je vais étudier ce soir.",
+     "exAr": "غادي نقرا هاد الليل."
+    },
+    {
+     "de": "tu vas",
+     "ar": "غادي / كتمشي",
+     "pl": "",
+     "ex": "Tu vas arriver à huit heures ?",
+     "exAr": "غادي توصل فتمنية؟"
+    },
+    {
+     "de": "il va",
+     "ar": "غادي / كيمشي",
+     "pl": "",
+     "ex": "Il va téléphoner demain.",
+     "exAr": "غادي يعيط غدا."
+    },
+    {
+     "de": "demain",
+     "ar": "غدا",
+     "pl": "",
+     "ex": "Demain, je travaille.",
+     "exAr": "غدا كنخدم."
+    },
+    {
+     "de": "ce soir",
+     "ar": "هاد الليل",
+     "pl": "",
+     "ex": "Ce soir, nous mangeons au restaurant.",
+     "exAr": "هاد الليل كناكلو فالريستو."
+    },
+    {
+     "de": "bientôt",
+     "ar": "قريب",
+     "pl": "",
+     "ex": "Il va bientôt arriver.",
+     "exAr": "غادي يوصل قريب."
+    },
+    {
+     "de": "la semaine prochaine",
+     "ar": "السيمانة الجاية",
+     "pl": "",
+     "ex": "La semaine prochaine, je pars à Fès.",
+     "exAr": "السيمانة الجاية غادي نمشي لفاس."
+    }
+   ],
+   "grammar": {
+    "title": "المستقبل القريب: aller + المصدر",
+    "body": "باش تقول «غادي ندير شي حاجة»، كتصرف aller فالحاضر وكتزيد الفعل فالمصدر: Je vais étudier (غادي نقرا). هادي أسهل طريقة للمستقبل، وكتستعمل بزاف فالهدرة.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "aller",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "je",
+       "vais",
+       "Je vais partir."
+      ],
+      [
+       "tu",
+       "vas",
+       "Tu vas manger ?"
+      ],
+      [
+       "il / elle",
+       "va",
+       "Elle va arriver."
+      ],
+      [
+       "nous",
+       "allons",
+       "Nous allons étudier."
+      ],
+      [
+       "vous",
+       "allez",
+       "Vous allez travailler ?"
+      ],
+      [
+       "ils / elles",
+       "vont",
+       "Ils vont venir."
+      ]
+     ]
+    },
+    "tip": "ما كاينش شي حاجة بين aller والفعل: Je vais étudier (ماشي «je vais à étudier»). و aller + المصدر كتعني المستقبل القريب؛ باش تعطي المستقبل البعيد كتستعمل المستقبل العادي (je étudierai) — هاداك لمستوى أعلى.",
+    "examples": [
+     {
+      "de": "Je vais téléphoner à ma mère.",
+      "ar": "غادي نعيط لماما."
+     },
+     {
+      "de": "Nous allons manger à midi.",
+      "ar": "غادي ناكلو فالنص النهار."
+     },
+     {
+      "de": "Il va pleuvoir demain.",
+      "ar": "غادي تشتي غدا."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Qu'est-ce que tu vas faire ce week-end ?",
+     "ar": "شنو غادي تدير هاد السيمانة؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Je vais aller à Fès voir ma famille.",
+     "ar": "غادي نمشي لفاس نشوف عائلتي."
+    },
+    {
+     "who": "Sara",
+     "de": "Tu vas prendre le train ?",
+     "ar": "غادي تاخد التران؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, à huit heures. Je vais arriver à midi.",
+     "ar": "إيه، فتمنية. غادي نوصل فالنص النهار."
+    },
+    {
+     "who": "Sara",
+     "de": "Et dimanche ?",
+     "ar": "والأحد؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Je vais me reposer. La semaine prochaine, je travaille.",
+     "ar": "غادي نرتاح. السيمانة الجاية كنخدم."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Je ___ étudier ce soir.» (aller)",
+     "opts": [
+      "vais",
+      "vas",
+      "va"
+     ],
+     "a": 0,
+     "why": "je + aller = vais."
+    },
+    {
+     "type": "fill",
+     "q": "Nous allons ___ (يأكل).",
+     "a": "manger",
+     "why": "من بعد aller كيجي الفعل فالمصدر."
+    },
+    {
+     "type": "mcq",
+     "q": "«Il va pleuvoir» كتعني:",
+     "opts": [
+      "كتشتي دابا",
+      "غادي تشتي",
+      "شاتت البارح"
+     ],
+     "a": 1,
+     "why": "aller + مصدر = المستقبل."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: غادي نعيط غدا.",
+     "a": "Je vais téléphoner demain.",
+     "why": "je vais + téléphoner + demain."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو غادي يدير؟",
+     "say": "Je vais aller à Fès.",
+     "opts": [
+      "غادي يمشي لفاس",
+      "غادي يمشي لمكناس",
+      "غادي يبقى"
+     ],
+     "a": 0,
+     "why": "Fès = فاس."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«vous allez» كتعني:",
+     "opts": [
+      "كتنمشي",
+      "كتنمشيو",
+      "كيمشيو"
+     ],
+     "a": 1,
+     "why": "vous = نتوما."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة صحيحة؟",
+     "opts": [
+      "Je vais à étudier.",
+      "Je vais étudier.",
+      "Je vais étudie."
+     ],
+     "a": 1,
+     "why": "aller + المصدر بلا حرف جر."
+    },
+    {
+     "type": "mcq",
+     "q": "«la semaine prochaine» كتعني:",
+     "opts": [
+      "السيمانة اللي فاتت",
+      "السيمانة الجاية",
+      "هاد السيمانة"
+     ],
+     "a": 1,
+     "why": "prochaine = الجاية."
+    }
+   ]
+  }
+ ]
+}

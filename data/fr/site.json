@@ -1,0 +1,16 @@
+{
+ "name": "ألمانيتي",
+ "nameFr": "Almaniti Français",
+ "tagline": "الفرنسية A1 — بالعربية، من الصفر، وبالنطق الفرنسي.",
+ "whatsapp": "212639766974",
+ "whatsappText": "سلام، بغيت معلومات على الفرنسية فـ ألمانيتي.",
+ "premium": {
+  "price": 199,
+  "currency": "درهم",
+  "period": "السنة",
+  "status": "soon"
+ },
+ "levels": [
+  "fr-a1"
+ ]
+}

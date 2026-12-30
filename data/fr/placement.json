@@ -1,0 +1,158 @@
+{
+ "range": "من A1 حتى A1+",
+ "levels": [
+  "a1",
+  "a1+"
+ ],
+ "pass": {
+  "a1": 0.6,
+  "a1+": 0.6
+ },
+ "requires": {
+  "a1+": [
+   "a1"
+  ]
+ },
+ "map": {
+  "a1+": "a1"
+ },
+ "labels": {
+  "a1": "A1 — البداية",
+  "a1+": "A1+ — A1 كامل مع الثقة"
+ },
+ "note": "هاد الاختبار كيحدد واش تبدا من A1 من الأول، ولا غير من النص ديالو. ما كاينش وقت ولا غش.",
+ "questions": [
+  {
+   "level": "a1",
+   "q": "Je ___ marocain.",
+   "opts": [
+    "suis",
+    "es",
+    "est"
+   ],
+   "a": 0,
+   "why": "je + être = suis."
+  },
+  {
+   "level": "a1",
+   "q": "___ table est grande.",
+   "opts": [
+    "Le",
+    "La",
+    "Les"
+   ],
+   "a": 1,
+   "why": "table مؤنث مفرد → la."
+  },
+  {
+   "level": "a1",
+   "q": "Nous ___ à Meknès.",
+   "opts": [
+    "habite",
+    "habitons",
+    "habitez"
+   ],
+   "a": 1,
+   "why": "nous + -ons: habitons."
+  },
+  {
+   "level": "a1",
+   "q": "J'ai ___ ans.",
+   "opts": [
+    "vingt",
+    "vingts",
+    "vingt et un ans"
+   ],
+   "a": 0,
+   "why": "vingt بلا s منين كتعطي العمر، والعمر بـ avoir."
+  },
+  {
+   "level": "a1",
+   "q": "___ est la gare ?",
+   "opts": [
+    "Où",
+    "Quand",
+    "Qui"
+   ],
+   "a": 0,
+   "why": "Où = فين، وهادا سؤال على البلاصة."
+  },
+  {
+   "level": "a1",
+   "q": "Je ne parle ___ français.",
+   "opts": [
+    "pas",
+    "de",
+    "ne"
+   ],
+   "a": 0,
+   "why": "النفي: ne + فعل + pas."
+  },
+  {
+   "level": "a1",
+   "q": "Le livre est ___ la table.",
+   "opts": [
+    "sur",
+    "sous",
+    "dans"
+   ],
+   "a": 0,
+   "why": "sur = فوق. sous = تحت، dans = داخل."
+  },
+  {
+   "level": "a1+",
+   "q": "Je bois ___ eau.",
+   "opts": [
+    "de la",
+    "de l'",
+    "du"
+   ],
+   "a": 1,
+   "why": "eau كتبدا بحرف صوتي → de l'."
+  },
+  {
+   "level": "a1+",
+   "q": "Elle ___ une sœur.",
+   "opts": [
+    "a",
+    "as",
+    "est"
+   ],
+   "a": 0,
+   "why": "elle + avoir = a، والمعنى عندها خوت."
+  },
+  {
+   "level": "a1+",
+   "q": "Je vais ___ ce soir.",
+   "opts": [
+    "étudier",
+    "étudie",
+    "étudié"
+   ],
+   "a": 0,
+   "why": "aller + الفعل فالمصدر = المستقبل القريب."
+  },
+  {
+   "level": "a1+",
+   "q": "Qu'est-ce que tu ___ ce soir ?",
+   "opts": [
+    "fais",
+    "fait",
+    "faites"
+   ],
+   "a": 0,
+   "why": "tu + faire = fais."
+  },
+  {
+   "level": "a1+",
+   "q": "Il est neuf heures et ___ .",
+   "opts": [
+    "demie",
+    "demi",
+    "demies"
+   ],
+   "a": 0,
+   "why": "مع الساعة: et demie (بالمؤنث، حيت heure مؤنث)."
+  }
+ ]
+}

@@ -267,6 +267,7 @@ export async function watchPage(id){
       const head=r?bare(r.e.de):w;
       const clip=r?audioUrl(r.e.de):null;
       const on=r?hasCard(r.e.de):false;
+      const isName=r?r.e.pos==='name':false;   /* a person or a place is not a word to memorise */
       const ctx=`<div class="w-ex">
           <div class="w-ex-de lat">${lineHTML(beat.de,w)}</div>
           ${beat.ar?`<div class="w-ex-ar">${esc(beat.ar)}</div>`:''}
@@ -285,17 +286,19 @@ export async function watchPage(id){
           <h2 class="w-word lat" id="sw">${art?`<span class="art ${art}">${art}</span> `:''}${esc(head)}</h2>
           ${clip?`<button class="w-say" data-say="${esc(r.e.de)}" aria-label="اسمع الكلمة">${ICON.speaker}</button>`:''}
         </div>
+        ${isName?`<span class="chip chip-gold w-from">اسم علم</span>`:''}
         ${r.e.fromFilm&&!r.e.src?`<span class="chip chip-gold w-from">من مفردات هاد الفيلم</span>`:''}
         <p class="w-ar">${esc(r.e.ar||'')}</p>
         ${r.e.pl?`<p class="w-pl"><span>الجمع</span><b class="lat">${esc(r.e.pl)}</b></p>`:''}
         ${ctx}
         <div class="w-add">
+          ${isName?`<p class="small w-none-p">هاد اسم علم، ماشي كلمة كتّتعلم. ما كتزادش فالبطاقات.</p>`:`
           <button class="btn ${on?'btn-ghost':'btn-primary'} btn-lg btn-block" id="add" data-de="${esc(r.e.de)}" ${on?'disabled':''}>
             ${on?ICON.check+'<span>راه فالبطاقات</span>':ICON.plus+'<span>زيدها للبطاقات</span>'}
           </button>
-          ${on?`<button class="w-undo" id="undo">حيّدها من البطاقات</button>`:''}
+          ${on?`<button class="w-undo" id="undo">حيّدها من البطاقات</button>`:''}`}
         </div>
-        <p class="tiny w-note">${on?'كتبان ليك فمراجعة البطاقات، والجملة اللي جات فيها محفوظة معاها.':'الجملة اللي ضغطتي عليها كتحفظ مع الكلمة كمثال.'}</p>`;
+        <p class="tiny w-note">${isName?'الجملة اللي جات فيها كتبان فوق، وما كتحفظش مع بطاقة.':(on?'كتبان ليك فمراجعة البطاقات، والجملة اللي جات فيها محفوظة معاها.':'الجملة اللي ضغطتي عليها كتحفظ مع الكلمة كمثال.')}</p>`;
       const add=$('#add');
       if(add&&!on)add.addEventListener('click',()=>{
         addCard({de:r.e.de,ar:r.e.ar||'',pl:r.e.pl||'',ex:beat.de,exAr:beat.ar||'',src:f.title_ar,fid:f.id});

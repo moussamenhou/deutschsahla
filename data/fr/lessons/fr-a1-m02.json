@@ -1,0 +1,500 @@
+{
+ "id": "fr-a1-m02",
+ "level": "fr-a1",
+ "lessons": [
+  {
+   "id": "fr-a1-m02-l1",
+   "title": "الأرقام من 0 حتى 100",
+   "de": "Les nombres de 0 à 100",
+   "minutes": 15,
+   "goals": [
+    "تعد من 0 حتى 20 بلا غلط",
+    "تفهم العشرات والفرق بين 70 و 80 و 90",
+    "تقول العمر ديالك بـ avoir"
+   ],
+   "vocab": [
+    {
+     "de": "un",
+     "ar": "واحد",
+     "pl": "",
+     "ex": "J'ai un frère.",
+     "exAr": "عندي خو واحد."
+    },
+    {
+     "de": "deux",
+     "ar": "جوج",
+     "pl": "",
+     "ex": "Deux cafés, s'il vous plaît.",
+     "exAr": "جوج قهاوي عافاك."
+    },
+    {
+     "de": "trois",
+     "ar": "تلاتة",
+     "pl": "",
+     "ex": "J'habite au numéro trois.",
+     "exAr": "كنسكن فالنمرة تلاتة."
+    },
+    {
+     "de": "cinq",
+     "ar": "خمسة",
+     "pl": "",
+     "ex": "Cinq minutes, s'il vous plaît.",
+     "exAr": "خمسة دقايق عافاك."
+    },
+    {
+     "de": "dix",
+     "ar": "عشرة",
+     "pl": "",
+     "ex": "Il y a dix étudiants.",
+     "exAr": "كاينين عشرة طلبة."
+    },
+    {
+     "de": "vingt",
+     "ar": "عشرين",
+     "pl": "",
+     "ex": "Ma sœur a vingt ans.",
+     "exAr": "خوتي عندها عشرين عام."
+    },
+    {
+     "de": "cent",
+     "ar": "مية",
+     "pl": "",
+     "ex": "Ça fait cent dirhams.",
+     "exAr": "هادي مية درهم."
+    },
+    {
+     "de": "un numéro",
+     "ar": "رقم",
+     "pl": "des numéros",
+     "ex": "Quel est ton numéro ?",
+     "exAr": "شنو الرقم ديالك؟"
+    }
+   ],
+   "grammar": {
+    "title": "الأرقام: من 0 حتى 20، والعشرات",
+    "body": "الأرقام من 0 حتى 16 خاصك تحفظهم واحدة بواحدة: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize. من 17 كيبدا النمط: dix-sept, dix-huit, dix-neuf. والعشرات: vingt, trente, quarante, cinquante, soixante.",
+    "table": {
+     "cols": [
+      "الرقم",
+      "بالفرنسية",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "17 / 18 / 19",
+       "dix-sept / dix-huit / dix-neuf",
+       "dix + سبعة، تمنية، تسعة"
+      ],
+      [
+       "21",
+       "vingt et un",
+       "entre vingt و un كتزيد et"
+      ],
+      [
+       "70",
+       "soixante-dix",
+       "60 + 10"
+      ],
+      [
+       "80",
+       "quatre-vingts",
+       "4 × 20"
+      ],
+      [
+       "90",
+       "quatre-vingt-dix",
+       "80 + 10"
+      ],
+      [
+       "100",
+       "cent",
+       "بلا s"
+      ]
+     ]
+    },
+    "tip": "70 و 80 و 90 هي الصعيب: الفرنسيين كيحسبو بـ 20. 80 = quatre-vingts (أربعة عشرينات)، و 90 = quatre-vingt-dix. و 21 = vingt et un، ولكن 22 = vingt-deux بلا et.",
+    "examples": [
+     {
+      "de": "J'ai vingt ans.",
+      "ar": "عندي عشرين عام."
+     },
+     {
+      "de": "Ça fait quatre-vingts dirhams.",
+      "ar": "هادي تمانين درهم."
+     },
+     {
+      "de": "Mon numéro est zéro six.",
+      "ar": "الرقم ديالي هو صفر ستة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Vendeur",
+     "de": "Bonjour, vous désirez ?",
+     "ar": "أهلا، شنو بغيتي؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Deux cafés, s'il vous plaît.",
+     "ar": "جوج قهاوي عافاك."
+    },
+    {
+     "who": "Vendeur",
+     "de": "Ça fait six dirhams.",
+     "ar": "هادي ستة دراهم."
+    },
+    {
+     "who": "Amine",
+     "de": "Voilà dix dirhams.",
+     "ar": "هاك عشرة دراهم."
+    },
+    {
+     "who": "Vendeur",
+     "de": "Merci. Voilà quatre dirhams.",
+     "ar": "شكرا. هاك أربعة دراهم."
+    },
+    {
+     "who": "Amine",
+     "de": "Merci, au revoir !",
+     "ar": "شكرا، بالسلامة!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«80» بالفرنسية هي:",
+     "opts": [
+      "quatre-vingts",
+      "huitante",
+      "soixante-dix"
+     ],
+     "a": 0,
+     "why": "80 = 4 × 20 = quatre-vingts."
+    },
+    {
+     "type": "fill",
+     "q": "21 = vingt ___ un.",
+     "a": "et",
+     "why": "21 = vingt et un، و 22 = vingt-deux بلا et."
+    },
+    {
+     "type": "mcq",
+     "q": "«17» كتكتب:",
+     "opts": [
+      "dix-sept",
+      "sept-dix",
+      "soixante-dix"
+     ],
+     "a": 0,
+     "why": "17 = dix-sept."
+    },
+    {
+     "type": "fill",
+     "q": "J'ai vingt-cinq ___ . (عام)",
+     "a": "ans",
+     "why": "العمر بـ avoir + ans: j'ai vingt-cinq ans."
+    },
+    {
+     "type": "listen",
+     "q": "سمع الرقم واختار",
+     "say": "Ça fait quatre-vingts dirhams.",
+     "opts": [
+      "18 dirhams",
+      "80 dirhams",
+      "90 dirhams"
+     ],
+     "a": 1,
+     "why": "quatre-vingts = 80."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«90» هي:",
+     "opts": [
+      "quatre-vingt-dix",
+      "neuf-dix",
+      "quatre-vingts"
+     ],
+     "a": 0,
+     "why": "90 = 80 + 10 = quatre-vingt-dix."
+    },
+    {
+     "type": "mcq",
+     "q": "«cent» كتعني:",
+     "opts": [
+      "عشرة",
+      "مية",
+      "ألف"
+     ],
+     "a": 1,
+     "why": "cent = 100."
+    },
+    {
+     "type": "mcq",
+     "q": "العمر كيتقال بـ:",
+     "opts": [
+      "être",
+      "avoir",
+      "aller"
+     ],
+     "a": 1,
+     "why": "فالفرنسية العمر بـ avoir: j'ai vingt ans."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m02-l2",
+   "title": "الحروف والصوات",
+   "de": "L'alphabet et les sons",
+   "minutes": 16,
+   "goals": [
+    "تعرف الحروف الفرنسية وتقراها",
+    "تعرف الحروف اللي ما كتنطقش فآخر الكلمة",
+    "تميّز الصوات الصعيبة: u، والمدود الأنفية (on / an)"
+   ],
+   "vocab": [
+    {
+     "de": "le pain",
+     "ar": "الخبز",
+     "pl": "les pains",
+     "ex": "Je mange du pain.",
+     "exAr": "كنأكل الخبز."
+    },
+    {
+     "de": "le jardin",
+     "ar": "الجنينة",
+     "pl": "les jardins",
+     "ex": "Le jardin est petit.",
+     "exAr": "الجنينة صغيرة."
+    },
+    {
+     "de": "bon",
+     "ar": "مزيان",
+     "pl": "bonne",
+     "ex": "C'est bon !",
+     "exAr": "هادا مزيان!"
+    },
+    {
+     "de": "un",
+     "ar": "واحد / أداة نكرة",
+     "pl": "",
+     "ex": "Un livre, s'il vous plaît.",
+     "exAr": "كتاب عافاك."
+    },
+    {
+     "de": "tu",
+     "ar": "نتا",
+     "pl": "",
+     "ex": "Tu es marocain.",
+     "exAr": "نتا مغربي."
+    },
+    {
+     "de": "la rue",
+     "ar": "الزقاق",
+     "pl": "les rues",
+     "ex": "J'habite dans cette rue.",
+     "exAr": "كنسكن فهاد الزقاق."
+    },
+    {
+     "de": "le chat",
+     "ar": "القط",
+     "pl": "les chats",
+     "ex": "Le chat est noir.",
+     "exAr": "القط كحل."
+    },
+    {
+     "de": "le thé",
+     "ar": "أتاي",
+     "pl": "les thés",
+     "ex": "Un thé, s'il vous plaît.",
+     "exAr": "أتاي عافاك."
+    }
+   ],
+   "grammar": {
+    "title": "الحروف والصوات اللي كتبدل النطق",
+    "body": "الحروف الفرنسية 26، ولكن النطق ديالها ماشي بحال الإنجليزية. أهم حاجة: الحروف اللي فآخر الكلمة غالبا ما كتنطقش: petit كتنطق «پتي»، و vous كتنطق «ڤو». و «e» فآخر الكلمة كتكون صامتة.",
+    "table": {
+     "cols": [
+      "الكتابة",
+      "النطق",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "u / û",
+       "صوت ما كاينش فالعربية (شبه «إي» بفم مدوّر)",
+       "tu, la rue"
+      ],
+      [
+       "on / om",
+       "«أون» أنفية",
+       "bon, maison"
+      ],
+      [
+       "an / am / en",
+       "«آن» أنفية",
+       "enfant, grand"
+      ],
+      [
+       "in / ain / ein",
+       "«آن» أنفية مفتوحة",
+       "pain, jardin"
+      ],
+      [
+       "ch",
+       "«ش»",
+       "chat, chocolat"
+      ],
+      [
+       "qu",
+       "«ك»",
+       "quatre, quinze"
+      ],
+      [
+       "-tion",
+       "«سيون»",
+       "nation, attention"
+      ],
+      [
+       "حرف فآخر الكلمة",
+       "غالبا صامت",
+       "petit, vous, chat"
+      ]
+     ]
+    },
+    "tip": "u الفرنسية ماشي ou: ou كتنطق «و»، و u كتنطق بصوت ما كاينش فالعربية، بين «إي» و«و» بفم مدوّر. جرب تقول «إي» ومن بعد دوّر شفايفك بلا ما تحرك لسانك.",
+    "examples": [
+     {
+      "de": "Tu es dans la rue ?",
+      "ar": "نتا فالزقاق؟"
+     },
+     {
+      "de": "Le chat est petit.",
+      "ar": "القط صغير."
+     },
+     {
+      "de": "Attention à la prononciation !",
+      "ar": "رد بالك على النطق!"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Prof",
+     "de": "Bonjour à tous ! Aujourd'hui, l'alphabet.",
+     "ar": "أهلا للجميع! اليوم الحروف."
+    },
+    {
+     "who": "Sara",
+     "de": "Comment on prononce « u » ?",
+     "ar": "كيفاش كتنطق u؟"
+    },
+    {
+     "who": "Prof",
+     "de": "Écoutez : tu, rue, musique.",
+     "ar": "سمعو: tu, rue, musique."
+    },
+    {
+     "who": "Sara",
+     "de": "C'est difficile !",
+     "ar": "صعيبة!"
+    },
+    {
+     "who": "Prof",
+     "de": "Un peu. Répétez après moi : tu.",
+     "ar": "شوية. عاودو من بعدي: tu."
+    },
+    {
+     "who": "Sara",
+     "de": "Tu. Merci, monsieur !",
+     "ar": "Tu. شكرا سيد!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "فكلمة «chat» الحرفين ch كينطقو:",
+     "opts": [
+      "«ك»",
+      "«ش»",
+      "«ت»"
+     ],
+     "a": 1,
+     "why": "ch = ش."
+    },
+    {
+     "type": "fill",
+     "q": "الحرف فآخر «petit» كيتنطق ولا لا؟ (اكتب: نعم / لا)",
+     "a": "لا",
+     "why": "الحروف فآخر الكلمة غالبا صامتة."
+    },
+    {
+     "type": "mcq",
+     "q": "«-tion» فآخر الكلمة كتنطق:",
+     "opts": [
+      "«تيون»",
+      "«سيون»",
+      "«شيون»"
+     ],
+     "a": 1,
+     "why": "-tion = سيون، بحال attention."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة: القط صغير.",
+     "a": "Le chat est petit.",
+     "why": "le chat + est + petit."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار الكلمة اللي سمعتي",
+     "say": "le jardin",
+     "opts": [
+      "le jardin",
+      "le pain",
+      "le thé"
+     ],
+     "a": 0,
+     "why": "jardin فيها صوت an الأنفي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«u» فـ«tu» كتنطق:",
+     "opts": [
+      "بحال «و»",
+      "صوت بين «إي» و«و»",
+      "بحال «أو»"
+     ],
+     "a": 1,
+     "why": "u ماشي ou."
+    },
+    {
+     "type": "mcq",
+     "q": "«le pain» كتعني:",
+     "opts": [
+      "الحليب",
+      "الخبز",
+      "أتاي"
+     ],
+     "a": 1,
+     "why": "pain = الخبز."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن كلمة فيها صوت «on» الأنفي؟",
+     "opts": [
+      "bon",
+      "chat",
+      "rue"
+     ],
+     "a": 0,
+     "why": "bon فيها on الأنفية."
+    }
+   ]
+  }
+ ]
+}

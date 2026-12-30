@@ -1,0 +1,483 @@
+{
+ "id": "fr-a1-m09",
+ "level": "fr-a1",
+ "lessons": [
+  {
+   "id": "fr-a1-m09-l1",
+   "title": "الاتجاهات: فين كاينة المحطة؟",
+   "de": "Demander son chemin",
+   "minutes": 16,
+   "goals": [
+    "تسول على الطريق بـ Où est … ?",
+    "تفهم الجواب: à droite, à gauche, tout droit",
+    "تستعمل près de و loin de"
+   ],
+   "vocab": [
+    {
+     "de": "à droite",
+     "ar": "على اليمين",
+     "pl": "",
+     "ex": "Tournez à droite.",
+     "exAr": "دور على اليمين."
+    },
+    {
+     "de": "à gauche",
+     "ar": "على اليسار",
+     "pl": "",
+     "ex": "La pharmacie est à gauche.",
+     "exAr": "الصيدلية على اليسار."
+    },
+    {
+     "de": "tout droit",
+     "ar": "نيشان",
+     "pl": "",
+     "ex": "Continuez tout droit.",
+     "exAr": "كمل نيشان."
+    },
+    {
+     "de": "la rue",
+     "ar": "الزقاق",
+     "pl": "les rues",
+     "ex": "C'est dans cette rue.",
+     "exAr": "هادا فهاد الزقاق."
+    },
+    {
+     "de": "la gare",
+     "ar": "محطة القطار",
+     "pl": "les gares",
+     "ex": "La gare est loin d'ici.",
+     "exAr": "المحطة بعيدة من هنا."
+    },
+    {
+     "de": "la pharmacie",
+     "ar": "الصيدلية",
+     "pl": "les pharmacies",
+     "ex": "Où est la pharmacie ?",
+     "exAr": "فين الصيدلية؟"
+    },
+    {
+     "de": "près de",
+     "ar": "قريب من",
+     "pl": "",
+     "ex": "Le marché est près de l'école.",
+     "exAr": "السوق قريب من المدرسة."
+    },
+    {
+     "de": "loin de",
+     "ar": "بعيد من",
+     "pl": "",
+     "ex": "La gare est loin du centre.",
+     "exAr": "المحطة بعيدة من المركز."
+    }
+   ],
+   "grammar": {
+    "title": "تسول على الطريق وتعطي الاتجاه",
+    "body": "السؤال: Où est la gare ? (فين محطة القطار؟) ولا Excusez-moi, je cherche la pharmacie. والجواب كيستعمل أفعال الأمر: allez (مشي)، tournez (دور)، continuez (كمل).",
+    "table": {
+     "cols": [
+      "الاتجاه",
+      "الجملة"
+     ],
+     "rows": [
+      [
+       "نيشان",
+       "Allez tout droit."
+      ],
+      [
+       "يمين",
+       "Tournez à droite."
+      ],
+      [
+       "يسار",
+       "Tournez à gauche."
+      ],
+      [
+       "قريب",
+       "C'est près d'ici."
+      ],
+      [
+       "بعيد",
+       "C'est loin d'ici."
+      ],
+      [
+       "على اليمين ديالك",
+       "C'est sur votre droite."
+      ]
+     ]
+    },
+    "tip": "près de و loin de كيتلصقو مع de، و de كتولي du مع المذكر: près du marché. ومع المؤنث كتبقى de: près de la gare.",
+    "examples": [
+     {
+      "de": "Où est la pharmacie, s'il vous plaît ?",
+      "ar": "فين الصيدلية عافاك؟"
+     },
+     {
+      "de": "Tournez à gauche après la banque.",
+      "ar": "دور على اليسار من بعد البنكة."
+     },
+     {
+      "de": "La gare est tout droit.",
+      "ar": "المحطة نيشان."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Amine",
+     "de": "Excusez-moi, où est la gare, s'il vous plaît ?",
+     "ar": "سمح ليا، فين محطة القطار عافاك؟"
+    },
+    {
+     "who": "Passante",
+     "de": "Allez tout droit, puis tournez à droite.",
+     "ar": "مشي نيشان، ومن بعد دور على اليمين."
+    },
+    {
+     "who": "Amine",
+     "de": "C'est loin ?",
+     "ar": "بعيدة؟"
+    },
+    {
+     "who": "Passante",
+     "de": "Non, c'est près d'ici. Cinq minutes à pied.",
+     "ar": "لا، قريبة من هنا. خمسة دقايق على الرجلين."
+    },
+    {
+     "who": "Amine",
+     "de": "Et il y a une pharmacie près de la gare ?",
+     "ar": "وكاينة صيدلية قريب من المحطة؟"
+    },
+    {
+     "who": "Passante",
+     "de": "Oui, à gauche de la gare.",
+     "ar": "إيه، على اليسار ديال المحطة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "باش تسول فين كاينة المحطة:",
+     "opts": [
+      "Où est la gare ?",
+      "Quand est la gare ?",
+      "Qui est la gare ?"
+     ],
+     "a": 0,
+     "why": "où = فين."
+    },
+    {
+     "type": "fill",
+     "q": "Tournez à ___ . (على اليمين)",
+     "a": "droite",
+     "why": "à droite = على اليمين."
+    },
+    {
+     "type": "mcq",
+     "q": "«tout droit» كتعني:",
+     "opts": [
+      "نيشان",
+      "دور",
+      "ارجع"
+     ],
+     "a": 0,
+     "why": "tout droit = نيشان."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: الصيدلية على اليسار.",
+     "a": "La pharmacie est à gauche.",
+     "why": "la pharmacie + est + à gauche."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: فين تمشي؟",
+     "say": "Tournez à gauche après la banque.",
+     "opts": [
+      "على اليمين",
+      "على اليسار",
+      "نيشان"
+     ],
+     "a": 1,
+     "why": "à gauche = على اليسار."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«loin de» كتعني:",
+     "opts": [
+      "قريب من",
+      "بعيد من",
+      "فوق"
+     ],
+     "a": 1,
+     "why": "loin de = بعيد من."
+    },
+    {
+     "type": "mcq",
+     "q": "«Allez tout droit» كتعني:",
+     "opts": [
+      "دور على اليمين",
+      "كمل نيشان",
+      "وقف"
+     ],
+     "a": 1,
+     "why": "continuez/allez tout droit."
+    },
+    {
+     "type": "mcq",
+     "q": "«près du marché»: marché كلمة:",
+     "opts": [
+      "مؤنثة",
+      "مذكرة",
+      "جمع"
+     ],
+     "a": 1,
+     "why": "du → مذكر."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m09-l2",
+   "title": "التسوق: بشحال هادا؟",
+   "de": "Faire les courses",
+   "minutes": 16,
+   "goals": [
+    "تسول على الثمن وتفهم الجواب",
+    "تستعمل الأرقام فالثمن",
+    "تصرف acheter و payer"
+   ],
+   "vocab": [
+    {
+     "de": "combien ça coûte ?",
+     "ar": "بشحال هادا؟",
+     "pl": "",
+     "ex": "Combien ça coûte, ce pain ?",
+     "exAr": "بشحال هاد الخبز؟"
+    },
+    {
+     "de": "le prix",
+     "ar": "الثمن",
+     "pl": "les prix",
+     "ex": "Le prix est correct.",
+     "exAr": "الثمن معقول."
+    },
+    {
+     "de": "cher",
+     "ar": "غالي",
+     "pl": "chère",
+     "ex": "C'est trop cher.",
+     "exAr": "هادا غالي بزاف."
+    },
+    {
+     "de": "pas cher",
+     "ar": "ماشي غالي",
+     "pl": "",
+     "ex": "Ce marché n'est pas cher.",
+     "exAr": "هاد السوق ماشي غالي."
+    },
+    {
+     "de": "le marché",
+     "ar": "السوق",
+     "pl": "les marchés",
+     "ex": "Je vais au marché le samedi.",
+     "exAr": "كنمشي للسوق نهار السبت."
+    },
+    {
+     "de": "acheter",
+     "ar": "يشري",
+     "pl": "",
+     "ex": "Je voudrais acheter des légumes.",
+     "exAr": "بغيت نشري الخضرة."
+    },
+    {
+     "de": "un kilo",
+     "ar": "كيلو",
+     "pl": "des kilos",
+     "ex": "Un kilo de tomates, s'il vous plaît.",
+     "exAr": "كيلو طماطم عافاك."
+    },
+    {
+     "de": "la monnaie",
+     "ar": "الصرف",
+     "pl": "",
+     "ex": "Voilà votre monnaie.",
+     "exAr": "هاك الصرف ديالك."
+    }
+   ],
+   "grammar": {
+    "title": "الثمن والفعل acheter",
+    "body": "باش تسول على الثمن: Combien ça coûte ? ولا C'est combien ? والجواب: Ça coûte vingt dirhams / C'est vingt dirhams. والفعل acheter كيتبدل فيه الحرف: j'achète (مع è) ولكن nous achetons (بلا è).",
+    "table": {
+     "cols": [
+      "الضمير",
+      "acheter",
+      "payer"
+     ],
+     "rows": [
+      [
+       "j'",
+       "achète",
+       "paie"
+      ],
+      [
+       "tu",
+       "achètes",
+       "paies"
+      ],
+      [
+       "il / elle",
+       "achète",
+       "paie"
+      ],
+      [
+       "nous",
+       "achetons",
+       "payons"
+      ],
+      [
+       "vous",
+       "achetez",
+       "payez"
+      ],
+      [
+       "ils / elles",
+       "achètent",
+       "paient"
+      ]
+     ]
+    },
+    "tip": "acheter و payer كيتشابهو: فالضمائر الثلاثة الأولى كيولي فيهم الحرف è / ai، وفـ nous و vous كيرجعو عاديين. هادي القاعدة سميتها «الحرف اللي كيتقلب».",
+    "examples": [
+     {
+      "de": "Combien coûte ce livre ?",
+      "ar": "بشحال هاد الكتاب؟"
+     },
+     {
+      "de": "J'achète un kilo de tomates.",
+      "ar": "كنشري كيلو طماطم."
+     },
+     {
+      "de": "C'est trop cher pour moi.",
+      "ar": "غالي بزاف عليا."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Amine",
+     "de": "Bonjour, combien ça coûte, les tomates ?",
+     "ar": "أهلا، بشحال الطماطم؟"
+    },
+    {
+     "who": "Vendeur",
+     "de": "Douze dirhams le kilo.",
+     "ar": "طناش درهم الكيلو."
+    },
+    {
+     "who": "Amine",
+     "de": "C'est un peu cher. Et les pommes de terre ?",
+     "ar": "شوية غالي. والبطاطا؟"
+    },
+    {
+     "who": "Vendeur",
+     "de": "Huit dirhams. C'est pas cher aujourd'hui.",
+     "ar": "تمنية دراهم. اليوم ماشي غالي."
+    },
+    {
+     "who": "Amine",
+     "de": "Alors, un kilo de chaque. Je paie comment ?",
+     "ar": "إذن كيلو من كل واحد. كيفاش نخلص؟"
+    },
+    {
+     "who": "Vendeur",
+     "de": "En espèces, s'il vous plaît. Voilà votre monnaie.",
+     "ar": "كاش عافاك. هاك الصرف ديالك."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "باش تسول على الثمن:",
+     "opts": [
+      "Combien ça coûte ?",
+      "Où ça coûte ?",
+      "Quand ça coûte ?"
+     ],
+     "a": 0,
+     "why": "combien = بشحال."
+    },
+    {
+     "type": "fill",
+     "q": "J'___ des légumes. (acheter)",
+     "a": "achète",
+     "why": "je + acheter = achète (بـ è)."
+    },
+    {
+     "type": "mcq",
+     "q": "«C'est trop cher» كتعني:",
+     "opts": [
+      "رخيص بزاف",
+      "غالي بزاف",
+      "مزيان بزاف"
+     ],
+     "a": 1,
+     "why": "cher = غالي."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت نشري كيلو طماطم.",
+     "a": "Je voudrais acheter un kilo de tomates.",
+     "why": "je voudrais + acheter + un kilo de tomates."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: بشحال؟",
+     "say": "Ça coûte douze dirhams.",
+     "opts": [
+      "12 درهم",
+      "8 دراهم",
+      "20 درهم"
+     ],
+     "a": 0,
+     "why": "douze = 12."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«nous achetons» — الحرف:",
+     "opts": [
+      "è",
+      "e",
+      "é"
+     ],
+     "a": 1,
+     "why": "فـ nous الحرف كيرجع e."
+    },
+    {
+     "type": "mcq",
+     "q": "«la monnaie» كتعني:",
+     "opts": [
+      "الفلوس",
+      "الصرف",
+      "الثمن"
+     ],
+     "a": 1,
+     "why": "la monnaie = الصرف."
+    },
+    {
+     "type": "mcq",
+     "q": "«pas cher» كتعني:",
+     "opts": [
+      "غالي",
+      "ماشي غالي",
+      "مجاني"
+     ],
+     "a": 1,
+     "why": "pas = ماشي."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "fr-a1-m01",
+ "level": "fr-a1",
+ "lessons": [
+  {
+   "id": "fr-a1-m01-l1",
+   "title": "السلام والتعريف بالاسم",
+   "de": "Bonjour ! Je m'appelle…",
+   "minutes": 14,
+   "goals": [
+    "تسلّم على الناس فالوقت المناسب (bonjour / bonsoir)",
+    "تقول سميتك وتسول على سميت الآخرين",
+    "تفرّق بين tu و vous ومنين كتستعمل كل واحدة"
+   ],
+   "vocab": [
+    {
+     "de": "bonjour",
+     "ar": "أهلا / صباح الخير",
+     "pl": "",
+     "ex": "Bonjour, madame !",
+     "exAr": "أهلا مدام!"
+    },
+    {
+     "de": "bonsoir",
+     "ar": "مسا الخير",
+     "pl": "",
+     "ex": "Bonsoir, monsieur Dubois.",
+     "exAr": "مسا الخير سيد دوبوا."
+    },
+    {
+     "de": "salut",
+     "ar": "سلام (بين الأصحاب)",
+     "pl": "",
+     "ex": "Salut, Sara !",
+     "exAr": "سلام سارة!"
+    },
+    {
+     "de": "au revoir",
+     "ar": "بالسلامة",
+     "pl": "",
+     "ex": "Au revoir, à demain !",
+     "exAr": "بالسلامة، نتلاقاو غدا!"
+    },
+    {
+     "de": "je m'appelle",
+     "ar": "سميتي",
+     "pl": "",
+     "ex": "Je m'appelle Amine.",
+     "exAr": "سميتي أمين."
+    },
+    {
+     "de": "comment vous appelez-vous ?",
+     "ar": "شنو سميتكم؟",
+     "pl": "",
+     "ex": "Comment vous appelez-vous, monsieur ?",
+     "exAr": "شنو سميتكم سيد؟"
+    },
+    {
+     "de": "enchanté",
+     "ar": "متشرف",
+     "pl": "",
+     "ex": "Enchanté, madame.",
+     "exAr": "متشرف مدام."
+    },
+    {
+     "de": "merci",
+     "ar": "شكرا",
+     "pl": "",
+     "ex": "Merci beaucoup !",
+     "exAr": "شكرا بزاف!"
+    }
+   ],
+   "grammar": {
+    "title": "الفعل s'appeler والضمائر je / tu / il / elle",
+    "body": "باش تعرّف على راسك بالفرنسية كتستعمل الفعل s'appeler (يتسمى). كل ضمير عندو شكل ديالو، والفعل كيتبدل معاه. هو من الأفعال اللي كتسمى «ضمائرية»، يعني كيجي معاه الضمير اللاصق me / te / se.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "s'appeler",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "je",
+       "m'appelle",
+       "أنا سميتي"
+      ],
+      [
+       "tu",
+       "t'appelles",
+       "نتا سميتك"
+      ],
+      [
+       "il / elle",
+       "s'appelle",
+       "هو / هي سميتو"
+      ],
+      [
+       "nous",
+       "nous appelons",
+       "حنا سميتنا"
+      ],
+      [
+       "vous",
+       "vous appelez",
+       "نتوما / نتا (رسمي) سميتكم"
+      ],
+      [
+       "ils / elles",
+       "s'appellent",
+       "هوما سميتهم"
+      ]
+     ]
+    },
+    "tip": "vous ماشي غير للجمع: كتستعملو حتى مع واحد ما كتعرفوش، ولا مع الأستاذ، ولا مع شي واحد كبير فالعمر. مع الأصحاب والدراري كتستعمل tu.",
+    "examples": [
+     {
+      "de": "Je m'appelle Sara.",
+      "ar": "سميتي سارة."
+     },
+     {
+      "de": "Comment tu t'appelles ?",
+      "ar": "شنو سميتك؟"
+     },
+     {
+      "de": "Elle s'appelle Nadia.",
+      "ar": "هي سميتها نادية."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Bonjour ! Je m'appelle Sara. Et vous ?",
+     "ar": "أهلا! سميتي سارة. ونتوما؟"
+    },
+    {
+     "who": "M. Dubois",
+     "de": "Bonjour Sara. Moi, je m'appelle Paul Dubois.",
+     "ar": "أهلا سارة. أنا سميتي بول دوبوا."
+    },
+    {
+     "who": "Sara",
+     "de": "Enchantée, monsieur.",
+     "ar": "متشرفة سيد."
+    },
+    {
+     "who": "M. Dubois",
+     "de": "Enchanté. Vous êtes marocaine ?",
+     "ar": "متشرف. نتوما مغربية؟"
+    },
+    {
+     "who": "Sara",
+     "de": "Oui, je suis de Meknès.",
+     "ar": "إيه، أنا من مكناس."
+    },
+    {
+     "who": "M. Dubois",
+     "de": "Au revoir, Sara !",
+     "ar": "بالسلامة سارة!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "الساعة ثمنية فالليل، كيفاش تسلّم على واحد؟",
+     "opts": [
+      "Bonjour !",
+      "Bonsoir !",
+      "Au revoir !"
+     ],
+     "a": 1,
+     "why": "bonjour للصباح والنهار، bonsoir من بعد العشية."
+    },
+    {
+     "type": "fill",
+     "q": "Je ___ Amine. (s'appeler)",
+     "a": "m'appelle",
+     "why": "مع je الفعل كيولي m'appelle."
+    },
+    {
+     "type": "mcq",
+     "q": "كيفاش تسول واحد ما كتعرفوش على سميتو؟",
+     "opts": [
+      "Comment tu t'appelles ?",
+      "Comment vous appelez-vous ?",
+      "Salut, ça va ?"
+     ],
+     "a": 1,
+     "why": "مع الناس اللي ما كتعرفهمش كتستعمل vous، يعني comment vous appelez-vous ?"
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة: سميتي يوسف.",
+     "a": "Je m'appelle Youssef.",
+     "why": "je + m'appelle + الاسم."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار اللي سمعتي",
+     "say": "Bonjour, je m'appelle Sara.",
+     "opts": [
+      "Bonjour, je m'appelle Sara.",
+      "Bonsoir, je m'appelle Sara.",
+      "Bonjour, je m'appelle Sarah Dubois."
+     ],
+     "a": 0,
+     "why": "الجملة بدات بـ bonjour، والسمية سارة بوحدها."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Enchanté» كتعني:",
+     "opts": [
+      "متشرف",
+      "بالسلامة",
+      "شكرا"
+     ],
+     "a": 0,
+     "why": "enchanté = متشرف، كتقال منين كتلاقى شي واحد أول مرة."
+    },
+    {
+     "type": "mcq",
+     "q": "مع الأستاذ فالجامعة كتستعمل:",
+     "opts": [
+      "tu",
+      "vous",
+      "salut"
+     ],
+     "a": 1,
+     "why": "vous هي الصيغة الرسمية."
+    },
+    {
+     "type": "mcq",
+     "q": "«Au revoir» كتعني:",
+     "opts": [
+      "أهلا",
+      "مسا الخير",
+      "بالسلامة"
+     ],
+     "a": 2,
+     "why": "au revoir = بالسلامة، كتقال منين كتمشي."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m01-l2",
+   "title": "كيفاش راك؟ ومنين نتا؟",
+   "de": "Comment ça va ? Tu viens d'où ?",
+   "minutes": 15,
+   "goals": [
+    "تسول على الحال وتجاوب (ça va bien / ça va mal)",
+    "تقول الجنسية ديالك بالفرنسية (marocain / marocaine)",
+    "تقول منين نتا بـ je viens de"
+   ],
+   "vocab": [
+    {
+     "de": "comment ça va ?",
+     "ar": "كيفاش راك؟",
+     "pl": "",
+     "ex": "Bonjour, comment ça va ?",
+     "exAr": "أهلا، كيفاش راك؟"
+    },
+    {
+     "de": "ça va bien",
+     "ar": "بخير",
+     "pl": "",
+     "ex": "Ça va bien, merci.",
+     "exAr": "بخير، شكرا."
+    },
+    {
+     "de": "ça va mal",
+     "ar": "ماشي مزيان",
+     "pl": "",
+     "ex": "Non, ça va mal aujourd'hui.",
+     "exAr": "لا، ماشي مزيان اليوم."
+    },
+    {
+     "de": "comme ci comme ça",
+     "ar": "لا باس لا خاس",
+     "pl": "",
+     "ex": "Comme ci comme ça, et toi ?",
+     "exAr": "لا باس لا خاس، ونتا؟"
+    },
+    {
+     "de": "et toi ?",
+     "ar": "ونتا؟",
+     "pl": "",
+     "ex": "Ça va, et toi ?",
+     "exAr": "بخير، ونتا؟"
+    },
+    {
+     "de": "je suis marocain",
+     "ar": "أنا مغربي",
+     "pl": "",
+     "ex": "Je suis marocain, de Fès.",
+     "exAr": "أنا مغربي، من فاس."
+    },
+    {
+     "de": "je viens de",
+     "ar": "أنا من",
+     "pl": "",
+     "ex": "Je viens de Meknès.",
+     "exAr": "أنا من مكناس."
+    },
+    {
+     "de": "à bientôt",
+     "ar": "حتى قريب",
+     "pl": "",
+     "ex": "Salut, à bientôt !",
+     "exAr": "سلام، حتى قريب!"
+    }
+   ],
+   "grammar": {
+    "title": "الفعل être والجنسية",
+    "body": "être (يكون) هو أول فعل خاصك فكل حوار: كتعرف بيه على راسك، وكتقول منين نتا. فالعربية كتقول «أنا مغربي» بلا فعل، ولكن فالفرنسية الفعل ضروري: Je suis marocain.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "être",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "je",
+       "suis",
+       "أنا"
+      ],
+      [
+       "tu",
+       "es",
+       "نتا / نتوما (مع الأصحاب)"
+      ],
+      [
+       "il / elle",
+       "est",
+       "هو / هي"
+      ],
+      [
+       "nous",
+       "sommes",
+       "حنا"
+      ],
+      [
+       "vous",
+       "êtes",
+       "نتوما / نتا (رسمي)"
+      ],
+      [
+       "ils / elles",
+       "sont",
+       "هوما"
+      ]
+     ]
+    },
+    "tip": "الجنسية كتتبع جنس الشخص: marocain للمذكر و marocaine للمؤنث (كنزيدو e). نفس الشي: français / française، allemand / allemande، espagnol / espagnole.",
+    "examples": [
+     {
+      "de": "Je suis marocaine.",
+      "ar": "أنا مغربية."
+     },
+     {
+      "de": "Tu es d'où ?",
+      "ar": "منين نتا؟"
+     },
+     {
+      "de": "Nous sommes étudiants.",
+      "ar": "حنا طلبة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Nadia",
+     "de": "Salut Youssef ! Comment ça va ?",
+     "ar": "سلام يوسف! كيفاش راك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ça va bien, merci. Et toi ?",
+     "ar": "بخير، شكرا. ونتا؟"
+    },
+    {
+     "who": "Nadia",
+     "de": "Comme ci comme ça. Tu viens d'où ?",
+     "ar": "لا باس لا خاس. منين نتا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Je viens de Meknès. Je suis marocain.",
+     "ar": "أنا من مكناس. أنا مغربي."
+    },
+    {
+     "who": "Nadia",
+     "de": "Moi, je suis de Casablanca.",
+     "ar": "أنا من الدار البيضاء."
+    },
+    {
+     "who": "Youssef",
+     "de": "À bientôt, Nadia !",
+     "ar": "حتى قريب نادية!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "واحد جاوبك «ça va bien»، كيفاش تجاوب؟",
+     "opts": [
+      "Merci beaucoup.",
+      "Et toi ?",
+      "Au revoir."
+     ],
+     "a": 1,
+     "why": "منين كيقول ليك ça va bien، كتسولو et toi ? يعني ونتا؟"
+    },
+    {
+     "type": "fill",
+     "q": "Je ___ marocaine. (être)",
+     "a": "suis",
+     "why": "je + être = suis."
+    },
+    {
+     "type": "mcq",
+     "q": "بنت مغربية كتقول:",
+     "opts": [
+      "Je suis marocain.",
+      "Je suis marocaine.",
+      "Je suis marocaines."
+     ],
+     "a": 1,
+     "why": "المؤنث كيزيد e: marocaine."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة: أنا من فاس.",
+     "a": "Je viens de Fès.",
+     "why": "je + viens + de + المدينة."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: كيفاش راك؟",
+     "say": "Comment ça va ?",
+     "opts": [
+      "Comment ça va ?",
+      "Comment tu t'appelles ?",
+      "Tu viens d'où ?"
+     ],
+     "a": 0,
+     "why": "comment ça va = كيفاش راك."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Comme ci comme ça» كتعني:",
+     "opts": [
+      "بخير بزاف",
+      "لا باس لا خاس",
+      "ماشي مزيان"
+     ],
+     "a": 1,
+     "why": "لا مزيانة لا خايبة، فالنص."
+    },
+    {
+     "type": "mcq",
+     "q": "مع صاحبك كتسول:",
+     "opts": [
+      "Comment vous appelez-vous ?",
+      "Comment tu t'appelles ?",
+      "Vous êtes marocain ?"
+     ],
+     "a": 1,
+     "why": "مع الصاحب كتستعمل tu."
+    },
+    {
+     "type": "mcq",
+     "q": "«Je viens de Rabat» كتعني:",
+     "opts": [
+      "أنا من الرباط",
+      "أنا ساكن فالرباط",
+      "أنا ماشي من الرباط"
+     ],
+     "a": 0,
+     "why": "venir de = يجي من."
+    }
+   ]
+  }
+ ]
+}

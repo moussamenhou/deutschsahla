@@ -5,7 +5,7 @@ import {cardStats} from '../srs.js';
 import * as SPK from '../speak.js';
 
 /* level ids are language-prefixed in English (en-a1 …); German ones are bare (a1 …) */
-function lvHref(id){const en=D.getLang()==='en';return en&&!/^en-/.test(id)?'en-'+id:id;}
+function lvHref(id){const l=D.getLang();if(l==='de')return id;return new RegExp('^'+l+'-').test(id)?id:l+'-'+id;}
 
 
 const DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
@@ -248,6 +248,8 @@ export async function placementPage(){
       const okLv=l=>{const s=sc[l];if(!s||!s.n)return false;return s.ok/s.n>=(pass[l]!==undefined?pass[l]:0.6);};
       let rec=lv[0]||'a1';
       for(const l of lv){if(okLv(l)&&(req[l]||[]).every(okLv))rec=l;}
+      /* a band can be narrower than a level (French A1+ inside A1): data.map names the level to open */
+      const target=(data.map&&data.map[rec])||rec;
       const totalOk=ans.filter(a=>a.ok).length;
       store.s.profile.placement={level:rec,pct:ans.length?Math.round(totalOk/ans.length*100):0,at:todayStr()};
       store.save();
@@ -264,7 +266,7 @@ export async function placementPage(){
         </div>
         <p class="small" style="margin-top:.8rem">${rec==='a1'?'تبدا من A1: الأساسيات كاملة، ومن بعد كتطلع.':'المستوى اللي كتقدر تبدا منو هو '+rec.toUpperCase()+'. تقدر ديراً تبدا من A1 باش تسد الثغرات، ولا دوز ديركت للمستوى ديالك.'}</p>
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
-          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(rec)}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
+          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(target)}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
           <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
           <a class="btn btn-ghost btn-sm" href="#/plan">صاوب خطة</a>
         </div>
@@ -352,6 +354,10 @@ export async function sourcesPage(){
     <div class="card card-pad">
       <div class="h4">المحتوى التعليمي</div>
       <p class="small">مكتوب كامل عند ألمانيتي، بلا نسخ ولا إعادة صياغة من كتاب ولا من موقع دورة. الصوت مولّد بصوت عصبي (de-DE) من النص ديالنا.</p>
+      <hr class="divider">
+      <hr class="divider">
+      <div class="h4">الفرنسية A1</div>
+      <p class="small">دروس الفرنسية (20 درس، قاموس من 426 كلمة، 766 تسجيل) مكتوبة من الصفر عند ألمانيتي: ما كاينش نص ولا حوار ولا تمرين منقول من شي كتاب ولا من شي موقع ديال دورات. القواعد مشروحة بالدارجة بالكلام ديالنا، والصوت مولّد بصوت عصبي فرنسي (fr-FR) من النص ديالنا، بنفس الطريقة ديال الألمانية والإنجليزية. ما استعملناش حتى مرجع خارجي فالفرنسية، حيت ما كاينش شي حاجة منسوخة باش نذكر رخصتها.</p>
       <hr class="divider">
       <div class="h4">بنية الامتحانات</div>
       <p class="small">النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح)، والبنية ماشي محمية بحقوق المؤلف. ما كاينش حتى سؤال ولا نص ولا صوت من telc فهاد الموقع.</p>

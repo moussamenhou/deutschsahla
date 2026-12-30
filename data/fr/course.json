@@ -1,0 +1,246 @@
+{
+ "levels": [
+  {
+   "id": "fr-a1",
+   "name": "A1",
+   "title": "الفرنسية · البداية",
+   "status": "ready",
+   "desc": "التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، النفي والسؤال، الوقت، العائلة، الماكلة، الاتجاهات، والتسوق — 20 درس بالدارجة.",
+   "modules": 10,
+   "lessons": 20,
+   "hours": 5.1
+  }
+ ],
+ "modules": [
+  {
+   "id": "fr-a1-m01",
+   "level": "fr-a1",
+   "n": 1,
+   "title": "التحيات والتعريف بالنفس",
+   "titleDe": "Saluer et se présenter",
+   "desc": "أول كلمات كتحتاجها فكل حوار: السلام، الاسم، الحال، ومنين نتا.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m01-l1",
+     "title": "السلام والتعريف بالاسم",
+     "de": "Bonjour ! Je m'appelle…",
+     "minutes": 14
+    },
+    {
+     "id": "fr-a1-m01-l2",
+     "title": "كيفاش راك؟ ومنين نتا؟",
+     "de": "Comment ça va ? Tu viens d'où ?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m02",
+   "level": "fr-a1",
+   "n": 2,
+   "title": "الأرقام والحروف",
+   "titleDe": "Les nombres et les sons",
+   "desc": "تعد، تعطي رقمك، وتعرف كيفاش كتنطق الحروف الفرنسية.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m02-l1",
+     "title": "الأرقام من 0 حتى 100",
+     "de": "Les nombres de 0 à 100",
+     "minutes": 15
+    },
+    {
+     "id": "fr-a1-m02-l2",
+     "title": "الحروف والصوات",
+     "de": "L'alphabet et les sons",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m03",
+   "level": "fr-a1",
+   "n": 3,
+   "title": "الأدوات والجنس",
+   "titleDe": "Articles et genre",
+   "desc": "un / une و le / la: جنس الكلمة هو مفتاح الفرنسية.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m03-l1",
+     "title": "واحد ولا واحدة: un, une, le, la",
+     "de": "Un livre, une table",
+     "minutes": 15
+    },
+    {
+     "id": "fr-a1-m03-l2",
+     "title": "الجمع والصفة",
+     "de": "Le pluriel et l'adjectif",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m04",
+   "level": "fr-a1",
+   "n": 4,
+   "title": "être و avoir",
+   "titleDe": "Être et avoir",
+   "desc": "جوج أفعال كيدخلو فكل جملة: شكون نتا، وشحال عندك.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m04-l1",
+     "title": "الفعل être: شكون نتا؟",
+     "de": "Le verbe être",
+     "minutes": 15
+    },
+    {
+     "id": "fr-a1-m04-l2",
+     "title": "الفعل avoir: العمر والحاجة",
+     "de": "Le verbe avoir",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m05",
+   "level": "fr-a1",
+   "n": 5,
+   "title": "أفعال -er والسؤال",
+   "titleDe": "Les verbes en -er et la question",
+   "desc": "أغلب الأفعال كتسالي بـ -er، والسؤال بثلاث طرق.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m05-l1",
+     "title": "أفعال -er: parler, habiter, aimer",
+     "de": "Les verbes en -er",
+     "minutes": 16
+    },
+    {
+     "id": "fr-a1-m05-l2",
+     "title": "السؤال: est-ce que والكلمات",
+     "de": "Poser une question",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m06",
+   "level": "fr-a1",
+   "n": 6,
+   "title": "النفي والوقت",
+   "titleDe": "La négation et l'heure",
+   "desc": "كيفاش تقول «لا» و«ماشي»، وكيفاش تقرا الساعة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m06-l1",
+     "title": "النفي: ne… pas",
+     "de": "La négation",
+     "minutes": 15
+    },
+    {
+     "id": "fr-a1-m06-l2",
+     "title": "الوقت: Quelle heure est-il ?",
+     "de": "L'heure",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m07",
+   "level": "fr-a1",
+   "n": 7,
+   "title": "الأيام والعائلة",
+   "titleDe": "Les jours et la famille",
+   "desc": "أيام، شهور، وتاريخ — ومن بعد العائلة ديالك.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m07-l1",
+     "title": "الأيام والشهور",
+     "de": "Les jours et les mois",
+     "minutes": 14
+    },
+    {
+     "id": "fr-a1-m07-l2",
+     "title": "العائلة",
+     "de": "La famille",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m08",
+   "level": "fr-a1",
+   "n": 8,
+   "title": "الماكلة والريستو",
+   "titleDe": "La nourriture et le restaurant",
+   "desc": "من السوق حتى الطابلة: تسمي الماكلة وتطلب.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m08-l1",
+     "title": "على الطابلة: الماكلة",
+     "de": "À table",
+     "minutes": 15
+    },
+    {
+     "id": "fr-a1-m08-l2",
+     "title": "فالريستو: الطلب والفاتورة",
+     "de": "Au restaurant",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m09",
+   "level": "fr-a1",
+   "n": 9,
+   "title": "المدينة والتسوق",
+   "titleDe": "La ville et les achats",
+   "desc": "تسول على الطريق، وتشري، وتسول على الثمن.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m09-l1",
+     "title": "الاتجاهات: فين كاينة المحطة؟",
+     "de": "Demander son chemin",
+     "minutes": 16
+    },
+    {
+     "id": "fr-a1-m09-l2",
+     "title": "التسوق: بشحال هادا؟",
+     "de": "Faire les courses",
+     "minutes": 16
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m10",
+   "level": "fr-a1",
+   "n": 10,
+   "title": "الطقس والروتين والمستقبل",
+   "titleDe": "La météo, la routine et le futur",
+   "desc": "نهارك من الصباح حتى الليل، وشنو غادي تدير غدا.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "fr-a1-m10-l1",
+     "title": "الطقس والروتين اليومي",
+     "de": "La météo et la routine",
+     "minutes": 16
+    },
+    {
+     "id": "fr-a1-m10-l2",
+     "title": "المستقبل القريب: aller + فعل",
+     "de": "Le futur proche",
+     "minutes": 16
+    }
+   ]
+  }
+ ]
+}

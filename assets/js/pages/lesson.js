@@ -48,7 +48,10 @@ function exBlock(x,i){
   return '';
 }
 
-function lvLabel(id){const m=/^(?:en-)?([a-z]\d)$/.exec(id||'');const code=(m?m[1]:id||'').toUpperCase();return /^en-/.test(id||'')?code+' · الإنجليزية':code;}
+function lvLabel(id){const m=/^(?:en-|fr-)?([a-z]\d)$/.exec(id||'');const code=(m?m[1]:id||'').toUpperCase();
+  if(/^en-/.test(id||''))return code+' · الإنجليزية';
+  if(/^fr-/.test(id||''))return code+' · الفرنسية';
+  return code;}
 
 export default async function lessonPage(id){
   const c=await D.course();

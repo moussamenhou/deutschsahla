@@ -1,0 +1,490 @@
+{
+ "id": "fr-a1-m04",
+ "level": "fr-a1",
+ "lessons": [
+  {
+   "id": "fr-a1-m04-l1",
+   "title": "الفعل être: شكون نتا؟",
+   "de": "Le verbe être",
+   "minutes": 15,
+   "goals": [
+    "تصرف être فالحاضر مع كل الضمائر",
+    "تفرّق بين c'est و il est",
+    "تعطي المهنة ديالك بلا أداة"
+   ],
+   "vocab": [
+    {
+     "de": "c'est",
+     "ar": "هادا / هادي",
+     "pl": "",
+     "ex": "C'est mon professeur.",
+     "exAr": "هادا أستاذي."
+    },
+    {
+     "de": "un professeur",
+     "ar": "أستاذ",
+     "pl": "des professeurs",
+     "ex": "Mon père est professeur.",
+     "exAr": "بابا أستاذ."
+    },
+    {
+     "de": "un étudiant",
+     "ar": "طالب",
+     "pl": "des étudiants",
+     "ex": "Je suis étudiant.",
+     "exAr": "أنا طالب."
+    },
+    {
+     "de": "une étudiante",
+     "ar": "طالبة",
+     "pl": "des étudiantes",
+     "ex": "Sara est étudiante.",
+     "exAr": "سارة طالبة."
+    },
+    {
+     "de": "un médecin",
+     "ar": "طبيب",
+     "pl": "des médecins",
+     "ex": "Elle est médecin.",
+     "exAr": "هي طبيبة."
+    },
+    {
+     "de": "un ingénieur",
+     "ar": "مهندس",
+     "pl": "des ingénieurs",
+     "ex": "Amine est ingénieur.",
+     "exAr": "أمين مهندس."
+    },
+    {
+     "de": "voici",
+     "ar": "هادا هو / هاك",
+     "pl": "",
+     "ex": "Voici ma carte.",
+     "exAr": "هاك الكارط ديالي."
+    },
+    {
+     "de": "voilà",
+     "ar": "هاداك / هاك",
+     "pl": "",
+     "ex": "Voilà mon ami.",
+     "exAr": "هاداك صاحبي."
+    }
+   ],
+   "grammar": {
+    "title": "être: التصريف والاستعمال",
+    "body": "être (يكون) كيتصرف مع كل ضمير، وما كيتخباش: Je suis، Tu es، Il est. وكتستعملو باش تعطي المهنة، الجنسية، والحالة.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "être",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "je",
+       "suis",
+       "Je suis étudiant."
+      ],
+      [
+       "tu",
+       "es",
+       "Tu es marocain."
+      ],
+      [
+       "il / elle",
+       "est",
+       "Il est médecin."
+      ],
+      [
+       "nous",
+       "sommes",
+       "Nous sommes ici."
+      ],
+      [
+       "vous",
+       "êtes",
+       "Vous êtes professeur ?"
+      ],
+      [
+       "ils / elles",
+       "sont",
+       "Ils sont étudiants."
+      ]
+     ]
+    },
+    "tip": "مع المهنة ما كنتزيدوش un / une: Je suis professeur (ماشي «un professeur»). ولكن مع c'est كتزيد الأداة: C'est un professeur.",
+    "examples": [
+     {
+      "de": "Je suis étudiant à Meknès.",
+      "ar": "أنا طالب فمكناس."
+     },
+     {
+      "de": "Elle est médecin.",
+      "ar": "هي طبيبة."
+     },
+     {
+      "de": "C'est un bon professeur.",
+      "ar": "هادا أستاذ مزيان."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Prof",
+     "de": "Bonjour. Vous êtes le nouvel étudiant ?",
+     "ar": "أهلا. نتوما الطالب الجديد؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, je suis Amine. Je suis étudiant en informatique.",
+     "ar": "إيه، أنا أمين. أنا طالب فالمعلوميات."
+    },
+    {
+     "who": "Prof",
+     "de": "Et votre sœur ? Elle est aussi étudiante ?",
+     "ar": "وخوتك؟ هي حتى هي طالبة؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, elle est étudiante en médecine.",
+     "ar": "إيه، هي طالبة فالطب."
+    },
+    {
+     "who": "Prof",
+     "de": "Voici votre carte. Bonne journée !",
+     "ar": "هاك الكارط ديالك. نهار مزيان!"
+    },
+    {
+     "who": "Amine",
+     "de": "Merci beaucoup, monsieur.",
+     "ar": "شكرا بزاف سيد."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Nous ___ étudiants.»",
+     "opts": [
+      "suis",
+      "sommes",
+      "sont"
+     ],
+     "a": 1,
+     "why": "nous + être = sommes."
+    },
+    {
+     "type": "fill",
+     "q": "Elle ___ médecin. (être)",
+     "a": "est",
+     "why": "elle + être = est."
+    },
+    {
+     "type": "mcq",
+     "q": "كيفاش تقول «أنا أستاذ»؟",
+     "opts": [
+      "Je suis un professeur.",
+      "Je suis professeur.",
+      "Je suis le professeur."
+     ],
+     "a": 1,
+     "why": "مع المهنة ما كاينش أداة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة: هي طالبة.",
+     "a": "Elle est étudiante.",
+     "why": "elle + est + étudiante."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو المهنة؟",
+     "say": "Je suis ingénieur.",
+     "opts": [
+      "طبيب",
+      "مهندس",
+      "أستاذ"
+     ],
+     "a": 1,
+     "why": "ingénieur = مهندس."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«C'est un médecin» كتعني:",
+     "opts": [
+      "هادا طبيب",
+      "هو طبيب (بلا أداة)",
+      "عندو طبيب"
+     ],
+     "a": 0,
+     "why": "c'est + أداة + مهنة."
+    },
+    {
+     "type": "mcq",
+     "q": "«ils» مع être:",
+     "opts": [
+      "est",
+      "sont",
+      "êtes"
+     ],
+     "a": 1,
+     "why": "ils sont."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة صحيحة؟",
+     "opts": [
+      "Tu es marocaine.",
+      "Tu est marocaine.",
+      "Tu es marocain."
+     ],
+     "a": 0,
+     "why": "tu + es، ومع المؤنث marocaine."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-m04-l2",
+   "title": "الفعل avoir: العمر والحاجة",
+   "de": "Le verbe avoir",
+   "minutes": 15,
+   "goals": [
+    "تصرف avoir فالحاضر",
+    "تقول العمر ديالك بـ avoir",
+    "تستعمل il y a باش تقول «كاين»"
+   ],
+   "vocab": [
+    {
+     "de": "j'ai",
+     "ar": "عندي",
+     "pl": "",
+     "ex": "J'ai vingt ans.",
+     "exAr": "عندي عشرين عام."
+    },
+    {
+     "de": "tu as",
+     "ar": "عندك",
+     "pl": "",
+     "ex": "Tu as un frère ?",
+     "exAr": "عندك خوك؟"
+    },
+    {
+     "de": "il a",
+     "ar": "عندو",
+     "pl": "",
+     "ex": "Il a une voiture.",
+     "exAr": "عندو طوموبيل."
+    },
+    {
+     "de": "nous avons",
+     "ar": "عندنا",
+     "pl": "",
+     "ex": "Nous avons un examen.",
+     "exAr": "عندنا امتحان."
+    },
+    {
+     "de": "vous avez",
+     "ar": "عندكم",
+     "pl": "",
+     "ex": "Vous avez des questions ?",
+     "exAr": "عندكم أسئلة؟"
+    },
+    {
+     "de": "ils ont",
+     "ar": "عندهم",
+     "pl": "",
+     "ex": "Ils ont deux enfants.",
+     "exAr": "عندهم جوج دراري."
+    },
+    {
+     "de": "il y a",
+     "ar": "كاين",
+     "pl": "",
+     "ex": "Il y a un marché près d'ici.",
+     "exAr": "كاين سوق قريب من هنا."
+    },
+    {
+     "de": "un frère",
+     "ar": "خو",
+     "pl": "des frères",
+     "ex": "J'ai un frère à Fès.",
+     "exAr": "عندي خو ففاس."
+    }
+   ],
+   "grammar": {
+    "title": "avoir: عندي، عندك، عندو",
+    "body": "avoir (عندو / يملك) هو ثاني أهم فعل. كيتصرف هكذا: j'ai، tu as، il a، nous avons، vous avez، ils ont. وبزاف من التعبيرات كتستعملو فيها: العمر، الجوع، العطش.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "avoir",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "j'",
+       "ai",
+       "J'ai un livre."
+      ],
+      [
+       "tu",
+       "as",
+       "Tu as faim ?"
+      ],
+      [
+       "il / elle",
+       "a",
+       "Elle a vingt ans."
+      ],
+      [
+       "nous",
+       "avons",
+       "Nous avons le temps."
+      ],
+      [
+       "vous",
+       "avez",
+       "Vous avez un frère ?"
+      ],
+      [
+       "ils / elles",
+       "ont",
+       "Ils ont une maison."
+      ]
+     ]
+    },
+    "tip": "العمر فالفرنسية بـ avoir ماشي être: J'ai vingt ans (عندي عشرين عام)، ماشي «je suis vingt». و il y a كتعني «كاين» وكتستعمل باش تقول واش كاين شي حاجة فبلاصة.",
+    "examples": [
+     {
+      "de": "J'ai deux sœurs.",
+      "ar": "عندي جوج خواتات."
+     },
+     {
+      "de": "Il y a une pharmacie ici.",
+      "ar": "كاينة صيدلية هنا."
+     },
+     {
+      "de": "Tu as quel âge ?",
+      "ar": "شحال عندك فالعمر؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Tu as des frères, Amine ?",
+     "ar": "عندك خوتك أمين؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, j'ai un frère et deux sœurs.",
+     "ar": "إيه، عندي خو وجوج خواتات."
+    },
+    {
+     "who": "Sara",
+     "de": "Ils habitent à Meknès ?",
+     "ar": "كيسكنو فمكناس؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Mon frère est à Casablanca. Il a une petite boutique.",
+     "ar": "خويا فالدار البيضاء. عندو حانوت صغير."
+    },
+    {
+     "who": "Sara",
+     "de": "Et il y a une école près de chez toi ?",
+     "ar": "وكاينة مدرسة قريب من داركم؟"
+    },
+    {
+     "who": "Amine",
+     "de": "Oui, il y a une école et une pharmacie.",
+     "ar": "إيه، كاينة مدرسة وصيدلية."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«J'___ vingt ans.»",
+     "opts": [
+      "ai",
+      "as",
+      "a"
+     ],
+     "a": 0,
+     "why": "j' + avoir = ai."
+    },
+    {
+     "type": "fill",
+     "q": "Il ___ un marché ici. (il y a)",
+     "a": "y a",
+     "why": "il y a = كاين."
+    },
+    {
+     "type": "mcq",
+     "q": "العمر فالفرنسية كيتقال بـ:",
+     "opts": [
+      "être",
+      "avoir",
+      "faire"
+     ],
+     "a": 1,
+     "why": "J'ai vingt ans."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة: عندي جوج خواتات.",
+     "a": "J'ai deux sœurs.",
+     "why": "j'ai + deux + sœurs."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شحال من خو عندو؟",
+     "say": "J'ai un frère et deux sœurs.",
+     "opts": [
+      "خو واحد",
+      "جوج خوت",
+      "جوج خواتات"
+     ],
+     "a": 2,
+     "why": "un frère et deux sœurs: خو وجوج خواتات."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«ils ont» كتعني:",
+     "opts": [
+      "عندهم",
+      "عندنا",
+      "عندو"
+     ],
+     "a": 0,
+     "why": "ils ont = عندهم."
+    },
+    {
+     "type": "mcq",
+     "q": "«il y a» كتعني:",
+     "opts": [
+      "كاين",
+      "عندو",
+      "كيمشي"
+     ],
+     "a": 0,
+     "why": "il y a = كاين."
+    },
+    {
+     "type": "mcq",
+     "q": "«Tu as faim ?» كتعني:",
+     "opts": [
+      "عندك كتاب؟",
+      "جعت؟",
+      "عندك وقت؟"
+     ],
+     "a": 1,
+     "why": "avoir faim = يجوع."
+    }
+   ]
+  }
+ ]
+}

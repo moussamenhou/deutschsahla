@@ -437,6 +437,146 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
     }
 
 
+def load_fr():
+    """French course + dictionary. French lives in data/fr/ with the same file names as German."""
+    course = load(os.path.join('fr', 'course.json'))
+    words = len(load(os.path.join('fr', 'dict.json')))
+    return course, words
+
+
+def fr_home_page(base, course, words):
+    lv = course['levels'][0]
+    mods = course['modules']
+    lessons = [l for m in mods for l in m.get('lessons', [])]
+    title = f"الفرنسية A1 — {len(lessons)} درس بالعربية من الصفر | ألمانيتي"
+    desc = ('الفرنسية A1 كاملة بالعربية: التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، '
+            'النفي والسؤال، الوقت، العائلة، الماكلة، الاتجاهات، والتسوق — '
+            f'{len(lessons)} درس ف{len(mods)} وحدات، قاموس من {words} كلمة بالنطق الفرنسي.')
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Course',
+                '@id': base + 'fr/#course',
+                'name': 'الفرنسية A1 — بالعربية، من الصفر',
+                'alternateName': 'Français A1 pour arabophones',
+                'description': desc,
+                'url': base + 'fr/',
+                'inLanguage': 'ar',
+                'teaches': ['الفرنسية A1', 'Vocabulaire A1', 'Grammaire A1', 'Compréhension orale'],
+                'educationalLevel': 'A1',
+                'isAccessibleForFree': True,
+                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
+                           'availability': 'https://schema.org/InStock', 'url': base + 'fr/'},
+            },
+            {
+                '@type': 'BreadcrumbList',
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'الفرنسية A1', 'item': base + 'fr/'},
+                ],
+            },
+        ],
+    }
+    cards = ''.join(f"""<div class="mod">
+  <h3><span class="n">{int(m.get('n', 0)):02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
+  <p class="mdesc">{esc(m.get('desc', ''))}</p>
+  <ul class="lessons">{''.join(
+      f'<li><a href="{esc(base)}#/lesson/{esc(l["id"])}">{esc(l["title"])}<span class="de">{esc(l.get("de", ""))}</span>'
+      f'<span class="min">{esc(l.get("minutes", 12))} د</span></a></li>' for l in m.get('lessons', []))}</ul>
+</div>""" for m in mods)
+    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', None)], 'learn')
+    body += f'''
+  <h1><span class="lvl">A1</span> — الفرنسية من الصفر</h1>
+  <p class="lead">{esc(desc)}</p>
+  <p class="de">Français A1 pour arabophones — salutations, nombres, articles et genre, être et avoir, verbes en -er, négation, heure, famille, nourriture, directions, achats.</p>
+  <div class="cta">
+    <a class="btn" href="{esc(base)}#/learn/fr-a1">افتح الفرنسية فالتطبيق</a>
+    <a class="btn alt" href="{esc(base)}#/lesson/fr-a1-m01-l1">جرّب أول درس</a>
+  </div>
+  <ul class="facts">
+    <li><b>{len(lessons)}</b><span>درس</span></li>
+    <li><b>{len(mods)}</b><span>وحدة</span></li>
+    <li><b>{words}</b><span>كلمة فالقاموس</span></li>
+    <li><b>{lv.get('hours', '')}</b><span>ساعة تقديرية</span></li>
+  </ul>
+  <h2 class="sect">الوحدات والدروس</h2>
+  {cards}
+  <div class="note">الفرنسية مفتوحة دابا فمستوى A1. المفردات كلها بالنطق الفرنسي، والقواعد مشروحة بالدارجة،
+  والحوارات مسجلة. <a href="{esc(base)}#/sources">المصادر والتراخيص</a>.</div>
+'''
+    body += chrome_bottom(base)
+    return head(base=base, title=title, desc=desc, path='fr/', jsonld=jsonld, og_type='website') + '\n<body>\n' + body
+
+
+def fr_level_page(base, course, words):
+    lv = course['levels'][0]
+    mods = course['modules']
+    lessons = [l for m in mods for l in m.get('lessons', [])]
+    title = f"A1: البداية — دروس الفرنسية بالعربية ({len(lessons)} درس) | ألمانيتي"
+    desc = (f"مستوى الفرنسية A1 من ألمانيتي: {len(lessons)} درس ف{len(mods)} وحدات، "
+            'بمفردات بالنطق الفرنسي وقواعد مشروحة بالدارجة وحوارات وتمارين كتصحح راسها.')
+    mods_html = ''.join(f"""<div class="mod">
+  <h3><span class="n">{int(m.get('n', 0)):02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
+  <p class="mdesc">{esc(m.get('desc', ''))}</p>
+  <ul class="lessons">{''.join(
+      f'<li><a href="{esc(base)}#/lesson/{esc(l["id"])}">{esc(l["title"])}<span class="de">{esc(l.get("de", ""))}</span>'
+      f'<span class="min">{esc(l.get("minutes", 12))} د</span></a></li>' for l in m.get('lessons', []))}</ul>
+</div>""" for m in mods)
+    first = lessons[0]['id'] if lessons else ''
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Course',
+                '@id': base + 'learn/fr-a1/#course',
+                'name': 'الفرنسية A1 — البداية',
+                'alternateName': 'Français A1 pour arabophones',
+                'description': desc,
+                'url': base + 'learn/fr-a1/',
+                'inLanguage': 'ar',
+                'educationalLevel': 'A1',
+                'teaches': ['الفرنسية A1', 'Vocabulaire A1', 'Grammaire A1'],
+                'isAccessibleForFree': True,
+                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
+                           'availability': 'https://schema.org/InStock', 'url': base + 'learn/fr-a1/'},
+                'isPartOf': {'@id': base + 'fr/#course'},
+            },
+            {
+                '@type': 'BreadcrumbList',
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'المسار', 'item': base + 'learn/'},
+                    {'@type': 'ListItem', 'position': 3, 'name': 'A1', 'item': base + 'learn/fr-a1/'},
+                ],
+            },
+        ],
+    }
+    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', base + 'fr/'), ('A1', None)], 'learn')
+    body += f'''
+  <h1><span class="lvl">A1</span> — الفرنسية · البداية</h1>
+  <p class="lead">{esc(lv.get('desc', ''))} كل درس فيه مفردات بالنطق الفرنسي، قاعدة مشروحة بالدارجة، حوار، وتمارين كتصحح راسها.</p>
+  <p class="de">Français A1 — Wortschatz, Grammatik, Dialoge und Übungen mit Audio, auf Arabisch erklärt.</p>
+  <div class="cta">
+    <a class="btn" href="{esc(base)}#/learn/fr-a1">افتح مستوى A1 فالتطبيق</a>
+    {f'<a class="btn alt" href="{esc(base)}#/lesson/{esc(first)}">جرّب أول درس</a>' if first else ''}
+  </div>
+  <ul class="facts">
+    <li><b>{len(lessons)}</b><span>درس</span></li>
+    <li><b>{len(mods)}</b><span>وحدة</span></li>
+    <li><b>{words}</b><span>كلمة فالقاموس</span></li>
+    <li><b>A1</b><span>المستوى (CEFR)</span></li>
+  </ul>
+  <h2 class="sect">الوحدات والدروس</h2>
+  {mods_html}
+  <div class="note">كتقلب على الألمانية؟ <a href="{esc(base)}learn/">المسار الكامل من A1 حتى C1</a>.</div>
+'''
+    body += chrome_bottom(base)
+    return head(base=base, title=title, desc=desc, path='learn/fr-a1/', jsonld=jsonld) + '\n<body>\n' + body
+
+
 def sitemap(base, paths, lastmod):
     rows = []
     for p, prio in paths:
@@ -489,6 +629,9 @@ SHELL_FILES = [
     'assets/js/games/listen.js', 'assets/js/games/build.js', 'assets/js/games/blitz.js',
     'assets/js/listen.js',
     'assets/css/cards.css', 'assets/css/trainer.css', 'assets/css/games.css',
+    # the three modules added after the shell list was first written: without them a deploy
+    # that only changes one of these would not move the stamp
+    'assets/js/words.js', 'assets/js/pages/watch.js', 'assets/js/pages/speak.js',
 ]
 
 
@@ -547,8 +690,14 @@ def main():
         files[f"learn/{lv['id']}/index.html"] = level_page(base, lv, course)
     files['exam/index.html'] = exam_page(base, exams, levels)
 
+    # French is a level inside the same engine, served from data/fr/ (like English from data/en/)
+    fr_course, fr_words = load_fr()
+    files['fr/index.html'] = fr_home_page(base, fr_course, fr_words)
+    files['learn/fr-a1/index.html'] = fr_level_page(base, fr_course, fr_words)
+
     paths = [('', '1.0'), ('learn/', '0.9')]
     paths += [(f"learn/{lv['id']}/", '0.9') for lv in levels]
+    paths += [('learn/fr-a1/', '0.9'), ('fr/', '0.8')]
     paths += [('exam/', '0.8')]
     files['sitemap.xml'] = sitemap(base, paths, lastmod)
     files['robots.txt'] = robots(base)

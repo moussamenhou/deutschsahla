@@ -22,6 +22,10 @@ const LEVEL_TEXT = {
     title: 'B1: الثقة — تحضير telc B1 والرأي والحجة',
     desc: 'مستوى B1 بالعربية: تعبّر عن رأيك وتحتج، وتمتحن على مواضيع telc B1 Sprechen (Teil 2 وTeil 3) بتمارين وحوارات مسجّلة.'
   },
+  'fr-a1': {
+    title: 'الفرنسية A1: البداية — أول 20 درس بالعربية',
+    desc: 'مستوى الفرنسية A1 بالعربية: التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، النفي والسؤال، الوقت، العائلة، الماكلة، الاتجاهات، والتسوق — بمفردات بالنطق الفرنسي وقواعد مشروحة وتمارين.'
+  },
   b2: {
     title: 'B2: الإتقان — تحضير telc B2 والنقاش المتقدم',
     desc: 'مستوى B2 بالعربية: النقاش المتقدم، العمل في ألمانيا، والأسلوب — دروس مكتوبة وامتحانات telc B2 تجريبية بمؤقت.'
@@ -75,6 +79,8 @@ const OTHER = {
   plan: { title: 'خطة التعلّم — وقتك اليومي حتى الامتحان', desc: 'خطة تعلّم على قد وقتك: شحال من دقيقة فالنهار، وأشمن درس اليوم، حتى تاريخ الامتحان.' },
   placement: { title: 'اختبار تحديد المستوى — من A1 حتى C1', desc: 'اختبار قصير كيحدد المستوى اللي تبدا منو فالألمانية: من A1 حتى C1.' },
   placementEn: { title: 'اختبار تحديد المستوى — الإنجليزية من A1 حتى B1', desc: 'اختبار قصير كيحدد المستوى اللي تبدا منو فالإنجليزية: من A1 حتى B1.' },
+  placementFr: { title: 'اختبار تحديد المستوى — الفرنسية A1', desc: 'اختبار قصير كيحدد واش تبدا من A1 ولا غير من النص ديالو: 12 سؤال من A1 حتى A1+.' },
+  learnFr: { title: 'مسار الفرنسية A1 — 20 درس بالعربية', desc: 'مسار الفرنسية A1 كامل بالعربية: 20 درس ف10 وحدات، مفردات بالنطق الفرنسي، قواعد مشروحة، حوارات، وتمارين كتصحح راسها.' },
   premium: { title: 'النسخة الكاملة', desc: 'النسخة الكاملة من ألمانيتي.' },
   cert: { title: 'شهادة إتمام', desc: 'شهادة إتمام المستوى من ألمانيتي.' },
   sources: { title: 'المصادر والتراخيص', desc: 'المصادر والتراخيص: شنو استعملنا كمرجع، وشنو الرخصة ديال كل شي.' }
@@ -148,19 +154,20 @@ async function watchView(id) {
 async function lessonView(id) {
   /* the lesson id carries the language: en-a1-… is English, a1-… is German */
   const en = /^en-/.test(id || '');
+  const fr = /^fr-/.test(id || '');
   let title = '', level = '';
   try {
     const c = await D.course();
     for (const m of c.modules) {
       const l = (m.lessons || []).find(x => x.id === id);
-      if (l) { title = l.title; level = String(m.level || '').replace(/^en-/i, '').toUpperCase(); break; }
+      if (l) { title = l.title; level = String(m.level || '').replace(/^(en|fr)-/i, '').toUpperCase(); break; }
     }
   } catch (e) {}
-  const kind = en ? 'درس إنجليزية' : 'درس ألمانية';
+  const kind = en ? 'درس إنجليزية' : fr ? 'درس فرنسية' : 'درس ألمانية';
   const lv = level || '';
   return {
     title: (title || kind) + ' — ' + kind + ' ' + lv + ' | ألمانيتي',
-    desc: title + ': مفردات، قاعدة، حوار بالصوت ' + (en ? 'الإنجليزي' : 'الألماني') + '، وتمارين كتصحح راسها — من دروس ألمانيتي بالعربية.',
+    desc: title + ': مفردات، قاعدة، حوار بالصوت ' + (en ? 'الإنجليزي' : fr ? 'الفرنسي' : 'الألماني') + '، وتمارين كتصحح راسها — من دروس ألمانيتي بالعربية.',
     url: HOME
   };
 }
@@ -184,7 +191,10 @@ export async function applyMeta(path) {
         url: HOME
       };
     } else if (p === '/learn') {
-      m = { title: OTHER.learn.title + ' | ألمانيتي', desc: OTHER.learn.desc, url: SITE + 'learn/' };
+      const frl = D.getLang() === 'fr';
+      m = frl
+        ? { title: OTHER.learnFr.title + ' | ألمانيتي', desc: OTHER.learnFr.desc, url: SITE + 'learn/' }
+        : { title: OTHER.learn.title + ' | ألمانيتي', desc: OTHER.learn.desc, url: SITE + 'learn/' };
     } else if (p.startsWith('/learn/')) {
       m = (await levelView(p.split('/')[2])) || null;
     } else if (p.startsWith('/lesson/')) {
@@ -201,7 +211,10 @@ export async function applyMeta(path) {
       m = examView(p.split('/')[2]);
     } else {
       const key = p.split('/')[1];
-      const o = (key === 'placement' && D.getLang() === 'en') ? OTHER.placementEn : OTHER[key];
+      const lang = D.getLang();
+      const o = key === 'placement'
+        ? (lang === 'en' ? OTHER.placementEn : lang === 'fr' ? OTHER.placementFr : OTHER.placement)
+        : OTHER[key];
       m = o ? { title: o.title + ' | ألمانيتي', desc: o.desc, url: HOME } : null;
     }
     if (m) apply(m);
