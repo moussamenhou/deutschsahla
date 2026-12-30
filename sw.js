@@ -74,7 +74,8 @@ const SHARED = [
 ];
 
 /* what each site precaches on top of the shared shell: only its own data */
-const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/course.json', 'data/site.json', 'data/dict.json', 'data/audio.json', 'data/exams.json', 'data/placement.json'];
+const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/course.json', 'data/site.json', 'data/dict.json', 'data/audio.json', 'data/exams.json', 'data/placement.json',
+  'data/stories.json', 'data/vocab.json', 'data/listening.json', 'data/trainer.json', 'data/check.json'];
 
 const PRECACHE = [
   './',
@@ -140,7 +141,9 @@ async function networkFirst(req, cacheName, ms) {
   } catch (err) {
     const hit = await cache.match(req, { ignoreVary: true });
     if (hit) return noStore(hit);
-    throw err;
+    /* the network will still answer, just later than our patience: a slow file must
+       arrive late, never turn into a 504 page for the learner */
+    return fresh;
   }
 }
 
