@@ -1,0 +1,471 @@
+{
+ "id": "b1-m08",
+ "lessons": [
+  {
+   "id": "b1-m08-l1",
+   "title": "قواعد العيش المشترك",
+   "de": "Regeln im Alltag",
+   "minutes": 17,
+   "goals": [
+    "تفهم قواعد الإدارات والعمارة",
+    "تعرف تفرّق بين مسموح وممنوع وواجب",
+    "تستعمل Passiv مع modal verbs"
+   ],
+   "vocab": [
+    {
+     "de": "die Regel",
+     "ar": "القاعدة",
+     "pl": "die Regeln",
+     "ex": "In der Bibliothek gelten andere Regeln.",
+     "exAr": "فالمكتبة كاينين قواعد أخرى."
+    },
+    {
+     "de": "erlaubt",
+     "ar": "مسموح",
+     "pl": "",
+     "ex": "Rauchen ist hier nicht erlaubt.",
+     "exAr": "التدخين هنا ماشي مسموح."
+    },
+    {
+     "de": "verboten",
+     "ar": "ممنوع",
+     "pl": "",
+     "ex": "Fotos sind im Museum verboten.",
+     "exAr": "التصوير ممنوع فالمتحف."
+    },
+    {
+     "de": "die Anmeldung",
+     "ar": "التسجيل",
+     "pl": "die Anmeldungen",
+     "ex": "Die Anmeldung beim Amt ist Pflicht.",
+     "exAr": "التسجيل فالمصلحة واجب."
+    },
+    {
+     "de": "die Pflicht",
+     "ar": "الواجب",
+     "pl": "die Pflichten",
+     "ex": "Die Meldepflicht gilt für alle.",
+     "exAr": "واجب التسجيل كيخص الجميع."
+    },
+    {
+     "de": "das Amt",
+     "ar": "المصلحة / الإدارة",
+     "pl": "die Ämter",
+     "ex": "Das Amt ist nur vormittags geöffnet.",
+     "exAr": "المصلحة محلولة غير فالصباح."
+    },
+    {
+     "de": "die Frist",
+     "ar": "الأجل",
+     "pl": "die Fristen",
+     "ex": "Die Frist für die Anmeldung ist zwei Wochen.",
+     "exAr": "أجل التسجيل هو جوج أسابيع."
+    },
+    {
+     "de": "beachten",
+     "ar": "يراعي / يحترم",
+     "pl": "",
+     "ex": "Bitte beachten Sie die Öffnungszeiten.",
+     "exAr": "عافاك راعي أوقات العمل."
+    }
+   ],
+   "grammar": {
+    "title": "Passiv مع modal verbs",
+    "body": "إلا بغيت تقول „خاصها تدار“ ولا „ممنوع تدار“، كتستعمل modal + Partizip II + werden. هاد التركيب بزاف فالإدارة والإعلانات.",
+    "table": {
+     "cols": [
+      "التركيب",
+      "المثال",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "muss + Partizip II + werden",
+       "Die Anmeldung muss bis Freitag gemacht werden.",
+       "خاصها تدار حتى الجمعة"
+      ],
+      [
+       "darf nicht + Partizip II + werden",
+       "Im Museum darf nicht fotografiert werden.",
+       "ممنوع تتصور"
+      ],
+      [
+       "kann + Partizip II + werden",
+       "Der Antrag kann online gestellt werden.",
+       "يمكن يتقدم أونلاين"
+      ]
+     ]
+    },
+    "tip": "الفعل المساعد كيتصرف حسب الزمن، وwerden كيبقى فآخر الجملة فالصيغة الأساسية.",
+    "examples": [
+     {
+      "de": "Die Anmeldung muss innerhalb von zwei Wochen gemacht werden.",
+      "ar": "التسجيل خاصو يتدار فجوج أسابيع."
+     },
+     {
+      "de": "Der Antrag kann online gestellt werden.",
+      "ar": "الطلب يمكن يتقدم أونلاين."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Frau Klein",
+     "de": "Guten Tag. Haben Sie einen Termin?",
+     "ar": "نهار سعيد. واش عندك موعد؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, um zehn. Ich muss mich anmelden. Welche Unterlagen müssen mitgebracht werden?",
+     "ar": "إيه، فالعشرة. خاصني نسجل. أشمن وثائق خاصها تتجاب؟"
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Der Pass und die Wohnungsbestätigung. Die Anmeldung muss innerhalb von zwei Wochen gemacht werden.",
+     "ar": "الباسبور وتأكيد السكن. التسجيل خاصو يتدار فجوج أسابيع."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und was passiert, wenn die Frist nicht beachtet wird?",
+     "ar": "وشنو كيوقع إلا ما تحترمش الأجل؟"
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Dann kann eine Strafe verhängt werden. Aber keine Sorge, Sie sind noch in der Frist.",
+     "ar": "إذن يمكن تتفرض غرامة. ولكن ما تخممش، مازال نتا فالأجل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gut. Kann die Bescheinigung sofort ausgestellt werden?",
+     "ar": "مزيان. واش الشهادة يمكن تتخرج دغيا؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Die Anmeldung muss innerhalb von 14 Tagen nach dem Einzug erfolgen. — إيمتى خاصك تسجل؟",
+     "opts": [
+      "ف14 يوم من بعد ما تدخل للدار",
+      "من بعد شهر",
+      "من بعد عام"
+     ],
+     "a": 0,
+     "why": "innerhalb von 14 Tagen = ف14 يوم."
+    },
+    {
+     "type": "fill",
+     "q": "Die Bescheinigung kann sofort ___ werden. (ausstellen)",
+     "a": "ausgestellt",
+     "why": "Partizip II ديال ausstellen = ausgestellt."
+    },
+    {
+     "type": "mcq",
+     "q": "Im Museum darf nicht fotografiert ___",
+     "opts": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "a": 0,
+     "why": "modal + Partizip II + werden."
+    },
+    {
+     "type": "fill",
+     "q": "Die Frist muss ___ werden. (beachten)",
+     "a": "beachtet",
+     "why": "Partizip II ديال beachten = beachtet."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: التسجيل خاصو يتدار فجوج أسابيع. واش صحيح؟",
+     "say": "Die Anmeldung muss innerhalb von zwei Wochen gemacht werden.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "innerhalb von zwei Wochen = فجوج أسابيع."
+    },
+    {
+     "type": "mcq",
+     "q": "Rauchen ist im Gebäude nicht erlaubt. Bitte beachten Sie die Hinweise am Eingang. — شنو ممنوع؟",
+     "opts": [
+      "التدخين داخل البناية",
+      "الدخول",
+      "التصوير"
+     ],
+     "a": 0,
+     "why": "Rauchen ist nicht erlaubt = التدخين ماشي مسموح."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Der Antrag muss bis Freitag ___ werden",
+     "opts": [
+      "gestellt",
+      "stellen",
+      "gestellt wird"
+     ],
+     "a": 0,
+     "why": "Partizip II + werden."
+    },
+    {
+     "type": "mcq",
+     "q": "Hier ___ nicht geparkt werden",
+     "opts": [
+      "darf",
+      "dürfen",
+      "darf man"
+     ],
+     "a": 0,
+     "why": "الفاعل هو الفعل المساعد: Hier darf nicht geparkt werden."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني die Frist؟",
+     "opts": [
+      "الأجل",
+      "الواجب",
+      "المصلحة"
+     ],
+     "a": 0,
+     "why": "Frist = الأجل."
+    }
+   ]
+  },
+  {
+   "id": "b1-m08-l2",
+   "title": "الأعياد والتقاليد",
+   "de": "Feste und Traditionen",
+   "minutes": 17,
+   "goals": [
+    "تحكي على عيد أو تقليد من بلادك",
+    "تفهم التقاليد الألمانية بلا أحكام",
+    "تستعمل wegen وtrotz وwährend مع Genitiv"
+   ],
+   "vocab": [
+    {
+     "de": "das Fest",
+     "ar": "العيد / الحفل",
+     "pl": "die Feste",
+     "ex": "Das größte Fest in Deutschland ist Weihnachten.",
+     "exAr": "أكبر عيد فألمانيا هو الكريسماس."
+    },
+    {
+     "de": "die Tradition",
+     "ar": "التقليد",
+     "pl": "die Traditionen",
+     "ex": "Jede Region hat ihre Traditionen.",
+     "exAr": "كل منطقة عندها التقاليد ديالها."
+    },
+    {
+     "de": "feiern",
+     "ar": "يحتفل",
+     "pl": "",
+     "ex": "Wir feiern das Fest mit der Familie.",
+     "exAr": "كنحتفلو بالعيد مع العائلة."
+    },
+    {
+     "de": "der Brauch",
+     "ar": "العرف",
+     "pl": "die Bräuche",
+     "ex": "Ein Brauch ist der Adventskranz.",
+     "exAr": "من الأعراف كاين شمعدان الأدفنت."
+    },
+    {
+     "de": "einladen",
+     "ar": "يعيّط / يدعو",
+     "pl": "",
+     "ex": "Ich lade meine Nachbarn zum Essen ein.",
+     "exAr": "كنعيّط الجيران ديالي للماكلة."
+    },
+    {
+     "de": "das Geschenk",
+     "ar": "الهدية",
+     "pl": "die Geschenke",
+     "ex": "Die Geschenke liegen unter dem Baum.",
+     "exAr": "الهدايا كيكونو تحت الشجرة."
+    },
+    {
+     "de": "der Feiertag",
+     "ar": "يوم العيد (العطلة)",
+     "pl": "die Feiertage",
+     "ex": "Der 3. Oktober ist ein Feiertag.",
+     "exAr": "3 أكتوبر يوم عيد."
+    },
+    {
+     "de": "teilnehmen an",
+     "ar": "يشارك ف",
+     "pl": "",
+     "ex": "Viele nehmen an dem Fest teil.",
+     "exAr": "بزاف كيشاركو فالعيد."
+    }
+   ],
+   "grammar": {
+    "title": "wegen وtrotz وwährend + Genitiv",
+    "body": "هاد الحروف كتاخد Genitiv، وهي الأكثر استعمالاً فالمكتوب الرسمي والإعلانات: wegen des Festes، trotz des Regens، während der Feiertage.",
+    "table": {
+     "cols": [
+      "الكلمة",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "wegen",
+       "بسبب",
+       "Wegen des Festes ist die Straße gesperrt."
+      ],
+      [
+       "trotz",
+       "رغم",
+       "Trotz des Regens feiern wir draußen."
+      ],
+      [
+       "während",
+       "خلال",
+       "Während der Feiertage sind die Geschäfte zu."
+      ]
+     ]
+    },
+    "tip": "فالكلام اليومي بزاف كيقولو wegen dem Fest (Dativ)، ولكن فالامتحان اكتب Genitiv: wegen des Festes.",
+    "examples": [
+     {
+      "de": "Wegen des Straßenfests ist die Hauptstraße gesperrt.",
+      "ar": "بسبب عيد فالزنقة، الطريق الرئيسية مسدودة."
+     },
+     {
+      "de": "Trotz des Regens kommen viele Leute.",
+      "ar": "رغم الشتا، بزاف ديال الناس كيجيو."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Salma",
+     "de": "Feierst du Weihnachten in Deutschland?",
+     "ar": "واش كتحتفل بالكريسماس فألمانيا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich feiere es mit meinen Nachbarn. Wegen des Festes sind alle zu Hause.",
+     "ar": "كنحتفل بيه مع الجيران. بسبب العيد كلشي كيبقى فالدار."
+    },
+    {
+     "who": "Salma",
+     "de": "Und was ist in Marokko das größte Fest?",
+     "ar": "وشنو أكبر عيد فالمغرب؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ramadan. Während des Ramadans essen wir erst nach Sonnenuntergang.",
+     "ar": "رمضان. فرمضان كناكلو غير من بعد ما تغرب الشمس."
+    },
+    {
+     "who": "Salma",
+     "de": "Trotz der langen Tage arbeitet man trotzdem normal weiter, oder?",
+     "ar": "رغم النهار الطويل، الناس كيبقاو كيخدمو عادي، واخا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja. Und am Ende des Monats feiern wir drei Tage lang mit der ganzen Familie.",
+     "ar": "إيه. وفآخر الشهر كنحتفلو ثلاثة أيام مع العائلة كاملة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Wegen des Straßenfests ist die Hauptstraße am Samstag von 14 bis 22 Uhr gesperrt. — علاش الطريق مسدودة؟",
+     "opts": [
+      "بسبب عيد فالزنقة",
+      "بسبب الأشغال",
+      "بسبب المطر"
+     ],
+     "a": 0,
+     "why": "wegen des Straßenfests = بسبب عيد فالزنقة."
+    },
+    {
+     "type": "fill",
+     "q": "___ des Regens feiern wir im Haus. (رغم)",
+     "a": "Trotz",
+     "why": "trotz + Genitiv = رغم."
+    },
+    {
+     "type": "mcq",
+     "q": "___ der Feiertage sind viele Geschäfte geschlossen",
+     "opts": [
+      "Während",
+      "Wegen",
+      "Trotz"
+     ],
+     "a": 0,
+     "why": "خلال الأيام ديال العيد → während."
+    },
+    {
+     "type": "fill",
+     "q": "Wegen ___ Festes kommt die ganze Familie. (das Fest, Genitiv)",
+     "a": "des",
+     "why": "das Fest → Genitiv: des Festes."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: فرمضان بزاف كياكلو غير من بعد ما تغرب الشمس. واش صحيح؟",
+     "say": "Während des Ramadans essen viele erst nach Sonnenuntergang.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "erst nach Sonnenuntergang = غير من بعد الغروب."
+    },
+    {
+     "type": "mcq",
+     "q": "Trotz des schlechten Wetters kommen über hundert Leute zum Fest. — شنو وقع؟",
+     "opts": [
+      "جاو الناس رغم الجو الخايب",
+      "ما جاش حد حيت الجو خايب",
+      "تأجل العيد"
+     ],
+     "a": 0,
+     "why": "trotz = رغم."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "___ des Festes bleibt das Büro geschlossen",
+     "opts": [
+      "Wegen",
+      "Trotz",
+      "Während"
+     ],
+     "a": 0,
+     "why": "السبب → wegen + Genitiv."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich nehme ___ dem Kurs teil",
+     "opts": [
+      "an",
+      "auf",
+      "in"
+     ],
+     "a": 0,
+     "why": "teilnehmen an + Dativ."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني der Brauch؟",
+     "opts": [
+      "العرف",
+      "الهدية",
+      "العطلة"
+     ],
+     "a": 0,
+     "why": "Brauch = عرف / تقليد."
+    }
+   ]
+  }
+ ]
+}

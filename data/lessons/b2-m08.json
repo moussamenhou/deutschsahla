@@ -1,0 +1,758 @@
+{
+ "id": "b2-m08",
+ "lessons": [
+  {
+   "id": "b2-m08-l1",
+   "title": "استراتيجية القراءة فامتحان B2",
+   "de": "Lesen",
+   "minutes": 18,
+   "goals": [
+    "تفرّق بين القراءة العامة والتفصيلية والانتقائية",
+    "تلقط الكلمات المفتاحية والروابط اللي كتبدل المعنى",
+    "تنظم وقتك: 90 دقيقة للقراءة والقواعد مع بعضاهم"
+   ],
+   "vocab": [
+    {
+     "de": "die Textsorte",
+     "ar": "نوع النص",
+     "pl": "die Textsorten",
+     "ex": "Die Textsorte erkennt man oft an der Überschrift.",
+     "exAr": "نوع النص كيتعرف بزاف من العنوان."
+    },
+    {
+     "de": "die Überschrift",
+     "ar": "العنوان",
+     "pl": "die Überschriften",
+     "ex": "Lies zuerst die Überschrift und die erste Zeile.",
+     "exAr": "اقرا أولاً العنوان والسطر الأول."
+    },
+    {
+     "de": "das Schlüsselwort",
+     "ar": "الكلمة المفتاحية",
+     "pl": "die Schlüsselwörter",
+     "ex": "Unterstreiche die Schlüsselwörter im Text.",
+     "exAr": "سطر على الكلمات المفتاحية فالنص."
+    },
+    {
+     "de": "überfliegen",
+     "ar": "يمر بسرعة على النص",
+     "pl": "",
+     "ex": "Überfliege den Text, bevor du die Fragen liest.",
+     "exAr": "مر بسرعة على النص قبل ما تقرا الأسئلة."
+    },
+    {
+     "de": "der Zusammenhang",
+     "ar": "السياق، العلاقة",
+     "pl": "die Zusammenhänge",
+     "ex": "Aus dem Zusammenhang wird klar, was gemeint ist.",
+     "exAr": "من السياق كيبان المعنى."
+    },
+    {
+     "de": "ableiten",
+     "ar": "يستنتج",
+     "pl": "",
+     "ex": "Aus diesen Sätzen lässt sich ableiten, dass der Autor zustimmt.",
+     "exAr": "من هاد الجمل يمكن نستنتج أن الكاتب موافق."
+    },
+    {
+     "de": "eindeutig",
+     "ar": "واضح، بلا لبس",
+     "pl": "",
+     "ex": "Die Antwort ist nicht eindeutig.",
+     "exAr": "الجواب ماشي واضح بلا لبس."
+    },
+    {
+     "de": "die Textstelle",
+     "ar": "المقطع من النص",
+     "pl": "die Textstellen",
+     "ex": "Markiere die Textstelle, die deine Antwort belegt.",
+     "exAr": "علم على المقطع اللي كيدعم جوابك."
+    }
+   ],
+   "grammar": {
+    "title": "ثلاث طرق للقراءة ووظيفة كل واحدة",
+    "body": "فامتحان B2، Leseverstehen فيه ثلاثة أجزاء، وكل جزء كيطلب قراءة مختلفة. إلا قريت كل نص بكل دقة، الوقت كيسالي.",
+    "table": {
+     "cols": [
+      "الطريقة",
+      "الاستعمال",
+      "سؤال نموذجي"
+     ],
+     "rows": [
+      [
+       "Globalverstehen",
+       "اقرا العنوان وأول جملة",
+       "Worum geht es im Text?"
+      ],
+      [
+       "Detailverstehen",
+       "اقرا السؤال قبل النص",
+       "Welche Zahl steht im Text?"
+      ],
+      [
+       "Selektives Verstehen",
+       "قلب على كلمة مفتاحية",
+       "Wo steht das Wort «Frist»?"
+      ],
+      [
+       "Signalwörter",
+       "كتبدل الاتجاه",
+       "aber, trotzdem, deshalb, nur"
+      ],
+      [
+       "falsche Freunde",
+       "كتغلب فالمعنى",
+       "«eventuell» = ممكن، ماشي eventually"
+      ],
+      [
+       "الوقت",
+       "تقسيم",
+       "60 دقيقة للقراءة، 30 للقواعد"
+      ]
+     ]
+    },
+    "tip": "فالجزء الأول (Zuordnung)، الكلمة المشتركة بين النص والعنوان هي المفتاح. ولكن حذاري: إلا كان العنوان كيشرح غير كلمة وحدة من النص، ماشي هو الجواب. خاص الفكرة كاملة.",
+    "examples": [
+     {
+      "de": "Der Text handelt von den Folgen des Wohnungsmangels.",
+      "ar": "النص كيهدر على عواقب نقص الشقق."
+     },
+     {
+      "de": "Im zweiten Absatz wird ein Gegenbeispiel genannt.",
+      "ar": "فالفقرة الثانية كاين مثال معاكس."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursleiterin",
+     "de": "Ihr habt 90 Minuten für Lesen und Sprachbausteine. Wie teilt ihr die Zeit?",
+     "ar": "عندكم 90 دقيقة للقراءة والقواعد. كيفاش غادي تقسمو الوقت؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich lese zuerst die Fragen, dann den Text. So suche ich gezielt.",
+     "ar": "كنقرا أولاً الأسئلة، من بعد النص. هكذا كنقلب بالضبط."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Und was macht ihr, wenn ein Text zu schwer ist?",
+     "ar": "وشنو كديرو إلا كان نص صعيب بزاف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich überfliege ihn und beantworte zuerst die leichten Fragen.",
+     "ar": "كنمر عليه بسرعة وكنجاوب أولاً على الأسئلة الساهلة."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Was ist die häufigste Falle?",
+     "ar": "شنو هو الفخ الأكثر شيوعاً؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ein Wort im Text, das auch in der Antwort steht, aber in einem anderen Zusammenhang.",
+     "ar": "كلمة فالنص كاينة حتى فالجواب، ولكن فسياق آخر."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا: «Die Stadt will die Mieten in Altbauten deckeln. Kritiker warnen, dass dann weniger gebaut wird.» — أي عنوان كيمشي مع النص؟",
+     "opts": [
+      "Stadt begrenzt Mieten — und riskiert weniger Neubau",
+      "Neue Wohnungen für alle",
+      "Warum die Mieten sinken"
+     ],
+     "a": 0,
+     "why": "النص فيه سقف للكري + تحذير من قلة البناء."
+    },
+    {
+     "type": "mcq",
+     "q": "اقرا: «Die Zahl der Studierenden ist gestiegen, die Zahl der Absolventen dagegen gesunken.» — شنو وقع؟",
+     "opts": [
+      "الطلبة زادو، ولكن اللي كيتخرجو نقصو",
+      "الطلبة واللي كيتخرجو زادو",
+      "كلشي نقص"
+     ],
+     "a": 0,
+     "why": "dagegen = بالمقابل، إذن الاتجاه معاكس."
+    },
+    {
+     "type": "fill",
+     "q": "اقرا: «Die Frist endet am Freitag, ___ nicht am Montag.» (كلمة كتبدل المعنى)",
+     "a": "aber",
+     "why": "aber كتبدل الاتجاه: ماشي الاثنين."
+    },
+    {
+     "type": "mcq",
+     "q": "اقرا: «Eventuell verschieben wir den Termin.» — شنو معنى eventuell؟",
+     "opts": [
+      "يمكن",
+      "أكيد",
+      "أبداً"
+     ],
+     "a": 0,
+     "why": "eventuell = ممكن. ماشي «eventually» بالإنجليزية."
+    },
+    {
+     "type": "fill",
+     "q": "Aus dem Text lässt sich ___, dass der Autor skeptisch ist. (يستنتج)",
+     "a": "ableiten",
+     "why": "ableiten = يستنتج."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو خاصك دير أولاً فالامتحان؟",
+     "say": "Lies zuerst die Fragen, dann den Text. So suchst du gezielt.",
+     "opts": [
+      "اقرا الأسئلة قبل النص",
+      "اقرا النص كامل مرتين",
+      "اقرا غير العنوان"
+     ],
+     "a": 0,
+     "why": "zuerst die Fragen = الأسئلة أولاً."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "شنو كتعني Selektives Verstehen؟",
+     "opts": [
+      "القلب على معلومة محددة",
+      "فهم كل كلمة",
+      "قراءة النص بصوت عالي"
+     ],
+     "a": 0,
+     "why": "Selektiv = انتقائي، معلومة محددة."
+    },
+    {
+     "type": "mcq",
+     "q": "«Die Maßnahme ist umstritten, ___ sie hilft vielen Familien.» — أي رابط كيوازن؟",
+     "opts": [
+      "obwohl",
+      "deshalb",
+      "weil"
+     ],
+     "a": 0,
+     "why": "obwohl = رغم أن، توازن بين الفائدة والخلاف."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني das Schlüsselwort؟",
+     "opts": [
+      "الكلمة المفتاحية",
+      "الكلمة الصعيبة",
+      "الكلمة الأخيرة"
+     ],
+     "a": 0,
+     "why": "der Schlüssel = المفتاح."
+    }
+   ]
+  },
+  {
+   "id": "b2-m08-l2",
+   "title": "استراتيجية السمع فامتحان B2",
+   "de": "Hören",
+   "minutes": 18,
+   "goals": [
+    "تسمع نصاً ألمانياً وتلقط الأرقام والأسماء والمواعيد",
+    "تجاوب على Richtig/Falsch بلا ما تتسرع",
+    "تستعمل الاختصارات باش تدون بسرعة"
+   ],
+   "vocab": [
+    {
+     "de": "die Ansage",
+     "ar": "الإعلان الصوتي",
+     "pl": "die Ansagen",
+     "ex": "Die Ansage am Bahnhof war kaum zu verstehen.",
+     "exAr": "الإعلان فالمحطة كان صعيب يتفهم."
+    },
+    {
+     "de": "die Durchsage",
+     "ar": "إعلان عبر الميكرو",
+     "pl": "die Durchsagen",
+     "ex": "Achte auf die Durchsage am Gleis.",
+     "exAr": "رد بالك على الإعلان فالرصيف."
+    },
+    {
+     "de": "der Hinweis",
+     "ar": "الإشارة، التنبيه",
+     "pl": "die Hinweise",
+     "ex": "Der Hinweis auf die Verspätung kam zu spät.",
+     "exAr": "التنبيه على التأخير جا متأخر."
+    },
+    {
+     "de": "sich notieren",
+     "ar": "يدون",
+     "pl": "",
+     "ex": "Notieren Sie sich die Uhrzeit.",
+     "exAr": "دون الوقت."
+    },
+    {
+     "de": "verpassen",
+     "ar": "يفوت",
+     "pl": "",
+     "ex": "Wegen der Verspätung habe ich den Zug verpasst.",
+     "exAr": "بسبب التأخير فوت القطار."
+    },
+    {
+     "de": "die Abfahrt",
+     "ar": "الانطلاق",
+     "pl": "die Abfahrten",
+     "ex": "Die Abfahrt wurde auf 14:20 verschoben.",
+     "exAr": "الانطلاق تأجل لـ14:20."
+    },
+    {
+     "de": "deutlich",
+     "ar": "واضح",
+     "pl": "",
+     "ex": "Der Sprecher spricht deutlich.",
+     "exAr": "المتكلم كيهدر بوضوح."
+    },
+    {
+     "de": "die Nachricht",
+     "ar": "الرسالة، الخبر",
+     "pl": "die Nachrichten",
+     "ex": "Die Nachricht kam gestern Abend.",
+     "exAr": "الرسالة وصلات البارح بالليل."
+    }
+   ],
+   "grammar": {
+    "title": "كيفاش تسمع بذكاء",
+    "body": "السمع فـ B2 ماشي ترجمة كلمة بكلمة. كتسمع باش تلقى معلومة محددة، وكتستعمل الأسئلة باش تعرف شنو كتقلب عليه.",
+    "table": {
+     "cols": [
+      "الخطوة",
+      "الوظيفة",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "قبل السمع",
+       "اقرا الأسئلة",
+       "عرف شنو كتقلب عليه"
+      ],
+      [
+       "Globalverstehen",
+       "الفكرة العامة",
+       "Worum geht es?"
+      ],
+      [
+       "Detailverstehen",
+       "الأرقام والأسماء",
+       "um 14:30, Gleis 5"
+      ],
+      [
+       "Richtig-Falsch",
+       "قلب على كلمة كتبدل كلشي",
+       "nicht, kein, nur"
+      ],
+      [
+       "Notizen",
+       "اختصارات",
+       "14:30 بدل vierzehn Uhr dreißig"
+      ],
+      [
+       "النهاية",
+       "الإعلان كيتعاود",
+       "استغل الإعادة"
+      ]
+     ]
+    },
+    "tip": "فـ Richtig/Falsch، كلمة وحدة كتبدل الجواب: «Der Zug fährt um 14:20» صحيحة، ولكن «Der Zug fährt erst um 14:20» كتبدل النبرة. سمع الكلمات الصغيرة: nicht, nur, erst, schon.",
+    "examples": [
+     {
+      "de": "Der Zug nach Hamburg fährt heute von Gleis acht.",
+      "ar": "القطار لهامبورغ كيخرج اليوم من الرصيف ثمانية."
+     },
+     {
+      "de": "Die Veranstaltung beginnt nicht um sieben, sondern um halb acht.",
+      "ar": "الحفل ما كيبداش فسبعة، ولكن فسبعة ونص."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursleiter",
+     "de": "Hört euch die Durchsage an. Wann fährt der Zug?",
+     "ar": "سمعو الإعلان. إيمتى كيخرج القطار؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ursprünglich um 14:20, aber er hat zwanzig Minuten Verspätung.",
+     "ar": "فالأصل 14:20، ولكن عندو عشرين دقيقة تأخير."
+    },
+    {
+     "who": "Kursleiter",
+     "de": "Und von welchem Gleis?",
+     "ar": "ومن أي رصيف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Von Gleis acht, nicht von Gleis drei.",
+     "ar": "من الرصيف ثمانية، ماشي من ثلاثة."
+    },
+    {
+     "who": "Kursleiter",
+     "de": "Warum ist die zweite Antwort falsch?",
+     "ar": "علاش الجواب الثاني غالط؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Weil dort «erst um 14:40» stand. Das Wort «erst» ändert alles.",
+     "ar": "حيت كان مكتوب «erst um 14:40». كلمة «erst» كتبدل كلشي."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "q": "سمع وقرر: واش القطار كيخرج من الرصيف ثلاثة؟",
+     "say": "Der Zug nach Hamburg fährt heute von Gleis acht.",
+     "opts": [
+      "richtig — صحيح",
+      "falsch — غالط"
+     ],
+     "a": 1,
+     "why": "النص كيقول Gleis acht، إذن الجملة غالطة."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: إيمتى كتبدا الحفلة؟",
+     "say": "Die Veranstaltung beginnt nicht um sieben, sondern um halb acht.",
+     "opts": [
+      "19:30",
+      "19:00",
+      "20:00"
+     ],
+     "a": 0,
+     "why": "halb acht = 19:30."
+    },
+    {
+     "type": "mcq",
+     "q": "أي كلمة كتبدل المعنى فـ Richtig/Falsch؟",
+     "opts": [
+      "nur",
+      "sehr",
+      "auch"
+     ],
+     "a": 0,
+     "why": "nur = غير، كتحصر المعنى."
+    },
+    {
+     "type": "fill",
+     "q": "Wegen der Verspätung habe ich den Zug ___. (يفوت)",
+     "a": "verpasst",
+     "why": "verpassen ← verpasst."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو أحسن حاجة دير قبل ما يبدا السمع؟",
+     "opts": [
+      "تقرا الأسئلة",
+      "تكتب كل كلمة",
+      "تسمع مرة وحدة بلا ما تقرا"
+     ],
+     "a": 0,
+     "why": "الأسئلة كتعطيك الهدف."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو المعلومة المهمة؟",
+     "say": "Die Abfahrt wurde auf vierzehn Uhr zwanzig verschoben.",
+     "opts": [
+      "الانطلاق تبدل لـ14:20",
+      "الانطلاق تلغى",
+      "الانطلاق فـ4:20"
+     ],
+     "a": 0,
+     "why": "verschoben auf 14:20."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Der Zug fährt ___ um 14:40.» — شنو كتعني erst؟",
+     "opts": [
+      "غير فـ، ماشي قبل",
+      "بكري",
+      "يمكن"
+     ],
+     "a": 0,
+     "why": "erst = ماشي قبل من، كتأخر."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني die Durchsage؟",
+     "opts": [
+      "إعلان صوتي",
+      "رسالة مكتوبة",
+      "تذكرة"
+     ],
+     "a": 0,
+     "why": "Durchsage = إعلان عبر الميكرو."
+    },
+    {
+     "type": "mcq",
+     "q": "علاش الاختصارات مفيدة فالسمع؟",
+     "opts": [
+      "كتخليك تلحق الكلام",
+      "كتزين الورقة",
+      "كتخليك تسمع ببطء"
+     ],
+     "a": 0,
+     "why": "باش ما تفوتش معلومات وقت الكتابة."
+    }
+   ]
+  },
+  {
+   "id": "b2-m08-l3",
+   "title": "الكتابة والمحادثة: قالب الامتحان",
+   "de": "Schreiben und Sprechen",
+   "minutes": 18,
+   "goals": [
+    "تكتب إيميل نصف رسمي بثلاث نقط مطلوبة و150 كلمة",
+    "تحضر عرضاً قصيراً وتناقش وتخطط مع شريك",
+    "تعرف معايير التصحيح: النقط، التواصل، الصحة اللغوية"
+   ],
+   "vocab": [
+    {
+     "de": "die Anrede",
+     "ar": "التحية فبداية الرسالة",
+     "pl": "die Anreden",
+     "ex": "Die Anrede muss zum Empfänger passen.",
+     "exAr": "التحية خاصها تكون مناسبة للمرسل ليه."
+    },
+    {
+     "de": "der Betreff",
+     "ar": "الموضوع",
+     "pl": "die Betreffe",
+     "ex": "Der Betreff steht über dem Text.",
+     "exAr": "الموضوع كيجي فوق النص."
+    },
+    {
+     "de": "die Grußformel",
+     "ar": "عبارة الختام",
+     "pl": "die Grußformeln",
+     "ex": "Mit freundlichen Grüßen ist die neutrale Grußformel.",
+     "exAr": "«Mit freundlichen Grüßen» هي عبارة الختام المحايدة."
+    },
+    {
+     "de": "die Leitpunkte",
+     "ar": "النقط المطلوبة",
+     "pl": "",
+     "ex": "Behandeln Sie alle drei Leitpunkte.",
+     "exAr": "تناول النقط الثلاثة كاملة."
+    },
+    {
+     "de": "Stellung nehmen",
+     "ar": "ياخد موقف",
+     "pl": "",
+     "ex": "Nehmen Sie Stellung zu dieser Frage.",
+     "exAr": "خد موقف من هاد السؤال."
+    },
+    {
+     "de": "der Vorschlag",
+     "ar": "الاقتراح",
+     "pl": "die Vorschläge",
+     "ex": "Mein Vorschlag wäre, den Termin zu verschieben.",
+     "exAr": "اقتراحي هو تأجيل الموعد."
+    },
+    {
+     "de": "begründen",
+     "ar": "يعلل",
+     "pl": "",
+     "ex": "Begründen Sie Ihre Meinung mit einem Beispiel.",
+     "exAr": "علل رأيك بمثال."
+    },
+    {
+     "de": "ansprechen",
+     "ar": "يتناول، يخاطب",
+     "pl": "",
+     "ex": "Im Text wird das Problem nur kurz angesprochen.",
+     "exAr": "النص كيتناول المشكل بسرعة."
+    }
+   ],
+   "grammar": {
+    "title": "بنية الإيميل الرسمي + Redemittel ديال المحادثة",
+    "body": "فالكتابة، البنية كتعطي نقط. وفالمحادثة، كل جزء عندو وظيفة: تحكي على تجربة، تناقش، وتخطط مع شريك.",
+    "table": {
+     "cols": [
+      "الجزء",
+      "Redemittel",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "Betreff",
+       "Beschwerde über die Lieferung",
+       "بلا نقطة فالأخير"
+      ],
+      [
+       "Anrede",
+       "Sehr geehrte Frau …, / Sehr geehrter Herr …",
+       "رسمي"
+      ],
+      [
+       "Einleitung",
+       "ich schreibe Ihnen wegen …",
+       "علاش كتكتب"
+      ],
+      [
+       "Leitpunkte",
+       "zuerst … außerdem … schließlich …",
+       "النقط بالترتيب"
+      ],
+      [
+       "Schluss",
+       "Ich bitte um eine Antwort bis …",
+       "طلب واضح"
+      ],
+      [
+       "Grußformel",
+       "Mit freundlichen Grüßen",
+       "بلا فاصلة قبلها"
+      ]
+     ]
+    },
+    "tip": "فـ Sprechen Teil 2 (Diskussion)، ما تقولش غير رأيك: لخص النص أولاً، من بعد عطي رأيك، من بعد رد على الشريك. هاد الثلاثة هوما اللي كيتقيّمو.",
+    "examples": [
+     {
+      "de": "Ich schreibe Ihnen wegen der verspäteten Lieferung.",
+      "ar": "كنكتب ليكم بخصوص التوصيل المتأخر."
+     },
+     {
+      "de": "Meiner Meinung nach sollte die Stadt mehr Wohnungen bauen.",
+      "ar": "فرأيي، خاص المدينة تبني شقق أكثر."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursleiterin",
+     "de": "Ihr habt 30 Minuten für eine halbformelle E-Mail, mindestens 150 Wörter.",
+     "ar": "عندكم 30 دقيقة لإيميل نصف رسمي، على الأقل 150 كلمة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich beginne mit dem Betreff und der Anrede, dann die drei Leitpunkte.",
+     "ar": "كنبدا بالموضوع والتحية، من بعد النقط الثلاثة."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Und was schreibst du am Ende?",
+     "ar": "وشنو كتكتب فالأخير؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Eine klare Bitte und die Grußformel.",
+     "ar": "طلب واضح وعبارة الختام."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Wie bereitest du dich auf Sprechen Teil 1 vor?",
+     "ar": "كيفاش كتحضر لـSprechen Teil 1؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich wähle ein Thema und notiere drei Stichpunkte: Erfahrung, Beispiel, Meinung.",
+     "ar": "كنختار موضوع وكنكتب ثلاث نقط: التجربة، المثال، الرأي."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا: «Eine Beschwerde sollte sachlich bleiben: Beschreiben Sie das Problem, nicht die Person.» شنو خاصك توصف؟",
+     "opts": [
+      "المشكل",
+      "الشخص",
+      "المدير"
+     ],
+     "a": 0,
+     "why": "النص: das Problem, nicht die Person."
+    },
+    {
+     "type": "mcq",
+     "q": "أي تحية مناسبة لإيميل رسمي لشركة؟",
+     "opts": [
+      "Sehr geehrte Damen und Herren,",
+      "Hallo zusammen,",
+      "Hi Leute,"
+     ],
+     "a": 0,
+     "why": "الرسمي: Sehr geehrte …"
+    },
+    {
+     "type": "fill",
+     "q": "Ich schreibe Ihnen ___ der verspäteten Lieferung. (بخصوص)",
+     "a": "wegen",
+     "why": "wegen + Genitiv = بخصوص/بسبب."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich ___ Ihnen, die Lieferung zu prüfen.» — طلب مهذب.",
+     "opts": [
+      "bitte",
+      "befehle",
+      "sage"
+     ],
+     "a": 0,
+     "why": "ich bitte Sie … = طلب مهذب."
+    },
+    {
+     "type": "fill",
+     "q": "Mit freundlichen ___ — Grußformel.",
+     "a": "Grüßen",
+     "why": "Mit freundlichen Grüßen."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو كيدير فـSprechen Teil 1؟",
+     "say": "Ich wähle ein Thema und notiere drei Stichpunkte: Erfahrung, Beispiel, Meinung.",
+     "opts": [
+      "يكتب ثلاث نقط",
+      "كيحفظ النص",
+      "كيسول الشريك"
+     ],
+     "a": 0,
+     "why": "drei Stichpunkte = ثلاث نقط."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "شحال الكلمة الأدنى فـSchreiben B2؟",
+     "opts": [
+      "150",
+      "80",
+      "300"
+     ],
+     "a": 0,
+     "why": "telc B2: minimum 150 Wörter."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني die Leitpunkte؟",
+     "opts": [
+      "النقط المطلوبة",
+      "العنوان",
+      "التحية"
+     ],
+     "a": 0,
+     "why": "Leitpunkte = النقط اللي خاصك تتناول."
+    },
+    {
+     "type": "mcq",
+     "q": "أي عبارة كتصلح للختام؟",
+     "opts": [
+      "Ich bitte um eine Antwort bis Freitag.",
+      "Tschüss!",
+      "Was geht?"
+     ],
+     "a": 0,
+     "why": "طلب واضح ومحترم."
+    }
+   ]
+  }
+ ]
+}

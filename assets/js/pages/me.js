@@ -8,8 +8,8 @@ const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocal
 
 export async function progressPage(){
   const c=await D.course();
-  const a1=c.modules.filter(m=>m.level==='a1');
-  const lessons=a1.flatMap(m=>m.lessons);
+  const readyLv=c.levels.filter(l=>l.status==='ready');
+  const lessons=c.modules.filter(m=>m.status==='ready').flatMap(m=>m.lessons);
   const doneIds=lessons.filter(l=>store.s.lessons[l.id]).map(l=>l.id);
   const pct=lessons.length?Math.round(doneIds.length/lessons.length*100):0;
   const cs=cardStats();
@@ -38,7 +38,7 @@ export async function progressPage(){
     </div>
 
     <div class="stat-grid">
-      <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">A1 · ${pct}%</div></div>
+      <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
       <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أحسن نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'مازال ما جربتي'}</div></div>
       <div class="stat"><div class="k">الهدف</div><b style="font-size:1.1rem;font-family:var(--f-disp)">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'ما محددش'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'بدل الخطة':'حدد خطة'}</a></div></div>
@@ -83,11 +83,11 @@ export async function progressPage(){
       ${exams.length?`<div class="list-plain" style="margin-top:.6rem">${exams.map(([id,v])=>`<div class="row-between card card-pad" style="padding:.7rem .9rem">
         <div><b style="font-family:var(--f-lat)">${id}</b><div class="tiny">${fmtDate(v.at)} · ${v.right}/${v.max}</div></div>
         <div class="row"><span class="chip ${v.pct>=60?'chip-ok':''}">${v.pct}%</span><a class="btn btn-sm btn-ghost" href="#/exam/${id}/result">التفصيل</a></div>
-      </div>`).join('')}</div>`:`<p class="small">مازال ما جربتي حتى امتحان. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بنموذج A1</a>.</p>`}
+      </div>`).join('')}</div>`:`<p class="small">مازال ما جربتي حتى امتحان. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
     </div>
 
     ${pct>=80?`<div class="callout" style="margin-top:1.4rem">
-      <div class="h4" style="color:#F7F4EC">وصلتي لـ ${pct}% من A1</div>
+      <div class="h4" style="color:#F7F4EC">وصلتي لـ ${pct}% من ${readyLv.map(l=>l.name).join(' + ')}</div>
       <p>تقدر تاخد شهادة الإتمام ديال ألمانيتي (ماشي شهادة telc رسمية).</p>
       <a class="btn btn-primary btn-sm" href="#/cert/a1">شوف الشهادة</a>
     </div>`:`<div class="callout" style="margin-top:1.4rem">
@@ -100,12 +100,12 @@ export async function progressPage(){
 
 export async function planPage(){
   const c=await D.course();
-  const lessons=c.modules.filter(m=>m.level==='a1').flatMap(m=>m.lessons);
+  const lessons=c.modules.filter(m=>m.status==='ready').flatMap(m=>m.lessons);
   const p=store.s.profile;
   const plan=store.s.plan;
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">خطة الدراسة</div><h1 class="h2">خطة على قد وقتك</h1>
-      <p class="lead" style="margin:0">دخل الهدف ديالك والوقت اللي عندك، والمنصة كتقسم ليك دروس A1 على الأيام.</p></div>
+      <p class="lead" style="margin:0">دخل الهدف ديالك والوقت اللي عندك، والمنصة كتقسم ليك الدروس على الأيام حسب المستويات اللي مفتوحة.</p></div>
     <form class="card card-pad" id="planForm">
       <label class="field"><span>سميتك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">
@@ -248,7 +248,8 @@ export async function placementPage(){
 }
 
 export async function premiumPage(){
-  const site=await D.site();
+  const [site,c]=await Promise.all([D.site(),D.course()]);
+  const soonLv=c.levels.filter(l=>l.status!=='ready');
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
   return shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">الثمن</div><h1 class="h2">شنو كاين، وشنو غادي يجي</h1>
@@ -256,11 +257,11 @@ export async function premiumPage(){
     <div class="plans" style="margin-top:0">
       <div class="plan"><div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح دابا</span></div>
         <div class="price">0 <small>درهم</small></div>
-        <ul><li>دروس A1 كاملة</li><li>القاموس بالنطق</li><li>بطاقات المفردات</li><li>امتحانات A1 و A2</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+        <ul><li>${c.levels.filter(l=>l.status==='ready').map(l=>l.name).join(' · ')||'—'} كاملين</li><li>القاموس بالنطق</li><li>بطاقات المفردات</li><li>كل الامتحانات التجريبية</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
         <a class="btn btn-navy btn-block" href="#/learn">ابدأ دابا</a></div>
       <div class="plan hot"><div class="row-between"><div class="h3" style="color:#F7F4EC">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
         <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
-        <ul><li>A2 · B1 · B2 كاملين</li><li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
+        <ul>${soonLv.length?`<li>${soonLv.map(l=>l.name).join(' · ')} كاملين</li>`:`<li>كل المستويات ${c.levels[0].name} → ${c.levels[c.levels.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
         <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
         <div class="note">بلا دفع دابا. منين تكون الخدمة واجدة، كنعيطو ليك ونتفقو.</div></div>
     </div>
@@ -307,4 +308,33 @@ export async function certPage(level){
     ${ok?'':`<p class="tiny center" style="margin-top:.6rem">الشهادة كتتفتح منين تكمل 80% من الدروس.</p>`}
   </div>`,{active:'me'});
   return html;
+}
+
+export async function sourcesPage(){
+  let data={sources:[]};
+  try{data=await (await fetch('data/sources.json')).json();}catch(e){}
+  const items=(data.sources||[]);
+  return shell(`<div class="page page-narrow">
+    <div class="crumb"><a href="#/">الرئيسية</a><span class="sep">/</span><span>المصادر والتراخيص</span></div>
+    <div class="page-head"><div class="kicker">المصادر</div><h1 class="h2">المصادر والتراخيص</h1>
+      <p class="lead" style="margin:0">كل الدروس والحوارات والتمارين وأسئلة الامتحانات فـ ألمانيتي مكتوبة لينا. هنا شنو استعملنا كمرجع، وشنو الرخصة ديال كل شي.</p></div>
+    <div class="card card-pad">
+      <div class="h4">المحتوى التعليمي</div>
+      <p class="small">مكتوب كامل عند ألمانيتي، بلا نسخ ولا إعادة صياغة من كتاب ولا من موقع دورة. الصوت مولّد بصوت عصبي (de-DE) من النص ديالنا.</p>
+      <hr class="divider">
+      <div class="h4">بنية الامتحانات</div>
+      <p class="small">النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح)، والبنية ماشي محمية بحقوق المؤلف. ما كاينش حتى سؤال ولا نص ولا صوت من telc فهاد الموقع.</p>
+      ${items.length?`<hr class="divider"><div class="h4">المراجع</div>
+      <div class="list-plain" style="margin-top:.6rem">
+        ${items.map(x=>`<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2);text-align:start">
+          <div style="font-weight:600;font-size:.9rem">${esc(x.title||x.id||'')}</div>
+          ${x.author?`<div class="tiny">${esc(x.author)}</div>`:''}
+          ${x.licence?`<div class="tiny" style="color:var(--gold)">${esc(x.licence)}</div>`:''}
+          ${x.url?`<a class="tiny" href="${esc(x.url)}" target="_blank" rel="noopener" style="word-break:break-all">${esc(x.url)}</a>`:''}
+          ${x.file?`<a class="btn btn-sm btn-ghost" href="${esc(x.file)}" download style="margin-top:.35rem">تحميل ملف التراخيص (${esc(String(x.file).split('/').pop())})</a>`:''}
+          ${x.note&&!x.file?`<div class="tiny" style="white-space:pre-line;margin-top:.3rem">${esc(String(x.note).slice(0,600))}</div>`:''}
+        </div>`).join('')}
+      </div>`:''}
+    </div>
+  </div>`,{active:''});
 }

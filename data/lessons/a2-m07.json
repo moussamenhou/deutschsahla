@@ -1,0 +1,483 @@
+{
+ "id": "a2-m07",
+ "lessons": [
+  {
+   "id": "a2-m07-l1",
+   "title": "الخطط ديال المستقبل: werden وvorhaben",
+   "de": "Pläne und Zukunft",
+   "minutes": 16,
+   "goals": [
+    "تحكي على الخطط ديالك للشهور الجاية",
+    "تستعمل werden + Infinitiv للمستقبل",
+    "تفرّق بين «غادي ندير» و«باغي ندير»"
+   ],
+   "vocab": [
+    {
+     "de": "die Zukunft",
+     "ar": "المستقبل",
+     "pl": "",
+     "ex": "Was machst du in der Zukunft?",
+     "exAr": "شنو غادي تدير فالمستقبل؟"
+    },
+    {
+     "de": "planen",
+     "ar": "يخطط",
+     "pl": "",
+     "ex": "Wir planen einen Urlaub in Spanien.",
+     "exAr": "كنخططو لعطلة فسبانيا."
+    },
+    {
+     "de": "vorhaben",
+     "ar": "ناوي يدير",
+     "pl": "",
+     "ex": "Ich habe vor, die Prüfung zu machen.",
+     "exAr": "ناوي ندير الامتحان."
+    },
+    {
+     "de": "der Plan",
+     "ar": "الخطة",
+     "pl": "die Pläne",
+     "ex": "Mein Plan ist klar.",
+     "exAr": "الخطة ديالي واضحة."
+    },
+    {
+     "de": "sparen",
+     "ar": "يجمع الفلوس / يقتصد",
+     "pl": "",
+     "ex": "Ich spare für einen Kurs.",
+     "exAr": "كنجمع الفلوس لدورة."
+    },
+    {
+     "de": "wahrscheinlich",
+     "ar": "غالباً",
+     "pl": "",
+     "ex": "Wahrscheinlich bleibe ich in Köln.",
+     "exAr": "غالباً غادي نبقى فكولونيا."
+    },
+    {
+     "de": "anfangen",
+     "ar": "يبدا",
+     "pl": "",
+     "ex": "Ich fange im September mit der Ausbildung an.",
+     "exAr": "غادي نبدا التكوين فشتنبر."
+    },
+    {
+     "de": "der Abschluss",
+     "ar": "الشهادة / التخرج",
+     "pl": "die Abschlüsse",
+     "ex": "Nach dem Abschluss suche ich Arbeit.",
+     "exAr": "من بعد الشهادة كنقلب على الخدمة."
+    }
+   ],
+   "grammar": {
+    "title": "المستقبل: werden + Infinitiv",
+    "body": "باش تحكي على المستقبل، كتستعمل werden + الفعل فالمصدر فالآخر. و«ناوي ندير» كتقال بـ vorhaben + zu + المصدر.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "werden",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "ich",
+       "werde",
+       "Ich werde im September anfangen."
+      ],
+      [
+       "du",
+       "wirst",
+       "Du wirst die Prüfung schaffen."
+      ],
+      [
+       "er / sie",
+       "wird",
+       "Er wird nach Berlin ziehen."
+      ],
+      [
+       "wir",
+       "werden",
+       "Wir werden zusammen lernen."
+      ],
+      [
+       "ihr",
+       "werdet",
+       "Ihr werdet viel arbeiten."
+      ],
+      [
+       "sie / Sie",
+       "werden",
+       "Sie werden die Ausbildung machen."
+      ]
+     ]
+    },
+    "tip": "فالحكي اليومي، الألمان كيستعملو غالباً الحاضر + كلمة زمن: «Ich fange im September an». werden كتستعمل منين بغيتي تأكد على المستقبل.",
+    "examples": [
+     {
+      "de": "Ich werde nächsten Monat einen Kurs anfangen.",
+      "ar": "غادي نبدا دورة الشهر الجاي."
+     },
+     {
+      "de": "Wir haben vor, nach Deutschland zu ziehen.",
+      "ar": "ناوين ننتقلو لألمانيا."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Samira",
+     "de": "Was hast du nach dem A2-Kurs vor?",
+     "ar": "شنو ناوي تدير من بعد دورة A2؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich werde wahrscheinlich eine Ausbildung als Elektriker anfangen.",
+     "ar": "غالباً غادي نبدا تكوين مهني ككهربائي."
+    },
+    {
+     "who": "Samira",
+     "de": "Das ist ein guter Plan. Brauchst du dafür Deutsch?",
+     "ar": "هاد خطة زوينة. واش خاصك الألمانية لهادشي؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, B1. Deshalb werde ich weiter jeden Tag lernen.",
+     "ar": "إيه، B1. لهذا غادي نكمل نقرا كل نهار."
+    },
+    {
+     "who": "Samira",
+     "de": "Und wo wirst du wohnen?",
+     "ar": "وفين غادي تسكن؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich werde in Köln bleiben. Ich habe vor, eine kleinere Wohnung zu suchen.",
+     "ar": "غادي نبقى فكولونيا. ناوي نقلب على شقة صغيرة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Ich ___ im September anfangen.»",
+     "opts": [
+      "werde",
+      "wird",
+      "bin"
+     ],
+     "a": 0,
+     "why": "ich + werden = werde، والفعل فالآخر."
+    },
+    {
+     "type": "fill",
+     "q": "Wir ___ zusammen lernen. (werden / werdet)",
+     "a": "werden",
+     "why": "wir + werden."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich habe vor, die Prüfung ___ machen.»",
+     "opts": [
+      "zu",
+      "um",
+      "für"
+     ],
+     "a": 0,
+     "why": "vorhaben + zu + Infinitiv."
+    },
+    {
+     "type": "fill",
+     "q": "Er ___ nach Berlin ziehen. (wird / werde)",
+     "a": "wird",
+     "why": "er + werden = wird."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: غالباً غادي نبقى فكولونيا.",
+     "a": "Wahrscheinlich werde ich in Köln bleiben.",
+     "why": "werde فالموضع الثاني، bleiben فالآخر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو غادي يدير؟",
+     "say": "Ich werde eine Ausbildung als Elektriker anfangen.",
+     "opts": [
+      "تكوين مهني ككهربائي",
+      "دورة فالألمانية",
+      "خدمة فبرلين"
+     ],
+     "a": 0,
+     "why": "Ausbildung = تكوين مهني."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "فـ Futur، الفعل الأساسي:",
+     "opts": [
+      "كيجي فالبداية",
+      "كيمشي لآخر الجملة فالمصدر",
+      "كيتحيد"
+     ],
+     "a": 1,
+     "why": "werden + Infinitiv فالآخر."
+    },
+    {
+     "type": "mcq",
+     "q": "«sparen» كتعني:",
+     "opts": [
+      "يصرف",
+      "يجمع الفلوس",
+      "يقرض"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«der Abschluss» هو:",
+     "opts": [
+      "البداية",
+      "الشهادة/التخرج",
+      "الخطة"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a2-m07-l2",
+   "title": "الأدب فالحكي: würde, hätte, könnte",
+   "de": "Wünsche und höfliche Bitten",
+   "minutes": 17,
+   "goals": [
+    "تطلب حاجة بطريقة مؤدبة بلا ما تكون فظ",
+    "تعبر على وهم (لو كان...)",
+    "تفرّق بين gern وlieber وam liebsten"
+   ],
+   "vocab": [
+    {
+     "de": "der Wunsch",
+     "ar": "الرغبة / الأمنية",
+     "pl": "die Wünsche",
+     "ex": "Das ist mein größter Wunsch.",
+     "exAr": "هادي أكبر أمنية عندي."
+    },
+    {
+     "de": "sich wünschen",
+     "ar": "يتمنى",
+     "pl": "",
+     "ex": "Ich wünsche mir ein Fahrrad.",
+     "exAr": "كنتمنى بيسكليت."
+    },
+    {
+     "de": "die Möglichkeit",
+     "ar": "الإمكانية",
+     "pl": "die Möglichkeiten",
+     "ex": "Es gibt viele Möglichkeiten.",
+     "exAr": "كاين بزاف من الإمكانيات."
+    },
+    {
+     "de": "gern",
+     "ar": "بكل سرور / كنحب",
+     "pl": "",
+     "ex": "Ich trinke gern Tee.",
+     "exAr": "كنحب نشرب الأتاي."
+    },
+    {
+     "de": "lieber",
+     "ar": "أكثر (تفضيل)",
+     "pl": "",
+     "ex": "Ich trinke lieber Kaffee.",
+     "exAr": "كنفضل نشرب القهوة."
+    },
+    {
+     "de": "am liebsten",
+     "ar": "أكثر شي",
+     "pl": "",
+     "ex": "Am liebsten bleibe ich zu Hause.",
+     "exAr": "أكثر شي كنبقى فالدار."
+    },
+    {
+     "de": "die Bitte",
+     "ar": "الطلب / الرجاء",
+     "pl": "die Bitten",
+     "ex": "Ich habe eine Bitte.",
+     "exAr": "عندي طلب."
+    },
+    {
+     "de": "höflich",
+     "ar": "مؤدب",
+     "pl": "",
+     "ex": "Bitte sei höflich am Telefon.",
+     "exAr": "كون مؤدب فالتيليفون عافاك."
+    }
+   ],
+   "grammar": {
+    "title": "Konjunktiv II: würde, hätte, könnte, wäre",
+    "body": "باش تطلب بطريقة مؤدبة ولا تعبّر على أمنية، كتستعمل: würde + Infinitiv، وhätte (من haben)، وkönnte (من können)، وwäre (من sein). هادو كيخففو الطلب: «Könnten Sie...?» أحسن من «Können Sie...?»",
+    "table": {
+     "cols": [
+      "العادي",
+      "المؤدب (Konjunktiv II)",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Können Sie mir helfen?",
+       "Könnten Sie mir helfen?",
+       "تقدر تعاوني؟"
+      ],
+      [
+       "Ich will einen Kaffee.",
+       "Ich hätte gern einen Kaffee.",
+       "بغيت قهوة عافاك."
+      ],
+      [
+       "Ich bleibe zu Hause.",
+       "Ich würde zu Hause bleiben.",
+       "كنت غادي نبقى فالدار."
+      ],
+      [
+       "Es ist besser.",
+       "Es wäre besser.",
+       "غادي يكون أحسن."
+      ]
+     ]
+    },
+    "tip": "فالمحلات والمطاعم، «Ich hätte gern...» هي العبارة العادية، ماشي «Ich will».",
+    "examples": [
+     {
+      "de": "Könnten Sie das bitte wiederholen?",
+      "ar": "واش تقدر تعاودها عافاك؟"
+     },
+     {
+      "de": "Ich würde gern einen Termin machen.",
+      "ar": "بغيت ندير موعد."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich hätte gern eine Fahrkarte nach Bonn.",
+     "ar": "نهار سعيد، بغيت تذكرة لبون عافاك."
+    },
+    {
+     "who": "Frau Krüger",
+     "de": "Einfach oder hin und zurück?",
+     "ar": "واحدة ولا روح وجي؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Hin und zurück, bitte. Könnten Sie mir sagen, wann der Zug fährt?",
+     "ar": "روح وجي عافاك. واش تقدر تقول ليا إيمتى كيخرج القطار؟"
+    },
+    {
+     "who": "Frau Krüger",
+     "de": "Um vierzehn Uhr dreißig. Möchten Sie einen Platz reservieren?",
+     "ar": "فالربعة والنص. واش بغيتي تحجز بلاصة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, gern. Am liebsten am Fenster, wenn es möglich wäre.",
+     "ar": "إيه، بكل سرور. أكثر شي حدا الشرجم إلا كان ممكن."
+    },
+    {
+     "who": "Frau Krüger",
+     "de": "Kein Problem. Das wäre dann vierundzwanzig Euro.",
+     "ar": "ماشي مشكل. إذن غادي تكون أربعة وعشرين يورو."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "أي طلب هو الأكثر أدباً؟",
+     "opts": [
+      "Ich will einen Kaffee.",
+      "Ich hätte gern einen Kaffee.",
+      "Gib mir einen Kaffee."
+     ],
+     "a": 1,
+     "why": "hätte gern = بغيت (مؤدب)."
+    },
+    {
+     "type": "fill",
+     "q": "___ Sie mir bitte helfen? (Könnten / Können)",
+     "a": "Könnten",
+     "why": "Konjunktiv II كيخفف الطلب."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich trinke gern Tee, aber ich trinke ___ Kaffee.»",
+     "opts": [
+      "gern",
+      "lieber",
+      "am liebsten"
+     ],
+     "a": 1,
+     "why": "lieber = كنفضل (بين جوج)."
+    },
+    {
+     "type": "fill",
+     "q": "Das ___ dann vierundzwanzig Euro. (wäre / war)",
+     "a": "wäre",
+     "why": "تعبير مؤدب على الثمن → wäre."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: واش تقدر تعاودها عافاك؟",
+     "a": "Könnten Sie das bitte wiederholen?",
+     "why": "Könnten + Sie + ... + Infinitiv فالآخر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: إيمتى كيخرج القطار؟",
+     "say": "Der Zug fährt um vierzehn Uhr dreißig.",
+     "opts": [
+      "14:30",
+      "15:30",
+      "4:30"
+     ],
+     "a": 0,
+     "why": "vierzehn Uhr dreißig = 14:30."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«am liebsten» كتعني:",
+     "opts": [
+      "ما كنبغيش",
+      "أكثر شي كنحب",
+      "شوية"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "Konjunktiv II ديال «haben»:",
+     "opts": [
+      "hatte",
+      "hätte",
+      "habe"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«höflich» كتعني:",
+     "opts": [
+      "مؤدب",
+      "سريع",
+      "غالي"
+     ],
+     "a": 0,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

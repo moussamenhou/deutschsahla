@@ -1,0 +1,480 @@
+{
+ "id": "b1-m10",
+ "lessons": [
+  {
+   "id": "b1-m10-l1",
+   "title": "البنك والحساب",
+   "de": "Konto und Bank",
+   "minutes": 17,
+   "goals": [
+    "تفتح حساب وتفهم الشروط ديالو",
+    "تفهم عمليات البنك والرسوم",
+    "تستعمل الأفعال مع حروف الجر الصحيحة"
+   ],
+   "vocab": [
+    {
+     "de": "das Konto",
+     "ar": "الحساب البنكي",
+     "pl": "die Konten",
+     "ex": "Ich möchte ein Konto eröffnen.",
+     "exAr": "بغيت نفتح حساب."
+    },
+    {
+     "de": "die Abbuchung",
+     "ar": "الخصم",
+     "pl": "die Abbuchungen",
+     "ex": "Die Abbuchung war doppelt.",
+     "exAr": "الخصم تدار مرتين."
+    },
+    {
+     "de": "der Dauerauftrag",
+     "ar": "أمر دفع دائم",
+     "pl": "die Daueraufträge",
+     "ex": "Die Miete zahle ich per Dauerauftrag.",
+     "exAr": "الكراء كنخلصو بأمر دفع دائم."
+    },
+    {
+     "de": "die Gebühr",
+     "ar": "الرسوم",
+     "pl": "die Gebühren",
+     "ex": "Die Gebühr beträgt 5 Euro pro Monat.",
+     "exAr": "الرسوم 5 يورو فالشهر."
+    },
+    {
+     "de": "abheben",
+     "ar": "يسحب فلوس",
+     "pl": "",
+     "ex": "Ich hebe am Automaten Geld ab.",
+     "exAr": "كنسحب الفلوس من الماكينة."
+    },
+    {
+     "de": "das Girokonto",
+     "ar": "الحساب الجاري",
+     "pl": "die Girokonten",
+     "ex": "Ein Girokonto braucht man für das Gehalt.",
+     "exAr": "الحساب الجاري خاصك للأجر."
+    },
+    {
+     "de": "sich informieren über",
+     "ar": "يستفسر على",
+     "pl": "",
+     "ex": "Ich möchte mich über die Gebühren informieren.",
+     "exAr": "بغيت نستفسر على الرسوم."
+    },
+    {
+     "de": "der Kredit",
+     "ar": "القرض",
+     "pl": "die Kredite",
+     "ex": "Für einen Kredit braucht man einen Vertrag.",
+     "exAr": "للقرض خاصك عقد."
+    }
+   ],
+   "grammar": {
+    "title": "الأفعال مع حروف الجر",
+    "body": "بزاف من الأفعال الألمانية كتحتاج حرف جر محدد، والحرف كيحدد المعنى. حفظ الفعل مع الحرف ديالو من الأول.",
+    "table": {
+     "cols": [
+      "الفعل",
+      "الحرف + الحالة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "sich interessieren",
+       "für + Akkusativ",
+       "Ich interessiere mich für das Girokonto."
+      ],
+      [
+       "sich informieren",
+       "über + Akkusativ",
+       "Ich informiere mich über die Gebühren."
+      ],
+      [
+       "achten",
+       "auf + Akkusativ",
+       "Achten Sie auf die Vertragslaufzeit."
+      ],
+      [
+       "sich bewerben",
+       "um + Akkusativ",
+       "Ich bewerbe mich um einen Kredit."
+      ]
+     ]
+    },
+    "tip": "إلا حيّرتك، سول: „für was?“ ولا „worüber?“ – الجواب كيبين ليك الحرف. وفالسؤال: Worüber informieren Sie sich?",
+    "examples": [
+     {
+      "de": "Ich interessiere mich für das Konto ohne Gebühren.",
+      "ar": "كنهتم بالحساب اللي بلا رسوم."
+     },
+     {
+      "de": "Achten Sie auf die Vertragslaufzeit.",
+      "ar": "راعي مدة العقد."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Herr Neumann",
+     "de": "Guten Tag. Wie kann ich Ihnen helfen?",
+     "ar": "نهار سعيد. كيفاش نقدر نعاونك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich möchte ein Girokonto eröffnen. Ich interessiere mich für das Modell ohne Gebühren.",
+     "ar": "بغيت نفتح حساب جاري. كنهتم بالعرض اللي بلا رسوم."
+    },
+    {
+     "who": "Herr Neumann",
+     "de": "Gut. Dann brauchen Sie Ihren Pass und die Anmeldung. Achten Sie auf die Karte: Sie kostet 12 Euro pro Jahr.",
+     "ar": "مزيان. إذن خاصك الباسبور والتسجيل. راعي الكارطة: كتكلف 12 يورو فالعام."
+    },
+    {
+     "who": "Youssef",
+     "de": "Kann ich mich über die Abbuchungen informieren, bevor sie passieren?",
+     "ar": "واش نقدر نستفسر على الخصومات قبل ما توقع؟"
+    },
+    {
+     "who": "Herr Neumann",
+     "de": "Ja, mit der App. Und für die Miete empfehle ich einen Dauerauftrag.",
+     "ar": "إيه، بالتطبيق. وللكراء كننصحك بأمر دفع دائم."
+    },
+    {
+     "who": "Youssef",
+     "de": "Perfekt. Ich habe mich schon online informiert, aber ich habe noch eine Frage zum Kredit.",
+     "ar": "ممتاز. أنا استفسرت أونلاين، ولكن مازال عندي سؤال على القرض."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Die Kontoführung ist kostenlos, die Karte kostet 12 Euro pro Jahr. Abhebungen am Automaten sind in Deutschland kostenlos. — شنو كيخلص؟",
+     "opts": [
+      "الكارطة 12 يورو فالعام",
+      "الحساب كل شهر",
+      "السحب من الماكينة"
+     ],
+     "a": 0,
+     "why": "die Karte kostet 12 Euro pro Jahr."
+    },
+    {
+     "type": "fill",
+     "q": "Ich interessiere mich ___ das Girokonto. (Präposition)",
+     "a": "für",
+     "why": "sich interessieren für + Akkusativ."
+    },
+    {
+     "type": "mcq",
+     "q": "Achten Sie ___ die Vertragslaufzeit",
+     "opts": [
+      "auf",
+      "für",
+      "über"
+     ],
+     "a": 0,
+     "why": "achten auf + Akkusativ."
+    },
+    {
+     "type": "fill",
+     "q": "Ich informiere mich ___ die Gebühren. (Präposition)",
+     "a": "über",
+     "why": "sich informieren über + Akkusativ."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: كيخلص الكراء كل شهر بأمر دفع دائم. واش صحيح؟",
+     "say": "Die Miete zahle ich jeden Monat per Dauerauftrag.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "per Dauerauftrag = بأمر دفع دائم."
+    },
+    {
+     "type": "mcq",
+     "q": "Die Abbuchung war doppelt. — شنو وقع؟",
+     "opts": [
+      "تخصم المبلغ مرتين",
+      "تخصم نص المبلغ",
+      "ما تخصمش"
+     ],
+     "a": 0,
+     "why": "doppelt = مرتين."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Ich bewerbe mich ___ einen Kredit",
+     "opts": [
+      "um",
+      "für",
+      "auf"
+     ],
+     "a": 0,
+     "why": "sich bewerben um + Akkusativ."
+    },
+    {
+     "type": "mcq",
+     "q": "Er interessiert sich ___ Sprachen",
+     "opts": [
+      "für",
+      "über",
+      "an"
+     ],
+     "a": 0,
+     "why": "sich interessieren für."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني abheben؟",
+     "opts": [
+      "يسحب فلوس",
+      "يحول فلوس",
+      "يودع فلوس"
+     ],
+     "a": 0,
+     "why": "abheben = يسحب من الحساب."
+    }
+   ]
+  },
+  {
+   "id": "b1-m10-l2",
+   "title": "الفواتير والتأمين",
+   "de": "Rechnungen und Versicherungen",
+   "minutes": 17,
+   "goals": [
+    "تفهم فاتورة وتعرف تشكي إلا كان فيها خطأ",
+    "تفهم وثيقة التأمين والشروط ديالها",
+    "تستعمل während وseitdem فبلاصتهم"
+   ],
+   "vocab": [
+    {
+     "de": "die Rechnung",
+     "ar": "الفاتورة",
+     "pl": "die Rechnungen",
+     "ex": "Die Rechnung ist am Freitag fällig.",
+     "exAr": "الفاتورة مستحقة نهار الجمعة."
+    },
+    {
+     "de": "fällig",
+     "ar": "مستحق (للدفع)",
+     "pl": "",
+     "ex": "Der Betrag ist am 1. fällig.",
+     "exAr": "المبلغ مستحق فالأول."
+    },
+    {
+     "de": "der Betrag",
+     "ar": "المبلغ",
+     "pl": "die Beträge",
+     "ex": "Der Betrag stimmt nicht.",
+     "exAr": "المبلغ ماشي صحيح."
+    },
+    {
+     "de": "die Mahnung",
+     "ar": "إنذار بالدفع",
+     "pl": "die Mahnungen",
+     "ex": "Nach zwei Wochen kommt eine Mahnung.",
+     "exAr": "من بعد جوج أسابيع كيجي إنذار بالدفع."
+    },
+    {
+     "de": "die Versicherung",
+     "ar": "التأمين",
+     "pl": "die Versicherungen",
+     "ex": "Die Versicherung zahlt den Schaden.",
+     "exAr": "التأمين كيخلص الضرر."
+    },
+    {
+     "de": "der Schaden",
+     "ar": "الضرر",
+     "pl": "die Schäden",
+     "ex": "Der Schaden ist zum Glück klein.",
+     "exAr": "الضرر الحمد لله صغير."
+    },
+    {
+     "de": "die Police",
+     "ar": "وثيقة التأمين",
+     "pl": "die Policen",
+     "ex": "In der Police stehen alle Bedingungen.",
+     "exAr": "فالوثيقة كاينين كل الشروط."
+    },
+    {
+     "de": "sich wenden an",
+     "ar": "يتوجه لـ",
+     "pl": "",
+     "ex": "Bitte wenden Sie sich an den Kundenservice.",
+     "exAr": "عافاك توجه لخدمة العملاء."
+    }
+   ],
+   "grammar": {
+    "title": "während وseitdem",
+    "body": "während كتعني „خلال“ ولا „بينما“، وكتاخد Genitiv ولا جملة. seitdem كتعني „منذ ذلك الحين“، وكتاخد جملة ثانوية والفعل كيمشي لآخرها.",
+    "table": {
+     "cols": [
+      "الكلمة",
+      "المعنى",
+      "التركيب",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "während",
+       "خلال / بينما",
+       "+ Genitiv ولا جملة",
+       "Während der Probezeit kann man kündigen."
+      ],
+      [
+       "seitdem",
+       "منذ ذلك الحين",
+       "جملة ثانوية: الفعل لآخرها",
+       "Seitdem ich das Konto habe, bezahle ich digital."
+      ],
+      [
+       "seit",
+       "من مدة",
+       "+ Dativ",
+       "Seit einem Jahr bin ich versichert."
+      ]
+     ]
+    },
+    "tip": "während كتقارن جوج أحداث فحال بعض فالوقت. seitdem كتربط حدث بدا فالماضي ومازال مستمر.",
+    "examples": [
+     {
+      "de": "Während der Umstellung wurde der alte Tarif doppelt berechnet.",
+      "ar": "خلال التغيير تحسب العرض القديم مرتين."
+     },
+     {
+      "de": "Seitdem ich die App habe, bezahle ich alles digital.",
+      "ar": "منذ اللي عندي التطبيق، كنخلص كلشي ديجيتال."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe eine Rechnung bekommen, aber der Betrag stimmt nicht.",
+     "ar": "نهار سعيد، توصلت بفاتورة، ولكن المبلغ ماشي صحيح."
+    },
+    {
+     "who": "Frau Haas",
+     "de": "Können Sie mir die Rechnungsnummer sagen? Dann prüfe ich den Betrag.",
+     "ar": "واش تقدر تقول ليا رقم الفاتورة؟ إذن نتأكد من المبلغ."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, hier. Seitdem ich den Tarif geändert habe, sind die Beträge höher.",
+     "ar": "إيه، ها هو. منذ اللي بدلت العرض، المبالغ ولات أعلى."
+    },
+    {
+     "who": "Frau Haas",
+     "de": "Ich sehe es. Während der Umstellung wurde der alte Tarif doppelt berechnet.",
+     "ar": "كنشوف. خلال التغيير تحسب العرض القديم مرتين."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und was passiert mit der Mahnung, die ich bekommen habe?",
+     "ar": "وشنو غادي يوقع مع الإنذار اللي توصلت بيه؟"
+    },
+    {
+     "who": "Frau Haas",
+     "de": "Die wird storniert. Bitte wenden Sie sich in Zukunft direkt an mich.",
+     "ar": "غادي يتلغى. من دابا عافاك توجه ليا ديريكت."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Zahlbar innerhalb von 14 Tagen. Bei Zahlungsverzug werden 5 Euro Mahngebühr berechnet. — شنو كيوقع إلا تأخرت فالأداء؟",
+     "opts": [
+      "كتزاد 5 يورو رسوم",
+      "كيتلغى العقد",
+      "ما كيوقع والو"
+     ],
+     "a": 0,
+     "why": "Mahngebühr = رسوم الإنذار."
+    },
+    {
+     "type": "fill",
+     "q": "___ ich die App habe, bezahle ich alles digital. (منذ ذلك الحين)",
+     "a": "Seitdem",
+     "why": "seitdem + جملة ثانوية."
+    },
+    {
+     "type": "mcq",
+     "q": "___ der Probezeit kann man ohne Frist kündigen",
+     "opts": [
+      "Während",
+      "Seitdem",
+      "Seit"
+     ],
+     "a": 0,
+     "why": "خلال فترة التجربة → Während."
+    },
+    {
+     "type": "fill",
+     "q": "Bitte wenden Sie ___ an den Kundenservice. (Reflexivpronomen)",
+     "a": "sich",
+     "why": "sich wenden an: Sie wenden sich an …"
+    },
+    {
+     "type": "listen",
+     "q": "سمع: خلال التغيير تحسب العرض القديم مرتين. واش صحيح؟",
+     "say": "Während der Umstellung wurde der alte Tarif doppelt berechnet.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "doppelt berechnet = تحسب مرتين."
+    },
+    {
+     "type": "mcq",
+     "q": "Die Versicherung zahlt den Schaden nur, wenn die Police gültig ist. — إيمتى كتخلص؟",
+     "opts": [
+      "إلا كانت الوثيقة صالحة",
+      "ديما",
+      "إلا كان الضرر كبير"
+     ],
+     "a": 0,
+     "why": "nur wenn die Police gültig ist = غير إلا كانت الوثيقة صالحة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "___ ich umgezogen bin, ist die Rechnung höher",
+     "opts": [
+      "Seitdem",
+      "Während",
+      "Seit"
+     ],
+     "a": 0,
+     "why": "منذ ذلك الحين + جملة → Seitdem."
+    },
+    {
+     "type": "mcq",
+     "q": "Der Betrag ist morgen ___",
+     "opts": [
+      "fällig",
+      "fähig",
+      "fertig"
+     ],
+     "a": 0,
+     "why": "fällig = مستحق للدفع."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني die Mahnung؟",
+     "opts": [
+      "إنذار بالدفع",
+      "فاتورة",
+      "تعويض"
+     ],
+     "a": 0,
+     "why": "Mahnung = تذكير/إنذار بالدفع."
+    }
+   ]
+  }
+ ]
+}

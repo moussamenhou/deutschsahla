@@ -1,0 +1,476 @@
+{
+ "id": "b1-m09",
+ "lessons": [
+  {
+   "id": "b1-m09-l1",
+   "title": "نعبر على الرأي",
+   "de": "Die eigene Meinung",
+   "minutes": 17,
+   "goals": [
+    "تعبر على رأيك بجمل جاهزة وواضحة",
+    "توافق وتعارض بأدب",
+    "تستعمل Konjunktiv II فالاقتراحات"
+   ],
+   "vocab": [
+    {
+     "de": "die Ansicht",
+     "ar": "الرأي / النظرة",
+     "pl": "die Ansichten",
+     "ex": "Meiner Ansicht nach ist das zu teuer.",
+     "exAr": "من وجهة نظري هادشي غالي بزاف."
+    },
+    {
+     "de": "zustimmen",
+     "ar": "يوافق",
+     "pl": "",
+     "ex": "Ich stimme dir zu: Das ist ein gutes Argument.",
+     "exAr": "كنوافقك: هادي حجة مزيانة."
+    },
+    {
+     "de": "widersprechen",
+     "ar": "يعارض",
+     "pl": "",
+     "ex": "Da muss ich dir widersprechen.",
+     "exAr": "هنا خاصني نعارضك."
+    },
+    {
+     "de": "das Argument",
+     "ar": "الحجة",
+     "pl": "die Argumente",
+     "ex": "Das Argument überzeugt mich nicht.",
+     "exAr": "هاد الحجة ما قنعاتنيش."
+    },
+    {
+     "de": "der Vorteil",
+     "ar": "الميزة",
+     "pl": "die Vorteile",
+     "ex": "Der Vorteil ist, dass es billiger ist.",
+     "exAr": "الميزة هي أنها رخيصة أكثر."
+    },
+    {
+     "de": "der Nachteil",
+     "ar": "العيب",
+     "pl": "die Nachteile",
+     "ex": "Der Nachteil ist der Zeitaufwand.",
+     "exAr": "العيب هو الوقت اللي كياخد."
+    },
+    {
+     "de": "überzeugt",
+     "ar": "مقتنع",
+     "pl": "",
+     "ex": "Ich bin nicht überzeugt.",
+     "exAr": "أنا ماشي مقتنع."
+    },
+    {
+     "de": "der Standpunkt",
+     "ar": "الموقف",
+     "pl": "die Standpunkte",
+     "ex": "Wir haben unterschiedliche Standpunkte.",
+     "exAr": "عندنا مواقف مختالفة."
+    }
+   ],
+   "grammar": {
+    "title": "Konjunktiv II — الاقتراحات والرغبات",
+    "body": "Konjunktiv II كتستعمل باش تقترح، تتمنى، ولا تنصح بأدب. هي الصيغة اللي كتخلي النقاش هادي: Wir könnten am Freitag sprechen.",
+    "table": {
+     "cols": [
+      "الاستعمال",
+      "مثال",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "اقتراح",
+       "Wir könnten am Freitag sprechen.",
+       "könnten = نقدر (اقتراح)"
+      ],
+      [
+       "رغبة فالحاضر",
+       "Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+       "wenn + Konjunktiv II"
+      ],
+      [
+       "رغبة فالماضي",
+       "Wenn ich früher angefangen hätte, wäre ich fertig.",
+       "hätte + Partizip II"
+      ],
+      [
+       "نصيحة",
+       "An deiner Stelle würde ich warten.",
+       "An deiner Stelle = فبلاصتك"
+      ]
+     ]
+    },
+    "tip": "hätte / wäre / würde / könnte هي الأدوات الأساسية. فالنقاش، „Ich würde sagen…“ كتحيد الحدة من الرأي.",
+    "examples": [
+     {
+      "de": "Ich würde sagen, dass beides Vorteile hat.",
+      "ar": "كنقول بلي بجوج عندهم مزايا."
+     },
+     {
+      "de": "Wenn wir mehr Zeit hätten, könnten wir das testen.",
+      "ar": "كون عندنا وقت أكثر، قدرنا نجربو هادشي."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Salma",
+     "de": "Ich finde, Online-Kurse sind besser als Präsenzkurse.",
+     "ar": "أنا كنشوف بلي الدروس أونلاين أحسن من الحضورية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Meiner Ansicht nach kommt es darauf an. Man braucht Disziplin.",
+     "ar": "من وجهة نظري كيعتمد. خاصك الانضباط."
+    },
+    {
+     "who": "Salma",
+     "de": "Der Vorteil ist, dass man Zeit spart. Du musst nicht fahren.",
+     "ar": "الميزة هي أنك كتوفر الوقت. ما خاصكش تسوق."
+    },
+    {
+     "who": "Youssef",
+     "de": "Das stimmt. Aber der Nachteil ist, dass man weniger spricht.",
+     "ar": "هادشي صحيح. ولكن العيب هو أنك كتهدر أقل."
+    },
+    {
+     "who": "Salma",
+     "de": "Wenn ich einen Kurs mit Gesprächen hätte, wäre das perfekt.",
+     "ar": "كون لقيت دورة فيها الهضرة، كانت غادي تكون مثالية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Da stimme ich dir zu. Wir könnten beide Formen kombinieren.",
+     "ar": "هنا كنوافقك. نقدرو نخلطو الجوج."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Meiner Ansicht nach ist der Preis zu hoch. Der Vorteil ist die Qualität, der Nachteil die Zeit. — شنو كيقول على الوقت؟",
+     "opts": [
+      "هو عيب",
+      "هو ميزة",
+      "ما ذكروش"
+     ],
+     "a": 0,
+     "why": "der Nachteil die Zeit = الوقت هو العيب."
+    },
+    {
+     "type": "fill",
+     "q": "Wir ___ am Freitag sprechen. (können, اقتراح)",
+     "a": "könnten",
+     "why": "اقتراح → könnten."
+    },
+    {
+     "type": "mcq",
+     "q": "Wenn ich mehr Zeit ___, würde ich mehr lesen",
+     "opts": [
+      "hätte",
+      "habe",
+      "hat"
+     ],
+     "a": 0,
+     "why": "wenn + Konjunktiv II: hätte."
+    },
+    {
+     "type": "fill",
+     "q": "An deiner Stelle ___ ich warten. (werden → Konjunktiv II)",
+     "a": "würde",
+     "why": "An deiner Stelle würde ich … = فبلاصتك غادي نستنى."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: كيوافق ولكن كيشوف بلي العيب هو الوقت. واش صحيح؟",
+     "say": "Ich stimme dir zu, aber der Nachteil ist der Zeitaufwand.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "zustimmen = يوافق، der Nachteil = العيب."
+    },
+    {
+     "type": "mcq",
+     "q": "Da muss ich dir widersprechen. — شنو دار؟",
+     "opts": [
+      "عارضو",
+      "وافقو",
+      "سكت"
+     ],
+     "a": 0,
+     "why": "widersprechen = يعارض."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "___ Ansicht nach ist das falsch",
+     "opts": [
+      "Meiner",
+      "Meine",
+      "Mein"
+     ],
+     "a": 0,
+     "why": "meiner Ansicht nach: Dativ."
+    },
+    {
+     "type": "mcq",
+     "q": "Wenn ich das früher gewusst ___, wäre ich gekommen",
+     "opts": [
+      "hätte",
+      "habe",
+      "hatte"
+     ],
+     "a": 0,
+     "why": "Konjunktiv II فالماضي: hätte gewusst."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني der Vorteil؟",
+     "opts": [
+      "الميزة",
+      "العيب",
+      "الحجة"
+     ],
+     "a": 0,
+     "why": "Vorteil = ميزة."
+    }
+   ]
+  },
+  {
+   "id": "b1-m09-l2",
+   "title": "نناقش ونعارض",
+   "de": "Diskutieren und widersprechen",
+   "minutes": 17,
+   "goals": [
+    "تقدم حجج مرتبة فالنقاش",
+    "تعارض بلا ما تزعف الناس",
+    "تستعمل zwar … aber وeinerseits … andererseits"
+   ],
+   "vocab": [
+    {
+     "de": "einerseits",
+     "ar": "من جهة",
+     "pl": "",
+     "ex": "Einerseits ist es praktisch, andererseits teuer.",
+     "exAr": "من جهة هو عملي، ومن جهة أخرى غالي."
+    },
+    {
+     "de": "andererseits",
+     "ar": "من جهة أخرى",
+     "pl": "",
+     "ex": "Andererseits spart man Zeit.",
+     "exAr": "ومن جهة أخرى كتوفر الوقت."
+    },
+    {
+     "de": "der Kompromiss",
+     "ar": "الحل الوسط",
+     "pl": "die Kompromisse",
+     "ex": "Wir haben einen Kompromiss gefunden.",
+     "exAr": "لقينا حل وسط."
+    },
+    {
+     "de": "die Diskussion",
+     "ar": "النقاش",
+     "pl": "die Diskussionen",
+     "ex": "Die Diskussion war lang, aber ruhig.",
+     "exAr": "النقاش كان طويل، ولكن هادي."
+    },
+    {
+     "de": "überzeugen",
+     "ar": "يقنع",
+     "pl": "",
+     "ex": "Das Argument hat mich überzeugt.",
+     "exAr": "الحجة قنعاتني."
+    },
+    {
+     "de": "der Vorschlag",
+     "ar": "الاقتراح",
+     "pl": "die Vorschläge",
+     "ex": "Ich habe einen Vorschlag.",
+     "exAr": "عندي اقتراح."
+    },
+    {
+     "de": "sachlich",
+     "ar": "موضوعي",
+     "pl": "",
+     "ex": "Bitte bleiben Sie sachlich.",
+     "exAr": "عافاك بقى موضوعي."
+    },
+    {
+     "de": "die Mehrheit",
+     "ar": "الأغلبية",
+     "pl": "die Mehrheiten",
+     "ex": "Die Mehrheit war für den Vorschlag.",
+     "exAr": "الأغلبية كانت مع الاقتراح."
+    }
+   ],
+   "grammar": {
+    "title": "zwar … aber وeinerseits … andererseits",
+    "body": "هاد الروابط كتعطيك توازن فالنقاش: كتعترف بحاجة صحيحة ومن بعد كتجيب الأخرى. هكا كتحافظ على الأدب وكتبان موضوعي.",
+    "table": {
+     "cols": [
+      "التركيب",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "zwar … aber",
+       "صحيح أن… ولكن",
+       "Zwar ist es teuer, aber die Qualität ist gut."
+      ],
+      [
+       "einerseits … andererseits",
+       "من جهة… ومن جهة أخرى",
+       "Einerseits spart man Zeit, andererseits spricht man weniger."
+      ],
+      [
+       "trotzdem (للمقارنة)",
+       "مع ذلك",
+       "Es ist teuer. Trotzdem kaufe ich es."
+      ]
+     ]
+    },
+    "tip": "مورا zwar وeinerseits فبداية الجملة، الفعل كيجي مباشرة: Zwar ist es teuer, …",
+    "examples": [
+     {
+      "de": "Zwar spart Homeoffice Zeit, aber das Team verliert den Kontakt.",
+      "ar": "صحيح أن العمل من الدار كيوفر الوقت، ولكن الفريق كيفقد التواصل."
+     },
+     {
+      "de": "Einerseits ist der Vorschlag gut, andererseits fehlt das Geld.",
+      "ar": "من جهة الاقتراح مزيان، ومن جهة أخرى الفلوس ناقصة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Herr Weber",
+     "de": "Ich bin dafür, dass wir zwei Tage pro Woche im Homeoffice arbeiten.",
+     "ar": "أنا مع أننا نخدم جوج أيام فالأسبوع من الدار."
+    },
+    {
+     "who": "Youssef",
+     "de": "Einerseits spart man Zeit, andererseits verliert das Team den Kontakt.",
+     "ar": "من جهة كتوفر الوقت، ومن جهة أخرى الفريق كيفقد التواصل."
+    },
+    {
+     "who": "Herr Weber",
+     "de": "Zwar stimmt das, aber wir könnten feste Teamtage einführen.",
+     "ar": "صحيح هادشي، ولكن نقدرو نديرو أيام ثابتة للفريق."
+    },
+    {
+     "who": "Youssef",
+     "de": "Das ist ein guter Vorschlag. Ich bin aber nicht ganz überzeugt.",
+     "ar": "هاد اقتراح مزيان. ولكن أنا ماشي مقتنع 100%."
+    },
+    {
+     "who": "Herr Weber",
+     "de": "Was wäre für dich ein Kompromiss?",
+     "ar": "شنو غادي يكون حل وسط من وجهة نظرك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ein Tag Homeoffice und ein fester Teamtag. So bleibt der Kontakt.",
+     "ar": "نهار من الدار ونهار ثابت للفريق. هكا كيبقى التواصل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Zwar ist das Angebot günstig, aber der Vertrag läuft drei Jahre. Ein Kompromiss wäre eine kürzere Laufzeit. — شنو المشكل؟",
+     "opts": [
+      "مدة العقد طويلة",
+      "الثمن غالي",
+      "ما كاينش عقد"
+     ],
+     "a": 0,
+     "why": "der Vertrag läuft drei Jahre = العقد كيدوم ثلاثة أعوام."
+    },
+    {
+     "type": "fill",
+     "q": "___ ist es praktisch, aber es kostet viel. (صحيح أن…)",
+     "a": "Zwar",
+     "why": "zwar … aber = صحيح أن… ولكن."
+    },
+    {
+     "type": "mcq",
+     "q": "Einerseits ist es billig, ___ ist die Qualität schlecht",
+     "opts": [
+      "andererseits",
+      "trotzdem",
+      "deshalb"
+     ],
+     "a": 0,
+     "why": "الطرف الثاني ديال einerseits هو andererseits."
+    },
+    {
+     "type": "fill",
+     "q": "Das Argument hat mich nicht ___. (überzeugen, Perfekt)",
+     "a": "überzeugt",
+     "why": "Partizip II: überzeugt."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: صحيح أن العمل من الدار كيوفر الوقت، ولكن الفريق كيفقد التواصل. واش صحيح؟",
+     "say": "Zwar spart Homeoffice Zeit, aber das Team verliert den Kontakt.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "zwar … aber = صحيح أن… ولكن."
+    },
+    {
+     "type": "mcq",
+     "q": "Bitte bleiben Sie sachlich. — شنو كيطلب؟",
+     "opts": [
+      "يبقى موضوعي وهادي",
+      "يعاود الكلام",
+      "يمشي"
+     ],
+     "a": 0,
+     "why": "sachlich = موضوعي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "___ ist die Wohnung klein, aber sie ist günstig",
+     "opts": [
+      "Zwar",
+      "Trotzdem",
+      "Deshalb"
+     ],
+     "a": 0,
+     "why": "zwar … aber."
+    },
+    {
+     "type": "mcq",
+     "q": "Beide Seiten haben nachgegeben, wir haben einen ___ gefunden",
+     "opts": [
+      "Kompromiss",
+      "Mehrheit",
+      "Diskussion"
+     ],
+     "a": 0,
+     "why": "einen Kompromiss finden = يوصلو لحل وسط."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني sachlich؟",
+     "opts": [
+      "موضوعي",
+      "عصبي",
+      "سريع"
+     ],
+     "a": 0,
+     "why": "sachlich = موضوعي، بلا عاطفة."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "id": "b1-m01",
+ "lessons": [
+  {
+   "id": "b1-m01-l1",
+   "title": "قراءة إعلان الشغل",
+   "de": "Die Stellenanzeige",
+   "minutes": 17,
+   "goals": [
+    "تفهم إعلان شغل ألماني وتعرف شنو مطلوب فيه بالضبط",
+    "تعرف تفرّق بين Vollzeit وTeilzeit وبين الشروط اللي كيكتبو",
+    "تعرف تحكي على خبرتك بالجمل الصحيحة"
+   ],
+   "vocab": [
+    {
+     "de": "die Stelle",
+     "ar": "الوظيفة / المنصب",
+     "pl": "die Stellen",
+     "ex": "Ich bewerbe mich um die Stelle als Verkäufer.",
+     "exAr": "كنقدم على الوظيفة ديال بائع."
+    },
+    {
+     "de": "die Anzeige",
+     "ar": "الإعلان",
+     "pl": "die Anzeigen",
+     "ex": "In der Anzeige steht, dass Erfahrung wichtig ist.",
+     "exAr": "فالإعلان مكتوب بلي الخبرة مهمة."
+    },
+    {
+     "de": "die Bewerbung",
+     "ar": "طلب التوظيف (الملف)",
+     "pl": "die Bewerbungen",
+     "ex": "Ich schicke meine Bewerbung per E-Mail.",
+     "exAr": "كنصيفط الملف ديالي بالإيميل."
+    },
+    {
+     "de": "der Lebenslauf",
+     "ar": "السيرة الذاتية",
+     "pl": "die Lebensläufe",
+     "ex": "Mein Lebenslauf ist auf Deutsch.",
+     "exAr": "السيرة الذاتية ديالي بالألمانية."
+    },
+    {
+     "de": "die Erfahrung",
+     "ar": "الخبرة",
+     "pl": "die Erfahrungen",
+     "ex": "Ich habe zwei Jahre Erfahrung im Verkauf.",
+     "exAr": "عندي عامين خبرة فالبيع."
+    },
+    {
+     "de": "die Voraussetzung",
+     "ar": "الشرط المطلوب",
+     "pl": "die Voraussetzungen",
+     "ex": "Eine Voraussetzung ist Deutsch auf B1.",
+     "exAr": "واحد من الشروط هو الألمانية فمستوى B1."
+    },
+    {
+     "de": "die Vollzeit",
+     "ar": "دوام كامل",
+     "pl": "",
+     "ex": "Ich suche eine Stelle in Vollzeit.",
+     "exAr": "كنقلب على وظيفة بدوام كامل."
+    },
+    {
+     "de": "sich bewerben",
+     "ar": "يقدم طلب توظيف",
+     "pl": "",
+     "ex": "Ich möchte mich bei Ihrer Firma bewerben.",
+     "exAr": "بغيت نقدم الطلب فالشركة ديالكم."
+    }
+   ],
+   "grammar": {
+    "title": "الجملة الواصفة (Relativsatz) فالفاعل والمفعول",
+    "body": "الجملة الواصفة كتجي بعد الاسم وكتعطيك معلومات عليه، والفعل كيمشي لآخر الجملة: Die Stelle, die ich suche, ist in Vollzeit. الضمير الواصف كيتبع جنس الاسم وعددو.",
+    "table": {
+     "cols": [
+      "الاسم",
+      "Nominativ (فاعل)",
+      "Akkusativ (مفعول)"
+     ],
+     "rows": [
+      [
+       "der (مذكر)",
+       "der",
+       "den"
+      ],
+      [
+       "die (مؤنث)",
+       "die",
+       "die"
+      ],
+      [
+       "das (محايد)",
+       "das",
+       "das"
+      ],
+      [
+       "die (جمع)",
+       "die",
+       "die"
+      ]
+     ]
+    },
+    "tip": "الفاصلة قبل الجملة الواصفة وبعدها واجبة فالألمانية المكتوبة. إلا كان الاسم بلا أداة تعريف، كتستعمل was ولا wo.",
+    "examples": [
+     {
+      "de": "Die Stelle, die ich suche, ist in Vollzeit.",
+      "ar": "الوظيفة اللي كنقلب عليها بدوام كامل."
+     },
+     {
+      "de": "Das ist die Anzeige, die ich gelesen habe.",
+      "ar": "هاد هو الإعلان اللي قريت."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Salma",
+     "de": "Schau mal, hier ist eine Anzeige: Verkäufer im Supermarkt, Vollzeit.",
+     "ar": "شوفي، ها إعلان: بائع فالسوبرماركت، دوام كامل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Interessant. Was steht unter Voraussetzungen?",
+     "ar": "مهم. شنو مكتوب تحت الشروط؟"
+    },
+    {
+     "who": "Salma",
+     "de": "Sie verlangen Erfahrung im Verkauf und Deutsch auf B1.",
+     "ar": "كيطلبو خبرة فالبيع والألمانية فمستوى B1."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich habe zwei Jahre im Lager gearbeitet. Das zählt auch, oder?",
+     "ar": "أنا خدمت عامين فالمخزن. هادشي كيتحسب حتى هو، واخا؟"
+    },
+    {
+     "who": "Salma",
+     "de": "Ja, schreib das in den Lebenslauf. Und die Bewerbung schickst du per E-Mail.",
+     "ar": "إيه، كتب هادشي فالسيرة الذاتية. والملف صيفطو بالإيميل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gut. Die Stelle, die ich will, ist genau diese hier.",
+     "ar": "مزيان. الوظيفة اللي بغيت هي بالضبط هادي."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "شنو معنى: Eine Voraussetzung ist Erfahrung im Verkauf",
+     "opts": [
+      "الخبرة فالبيع شرط",
+      "البيع ما محتاجش خبرة",
+      "الخبرة كتتعلم فالعمل"
+     ],
+     "a": 0,
+     "why": "Voraussetzung = شرط خاص يكون قبل ما تقبل."
+    },
+    {
+     "type": "fill",
+     "q": "Ich bewerbe ___ um die Stelle. (sich bewerben)",
+     "a": "mich",
+     "why": "sich bewerben: ich bewerbe mich, du bewirbst dich."
+    },
+    {
+     "type": "mcq",
+     "q": "Die Stelle ist in Vollzeit. Erfahrung im Verkauf ist Voraussetzung, Deutsch auf B1 ist erwünscht. — شنو مكتوب على الألمانية؟",
+     "opts": [
+      "مرغوبة، ماشي شرط إلزامي",
+      "شرط إلزامي",
+      "ما مذكورةش فالإعلان"
+     ],
+     "a": 0,
+     "why": "erwünscht = مرغوبة (ميزة)، Voraussetzung = شرط."
+    },
+    {
+     "type": "mcq",
+     "q": "Die Anzeige, ___ ich gelesen habe, ist interessant",
+     "opts": [
+      "die",
+      "den",
+      "das"
+     ],
+     "a": 0,
+     "why": "Anzeige مؤنث، وفالمفعول المباشر كتبقى die."
+    },
+    {
+     "type": "fill",
+     "q": "Das ist der Kollege, ___ mir geholfen hat",
+     "a": "der",
+     "why": "Kollege مذكر وهو الفاعل ديال geholfen → der."
+    },
+    {
+     "type": "listen",
+     "q": "سمع الجملة واختار المعنى",
+     "say": "Ich habe zwei Jahre Erfahrung im Verkauf.",
+     "opts": [
+      "عندي عامين خبرة فالبيع",
+      "عندي عامين خبرة فالمخزن",
+      "بغيت نخدم عامين فالبيع"
+     ],
+     "a": 0,
+     "why": "Erfahrung = خبرة، im Verkauf = فالبيع."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Die Bewerbung, ___ ich geschickt habe, war unvollständig",
+     "opts": [
+      "die",
+      "das",
+      "den"
+     ],
+     "a": 0,
+     "why": "Bewerbung مؤنث → die."
+    },
+    {
+     "type": "mcq",
+     "q": "Der Lebenslauf ist das Dokument, ___ man zuerst liest",
+     "opts": [
+      "das",
+      "der",
+      "den"
+     ],
+     "a": 0,
+     "why": "Dokument محايد → das."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني Vollzeit؟",
+     "opts": [
+      "دوام كامل",
+      "دوام جزئي",
+      "عمل ليلي"
+     ],
+     "a": 0,
+     "why": "Teilzeit = دوام جزئي."
+    }
+   ]
+  },
+  {
+   "id": "b1-m01-l2",
+   "title": "مقابلة العمل",
+   "de": "Das Vorstellungsgespräch",
+   "minutes": 18,
+   "goals": [
+    "تجاوب على الأسئلة الشائعة فالمقابلة بثقة",
+    "تستعمل Konjunktiv II باش تهدر بأدب",
+    "تعرف تسول على المهام والأجر بلا حرج"
+   ],
+   "vocab": [
+    {
+     "de": "das Vorstellungsgespräch",
+     "ar": "مقابلة العمل",
+     "pl": "die Vorstellungsgespräche",
+     "ex": "Mein Vorstellungsgespräch ist am Montag um zehn.",
+     "exAr": "مقابلة العمل ديالي نهار الاثنين فالعشرة."
+    },
+    {
+     "de": "der Arbeitgeber",
+     "ar": "المشغّل",
+     "pl": "die Arbeitgeber",
+     "ex": "Der Arbeitgeber bietet einen Vertrag an.",
+     "exAr": "المشغّل كيعرض عقد."
+    },
+    {
+     "de": "die Stärke",
+     "ar": "نقطة القوة",
+     "pl": "die Stärken",
+     "ex": "Meine Stärke ist, dass ich zuverlässig bin.",
+     "exAr": "نقطة القوة ديالي هي أني موثوق."
+    },
+    {
+     "de": "die Schwäche",
+     "ar": "نقطة الضعف",
+     "pl": "die Schwächen",
+     "ex": "Auf die Frage nach der Schwäche sollte man ehrlich antworten.",
+     "exAr": "على سؤال نقطة الضعف خاصك تجاوب بصدق."
+    },
+    {
+     "de": "zuverlässig",
+     "ar": "موثوق",
+     "pl": "",
+     "ex": "Ich bin pünktlich und zuverlässig.",
+     "exAr": "أنا دقيق فالوقت وموثوق."
+    },
+    {
+     "de": "die Aufgabe",
+     "ar": "المهمة",
+     "pl": "die Aufgaben",
+     "ex": "Meine Aufgaben sind Bestellungen und Kasse.",
+     "exAr": "المهام ديالي هي الطلبيات والكاشير."
+    },
+    {
+     "de": "das Gehalt",
+     "ar": "الأجر",
+     "pl": "die Gehälter",
+     "ex": "Das Gehalt besprechen wir am Ende des Gesprächs.",
+     "exAr": "الأجر كنهدرو عليه فآخر المقابلة."
+    },
+    {
+     "de": "sich vorstellen",
+     "ar": "يعرّف على راسه",
+     "pl": "",
+     "ex": "Könnten Sie sich kurz vorstellen?",
+     "exAr": "واش تقدر تعرّف على راسك باختصار؟"
+    }
+   ],
+   "grammar": {
+    "title": "Konjunktiv II — الأدب فالطلبات والأسئلة",
+    "body": "Konjunktiv II هي صيغة الأدب. كنستعملوها فالمقابلة باش الجملة ما تبانش أمر: Könnten Sie das wiederholen? بلاصت Wiederholen Sie das!",
+    "table": {
+     "cols": [
+      "العادي",
+      "Konjunktiv II",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Können Sie …?",
+       "Könnten Sie …?",
+       "واش تقدر …؟ (بأدب)"
+      ],
+      [
+       "Ich habe Zeit.",
+       "Ich hätte Zeit.",
+       "كون عندي وقت"
+      ],
+      [
+       "Wird das gehen?",
+       "Würde das gehen?",
+       "واش غادي يمشي هادشي؟"
+      ],
+      [
+       "Ich will …",
+       "Ich würde gern …",
+       "بغيت … (بلطف)"
+      ]
+     ]
+    },
+    "tip": "الأفعال اللي كتحتاجهم بزاف: hätte, wäre, würde, könnte, müsste, sollte. الفعل العادي كيتصرف مع würde + Infinitiv.",
+    "examples": [
+     {
+      "de": "Könnten Sie die Frage bitte wiederholen?",
+      "ar": "واش تقدر تعاود السؤال عافاك؟"
+     },
+     {
+      "de": "Ich würde gern mehr über die Aufgaben wissen.",
+      "ar": "بغيت نعرف أكثر على المهام."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Frau Klein",
+     "de": "Guten Tag, Herr El Amrani. Könnten Sie sich kurz vorstellen?",
+     "ar": "نهار سعيد سيد العمراني. واش تقدر تعرّف على راسك باختصار؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Gern. Ich bin 24 Jahre alt und habe zwei Jahre im Lager gearbeitet.",
+     "ar": "بكل سرور. عندي 24 عام وخدمت عامين فالمخزن."
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Und was sind Ihre Stärken?",
+     "ar": "وشنو نقاط القوة ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich bin zuverlässig und arbeite gern im Team. Ich würde gern mehr Verantwortung übernehmen.",
+     "ar": "أنا موثوق وكنحب نخدم بجماعة. بغيت نتحمل مسؤولية أكثر."
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Gut. Hätten Sie noch Fragen an uns?",
+     "ar": "مزيان. واش عندك شي أسئلة لينا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja. Könnten Sie mir sagen, wann die Arbeit beginnt und wie hoch das Gehalt ist?",
+     "ar": "إيه. واش يمكن ليكم تقولو ليا إيمتى كتبدا الخدمة وشحال الأجر؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "أشمن جملة فيها أدب أكثر؟",
+     "opts": [
+      "Können Sie das wiederholen?",
+      "Könnten Sie das bitte wiederholen?",
+      "Wiederholen Sie das!"
+     ],
+     "a": 1,
+     "why": "Konjunktiv II (könnten) + bitte = أدب."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ gern mehr über die Stelle wissen. (werden → Konjunktiv II)",
+     "a": "würde",
+     "why": "werden فالكونيونكتيف 2 = würde."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich würde gern mehr Verantwortung übernehmen. — شنو كيقصد؟",
+     "opts": [
+      "بغيت نتحمل مسؤولية أكثر",
+      "بغيت ناخد عطلة",
+      "بغيت نبدل الشركة"
+     ],
+     "a": 0,
+     "why": "Verantwortung übernehmen = يتحمل المسؤولية."
+    },
+    {
+     "type": "fill",
+     "q": "___ Sie einen Kaffee? (haben → Konjunktiv II)",
+     "a": "Hätten",
+     "why": "haben فالكونيونكتيف 2 = hätte / hätten."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتجاوب على Was sind Ihre Stärken",
+     "opts": [
+      "Meine Stärke ist, dass ich zuverlässig bin.",
+      "Ich habe keine Stärken.",
+      "Das Gehalt ist zu niedrig."
+     ],
+     "a": 0,
+     "why": "السؤال على نقاط القوة، جاوب بمثال واضح على راسك."
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار المعنى",
+     "say": "Ich bin zuverlässig und arbeite gern im Team.",
+     "opts": [
+      "أنا موثوق وكنحب نخدم بجماعة",
+      "أنا كنخدم بوحدي ديما",
+      "أنا كنحب السفر بزاف"
+     ],
+     "a": 0,
+     "why": "zuverlässig = موثوق، im Team = بجماعة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "___ Sie mir bitte helfen?",
+     "opts": [
+      "Könnten",
+      "Konnten",
+      "Könnte"
+     ],
+     "a": 0,
+     "why": "مع Sie كنسعملو Könnten."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich ___ gern am Montag anfangen",
+     "opts": [
+      "würde",
+      "werde",
+      "wurde"
+     ],
+     "a": 0,
+     "why": "würde + Infinitiv = رغبة بأدب."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو معنى zuverlässig؟",
+     "opts": [
+      "موثوق",
+      "كسول",
+      "جديد"
+     ],
+     "a": 0,
+     "why": "zuverlässig = كيتعوّل عليه."
+    }
+   ]
+  }
+ ]
+}

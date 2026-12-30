@@ -1,0 +1,476 @@
+{
+ "id": "b1-m05",
+ "lessons": [
+  {
+   "id": "b1-m05-l1",
+   "title": "التخطيط للسفر",
+   "de": "Die Reise planen",
+   "minutes": 17,
+   "goals": [
+    "تحكي على خطة سفرك بصيغة المستقبل",
+    "تفهم شروط الحجز والإلغاء",
+    "تسول على التفاصيل اللي كتفرق فالثمن"
+   ],
+   "vocab": [
+    {
+     "de": "die Buchung",
+     "ar": "الحجز",
+     "pl": "die Buchungen",
+     "ex": "Die Buchung kann ich online ändern.",
+     "exAr": "الحجز كنقدر نبدلو أونلاين."
+    },
+    {
+     "de": "der Aufenthalt",
+     "ar": "مدة الإقامة",
+     "pl": "die Aufenthalte",
+     "ex": "Der Aufenthalt dauert fünf Tage.",
+     "exAr": "الإقامة كتدوم خمسة أيام."
+    },
+    {
+     "de": "die Unterkunft",
+     "ar": "مكان الإقامة",
+     "pl": "die Unterkünfte",
+     "ex": "Die Unterkunft ist im Zentrum.",
+     "exAr": "مكان الإقامة فالوسط."
+    },
+    {
+     "de": "stornieren",
+     "ar": "يلغي الحجز",
+     "pl": "",
+     "ex": "Ich muss die Buchung leider stornieren.",
+     "exAr": "للأسف خاصني نلغي الحجز."
+    },
+    {
+     "de": "die Reisebestätigung",
+     "ar": "تأكيد الحجز",
+     "pl": "die Reisebestätigungen",
+     "ex": "Die Reisebestätigung kommt per E-Mail.",
+     "exAr": "تأكيد الحجز كيجي بالإيميل."
+    },
+    {
+     "de": "der Reiseführer",
+     "ar": "الدليل السياحي",
+     "pl": "die Reiseführer",
+     "ex": "Im Reiseführer steht, dass das Museum montags zu ist.",
+     "exAr": "فالدليل السياحي مكتوب بلي المتحف مسدود نهار الاثنين."
+    },
+    {
+     "de": "die Sehenswürdigkeit",
+     "ar": "المعلم السياحي",
+     "pl": "die Sehenswürdigkeiten",
+     "ex": "In Dresden gibt es viele Sehenswürdigkeiten.",
+     "exAr": "فدرسدن كاينين بزاف من المعالم السياحية."
+    },
+    {
+     "de": "buchen",
+     "ar": "يحجز",
+     "pl": "",
+     "ex": "Ich buche die Tickets im Internet.",
+     "exAr": "كنحجز التذاكر فالإنترنت."
+    }
+   ],
+   "grammar": {
+    "title": "Futur I — الخطط والتوقعات",
+    "body": "Futur I كيتكون من werden + Infinitiv فآخر الجملة. كنستعملوه للخطط والتوقعات والوعود. ولكن فالكلام اليومي، الألمان كيستعملو الحاضر + كلمة زمن أكثر.",
+    "table": {
+     "cols": [
+      "الاستعمال",
+      "مثال",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "خطة",
+       "Ich werde im Juli nach Berlin fahren.",
+       "werden + Infinitiv فآخر الجملة"
+      ],
+      [
+       "توقع",
+       "Es wird morgen regnen.",
+       "توقع بلا دليل قاطع"
+      ],
+      [
+       "وعد",
+       "Ich werde dir die Bestätigung schicken.",
+       "وعد مؤكد"
+      ],
+      [
+       "الحاضر للمستقبل",
+       "Morgen fahre ich nach Bonn.",
+       "فالكلام اليومي هادشي عادي"
+      ]
+     ]
+    },
+    "tip": "ما تخلطش: werden فعل مساعد (غادي)، وbekommen = ياخد. „Ich werde 25“ ماشي „غادي نولى 25“.",
+    "examples": [
+     {
+      "de": "Ich werde im August für eine Woche nach Hamburg fahren.",
+      "ar": "غادي نمشي لهامبورغ أسبوع فأغسطس."
+     },
+     {
+      "de": "Es wird morgen regnen.",
+      "ar": "غادي تشتي غدا."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Frau Lang",
+     "de": "Guten Tag, wie kann ich Ihnen helfen?",
+     "ar": "نهار سعيد، كيفاش نقدر نعاونك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich möchte im August für eine Woche nach Hamburg fahren. Können Sie mir eine Unterkunft empfehlen?",
+     "ar": "بغيت نمشي لهامبورغ أسبوع فأغسطس. واش تقدر تنصحني بمكان إقامة؟"
+    },
+    {
+     "who": "Frau Lang",
+     "de": "Natürlich. Im Zentrum gibt es ein gutes Hotel, aber es ist nicht billig.",
+     "ar": "طبعاً. فالوسط كاين أوتيل مزيان، ولكن ماشي رخيص."
+    },
+    {
+     "who": "Youssef",
+     "de": "Wie viel kostet der Aufenthalt mit Frühstück? Und kann ich kostenlos stornieren?",
+     "ar": "شحال كيكلف الأسبوع مع الفطور؟ وواش نقدر نلغي بلا فلوس؟"
+    },
+    {
+     "who": "Frau Lang",
+     "de": "Sie zahlen 620 Euro. Die Buchung können Sie bis 14 Tage vorher kostenlos stornieren.",
+     "ar": "غادي تخلص 620 يورو. الحجز تقدر تلغيه بلا فلوس حتى 14 يوم قبل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gut, dann buche ich. Ich werde die Reisebestätigung per E-Mail brauchen.",
+     "ar": "مزيان، إذن كنحجز. غادي نحتاج تأكيد الحجز بالإيميل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Ihre Buchung können Sie bis 14 Tage vor der Anreise kostenlos stornieren. Danach werden 50 Prozent fällig. — إيمتى تقدر تلغي بلا ما تخلص؟",
+     "opts": [
+      "حتى 14 يوم قبل الوصول",
+      "حتى 14 يوم من بعد الوصول",
+      "فأي وقت"
+     ],
+     "a": 0,
+     "why": "bis 14 Tage vor der Anreise = حتى 14 يوم قبل الوصول."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ im Juli nach Berlin fahren. (werden, Futur I)",
+     "a": "werde",
+     "why": "ich + werden = werde."
+    },
+    {
+     "type": "mcq",
+     "q": "Es ___ morgen regnen",
+     "opts": [
+      "wird",
+      "werden",
+      "wirst"
+     ],
+     "a": 0,
+     "why": "es + werden = wird."
+    },
+    {
+     "type": "fill",
+     "q": "Wir ___ die Tickets online buchen. (werden)",
+     "a": "werden",
+     "why": "wir + werden = werden."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: الإلغاء مجاني حتى 14 يوم قبل الموعد. واش صحيح؟",
+     "say": "Die Buchung können Sie bis vierzehn Tage vorher kostenlos stornieren.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "kostenlos stornieren = يلغي بلا فلوس."
+    },
+    {
+     "type": "mcq",
+     "q": "Im Reiseführer steht, dass das Museum montags geschlossen ist. — إيمتى مسدود المتحف؟",
+     "opts": [
+      "الاثنين",
+      "الأحد",
+      "الجمعة"
+     ],
+     "a": 0,
+     "why": "montags = كل نهار الاثنين."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Ich ___ dir morgen die Bestätigung schicken. (وعد)",
+     "opts": [
+      "werde",
+      "wirst",
+      "wird"
+     ],
+     "a": 0,
+     "why": "ich + werden = werde."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني stornieren؟",
+     "opts": [
+      "يلغي",
+      "يحجز",
+      "يخلص"
+     ],
+     "a": 0,
+     "why": "stornieren = يلغي حجز."
+    },
+    {
+     "type": "mcq",
+     "q": "Der Aufenthalt dauert fünf Tage. — شحال كيدوم؟",
+     "opts": [
+      "5 أيام",
+      "5 أسابيع",
+      "5 ساعات"
+     ],
+     "a": 0,
+     "why": "fünf Tage = خمسة أيام."
+    }
+   ]
+  },
+  {
+   "id": "b1-m05-l2",
+   "title": "مشاكل فالسفر",
+   "de": "Probleme unterwegs",
+   "minutes": 17,
+   "goals": [
+    "تحكي على مشكل وقع ليك فالسفر",
+    "تشكي وتحل المشكل بأدب",
+    "تستعمل nachdem مع Plusquamperfekt"
+   ],
+   "vocab": [
+    {
+     "de": "die Verspätung",
+     "ar": "التأخير",
+     "pl": "die Verspätungen",
+     "ex": "Der Zug hat 40 Minuten Verspätung.",
+     "exAr": "القطار متأخر 40 دقيقة."
+    },
+    {
+     "de": "der Anschluss",
+     "ar": "الربط (القطار الموالي)",
+     "pl": "die Anschlüsse",
+     "ex": "Ich habe den Anschluss verpasst.",
+     "exAr": "فاتتني القطارة الموالية."
+    },
+    {
+     "de": "die Reklamation",
+     "ar": "الشكاية (على خدمة)",
+     "pl": "die Reklamationen",
+     "ex": "Ich habe eine Reklamation wegen des Hotels.",
+     "exAr": "عندي شكاية على الأوتيل."
+    },
+    {
+     "de": "verloren gehen",
+     "ar": "يضيع",
+     "pl": "",
+     "ex": "Mein Koffer ist verloren gegangen.",
+     "exAr": "الساك ديالي ضاع."
+    },
+    {
+     "de": "die Entschädigung",
+     "ar": "التعويض",
+     "pl": "die Entschädigungen",
+     "ex": "Für die Verspätung gibt es eine Entschädigung.",
+     "exAr": "على التأخير كاين تعويض."
+    },
+    {
+     "de": "umbuchen",
+     "ar": "يبدل الحجز",
+     "pl": "",
+     "ex": "Ich möchte meinen Flug umbuchen.",
+     "exAr": "بغيت نبدل حجز الطيارة."
+    },
+    {
+     "de": "die Grenze",
+     "ar": "الحدود",
+     "pl": "die Grenzen",
+     "ex": "An der Grenze gab es eine Kontrolle.",
+     "exAr": "فالحدود دارو مراقبة."
+    },
+    {
+     "de": "der Kundenservice",
+     "ar": "خدمة العملاء",
+     "pl": "",
+     "ex": "Der Kundenservice antwortet erst nach zwei Tagen.",
+     "exAr": "خدمة العملاء كتجاوب غير من بعد جوج أيام."
+    }
+   ],
+   "grammar": {
+    "title": "nachdem + Plusquamperfekt",
+    "body": "nachdem كتربط جوج أحداث: الحدث الأول كيجي فالPlusquamperfekt (hatte / war + Partizip II)، والحدث الثاني فالماضي العادي.",
+    "table": {
+     "cols": [
+      "التركيب",
+      "مثال",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "nachdem + Plusquamperfekt, …",
+       "Nachdem ich den Zug verpasst hatte, musste ich umbuchen.",
+       "الحدث الأول قبل الثاني"
+      ],
+      [
+       "Plusquamperfekt",
+       "hatte / war + Partizip II",
+       "ich hatte gebucht, ich war gefahren"
+      ],
+      [
+       "bevor / vorher",
+       "Bevor ich fuhr, hatte ich gebucht.",
+       "العكس ديال nachdem"
+      ]
+     ]
+    },
+    "tip": "الأفعال ديال الحركة (fahren, ankommen, gehen) كياخدو war، والباقي كياخد hatte.",
+    "examples": [
+     {
+      "de": "Nachdem ich in Köln angekommen war, bin ich zum Schalter gegangen.",
+      "ar": "من بعد ما وصلت لكولونيا، مشيت مباشرة للشباك."
+     },
+     {
+      "de": "Nachdem ich die Buchung storniert hatte, bekam ich das Geld zurück.",
+      "ar": "من بعد ما لغيت الحجز، رجعو ليا الفلوس."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, mein Zug hatte 50 Minuten Verspätung und ich habe den Anschluss verpasst.",
+     "ar": "نهار سعيد، القطار ديالي تأخر 50 دقيقة وفاتتني القطارة الموالية."
+    },
+    {
+     "who": "Frau Roth",
+     "de": "Das tut mir leid. Haben Sie die Fahrkarte noch?",
+     "ar": "سمح ليا. واش مازال عندك التذكرة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, hier. Nachdem ich in Köln angekommen war, bin ich direkt zu Ihnen gekommen.",
+     "ar": "إيه، ها هي. من بعد ما وصلت لكولونيا، جيت ديريكت لعندكم."
+    },
+    {
+     "who": "Frau Roth",
+     "de": "Ich kann Sie kostenlos umbuchen. Der nächste Zug fährt in zwanzig Minuten.",
+     "ar": "نقدر نبدل ليك الحجز بلا فلوس. القطار الموالي كيخرج من بعد عشرين دقيقة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Steht mir auch eine Entschädigung zu?",
+     "ar": "شكراً. واش عندي الحق حتى فالتعويض؟"
+    },
+    {
+     "who": "Frau Roth",
+     "de": "Ab sechzig Minuten ja. Bei fünfzig Minuten leider nicht, aber ich buche Sie um.",
+     "ar": "من بعد 60 دقيقة إيه. ف50 دقيقة للأسف لا، ولكن غادي نبدل ليك الحجز."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Ab 60 Minuten Verspätung erhalten Fahrgäste 25 Prozent des Fahrpreises zurück. — شحال كيرجعو من بعد 60 دقيقة تأخير؟",
+     "opts": [
+      "25% من ثمن التذكرة",
+      "50% من ثمن التذكرة",
+      "كل الثمن"
+     ],
+     "a": 0,
+     "why": "25 Prozent = 25 فالمية."
+    },
+    {
+     "type": "fill",
+     "q": "Nachdem ich in Köln ___ (ankommen, Plusquamperfekt), bin ich zum Schalter gegangen",
+     "a": "angekommen war",
+     "why": "ankommen كيتصرف مع sein: ich war angekommen."
+    },
+    {
+     "type": "mcq",
+     "q": "Nachdem er den Zug verpasst ___, musste er umbuchen",
+     "opts": [
+      "hatte",
+      "hat",
+      "war"
+     ],
+     "a": 0,
+     "why": "verpassen كياخد haben: er hatte verpasst."
+    },
+    {
+     "type": "fill",
+     "q": "Mein Koffer ist leider verloren ___. (gehen, Perfekt)",
+     "a": "gegangen",
+     "why": "verloren gehen: ist verloren gegangen."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: القطار تأخر 50 دقيقة ولهذا فاتو الربط. واش صحيح؟",
+     "say": "Der Zug hatte fünfzig Minuten Verspätung, deshalb habe ich den Anschluss verpasst.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "fünfzig = 50، den Anschluss verpasst = فاتو الربط."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich möchte meinen Flug umbuchen. — شنو بغى يدير؟",
+     "opts": [
+      "يبدل حجز الطيارة",
+      "يلغي الطيارة",
+      "يشري تذكرة جديدة"
+     ],
+     "a": 0,
+     "why": "umbuchen = يبدل الحجز."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Nachdem ich die Reise ___, bekam ich die Bestätigung",
+     "opts": [
+      "gebucht hatte",
+      "gebucht habe",
+      "buchen werde"
+     ],
+     "a": 0,
+     "why": "nachdem + Plusquamperfekt: gebucht hatte."
+    },
+    {
+     "type": "mcq",
+     "q": "Die Entschädigung هي:",
+     "opts": [
+      "التعويض",
+      "التأخير",
+      "التذكرة"
+     ],
+     "a": 0,
+     "why": "Entschädigung = تعويض."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich habe den Anschluss verpasst. — شنو وقع؟",
+     "opts": [
+      "فاتتني القطارة الموالية",
+      "تأخرت القطارة",
+      "نسيت التذكرة"
+     ],
+     "a": 0,
+     "why": "den Anschluss verpassen = يفوّت الربط."
+    }
+   ]
+  }
+ ]
+}

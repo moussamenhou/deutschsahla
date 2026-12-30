@@ -1,0 +1,762 @@
+{
+ "id": "b2-m05",
+ "lessons": [
+  {
+   "id": "b2-m05-l1",
+   "title": "قصة قصيرة: كافكا «Kleine Fabel»",
+   "de": "Kurzgeschichte",
+   "minutes": 18,
+   "goals": [
+    "تقرا قصة قصيرة ألمانية حقيقية وتفهم المغزى",
+    "تحكي على الأحداث بالـ Präteritum وPlusquamperfekt",
+    "تعرف الفرق بين السرد المكتوب والكلام الشفهي فالزمن"
+   ],
+   "vocab": [
+    {
+     "de": "die Erzählung",
+     "ar": "القصة",
+     "pl": "die Erzählungen",
+     "ex": "Die Erzählung ist nur eine Seite lang.",
+     "exAr": "القصة غير صفحة وحدة."
+    },
+    {
+     "de": "die Handlung",
+     "ar": "الأحداث",
+     "pl": "",
+     "ex": "Die Handlung spielt in einem einzigen Zimmer.",
+     "exAr": "الأحداث كتوقع فبيت واحد."
+    },
+    {
+     "de": "der Erzähler",
+     "ar": "الراوي",
+     "pl": "die Erzähler",
+     "ex": "Der Erzähler sagt nicht, was die Maus fühlt.",
+     "exAr": "الراوي ما كيقولش شنو كتحس الفارة."
+    },
+    {
+     "de": "die Pointe",
+     "ar": "المفارقة الأخيرة",
+     "pl": "die Pointen",
+     "ex": "Die Pointe kommt im letzten Satz.",
+     "exAr": "المفارقة كتجي فالجملة الأخيرة."
+    },
+    {
+     "de": "die Metapher",
+     "ar": "الاستعارة",
+     "pl": "die Metaphern",
+     "ex": "Die Falle ist eine Metapher für die Gefahr.",
+     "exAr": "الفخ استعارة على الخطر."
+    },
+    {
+     "de": "andeuten",
+     "ar": "يشير ضمنياً",
+     "pl": "",
+     "ex": "Der Autor deutet das Ende nur an.",
+     "exAr": "الكاتب كيشير للنهاية غير ضمنياً."
+    },
+    {
+     "de": "die Deutung",
+     "ar": "التأويل",
+     "pl": "die Deutungen",
+     "ex": "Für diese Deutung gibt es gute Gründe.",
+     "exAr": "هاد التأويل عندو أسباب مزيانة."
+    },
+    {
+     "de": "die Spannung",
+     "ar": "التشويق",
+     "pl": "",
+     "ex": "Die Spannung entsteht durch die kurzen Sätze.",
+     "exAr": "التشويق كيجي من الجمل القصيرة."
+    }
+   ],
+   "grammar": {
+    "title": "زمن السرد: Präteritum وPlusquamperfekt",
+    "body": "فالقصة، الأحداث كتحكى بالـ Präteritum. وإلا بغيتي تحكي على شي حاجة وقعات قبل، كتستعمل Plusquamperfekt (hatte/war + Partizip II).",
+    "table": {
+     "cols": [
+      "الزمن",
+      "الاستعمال",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Präteritum",
+       "السرد المكتوب",
+       "Die Maus lief weiter."
+      ],
+      [
+       "Perfekt",
+       "الكلام الشفهي",
+       "Die Maus ist gelaufen."
+      ],
+      [
+       "Plusquamperfekt",
+       "قبل الماضي",
+       "Nachdem sie gelaufen war, sah sie die Wand."
+      ],
+      [
+       "historisches Präsens",
+       "كيخلي السرد حي",
+       "Die Maus läuft und läuft."
+      ],
+      [
+       "Perfekt فالحوار",
+       "داخل القصة",
+       "«Ich habe Angst», sagt sie."
+      ],
+      [
+       "ملاحظة",
+       "فالأدب",
+       "Präteritum هو الأصل، ماشي Perfekt."
+      ]
+     ]
+    },
+    "tip": "فالألمانية المكتوبة، Präteritum هو زمن الحكي. Perfekt كتستعمل فالكلام، ولا فالحوار داخل القصة. الخلط بيناتهم كيغلط الأسلوب.",
+    "examples": [
+     {
+      "de": "Nachdem die Maus die Falle gesehen hatte, lief sie weiter.",
+      "ar": "من بعد ما شافت الفارة الفخ، عاودت جرات."
+     },
+     {
+      "de": "Die Katze sagte nur einen Satz und fraß sie.",
+      "ar": "القطة قالت غير جملة وحدة وكلاتها."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursleiterin",
+     "de": "Was passiert in Kafkas «Kleiner Fabel»?",
+     "ar": "شنو كيوقع فـ«Kleine Fabel» ديال كافكا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Eine Maus beklagt sich, dass die Welt immer enger wird.",
+     "ar": "فارة كتشكي أن العالم كيضيق أكثر فأكثر."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Und was rät ihr die Katze?",
+     "ar": "وشنو نصحاتها القطة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Sie sagte, die Maus müsse nur die Laufrichtung ändern – und dann fraß sie sie.",
+     "ar": "قالت ليها غير بدلي الاتجاه، ومن بعد كلاتها."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Warum ist das eine Fabel und keine normale Erzählung?",
+     "ar": "علاش هادي حكاية رمزية وماشي قصة عادية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Weil die Tiere für Menschen stehen und der letzte Satz eine Lehre andeutet.",
+     "ar": "حيت الحيوانات كتمثل الناس، والجملة الأخيرة كتشير لدرس."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا النص التالي (Franz Kafka, Kleine Fabel, 1920 — ملك عام) ثم أجب: ⁦„Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, daß ich Angst hatte, ich lief weiter und war glücklich, daß ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, daß ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du mußt nur die Laufrichtung ändern“, sagte die Katze und fraß sie.⁩ — السؤال: شنو كتعني نصيحة القطة؟",
+     "opts": [
+      "الخلاص ممكن، ولكن اللي كينصحك هو الخطر بعينه",
+      "الفارة خاصها تجري أكثر",
+      "المكان كيكبر"
+     ],
+     "a": 0,
+     "why": "القطة كتنصحها تبدل الاتجاه ومن بعد كلاتها: النصيحة نفسها هي الفخ."
+    },
+    {
+     "type": "mcq",
+     "q": "فنفس النص: علاش العالم كيضيق عند الفارة؟",
+     "opts": [
+      "حيت المور كيقربو لبعضهم",
+      "حيت كتكبر",
+      "حيت كتمشي بالعكس"
+     ],
+     "a": 0,
+     "why": "النص: «diese langen Mauern eilen so schnell aufeinander zu»."
+    },
+    {
+     "type": "fill",
+     "q": "Die Maus ___ weiter. (laufen, Präteritum)",
+     "a": "lief",
+     "why": "laufen ← lief."
+    },
+    {
+     "type": "mcq",
+     "q": "«Nachdem sie die Falle ___ hatte, lief sie weiter.»",
+     "opts": [
+      "gesehen",
+      "sehe",
+      "sah"
+     ],
+     "a": 0,
+     "why": "Plusquamperfekt: hatte + Partizip II (gesehen)."
+    },
+    {
+     "type": "mcq",
+     "q": "أي زمن هو الأصل فالسرد الأدبي؟",
+     "opts": [
+      "Präteritum",
+      "Perfekt",
+      "Futur I"
+     ],
+     "a": 0,
+     "why": "السرد المكتوب كيستعمل Präteritum."
+    },
+    {
+     "type": "listen",
+     "q": "سمع آخر جملة من القصة: شنو دارت القطة؟",
+     "say": "Du mußt nur die Laufrichtung ändern, sagte die Katze und fraß sie.",
+     "opts": [
+      "نصحاتها وكلاتها",
+      "عاونتها تخرج",
+      "هربت"
+     ],
+     "a": 0,
+     "why": "sagte … und fraß sie = قالت وكلاتها."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Die Maus ___ Angst.» (Präteritum von haben)",
+     "opts": [
+      "hatte",
+      "hat",
+      "hätte"
+     ],
+     "a": 0,
+     "why": "haben فالماضي = hatte."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتسمّى الجملة الأخيرة اللي كتعطي المفارقة؟",
+     "opts": [
+      "die Pointe",
+      "die Strophe",
+      "die Fabel"
+     ],
+     "a": 0,
+     "why": "Pointe = المفارقة الختامية."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة فيها Plusquamperfekt؟",
+     "opts": [
+      "Sie war weitergegangen.",
+      "Sie ging weiter.",
+      "Sie geht weiter."
+     ],
+     "a": 0,
+     "why": "war + Partizip II = Plusquamperfekt."
+    }
+   ]
+  },
+  {
+   "id": "b2-m05-l2",
+   "title": "الشعر: هاينه ورلكه",
+   "de": "Lyrik",
+   "minutes": 18,
+   "goals": [
+    "تقرا قصيدتين ألمانيتين من الملك العام وتفهم الصور",
+    "تعرف المقاطع والقوافي والجو النفسي",
+    "تفهم علاش الشاعر كيخالف ترتيب الجملة العادي"
+   ],
+   "vocab": [
+    {
+     "de": "das Gedicht",
+     "ar": "القصيدة",
+     "pl": "die Gedichte",
+     "ex": "Das Gedicht hat sechs Strophen.",
+     "exAr": "القصيدة فيها ستة مقاطع."
+    },
+    {
+     "de": "die Strophe",
+     "ar": "المقطع",
+     "pl": "die Strophen",
+     "ex": "Jede Strophe hat vier Verse.",
+     "exAr": "كل مقطع فيه أربعة أبيات."
+    },
+    {
+     "de": "der Vers",
+     "ar": "البيت الشعري",
+     "pl": "die Verse",
+     "ex": "Der erste Vers beschreibt die Stimmung.",
+     "exAr": "البيت الأول كيوصف الجو."
+    },
+    {
+     "de": "der Reim",
+     "ar": "القافية",
+     "pl": "die Reime",
+     "ex": "Der Reim verbindet die zweite und die vierte Zeile.",
+     "exAr": "القافية كتربط السطر الثاني والرابع."
+    },
+    {
+     "de": "das Motiv",
+     "ar": "الموتيف، الفكرة المتكررة",
+     "pl": "die Motive",
+     "ex": "Das Motiv des Flusses kehrt oft wieder.",
+     "exAr": "موتيف النهر كيتعاود بزاف."
+    },
+    {
+     "de": "die Stimmung",
+     "ar": "الجو النفسي",
+     "pl": "die Stimmungen",
+     "ex": "Die Stimmung ist ruhig und zugleich bedrohlich.",
+     "exAr": "الجو هادي وفنفس الوقت مهدد."
+    },
+    {
+     "de": "das lyrische Ich",
+     "ar": "الأنا الشاعرة",
+     "pl": "",
+     "ex": "Das lyrische Ich ist nicht der Dichter selbst.",
+     "exAr": "الأنا الشاعرة ماشي هي الشاعر بعينو."
+    },
+    {
+     "de": "verdichten",
+     "ar": "يكثف",
+     "pl": "",
+     "ex": "Die Sprache verdichtet die Handlung auf wenige Zeilen.",
+     "exAr": "اللغة كتكثف الأحداث فشي سطور."
+    }
+   ],
+   "grammar": {
+    "title": "ترتيب الكلمات فالشعر",
+    "body": "الشاعر كيخالف ترتيب الجملة العادي باش يحافظ على الوزن والقافية. هاد الشي كيسمّى Inversion، وهو ماشي غلط، هو أسلوب.",
+    "table": {
+     "cols": [
+      "الظاهرة",
+      "الوظيفة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Inversion",
+       "الفعل قبل الفاعل",
+       "Und ruhig fließt der Rhein."
+      ],
+      [
+       "Ellipse",
+       "حذف كلمات",
+       "Je kürzer, desto stärker."
+      ],
+      [
+       "Adjektiv nachgestellt",
+       "وصف بعد الاسم",
+       "Die Luft ist kühl."
+      ],
+      [
+       "Reim",
+       "bin / Sinn",
+       "Daß ich so traurig bin … Das kommt mir nicht aus dem Sinn."
+      ],
+      [
+       "Strophenform",
+       "بنية",
+       "أربعة أبيات فكل مقطع"
+      ],
+      [
+       "Wiederholung",
+       "تكرار",
+       "Sie kämmt es … Sie kämmt es mit gold’nem Kamme"
+      ]
+     ]
+    },
+    "tip": "فالتحليل، ما تقولش «الشاعر غلط فترتيب الجملة». قول «الفعل تقدّم باش يحافظ على الوزن». هاد الصياغة هي اللي كيتوقعوها فـ B2.",
+    "examples": [
+     {
+      "de": "Und ruhig fließt der Rhein.",
+      "ar": "وبهدوء كيجري نهر الراين."
+     },
+     {
+      "de": "Die schönste Jungfrau sitzet dort oben wunderbar.",
+      "ar": "أجمل عذراء كتقعد الفوق، عجيبة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursleiterin",
+     "de": "Was fällt euch am ersten Vers von Heines Gedicht auf?",
+     "ar": "شنو كيبان ليكم فالبيت الأول ديال قصيدة هاينه؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Das lyrische Ich spricht von Traurigkeit, ohne den Grund zu nennen.",
+     "ar": "الأنا الشاعرة كتهدر على الحزن بلا ما تقول السبب."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Und welche Stimmung entsteht im Bild vom Rhein?",
+     "ar": "وشنو الجو اللي كيخلق صورة النهر؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Eine ruhige Stimmung, die aber bedrohlich wird, weil der Schiffer nicht mehr auf die Felsen schaut.",
+     "ar": "جو هادي، ولكن كيولي مهدد حيت البحار ما بقاش كيشوف الصخور."
+    },
+    {
+     "who": "Kursleiterin",
+     "de": "Gut. Und Rilkes «Panther»?",
+     "ar": "مزيان. و«Panther» ديال رلكه؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Dort ist die Stimmung dunkel: tausend Stäbe und hinter ihnen keine Welt.",
+     "ar": "تما الجو مظلم: ألف قضيب ومورايهم حتى عالم."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد القصيدة ديال هاينه (ملك عام) ثم أجب: ⁦Ich weiß nicht, was soll es bedeuten, / Daß ich so traurig bin; / Ein Mährchen aus alten Zeiten, / Das kommt mir nicht aus dem Sinn. // Die Luft ist kühl und es dunkelt, / Und ruhig fließt der Rhein; / Der Gipfel des Berges funkelt / Im Abendsonnenschein. // Die schönste Jungfrau sitzet / Dort oben wunderbar / Ihr gold’nes Geschmeide blitzet, / Sie kämmt ihr gold’nes Haar. // Sie kämmt es mit gold’nem Kamme, / Und singt ein Lied dabei; / Das hat eine wundersame, / Gewaltige Melodei. // Den Schiffer im kleinen Schiffe / Ergreift es mit wildem Weh; / Er schaut nicht die Felsenriffe, / Er schaut nur hinauf in die Höh’. // Ich glaube, die Wellen verschlingen / Am Ende Schiffer und Kahn; / Und das hat mit ihrem Singen / Die Lore-Ley gethan.⁩ — السؤال: شنو كيوقع للبحّار؟",
+     "opts": [
+      "كيتشوشف فالصوت وكينسى الصخور",
+      "كيغرق بالريح",
+      "كيرجع للبر"
+     ],
+     "a": 0,
+     "why": "النص: «Er schaut nicht die Felsenriffe» — الجمال كياخد عقلو."
+    },
+    {
+     "type": "mcq",
+     "q": "اقرا هاد القصيدة ديال رلكه (ملك عام) ثم أجب: ⁦Sein Blick ist vom Vorübergehn der Stäbe / so müd geworden, daß er nichts mehr hält. / Ihm ist, als ob es tausend Stäbe gäbe / und hinter tausend Stäben keine Welt. // Der weiche Gang geschmeidig starker Schritte, / der sich im allerkleinsten Kreise dreht, / ist wie ein Tanz von Kraft um eine Mitte, / in der betäubt ein großer Wille steht. // Nur manchmal schiebt der Vorhang der Pupille / sich lautlos auf –. Dann geht ein Bild hinein, / geht durch der Glieder angespannte Stille – / und hört im Herzen auf zu sein.⁩ — السؤال: شنو كتعني «tausend Stäbe»؟",
+     "opts": [
+      "الحبس اللي كيقيدو",
+      "الغابة",
+      "السماء"
+     ],
+     "a": 0,
+     "why": "القضبان = الحبس؛ «hinter tausend Stäben keine Welt»."
+    },
+    {
+     "type": "mcq",
+     "q": "«Und ruhig fließt der Rhein.» — علاش الفعل قبل الفاعل؟",
+     "opts": [
+      "باش يحافظ على الوزن",
+      "حيت الجملة سؤال",
+      "حيت الفاعل مجهول"
+     ],
+     "a": 0,
+     "why": "Inversion فالشعر كتجي للوزن والقافية."
+    },
+    {
+     "type": "fill",
+     "q": "Und ruhig ___ der Rhein. (fließen, 3. Person Singular)",
+     "a": "fließt",
+     "why": "der Rhein = مفرد، fließen ← fließt."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جوج كلمات كيتقافاو فالمقطع الأول من قصيدة هاينه؟",
+     "opts": [
+      "bedeuten — Zeiten",
+      "bin — Zeiten",
+      "bedeuten — bin"
+     ],
+     "a": 0,
+     "why": "bedeuten / Zeiten، وbin / Sinn."
+    },
+    {
+     "type": "listen",
+     "q": "سمع البيت واختار المعنى",
+     "opts": [
+      "الهواء بارد وكيبدا يعتم",
+      "الهواء سخون والدنيا ضاهرة",
+      "الدنيا كتمطر"
+     ],
+     "a": 0,
+     "why": "es dunkelt = كيبدا يعتم.",
+     "say": "Die Luft ist kühl und es dunkelt."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "شنو كتسمّى المجموعة ديال الأبيات فالقصيدة؟",
+     "opts": [
+      "die Strophe",
+      "der Reim",
+      "die Pointe"
+     ],
+     "a": 0,
+     "why": "Strophe = مقطع."
+    },
+    {
+     "type": "mcq",
+     "q": "«Das lyrische Ich» هي…",
+     "opts": [
+      "الصوت اللي كيهدر فالقصيدة",
+      "الشاعر بعينو",
+      "القارئ"
+     ],
+     "a": 0,
+     "why": "الأنا الشاعرة ماشي بالضرورة الشاعر."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة فيها Inversion؟",
+     "opts": [
+      "Und ruhig fließt der Rhein.",
+      "Der Rhein fließt ruhig.",
+      "Fließt der Rhein ruhig?"
+     ],
+     "a": 0,
+     "why": "الفعل قبل الفاعل بلا سؤال = Inversion."
+    }
+   ]
+  },
+  {
+   "id": "b2-m05-l3",
+   "title": "تحليل نص: كافكا «Vor dem Gesetz»",
+   "de": "Textanalyse",
+   "minutes": 18,
+   "goals": [
+    "تحلل نصاً أدبياً ببنية واضحة: مقدمة، تحليل، تأويل، خاتمة",
+    "تدعم كل تأويل بدليل من النص",
+    "تستعمل Redemittel ديال التحليل الأدبي"
+   ],
+   "vocab": [
+    {
+     "de": "die Analyse",
+     "ar": "التحليل",
+     "pl": "die Analysen",
+     "ex": "Die Analyse beginnt mit einer kurzen Einleitung.",
+     "exAr": "التحليل كيبدا بمقدمة قصيرة."
+    },
+    {
+     "de": "interpretieren",
+     "ar": "يؤول، يفسر",
+     "pl": "",
+     "ex": "Man kann den Text auf verschiedene Weise interpretieren.",
+     "exAr": "يمكن تأول النص بطرق مختلفة."
+    },
+    {
+     "de": "der Höhepunkt",
+     "ar": "لحظة الذروة",
+     "pl": "die Höhepunkte",
+     "ex": "Der Höhepunkt ist die letzte Frage des Mannes.",
+     "exAr": "الذروة هي السؤال الأخير ديال الرجل."
+    },
+    {
+     "de": "die Symbolik",
+     "ar": "الرمزية",
+     "pl": "",
+     "ex": "Die Symbolik des Tores ist zentral.",
+     "exAr": "رمزية الباب مركزية."
+    },
+    {
+     "de": "die Botschaft",
+     "ar": "الرسالة",
+     "pl": "die Botschaften",
+     "ex": "Die Botschaft des Textes bleibt offen.",
+     "exAr": "رسالة النص كتبقى مفتوحة."
+    },
+    {
+     "de": "der Aufbau",
+     "ar": "البنية",
+     "pl": "",
+     "ex": "Der Aufbau ist einfach: Einleitung, Dialog, Schluss.",
+     "exAr": "البنية بسيطة: مقدمة، حوار، خاتمة."
+    },
+    {
+     "de": "belegen",
+     "ar": "يدعم بالدليل",
+     "pl": "",
+     "ex": "Belege deine Deutung mit einer Textstelle.",
+     "exAr": "دعم تأويلك بمقطع من النص."
+    },
+    {
+     "de": "der Bezug",
+     "ar": "العلاقة، الإحالة",
+     "pl": "die Bezüge",
+     "ex": "Der Bezug zur Gegenwart ist deutlich.",
+     "exAr": "العلاقة بالحاضر واضحة."
+    }
+   ],
+   "grammar": {
+    "title": "Redemittel ديال التحليل الأدبي",
+    "body": "التحليل كيتقيّم على البنية واللغة والدليل. هاد العبارات كتعطيك إطار جاهز كيتوقعوه فـ B2.",
+    "table": {
+     "cols": [
+      "الخطوة",
+      "Redemittel",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Einleitung",
+       "Der Text handelt von …",
+       "النص كيهدر على…"
+      ],
+      [
+       "Deutung",
+       "Der Text lässt sich als … lesen.",
+       "يمكن نقراو النص بحال…"
+      ],
+      [
+       "Beleg",
+       "Das zeigt sich an der Stelle, wo …",
+       "هاد الشي كيبان فالمقطع اللي…"
+      ],
+      [
+       "Verknüpfung",
+       "zunächst … anschließend … schließlich",
+       "أولاً… من بعد… فالأخير…"
+      ],
+      [
+       "Einschränkung",
+       "Allerdings … / Dennoch …",
+       "ولكن… / ومع ذلك…"
+      ],
+      [
+       "Fazit",
+       "Insgesamt wird deutlich, dass …",
+       "بشكل عام كيبان أن…"
+      ]
+     ]
+    },
+    "tip": "كل تأويل خاصو دليل من النص. بلا «Das zeigt sich an der Stelle, wo …» التأويل كيبقى رأي شخصي، والنقطة كتضيع.",
+    "examples": [
+     {
+      "de": "Der Text lässt sich als Parabel über den Zugang zum Recht lesen.",
+      "ar": "يمكن نقراو النص بحال مثل على الوصول للقانون."
+     },
+     {
+      "de": "Das zeigt sich an der Stelle, wo der Türhüter den Eingang schließt.",
+      "ar": "هاد الشي كيبان فالمقطع اللي كيسد فيه الحاجب الباب."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Dozentin",
+     "de": "Wie würden Sie den Text einleiten?",
+     "ar": "كيفاش غادي تبدا التحليل؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Der Text handelt von einem Mann, der jahrelang vor dem Gesetz wartet.",
+     "ar": "النص كيهدر على رجل كيتسنى سنين قدام القانون."
+    },
+    {
+     "who": "Dozentin",
+     "de": "Und wie deuten Sie das Ende?",
+     "ar": "وكيفاش كتأول النهاية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Der Text lässt sich als Parabel über die eigene Verantwortung lesen.",
+     "ar": "يمكن نقراه بحال مثل على المسؤولية الشخصية."
+    },
+    {
+     "who": "Dozentin",
+     "de": "Belegen Sie das.",
+     "ar": "دعم هاد الشي بدليل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Das zeigt sich an der Stelle, wo der Türhüter sagt, der Eingang sei nur für ihn bestimmt gewesen.",
+     "ar": "هاد الشي كيبان فالمقطع اللي كيقول فيه الحاجب أن الباب كان غير ليه."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد المقطع من كافكا (ملك عام) ثم أجب: ⁦Vor dem Gesetz steht ein Türhüter. Zu diesem Türhüter kommt ein Mann vom Lande und bittet um Eintritt in das Gesetz. Aber der Türhüter sagt, daß er ihm jetzt den Eintritt nicht gewähren könne. Der Mann überlegt und fragt dann, ob er also später werde eintreten dürfen. „Es ist möglich,“ sagt der Türhüter, „jetzt aber nicht.“ Da das Tor zum Gesetz offen steht wie immer und der Türhüter beiseite tritt, bückt sich der Mann, um durch das Tor in das Innere zu sehen. Als der Türhüter das merkt, lacht er und sagt: „Wenn es dich so lockt, versuche es doch trotz meines Verbotes hineinzugehen. Merke aber: Ich bin mächtig. Und ich bin nur der unterste Türhüter. Von Saal zu Saal stehen aber Türhüter, einer mächtiger als der andere. Schon den Anblick des Dritten kann nicht einmal ich mehr ertragen.“ Solche Schwierigkeiten hat der Mann vom Lande nicht erwartet; das Gesetz soll doch jedem und immer zugänglich sein, denkt er, aber als er jetzt den Türhüter in seinem Pelzmantel genauer ansieht, seine große Spitznase, den langen, dünnen, schwarzen tartarischen Bart, entschließt er sich doch lieber zu warten, bis er die Erlaubnis zum Eintritt bekommt. Der Türhüter gibt ihm einen Schemel und läßt ihn seitwärts von der Tür sich niedersetzen. Dort sitzt er Tage und Jahre. Er macht viele Versuche eingelassen zu werden und ermüdet den Türhüter durch seine Bitten.⁩ — السؤال: علاش الرجل كيقرر يتسنى؟",
+     "opts": [
+      "حيت خاف من الحاجب",
+      "حيت الباب كان مسدود",
+      "حيت نسى الطريق"
+     ],
+     "a": 0,
+     "why": "النص: entschließt er sich doch lieber zu warten — خاف فقرر يتسنى."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني الجملة الأخيرة ديال الحاجب؟",
+     "opts": [
+      "الباب كان مخصص لهاد الرجل بوحدو",
+      "الباب مسدود على الجميع",
+      "الحاجب غادي يمشي للدار"
+     ],
+     "a": 0,
+     "why": "«dieser Eingang war nur für dich bestimmt»."
+    },
+    {
+     "type": "fill",
+     "q": "Der Text ___ von einem Mann, der Zutritt sucht. (handeln von, 3. Person Singular)",
+     "a": "handelt",
+     "why": "der Text handelt von + Dativ."
+    },
+    {
+     "type": "mcq",
+     "q": "أي عبارة كتقدم دليل من النص؟",
+     "opts": [
+      "Das zeigt sich an der Stelle, wo …",
+      "Ich finde das gut.",
+      "Alle wissen das."
+     ],
+     "a": 0,
+     "why": "العبارة الأولى كتحيل على مقطع فالنص."
+    },
+    {
+     "type": "fill",
+     "q": "Das zeigt sich an der ___, wo der Türhüter den Eingang schließt. (die Stelle)",
+     "a": "Stelle",
+     "why": "an der Stelle = فالمقطع/الموضع."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: كيفاش كنأولو النص؟",
+     "say": "Der Text lässt sich als Parabel über den Zugang zum Recht lesen.",
+     "opts": [
+      "مثل على الوصول للقانون",
+      "قصة حب",
+      "تقرير صحفي"
+     ],
+     "a": 0,
+     "why": "Parabel über den Zugang zum Recht."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "شنو كيخص كل تأويل؟",
+     "opts": [
+      "دليل من النص",
+      "رأي شخصي",
+      "مثال من برا"
+     ],
+     "a": 0,
+     "why": "بلا دليل، التأويل ما كيتقبلش."
+    },
+    {
+     "type": "mcq",
+     "q": "«Insgesamt wird deutlich, dass …» — هادي عبارة ديال…",
+     "opts": [
+      "الخاتمة",
+      "المقدمة",
+      "الدليل"
+     ],
+     "a": 0,
+     "why": "insgesamt = فالأخير، خاتمة."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو معنى die Botschaft فالنص؟",
+     "opts": [
+      "الرسالة",
+      "البنية",
+      "القافية"
+     ],
+     "a": 0,
+     "why": "Botschaft = الرسالة."
+    }
+   ]
+  }
+ ]
+}

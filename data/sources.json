@@ -1,0 +1,106 @@
+{
+ "sources": [
+  {
+   "id": "telc-b1-format",
+   "title": "Zertifikat Deutsch / telc Deutsch B1 — Aufbau und Ablauf der Prüfung",
+   "url": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+   "licence": "Format reference only — no text, item or audio reused",
+   "author": "telc gGmbH"
+  },
+  {
+   "id": "telc-b1-uebungstest",
+   "title": "Übungstest 1 Zertifikat Deutsch / telc Deutsch B1 (Teile, Itemzahlen, Punkte, Bestehensgrenze)",
+   "url": "https://shop.telc.net/media/catalog/product/file/telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "licence": "Format reference only — no text, item or audio reused or redistributed",
+   "author": "telc gGmbH"
+  },
+  {
+   "id": "telc-b1-errata",
+   "title": "Errata: Testformat Zertifikat Deutsch / telc Deutsch B1",
+   "url": "https://www.telc.net/fileadmin/user_upload/Downloads_Verlag/ERRATA_U2_4014-TPR-2501A_web.pdf",
+   "licence": "Format reference only — no text reused",
+   "author": "telc gGmbH"
+  },
+  {
+   "id": "almaniti-b1-original",
+   "title": "B1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for Almaniti",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Original work created for Almaniti; no third-party text reused",
+   "author": "Almaniti"
+  },
+  {
+   "id": "kleine_fabel",
+   "title": "Franz Kafka: Kleine Fabel (1920)",
+   "url": "https://de.wikisource.org/wiki/Kleine_Fabel",
+   "licence": "Public domain (author died 1924; PD worldwide)",
+   "author": "Franz Kafka"
+  },
+  {
+   "id": "vor_dem_gesetz",
+   "title": "Franz Kafka: Vor dem Gesetz (1915) — Auszug",
+   "url": "https://de.wikisource.org/wiki/Vor_dem_Gesetz",
+   "licence": "Public domain (author died 1924; PD worldwide)",
+   "author": "Franz Kafka"
+  },
+  {
+   "id": "panther",
+   "title": "Rainer Maria Rilke: Der Panther (1907)",
+   "url": "https://de.wikisource.org/wiki/Der_Panther",
+   "licence": "Public domain (author died 1926; PD worldwide)",
+   "author": "Rainer Maria Rilke"
+  },
+  {
+   "id": "loreley",
+   "title": "Heinrich Heine: Ich weiß nicht, was soll es bedeuten (Die Lore-Ley, 1824)",
+   "url": "https://de.wikisource.org/wiki/Ich_wei%C3%9F_nicht,_was_soll_es_bedeuten",
+   "licence": "Public domain (author died 1856; PD worldwide)",
+   "author": "Heinrich Heine"
+  },
+  {
+   "id": "digitalisierung",
+   "title": "Wikipedia (de): Digitalisierung — erster Absatz",
+   "url": "https://de.wikipedia.org/wiki/Digitalisierung",
+   "licence": "CC BY-SA 4.0",
+   "author": "Wikipedia-Autoren"
+  },
+  {
+   "id": "licence-file-b1",
+   "title": "ملف التراخيص — B1",
+   "file": "data/licences/b1-licences.md",
+   "licence": "LICENCES.md"
+  },
+  {
+   "id": "licence-file-b2",
+   "title": "ملف التراخيص — B2",
+   "file": "data/licences/b2-licences.md",
+   "licence": "LICENCES.md"
+  },
+  {
+   "id": "file:LICENCES.md:ab87c2",
+   "title": "LICENCES.md",
+   "file": "data/licences/almaniti-a2-licences-md.md",
+   "note": "# Sources and licences\n\nEverything in this pack was written for Almaniti (lesson texts, dialogues, exercises, exam items, dictionary entries) except the items below. No commercial course, textbook or telc material was copied.\n\n| # | Used in | What | Source URL | Author | Licence | Changes |\n|---|---------|------|-----------|--------|---------|---------|\n| 1 | `data/exams-a2.json`, part `lesen`, Teil 2 (reading text about the Brezel) | Short German text about the Brezel, shortened and simplified to A2 level | https://de.wikipedia.org/wiki/Brezel | Wikipedia authors (de.wikipedia) | CC BY-SA 4.0 | Cut to seven short sentences, vocabulary simplified; the five richtig/falsch statements around it are original |\n| 2 | `data/lessons/a2-m01.json`, lesson `a2-m01-l1`, grammar example (weil) | Sentence «Tom kommt nicht, weil er keine Zeit hat.» | https://tatoeba.org/de/sentences/show/9725353 | felix63 (Tatoeba) | CC BY 2.0 FR | Unchanged German sentence; Arabic translation added |\n| 3 | `data/lessons/a2-m02.json`, lesson `a2-m02-l2`, grammar example (wenn) | Sentence «Wenn er Zeit hat, kommt er.» | https://tatoeba.org/de/sentences/show/1039096 | Sudajaengi (Tatoeba) | CC BY 2.0 FR | Unchange"
+  },
+  {
+   "id": "wikipedia-brezel",
+   "title": "Brezel — de.wikipedia (Nebenstelle, für Lesen Teil 2 gekürzt und sprachlich vereinfacht)",
+   "url": "https://de.wikipedia.org/wiki/Brezel",
+   "licence": "CC BY-SA 4.0",
+   "author": "Wikipedia-Autoren (de.wikipedia)"
+  },
+  {
+   "id": "tatoeba-9725353",
+   "title": "Tatoeba Satz #9725353 — «Tom kommt nicht, weil er keine Zeit hat.» (als Beispiel im Grammatikkasten a2-m01-l1)",
+   "url": "https://tatoeba.org/de/sentences/show/9725353",
+   "licence": "CC BY 2.0 FR",
+   "author": "felix63"
+  },
+  {
+   "id": "tatoeba-1039096",
+   "title": "Tatoeba Satz #1039096 — «Wenn er Zeit hat, kommt er.» (als Beispiel im Grammatikkasten a2-m02-l2)",
+   "url": "https://tatoeba.org/de/sentences/show/1039096",
+   "licence": "CC BY 2.0 FR",
+   "author": "Sudajaengi"
+  }
+ ]
+}

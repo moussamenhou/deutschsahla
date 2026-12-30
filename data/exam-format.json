@@ -1,0 +1,48 @@
+{
+  "notice": "النماذج ديال ألمانيتي كتبنى على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقط)، ولكنها ماشي امتحانات telc وماشي مواد ديال telc. كل الأسئلة مكتوبة عندنا.",
+  "source": "بنية الامتحانات مأخوذة من صفحات telc الرسمية ومن Übungstest 1 لكل مستوى (telc.net).",
+  "levels": {
+    "a1": {
+      "name": "telc Deutsch A1 (Start Deutsch 1)",
+      "written": 75, "oral": 15, "total": 60, "pass": 36,
+      "parts": [
+        {"id": "hoeren", "name": "Hören", "type": "listen", "teile": 3, "items": 15, "minutes": 20, "points": 15},
+        {"id": "lesen", "name": "Lesen", "type": "mcq", "teile": 3, "items": 15, "minutes": 25, "points": 15},
+        {"id": "schreiben", "name": "Schreiben", "type": "write", "teile": 2, "items": 2, "minutes": 20, "points": 15},
+        {"id": "sprechen", "name": "Sprechen", "type": "speak", "teile": 3, "items": 3, "minutes": 15, "points": 15}
+      ]
+    },
+    "a2": {
+      "name": "telc Deutsch A2 (Start Deutsch 2)",
+      "written": 80, "oral": 15, "total": 60, "pass": 36,
+      "parts": [
+        {"id": "hoeren", "name": "Hören", "type": "listen", "teile": 3, "items": 15, "minutes": 20, "points": 15},
+        {"id": "lesen", "name": "Lesen", "type": "mcq", "teile": 3, "items": 15, "minutes": 30, "points": 15},
+        {"id": "schreiben", "name": "Schreiben", "type": "write", "teile": 2, "items": 2, "minutes": 20, "points": 15},
+        {"id": "sprechen", "name": "Sprechen", "type": "speak", "teile": 3, "items": 3, "minutes": 15, "points": 15}
+      ]
+    },
+    "b1": {
+      "name": "telc Deutsch B1 (Zertifikat Deutsch)",
+      "written": 150, "oral": 15, "total": 300, "pass": 180, "passWritten": 135, "passOral": 45,
+      "parts": [
+        {"id": "lesen", "name": "Leseverstehen", "type": "mcq", "teile": 3, "items": 20, "minutes": 90, "points": 75},
+        {"id": "sprachbausteine", "name": "Sprachbausteine", "type": "mcq", "teile": 2, "items": 20, "minutes": 0, "points": 30},
+        {"id": "hoeren", "name": "Hörverstehen", "type": "listen", "teile": 3, "items": 20, "minutes": 30, "points": 75},
+        {"id": "schreiben", "name": "Schriftlicher Ausdruck", "type": "write", "teile": 1, "items": 1, "minutes": 30, "points": 45},
+        {"id": "sprechen", "name": "Mündlicher Ausdruck", "type": "speak", "teile": 3, "items": 3, "minutes": 15, "points": 75}
+      ]
+    },
+    "b2": {
+      "name": "telc Deutsch B2",
+      "written": 140, "oral": 15, "total": 300, "pass": 180, "passWritten": 135, "passOral": 45,
+      "parts": [
+        {"id": "lesen", "name": "Leseverstehen", "type": "mcq", "teile": 3, "items": 20, "minutes": 50, "points": 75},
+        {"id": "sprachbausteine", "name": "Sprachbausteine", "type": "mcq", "teile": 2, "items": 20, "minutes": 40, "points": 30},
+        {"id": "hoeren", "name": "Hörverstehen", "type": "listen", "teile": 3, "items": 20, "minutes": 20, "points": 75},
+        {"id": "schreiben", "name": "Schriftlicher Ausdruck", "type": "write", "teile": 1, "items": 1, "minutes": 30, "points": 45},
+        {"id": "sprechen", "name": "Mündlicher Ausdruck", "type": "speak", "teile": 3, "items": 3, "minutes": 15, "points": 75}
+      ]
+    }
+  }
+}

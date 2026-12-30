@@ -3,317 +3,451 @@
   {
    "id": "telc-a1",
    "level": "a1",
+   "format": "a1",
    "title": "نموذج امتحان telc A1",
-   "sub": "Deutsch A1 · Start Deutsch 1",
-   "desc": "امتحان تجريبي بنفس بنية telc A1: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية كتصحح أوتوماتيكيا، والكتابة والمحادثة عندهم نموذج جواب.",
-   "duration": 65,
+   "sub": "Start Deutsch 1 · بنية الامتحان الرسمية",
+   "desc": "بنية telc A1 الحقيقية: Hören 3 أجزاء (15 سؤال)، Lesen 3 أجزاء (15 سؤال)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36.",
+   "duration": 75,
+   "total": 60,
+   "pass": 36,
+   "items": 30,
    "parts": [
     {
-     "id": "lesen",
-     "name": "Lesen — القراءة",
-     "minutes": 25,
-     "type": "mcq",
-     "intro": "اقرا النص القصير وجاوب. عندك 25 دقيقة.",
-     "questions": [
-      {
-       "q": "«Ich heiße Laura und wohne in Wien.» فين كتسكن لورا؟",
-       "opts": [
-        "في ميونخ",
-        "في فيينا",
-        "في برلين"
-       ],
-       "a": 1,
-       "why": "wohnen in + مدينة = كتسكن فـ."
-      },
-      {
-       "q": "«Der Kurs beginnt am Montag um 9 Uhr.» إيمتى كتبدا الدورة؟",
-       "opts": [
-        "الاثنين فالتاسعة",
-        "الأحد فالتاسعة",
-        "الاثنين فالعشرة"
-       ],
-       "a": 0,
-       "why": "am Montag = نهار الاثنين، um 9 = فالتاسعة."
-      },
-      {
-       "q": "«Bitte bringen Sie Ihren Pass mit.» شنو خاصك تجيب؟",
-       "opts": [
-        "الباسبور",
-        "الكتاب",
-        "التذكرة"
-       ],
-       "a": 0,
-       "why": "der Pass = الباسبور."
-      },
-      {
-       "q": "«Die Wohnung hat zwei Zimmer und eine Küche.» شحال من بيت؟",
-       "opts": [
-        "3",
-        "1",
-        "2"
-       ],
-       "a": 2,
-       "why": "zwei = 2."
-      },
-      {
-       "q": "«Ich arbeite von acht bis vier.» إيمتى كيسالي الخدمة؟",
-       "opts": [
-        "فالأربعة",
-        "فالثمانية",
-        "فالتسعة"
-       ],
-       "a": 0,
-       "why": "bis vier = حتى الأربعة."
-      },
-      {
-       "q": "«Heute ist die Apotheke geschlossen.» شنو معنى الجملة؟",
-       "opts": [
-        "الصيدلية مسدودة اليوم",
-        "الصيدلية بعيدة",
-        "الصيدلية محلولة اليوم"
-       ],
-       "a": 0,
-       "why": "geschlossen = مسدودة."
-      },
-      {
-       "q": "«Zahlen Sie bitte an der Kasse.» فين كتخلص؟",
-       "opts": [
-        "فالباب",
-        "فالكاشير",
-        "فالمكتب"
-       ],
-       "a": 1,
-       "why": "die Kasse = الكاشير."
-      },
-      {
-       "q": "«Mein Bruder ist verheiratet und hat zwei Kinder.» شنو عندو؟",
-       "opts": [
-        "جوج خوت",
-        "جوج دراري",
-        "جوج شقق"
-       ],
-       "a": 1,
-       "why": "Kinder = دراري."
-      },
-      {
-       "q": "«Der Zug hat zwanzig Minuten Verspätung.» شنو وقع؟",
-       "opts": [
-        "الطرين سالا",
-        "الطرين متأخر 20 دقيقة",
-        "الطرين خرج بكري"
-       ],
-       "a": 1,
-       "why": "Verspätung = تأخير."
-      },
-      {
-       "q": "«Ich möchte einen Termin am Dienstag.» شنو بغى؟",
-       "opts": [
-        "تذكرة",
-        "موعد نهار الثلاثاء",
-        "موعد نهار الاثنين"
-       ],
-       "a": 1,
-       "why": "Termin = موعد، Dienstag = الثلاثاء."
-      }
-     ]
-    },
-    {
      "id": "hoeren",
-     "name": "Hören — السمع",
-     "minutes": 20,
+     "name": "Hören",
      "type": "listen",
-     "intro": "سمع كل جملة مرتين وجاوب. تقدر تعاود بالضغط على زر الصوت.",
+     "minutes": 20,
+     "points": 15,
+     "intro": "3 أجزاء · 15 سؤال · كتسمع كل جملة جوج مرات",
      "questions": [
       {
-       "q": "سمع واختار: إيمتى الفطور؟",
-       "say": "Das Frühstück ist um sieben Uhr.",
+       "teil": 1,
+       "q": "من أي رصيف كيمشي الطرين؟",
+       "say": "Der Zug nach Bonn fährt heute von Gleis sieben.",
        "opts": [
-        "8:00",
-        "7:00",
-        "6:00"
+        "7",
+        "17",
+        "3"
        ],
-       "a": 1,
-       "why": "sieben = 7."
+       "a": 0,
+       "why": "Gleis sieben = الرصيف 7.",
+       "teilTitle": "kurze Ansagen"
       },
       {
-       "q": "سمع واختار: شنو بغى الراجل؟",
+       "teil": 1,
+       "q": "إيمتى كتسد البقّالة؟",
+       "say": "Die Bäckerei schließt heute um achtzehn Uhr.",
+       "opts": [
+        "18:00",
+        "8:00",
+        "20:00"
+       ],
+       "a": 0,
+       "why": "achtzehn = 18.",
+       "teilTitle": "kurze Ansagen"
+      },
+      {
+       "teil": 1,
+       "q": "إيمتى الموعد؟",
+       "say": "Bitte kommen Sie am Montag um neun Uhr.",
+       "opts": [
+        "الاثنين 9:00",
+        "الاثنين 19:00",
+        "الأحد 9:00"
+       ],
+       "a": 0,
+       "why": "Montag = الاثنين، neun = 9.",
+       "teilTitle": "kurze Ansagen"
+      },
+      {
+       "teil": 1,
+       "q": "إيمتى الحمام مسدود؟",
+       "say": "Das Schwimmbad ist am Mittwoch geschlossen.",
+       "opts": [
+        "الأربعاء",
+        "الاثنين",
+        "الجمعة"
+       ],
+       "a": 0,
+       "why": "Mittwoch = الأربعاء.",
+       "teilTitle": "kurze Ansagen"
+      },
+      {
+       "teil": 1,
+       "q": "إيمتى كتبدا الدورة؟",
+       "say": "Der Kurs beginnt am dritten Oktober.",
+       "opts": [
+        "3 أكتوبر",
+        "30 أكتوبر",
+        "13 أكتوبر"
+       ],
+       "a": 0,
+       "why": "dritten = 3.",
+       "teilTitle": "kurze Ansagen"
+      },
+      {
+       "teil": 2,
+       "q": "شنو بغى الراجل؟",
        "say": "Ich hätte gern ein Wasser, bitte.",
        "opts": [
+        "ما",
         "قهوة",
-        "أتاي",
-        "ما"
+        "أتاي"
        ],
-       "a": 2,
-       "why": "Wasser = ما."
+       "a": 0,
+       "why": "Wasser = ما.",
+       "teilTitle": "kurze Gespräche"
       },
       {
-       "q": "سمع واختار: فين كيمشي؟",
-       "say": "Ich fahre mit dem Bus zum Bahnhof.",
-       "opts": [
-        "للمطعم",
-        "للمدرسة",
-        "لمحطة القطار"
-       ],
-       "a": 2,
-       "why": "Bahnhof = محطة القطار."
-      },
-      {
-       "q": "سمع واختار: شحال الثمن؟",
-       "say": "Das kostet neunzehn Euro fünfzig.",
-       "opts": [
-        "90,50",
-        "19,50",
-        "19,05"
-       ],
-       "a": 1,
-       "why": "neunzehn = 19."
-      },
-      {
-       "q": "سمع واختار: شنو كيوجعو؟",
-       "say": "Mir tut der Kopf weh.",
-       "opts": [
-        "الكرش",
-        "الراس",
-        "الرجل"
-       ],
-       "a": 1,
-       "why": "der Kopf = الراس."
-      },
-      {
-       "q": "سمع واختار: إيمتى الموعد؟",
+       "teil": 2,
+       "q": "إيمتى الموعد؟",
        "say": "Der Termin ist am Donnerstag um zehn Uhr.",
        "opts": [
         "الخميس 10:00",
-        "الخميس 12:00",
-        "الثلاثاء 10:00"
+        "الثلاثاء 10:00",
+        "الخميس 12:00"
        ],
        "a": 0,
-       "why": "Donnerstag = الخميس."
+       "why": "Donnerstag = الخميس.",
+       "teilTitle": "kurze Gespräche"
       },
       {
-       "q": "سمع واختار: شنو كيدير الصباح؟",
-       "say": "Ich stehe um sechs Uhr auf und frühstücke.",
+       "teil": 2,
+       "q": "فين كيمشي؟",
+       "say": "Ich fahre mit dem Bus zum Bahnhof.",
        "opts": [
-        "كيمشي للخدمة",
-        "كيقرا",
-        "كينوض وكيتفطر"
+        "لمحطة القطار",
+        "للمدرسة",
+        "للمطعم"
        ],
-       "a": 2,
-       "why": "aufstehen = ينوض."
+       "a": 0,
+       "why": "Bahnhof = محطة القطار.",
+       "teilTitle": "kurze Gespräche"
       },
       {
-       "q": "سمع واختار: كيفاش مشاو؟",
-       "say": "Wir sind mit dem Zug nach Berlin gefahren.",
+       "teil": 2,
+       "q": "شحال الثمن؟",
+       "say": "Das kostet neunzehn Euro fünfzig.",
        "opts": [
-        "بالباص",
-        "بالطوموبيل",
-        "بالطرين"
+        "19,50",
+        "90,50",
+        "19,05"
        ],
-       "a": 2,
-       "why": "Zug = طرين."
+       "a": 0,
+       "why": "neunzehn = 19.",
+       "teilTitle": "kurze Gespräche"
+      },
+      {
+       "teil": 2,
+       "q": "شنو كيوجعو؟",
+       "say": "Mir tut der Kopf weh.",
+       "opts": [
+        "الراس",
+        "الكرش",
+        "الرجل"
+       ],
+       "a": 0,
+       "why": "der Kopf = الراس.",
+       "teilTitle": "kurze Gespräche"
+      },
+      {
+       "teil": 3,
+       "q": "واش الجملة اللي كتشوف صحيحة؟",
+       "say": "Der Zug nach Hamburg fährt um vierzehn Uhr.",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "الطرين فـ14:00، والجملة كتقول 15:00.",
+       "stmt": "Der Zug fährt um 15 Uhr.",
+       "teilTitle": "Ansagen am Telefon"
+      },
+      {
+       "teil": 3,
+       "q": "واش الجملة صحيحة؟",
+       "say": "Die Praxis ist am Freitag geschlossen.",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "geschlossen = مسدودة، والجملة كتقول نفس الشي.",
+       "stmt": "Die Praxis ist am Freitag zu.",
+       "teilTitle": "Ansagen am Telefon"
+      },
+      {
+       "teil": 3,
+       "q": "واش الجملة صحيحة؟",
+       "say": "Das Zimmer kostet vierhundertfünfzig Euro.",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "الثمن 450، والجملة كتقول 540.",
+       "stmt": "Das Zimmer kostet 540 Euro.",
+       "teilTitle": "Ansagen am Telefon"
+      },
+      {
+       "teil": 3,
+       "q": "واش الجملة صحيحة؟",
+       "say": "Bitte rufen Sie mich morgen an.",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "قال «غدا»، والجملة كتقول «اليوم».",
+       "stmt": "Ich soll heute anrufen.",
+       "teilTitle": "Ansagen am Telefon"
+      },
+      {
+       "teil": 3,
+       "q": "واش الجملة صحيحة؟",
+       "say": "Der Kurs ist am Dienstag und Donnerstag.",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "جوج أيام فالأسبوع = zweimal pro Woche.",
+       "stmt": "Der Kurs ist zweimal pro Woche.",
+       "teilTitle": "Ansagen am Telefon"
       }
-     ]
+     ],
+     "teile": 3
     },
     {
-     "id": "sprachbausteine",
-     "name": "Sprachbausteine — القواعد",
-     "minutes": 10,
+     "id": "lesen",
+     "name": "Lesen",
      "type": "mcq",
-     "intro": "عمّر الفراغ بالكلمة الصحيحة.",
+     "minutes": 25,
+     "points": 15,
+     "intro": "3 أجزاء · 15 سؤال",
      "questions": [
       {
-       "q": "Ich ___ aus Marokko.",
+       "teil": 1,
+       "q": "واش الجملة صحيحة؟",
        "opts": [
-        "kommt",
-        "komme",
-        "kommst"
-       ],
-       "a": 1,
-       "why": "ich + kommen = komme."
-      },
-      {
-       "q": "Wie ___ du?",
-       "opts": [
-        "heiße",
-        "heißen",
-        "heißt"
-       ],
-       "a": 2,
-       "why": "du + heißen = heißt."
-      },
-      {
-       "q": "Ich kaufe ___ Apfel.",
-       "opts": [
-        "ein",
-        "einen",
-        "eine"
-       ],
-       "a": 1,
-       "why": "Apfel مذكر Akkusativ = einen."
-      },
-      {
-       "q": "Der Termin ist ___ Montag.",
-       "opts": [
-        "im",
-        "um",
-        "am"
-       ],
-       "a": 2,
-       "why": "am + النهار."
-      },
-      {
-       "q": "Ich fahre ___ dem Bus.",
-       "opts": [
-        "auf",
-        "mit",
-        "in"
-       ],
-       "a": 1,
-       "why": "mit + Dativ."
-      },
-      {
-       "q": "Ich ___ gestern gearbeitet.",
-       "opts": [
-        "habe",
-        "bin",
-        "hat"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "arbeiten + haben."
+       "why": "النص كيقول بلي كتسكن ففيينا.",
+       "text": "Ich heiße Laura und wohne in Wien.\n(الجملة: Laura wohnt in Wien.)",
+       "teilTitle": "kurze Texte"
       },
       {
-       "q": "Wir ___ nach Berlin gefahren.",
+       "teil": 1,
+       "q": "واش الجملة صحيحة؟",
        "opts": [
-        "sind",
-        "ist",
-        "haben"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "fahren + sein."
+       "why": "النص كيقول نهار الاثنين.",
+       "text": "Der Kurs beginnt am Montag um 9 Uhr.\n(الجملة: Der Kurs beginnt am Montag.)",
+       "teilTitle": "kurze Texte"
       },
       {
-       "q": "Mir ___ der Kopf weh.",
+       "teil": 1,
+       "q": "واش الجملة صحيحة؟",
        "opts": [
-        "tun",
-        "tut",
-        "hat"
+        "صحيح",
+        "غلط"
        ],
        "a": 1,
-       "why": "wehtun: mir tut … weh."
+       "why": "النص كيقول جوج بيوت، ماشي ثلاثة.",
+       "text": "Die Wohnung hat zwei Zimmer und eine Küche.\n(الجملة: Die Wohnung hat drei Zimmer.)",
+       "teilTitle": "kurze Texte"
+      },
+      {
+       "teil": 1,
+       "q": "واش الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "von acht bis vier = حتى 16:00.",
+       "text": "Ich arbeite von acht bis vier.\n(الجملة: Ich arbeite bis 16 Uhr.)",
+       "teilTitle": "kurze Texte"
+      },
+      {
+       "teil": 1,
+       "q": "واش الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "النص كيقول الصيدلية مسدودة.",
+       "text": "Heute ist die Apotheke geschlossen.\n(الجملة: Die Apotheke ist heute offen.)",
+       "teilTitle": "kurze Texte"
+      },
+      {
+       "teil": 2,
+       "q": "فين كتخلص؟",
+       "opts": [
+        "فالكاشير",
+        "فالباب",
+        "فالمكتب"
+       ],
+       "a": 0,
+       "why": "die Kasse = الكاشير.",
+       "text": "Zahlen Sie bitte an der Kasse.",
+       "teilTitle": "Anzeigen und Schilder"
+      },
+      {
+       "teil": 2,
+       "q": "شنو خاصك تجيب؟",
+       "opts": [
+        "الباسبور",
+        "التذكرة",
+        "الكتاب"
+       ],
+       "a": 0,
+       "why": "der Pass = الباسبور.",
+       "text": "Bitte bringen Sie Ihren Pass mit.",
+       "teilTitle": "Anzeigen und Schilder"
+      },
+      {
+       "teil": 2,
+       "q": "إيمتى محلول؟",
+       "opts": [
+        "من الاثنين للجمعة",
+        "السبت والأحد",
+        "غير الاثنين"
+       ],
+       "a": 0,
+       "why": "Montag bis Freitag = من الاثنين للجمعة.",
+       "text": "Geöffnet: Montag bis Freitag, 9 bis 18 Uhr.",
+       "teilTitle": "Anzeigen und Schilder"
+      },
+      {
+       "teil": 2,
+       "q": "شنو ممنوع؟",
+       "opts": [
+        "التدخين",
+        "الماكلة",
+        "التصوير"
+       ],
+       "a": 0,
+       "why": "rauchen = يدخن.",
+       "text": "Rauchen verboten!",
+       "teilTitle": "Anzeigen und Schilder"
+      },
+      {
+       "teil": 2,
+       "q": "شحال من مرة فالأسبوع؟",
+       "opts": [
+        "2 مرات",
+        "12 مرة",
+        "مرة وحدة"
+       ],
+       "a": 0,
+       "why": "zweimal = جوج مرات.",
+       "text": "Kurs A1: zwölf Wochen, zweimal pro Woche.",
+       "teilTitle": "Anzeigen und Schilder"
+      },
+      {
+       "teil": 3,
+       "q": "شنو عندو خوه؟",
+       "opts": [
+        "جوج دراري",
+        "جوج خوت",
+        "جوج شقق"
+       ],
+       "a": 0,
+       "why": "Kinder = دراري.",
+       "text": "Mein Bruder ist verheiratet und hat zwei Kinder.",
+       "teilTitle": "kurze Mitteilungen"
+      },
+      {
+       "teil": 3,
+       "q": "شنو وقع؟",
+       "opts": [
+        "تأخير 20 دقيقة",
+        "الطرين سالا",
+        "خرج بكري"
+       ],
+       "a": 0,
+       "why": "Verspätung = تأخير.",
+       "text": "Der Zug hat zwanzig Minuten Verspätung.",
+       "teilTitle": "kurze Mitteilungen"
+      },
+      {
+       "teil": 3,
+       "q": "شنو بغى؟",
+       "opts": [
+        "موعد نهار الثلاثاء",
+        "موعد نهار الاثنين",
+        "تذكرة"
+       ],
+       "a": 0,
+       "why": "Dienstag = الثلاثاء.",
+       "text": "Ich möchte einen Termin am Dienstag.",
+       "teilTitle": "kurze Mitteilungen"
+      },
+      {
+       "teil": 3,
+       "q": "فين غادي يتلاقاو؟",
+       "opts": [
+        "قدام السينما",
+        "فالسينما",
+        "فالمطعم"
+       ],
+       "a": 0,
+       "why": "vor dem Kino = قدام السينما.",
+       "text": "Wir treffen uns um sieben vor dem Kino.",
+       "teilTitle": "kurze Mitteilungen"
+      },
+      {
+       "teil": 3,
+       "q": "شحال الكراء؟",
+       "opts": [
+        "600 يورو",
+        "650 يورو",
+        "60 يورو"
+       ],
+       "a": 0,
+       "why": "sechshundert = 600.",
+       "text": "Die Miete ist sechshundert Euro warm.",
+       "teilTitle": "kurze Mitteilungen"
       }
-     ]
+     ],
+     "teile": 3
     },
     {
      "id": "schreiben",
-     "name": "Schreiben — الكتابة",
-     "minutes": 20,
+     "name": "Schreiben",
      "type": "write",
-     "intro": "كتب رسالة قصيرة. من بعد قارن جوابك بالنموذج.",
+     "minutes": 20,
+     "points": 15,
+     "intro": "جزئين: استمارة + رسالة قصيرة",
      "tasks": [
       {
        "id": "a1-w1",
-       "title": "رسالة قصيرة لصاحبك",
-       "prompt": "كتب رسالة قصيرة لصاحبك توماس: قول ليه بلي ما تقدرش تجي نهار السبت، وعلاش، واقترح نهار آخر. (3-4 جمل)",
+       "teil": 1,
+       "title": "الجزء 1: استمارة",
+       "points": 5,
+       "prompt": "عمّر الاستمارة بمعطياتك: الاسم، السن، البلاد، اللغة، ورقم الهاتف. (5 أسطر)",
+       "model": "Name: Youssef El Amrani\nAlter: 24 Jahre\nLand: Marokko\nSprache: Arabisch, Französisch, ein bisschen Deutsch\nTelefon: 0176 45 89 12",
+       "redemittel": [
+        "Name: …",
+        "Alter: … Jahre",
+        "Land: …",
+        "Sprache: …",
+        "Telefon: …"
+       ]
+      },
+      {
+       "id": "a1-w2",
+       "teil": 2,
+       "title": "الجزء 2: رسالة قصيرة",
+       "points": 10,
+       "prompt": "كتب رسالة قصيرة لصاحبك توماس: ما تقدرش تجي نهار السبت، قول ليه علاش، واقترح نهار آخر. (3-4 جمل)",
        "model": "Lieber Thomas,\nleider kann ich am Samstag nicht kommen. Ich muss am Samstag arbeiten. Können wir uns am Sonntag treffen?\nViele Grüße\nYoussef",
        "redemittel": [
         "Liebe/Lieber …",
@@ -322,418 +456,2299 @@
         "Können wir …?",
         "Viele Grüße"
        ]
+      }
+     ],
+     "teile": 2
+    },
+    {
+     "id": "sprechen",
+     "name": "Sprechen",
+     "type": "speak",
+     "minutes": 15,
+     "points": 15,
+     "intro": "3 أجزاء · مع زميل ولا مع الأستاذ",
+     "tasks": [
+      {
+       "id": "a1-s1",
+       "teil": 1,
+       "title": "الجزء 1: عرّف على راسك",
+       "points": 5,
+       "prompt": "سميتك، عمرك، منين نتا، فين كتسكن، وشنو كتخدم. (5 جمل)",
+       "model": "Ich heiße Youssef El Amrani. Ich bin 24 Jahre alt. Ich komme aus Marokko und wohne in Köln. Ich arbeite als Lagerhelfer. Ich lerne Deutsch."
       },
       {
-       "id": "a1-w2",
-       "title": "استمارة تسجيل",
-       "prompt": "عمّر استمارة تسجيل فدورة ألمانية: الاسم، السن، البلاد، اللغة، والموعد اللي بغيت. (5 أسطر)",
-       "model": "Name: Youssef El Amrani\nAlter: 24 Jahre\nLand: Marokko\nSprache: Arabisch, Französisch, ein bisschen Deutsch\nKurs: A1, Montag und Mittwoch um 18 Uhr",
+       "id": "a1-s2",
+       "teil": 2,
+       "title": "الجزء 2: سول على معلومات",
+       "points": 5,
+       "prompt": "سول صاحبك 4 أسئلة: الاسم، السكن، اللغة، والمواعيد.",
+       "model": "Wie heißt du? Wo wohnst du? Welche Sprachen sprichst du? Wann hast du Zeit?"
+      },
+      {
+       "id": "a1-s3",
+       "teil": 3,
+       "title": "الجزء 3: طلبات",
+       "points": 5,
+       "prompt": "طلب 3 حوايج بأدب: تحل التاقة، تعاود الجملة، وتعطيك الستيلو.",
+       "model": "Könnten Sie bitte das Fenster öffnen? Können Sie das bitte wiederholen? Könnten Sie mir einen Stift geben?"
+      }
+     ],
+     "teile": 3
+    }
+   ]
+  },
+  {
+   "id": "telc-a2",
+   "level": "a2",
+   "title": "نموذج امتحان telc Deutsch A2",
+   "sub": "telc Deutsch A2 · Start Deutsch 2 · 60 نقطة",
+   "desc": "نموذج مبني على بنية امتحان telc Deutsch A2 الرسمية: Hören 3 أجزاء (15 سؤال، تقريباً 20 دقيقة)، Lesen 3 أجزاء (15 سؤال)، Schreiben جزءين (استمارة + خطاب 40 كلمة)، Sprechen 3 أجزاء (تقريباً 15 دقيقة مع طالب آخر). كلشي من تأليفنا، ماشي من امتحان telc الحقيقي. النجاح بـ36 من 60 (60%).",
+   "duration": 80,
+   "total": 60,
+   "pass": 36,
+   "items": 30,
+   "parts": [
+    {
+     "id": "hoeren",
+     "type": "listen",
+     "minutes": 20,
+     "points": 15,
+     "teile": 3,
+     "intro": "ثلاثة أجزاء، 15 سؤال. الجزء 1: خمس مكالمات، تسمعها جوج مرات وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة وحدة. الجزء 3: حوار واحد، تسمعه جوج مرات. فالامتحان الحقيقي كتسمع التسجيل مرة وحدة، هنا تقدر تعاود بالزر.",
+     "questions": [
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "q": "مكالمة من الورشة: إيمتى تقدر تاخد الطوموبيل؟",
+       "say": "Guten Tag, hier ist die Werkstatt Meier. Ihr Auto ist fertig. Sie können es ab acht Uhr dreißig abholen.",
+       "opts": [
+        "من 8:00",
+        "من 8:30",
+        "من 9:30"
+       ],
+       "a": 1,
+       "why": "ab acht Uhr dreißig = من 8:30."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "q": "مكالمة من المكتبة: شنو خاصك تجيب معاك؟",
+       "say": "Guten Tag, hier ist die Stadtbibliothek. Bringen Sie bitte Ihren Ausweis mit. Ohne Ausweis können wir Ihnen keinen Leserausweis geben.",
+       "opts": [
+        "البطاقة ديالك",
+        "الكتاب",
+        "الفاتورة"
+       ],
+       "a": 0,
+       "why": "Ausweis = البطاقة."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "q": "ديميتري كيعيط: فوقاش نتلاقاو؟",
+       "say": "Hallo, hier ist Dimitri. Ich kann heute nicht kommen. Treffen wir uns morgen um vier Uhr vor dem Kino?",
+       "opts": [
+        "اليوم فالربعة",
+        "غدا فالربعة",
+        "غدا فالستة"
+       ],
+       "a": 1,
+       "why": "morgen um vier = غدا فالربعة."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "q": "فين نتلاقاو مع ساشا؟",
+       "say": "Hallo, hier ist Sascha. Wir treffen uns nicht am Bahnhof, sondern vor der Bibliothek. Bis später!",
+       "opts": [
+        "حدا المحطة",
+        "حدا المكتبة",
+        "فالكافي"
+       ],
+       "a": 1,
+       "why": "nicht am Bahnhof, sondern vor der Bibliothek."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "q": "قطار فرانكفورت–كولونيا: شحال الثمن؟",
+       "say": "Information zum Zug nach Köln: Abfahrt elf Uhr fünfundvierzig. Der Preis ist neunzehn Euro neunzig.",
+       "opts": [
+        "19,90 يورو",
+        "11,45 يورو",
+        "90,19 يورو"
+       ],
+       "a": 0,
+       "why": "neunzehn Euro neunzig = 19,90."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "q": "شنو كاين بعد الظهر فالتلاتة؟",
+       "say": "Und jetzt das Programm: Um drei Uhr kommt eine Sendung für Kinder, danach um vier die Nachrichten.",
+       "opts": [
+        "برنامج للدراري",
+        "الأخبار",
+        "برنامج رياضي"
+       ],
+       "a": 0,
+       "why": "eine Sendung für Kinder = برنامج للدراري."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "q": "كيفاش غادي يكون الطقس غدا؟",
+       "say": "Der Wetterbericht: Morgen wird es warm, bis zwanzig Grad. Regen ist nicht zu erwarten.",
+       "opts": [
+        "غادي تشتا",
+        "غادي تسخن",
+        "غادي يوقع البرق"
+       ],
+       "a": 1,
+       "why": "warm = دافي/سخون."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "q": "شنو كاين فالزنقة؟",
+       "say": "Verkehrsmeldung: Auf der Hauptstraße läuft ein Hund auf der Fahrbahn. Fahren Sie bitte langsam.",
+       "opts": [
+        "ولد",
+        "حيوان",
+        "طوموبيل واقفة"
+       ],
+       "a": 1,
+       "why": "ein Hund = حيوان (كلب)."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "q": "شكون كيهنيي فعيد الميلاد؟",
+       "say": "Herzlichen Glückwunsch! Josef, unser Kollege aus dem Studio, hat heute Geburtstag. Wir gratulieren ihm.",
+       "opts": [
+        "عائلة جوزيف",
+        "جوزيف، زميل من الستوديو",
+        "المستمعين"
+       ],
+       "a": 1,
+       "why": "unser Kollege aus dem Studio = زميل من الستوديو."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "q": "شنو تقدر تربح؟",
+       "say": "Und jetzt unser Gewinnspiel: Sie können heute ein Buch gewinnen. Rufen Sie uns an!",
+       "opts": [
+        "رحلة",
+        "كتاب",
+        "لعبة"
+       ],
+       "a": 1,
+       "why": "ein Buch = كتاب."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
+       "q": "الحوار: فين بغاو يتلاقاو؟",
+       "say": "Also, ich schlage vor, wir treffen uns um sechs vor dem Restaurant. Aber lieber am Eingang, nicht drinnen.",
+       "opts": [
+        "فداخل المطعم",
+        "حدا باب المطعم",
+        "فالمحطة"
+       ],
+       "a": 1,
+       "why": "am Eingang = حدا الباب."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
+       "q": "الحوار: شكون غادي يجيب الحلوة؟",
+       "say": "Ich bringe den Kuchen mit, das ist kein Problem. Du kaufst bitte die Getränke.",
+       "opts": [
+        "هو غادي يجيب الغاتو",
+        "هي غادي تجيب الغاتو",
+        "غادي يشريو الغاتو"
+       ],
+       "a": 0,
+       "why": "Ich bringe den Kuchen mit = أنا غادي نجيب الغاتو."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
+       "q": "الحوار: علاش ما قدروش يجيو نهار الجمعة؟",
+       "say": "Am Freitag geht es leider nicht, weil ich bis acht Uhr arbeiten muss.",
+       "opts": [
+        "حيت خاصو يخدم حتى التمنية",
+        "حيت مريض",
+        "حيت مسافر"
+       ],
+       "a": 0,
+       "why": "bis acht Uhr arbeiten = كيخدم حتى 8."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
+       "q": "الحوار: شنو غادي يديرو من بعد الماكلة؟",
+       "say": "Nach dem Essen gehen wir noch ein bisschen spazieren. Der Park ist gleich um die Ecke.",
+       "opts": [
+        "غادي يمشيو للبارك",
+        "غادي يرجعو للدار",
+        "غادي يمشيو للسينما"
+       ],
+       "a": 0,
+       "why": "spazieren = يتمشى."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
+       "q": "الحوار: شحال خاصهم يخلّصو؟",
+       "say": "Zusammen macht das vierzig Euro fünfzig, aber mit der Karte sind es nur achtunddreißig.",
+       "opts": [
+        "38 يورو بالكارت",
+        "40,50 بالكارت",
+        "38 يورو بالكاش"
+       ],
+       "a": 0,
+       "why": "mit der Karte achtunddreißig = 38 بالكارت."
+      }
+     ],
+     "name": "Hören — السمع"
+    },
+    {
+     "id": "lesen",
+     "type": "mcq",
+     "minutes": 30,
+     "points": 15,
+     "teile": 3,
+     "intro": "ثلاثة أجزاء، 15 سؤال. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار a أو b أو c. الجزء 2: نص واحد وخمس جمل، تقول واش صحيحة (+) ولا غالطة (–). الجزء 3: خمسة مواقف وتمنية إعلانات من a حتى h، وواحد من المواقف ما عندوش إعلان مناسب فكتكتب X.\n\nنص الجزء 2 (مقتبس ومبسّط من مقالة «Brezel» فويكيبيديا الألمانية، رخصة CC BY-SA 4.0):\n«Die Brezel ist ein Gebäck aus Teig. Sie hat die Form einer Schleife. In Bayern sagt man «Breze». Die Brezel kommt aus dem Mittelalter und ist in Deutschland, Österreich und der Schweiz bekannt. In vielen Bäckereien ist die Brezel ein Symbol. Man isst sie zum Frühstück oder als Snack. Es gibt sie mit Salz oder süß.»\n\nإعلانات الجزء 3:\na) Fahrradwerkstatt Kette — Reparatur ab 15 Euro, Montag bis Freitag 9 bis 18 Uhr\nb) Fahrradladen Rad & Co — nur Verkauf, keine Reparatur\nc) Fahrradverleih City — Räder mieten, 10 Euro pro Tag\nd) Sprachschule Lingua — Deutschkurse A1 bis B2, abends\ne) Reinigung Blitz — Kleidung waschen und bügeln\nf) Umzugshelfer Meyer — Möbel transportieren, auch am Wochenende\ng) Bäckerei Sonne — Brot und Kuchen, jeden Morgen frisch\nh) Schlüsseldienst 24h — Tür öffnen, Tag und Nacht",
+     "questions": [
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "q": "«Wegen Renovierung bleibt die Bäckerei am Montag geschlossen.» إيمتى الباكيري مسدودة؟",
+       "opts": [
+        "نهار الاثنين",
+        "نهار الأحد",
+        "كل نهار"
+       ],
+       "a": 0,
+       "why": "am Montag geschlossen = مسدودة نهار الاثنين."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "q": "«Kasse 3: nur Kartenzahlung. Kasse 1 und 2: bar oder Karte.» فين تقدر تخلّص بالكاش؟",
+       "opts": [
+        "الكاسة 3",
+        "الكاسة 1 و2",
+        "فما كاين حتى بلاصة"
+       ],
+       "a": 1,
+       "why": "bar = كاش، متوفر غير فالكاسة 1 و2."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "q": "«Sprechstunde Dr. Klein: Dienstag 9 bis 12 Uhr, Donnerstag 15 bis 18 Uhr.» إيمتى تقدر تمشي نهار الخميس؟",
+       "opts": [
+        "من 9 حتى 12",
+        "من 3 حتى 6 ديال العشية",
+        "نهار الخميس مسدود"
+       ],
+       "a": 1,
+       "why": "Donnerstag 15 bis 18 = من 3 حتى 6."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "q": "«Bitte benutzen Sie den Hintereingang. Der Haupteingang ist bis Freitag geschlossen.» شنو خاصك تدير؟",
+       "opts": [
+        "تستعمل الباب الخلفي",
+        "تستنى حتى الجمعة",
+        "تمشي للكاسة"
+       ],
+       "a": 0,
+       "why": "Hintereingang = الباب الخلفي."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "q": "«Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen.» إيمتى تقدر تسول على شي حاجة ضاعت؟",
+       "opts": [
+        "نهار السبت",
+        "من الاثنين للجمعة فالصباح",
+        "نهار الأحد"
+       ],
+       "a": 1,
+       "why": "Mo–Fr 8–13، وweekend مسدود."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "q": "«Die Brezel hat die Form einer Schleife.»",
+       "opts": [
+        "richtig (+)",
+        "falsch (–)"
+       ],
+       "a": 0,
+       "why": "النص كيقول: Sie hat die Form einer Schleife."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "q": "«In Bayern sagt man «Brezel».»",
+       "opts": [
+        "richtig (+)",
+        "falsch (–)"
+       ],
+       "a": 1,
+       "why": "فبافاريا كيقولو «Breze»، ماشي «Brezel»."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "q": "«Die Brezel ist ein neues Gebäck aus dem zwanzigsten Jahrhundert.»",
+       "opts": [
+        "richtig (+)",
+        "falsch (–)"
+       ],
+       "a": 1,
+       "why": "النص: aus dem Mittelalter، ماشي القرن 20."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "q": "«Man kann die Brezel auch süß essen.»",
+       "opts": [
+        "richtig (+)",
+        "falsch (–)"
+       ],
+       "a": 0,
+       "why": "Es gibt sie mit Salz oder süß."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "q": "«Die Brezel ist nur in Deutschland bekannt.»",
+       "opts": [
+        "richtig (+)",
+        "falsch (–)"
+       ],
+       "a": 1,
+       "why": "النص كيذكر Deutschland, Österreich und der Schweiz."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
+       "q": "الدراجة ديالك خايبة، وبغيتي تصليحها اليوم قبل السادسة ديال العشية.",
+       "opts": [
+        "a — ورشة تصليح الدراجات، من 15 يورو، الاثنين للجمعة 9–18",
+        "b — حانوت بيع الدراجات فقط",
+        "c — كرا الدراجات، 10 يورو فالنهار",
+        "X — ما كاينش إعلان مناسب"
+       ],
+       "a": 0,
+       "why": "a ورشة تصليح، مفتوحة حتى 18:00."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
+       "q": "بغيتي تتعلم الألمانية فالعشية من بعد الخدمة.",
+       "opts": [
+        "c — كرا الدراجات",
+        "d — مدرسة لغات، دورات من A1 حتى B2 فالعشية",
+        "g — حانوت الخبز",
+        "X — ما كاينش إعلان مناسب"
+       ],
+       "a": 1,
+       "why": "d فيها دورات مسائية."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
+       "q": "عندك قميص بغيتي تغسلو وتكويه قبل العرس.",
+       "opts": [
+        "e — التنقية: غسل وكي الحوايج",
+        "g — الخبز والغاتو",
+        "a — تصليح الدراجات",
+        "X — ما كاينش إعلان مناسب"
+       ],
+       "a": 0,
+       "why": "e = Reinigung (تنقية)."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
+       "q": "بغيتي تنتقل لدار جديدة نهار الأحد وخاصك شي حد يعاونك فالحوايج التقيلة.",
+       "opts": [
+        "f — مساعدين النقل: نقل الأثاث، حتى فآخر الأسبوع",
+        "h — فتح الأبواب 24 ساعة",
+        "b — بيع الدراجات",
+        "X — ما كاينش إعلان مناسب"
+       ],
+       "a": 0,
+       "why": "f = Umzugshelfer، وكيخدمو حتى فآخر الأسبوع."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Teil 3 — Anzeigen a bis h zuordnen",
+       "q": "ضاع ليك الكلب ديالك وبغيتي شي حد يلقاه ليك.",
+       "opts": [
+        "h — فتح الأبواب، ليل ونهار",
+        "g — الخبز كل صباح",
+        "d — دورات الألمانية",
+        "X — ما كاينش إعلان مناسب"
+       ],
+       "a": 3,
+       "why": "ما كاين حتى إعلان على الكلاب → X."
+      }
+     ],
+     "name": "Lesen — القراءة"
+    },
+    {
+     "id": "schreiben",
+     "type": "write",
+     "minutes": 20,
+     "points": 15,
+     "teile": 2,
+     "intro": "جزءين، 15 نقطة. الجزء 1: تعمّر استمارة (5 نقط). الجزء 2: خطاب قصير تقريباً 40 كلمة، تختار 3 نقط من 4 (10 نقط). فالامتحان الحقيقي كتكتب على ورقة، هنا كتب فالمربع وقارن مع النموذج.",
+     "tasks": [
+      {
+       "id": "a2-w1",
+       "teil": 1,
+       "teilTitle": "Teil 1 — Formular ausfüllen (5 Punkte)",
+       "title": "استمارة التسجيل فالبلدية",
+       "prompt": "صاحبك عمر بغا يسجل فالبلدية وما فهمش الاستمارة. عمّر ليه الخمسة الخانات الناقصة. المعلومات: سميتو بالكامل Omar Benali، تزاد فـ 14 مارس 1998، مغربي، ساكن فـ Lindenstraße 22, 50823 Köln، تيليفون 0176 4432 889.\n\nFormular (Anmeldung):\nFamilienname: ______\nVorname: ______\nGeburtsdatum: ______\nStaatsangehörigkeit: ______\nStraße und Hausnummer: ______",
+       "model": "Familienname: Benali\nVorname: Omar\nGeburtsdatum: 14.03.1998\nStaatsangehörigkeit: marokkanisch\nStraße und Hausnummer: Lindenstraße 22",
        "redemittel": [
-        "Name: …",
-        "Alter: … Jahre",
-        "Land: …",
-        "Ich möchte den Kurs am …"
+        "Familienname = اللقب",
+        "Vorname = الاسم الشخصي",
+        "Geburtsdatum = تاريخ الميلاد",
+        "Staatsangehörigkeit = الجنسية",
+        "marokkanisch = مغربي"
+       ]
+      },
+      {
+       "id": "a2-w2",
+       "teil": 2,
+       "teilTitle": "Teil 2 — Kurzer Brief, circa 40 Wörter (10 Punkte)",
+       "title": "خطاب لصاحبك: ما تقدرش تجي للحفلة",
+       "prompt": "صاحبك لوكا عارضك على حفلة عيد ميلادو نهار السبت. ما تقدرش تمشي. كتب ليه خطاب قصير (تقريباً 40 كلمة).\nاختار 3 نقط من هاد الأربعة:\n• اعتذر وعلاش\n• اقترح نهار آخر\n• سول عليه من الحفلة\n• قول ليه شنو غادي تصيفط ليه هدية\nماتنساش التحية فالبداية والتحية فالآخر.",
+       "model": "Lieber Luca,\nleider kann ich am Samstag nicht zu deiner Party kommen, weil ich arbeiten muss. Schade! Können wir uns am Sonntag treffen? Ich möchte dir noch ein Geschenk geben. Wie war die Party?\nViele Grüße\nYoussef",
+       "redemittel": [
+        "Lieber / Liebe …",
+        "leider kann ich nicht …",
+        "weil ich … muss",
+        "Können wir uns … treffen?",
+        "Wie war …?",
+        "Viele Grüße"
        ]
       }
-     ]
+     ],
+     "name": "Schreiben — الكتابة"
+    },
+    {
+     "id": "sprechen",
+     "type": "speak",
+     "minutes": 15,
+     "points": 15,
+     "teile": 3,
+     "intro": "ثلاثة أجزاء، 15 نقطة، مع طالب آخر وقدام جوج أساتذة، بلا وقت تحضير. الجزء 1: تعرّف على راسك (3 نقط). الجزء 2: حوار فالحياة اليومية (6 نقط). الجزء 3: تتفقو على حاجة (6 نقط). اسمع النموذج وعاود بصوتك.",
+     "tasks": [
+      {
+       "id": "a2-s1",
+       "teil": 1,
+       "teilTitle": "Teil 1 — Sich vorstellen (3 Punkte)",
+       "title": "الجزء 1: عرّف على راسك",
+       "prompt": "جاوب على هاد الأسئلة: Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby? (تقريباً 3 دقايق، وأنت كتسول حتى صاحبك).",
+       "model": "Ich heiße Youssef El Amrani. Ich bin vierundzwanzig Jahre alt. Ich komme aus Marokko und wohne seit zwei Jahren in Köln. Ich spreche Arabisch, Französisch und ein bisschen Deutsch. Ich arbeite als Verkäufer. In meiner Freizeit spiele ich Fußball und lerne Deutsch.",
+       "redemittel": [
+        "Ich heiße …",
+        "Ich bin … Jahre alt.",
+        "Ich komme aus …",
+        "Ich wohne in …",
+        "Ich spreche …",
+        "Ich arbeite als …",
+        "In meiner Freizeit …"
+       ]
+      },
+      {
+       "id": "a2-s2",
+       "teil": 2,
+       "teilTitle": "Teil 2 — Ein Alltagsgespräch führen (6 Punkte)",
+       "title": "الجزء 2: حوار على النهار العادي",
+       "prompt": "الموضوع: Tagesablauf. سول صاحبك واسألو على النهار ديالو: Wann stehst du auf? Was machst du morgens? Wo isst du zu Mittag? Wann fängst du mit der Arbeit an? Was machst du abends? Und am Wochenende?",
+       "model": "Ich stehe um halb sechs auf. Morgens trinke ich Kaffee und fahre mit dem Bus zur Arbeit. Zu Mittag esse ich in der Kantine. Ich fange um sieben mit der Arbeit an und höre um vier auf. Abends koche ich und lerne eine Stunde Deutsch. Am Wochenende schlafe ich länger.",
+       "redemittel": [
+        "Wann stehst du auf?",
+        "Was machst du morgens?",
+        "Ich stehe um … auf.",
+        "Ich fahre mit dem Bus.",
+        "Ich esse zu Mittag …",
+        "Und du? Wie ist das bei dir?"
+       ]
+      },
+      {
+       "id": "a2-s3",
+       "teil": 3,
+       "teilTitle": "Teil 3 — Etwas aushandeln (6 Punkte)",
+       "title": "الجزء 3: اتفقو على موعد",
+       "prompt": "أنت وصاحبك بغيتو تشريو كتاب ديال الألمانية بجوج. اقترح مواعيد واختارو نهار وساعة ومنين نتلاقاو وفين تشريوه.",
+       "model": "Wir möchten zusammen ein Deutschbuch kaufen. Hast du am Samstag Zeit? Am Samstag um zehn wäre gut. Treffen wir uns vor der Buchhandlung in der Stadt? Das Buch kostet zwanzig Euro, dann zahlen wir zehn Euro pro Person. Einverstanden?",
+       "redemittel": [
+        "Ich schlage … vor.",
+        "Hast du am … Zeit?",
+        "Wollen wir uns um … treffen?",
+        "Das ist zu teuer / zu früh.",
+        "Einverstanden!",
+        "Dann machen wir das so."
+       ]
+      }
+     ],
+     "name": "Sprechen — المحادثة"
+    }
+   ],
+   "format": "a2"
+  },
+  {
+   "id": "telc-b1",
+   "level": "b1",
+   "title": "نموذج امتحان telc B1",
+   "sub": "Deutsch B1 · Zertifikat Deutsch (telc B1)",
+   "desc": "نموذج مبني على نفس بنية امتحان Zertifikat Deutsch / telc Deutsch B1 الرسمي: Lesen 3 أجزاء (20 سؤال)، Sprachbausteine جزئين (20 سؤال)، Hören 3 أجزاء (20 سؤال)، Schreiben إيميل بأربع نقط، وSprechen 3 أجزاء. المجموع 300 نقطة (225 كتابي + 75 شفوي)، والنجاح 60% فكل جزء بوحدو: 135 كتابي و45 شفوي. الأسئلة والأجوبة كاملة ديالنا، ماشي من امتحان telc.",
+   "duration": 150,
+   "total": 300,
+   "pass": 180,
+   "items": 60,
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Lesen — القراءة",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 75,
+     "intro": "3 أجزاء و20 سؤال، مع Sprachbausteine فبلوك واحد ديال 90 دقيقة بلا پوز. Teil 1 (5 أسئلة، 5 نقط لكل جواب): كل سؤال فيه نص قصير، اختار العنوان اللي كيمشي معاه. Teil 2 (5 أسئلة، 5 نقط): نص طويل فوق الأسئلة، جاوب على الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): كل سؤال فيه حالة، اختار الإعلان اللي كيمشي معاها، وإلا ما كانش حتى واحد اختار الخيار المكتوب فيه إكس.",
+     "questions": [
+      {
+       "q": "Teil 1 · Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß",
+       "opts": [
+        "Filiale geschlossen: Ausweich in der Nähe",
+        "Neue Öffnungszeiten ab Montag",
+        "Personal für den Umbau gesucht",
+        "Umzug der Firma ins Ausland"
+       ],
+       "a": 0,
+       "why": "النص على فرع مسدود بسبب الإصلاح + فرع آخر قريب.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Sie möchten Ihre Deutschkenntnisse verbessern? Unser Sprachcafé trifft sich jeden Mittwoch um 18 Uhr in der Stadtbibliothek. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig",
+       "opts": [
+        "Deutsch üben mit Prüfung am Ende",
+        "Kostenloses Sprachtraining ohne Anmeldung",
+        "Bibliothek sucht neue Mitarbeiter",
+        "Anmeldung nur online möglich"
+       ],
+       "a": 1,
+       "why": "kostenlos + keine Anmeldung = بلا فلوس وبلا تسجيل.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Liebe Frau Novak, leider muss ich unser Treffen am Donnerstag verschieben. Ich habe einen Termin beim Arzt bekommen. Passt Ihnen Montag um 14 Uhr?",
+       "opts": [
+        "Beschwerde über einen Arzttermin",
+        "Einladung zu einer Feier",
+        "Bitte um einen neuen Termin",
+        "Absage ohne Vorschlag"
+       ],
+       "a": 2,
+       "why": "verschieben + Passt Ihnen Montag? = طلب موعد جديد.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Wegen der Bauarbeiten fährt die Linie 4 in dieser Woche nur bis zur Haltestelle Marktplatz. Zwischen Marktplatz und Hauptbahnhof fahren Busse",
+       "opts": [
+        "Neue Straßenbahnlinie eröffnet",
+        "Bauarbeiten im Hauptbahnhof beendet",
+        "Busse fahren nicht mehr zum Marktplatz",
+        "Straßenbahn fährt nur teilweise: Bus als Ersatz"
+       ],
+       "a": 3,
+       "why": "nur bis … = كتمشي جزء من الطريق، والباقي بالطوبيس.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Für unser Sommerfest suchen wir Helferinnen und Helfer: Kuchen backen, Getränke ausgeben, Tische aufbauen. Wer zwei Stunden Zeit hat, meldet sich bitte bei Frau Yilmaz im Büro",
+       "opts": [
+        "Neues Büro eröffnet",
+        "Helfer für ein Fest gesucht",
+        "Kuchenverkauf für einen guten Zweck",
+        "Sommerferien im Büro"
+       ],
+       "a": 1,
+       "why": "wir suchen Helfer = كنقلبو على معاونين.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 2 · علاش باعت العائلة السيارة الثانية؟",
+       "opts": [
+        "حيت كانت واقفة بلا استعمال فمعظم الوقت",
+        "حيت كانت قديمة وخايبة",
+        "حيت كانو محتاجين الفلوس",
+        "حيت ما كانش عندهم بلاصة"
+       ],
+       "a": 0,
+       "why": "„stand die meiste Zeit vor der Tür“ = كانت واقفة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · كيفاش كتمشي Frau Krämer للخدمة دابا؟",
+       "opts": [
+        "بالطوبيس",
+        "بالپيكالة",
+        "بالسيارة",
+        "ماشي على رجليها"
+       ],
+       "a": 1,
+       "why": "sie fährt mit dem Fahrrad zur Arbeit.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · شنو شراو باش يجيبو الشرا الكبير؟",
+       "opts": [
+        "سيارة صغيرة",
+        "رومورك",
+        "پيكالة كبيرة (Lastenrad)",
+        "طوبيس صغير"
+       ],
+       "a": 2,
+       "why": "ein Lastenrad, mit dem sie größere Einkäufe transportiert.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · شنو كيديرو بالفلوس اللي كيوفرو؟",
+       "opts": [
+        "كيحطوها للسفر",
+        "كيشريو ماكلة",
+        "كيعطوها للجيران",
+        "كيخلصو بها الكراء"
+       ],
+       "a": 0,
+       "why": "„Das Geld legen wir für den Urlaub zurück.“",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · إيمتى كيكريو سيارة؟",
+       "opts": [
+        "كل أسبوع",
+        "ملي كيمشيو لشي قرية بعيدة",
+        "ملي كتمطر",
+        "ملي كتمشي بنتهم للمدرسة"
+       ],
+       "a": 1,
+       "why": "wenn die Familie Verwandte in einem Dorf besucht → mieten sie ein Auto.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 3 · Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen",
+       "opts": [
+        "Hallenbad Süd: Samstag und Sonntag 9–18 Uhr, Familienkarte 12 Euro",
+        "Fahrradwerkstatt Kette: Reparatur in zwei Tagen",
+        "Sprachschule Lingua: Deutsch am Abend",
+        "Möbelbörse: gebrauchte Schränke und Tische"
+       ],
+       "a": 0,
+       "why": "Hallenbad = مسبح، ومحلول فالويكاند.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Ihr Fahrrad ist kaputt und Sie brauchen es bis Freitag wieder",
+       "opts": [
+        "Hallenbad Süd: Samstag und Sonntag 9–18 Uhr",
+        "Fahrradwerkstatt Kette: Reparaturen meist in zwei Tagen",
+        "Möbelbörse: jeden Samstag 10–14 Uhr",
+        "Apotheke am Markt: Sonntagsdienst"
+       ],
+       "a": 1,
+       "why": "Werkstatt + Reparatur in zwei Tagen.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie suchen einen Deutschkurs am Abend nach der Arbeit",
+       "opts": [
+        "SV West: Fußball für Erwachsene",
+        "Tierpension Sonnenschein: Betreuung für Katzen",
+        "Sprachschule Lingua: Deutsch A1–B2, montags und mittwochs 18:30–20:00",
+        "Transporter-Verleih Bode: ab 39 Euro pro Tag"
+       ],
+       "a": 2,
+       "why": "Deutschkurs + 18:30 = بعد الخدمة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie möchten gebrauchte Möbel für Ihre neue Wohnung kaufen",
+       "opts": [
+        "Möbelbörse: gebrauchte Schränke, Tische und Stühle, jeden Samstag 10–14 Uhr",
+        "Hallenbad Süd: Familienkarte 12 Euro",
+        "Fahrradwerkstatt Kette: Reparaturen",
+        "Apotheke am Markt: Sonntagsdienst"
+       ],
+       "a": 0,
+       "why": "Möbelbörse = سوق الأثاث المستعمل.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie brauchen jemanden, der während Ihres Urlaubs Ihre Katze versorgt",
+       "opts": [
+        "Sprachschule Lingua: Deutsch am Abend",
+        "Tierpension Sonnenschein: wir betreuen Ihre Katze, auch kurzfristig",
+        "SV West: Fußball für Erwachsene",
+        "Möbelbörse: jeden Samstag"
+       ],
+       "a": 1,
+       "why": "Tierpension = مكان كيعتني بالحيوانات.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie möchten Ihrem Nachbarn beim Umzug helfen und brauchen dafür einen Transporter",
+       "opts": [
+        "Hallenbad Süd: Samstag und Sonntag",
+        "Apotheke am Markt: Sonntagsdienst",
+        "Transporter-Verleih Bode: Transporter ab 39 Euro pro Tag",
+        "Fahrradwerkstatt Kette: Reparaturen in zwei Tagen"
+       ],
+       "a": 2,
+       "why": "Transporter-Verleih = كراء الشاحنات الصغيرة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie suchen eine Dreizimmerwohnung für Ihre Familie",
+       "opts": [
+        "x — keine Anzeige passt",
+        "Möbelbörse: gebrauchte Möbel",
+        "Hallenbad Süd: Familienkarte",
+        "Sprachschule Lingua: Deutschkurse"
+       ],
+       "a": 0,
+       "why": "ما كاينش حتى إعلان على شقة، لهذا x.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie möchten in einem Verein regelmäßig Fußball spielen",
+       "opts": [
+        "Apotheke am Markt: Sonntagsdienst",
+        "SV West: Fußball für Erwachsene, Training dienstags und donnerstags",
+        "Tierpension Sonnenschein: Betreuung",
+        "Transporter-Verleih Bode: ab 39 Euro"
+       ],
+       "a": 1,
+       "why": "Verein + Training = نادي كرة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Es ist Sonntag, Sie brauchen dringend Medikamente",
+       "opts": [
+        "Fahrradwerkstatt Kette: Reparaturen",
+        "Möbelbörse: Samstag 10–14 Uhr",
+        "Apotheke am Markt: Sonntagsdienst von 10 bis 16 Uhr",
+        "SV West: Training dienstags"
+       ],
+       "a": 2,
+       "why": "Sonntagsdienst = خدمة الأحد.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Sie möchten einen Computerkurs für Anfänger besuchen",
+       "opts": [
+        "x — keine Anzeige passt",
+        "Sprachschule Lingua: Deutschkurse A1–B2",
+        "Hallenbad Süd: Familienkarte",
+        "Transporter-Verleih Bode: Transporter"
+       ],
+       "a": 0,
+       "why": "كاين غير دورات ألمانية، ما كاينش حاسوب → x.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      }
+     ],
+     "teile": 3
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine — القواعد والمفردات",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 30,
+     "intro": "جزئين و20 سؤال فبلوك واحد ديال 90 دقيقة مع القراءة. Teil 1: رسالة فيها 10 فراغات (قواعد) — 1,5 نقطة لكل جواب. Teil 2: نص فيه 10 فراغات وكلمات مقترحة (مفردات).",
+     "questions": [
+      {
+       "q": "Teil 1 · Leider kann ich am Freitag nicht ___",
+       "opts": [
+        "kommen",
+        "komme",
+        "kommt"
+       ],
+       "a": 0,
+       "why": "مع können الفعل فالمصدر فآخر الجملة.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Mein Sohn ist krank und ich muss ___ Hause bleiben",
+       "opts": [
+        "in",
+        "zu",
+        "nach"
+       ],
+       "a": 1,
+       "why": "zu Hause bleiben = يبقى فالدار.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Könnten Sie mir bitte die Unterlagen ___?",
+       "opts": [
+        "geschickt",
+        "schicken",
+        "schickt"
+       ],
+       "a": 1,
+       "why": "Könnten Sie + Infinitiv فآخر الجملة.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Ich habe die Unterlagen leider ___ bekommen",
+       "opts": [
+        "noch nicht",
+        "nicht noch",
+        "kein"
+       ],
+       "a": 0,
+       "why": "noch nicht = مازال ما…ش.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Außerdem ___ ich eine Frage zum Vertrag",
+       "opts": [
+        "bin",
+        "habe",
+        "werde"
+       ],
+       "a": 1,
+       "why": "eine Frage haben = عندي سؤال.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · ___ ich den Termin verschieben?",
+       "opts": [
+        "Kann",
+        "Können",
+        "Kannst"
+       ],
+       "a": 0,
+       "why": "مع ich: kann.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Ich habe ___ drei Wochen keine Antwort bekommen",
+       "opts": [
+        "vor",
+        "für",
+        "seit"
+       ],
+       "a": 2,
+       "why": "seit + Dativ = من مدة.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · ___ ich nichts höre, rufe ich Sie an",
+       "opts": [
+        "Als",
+        "Wenn",
+        "Dass"
+       ],
+       "a": 1,
+       "why": "شرط فالمستقبل → wenn.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · ___ Sie bitte kurz zurück",
+       "opts": [
+        "Rufen",
+        "Ruf",
+        "Rief"
+       ],
+       "a": 0,
+       "why": "مع Sie: Rufen Sie … zurück.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Viele ___ — Youssef El Amrani",
+       "opts": [
+        "Gruß",
+        "Grüße",
+        "Grüßen"
+       ],
+       "a": 1,
+       "why": "Viele Grüße = تحياتي.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 2 · Immer mehr Menschen arbeiten ___ zu Hause",
+       "opts": [
+        "zu",
+        "für",
+        "obwohl"
+       ],
+       "a": 0,
+       "why": "zu Hause = فالدار.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Man spart den Weg ___ Büro",
+       "opts": [
+        "zu",
+        "zum",
+        "beim"
+       ],
+       "a": 1,
+       "why": "der Weg zum Büro = الطريق للمكتب (zu + dem).",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · ___ gibt es auch Nachteile",
+       "opts": [
+        "Aber",
+        "Weil",
+        "Einen"
+       ],
+       "a": 0,
+       "why": "تناقض فبداية الجملة → Aber.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Viele fühlen sich allein, ___ sie den ganzen Tag niemanden sehen",
+       "opts": [
+        "obwohl",
+        "weil",
+        "für"
+       ],
+       "a": 1,
+       "why": "السبب → weil + الفعل لآخر الجملة.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Es ist schwierig, nach der Arbeit ___",
+       "opts": [
+        "abschalten",
+        "abzuschalten",
+        "abgeschaltet"
+       ],
+       "a": 1,
+       "why": "Es ist schwierig + zu + Infinitiv: abzuschalten.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Wer zu Hause arbeitet, ___ klare Regeln",
+       "opts": [
+        "braucht",
+        "brauchen",
+        "brauchst"
+       ],
+       "a": 0,
+       "why": "wer = مفرد غائب → braucht.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · … ein eigener Arbeitsplatz, feste Zeiten und ein guter ___ mit Kollegen",
+       "opts": [
+        "Kontakt",
+        "Kommunikation",
+        "Arbeitgeber"
+       ],
+       "a": 0,
+       "why": "Kontakt mit Kollegen = تواصل مع الزملاء.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Manche Firmen erlauben nur ___ Tag pro Woche",
+       "opts": [
+        "ein",
+        "einen",
+        "einem"
+       ],
+       "a": 1,
+       "why": "Akkusativ مذكر: einen Tag.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Studien zeigen, dass die meisten ___ zufrieden sind",
+       "opts": [
+        "Beschäftigten",
+        "Beschäftigte",
+        "Beschäftigter"
+       ],
+       "a": 0,
+       "why": "die meisten Beschäftigten (جمع معروف).",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Wichtig ist, dass die ___ im Team stimmt",
+       "opts": [
+        "Kontakt",
+        "Kommunikation",
+        "Zeit"
+       ],
+       "a": 1,
+       "why": "die Kommunikation stimmt = التواصل مزيان.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      }
+     ],
+     "teile": 2
+    },
+    {
+     "id": "hoeren",
+     "name": "Hören — السمع",
+     "minutes": 30,
+     "type": "listen",
+     "points": 75,
+     "intro": "3 أجزاء و20 سؤال richtig/falsch، حوالي 30 دقيقة. Teil 1: 5 نصوص قصيرة (5 نقط لكل جواب). Teil 2: حوار، 10 جمل (2,5 نقطة). Teil 3: 5 إعلانات (5 نقط). كل سؤال عندو الجملة مكتوبة والسمع ديالها: سمع واختار richtig ولا falsch. فالنموذج هنا كل سؤال عندو المقطع ديالو باش تعاود بلا ما تسمع الحوار كامل.",
+     "questions": [
+      {
+       "q": "Teil 1 · Der Zug nach Hamburg fährt heute von Gleis 9 statt von Gleis 7",
+       "say": "Achtung, eine Durchsage: Der Zug nach Hamburg fährt heute von Gleis neun statt von Gleis sieben.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "statt von Gleis 7 = بلاصة الرصيف 7.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Ihr Termin am Mittwoch muss leider ausfallen",
+       "say": "Guten Tag, hier ist die Praxis Dr. Lang. Ihr Termin am Mittwoch muss leider ausfallen. Wir rufen Sie zurück.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "ausfallen = يتلغى.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Die Bäckerei schließt heute schon um 14 Uhr",
+       "say": "Die Bäckerei schließt heute schon um vierzehn Uhr, morgen sind wir wieder ab sechs Uhr da.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "schon um 14 Uhr = كتسد بكري، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Am Samstag ist der Supermarkt wegen einer Schulung geschlossen",
+       "say": "Am Samstag ist der Supermarkt wegen einer Schulung geschlossen.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "wegen einer Schulung geschlossen = مسدود بسبب تكوين.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Das Schwimmbad öffnet am Montag erst um 12 Uhr",
+       "say": "Das Schwimmbad öffnet am Montag erst um zwölf Uhr, vorher gibt es eine Reinigung.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "erst um 12 = متأخر ماشي بكري.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: اللي كيهدر مع مدرسة لغات؟",
+       "say": "Sprachschule Lingua, guten Tag. Was kann ich für Sie tun?",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "Sprachschule = مدرسة لغات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: باغي دورة فالعشية؟",
+       "say": "Ich interessiere mich für den B1-Kurs am Abend.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "am Abend = فالعشية.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: الدورة كتدوم ثمانية أسابيع؟",
+       "say": "Der Kurs beginnt am achten März und dauert zwölf Wochen.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "zwölf Wochen = 12 أسبوع، ماشي 8.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: الكتوبة كتخلص زيادة على ثمن الدورة؟",
+       "say": "Er kostet zweihundertvierzig Euro, die Bücher sind inklusive.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "inklusive = داخلين فالثمن.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: الدرس مرتين فالأسبوع؟",
+       "say": "Der Unterricht ist montags und donnerstags von achtzehn Uhr dreißig bis zwanzig Uhr.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "montags und donnerstags = جوج أيام.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: الدورة عامرة بلا بلايص؟",
+       "say": "Es sind noch vier Plätze frei.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "vier Plätze frei = مازال 4 بلايص.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: للتسجيل خاصهم رقم التيليفون؟",
+       "say": "Für die Anmeldung brauche ich Ihren Namen und Ihre Telefonnummer.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "Telefonnummer = رقم التيليفون.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: قبل الدورة كاين اختبار؟",
+       "say": "Sie können am Montag vorbeikommen und einen Einstufungstest machen.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "Einstufungstest = اختبار تحديد المستوى.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: الاختبار كيكلف 20 يورو؟",
+       "say": "Der Test dauert etwa zwanzig Minuten und ist kostenlos.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "zwanzig Minuten = 20 دقيقة فالوقت، وkostenlos = بلا فلوس.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · واش صحيح: التأكيد كيجي بالبريد العادي؟",
+       "say": "Ich schicke Ihnen die Bestätigung per E-Mail.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "per E-Mail = بالإيميل ماشي بالبريد.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 3 · واش صحيح: الخط 6 ما كيمشيش اليوم حتى لآخر محطة؟",
+       "say": "Liebe Fahrgäste, wegen Bauarbeiten fährt die Linie sechs heute nur bis zur Haltestelle Rathaus. Bitte nutzen Sie die Buslinie zwölf.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "nur bis zur Haltestelle Rathaus = غير حتى محطة معينة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · واش صحيح: نهار الثلاثاء ما غاديش يكون الما فالصباح؟",
+       "say": "Guten Tag, hier ist die Hausverwaltung. Am Dienstag wird das Wasser von neun bis dreizehn Uhr abgestellt.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "9 حتى 13 = الصباح.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · واش صحيح: الطلبية غادي تتوصل للدار؟",
+       "say": "Ihre Bestellung ist da. Sie können sie ab morgen im Laden abholen. Bringen Sie bitte die Rechnung mit.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "im Laden abholen = كتاخدها من الحانوت.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · واش صحيح: المكتبة مسدودة فالويكاند كامل؟",
+       "say": "Am Freitag bleibt die Bibliothek geschlossen. Am Samstag sind wir wie immer von zehn bis sechzehn Uhr geöffnet.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "السبت محلولة، إذن الجملة غالطة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · واش صحيح: درس الأربعاء ما غاديش يتدار هاد الأسبوع؟",
+       "say": "Der Deutschkurs am Mittwoch fällt diese Woche aus. Der Kurs am Freitag findet wie geplant statt.",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "fällt aus = تلغى.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      }
+     ],
+     "teile": 3
+    },
+    {
+     "id": "schreiben",
+     "name": "Schreiben — الكتابة",
+     "minutes": 30,
+     "type": "write",
+     "points": 45,
+     "intro": "إيميل واحد (informell ولا halbformell) بأربع نقط، 30 دقيقة، 45 نقطة. فtelc كيتقيم على: تغطية النقط الأربعة، التنظيم والتواصل، والصحة اللغوية.",
+     "tasks": [
+      {
+       "id": "b1-w1",
+       "title": "إيميل لمدير الدورة (4 نقط)",
+       "prompt": "كتب إيميل لـ Herr Aydin، مدير مدرسة اللغات. النقط الأربعة: (1) عتذر بلي ما تقدرش تحضر حصة الجمعة، (2) شرح السبب، (3) سول على الواجبات ديال الأسبوع، (4) اقترح موعد باش تلاقى الأستاذ. (80–100 كلمة، سالي بـ Grüße)",
+       "model": "Betreff: Absage für Freitag\n\nSehr geehrter Herr Aydin,\n\nleider kann ich am Freitag nicht am Unterricht teilnehmen. Ich muss an diesem Tag zu einem Termin beim Arzt, weil ich seit einer Woche Rückenschmerzen habe.\n\nKönnten Sie mir bitte schreiben, welche Hausaufgaben wir machen sollen? Ich möchte nichts verpassen.\n\nWäre es möglich, dass ich nächste Woche Dienstag vor dem Unterricht mit Ihnen spreche? Ich hätte um 17 Uhr Zeit.\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+       "redemittel": [
+        "Sehr geehrte/r Frau/Herr …,",
+        "leider kann ich nicht …",
+        "weil ich … muss",
+        "Könnten Sie mir bitte …?",
+        "Wäre es möglich, dass …?",
+        "Vielen Dank im Voraus.",
+        "Mit freundlichen Grüßen"
+       ],
+       "teil": 1,
+       "teilTitle": "Informelle oder halbformelle E-Mail"
+      }
+     ],
+     "teile": 1
     },
     {
      "id": "sprechen",
      "name": "Sprechen — المحادثة",
      "minutes": 15,
      "type": "speak",
-     "intro": "جاوب بصوت عالي، من بعد سمع النموذج وقارن.",
+     "points": 75,
+     "intro": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة مع 20 دقيقة تحضير فامتحان telc الحقيقي. كيتدار بوحدو، ماشي مع الجزء الكتابي (150 دقيقة). هنا كل جزء عندو نموذج جواب وRedemittel.",
      "tasks": [
       {
-       "id": "a1-s1",
-       "title": "الجزء 1: عرّف على راسك",
-       "prompt": "سميتك، عمرك، منين نتا، فين كتسكن، وشنو كتخدم. (5 جمل)",
-       "model": "Ich heiße Youssef El Amrani. Ich bin 24 Jahre alt. Ich komme aus Marokko und wohne in Köln. Ich arbeite als Lagerhelfer. Ich lerne Deutsch."
+       "id": "b1-s1",
+       "title": "Teil 1 · تعرف على الشريك",
+       "prompt": "عرّف على راسك فجملتين، ومن بعد سول الشريك على: البلاد، السكن، الخدمة، وقت الفراغ، وعلاش كيتعلم الألمانية. (5-6 أسئلة)",
+       "model": "Ich heiße Youssef und komme aus Marokko. Ich wohne seit zwei Jahren in Köln und arbeite im Lager. In meiner Freizeit spiele ich Fußball. — Und woher kommst du? Wo wohnst du? Was machst du beruflich? Was machst du in deiner Freizeit? Warum lernst du Deutsch?",
+       "redemittel": [
+        "Ich heiße … und komme aus …",
+        "Ich wohne in …",
+        "Ich arbeite als …",
+        "In meiner Freizeit …",
+        "Und du? Woher kommst du?",
+        "Was machst du beruflich?",
+        "Warum lernst du Deutsch?"
+       ],
+       "teil": 1,
+       "teilTitle": "Einander kennenlernen"
       },
       {
-       "id": "a1-s2",
-       "title": "الجزء 2: سول على معلومات",
-       "prompt": "سول صاحبك 4 أسئلة: الاسم، السكن، اللغة، والمواعيد.",
-       "model": "Wie heißt du? Wo wohnst du? Welche Sprachen sprichst du? Wann hast du Zeit?"
+       "id": "b1-s2",
+       "teil": 2,
+       "teilTitle": "Über ein Thema sprechen",
+       "title": "Teil 2 · Handy im Unterricht: erlauben oder verbieten?",
+       "prompt": "قدم الموضوع فجملة، قول رأيك، عطي حجتين، ومن بعد خاتمة. (حوالي دقيقة ونصف)",
+       "model": "Es geht um die Frage, ob Handys im Unterricht erlaubt sein sollten. Meiner Meinung nach sollte man Handys nur für Aufgaben benutzen. Einerseits kann man mit dem Handy Wörter übersetzen und Informationen suchen, andererseits stören Nachrichten den Unterricht. Ich finde, dass klare Regeln besser sind als ein totales Verbot. Deshalb wäre mein Vorschlag: Handys in der Pause, aber nicht während des Unterrichts.",
+       "redemittel": [
+        "Es geht um die Frage, ob …",
+        "Meiner Meinung nach …",
+        "Einerseits … andererseits …",
+        "Ich finde, dass …",
+        "Deshalb wäre mein Vorschlag …"
+       ]
       },
       {
-       "id": "a1-s3",
-       "title": "الجزء 3: طلبات",
-       "prompt": "طلب 3 حوايج بأدب: تحل التاقة، تعاود الجملة، وتعطيك الستيلو.",
-       "model": "Könnten Sie bitte das Fenster öffnen? Können Sie das bitte wiederholen? Könnten Sie mir einen Stift geben?"
+       "id": "b1-s3",
+       "teil": 3,
+       "teilTitle": "Gemeinsam etwas planen",
+       "title": "Teil 3 · حفلة نهاية الدورة",
+       "prompt": "خططو مع الشريك حفلة نهاية الدورة: إيمتى وفين، شنو ناكلو، شحال الفلوس لكل واحد، وشكون كيجيب شنو. خاصكم توصلو لاتفاق فالأخير.",
+       "model": "Also, wir planen eine Party zum Kursende. Wann passt es dir besser, am Freitag oder am Samstag? — Am Samstag wäre gut. Sollen wir in der Schule feiern oder im Park? — Ich würde lieber im Park feiern. Was essen wir? Jeder bringt etwas mit. Ich kann einen Salat machen. — Und was trinken wir? Wir könnten Getränke teilen, jeder zahlt fünf Euro. — Einverstanden. Dann schreiben wir die Einladung am Montag.",
+       "redemittel": [
+        "Wann passt es dir besser?",
+        "Sollen wir …?",
+        "Ich würde lieber …",
+        "Was hältst du davon?",
+        "Einverstanden.",
+        "Dann machen wir es so."
+       ]
       }
-     ]
+     ],
+     "teile": 3
     }
    ],
-   "items": 26
+   "format": "b1"
   },
   {
-   "id": "telc-a2",
-   "level": "a2",
-   "title": "نموذج امتحان telc A2",
-   "sub": "Deutsch A2 · telc Deutsch A2",
-   "desc": "امتحان تجريبي بمستوى A2: نصوص أطول، سمع، قواعد، كتابة رسمية، ومحادثة.",
-   "duration": 70,
+   "id": "telc-b2",
+   "level": "b2",
+   "title": "نموذج امتحان telc B2",
+   "sub": "Deutsch B2 · telc Deutsch B2",
+   "desc": "امتحان تجريبي بنفس بنية telc Deutsch B2: Leseverstehen 3 Teile (20 سؤال، 75 نقطة)، Sprachbausteine 2 Teile (20 سؤال، 30 نقطة)، Hören 3 Teile (20 سؤال، 75 نقطة)، Schreiben إيميل نصف رسمي 150 كلمة (45 نقطة)، Sprechen 3 Teile (75 نقطة). المجموع 300 نقطة: 225 كتابي و75 شفوي، والنجاح بـ60% فكل جزء على حدة (135/225 و45/75). 90 دقيقة للقراءة والقواعد بلا راحة، 20 دقيقة للسمع، 30 للكتابة، و15 للمحادثة + 20 تحضير.",
+   "duration": 140,
+   "items": 60,
+   "total": 300,
+   "pass": 180,
    "parts": [
     {
      "id": "lesen",
      "name": "Lesen — القراءة",
-     "minutes": 30,
      "type": "mcq",
-     "intro": "اقرا وجاوب. عندك 30 دقيقة.",
+     "minutes": 55,
+     "points": 75,
+     "teile": 3,
+     "intro": "Leseverstehen: 3 Teile، 20 سؤال، 75 نقطة. فـ telc عندك 90 دقيقة للقراءة والقواعد مع بعضاهم بلا راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقط لكل واحد): Zuordnung — اقرا كل نص قصير واختار العنوان اللي كيعطي الفكرة العامة. Teil 2 (5 أسئلة، 5 نقط لكل واحد): Detailverstehen — اقرا هاد المقال (بالألمانية) ثم أجب على الأسئلة 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩ Teil 3 (10 أسئلة، 2.5 نقط لكل واحد): Selektives Verstehen — 10 حالات و4 عروض: A) Deutsch für den Beruf، مرتين فالسيمانة بالليل، B2، أونلاين. B) Bewerbungstraining، السبت من 9 حتى 15، مع مراجعة السيرة الذاتية. C) Computerkurs für Einsteiger، الصباح، 4 أسابيع، مجاني. D) Präsentieren auf Deutsch، نهاية السيمانة، للمتقدمين، 90 يورو.",
      "questions": [
       {
-       "q": "«Sehr geehrte Frau Weber, leider muss ich unseren Termin am Donnerstag absagen. Ich bin krank.» علاش لغى الموعد؟",
+       "q": "Teil 1 · Globalverstehen — اقرا: «Ab dem 1. März fährt die Buslinie 5 nur noch alle zwanzig Minuten. Grund sind Bauarbeiten an der Haltestelle Rathaus. Fahrgäste sollten zwanzig Minuten mehr Zeit einplanen.» — أي عنوان كيمشي؟",
        "opts": [
-        "حيت مريض",
-        "حيت مسافر",
-        "حيت مشغول فالخدمة"
+        "Neue Buslinie startet im März",
+        "Bauarbeiten: Linie 5 fährt seltener",
+        "Haltestelle Rathaus wird geschlossen"
+       ],
+       "a": 1,
+       "why": "النص: الباص غادي يمر كل عشرين دقيقة بسبب الأشغال. العنوان الثاني هو الوحيد اللي كيجمع السبب والنتيجة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرا: «Die Stadtbibliothek ist ab Montag auch sonntags von 10 bis 16 Uhr geöffnet. Der Lesesaal bleibt am Sonntag jedoch geschlossen.» — أي عنوان كيمشي؟",
+       "opts": [
+        "Bibliothek öffnet sonntags — Lesesaal bleibt zu",
+        "Bibliothek schließt am Wochenende",
+        "Lesesaal ab Montag länger offen"
        ],
        "a": 0,
-       "why": "krank = مريض."
+       "why": "المكتبة كتحل الأحد، ولكن قاعة القراءة مسدودة: العنوان الأول كيقول الجوج.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "«Die Wohnung ist ab 1. März frei. Die Miete beträgt 720 Euro warm.» إيمتى تقدر تسكن؟",
+       "q": "Teil 1 · Globalverstehen — اقرا: «Wir suchen ab sofort eine Aushilfe für unser Café: 12 Stunden pro Woche, vor allem am Wochenende. Erfahrung ist nicht nötig, gute Deutschkenntnisse sind wichtig.» — أي عنوان كيمشي؟",
        "opts": [
-        "من فاتح ماي",
-        "من فاتح مارس",
-        "دابا"
+        "Vollzeitstelle im Café",
+        "Praktikum mit Vorerfahrung",
+        "Aushilfe im Café gesucht, vor allem am Wochenende"
+       ],
+       "a": 2,
+       "why": "12 ساعة فالسيمانة ماشي full time، والخبرة ماشي ضرورية.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرا: «Wegen einer defekten Heizung bleibt die Turnhalle der Schule bis Freitag geschlossen. Der Sportunterricht findet im Freien statt, sofern das Wetter es zulässt.» — أي عنوان كيمشي؟",
+       "opts": [
+        "Sportunterricht fällt bis Freitag aus",
+        "Halle geschlossen: Sport findet draußen statt",
+        "Neue Turnhalle wird gebaut"
        ],
        "a": 1,
-       "why": "ab 1. März = من فاتح مارس."
+       "why": "الحصة ماشي ملغية، غير تبدلت البلاصة. النص كيقول im Freien.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "«Bitte beachten Sie: Die Praxis ist am Freitag geschlossen.» شنو خاصك تعرف؟",
+       "q": "Teil 1 · Globalverstehen — اقرا: «Unsere Praxis ist vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen wenden Sie sich bitte an die Notfallpraxis am Krankenhaus.» — أي عنوان كيمشي؟",
        "opts": [
-        "العيادة تبدلت",
-        "العيادة مسدودة نهار الجمعة",
-        "العيادة محلولة نهار الجمعة"
-       ],
-       "a": 1,
-       "why": "geschlossen = مسدودة."
-      },
-      {
-       "q": "«Ich habe mich für den Kurs angemeldet und die Bestätigung per E-Mail bekommen.» شنو توصل؟",
-       "opts": [
-        "التذكرة",
-        "تأكيد بالإيميل",
-        "الفاتورة"
-       ],
-       "a": 1,
-       "why": "Bestätigung = تأكيد."
-      },
-      {
-       "q": "«Der Zug fällt heute aus. Bitte nutzen Sie den Bus.» شنو وقع؟",
-       "opts": [
-        "الطرين تلغى",
-        "الباص تلغى",
-        "الطرين تأخر"
+        "Praxis geschlossen — Notfallpraxis im Krankenhaus",
+        "Praxis zieht ins Krankenhaus",
+        "Neue Öffnungszeiten ab Januar"
        ],
        "a": 0,
-       "why": "ausfallen = يتلغى."
+       "why": "العيادة مسدودة، والحالات المستعجلة كتمشي لعيادة المستعجلات.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "«Sie sollten sich zwei Tage ausruhen und viel trinken.» شنو النصيحة؟",
+       "q": "Teil 2 · Detailverstehen — Wie viele Beschäftigte möchten mindestens zwei Tage pro Woche zu Hause arbeiten?",
        "opts": [
-        "ما يشربش",
-        "يرتاح ويشرب بزاف",
-        "يخدم جوج أيام"
+        "48 Prozent",
+        "68 Prozent",
+        "86 Prozent"
        ],
        "a": 1,
-       "why": "sich ausruhen = يرتاح."
+       "why": "النص: 68 Prozent.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
       },
       {
-       "q": "«Die Kaution beträgt drei Monatsmieten.» شحال الضمان؟",
+       "q": "Teil 2 · Detailverstehen — Welches Problem nennen fast die Hälfte der Firmen?",
        "opts": [
-        "3 أسابيع",
-        "3 شهور كراء",
-        "شهر واحد"
+        "die Einarbeitung neuer Kollegen",
+        "die Kosten für Büroräume",
+        "die technische Ausstattung"
+       ],
+       "a": 0,
+       "why": "النص: Schwierigkeiten, neue Kollegen einzuarbeiten.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Warum lernen Berufsanfänger im Büro schneller?",
+       "opts": [
+        "Weil sie dort mehr Kontrolle haben.",
+        "Weil Fragen nebenbei beantwortet werden.",
+        "Weil sie dort länger arbeiten."
        ],
        "a": 1,
-       "why": "Kaution = ضمان."
+       "why": "النص: weil Fragen nebenbei beantwortet werden.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
       },
       {
-       "q": "«Ich bewerbe mich um die Stelle als Verkäufer.» شنو كيدير؟",
+       "q": "Teil 2 · Detailverstehen — Was empfehlen die Autoren der Studie?",
        "opts": [
-        "كيشري منصب",
-        "كيقدم على منصب",
-        "كيلغي منصب"
+        "Eine Mischung aus Homeoffice und Büro.",
+        "Nur noch Homeoffice.",
+        "Eine kürzere Arbeitswoche."
+       ],
+       "a": 0,
+       "why": "النص: eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Was ist laut Text entscheidend?",
+       "opts": [
+        "Die Zahl der Homeoffice-Tage.",
+        "Klare Regeln für die Erreichbarkeit.",
+        "Die Größe des Büros."
        ],
        "a": 1,
-       "why": "sich bewerben um = يقدم على."
+       "why": "النص: nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
       },
       {
-       "q": "«Das Paket konnte nicht zugestellt werden. Bitte holen Sie es in der Filiale ab.» شنو خاصك تدير؟",
+       "q": "Teil 3 · Selektives Verstehen — Sie arbeiten tagsüber und möchten abends Deutsch für den Beruf lernen.",
        "opts": [
-        "تعيط للشرطة",
-        "تتسنى فالحم",
-        "تمشي تاخدو من الفرع"
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "A: بالليل + Deutsch für den Beruf.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie brauchen Hilfe beim Lebenslauf und haben nur am Samstag Zeit.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 1,
+       "why": "B: السبت + مراجعة السيرة الذاتية.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie haben noch nie einen Computer benutzt und wenig Geld.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
        "a": 2,
-       "why": "abholen = ياخد من البلاصة."
+       "why": "C: للمبتدئين + مجاني.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
       },
       {
-       "q": "«Wir suchen eine Person mit Erfahrung im Lager und Führerschein.» شنو خاص؟",
+       "q": "Teil 3 · Selektives Verstehen — Sie müssen bald vor Kunden präsentieren und sprechen schon sehr gut Deutsch.",
        "opts": [
-        "شهادة جامعية",
-        "لغة إنجليزية فقط",
-        "تجربة ورخصة"
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 3,
+       "why": "D: للعروض + للمتقدمين.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie suchen einen kostenlosen Kurs, der vormittags stattfindet.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
        "a": 2,
-       "why": "Führerschein = رخصة السياقة."
+       "why": "C: مجاني + فالصباح.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten online lernen, zweimal pro Woche, nach der Arbeit.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "A: أونلاين + مرتين فالسيمانة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie wollen in kurzer Zeit lernen, wie man sich richtig bewirbt.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 1,
+       "why": "B: تدريب على الترشح فنهار واحد.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten Ihre Präsentationstechnik verbessern; das Geld ist Ihnen egal.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 3,
+       "why": "D: تقنيات العرض، والثمن ماشي مشكل.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie haben Angst vor dem Computer und möchten die Grundlagen lernen.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 2,
+       "why": "C: Grundlagen للمبتدئين.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten Deutsch auf B2-Niveau üben, aber nicht am Wochenende.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "A: B2 + أيام السيمانة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine — القواعد والمعجم",
+     "type": "mcq",
+     "minutes": 35,
+     "points": 30,
+     "teile": 2,
+     "intro": "Teil 1: 10 أسئلة قواعد (10 نقاط، 1.5 لكل سؤال). Teil 2: رسالة فيها 10 فراغات، اختار الكلمة المناسبة لكل فراغ (10 نقاط). الرسالة: «Sehr geehrte Frau Berger, am 3. Mai habe ich bei Ihnen den Online-Kurs Deutsch im Beruf gebucht. Leider (1) … der Kurs nicht wie beschrieben. Die Lernplattform war an drei Abenden nicht (2) …, und die Tutorin hat auf meine Fragen erst nach einer Woche (3) …. Außerdem (4) … die versprochenen Materialien, obwohl sie in der Anzeige ausdrücklich genannt (5) …. Ich habe den Kurs (6) … der zweiten Woche abgebrochen. Da die Leistung nicht erbracht wurde, (7) … ich den Vertrag hiermit und bitte um Rückzahlung der Gebühr. (8) … Sie mir bitte bis Ende des Monats schriftlich bestätigen, dass der Vertrag aufgehoben ist. Andernfalls (9) … ich mich an die Verbraucherzentrale wenden. Ich (10) … Ihnen für eine schnelle Antwort. Mit freundlichen Grüßen, Yara Benali»",
+     "questions": [
+      {
+       "q": "Teil 1 · Grammatik — السؤال 1: «Wenn ich mehr Zeit ___, würde ich den Kurs machen.»",
+       "opts": [
+        "hätte",
+        "hatte",
+        "habe"
+       ],
+       "a": 0,
+       "why": "الشرط غير الواقعي: wenn + hätte.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 2: «Die Unterlagen müssen bis Freitag ___ werden.»",
+       "opts": [
+        "einreichen",
+        "eingereicht",
+        "eingereichen"
+       ],
+       "a": 1,
+       "why": "Passiv mit Modalverb: Partizip II + werden.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 3: «Das ist der Kollege, ___ ich das Projekt besprochen habe.»",
+       "opts": [
+        "mit dem",
+        "mit den",
+        "dem"
+       ],
+       "a": 0,
+       "why": "besprechen mit + Dativ، والمذكر = mit dem.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 4: «___ die Preise gestiegen sind, kaufen die Kunden weiter.»",
+       "opts": [
+        "Trotzdem",
+        "Obwohl",
+        "Deshalb"
+       ],
+       "a": 1,
+       "why": "الفعل فالأخير = obwohl.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 5: «Sie sagte, sie ___ keine Zeit.»",
+       "opts": [
+        "hat",
+        "hätte",
+        "habe"
+       ],
+       "a": 2,
+       "why": "النقل غير المباشر: Konjunktiv I = habe.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 6: «Wir suchen eine ___ Mitarbeiterin.»",
+       "opts": [
+        "qualifizierten",
+        "qualifiziert",
+        "qualifizierte"
+       ],
+       "a": 2,
+       "why": "مؤنث، Nominativ، بعد eine = qualifizierte.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 7: «___ der schlechten Zahlen bleibt der Plan unverändert.»",
+       "opts": [
+        "Trotz",
+        "Trotzdem",
+        "Wegen dem"
+       ],
+       "a": 0,
+       "why": "trotz + Genitiv = رغم.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 8: «Die ___ Mieten belasten viele Familien.»",
+       "opts": [
+        "steigenden",
+        "gestiegenen",
+        "steigende"
+       ],
+       "a": 0,
+       "why": "Partizip I + en للجمع.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 9: «Nach ___ der Daten erhalten Sie den Bescheid.»",
+       "opts": [
+        "prüfen",
+        "Prüfung",
+        "geprüft"
+       ],
+       "a": 1,
+       "why": "بعد nach كيجي اسم: die Prüfung.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 1 · Grammatik — السؤال 10: «Er arbeitet weiter, ohne eine Pause zu ___.»",
+       "opts": [
+        "macht",
+        "gemacht",
+        "machen"
+       ],
+       "a": 2,
+       "why": "ohne … zu + Infinitiv فالأخير.",
+       "teil": 1,
+       "teilTitle": "Grammatik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (1): «Leider ___ der Kurs nicht wie beschrieben.»",
+       "opts": [
+        "verliefen",
+        "verlief",
+        "verlaufen"
+       ],
+       "a": 1,
+       "why": "der Kurs مفرد، والماضي: verlief.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (2): «Die Lernplattform war an drei Abenden nicht ___.»",
+       "opts": [
+        "erreichbar",
+        "erreichen",
+        "erreichbare"
+       ],
+       "a": 0,
+       "why": "erreichbar = متاح/يمكن الوصول ليه، وبلا نهاية هنا.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (3): «… hat auf meine Fragen erst nach einer Woche ___.»",
+       "opts": [
+        "beantwortet",
+        "geantwortet",
+        "geantworten"
+       ],
+       "a": 1,
+       "why": "auf Fragen antworten ← hat … geantwortet.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (4): «Außerdem ___ die versprochenen Materialien.»",
+       "opts": [
+        "fehlte",
+        "fehlten",
+        "fehlen"
+       ],
+       "a": 1,
+       "why": "die Materialien جمع، والماضي: fehlten.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (5): «… obwohl sie in der Anzeige ausdrücklich genannt ___.»",
+       "opts": [
+        "worden",
+        "wurden",
+        "werden"
+       ],
+       "a": 1,
+       "why": "Passiv Präteritum: genannt wurden.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (6): «Ich habe den Kurs ___ der zweiten Woche abgebrochen.»",
+       "opts": [
+        "seit",
+        "nach",
+        "vor"
+       ],
+       "a": 1,
+       "why": "من بعد الأسبوع الثاني = nach der zweiten Woche.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (7): «… ___ ich den Vertrag hiermit und bitte um Rückzahlung.»",
+       "opts": [
+        "widerrufen",
+        "widerrief",
+        "widerrufe"
+       ],
+       "a": 2,
+       "why": "المضارع، 1. Person: widerrufe.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (8): «___ Sie mir bitte bis Ende des Monats bestätigen, dass …»",
+       "opts": [
+        "Können",
+        "Könnten",
+        "Konnten"
+       ],
+       "a": 1,
+       "why": "طلب مهذب: Könnten.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (9): «Andernfalls ___ ich mich an die Verbraucherzentrale wenden.»",
+       "opts": [
+        "würde",
+        "wurde",
+        "werde"
+       ],
+       "a": 2,
+       "why": "المستقبل/النية: werde … wenden.",
+       "teil": 2,
+       "teilTitle": "Lexik"
+      },
+      {
+       "q": "Teil 2 · Lexik — الفراغ (10): «Ich ___ Ihnen für eine schnelle Antwort.»",
+       "opts": [
+        "bedanke",
+        "danke",
+        "dankte"
+       ],
+       "a": 1,
+       "why": "jemandem danken = danke Ihnen (بلا sich).",
+       "teil": 2,
+       "teilTitle": "Lexik"
       }
      ]
     },
     {
      "id": "hoeren",
      "name": "Hören — السمع",
-     "minutes": 20,
      "type": "listen",
-     "intro": "سمع وجاوب. كل جملة كتسمعها جوج مرات.",
+     "minutes": 20,
+     "points": 75,
+     "teile": 3,
+     "intro": "3 Teile، 20 سؤال، 75 نقطة، حوالي 20 دقيقة. Teil 1: 5 رسائل قصيرة (5 نقط لكل واحدة). Teil 2: 10 جمل من حوار (2.5 نقط). Teil 3: 5 جمل من عرض (5 نقط). فـ telc كتسمع النص مرتين متتابعتين؛ هنا كل سؤال عندو زر الصوت، سمعو وتقدر تعاود. قرر: richtig ولا falsch.",
      "questions": [
       {
-       "q": "سمع واختار: شنو خاصك تدير؟",
-       "say": "Bitte rufen Sie mich morgen zwischen neun und elf Uhr zurück.",
+       "q": "Teil 1 · Globalverstehen — الموعد نهار الخميس غادي يتدار كيفما كان مخطط.",
+       "say": "Guten Tag, hier ist die Praxis Doktor Weber. Ihr Termin am Donnerstag um zehn Uhr muss leider verschoben werden. Wir hätten noch Freitag um vierzehn Uhr dreißig frei.",
        "opts": [
-        "تعيط ليه غدا الصباح",
-        "تعيط ليه اليوم",
-        "تمشي عندو"
-       ],
-       "a": 0,
-       "why": "zurückrufen = يعاود يعيط."
-      },
-      {
-       "q": "سمع واختار: فين الموعد؟",
-       "say": "Der Termin ist im Bürgeramt, Zimmer 204, zweiter Stock.",
-       "opts": [
-        "المدرسة، الطابق 2",
-        "المستشفى، بيت 204",
-        "الإدارة، بيت 204"
-       ],
-       "a": 2,
-       "why": "Bürgeramt = إدارة المواطن."
-      },
-      {
-       "q": "سمع واختار: شنو المشكل؟",
-       "say": "Die Heizung funktioniert nicht. Können Sie einen Techniker schicken?",
-       "opts": [
-        "الباب محلول",
-        "التاقة مهرسة",
-        "الشوفاج ما كيخدمش"
-       ],
-       "a": 2,
-       "why": "Heizung = شوفاج."
-      },
-      {
-       "q": "سمع واختار: شحال من شخص؟",
-       "say": "Die Führung ist für maximal zwölf Personen.",
-       "opts": [
-        "20",
-        "2",
-        "12"
-       ],
-       "a": 2,
-       "why": "zwölf = 12."
-      },
-      {
-       "q": "سمع واختار: إيمتى كتسالي الخدمة؟",
-       "say": "Meine Arbeitszeit ist von acht bis sechzehn Uhr dreißig.",
-       "opts": [
-        "16:30",
-        "8:30",
-        "18:30"
-       ],
-       "a": 0,
-       "why": "sechzehn Uhr dreißig = 16:30."
-      },
-      {
-       "q": "سمع واختار: شنو كيقترح؟",
-       "say": "Wir könnten den Termin auf Montag verschieben.",
-       "opts": [
-        "يلغيو الموعد",
-        "يبدلو البلاصة",
-        "يأجلو الموعد للاثنين"
-       ],
-       "a": 2,
-       "why": "verschieben = يأجل."
-      },
-      {
-       "q": "سمع واختار: شنو خاصك تجيب؟",
-       "say": "Bringen Sie bitte Ihre Versichertenkarte mit.",
-       "opts": [
-        "الوصفة",
-        "الباسبور",
-        "كارت التأمين"
-       ],
-       "a": 2,
-       "why": "Versichertenkarte = كارت التأمين."
-      },
-      {
-       "q": "سمع واختار: شحال الكراء؟",
-       "say": "Die Miete kostet siebenhundertzwanzig Euro warm.",
-       "opts": [
-        "720",
-        "270",
-        "702"
-       ],
-       "a": 0,
-       "why": "siebenhundertzwanzig = 720."
-      }
-     ]
-    },
-    {
-     "id": "sprachbausteine",
-     "name": "Sprachbausteine — القواعد",
-     "minutes": 10,
-     "type": "mcq",
-     "intro": "اختار الكلمة الصحيحة.",
-     "questions": [
-      {
-       "q": "Ich habe ___ zwei Jahren Erfahrung im Lager.",
-       "opts": [
-        "seit",
-        "für",
-        "vor"
-       ],
-       "a": 0,
-       "why": "seit + مدة مستمرة."
-      },
-      {
-       "q": "Wenn ich Zeit ___, komme ich mit.",
-       "opts": [
-        "haben",
-        "hat",
-        "habe"
-       ],
-       "a": 2,
-       "why": "ich habe."
-      },
-      {
-       "q": "Das ist der Mann, ___ neben mir wohnt.",
-       "opts": [
-        "dem",
-        "der",
-        "den"
+        "richtig — صحيح",
+        "falsch — غالط"
        ],
        "a": 1,
-       "why": "فاعل → der."
+       "why": "التعريف كيقول: muss leider verschoben werden، إذن ما غاديش يتدار كيفما كان.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "Ich freue mich ___ deinen Besuch.",
+       "q": "Teil 1 · Globalverstehen — القطار كيخرج من رصيف آخر غير اللي كان مخطط.",
+       "say": "Achtung, eine Durchsage: Der Zug nach Hamburg fährt heute von Gleis acht statt von Gleis drei.",
        "opts": [
-        "auf",
-        "über",
-        "für"
+        "richtig — صحيح",
+        "falsch — غالط"
        ],
        "a": 0,
-       "why": "sich freuen auf = يتشوق لـ."
+       "why": "statt von Gleis drei = عوض الرصيف ثلاثة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "___ ich krank war, bin ich zu Hause geblieben.",
+       "q": "Teil 1 · Globalverstehen — سارة غادي تتأخر حيت فوتات الباص.",
+       "say": "Hallo Youssef, ich bin es, Sara. Ich komme heute zehn Minuten später, weil die Straßenbahn nicht fährt.",
        "opts": [
-        "Aber",
-        "Denn",
-        "Weil"
-       ],
-       "a": 2,
-       "why": "weil + فعل فآخر الجملة."
-      },
-      {
-       "q": "Sie sollten ___ Arzt gehen.",
-       "opts": [
-        "zum",
-        "zur",
-        "im"
-       ],
-       "a": 0,
-       "why": "der Arzt → zum."
-      },
-      {
-       "q": "Ich bin ___ dem Bus gekommen.",
-       "opts": [
-        "von",
-        "mit",
-        "in"
+        "richtig — صحيح",
+        "falsch — غالط"
        ],
        "a": 1,
-       "why": "mit + Dativ."
+       "why": "السبب هو الترامواي ماشي الباص.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
       },
       {
-       "q": "Könnten Sie mir bitte ___?",
+       "q": "Teil 1 · Globalverstehen — غدا المحل غادي يبقى محلول أكثر من اليوم.",
+       "say": "Liebe Kunden, unser Geschäft schließt heute bereits um achtzehn Uhr. Morgen sind wir wie gewohnt bis zwanzig Uhr geöffnet.",
        "opts": [
-        "helfen",
-        "geholfen",
-        "hilfst"
+        "richtig — صحيح",
+        "falsch — غالط"
        ],
        "a": 0,
-       "why": "مع modal: المصدر فآخر الجملة."
+       "why": "اليوم كيسد فـ18:00، وغدا حتى 20:00.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — التكوين ديال السبت تلغى.",
+       "say": "Die Fortbildung am Samstag findet nicht im Schulungsraum, sondern online statt. Den Link bekommen Sie per E-Mail.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "ما تلغاش، غير تبدلت البلاصة: أونلاين.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الشخص كيخدم وكيتعلم فحال فحال.",
+       "say": "Ich arbeite seit drei Jahren in der Logistik, und ich mache gleichzeitig eine Fortbildung.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "gleichzeitig = فنفس الوقت.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — التكوين غالي بزاف.",
+       "say": "Die Fortbildung ist nicht teuer, aber sie kostet viel Zeit. Ich lerne jeden Abend zwei Stunden.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "nicht teuer = ماشي غالي، ولكن كياخد وقت.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — المدير كيعاونو.",
+       "say": "Mein Chef unterstützt mich: Ich darf an zwei Tagen früher gehen.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "unterstützt mich = كيعاوني.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — فالبداية كان كلشي ساهل.",
+       "say": "Am Anfang war es schwierig, aber jetzt habe ich einen festen Plan.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "Am Anfang war es schwierig = فالبداية كان صعيب.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الامتحان كيتدار غير مرة وحدة.",
+       "say": "Ich mache die Prüfung im März. Wenn ich sie nicht bestehe, kann ich sie im Juni wiederholen.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "wiederholen = يقدر يعاود فـيونيو.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الشغل فالدار مقسوم بين الجوج.",
+       "say": "Meine Frau arbeitet auch, deshalb teilen wir die Hausarbeit.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "teilen wir die Hausarbeit = كيتقاسمو الشغل.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الشخص كينعس بالكفاية.",
+       "say": "Ich schlafe leider nur sechs Stunden, das möchte ich ändern.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "nur sechs Stunden + leider = ماشي كافي.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الشخص باغي مسؤولية أكبر فالمستقبل.",
+       "say": "Für die Zukunft plane ich, mich als Teamleiter zu bewerben.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "sich als Teamleiter bewerben = يترشح لمسؤول فريق.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — العائلة عاوناتو.",
+       "say": "Ohne die Unterstützung meiner Familie hätte ich das nicht geschafft.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "ohne die Unterstützung … hätte ich das nicht geschafft = العائلة عاوناتو.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — كينصح يبدا بالامتحان قبل الدورة.",
+       "say": "Ich würde jedem empfehlen, erst mit dem Kurs anzufangen und dann die Prüfung zu buchen.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "erst mit dem Kurs, dann die Prüfung = العكس.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — الفريق كبر.",
+       "say": "Unser Projekt hat vor zwei Jahren mit fünf Personen angefangen. Heute arbeiten zwölf Kollegen daran.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "من 5 لـ12 = كبر.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — أكبر مشكل كان الفلوس.",
+       "say": "Das größte Problem war nicht das Geld, sondern die Kommunikation zwischen den Abteilungen.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "nicht das Geld, sondern die Kommunikation.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — الاجتماعات المنتظمة نقصات الأخطاء.",
+       "say": "Seit wir jede Woche ein kurzes Treffen machen, sind die Fehler deutlich weniger geworden.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "die Fehler sind deutlich weniger geworden.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — التكاليف نقصت.",
+       "say": "Die Kunden sind zufriedener, aber die Kosten sind leider um zehn Prozent gestiegen.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "gestiegen = طلعو، ماشي نقصو.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — المشروع غادي يتوسع لمدن أخرى.",
+       "say": "Im nächsten Jahr wollen wir das Projekt auf zwei weitere Städte ausweiten.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "auf zwei weitere Städte ausweiten = يتوسع لمدينتين أخرين.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen"
       }
      ]
     },
     {
      "id": "schreiben",
      "name": "Schreiben — الكتابة",
-     "minutes": 20,
      "type": "write",
-     "intro": "رسالة رسمية قصيرة. قارن من بعد بالنموذج.",
+     "minutes": 30,
+     "points": 45,
+     "teile": 1,
+     "intro": "جزء واحد: إيميل نصف رسمي (150 كلمة تقريباً) · 45 نقطة",
      "tasks": [
       {
-       "id": "a2-w1",
-       "title": "رسالة رسمية للمالك",
-       "prompt": "كتب رسالة رسمية للمالك: الشوفاج ما كيخدمش من ثلاثة أيام، وطلب منو يجيب تقني. (4-5 جمل، بلا أخطاء فالتحية)",
-       "model": "Sehr geehrter Herr Weber,\nleider funktioniert die Heizung in meiner Wohnung seit drei Tagen nicht. Es ist sehr kalt. Könnten Sie bitte einen Techniker schicken?\nMit freundlichen Grüßen\nYoussef El Amrani",
+       "id": "b2-w1",
+       "title": "المهمة 1: شكاية لمدرسة لغات",
+       "prompt": "كتبتي دورة ألمانية أونلاين فمدرسة «Sprachschule Aktiv»، والدورة ما كانتش بحال ما وصفوها. كتب شكاية للمسؤولة (Frau Berger) وتناول هاد النقط: (1) علاش اخترتي هاد الدورة بالضبط، (2) شنو المشاكل اللي وقعو بالتفصيل، (3) شنو كتطلب دابا. زيد نقطة ديالك إلا بغيت. 150 كلمة على الأقل، ونسي التحية والموضوع والختام.",
+       "model": "Betreff: Beschwerde über den Online-Kurs «Deutsch im Beruf»\n\nSehr geehrte Frau Berger,\n\nam 3. Mai habe ich bei Ihnen den Online-Kurs «Deutsch im Beruf» gebucht. Ich habe mich für Ihr Angebot entschieden, weil der Unterricht abends stattfindet und ich tagsüber arbeite. Außerdem hat mich die Beschreibung mit kleinen Gruppen überzeugt.\n\nLeider entsprach der Kurs nicht der Beschreibung. Die Lernplattform war an drei Abenden nicht erreichbar. Auf meine Fragen im Forum hat die Tutorin erst nach einer Woche reagiert, und die angekündigten Materialien fehlen bis heute. In der dritten Woche saßen statt acht Personen plötzlich über zwanzig im virtuellen Raum.\n\nIch habe den Kurs deshalb nach der zweiten Woche abgebrochen und bitte Sie, mir die Gebühr von 240 Euro zurückzuzahlen. Bitte bestätigen Sie mir bis Ende des Monats schriftlich, dass der Vertrag aufgehoben ist.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
        "redemittel": [
-        "Sehr geehrte/r …",
-        "leider …",
-        "seit drei Tagen",
-        "Könnten Sie bitte …?",
+        "Betreff: Beschwerde über …",
+        "Sehr geehrte Frau …",
+        "Ich habe mich für … entschieden, weil …",
+        "Leider entsprach … nicht der Beschreibung.",
+        "Ich bitte Sie, …",
+        "Bitte bestätigen Sie mir bis …",
         "Mit freundlichen Grüßen"
-       ]
-      },
-      {
-       "id": "a2-w2",
-       "title": "اعتذار على موعد",
-       "prompt": "كتب للمكتب: ما تقدرش تجي للموعد نهار الخميس، وطلب موعد جديد.",
-       "model": "Guten Tag,\nleider kann ich meinen Termin am Donnerstag nicht wahrnehmen, weil ich arbeiten muss. Könnten Sie mir einen neuen Termin geben? Am Montag habe ich Zeit.\nMit freundlichen Grüßen\nYoussef El Amrani",
-       "redemittel": [
-        "leider kann ich … nicht wahrnehmen",
-        "weil …",
-        "Könnten Sie …?",
-        "Mit freundlichen Grüßen"
-       ]
+       ],
+       "teil": 1,
+       "teilTitle": "Halbformelle E-Mail",
+       "points": 45
       }
      ]
     },
     {
      "id": "sprechen",
      "name": "Sprechen — المحادثة",
-     "minutes": 15,
      "type": "speak",
-     "intro": "جاوب بصوت عالي، وسجل راسك باش تسمع الفرق.",
+     "minutes": 15,
+     "points": 75,
+     "teile": 3,
+     "intro": "3 Teile، 75 نقطة (25 لكل جزء)، حوالي 15 دقيقة + 20 دقيقة تحضير فـ telc. Teil 1: تحكي على تجربة (~1.5 دقيقة) ومن بعد كتجاوب على أسئلة الشريك. Teil 2: كتلخص نص وتناقش. Teil 3: كتخطط مع الشريك. هنا تدريب: سمع النموذج، من بعد عاود بصوتك وقارن.",
      "tasks": [
       {
-       "id": "a2-s1",
-       "title": "الجزء 1: عرّف على راسك",
-       "prompt": "حكي على الخدمة ديالك، علاش جيت لألمانيا، وشنو كتدير فالوقت الحر.",
-       "model": "Ich arbeite als Lagerhelfer bei einer Firma in Köln. Ich bin nach Deutschland gekommen, weil ich hier eine Ausbildung machen möchte. In meiner Freizeit lerne ich Deutsch und treffe Freunde."
+       "id": "b2-s1",
+       "title": "Teil 1: Über Erfahrungen sprechen",
+       "prompt": "حكي على كتاب قريتيه: الموضوع، الكاتب، وشنو عجبك وشنو ما عجبكش. ~1.5 دقيقة. من بعد خاص الشريك يسولك سؤالين.",
+       "model": "Ich möchte über ein Buch sprechen, das ich letztes Jahr gelesen habe. Es heißt Der Vorleser und ist von Bernhard Schlink. Es geht um einen jungen Mann, der eine ältere Frau kennenlernt, und später um ein Gerichtsverfahren. Was mir gefallen hat, war die Sprache: Der Autor schreibt ruhig, aber die Geschichte ist sehr spannend. Außerdem hat mich interessiert, wie Schuld und Verantwortung dargestellt werden. Ich habe das Buch auf Deutsch gelesen, und am Anfang war es wirklich schwer. Nach fünfzig Seiten wurde es aber leichter, weil ich die wichtigsten Wörter gelernt hatte. Deshalb empfehle ich es allen, die ihr Deutsch verbessern und gleichzeitig eine gute Geschichte lesen wollen.",
+       "redemittel": [
+        "Ich möchte über … sprechen.",
+        "Es geht um …",
+        "Was mir gefallen hat, war …",
+        "Ich habe … auf Deutsch gelesen.",
+        "Am Anfang war es schwer, aber …",
+        "Deshalb empfehle ich …"
+       ],
+       "teil": 1,
+       "teilTitle": "Über Erfahrungen sprechen"
       },
       {
-       "id": "a2-s2",
-       "title": "الجزء 2: حوار مع صاحبك",
-       "prompt": "اقترح على صاحبك نخرجو نهاية الأسبوع، واتفقو على الوقت والبلاصة.",
-       "model": "Hast du am Samstag Zeit? Wir könnten ins Kino gehen. Der Film beginnt um acht. Treffen wir uns um sieben vor dem Kino?"
+       "id": "b2-s2",
+       "title": "Teil 2: Diskussion",
+       "prompt": "النص: «Handys sollten in Schulen verboten werden. Studien zeigen, dass Schüler mit Handy unkonzentrierter arbeiten.» لخص النص فجوج جمل، عطي رأيك، ورد على الشريك.",
+       "model": "Der Text fordert ein Handyverbot in Schulen. Die Hauptaussage ist, dass Schüler mit Handy unkonzentrierter arbeiten. Ich sehe das teilweise anders. Einerseits stimmt es, dass Handys ablenken, das merke ich auch in meinem Kurs. Andererseits brauchen Jugendliche digitale Kompetenz, und die lernt man nicht, wenn man die Geräte einfach verbietet. Meiner Meinung nach wäre ein Kompromiss besser: Handys in den Pausen, aber nicht im Unterricht. Wichtig ist außerdem, dass die Regeln klar sind und für alle gleich gelten. Wie sehen Sie das?",
+       "redemittel": [
+        "Der Text fordert …",
+        "Die Hauptaussage ist, dass …",
+        "Einerseits … andererseits …",
+        "Meiner Meinung nach …",
+        "Ich sehe das teilweise anders.",
+        "Wie sehen Sie das?"
+       ],
+       "teil": 2,
+       "teilTitle": "Diskussion"
       },
       {
-       "id": "a2-s3",
-       "title": "الجزء 3: حل مشكل",
-       "prompt": "شريت حاجة وما كتخدمش. عاود للمحل وطلب تبديل.",
-       "model": "Guten Tag, ich habe dieses Gerät letzte Woche gekauft, aber es funktioniert nicht. Hier ist die Quittung. Könnten Sie es umtauschen?"
+       "id": "b2-s3",
+       "title": "Teil 3: Gemeinsam etwas planen",
+       "prompt": "زميلكم غادي ياخد التقاعد. خططو مع الشريك حفلة صغيرة: إيمتى، فين، شنو يجيب كل واحد، والهدية.",
+       "model": "Wir sollten zuerst den Termin klären. Ich würde den Freitag nach der Arbeit vorschlagen, so gegen siebzehn Uhr. Als Ort wäre der kleine Raum im dritten Stock gut, da passen etwa zwanzig Leute hinein. Für das Essen könnte jeder etwas mitbringen; ich würde einen Salat und Getränke übernehmen. Beim Geschenk schlage ich vor, dass wir Geld sammeln und ihm einen Gutschein für ein Konzert kaufen. Was hältst du von diesem Plan? Sollen wir die Einladungen noch diese Woche verschicken?",
+       "redemittel": [
+        "Ich würde … vorschlagen.",
+        "Als Ort wäre … gut.",
+        "Was hältst du von …?",
+        "Sollen wir …?",
+        "Einverstanden, aber …",
+        "Dann machen wir es so."
+       ],
+       "teil": 3,
+       "teilTitle": "Gemeinsam etwas planen"
       }
      ]
     }
    ],
-   "items": 26
+   "format": "b2"
   }
  ],
- "notice": "النماذج ديالنا مبنية على نفس بنية telc، ولكنها ماشي امتحانات رسمية من telc. النقط اللي كتاخد هنا هي تقييم ذاتي ديالك."
+ "notice": "النماذج ديالنا مبنية على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقط)، ولكنها ماشي امتحانات telc وماشي مواد ديال telc. كل الأسئلة مكتوبة عندنا. النقط كتحسب على الأجزاء الموضوعية (Hören و Lesen)، والكتابة والمحادثة كتقارنهم بنموذج جواب."
 }

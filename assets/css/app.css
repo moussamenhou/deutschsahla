@@ -257,8 +257,9 @@ html[data-theme="dark"] .filters button.on{background:var(--gold);color:#1A1204;
 .result-hero .big{font-family:var(--f-lat);font-size:3rem;font-weight:700;line-height:1}
 .result-hero .big small{font-size:1rem;color:rgba(245,241,230,.55)}
 .skill-list{display:grid;gap:.6rem;margin-top:1rem}
-.skill{display:grid;grid-template-columns:5.5rem 1fr 3rem;align-items:center;gap:.6rem;font-size:.85rem}
-.skill .v{font-family:var(--f-lat);font-size:.8rem;color:var(--muted);text-align:end}
+.skill{display:grid;grid-template-columns:6rem 1fr auto;align-items:center;gap:.6rem;font-size:.85rem}
+.skill .v{font-family:var(--f-lat);font-size:.8rem;color:var(--muted);text-align:end;white-space:nowrap}
+.skill>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ---------- misc ---------- */
 .list-plain{display:grid;gap:.55rem}

@@ -1,0 +1,473 @@
+{
+ "id": "a2-m12",
+ "lessons": [
+  {
+   "id": "a2-m12-l1",
+   "title": "تدريب: القراءة والسمع بحال فالامتحان",
+   "de": "Prüfungstraining: Lesen und Hören",
+   "minutes": 18,
+   "goals": [
+    "تعرف بنية امتحان A2: شنو كيتسول فكل جزء",
+    "تجاوب على أسئلة القراءة بسرعة بلا ما تقرا كل كلمة",
+    "تضبط ترتيب الجملة: الفعل فالموضع الثاني"
+   ],
+   "vocab": [
+    {
+     "de": "die Prüfung",
+     "ar": "الامتحان",
+     "pl": "die Prüfungen",
+     "ex": "Die Prüfung ist im März.",
+     "exAr": "الامتحان فمارس."
+    },
+    {
+     "de": "der Teil",
+     "ar": "الجزء",
+     "pl": "die Teile",
+     "ex": "Teil zwei ist schwieriger.",
+     "exAr": "الجزء التاني صعيب أكثر."
+    },
+    {
+     "de": "die Lösung",
+     "ar": "الجواب / الحل",
+     "pl": "die Lösungen",
+     "ex": "Schreiben Sie die Lösung auf den Bogen.",
+     "exAr": "كتب الجواب فالورقة."
+    },
+    {
+     "de": "das Beispiel",
+     "ar": "المثال",
+     "pl": "die Beispiele",
+     "ex": "Lesen Sie zuerst das Beispiel.",
+     "exAr": "قرا المثال أولاً."
+    },
+    {
+     "de": "ankreuzen",
+     "ar": "يعلم (بـ X)",
+     "pl": "",
+     "ex": "Kreuzen Sie a, b oder c an.",
+     "exAr": "علّم a ولا b ولا c."
+    },
+    {
+     "de": "richtig",
+     "ar": "صحيح",
+     "pl": "",
+     "ex": "Die Aussage ist richtig.",
+     "exAr": "الجملة صحيحة."
+    },
+    {
+     "de": "falsch",
+     "ar": "غلط",
+     "pl": "",
+     "ex": "Diese Antwort ist falsch.",
+     "exAr": "هاد الجواب غالط."
+    },
+    {
+     "de": "zuordnen",
+     "ar": "يطابق (يوصل)",
+     "pl": "",
+     "ex": "Ordnen Sie die Anzeigen zu.",
+     "exAr": "طابق الإعلانات."
+    }
+   ],
+   "grammar": {
+    "title": "ترتيب الجملة: الفعل فالموضع الثاني",
+    "body": "فالجملة الألمانية، الفعل كيجي ديما فالموضع الثاني. إلا بداتي بوقت ولا ببلاصة، الفاعل كيتبدل بلاصتو والفعل كيبقى التاني. وفالأفعال المركبة، الجزء الثاني كيمشي لآخر الجملة (Verbklammer).",
+    "table": {
+     "cols": [
+      "البداية",
+      "الموضع 2",
+      "الباقي",
+      "الآخر"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "fahre",
+       "morgen nach Köln.",
+       ""
+      ],
+      [
+       "Morgen",
+       "fahre",
+       "ich nach Köln.",
+       ""
+      ],
+      [
+       "Ich",
+       "muss",
+       "morgen nach Köln",
+       "fahren."
+      ],
+      [
+       "Gestern",
+       "habe",
+       "ich viel",
+       "gearbeitet."
+      ]
+     ]
+    },
+    "tip": "اختبار سريع: لقيت الفعل التاني؟ إذن الترتيب صحيح. إلا بداتي بـ«Morgen» ولا «Gestern»، ماتنساش تقلب الفاعل.",
+    "examples": [
+     {
+      "de": "Am Montag fängt der Kurs an.",
+      "ar": "نهار الاثنين كتبدا الدورة."
+     },
+     {
+      "de": "Ich habe die Prüfung noch nicht gemacht.",
+      "ar": "مازال ما درتش الامتحان."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Samira",
+     "de": "Hast du den Übungstest gemacht? Ich habe nur vierzehn von fünfzehn.",
+     "ar": "درتي الامتحان التجريبي؟ أنا عندي غير ربعطاش من خمسطاش."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, ich habe fünfzehn. Welche Aufgabe war schwierig?",
+     "ar": "إيه، أنا عندي خمسطاش. أشمن سؤال كان صعيب؟"
+    },
+    {
+     "who": "Samira",
+     "de": "Teil drei. Man muss fünf Situationen zu acht Anzeigen ordnen, und eine hat keine Lösung.",
+     "ar": "الجزء التالت. خاصك تطابق خمسة مواقف مع تمنية إعلانات، وواحد ما عندوش جواب."
+    },
+    {
+     "who": "Youssef",
+     "de": "Dafür braucht man nicht jedes Wort. Man sucht nur das Schlüsselwort.",
+     "ar": "لهادشي ما خاصكش كل كلمة. كتقلب غير على الكلمة المفتاحية."
+    },
+    {
+     "who": "Samira",
+     "de": "Und im Hören? Teil eins ist mit Telefonnotizen.",
+     "ar": "وفالسمع؟ الجزء الأول بالملاحظات ديال التيليفون."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, und man hört jeden Text zweimal. Beim zweiten Hören schreibe ich die Lösung.",
+     "ar": "إيه، وكتسمع كل نص جوج مرات. فالمرة التانية كنكتب الجواب."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "فامتحان A2، جزء Lesen Teil 3 كيتسول منك:",
+     "opts": [
+      "تعمّر استمارة",
+      "تطابق مواقف مع إعلانات",
+      "تكتب خطاب"
+     ],
+     "a": 1,
+     "why": "Teil 3 = Zuordnung (مطابقة)."
+    },
+    {
+     "type": "fill",
+     "q": "Morgen ___ ich nach Köln. (fahre / fahren)",
+     "a": "fahre",
+     "why": "الفعل فالموضع 2: Morgen fahre ich."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة صحيحة؟",
+     "opts": [
+      "Ich muss morgen nach Köln fahren.",
+      "Ich muss morgen nach Köln fahre.",
+      "Ich morgen muss nach Köln fahren."
+     ],
+     "a": 0,
+     "why": "Modalverb فالموضع 2، والمصدر فالآخر."
+    },
+    {
+     "type": "fill",
+     "q": "Gestern ___ ich viel gearbeitet. (habe / bin)",
+     "a": "habe",
+     "why": "arbeiten → haben."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: نهار الاثنين كتبدا الدورة.",
+     "a": "Am Montag fängt der Kurs an.",
+     "why": "الفعل فالموضع 2، وan فالآخر (فعل منفصل)."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شحال عندو فالنقطة؟",
+     "say": "Ich habe fünfzehn von fünfzehn Punkten.",
+     "opts": [
+      "خمسطاش",
+      "ربعطاش",
+      "عشرة"
+     ],
+     "a": 0,
+     "why": "fünfzehn = 15."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "فالجملة الألمانية، الفعل كيجي:",
+     "opts": [
+      "فالموضع الأول",
+      "فالموضع الثاني",
+      "فالموضع الأخير ديما"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«ankreuzen» كتعني:",
+     "opts": [
+      "يعلم بـ X",
+      "يكتب",
+      "يمسح"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«die Lösung» هي:",
+     "opts": [
+      "الجواب",
+      "السؤال",
+      "الجزء"
+     ],
+     "a": 0,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a2-m12-l2",
+   "title": "تدريب: الخطاب والمحادثة",
+   "de": "Prüfungstraining: Schreiben und Sprechen",
+   "minutes": 18,
+   "goals": [
+    "تكتب خطاب قصير (40 كلمة) بالتحية والخاتمة",
+    "تستعمل روابط الجمل بلا ما تغلط فالترتيب",
+    "تتفق مع صاحبك على حاجة (aushandeln)"
+   ],
+   "vocab": [
+    {
+     "de": "der Brief",
+     "ar": "الخطاب",
+     "pl": "die Briefe",
+     "ex": "Ich schreibe einen kurzen Brief.",
+     "exAr": "كنكتب خطاب قصير."
+    },
+    {
+     "de": "die Anrede",
+     "ar": "التحية فالبداية",
+     "pl": "die Anreden",
+     "ex": "Die Anrede ist sehr wichtig.",
+     "exAr": "التحية فالبداية مهمة بزاف."
+    },
+    {
+     "de": "der Gruß",
+     "ar": "التحية فالآخر",
+     "pl": "die Grüße",
+     "ex": "Viele Grüße aus Köln!",
+     "exAr": "تحياتي من كولونيا!"
+    },
+    {
+     "de": "der Inhalt",
+     "ar": "المحتوى",
+     "pl": "",
+     "ex": "Der Inhalt ist klar.",
+     "exAr": "المحتوى واضح."
+    },
+    {
+     "de": "die Notiz",
+     "ar": "الملاحظة",
+     "pl": "die Notizen",
+     "ex": "Ich mache mir eine Notiz.",
+     "exAr": "كندير ملاحظة."
+    },
+    {
+     "de": "der Satz",
+     "ar": "الجملة",
+     "pl": "die Sätze",
+     "ex": "Schreib einen kurzen Satz.",
+     "exAr": "كتب جملة قصيرة."
+    },
+    {
+     "de": "verbinden",
+     "ar": "يربط",
+     "pl": "",
+     "ex": "Verbinden Sie die Sätze mit «weil».",
+     "exAr": "اربط الجمل بـ«weil»."
+    },
+    {
+     "de": "das Wort",
+     "ar": "الكلمة",
+     "pl": "die Wörter",
+     "ex": "Schreiben Sie circa vierzig Wörter.",
+     "exAr": "كتب تقريباً ربعين كلمة."
+    }
+   ],
+   "grammar": {
+    "title": "الروابط: و، ولكن، حيت، لهذا",
+    "body": "الروابط ما كيتساواش فالترتيب: und/aber/oder/denn كيجيو فالموضع صفر (ما كيبدلوش الترتيب)، deshalb/dann كيجيو فالموضع واحد (كيقلبو الفاعل والفعل)، وweil/dass/wenn كيجرّو الفعل لآخر الجملة.",
+    "table": {
+     "cols": [
+      "الرابط",
+      "الموضع",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "und / aber / oder / denn",
+       "0 (الترتيب ما كيتبدلش)",
+       "Ich bin müde, aber ich lerne weiter."
+      ],
+      [
+       "deshalb / dann / danach",
+       "1 (فعل + فاعل)",
+       "Ich bin müde, deshalb gehe ich früh ins Bett."
+      ],
+      [
+       "weil / dass / wenn",
+       "فعل فالآخر",
+       "Ich gehe früh ins Bett, weil ich müde bin."
+      ]
+     ]
+    },
+    "tip": "فالخطاب: Anrede (Liebe/Lieber ... ولا Sehr geehrte ...)، من بعد 3 نقط، ومن بعد Gruß (Viele Grüße / Mit freundlichen Grüßen) والسمية.",
+    "examples": [
+     {
+      "de": "Ich kann leider nicht kommen, weil ich arbeiten muss.",
+      "ar": "للأسف ما نقدرش نجي حيت خاصني نخدم."
+     },
+     {
+      "de": "Ich bin krank, deshalb sage ich den Termin ab.",
+      "ar": "أنا مريض، لهذا غادي نلغي الموعد."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Samira",
+     "de": "Ich habe den Brief geschrieben, aber er ist zu kurz. Nur dreißig Wörter.",
+     "ar": "كتبت الخطاب، ولكن قصير بزاف. غير تلاتين كلمة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Du musst drei Punkte nehmen und zu jedem ein bis zwei Sätze schreiben.",
+     "ar": "خاصك تاخد تلاتة ديال النقط وتكتب لكل واحد جملة ولا جوج."
+    },
+    {
+     "who": "Samira",
+     "de": "Und die Anrede? «Hallo Thomas» oder «Lieber Thomas»?",
+     "ar": "والتحية؟ «Hallo Thomas» ولا «Lieber Thomas»؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "«Lieber Thomas» is besser für einen Freund. Und am Schluss «Viele Grüße» und dein Name.",
+     "ar": "«Lieber Thomas» أحسن لصاحبك. وفالآخر «Viele Grüße» وسميتك."
+    },
+    {
+     "who": "Samira",
+     "de": "Okay. Jetzt Sprechen Teil drei: wir müssen etwas aushandeln.",
+     "ar": "واخا. دابا المحادثة الجزء التلاتة: خاصنا نتفقو على شي حاجة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gut. Ich schlage Samstag vor. Hast du am Samstag Zeit, oder wäre Sonntag besser?",
+     "ar": "مزيان. كنقترح السبت. واش عندك الوقت نهار السبت، ولا الأحد أحسن؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "شنو خاص يكون فالخطاب ديال A2؟",
+     "opts": [
+      "تحية فالبداية وخاتمة بالتحية",
+      "غير المحتوى",
+      "غير السمية"
+     ],
+     "a": 0,
+     "why": "Anrede + Gruß ضروريين."
+    },
+    {
+     "type": "fill",
+     "q": "Ich bin müde, ___ gehe ich früh ins Bett. (deshalb / weil)",
+     "a": "deshalb",
+     "why": "النتيجة → deshalb + فعل."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة صحيحة؟",
+     "opts": [
+      "Ich kann nicht kommen, weil ich arbeiten muss.",
+      "Ich kann nicht kommen, weil ich muss arbeiten.",
+      "Ich kann nicht kommen, deshalb ich muss arbeiten."
+     ],
+     "a": 0,
+     "why": "weil + الفعل فالآخر."
+    },
+    {
+     "type": "fill",
+     "q": "Ich bin krank, ___ bleibe ich zu Hause. (aber / denn)",
+     "a": "aber",
+     "why": "التناقض: aber فالموضع 0، الفعل من بعد الفاعل."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: للأسف ما نقدرش نجي حيت خاصني نخدم.",
+     "a": "Ich kann leider nicht kommen, weil ich arbeiten muss.",
+     "why": "weil + muss فالآخر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: علاش ما يقدرش يجي؟",
+     "say": "Ich kann nicht kommen, weil ich arbeiten muss.",
+     "opts": [
+      "حيت خاصو يخدم",
+      "حيت مريض",
+      "حيت مسافر"
+     ],
+     "a": 0,
+     "why": "arbeiten muss = خاصو يخدم."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Viele Grüße» كتكتب:",
+     "opts": [
+      "فالبداية",
+      "فالآخر قبل السمية",
+      "فالوسط"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "من بعد «deshalb»:",
+     "opts": [
+      "فاعل + فعل",
+      "فعل + فاعل",
+      "فعل فالآخر"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«aushandeln» فالمحادثة كتعني:",
+     "opts": [
+      "تتفق على حاجة",
+      "تعاود الجملة",
+      "تكتب"
+     ],
+     "a": 0,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

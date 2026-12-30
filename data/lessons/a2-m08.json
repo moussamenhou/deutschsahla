@@ -1,0 +1,468 @@
+{
+ "id": "a2-m08",
+ "lessons": [
+  {
+   "id": "a2-m08-l1",
+   "title": "الاستمارات والتسجيل فالبلدية",
+   "de": "Formulare und Anmeldung",
+   "minutes": 17,
+   "goals": [
+    "تعمّر استمارة ألمانية بالمعلومات الصحيحة",
+    "تفهم شنو كتعني Angaben وUnterschrift وAusweis",
+    "تستعمل seit / vor / ab / in مع الوقت"
+   ],
+   "vocab": [
+    {
+     "de": "das Formular",
+     "ar": "الاستمارة",
+     "pl": "die Formulare",
+     "ex": "Bitte füllen Sie das Formular aus.",
+     "exAr": "عمّر الاستمارة عافاك."
+    },
+    {
+     "de": "ausfüllen",
+     "ar": "يعمّر",
+     "pl": "",
+     "ex": "Ich fülle das Formular am Computer aus.",
+     "exAr": "كنعمّر الاستمارة فالحاسوب."
+    },
+    {
+     "de": "die Anmeldung",
+     "ar": "التسجيل",
+     "pl": "die Anmeldungen",
+     "ex": "Die Anmeldung ist beim Bürgeramt.",
+     "exAr": "التسجيل عند البلدية."
+    },
+    {
+     "de": "sich anmelden",
+     "ar": "يسجل",
+     "pl": "",
+     "ex": "Ich melde mich morgen an.",
+     "exAr": "غادي نسجل غدا."
+    },
+    {
+     "de": "der Ausweis",
+     "ar": "البطاقة الوطنية / جواز",
+     "pl": "die Ausweise",
+     "ex": "Haben Sie Ihren Ausweis dabei?",
+     "exAr": "واش معاك البطاقة ديالك؟"
+    },
+    {
+     "de": "das Geburtsdatum",
+     "ar": "تاريخ الميلاد",
+     "pl": "die Geburtsdaten",
+     "ex": "Schreiben Sie das Geburtsdatum hier.",
+     "exAr": "كتب تاريخ الميلاد هنا."
+    },
+    {
+     "de": "die Unterschrift",
+     "ar": "التوقيع",
+     "pl": "die Unterschriften",
+     "ex": "Hier fehlt noch Ihre Unterschrift.",
+     "exAr": "هنا مازال ناقص التوقيع ديالك."
+    },
+    {
+     "de": "die Angaben",
+     "ar": "المعلومات / المعطيات",
+     "pl": "",
+     "ex": "Bitte machen Sie genaue Angaben.",
+     "exAr": "عطي معلومات دقيقة عافاك."
+    }
+   ],
+   "grammar": {
+    "title": "الوقت: seit, vor, ab, in",
+    "body": "seit = من (بدا فالماضي ومازال)، vor = قبل (من دابا)، ab = من (كايبدا فالمستقبل)، in = من بعد (مدة فالمستقبل). كلهم كياخدو Dativ.",
+    "table": {
+     "cols": [
+      "الكلمة",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "seit",
+       "من ... حتى دابا",
+       "Ich wohne seit drei Jahren in Köln."
+      ],
+      [
+       "vor",
+       "قبل ...",
+       "Ich bin vor zwei Jahren gekommen."
+      ],
+      [
+       "ab",
+       "من (فالمستقبل)",
+       "Ab Montag arbeite ich."
+      ],
+      [
+       "in",
+       "من بعد ...",
+       "In zwei Wochen habe ich einen Termin."
+      ]
+     ]
+    },
+    "tip": "seit كتخدم غير مع المدة اللي مازالة كاينة. إلا كانت المدة سالات، كتستعمل vor.",
+    "examples": [
+     {
+      "de": "Ich lebe seit einem Jahr in Deutschland.",
+      "ar": "كنعيش فألمانيا من عام."
+     },
+     {
+      "de": "Ab nächstem Monat mache ich einen Kurs.",
+      "ar": "من الشهر الجاي غادي ندير دورة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich möchte mich hier anmelden. Ich habe einen Termin um neun Uhr.",
+     "ar": "نهار سعيد، بغيت نسجل هنا. عندي موعد فالتسعة."
+    },
+    {
+     "who": "Frau Adler",
+     "de": "Ihren Ausweis und den Mietvertrag, bitte.",
+     "ar": "البطاقة ديالك وعقد الكرا عافاك."
+    },
+    {
+     "who": "Youssef",
+     "de": "Hier bitte. Muss ich auch das Formular ausfüllen?",
+     "ar": "ها هوما. واش خاصني نعمّر حتى الاستمارة؟"
+    },
+    {
+     "who": "Frau Adler",
+     "de": "Ja. Familienname, Geburtsdatum und die neue Adresse. Bitte machen Sie genaue Angaben.",
+     "ar": "إيه. اللقب، تاريخ الميلاد، والعنوان الجديد. عطي معلومات دقيقة عافاك."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich wohne seit dem ersten November in der Hauptstraße.",
+     "ar": "كنسكن فزنقة هاوبت من فاتح نونبر."
+    },
+    {
+     "who": "Frau Adler",
+     "de": "Danke. Unterschreiben Sie hier unten. Dann bekommen Sie die Bestätigung per Post.",
+     "ar": "شكراً. وقّع هنا لتحت. من بعد غادي توصلك التأكيد بالبريد."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Bitte machen Sie genaue Angaben.» شنو كيطلبو؟",
+     "opts": [
+      "معلومات دقيقة",
+      "توقيع",
+      "صورة"
+     ],
+     "a": 0,
+     "why": "Angaben = المعلومات، genau = دقيق."
+    },
+    {
+     "type": "fill",
+     "q": "Ich wohne ___ drei Jahren in Köln. (seit / vor)",
+     "a": "seit",
+     "why": "مازال كنسكن → seit."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich bin ___ zwei Jahren nach Deutschland gekommen.»",
+     "opts": [
+      "seit",
+      "vor",
+      "ab"
+     ],
+     "a": 1,
+     "why": "المدة سالات → vor."
+    },
+    {
+     "type": "fill",
+     "q": "___ Montag arbeite ich wieder. (Ab / Seit)",
+     "a": "Ab",
+     "why": "كايبدا فالمستقبل → ab."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: خاصني نعمّر الاستمارة.",
+     "a": "Ich muss das Formular ausfüllen.",
+     "why": "ausfüllen كيمشي لآخر الجملة (فعل منفصل)."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو خاصو يجيب؟",
+     "say": "Bringen Sie bitte Ihren Ausweis mit.",
+     "opts": [
+      "البطاقة ديالو",
+      "الفاتورة",
+      "التذكرة"
+     ],
+     "a": 0,
+     "why": "Ausweis = البطاقة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«die Unterschrift» هي:",
+     "opts": [
+      "التوقيع",
+      "العنوان",
+      "الاسم"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«sich anmelden» كتعني:",
+     "opts": [
+      "يسجل",
+      "يلغي",
+      "يخلّص"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«in zwei Wochen» كتعني:",
+     "opts": [
+      "من بعد جوج سيمانات",
+      "قبل جوج سيمانات",
+      "من جوج سيمانات"
+     ],
+     "a": 0,
+     "why": "in + مدة فالمستقبل."
+    }
+   ]
+  },
+  {
+   "id": "a2-m08-l2",
+   "title": "الوراقي: تفهم الخطاب وتجاوب",
+   "de": "Behördenbriefe verstehen",
+   "minutes": 17,
+   "goals": [
+    "تقرا خطاب من الإدارة وتعرف شنو باغين منك",
+    "تسأل سؤال غير مباشر بـ ob",
+    "تعرف شنو كتعني Frist وBestätigung"
+   ],
+   "vocab": [
+    {
+     "de": "die Behörde",
+     "ar": "الإدارة العمومية",
+     "pl": "die Behörden",
+     "ex": "Die Behörde schickt einen Brief.",
+     "exAr": "الإدارة كتصيفط خطاب."
+    },
+    {
+     "de": "der Antrag",
+     "ar": "الطلب (رسمي)",
+     "pl": "die Anträge",
+     "ex": "Ich stelle einen Antrag auf Unterstützung.",
+     "exAr": "كنقدم طلب دعم."
+    },
+    {
+     "de": "die Frist",
+     "ar": "الأجل / المدة المحددة",
+     "pl": "die Fristen",
+     "ex": "Die Frist ist der dreißigste November.",
+     "exAr": "الأجل هو تلاتين نونبر."
+    },
+    {
+     "de": "das Schreiben",
+     "ar": "الخطاب / المراسلة",
+     "pl": "die Schreiben",
+     "ex": "Ich habe ein Schreiben bekommen.",
+     "exAr": "توصلت بخطاب."
+    },
+    {
+     "de": "die Bestätigung",
+     "ar": "التأكيد",
+     "pl": "die Bestätigungen",
+     "ex": "Bitte schicken Sie uns eine Bestätigung.",
+     "exAr": "صيفط لينا تأكيد عافاك."
+    },
+    {
+     "de": "mitteilen",
+     "ar": "يبلّغ / يخبر",
+     "pl": "",
+     "ex": "Bitte teilen Sie uns das mit.",
+     "exAr": "بلّغنا بهادشي عافاك."
+    },
+    {
+     "de": "die Kopie",
+     "ar": "النسخة",
+     "pl": "die Kopien",
+     "ex": "Wir brauchen eine Kopie vom Vertrag.",
+     "exAr": "خاصنا نسخة من العقد."
+    },
+    {
+     "de": "unterschreiben",
+     "ar": "يوقّع",
+     "pl": "",
+     "ex": "Bitte unterschreiben Sie den Antrag.",
+     "exAr": "وقّع الطلب عافاك."
+    }
+   ],
+   "grammar": {
+    "title": "السؤال غير المباشر بـ ob",
+    "body": "منين كتعاود سؤال بلا ما تسول ديركت، كتستعمل ob (واش) والفعل كيمشي لآخر الجملة. مع أسئلة W (wann, wo, warum...) كتعاود الكلمة ديال السؤال.",
+    "table": {
+     "cols": [
+      "السؤال المباشر",
+      "غير مباشر",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "Ist der Antrag komplett?",
+       "Ich weiß nicht, ob der Antrag komplett ist.",
+       "ob + الفعل فالآخر"
+      ],
+      [
+       "Wann ist die Frist?",
+       "Können Sie mir sagen, wann die Frist ist?",
+       "wann كتعاود بلاصتها"
+      ],
+      [
+       "Brauchen Sie eine Kopie?",
+       "Bitte teilen Sie mir mit, ob Sie eine Kopie brauchen.",
+       "ob فالوسط"
+      ]
+     ]
+    },
+    "tip": "فالخطابات الرسمية كتلقى بزاف: «Bitte teilen Sie uns mit, ob...». ob كتعني «واش».",
+    "examples": [
+     {
+      "de": "Ich möchte wissen, ob ich einen Termin brauche.",
+      "ar": "بغيت نعرف واش خاصني موعد."
+     },
+     {
+      "de": "Können Sie mir sagen, wann das Büro öffnet?",
+      "ar": "واش تقدر تقول ليا إيمتى كيتحل المكتب؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe ein Schreiben von Ihnen bekommen. Es geht um meinen Antrag.",
+     "ar": "نهار سعيد، توصلت بخطاب من عندكم. على الطلب ديالي."
+    },
+    {
+     "who": "Herr Seidel",
+     "de": "Wie ist Ihre Antragsnummer?",
+     "ar": "شنو رقم الطلب ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Sieben acht neun. Ich möchte wissen, ob noch etwas fehlt.",
+     "ar": "سبعة تمنية تسعة. بغيت نعرف واش مازال شي حاجة ناقصة."
+    },
+    {
+     "who": "Herr Seidel",
+     "de": "Ja, wir brauchen eine Kopie von Ihrem Mietvertrag.",
+     "ar": "إيه، خاصنا نسخة من عقد الكرا ديالك."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und bis wann muss ich die Kopie schicken?",
+     "ar": "وحتى إيمتى خاصني نصيفط النسخة؟"
+    },
+    {
+     "who": "Herr Seidel",
+     "de": "Bis zum fünfzehnten. Danach bekommen Sie eine Bestätigung.",
+     "ar": "حتى الخمستاش. من بعد غادي توصلك التأكيد."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Bis zum 15.» شنو معناها؟",
+     "opts": [
+      "حتى الخمستاش",
+      "من الخمستاش",
+      "فالخمستاش غير"
+     ],
+     "a": 0,
+     "why": "bis zum = حتى."
+    },
+    {
+     "type": "fill",
+     "q": "Ich weiß nicht, ___ der Antrag komplett ist. (ob / dass)",
+     "a": "ob",
+     "why": "سؤال غير مباشر (واش) → ob."
+    },
+    {
+     "type": "mcq",
+     "q": "«Können Sie mir sagen, ___ die Frist ist?»",
+     "opts": [
+      "wann",
+      "ob",
+      "dass"
+     ],
+     "a": 0,
+     "why": "سؤال بـ W → كتعاود wann."
+    },
+    {
+     "type": "fill",
+     "q": "Wir brauchen eine ___ vom Vertrag. (Kopie / Frist)",
+     "a": "Kopie",
+     "why": "Kopie = نسخة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت نعرف واش خاصني موعد.",
+     "a": "Ich möchte wissen, ob ich einen Termin brauche.",
+     "why": "ob + الفعل فالآخر: brauche."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو ناقص؟",
+     "say": "Wir brauchen eine Kopie vom Mietvertrag.",
+     "opts": [
+      "نسخة من عقد الكرا",
+      "الفاتورة",
+      "البطاقة"
+     ],
+     "a": 0,
+     "why": "Kopie = نسخة، Mietvertrag = عقد الكرا."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«die Frist» هي:",
+     "opts": [
+      "الأجل",
+      "النسخة",
+      "التوقيع"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«mitteilen» كتعني:",
+     "opts": [
+      "يبلّغ",
+      "يوقّع",
+      "يطبع"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "فالسؤال غير المباشر بـ ob، الفعل:",
+     "opts": [
+      "كيجي فالبداية",
+      "كيمشي لآخر الجملة",
+      "كيتحيد"
+     ],
+     "a": 1,
+     "why": "...ob der Antrag komplett ist."
+    }
+   ]
+  }
+ ]
+}

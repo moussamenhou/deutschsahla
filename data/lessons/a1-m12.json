@@ -1,0 +1,495 @@
+{
+ "id": "a1-m12",
+ "lessons": [
+  {
+   "id": "a1-m12-l1",
+   "title": "مراجعة شاملة",
+   "de": "Wiederholung",
+   "minutes": 16,
+   "goals": [
+    "تراجع أهم القواعد ديال A1",
+    "تختبر راسك فخلطة من كل الوحدات",
+    "تعرف فين باقي خاصك تراجع"
+   ],
+   "vocab": [
+    {
+     "de": "die Wiederholung",
+     "ar": "المراجعة",
+     "pl": "die Wiederholungen",
+     "ex": "Heute machen wir eine Wiederholung.",
+     "exAr": "اليوم غانديرو مراجعة."
+    },
+    {
+     "de": "die Prüfung",
+     "ar": "الامتحان",
+     "pl": "die Prüfungen",
+     "ex": "Die Prüfung ist im März.",
+     "exAr": "الامتحان فمارس."
+    },
+    {
+     "de": "die Aufgabe",
+     "ar": "التمرين/السؤال",
+     "pl": "die Aufgaben",
+     "ex": "Diese Aufgabe ist leicht.",
+     "exAr": "هاد التمرين ساهل."
+    },
+    {
+     "de": "der Teil",
+     "ar": "الجزء",
+     "pl": "die Teile",
+     "ex": "Teil eins ist Lesen.",
+     "exAr": "الجزء الأول هو القراءة."
+    },
+    {
+     "de": "die Antwort",
+     "ar": "الجواب",
+     "pl": "die Antworten",
+     "ex": "Die Antwort ist richtig.",
+     "exAr": "الجواب صحيح."
+    },
+    {
+     "de": "das Ergebnis",
+     "ar": "النتيجة",
+     "pl": "die Ergebnisse",
+     "ex": "Das Ergebnis ist gut.",
+     "exAr": "النتيجة مزيانة."
+    },
+    {
+     "de": "üben",
+     "ar": "يتمرن",
+     "pl": "",
+     "ex": "Ich übe jeden Tag.",
+     "exAr": "كنتمرن كل نهار."
+    },
+    {
+     "de": "bestehen",
+     "ar": "ينجح",
+     "pl": "",
+     "ex": "Ich möchte die Prüfung bestehen.",
+     "exAr": "بغيت ننجح فالامتحان."
+    }
+   ],
+   "grammar": {
+    "title": "خريطة A1 فجوج دقايق",
+    "body": "أربعة محاور كيتسولو عليهم فـ telc A1: التعريف بالنفس، الأرقام والوقت، التسوق والسكن، والماضي القريب.",
+    "table": {
+     "cols": [
+      "المحور",
+      "شنو خاصك تعرف"
+     ],
+     "rows": [
+      [
+       "التعريف",
+       "sein، heißen، kommen aus، wohnen in"
+      ],
+      [
+       "الوقت",
+       "الأرقام، um + الساعة، أيام الأسبوع"
+      ],
+      [
+       "التسوق",
+       "Akkusativ، möchten، الأسعار"
+      ],
+      [
+       "الماضي",
+       "haben/sein + Partizip II"
+      ]
+     ]
+    },
+    "tip": "فالامتحان ما كتحتاجش تجاوب كل شي كامل. جاوب على اللي فاهم، وسيب الباقي، وعاود عليه فالآخر.",
+    "examples": [
+     {
+      "de": "Ich übe jeden Tag dreißig Minuten.",
+      "ar": "كنتمرن كل نهار نص ساعة."
+     },
+     {
+      "de": "Die Prüfung besteht aus vier Teilen.",
+      "ar": "الامتحان كيتكون من أربعة أجزاء."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Wie bereitest du dich auf die Prüfung vor?",
+     "ar": "كيفاش كتحضر راسك للامتحان؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich übe jeden Tag dreißig Minuten und höre viel.",
+     "ar": "كنتمرن كل نهار نص ساعة وكنسمع بزاف."
+    },
+    {
+     "who": "Sara",
+     "de": "Welcher Teil ist schwer für dich?",
+     "ar": "أناي جزء صعيب عليك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Das Schreiben. Ich mache viele Fehler.",
+     "ar": "الكتابة. كندير بزاف من الأخطاء."
+    },
+    {
+     "who": "Sara",
+     "de": "Schreib kurze Sätze. Das ist besser.",
+     "ar": "كتب جمل قصيرة. هادا حسن."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gute Idee. Danke!",
+     "ar": "فكرة مزيانة. شكرا!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich ___ aus Marokko.“",
+     "opts": [
+      "habe",
+      "bin",
+      "ist"
+     ],
+     "a": 1,
+     "why": "sein مع ich = bin."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich habe Brot ___ .“",
+     "opts": [
+      "kaufen",
+      "gekauft",
+      "kaufte"
+     ],
+     "a": 1,
+     "why": "Perfekt مع haben."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ Sie einen Termin?“",
+     "opts": [
+      "Sind",
+      "Sein",
+      "Haben"
+     ],
+     "a": 2,
+     "why": "haben مع Sie."
+    },
+    {
+     "type": "fill",
+     "q": "Der Termin ist ___ neun Uhr. (فـ)",
+     "a": "um",
+     "why": "um + الساعة."
+    },
+    {
+     "type": "fill",
+     "q": "Ich fahre ___ dem Bus. (mit)",
+     "a": "mit",
+     "why": "mit + Dativ."
+    },
+    {
+     "type": "mcq",
+     "q": "„Mir tut ___ Kopf weh.“",
+     "opts": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "a": 2,
+     "why": "wehtun + Nominativ للعضو."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت ننجح فالامتحان.",
+     "a": "Ich möchte die Prüfung bestehen.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو كيدير كل نهار؟",
+     "say": "Ich übe jeden Tag dreißig Minuten.",
+     "opts": [
+      "كيتمرن 30 دقيقة",
+      "كيقرا 3 سوايع",
+      "كيرتاح 30 دقيقة"
+     ],
+     "a": 0,
+     "why": "üben = يتمرن."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„die Aufgabe“ =",
+     "opts": [
+      "الجواب",
+      "التمرين",
+      "النتيجة"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„bestehen“ =",
+     "opts": [
+      "ينجح",
+      "يرسب",
+      "يعاود"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„das Ergebnis“ =",
+     "opts": [
+      "النتيجة",
+      "الامتحان",
+      "الجزء"
+     ],
+     "a": 0,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a1-m12-l2",
+   "title": "نموذج صغير",
+   "de": "Mini-Prüfung",
+   "minutes": 18,
+   "goals": [
+    "تجرب شكل الامتحان بمؤقت",
+    "تشوف النتيجة ديالك بالتفصيل",
+    "تعرف الخطوة الجاية"
+   ],
+   "vocab": [
+    {
+     "de": "die Leseverstehen",
+     "ar": "فهم المقروء",
+     "pl": "",
+     "ex": "Der Teil Lesen hat drei Aufgaben.",
+     "exAr": "جزء القراءة فيه ثلاثة تمارين."
+    },
+    {
+     "de": "das Hörverstehen",
+     "ar": "فهم المسموع",
+     "pl": "",
+     "ex": "Beim Hören hören Sie jeden Text zweimal.",
+     "exAr": "فالسمع كتسمع كل نص جوج مرات."
+    },
+    {
+     "de": "der Brief",
+     "ar": "الرسالة",
+     "pl": "die Briefe",
+     "ex": "Schreiben Sie einen kurzen Brief.",
+     "exAr": "كتب رسالة قصيرة."
+    },
+    {
+     "de": "die Anrede",
+     "ar": "التحية فالبداية",
+     "pl": "die Anreden",
+     "ex": "Die Anrede ist „Liebe Anna“.",
+     "exAr": "البداية هي „Liebe Anna“."
+    },
+    {
+     "de": "der Gruß",
+     "ar": "التحية فالآخر",
+     "pl": "die Grüße",
+     "ex": "Der Gruß ist „Viele Grüße“.",
+     "exAr": "الختام هو „Viele Grüße“."
+    },
+    {
+     "de": "die Punkte",
+     "ar": "النقط",
+     "pl": "",
+     "ex": "Sie brauchen sechzig Punkte.",
+     "exAr": "خاصك ستين نقطة."
+    },
+    {
+     "de": "die Zeit",
+     "ar": "الوقت",
+     "pl": "",
+     "ex": "Die Zeit ist knapp.",
+     "exAr": "الوقت ضيق."
+    },
+    {
+     "de": "ruhig",
+     "ar": "بهدوء/مطمئن",
+     "pl": "",
+     "ex": "Bleiben Sie ruhig!",
+     "exAr": "بقى مطمئن!"
+    }
+   ],
+   "grammar": {
+    "title": "نصيحة ديال يوم الامتحان",
+    "body": "القراءة أولاً: اقرا السؤال قبل النص. فالسمع: ركز على الأرقام والأسماء. فالكتابة: 3 جمل بسيطة كافية.",
+    "table": {
+     "cols": [
+      "الجزء",
+      "الوقت",
+      "نصيحة"
+     ],
+     "rows": [
+      [
+       "Lesen",
+       "25 دقيقة",
+       "اقرا السؤال قبل النص"
+      ],
+      [
+       "Hören",
+       "20 دقيقة",
+       "كل نص كيتسمع جوج مرات"
+      ],
+      [
+       "Schreiben",
+       "20 دقيقة",
+       "Liebe … / Viele Grüße"
+      ],
+      [
+       "Sprechen",
+       "15 دقيقة",
+       "جاوب بجمل قصيرة واضحة"
+      ]
+     ]
+    },
+    "tip": "إلا ما فهمتيش كلمة، ما توقفش. كمّل وارجع ليها من بعد.",
+    "examples": [
+     {
+      "de": "Bleiben Sie ruhig und lesen Sie die Aufgabe genau.",
+      "ar": "بقى مطمئن وقرا التمرين بالتفصيل."
+     },
+     {
+      "de": "Viele Grüße, Youssef",
+      "ar": "تحياتي، يوسف"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Prüferin",
+     "de": "Guten Morgen! Haben Sie Ihre Papiere dabei?",
+     "ar": "صباح الخير! واش معاك الوثائق؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, hier bitte.",
+     "ar": "إيه، ها هي عافاك."
+    },
+    {
+     "who": "Prüferin",
+     "de": "Sie haben vierzig Minuten Zeit. Viel Erfolg!",
+     "ar": "عندك أربعين دقيقة. بالتوفيق!"
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Ich bin ein bisschen nervös.",
+     "ar": "شكرا. أنا متوتر شوية."
+    },
+    {
+     "who": "Prüferin",
+     "de": "Atmen Sie ruhig und lesen Sie langsam.",
+     "ar": "تنفس بهدوء وقرا بالشوية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Okay, ich fange an.",
+     "ar": "واخا، غانبدا."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "فجزء القراءة، شنو كدير قبل؟",
+     "opts": [
+      "تقرا النص كامل",
+      "تكتب الجواب",
+      "تقرا السؤال"
+     ],
+     "a": 2,
+     "why": "السؤال الأول باش تعرف شنو كتقلب عليه."
+    },
+    {
+     "type": "mcq",
+     "q": "„Liebe Anna“ كتستعمل مع:",
+     "opts": [
+      "صاحب/قريب",
+      "شركة",
+      "واحد رسمي"
+     ],
+     "a": 0,
+     "why": "liebe = قريب."
+    },
+    {
+     "type": "mcq",
+     "q": "فالامتحان، إلا ما فهمتيش كلمة:",
+     "opts": [
+      "كمّل وارجع ليها",
+      "توقف",
+      "تخبط"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Viele ___ , Youssef (تحية فالآخر)",
+     "a": "Grüße",
+     "why": "Viele Grüße."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بقى مطمئن وقرا التمرين.",
+     "a": "Bleiben Sie ruhig und lesen Sie die Aufgabe.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شحال من نقطة خاصك؟",
+     "say": "Sie brauchen sechzig Punkte.",
+     "opts": [
+      "16",
+      "60",
+      "600"
+     ],
+     "a": 1,
+     "why": "sechzig = 60."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„die Punkte“ =",
+     "opts": [
+      "الورقة",
+      "النقط",
+      "الوقت"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Hören“ كيتسمع كل نص:",
+     "opts": [
+      "جوج مرات",
+      "ثلاث مرات",
+      "مرة"
+     ],
+     "a": 0,
+     "why": "فـ telc A1 كيتسمع جوج مرات."
+    },
+    {
+     "type": "mcq",
+     "q": "„die Anrede“ =",
+     "opts": [
+      "العنوان",
+      "التحية فالبداية",
+      "التحية فالآخر"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,8 @@ import * as D from '../data.js';
 import {shell,barRow} from '../ui.js';
 
 function levelDone(level,modules){
-  const ids=modules.filter(m=>m.level===level&&m.status==='ready').flatMap(m=>m.lessons.map(l=>l.id));
+  const want=Array.isArray(level)?level:[level];
+  const ids=modules.filter(m=>want.includes(m.level)&&m.status==='ready').flatMap(m=>m.lessons.map(l=>l.id));
   const done=ids.filter(id=>store.s.lessons[id]).length;
   return {done,total:ids.length};
 }
@@ -17,14 +18,17 @@ export function nextLesson(course){
 export async function learnIndex(){
   const c=await D.course();
   const nl=nextLesson(c);
-  const all=levelDone('a1',c.modules);
+  const readyLv=c.levels.filter(l=>l.status==='ready');
+  const all=levelDone(readyLv.map(l=>l.id),c.modules);
   const pct=all.total?Math.round(all.done/all.total*100):0;
-  const a1mods=c.modules.filter(m=>m.level==='a1');
+  const readyMods=c.modules.filter(m=>m.status==='ready');
+  const firstLv=readyLv[0]?readyLv[0].name:'';
+  const lastLv=c.levels.length?c.levels[c.levels.length-1].name:'';
   return shell(`
   <div class="page">
     <div class="page-head">
       <div class="kicker">المسار</div>
-      <h1 class="h2">من A1 حتى B2</h1>
+      <h1 class="h2">من ${c.levels[0].name} حتى ${lastLv}</h1>
       <p class="lead" style="margin:0">اختر المستوى، ودخل للوحدات. كل درس فيه مفردات، قاعدة، حوار، وتمارين كتصحح راسها.</p>
     </div>
 
@@ -37,8 +41,8 @@ export async function learnIndex(){
         <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${all.done?'عاود الدرس':'افتح الدرس'} ${ICON.arrow}</a>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس A1</span></div>
-        <div class="hero-stat"><b>${pct}%</b><span>من المسار</span></div>
+        <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس مفتوحة</span></div>
+        <div class="hero-stat"><b>${pct}%</b><span>من ${firstLv}${readyLv.length>1?' +':''}</span></div>
         <div class="hero-stat"><b>${store.s.xp}</b><span>نقطة</span></div>
         <div class="hero-stat"><b>${store.s.streak.count}</b><span>أيام متتالية</span></div>
       </div>
@@ -58,20 +62,22 @@ export async function learnIndex(){
         </a>`}).join('')}
     </div>
 
-    <div style="margin-top:2rem">
-      <div class="row-between"><h2 class="h3">وحدات A1</h2><span class="chip">${a1mods.length} وحدة · ${all.total} درس</span></div>
-      <div class="module-list">
-        ${a1mods.map(m=>{
-          const done=m.lessons.filter(l=>store.s.lessons[l.id]).length;
-          return `<div class="module">
-            <a class="module-head" href="#/lesson/${m.lessons[0].id}">
-              <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
-              <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
-              <span class="right"><span class="tiny num">${done}/${m.lessons.length}</span><span class="chip ${done===m.lessons.length?'chip-ok':''}">${done===m.lessons.length?'كاملة':'دخل'}</span></span>
-            </a>
-          </div>`}).join('')}
-      </div>
-    </div>
+    ${readyLv.map(lv=>{
+      const mods=readyMods.filter(m=>m.level===lv.id);
+      return `<div style="margin-top:2rem">
+        <div class="row-between"><h2 class="h3">وحدات ${lv.name}</h2><span class="chip">${mods.length} وحدة · ${mods.reduce((n,m)=>n+m.lessons.length,0)} درس</span></div>
+        <div class="module-list">
+          ${mods.map(m=>{
+            const done=m.lessons.filter(l=>store.s.lessons[l.id]).length;
+            return `<div class="module">
+              <a class="module-head" href="#/lesson/${m.lessons[0].id}">
+                <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
+                <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
+                <span class="right"><span class="tiny num">${done}/${m.lessons.length}</span><span class="chip ${done===m.lessons.length?'chip-ok':''}">${done===m.lessons.length?'كاملة':'دخل'}</span></span>
+              </a>
+            </div>`}).join('')}
+        </div>
+      </div>`}).join('')}
   </div>`,{active:'learn'});
 }
 
@@ -92,9 +98,13 @@ export async function levelPage(level){
         <span class="chip ${d.done===d.total&&d.total?'chip-ok':''}">${d.done}/${d.total} مكمل</span>
       </div>
     </div>
-    ${lv.status==='ready'?`
+    ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:1rem">
+      <h3>${ICON.lock} هاد المستوى قيد التحضير</h3>
+      <p>الوحدات والدروس مبنيين، ولكن المحتوى مازال ما كتبش. المستويات المفتوحة دابا: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
+      ${c.levels.filter(x=>x.status==='ready').slice(0,1).map(x=>`<a class="btn btn-sm btn-primary" href="#/learn/${x.id}" style="margin-top:.6rem">دخل لـ ${x.name}</a>`).join('')}
+    </div>`:''}
     <div class="module-list">
-      ${mods.map(m=>`<div class="module">
+      ${mods.map(m=>m.status==='ready'?`<div class="module">
         <button class="module-head" data-acc>
           <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
           <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
@@ -108,22 +118,14 @@ export async function levelPage(level){
             <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'عاود':'دخل'}</a>
           </div>`).join('')}
         </div>
-      </div>`).join('')}
-    </div>`:`
-    <div class="soon-box" style="margin-bottom:1rem">
-      <h3>${ICON.lock} هاد المستوى قيد التحضير</h3>
-      <p>الوحدات والدروس مبنيين، ولكن المحتوى مازال ما كتبش. A1 مفتوح كامل دابا — تقدر تبدا منو وتوصل هنا من بعد.</p>
-      <a class="btn btn-sm btn-primary" href="#/learn/a1" style="margin-top:.6rem">دخل لـ A1</a>
-    </div>
-    <div class="module-list">
-      ${mods.map(m=>`<div class="module"><div class="module-head">
+      </div>`:`<div class="module"><div class="module-head">
         <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
         <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
         <span class="right"><span class="chip chip-soon">قريباً</span></span></div>
         <div class="module-body"><p class="small" style="margin:.6rem 0 .2rem">${esc(m.desc)}</p>
         <ul class="list-plain">${m.lessons.map(l=>`<li><span class="ic">·</span><span>${esc(l.title)} <span class="de tiny">${esc(l.de)}</span></span></li>`).join('')}</ul></div>
       </div>`).join('')}
-    </div>`}
+    </div>
   </div>`,{active:'learn'});
   return {html,mount:(el)=>{
     el.querySelectorAll('[data-acc]').forEach(b=>b.addEventListener('click',()=>{

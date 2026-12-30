@@ -1,0 +1,478 @@
+{
+ "id": "a2-m06",
+ "lessons": [
+  {
+   "id": "a2-m06-l1",
+   "title": "شنو درت فآخر الأسبوع: Perfekt",
+   "de": "Das Perfekt: haben oder sein?",
+   "minutes": 17,
+   "goals": [
+    "تحكي على اللي درتيه فالماضي القريب بـ Perfekt",
+    "تعرف إيمتى كتستعمل haben وإيمتى sein",
+    "ترتّب الحكاية: zuerst, dann, danach, zum Schluss"
+   ],
+   "vocab": [
+    {
+     "de": "das Wochenende",
+     "ar": "آخر الأسبوع",
+     "pl": "die Wochenenden",
+     "ex": "Am Wochenende war ich in Bonn.",
+     "exAr": "فآخر الأسبوع كنت فبون."
+    },
+    {
+     "de": "der Ausflug",
+     "ar": "الخرجة / الرحلة القصيرة",
+     "pl": "die Ausflüge",
+     "ex": "Wir haben einen Ausflug gemacht.",
+     "exAr": "درنا خرجة."
+    },
+    {
+     "de": "gestern",
+     "ar": "البارح",
+     "pl": "",
+     "ex": "Gestern habe ich lange gearbeitet.",
+     "exAr": "البارح خدمت بزاف."
+    },
+    {
+     "de": "der Geburtstag",
+     "ar": "عيد الميلاد",
+     "pl": "die Geburtstage",
+     "ex": "Sie hat Geburtstag gefeiert.",
+     "exAr": "دارت حفلة عيد الميلاد."
+    },
+    {
+     "de": "feiern",
+     "ar": "يحتفل",
+     "pl": "",
+     "ex": "Wir haben bis Mitternacht gefeiert.",
+     "exAr": "حتفلنا حتى منتصف الليل."
+    },
+    {
+     "de": "besuchen",
+     "ar": "يزور",
+     "pl": "",
+     "ex": "Ich habe meine Tante besucht.",
+     "exAr": "زرت الخالتي."
+    },
+    {
+     "de": "zuerst",
+     "ar": "أولاً / فالبداية",
+     "pl": "",
+     "ex": "Zuerst haben wir Kaffee getrunken.",
+     "exAr": "فالبداية شربنا القهوة."
+    },
+    {
+     "de": "danach",
+     "ar": "من بعد",
+     "pl": "",
+     "ex": "Danach sind wir nach Hause gefahren.",
+     "exAr": "من بعد مشينا للدار."
+    }
+   ],
+   "grammar": {
+    "title": "Perfekt: haben ولا sein؟",
+    "body": "Perfekt = haben/sein + Partizip II فالآخر. كتستعمل sein مع الأفعال اللي كتعني حركة من بلاصة لبلاصة (fahren, gehen, kommen) ولا تبديل فالحالة (aufstehen, einschlafen). الباقي كياخد haben.",
+    "table": {
+     "cols": [
+      "الفعل",
+      "Perfekt",
+      "علاش"
+     ],
+     "rows": [
+      [
+       "machen",
+       "ich habe gemacht",
+       "عادي → haben"
+      ],
+      [
+       "fahren",
+       "ich bin gefahren",
+       "حركة → sein"
+      ],
+      [
+       "kommen",
+       "er ist gekommen",
+       "حركة → sein"
+      ],
+      [
+       "aufstehen",
+       "sie ist aufgestanden",
+       "تبديل حالة → sein"
+      ],
+      [
+       "essen",
+       "wir haben gegessen",
+       "عادي → haben"
+      ]
+     ]
+    },
+    "tip": "الأفعال اللي كتاخد sein قليلة: sein, werden, bleiben, fahren, gehen, kommen, aufstehen, einschlafen. حفظهم وتهنى.",
+    "examples": [
+     {
+      "de": "Ich bin am Samstag nach Bonn gefahren.",
+      "ar": "مشيت لبون نهار السبت."
+     },
+     {
+      "de": "Wir haben einen Kuchen gemacht.",
+      "ar": "درنا غاتو."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Samira",
+     "de": "Und, wie war dein Wochenende?",
+     "ar": "و، كيفاش كان آخر الأسبوع ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Sehr gut. Ich bin am Samstag nach Bonn gefahren und habe meine Schwester besucht.",
+     "ar": "زوين بزاف. مشيت لبون نهار السبت وزرت خوتي."
+    },
+    {
+     "who": "Samira",
+     "de": "Was habt ihr gemacht?",
+     "ar": "شنو درتو؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Zuerst haben wir im Garten gesessen, danach sind wir in die Stadt gegangen.",
+     "ar": "فالبداية قعدنا فالجردة، من بعد مشينا للمدينة."
+    },
+    {
+     "who": "Samira",
+     "de": "Und am Sonntag? Hast du ausgeschlafen?",
+     "ar": "ونهار الأحد؟ نعستي حتى تعشيتي؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Nein, ich bin früh aufgestanden. Ich habe für die Prüfung gelernt.",
+     "ar": "لا، فيقت بكري. قريت للامتحان."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Ich ___ nach Bonn gefahren.»",
+     "opts": [
+      "habe",
+      "bin",
+      "hatte"
+     ],
+     "a": 1,
+     "why": "fahren = حركة → sein: bin gefahren."
+    },
+    {
+     "type": "fill",
+     "q": "Wir ___ einen Kuchen gemacht. (haben / sind)",
+     "a": "haben",
+     "why": "machen → haben."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة صحيحة؟",
+     "opts": [
+      "Ich habe im Garten gesessen.",
+      "Ich bin im Garten gesessen.",
+      "Ich habe im Garten gesitzt."
+     ],
+     "a": 0,
+     "why": "sitzen → haben + gesessen."
+    },
+    {
+     "type": "fill",
+     "q": "Sie ___ früh aufgestanden. (ist / hat)",
+     "a": "ist",
+     "why": "aufstehen = تبديل حالة → sein."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: من بعد مشينا للمدينة.",
+     "a": "Danach sind wir in die Stadt gegangen.",
+     "why": "sein + gegangen، والفعل فالآخر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: فين مشى نهار السبت؟",
+     "say": "Ich bin am Samstag nach Bonn gefahren.",
+     "opts": [
+      "لبون",
+      "لبرلين",
+      "لكولونيا"
+     ],
+     "a": 0,
+     "why": "Bonn = بون."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Partizip II ديال «essen»:",
+     "opts": [
+      "gegessen",
+      "geesst",
+      "essen"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«bleiben» فالـPerfekt:",
+     "opts": [
+      "ich habe geblieben",
+      "ich bin geblieben",
+      "ich bin gebliebt"
+     ],
+     "a": 1,
+     "why": "bleiben كتاخد sein."
+    },
+    {
+     "type": "mcq",
+     "q": "«zuerst» كتعني:",
+     "opts": [
+      "من بعد",
+      "فالبداية",
+      "فالآخر"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a2-m06-l2",
+   "title": "الحكايات القديمة: war, hatte, es gab",
+   "de": "Früher: war, hatte, es gab",
+   "minutes": 16,
+   "goals": [
+    "تحكي على الماضي البعيد: الطفولة، الدار القديمة، المدرسة",
+    "تستعمل war وhatte وes gab بلا ما تخلط",
+    "تفرّق بين Perfekt (الحكي) وPräteritum (الوصف)"
+   ],
+   "vocab": [
+    {
+     "de": "die Kindheit",
+     "ar": "الطفولة",
+     "pl": "",
+     "ex": "Meine Kindheit war sehr schön.",
+     "exAr": "الطفولة ديالي كانت زوينة بزاف."
+    },
+    {
+     "de": "früher",
+     "ar": "قديماً / بكري",
+     "pl": "",
+     "ex": "Früher haben wir oft Fußball gespielt.",
+     "exAr": "بكري كنا كنلعبو الكورة بزاف."
+    },
+    {
+     "de": "der Ort",
+     "ar": "البلاصة / المكان",
+     "pl": "die Orte",
+     "ex": "Der Ort liegt am Meer.",
+     "exAr": "البلاصة كاينة على البحر."
+    },
+    {
+     "de": "die Erinnerung",
+     "ar": "الذكرى",
+     "pl": "die Erinnerungen",
+     "ex": "Ich habe gute Erinnerungen an die Schule.",
+     "exAr": "عندي ذكريات زوينة على المدرسة."
+    },
+    {
+     "de": "damals",
+     "ar": "ديك الساعة / فداك الوقت",
+     "pl": "",
+     "ex": "Damals war ich zehn Jahre alt.",
+     "exAr": "ديك الساعة كان عندي عشر سنين."
+    },
+    {
+     "de": "das Dorf",
+     "ar": "الدوار",
+     "pl": "die Dörfer",
+     "ex": "Wir wohnten in einem kleinen Dorf.",
+     "exAr": "كنا ساكنين فدوار صغير."
+    },
+    {
+     "de": "die Schule",
+     "ar": "المدرسة",
+     "pl": "die Schulen",
+     "ex": "Die Schule war nicht weit.",
+     "exAr": "المدرسة ما كانتش بعيدة."
+    },
+    {
+     "de": "der Spielplatz",
+     "ar": "الملعب (ديال الدراري)",
+     "pl": "die Spielplätze",
+     "ex": "Es gab einen großen Spielplatz.",
+     "exAr": "كان كاين ملعب كبير."
+    }
+   ],
+   "grammar": {
+    "title": "Präteritum: war, hatte, es gab",
+    "body": "فالحكايات، sein وhaben كيجيو فالماضي بـ war وhatte. و«كان كاين» كتقال es gab + Akkusativ. هادو كتستعملهم فالوصف، وPerfekt كتستعملو فالحكي على الأحداث.",
+    "table": {
+     "cols": [
+      "الحاضر",
+      "الماضي (Präteritum)",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "ich bin",
+       "ich war",
+       "Ich war zehn Jahre alt."
+      ],
+      [
+       "ich habe",
+       "ich hatte",
+       "Ich hatte ein Fahrrad."
+      ],
+      [
+       "es gibt",
+       "es gab",
+       "Es gab einen Spielplatz."
+      ],
+      [
+       "wir sind",
+       "wir waren",
+       "Wir waren jeden Tag draußen."
+      ]
+     ]
+    },
+    "tip": "فالحكاية كتخلط: الوصف بـ war/hatte، والأحداث بـ Perfekt. «Damals war ich klein. Ich habe viel gespielt.»",
+    "examples": [
+     {
+      "de": "Als ich klein war, gab es keinen Supermarkt im Dorf.",
+      "ar": "منين كنت صغير، ما كانش سوبرمارشي فالدوار."
+     },
+     {
+      "de": "Wir hatten einen kleinen Garten.",
+      "ar": "كان عندنا جردة صغيرة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Samira",
+     "de": "Erzähl mal, wie war deine Kindheit?",
+     "ar": "حكي ليا، كيفاش كانت الطفولة ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich war zehn Jahre alt, als wir in ein Dorf gezogen sind. Es war sehr ruhig.",
+     "ar": "كان عندي عشر سنين منين انتقلنا لدوار. كان هادي بزاف."
+    },
+    {
+     "who": "Samira",
+     "de": "Und die Schule? War sie weit?",
+     "ar": "والمدرسة؟ كانت بعيدة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Nein, sie war ganz nah. Es gab einen großen Spielplatz neben der Schule.",
+     "ar": "لا، كانت قريبة بزاف. كان كاين ملعب كبير حدا المدرسة."
+    },
+    {
+     "who": "Samira",
+     "de": "Hattest du viele Freunde?",
+     "ar": "كانو عندك صحاب بزاف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, wir waren jeden Tag draußen. Ich habe damals viel Fußball gespielt.",
+     "ar": "إيه، كنا كل نهار برا. ديك الساعة كنت كنلعب الكورة بزاف."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Es gab einen Spielplatz.» فالماضي، «es gibt» كتولي:",
+     "opts": [
+      "es gebt",
+      "es gab",
+      "es gabe"
+     ],
+     "a": 1,
+     "why": "es gibt → es gab."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ zehn Jahre alt. (war / hatte)",
+     "a": "war",
+     "why": "العمر بـ sein: ich war zehn."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich ___ ein Fahrrad.» (كان عندي)",
+     "opts": [
+      "war",
+      "hatte",
+      "habe gehabt"
+     ],
+     "a": 1,
+     "why": "haben فالماضي = hatte."
+    },
+    {
+     "type": "fill",
+     "q": "Früher ___ wir oft Fußball gespielt. (haben / hatten)",
+     "a": "haben",
+     "why": "Perfekt: haben + gespielt (الحكي على حدث)."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: منين كنت صغير، ما كانش سوبرمارشي فالدوار.",
+     "a": "Als ich klein war, gab es keinen Supermarkt im Dorf.",
+     "why": "als + war، وes gab + Akkusativ (keinen)."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: فين سكنو؟",
+     "say": "Wir haben in einem kleinen Dorf gewohnt.",
+     "opts": [
+      "فمدينة كبيرة",
+      "فدوار صغير",
+      "حدا البحر"
+     ],
+     "a": 1,
+     "why": "Dorf = دوار، klein = صغير."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«damals» كتعني:",
+     "opts": [
+      "دابا",
+      "ديك الساعة",
+      "غدا"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«die Erinnerung» هي:",
+     "opts": [
+      "الذكرى",
+      "المدرسة",
+      "الدار"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "فالوصف فالماضي كنستعملو:",
+     "opts": [
+      "war / hatte",
+      "bin / habe",
+      "werde / werde"
+     ],
+     "a": 0,
+     "why": "الوصف → Präteritum."
+    }
+   ]
+  }
+ ]
+}

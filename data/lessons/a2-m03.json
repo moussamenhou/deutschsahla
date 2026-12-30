@@ -1,0 +1,489 @@
+{
+ "id": "a2-m03",
+ "lessons": [
+  {
+   "id": "a2-m03-l1",
+   "title": "عند الطبيب: كيفاش تشرح اللي كتحس",
+   "de": "Beim Arzt",
+   "minutes": 17,
+   "goals": [
+    "تحجز موعد عند الطبيب وتشرح الأعراض ديالك",
+    "تستعمل sollen وmüssen وdürfen باش تفهم النصيحة ديال الطبيب",
+    "تقول من إيمتى وأنت مريض بـ seit"
+   ],
+   "vocab": [
+    {
+     "de": "der Arzt",
+     "ar": "الطبيب",
+     "pl": "die Ärzte",
+     "ex": "Ich muss zum Arzt gehen.",
+     "exAr": "خاصني نمشي للطبيب."
+    },
+    {
+     "de": "der Termin",
+     "ar": "الموعد",
+     "pl": "die Termine",
+     "ex": "Ich habe morgen einen Termin.",
+     "exAr": "عندي موعد غدا."
+    },
+    {
+     "de": "die Schmerzen",
+     "ar": "الأوجاع",
+     "pl": "",
+     "ex": "Ich habe Schmerzen im Rücken.",
+     "exAr": "عندي أوجاع فالظهر."
+    },
+    {
+     "de": "das Fieber",
+     "ar": "السخانة",
+     "pl": "",
+     "ex": "Er hat hohes Fieber.",
+     "exAr": "عندو سخانة عالية."
+    },
+    {
+     "de": "der Husten",
+     "ar": "الكحة",
+     "pl": "",
+     "ex": "Der Husten ist seit einer Woche da.",
+     "exAr": "الكحة كاينة من سيمانة."
+    },
+    {
+     "de": "untersuchen",
+     "ar": "يفحص",
+     "pl": "",
+     "ex": "Der Arzt untersucht den Patienten.",
+     "exAr": "الطبيب كيفحص المريض."
+    },
+    {
+     "de": "die Krankschreibung",
+     "ar": "الشهادة الطبية (الراحة)",
+     "pl": "die Krankschreibungen",
+     "ex": "Ich brauche eine Krankschreibung für die Arbeit.",
+     "exAr": "خاصني شهادة طبية للخدمة."
+    },
+    {
+     "de": "krank",
+     "ar": "مريض",
+     "pl": "",
+     "ex": "Ich bin seit Montag krank.",
+     "exAr": "أنا مريض من نهار الاثنين."
+    }
+   ],
+   "grammar": {
+    "title": "Modalverben: müssen, sollen, dürfen",
+    "body": "أفعال المساعدة كيبدلو المعنى: müssen = خاصني (ضروري)، sollen = خاصني (نصيحة ولا أمر)، dürfen = مسموح ليا / ما مسموحش (مع nicht). الفعل الثاني كيمشي لآخر الجملة فالمصدر.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "müssen",
+      "sollen",
+      "dürfen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "muss",
+       "soll",
+       "darf"
+      ],
+      [
+       "du",
+       "musst",
+       "sollst",
+       "darfst"
+      ],
+      [
+       "er / sie",
+       "muss",
+       "soll",
+       "darf"
+      ],
+      [
+       "wir",
+       "müssen",
+       "sollen",
+       "dürfen"
+      ],
+      [
+       "ihr",
+       "müsst",
+       "sollt",
+       "dürft"
+      ],
+      [
+       "sie / Sie",
+       "müssen",
+       "sollen",
+       "dürfen"
+      ]
+     ]
+    },
+    "tip": "الطبيب كيقول: «Sie sollen viel trinken» (نصيحة) و«Sie müssen im Bett bleiben» (ضروري). و«Sie dürfen nicht rauchen» = ممنوع.",
+    "examples": [
+     {
+      "de": "Sie sollen viel Wasser trinken.",
+      "ar": "خاصك تشرب الماء بزاف."
+     },
+     {
+      "de": "Ich darf nicht schwer heben.",
+      "ar": "ما مسموح ليش نرفع الحوايج التقيلة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe einen Termin um zehn Uhr. Mein Name ist El Amrani.",
+     "ar": "نهار سعيد، عندي موعد فالعشرة. سميتي العمراني."
+    },
+    {
+     "who": "Dr. Neumann",
+     "de": "Kommen Sie bitte rein. Was fehlt Ihnen?",
+     "ar": "دخل عافاك. شنو كتحس؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich habe seit drei Tagen Husten und Fieber. Und ich habe Schmerzen im Hals.",
+     "ar": "عندي من تلاتة أيام الكحة والسخانة. وعندي أوجاع فالحلق."
+    },
+    {
+     "who": "Dr. Neumann",
+     "de": "Bitte atmen Sie tief. Haben Sie auch Kopfschmerzen?",
+     "ar": "تنفّس بعمق عافاك. واش عندك حتى أوجاع فالراس؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, ein bisschen. Ich muss am Freitag wieder arbeiten.",
+     "ar": "إيه، شوية. خاصني نرجع نخدم نهار الجمعة."
+    },
+    {
+     "who": "Dr. Neumann",
+     "de": "Sie sollen drei Tage zu Hause bleiben. Ich schreibe Ihnen eine Krankschreibung.",
+     "ar": "خاصك تبقى فالدار تلاتة أيام. غادي نكتب ليك شهادة طبية."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Sie sollen viel trinken.» شنو كتعني؟",
+     "opts": [
+      "ممنوع تشرب",
+      "خاصك تشرب بزاف",
+      "واش بغيتي تشرب؟"
+     ],
+     "a": 1,
+     "why": "sollen = نصيحة: خاصك."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ zum Arzt gehen, ich bin krank. (muss / darf)",
+     "a": "muss",
+     "why": "ضروري: müssen → ich muss."
+    },
+    {
+     "type": "mcq",
+     "q": "«Sie ___ nicht rauchen.» (ممنوع)",
+     "opts": [
+      "dürfen",
+      "sollen",
+      "müssen"
+     ],
+     "a": 0,
+     "why": "nicht dürfen = ممنوع."
+    },
+    {
+     "type": "fill",
+     "q": "Ich habe ___ drei Tagen Fieber. (seit / vor)",
+     "a": "seit",
+     "why": "seit + مدة = من ... حتى دابا."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: خاصك تبقى فالدار تلاتة أيام.",
+     "a": "Sie sollen drei Tage zu Hause bleiben.",
+     "why": "الفعل bleiben كيمشي لآخر الجملة فالمصدر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو عند المريض؟",
+     "say": "Ich habe Husten und Fieber.",
+     "opts": [
+      "الكحة والسخانة",
+      "أوجاع فالرجل",
+      "ما كيشربش الماء"
+     ],
+     "a": 0,
+     "why": "Husten = الكحة، Fieber = السخانة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "die Krankschreibung هي:",
+     "opts": [
+      "الوصفة الطبية",
+      "الشهادة الطبية للخدمة",
+      "التأمين"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«Was fehlt Ihnen?» معناها:",
+     "opts": [
+      "شنو كتحس؟",
+      "فين كتسكن؟",
+      "شنو كتخدم؟"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "المصدر (Infinitiv) فالجملة بـ Modalverb:",
+     "opts": [
+      "كيجي فالبداية",
+      "كيمشي لآخر الجملة",
+      "كيتحيد"
+     ],
+     "a": 1,
+     "why": "Ich muss zum Arzt gehen."
+    }
+   ]
+  },
+  {
+   "id": "a2-m03-l2",
+   "title": "الصيدلية والتأمين",
+   "de": "Apotheke und Krankenkasse",
+   "minutes": 16,
+   "goals": [
+    "تطلب دوا من الصيدلية وتفهم الجرعة",
+    "تفهم شنو كتعني الوصفة والتأمين الصحي",
+    "تعطي نصيحة ولا أمر بـ Imperativ"
+   ],
+   "vocab": [
+    {
+     "de": "die Apotheke",
+     "ar": "الصيدلية",
+     "pl": "die Apotheken",
+     "ex": "Die Apotheke ist neben dem Supermarkt.",
+     "exAr": "الصيدلية حدا السوبرمارشي."
+    },
+    {
+     "de": "das Rezept",
+     "ar": "الوصفة الطبية",
+     "pl": "die Rezepte",
+     "ex": "Sie brauchen ein Rezept für dieses Medikament.",
+     "exAr": "خاصك وصفة لهاد الدوا."
+    },
+    {
+     "de": "die Tablette",
+     "ar": "القرص (الحبة)",
+     "pl": "die Tabletten",
+     "ex": "Nehmen Sie zwei Tabletten am Tag.",
+     "exAr": "خود جوج حبات فالنهار."
+    },
+    {
+     "de": "die Krankenkasse",
+     "ar": "صندوق التأمين الصحي",
+     "pl": "die Krankenkassen",
+     "ex": "Die Krankenkasse bezahlt die Behandlung.",
+     "exAr": "التأمين الصحي كيخلّص العلاج."
+    },
+    {
+     "de": "die Versicherung",
+     "ar": "التأمين",
+     "pl": "die Versicherungen",
+     "ex": "Haben Sie eine Versicherung?",
+     "exAr": "واش عندك تأمين؟"
+    },
+    {
+     "de": "die Karte",
+     "ar": "البطاقة",
+     "pl": "die Karten",
+     "ex": "Bitte geben Sie mir Ihre Karte.",
+     "exAr": "عطيني البطاقة ديالك عافاك."
+    },
+    {
+     "de": "der Hustensaft",
+     "ar": "شراب الكحة",
+     "pl": "die Hustensäfte",
+     "ex": "Der Hustensaft hilft schnell.",
+     "exAr": "شراب الكحة كيعاون بسرعة."
+    },
+    {
+     "de": "empfehlen",
+     "ar": "ينصح",
+     "pl": "",
+     "ex": "Ich empfehle Ihnen diesen Tee.",
+     "exAr": "كننصحك بهاد الأتاي."
+    }
+   ],
+   "grammar": {
+    "title": "الأمر: Imperativ (du / ihr / Sie)",
+    "body": "باش تعطي أمر ولا نصيحة: مع du كتحيد -st، مع ihr كتحيد -t، ومع Sie كتعكس الترتيب (الفعل + Sie). كتزيد bitte باش تكون مؤدب.",
+    "table": {
+     "cols": [
+      "",
+      "nehmen (ياخد)",
+      "trinken (يشرب)",
+      "warten (يتسنى)"
+     ],
+     "rows": [
+      [
+       "du",
+       "Nimm!",
+       "Trink!",
+       "Warte!"
+      ],
+      [
+       "ihr",
+       "Nehmt!",
+       "Trinkt!",
+       "Wartet!"
+      ],
+      [
+       "Sie",
+       "Nehmen Sie!",
+       "Trinken Sie!",
+       "Warten Sie!"
+      ]
+     ]
+    },
+    "tip": "مع du، الأفعال القوية كيتبدل الحرف: nehmen → Nimm، essen → Iss. ومع Sie، الفعل كيجي قبل Sie: Trinken Sie viel Wasser!",
+    "examples": [
+     {
+      "de": "Nehmen Sie die Tablette nach dem Essen.",
+      "ar": "خود الحبة من بعد الماكلة."
+     },
+     {
+      "de": "Trink viel Wasser und bleib im Bett.",
+      "ar": "شرب الماء بزاف وبقى فالنعاس."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe hier ein Rezept von Dr. Neumann.",
+     "ar": "نهار سعيد، عندي هنا وصفة من الدكتورة نويمان."
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Einen Moment bitte. Haben Sie Ihre Versichertenkarte?",
+     "ar": "شوية عافاك. واش عندك البطاقة ديال التأمين؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, hier bitte. Ist das Medikament teuer?",
+     "ar": "إيه، ها هي. واش الدوا غالي؟"
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Nein, die Krankenkasse bezahlt es. Sie zahlen nur fünf Euro.",
+     "ar": "لا، التأمين كيخلّصو. غادي تخلّص غير خمسة يورو."
+    },
+    {
+     "who": "Youssef",
+     "de": "Wie oft soll ich die Tabletten nehmen?",
+     "ar": "شحال من مرة خاصني ناخد الحبات؟"
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Nehmen Sie dreimal täglich eine Tablette nach dem Essen. Und trinken Sie viel Wasser.",
+     "ar": "خود تلاتة مرات فالنهار حبة من بعد الماكلة. وشرب الماء بزاف."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "«Nehmen Sie dreimal täglich eine Tablette.» شنو معناها؟",
+     "opts": [
+      "حبة فاليوم",
+      "تلاتة حبات فالنهار",
+      "تلاتة حبات فالسيمانة"
+     ],
+     "a": 1,
+     "why": "dreimal täglich = تلاتة مرات فالنهار."
+    },
+    {
+     "type": "fill",
+     "q": "___ Sie viel Wasser! (Trinken)",
+     "a": "Trinken",
+     "why": "مع Sie: الفعل + Sie."
+    },
+    {
+     "type": "mcq",
+     "q": "Imperativ مع du من «nehmen»:",
+     "opts": [
+      "Nehm!",
+      "Nimm!",
+      "Nehmen du!"
+     ],
+     "a": 1,
+     "why": "nehmen → du nimmst → Nimm!"
+    },
+    {
+     "type": "fill",
+     "q": "Die Krankenkasse ___ die Behandlung. (bezahlt / bezahlen)",
+     "a": "bezahlt",
+     "why": "die Krankenkasse (مفرد) → bezahlt."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: خود الحبة من بعد الماكلة.",
+     "a": "Nehmen Sie die Tablette nach dem Essen.",
+     "why": "Imperativ مع Sie: الفعل + Sie."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شحال خاصو يخلّص؟",
+     "say": "Sie zahlen nur fünf Euro.",
+     "opts": [
+      "خمسة يورو",
+      "خمسين يورو",
+      "والو"
+     ],
+     "a": 0,
+     "why": "fünf = 5، nur = غير."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "das Rezept هي:",
+     "opts": [
+      "الوصفة الطبية",
+      "الفاتورة",
+      "البطاقة"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "«täglich» كتعني:",
+     "opts": [
+      "فالسيمانة",
+      "فالنهار (يومياً)",
+      "فالشهر"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "Imperativ مع ihr من «warten»:",
+     "opts": [
+      "Warte!",
+      "Wartet!",
+      "Warten Sie!"
+     ],
+     "a": 1,
+     "why": "ihr + warten → Wartet!"
+    }
+   ]
+  }
+ ]
+}

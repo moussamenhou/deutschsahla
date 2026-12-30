@@ -1,0 +1,491 @@
+{
+ "id": "b1-m12",
+ "lessons": [
+  {
+   "id": "b1-m12-l1",
+   "title": "خطط وأحلام",
+   "de": "Pläne und Träume",
+   "minutes": 17,
+   "goals": [
+    "تحكي على خططك للمستقبل بجمل واضحة",
+    "تعبر على أمنية صعبة التحقيق",
+    "تستعمل Futur I وKonjunktiv II مع بعضهم"
+   ],
+   "vocab": [
+    {
+     "de": "der Traum",
+     "ar": "الحلم",
+     "pl": "die Träume",
+     "ex": "Mein Traum ist ein eigenes Geschäft.",
+     "exAr": "الحلم ديالي هو مشروع خاص بي."
+    },
+    {
+     "de": "verwirklichen",
+     "ar": "يحقق",
+     "pl": "",
+     "ex": "Ich möchte meinen Traum verwirklichen.",
+     "exAr": "بغيت نحقق الحلم ديالي."
+    },
+    {
+     "de": "die Möglichkeit",
+     "ar": "الإمكانية",
+     "pl": "die Möglichkeiten",
+     "ex": "Es gibt viele Möglichkeiten.",
+     "exAr": "كاينين بزاف من الإمكانيات."
+    },
+    {
+     "de": "die Entscheidung",
+     "ar": "القرار",
+     "pl": "die Entscheidungen",
+     "ex": "Die Entscheidung war nicht leicht.",
+     "exAr": "القرار ما كانش ساهل."
+    },
+    {
+     "de": "die Zukunft",
+     "ar": "المستقبل",
+     "pl": "",
+     "ex": "In der Zukunft möchte ich studieren.",
+     "exAr": "فالمستقبل بغيت نقرا."
+    },
+    {
+     "de": "wahrscheinlich",
+     "ar": "على الأرجح",
+     "pl": "",
+     "ex": "Wahrscheinlich bleibe ich in Köln.",
+     "exAr": "على الأرجح غادي نبقى فكولونيا."
+    },
+    {
+     "de": "hoffentlich",
+     "ar": "إن شاء الله / أتمنى",
+     "pl": "",
+     "ex": "Hoffentlich klappt es mit der Stelle.",
+     "exAr": "إن شاء الله تمشي مع الوظيفة."
+    },
+    {
+     "de": "die Chance",
+     "ar": "الفرصة",
+     "pl": "die Chancen",
+     "ex": "Ich möchte meine Chance nutzen.",
+     "exAr": "بغيت نستغل الفرصة ديالي."
+    }
+   ],
+   "grammar": {
+    "title": "Futur I وKonjunktiv II — الخطة والأمنية",
+    "body": "Futur I كتعبر على خطة ولا توقع، وKonjunktiv II كتعبر على أمنية ولا احتمال. فالكلام على المستقبل، بجوج كيتستعملو مع بعضهم بزاف.",
+    "table": {
+     "cols": [
+      "الاستعمال",
+      "مثال",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "خطة مؤكدة",
+       "Nächstes Jahr werde ich die Prüfung machen.",
+       "العام الجاي غادي ندير الامتحان"
+      ],
+      [
+       "توقع قوي",
+       "Es wird wahrscheinlich klappen.",
+       "غالباً غادي ينجح"
+      ],
+      [
+       "توقع ضعيف",
+       "Es könnte klappen.",
+       "يمكن ينجح"
+      ],
+      [
+       "أمنية",
+       "Wenn ich das schaffen würde, wäre ich glücklich.",
+       "كون نجحت هادشي، كنت غادي نكون سعيد"
+      ]
+     ]
+    },
+    "tip": "wahrscheinlich + Futur I = توقع قوي. könnte / würde = احتمال وأدب. ما تخلطش بينهم.",
+    "examples": [
+     {
+      "de": "Wahrscheinlich werde ich in Köln bleiben.",
+      "ar": "على الأرجح غادي نبقى فكولونيا."
+     },
+     {
+      "de": "Wenn ich genug Erfahrung hätte, würde ich mein eigenes Geschäft eröffnen.",
+      "ar": "كون عندي الخبرة الكافية، كنت غادي نفتح مشروع خاص بي."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Salma",
+     "de": "Was machst du nach der B1-Prüfung?",
+     "ar": "شنو غادي تدير من بعد امتحان B1؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Wahrscheinlich mache ich zuerst die B2-Prüfung. Danach werde ich mich für eine Ausbildung bewerben.",
+     "ar": "على الأرجح غادي ندير B2 الأول. من بعد غادي نقدم على تكوين."
+    },
+    {
+     "who": "Salma",
+     "de": "Und wenn es nicht klappt?",
+     "ar": "وإلا ما مشاتش؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann könnte ich ein Praktikum machen. Es gibt immer eine Möglichkeit.",
+     "ar": "إذن نقدر ندير تدريب. ديما كاينة إمكانية."
+    },
+    {
+     "who": "Salma",
+     "de": "Hoffentlich bekommst du die Stelle. Was ist dein größter Traum?",
+     "ar": "إن شاء الله تاخد الوظيفة. شنو أكبر حلم عندك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Wenn ich genug Erfahrung hätte, würde ich mein eigenes kleines Geschäft eröffnen.",
+     "ar": "كون عندي الخبرة الكافية، كنت غادي نفتح مشروع صغير خاص بي."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Nächstes Jahr werde ich die Prüfung machen. Wenn ich sie bestehe, bewerbe ich mich um eine Ausbildung. Wenn nicht, mache ich zuerst ein Praktikum. — شنو غادي يدير إلا ما نجحش؟",
+     "opts": [
+      "غادي يدير تدريب",
+      "غادي يعاود الامتحان دغيا",
+      "غادي يخدم فالخارج"
+     ],
+     "a": 0,
+     "why": "Wenn nicht, mache ich zuerst ein Praktikum = إلا ما نجحتش، ندير تدريب."
+    },
+    {
+     "type": "fill",
+     "q": "Wahrscheinlich ___ ich in Köln bleiben. (werden)",
+     "a": "werde",
+     "why": "ich + werden = werde."
+    },
+    {
+     "type": "mcq",
+     "q": "Wenn ich mehr Zeit ___, würde ich mehr lernen",
+     "opts": [
+      "hätte",
+      "habe",
+      "hatte"
+     ],
+     "a": 0,
+     "why": "wenn + Konjunktiv II: hätte."
+    },
+    {
+     "type": "fill",
+     "q": "Es ___ klappen, aber ich bin nicht sicher. (können, Konjunktiv II)",
+     "a": "könnte",
+     "why": "könnte = يمكن (احتمال ضعيف)."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: إلا نجح فالامتحان غادي يقدم على تكوين. واش صحيح؟",
+     "say": "Wenn ich die Prüfung bestehe, bewerbe ich mich um eine Ausbildung.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "sich bewerben um = يقدم على."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich möchte meine Chance nutzen. — شنو بغى؟",
+     "opts": [
+      "يستغل الفرصة",
+      "يفوّت الفرصة",
+      "يعاود الفرصة"
+     ],
+     "a": 0,
+     "why": "nutzen = يستغل."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Nächstes Jahr ___ ich die Prüfung machen",
+     "opts": [
+      "werde",
+      "würde",
+      "wird"
+     ],
+     "a": 0,
+     "why": "خطة مؤكدة → Futur I: werde."
+    },
+    {
+     "type": "mcq",
+     "q": "Es ___ morgen klappen, ich bin optimistisch. (توقع قوي)",
+     "opts": [
+      "wird",
+      "würde",
+      "werden"
+     ],
+     "a": 0,
+     "why": "توقع قوي → wird."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني die Möglichkeit؟",
+     "opts": [
+      "الإمكانية",
+      "القرار",
+      "الحلم"
+     ],
+     "a": 0,
+     "why": "Möglichkeit = إمكانية."
+    }
+   ]
+  },
+  {
+   "id": "b1-m12-l2",
+   "title": "التحضير لامتحان B1",
+   "de": "Prüfungsvorbereitung",
+   "minutes": 18,
+   "goals": [
+    "تعرف بنية امتحان B1 بالضبط قبل ما تدخل",
+    "تنظم مراجعة على حساب أجزاء الامتحان",
+    "تراجع الروابط الأساسية اللي كتجيب النقط"
+   ],
+   "vocab": [
+    {
+     "de": "die Prüfung",
+     "ar": "الامتحان",
+     "pl": "die Prüfungen",
+     "ex": "Die Prüfung besteht aus fünf Teilen.",
+     "exAr": "الامتحان فيه خمسة أجزاء."
+    },
+    {
+     "de": "der Prüfungsteil",
+     "ar": "جزء الامتحان",
+     "pl": "die Prüfungsteile",
+     "ex": "Der schriftliche Teil dauert 150 Minuten.",
+     "exAr": "الجزء الكتابي كيدوم 150 دقيقة."
+    },
+    {
+     "de": "der Lesetext",
+     "ar": "النص المقروء",
+     "pl": "die Lesetexte",
+     "ex": "Lies den Lesetext zuerst, dann die Aufgaben.",
+     "exAr": "اقرا النص الأول، من بعد الأسئلة."
+    },
+    {
+     "de": "der Lösungsschlüssel",
+     "ar": "مفتاح الأجوبة",
+     "pl": "die Lösungsschlüssel",
+     "ex": "Vergleiche deine Antworten mit dem Lösungsschlüssel.",
+     "exAr": "قارن الأجوبة ديالك مع مفتاح الأجوبة."
+    },
+    {
+     "de": "die Note",
+     "ar": "النقطة",
+     "pl": "die Noten",
+     "ex": "Ich brauche mindestens 60 Prozent.",
+     "exAr": "كنحتاج على الأقل 60 فالمية."
+    },
+    {
+     "de": "bestehen",
+     "ar": "ينجح",
+     "pl": "",
+     "ex": "Ich möchte die Prüfung beim ersten Mal bestehen.",
+     "exAr": "بغيت ننجح فالامتحان من أول مرة."
+    },
+    {
+     "de": "üben",
+     "ar": "يتمرن",
+     "pl": "",
+     "ex": "Ich übe jeden Tag 30 Minuten.",
+     "exAr": "كنتمرن 30 دقيقة كل نهار."
+    },
+    {
+     "de": "die Prüfungsangst",
+     "ar": "الخوف من الامتحان",
+     "pl": "",
+     "ex": "Gegen Prüfungsangst hilft Vorbereitung.",
+     "exAr": "التحضير كيعاون ضد الخوف من الامتحان."
+    }
+   ],
+   "grammar": {
+    "title": "مراجعة الروابط — أشهر نقطة فالامتحان",
+    "body": "فامتحان B1، الروابط كتجي فSprachbausteine وفالكتابة. راجعها بالتركيب ديالها ماشي غير بالمعنى: كل رابط عندو مكان الفعل ديالو.",
+    "table": {
+     "cols": [
+      "الرابط",
+      "المعنى",
+      "التركيب"
+     ],
+     "rows": [
+      [
+       "weil / da",
+       "حيت",
+       "جملة ثانوية: الفعل لآخرها"
+      ],
+      [
+       "obwohl",
+       "واخا",
+       "جملة ثانوية"
+      ],
+      [
+       "deshalb / darum",
+       "لهذا",
+       "جملة جديدة: الفعل فالثاني"
+      ],
+      [
+       "damit / um … zu",
+       "باش",
+       "جملة ثانوية / zu + Infinitiv"
+      ],
+      [
+       "während",
+       "بينما / خلال",
+       "جملة ثانوية ولا + Genitiv"
+      ],
+      [
+       "sowohl … als auch",
+       "بجوج",
+       "جزءين فجملة وحدة"
+      ]
+     ]
+    },
+    "tip": "القاعدة الذهبية: فالجملة الثانوية الفعل كيمشي لآخرها. إلا كتبتي weil ولا obwohl ولا dass، حط الفعل فالأخير — هادي نقطة مضمونة.",
+    "examples": [
+     {
+      "de": "Ich lerne jeden Tag, weil ich die Prüfung bestehen will.",
+      "ar": "كنقرا كل نهار حيت بغيت ننجح فالامتحان."
+     },
+     {
+      "de": "Obwohl ich wenig Zeit habe, übe ich 20 Minuten.",
+      "ar": "واخا عندي وقت قليل، كنتمرن 20 دقيقة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Frau Klein",
+     "de": "Wie bereitest du dich auf die Prüfung vor?",
+     "ar": "كيفاش كتحضر للامتحان؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich habe einen Plan: Montag Lesen, Dienstag Hören, Mittwoch Schreiben.",
+     "ar": "عندي خطة: الاثنين قراءة، الثلاثاء سمع، الأربعاء كتابة."
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Gut. Und wie oft machst du einen ganzen Test?",
+     "ar": "مزيان. وشحال كتدير امتحان كامل؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Einmal pro Woche, mit Zeit. Beim ersten Mal war ich zu langsam.",
+     "ar": "مرة فالأسبوع، بالوقت. أول مرة كنت بطيء بزاف."
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Das ist normal. Im Lesen hast du 90 Minuten für 40 Aufgaben.",
+     "ar": "هادشي عادي. فالقراءة عندك 90 دقيقة ل40 سؤال."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich weiß. Deshalb übe ich mit Zeit, damit der Test leichter wird.",
+     "ar": "كنعرف. لهذا كنتمرن بالوقت باش الامتحان يولي ساهل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Der schriftliche Teil hat 225 Punkte. Zum Bestehen brauchen Sie 60 Prozent, also 135 Punkte. — شحال خاصك باش تنجح؟",
+     "opts": [
+      "135 من 225",
+      "90 من 225",
+      "150 من 225"
+     ],
+     "a": 0,
+     "why": "60 Prozent von 225 = 135."
+    },
+    {
+     "type": "fill",
+     "q": "Ich lerne jeden Tag, ___ ich die Prüfung bestehen will",
+     "a": "weil",
+     "why": "weil + جملة ثانوية والفعل لآخرها."
+    },
+    {
+     "type": "mcq",
+     "q": "___ ich wenig Zeit habe, übe ich jeden Tag 20 Minuten",
+     "opts": [
+      "Obwohl",
+      "Trotzdem",
+      "Deshalb"
+     ],
+     "a": 0,
+     "why": "تناقض فجملة وحدة → Obwohl."
+    },
+    {
+     "type": "fill",
+     "q": "Ich übe mit Zeit, ___ der Test leichter wird. (الفاعل مختالف)",
+     "a": "damit",
+     "why": "الفاعل مختالف (ich / der Test) → damit."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: فالقراءة عندك 90 دقيقة ل40 سؤال. واش صحيح؟",
+     "say": "Im Lesen haben Sie neunzig Minuten für vierzig Aufgaben.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "neunzig = 90، vierzig = 40."
+    },
+    {
+     "type": "mcq",
+     "q": "Vergleiche deine Antworten mit dem Lösungsschlüssel. — شنو خاصك تدير؟",
+     "opts": [
+      "تقارن الأجوبة ديالك مع مفتاح الأجوبة",
+      "تعاود الامتحان",
+      "تمسح الأجوبة"
+     ],
+     "a": 0,
+     "why": "vergleichen mit = يقارن مع."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Ich habe Angst, ___ ich zu langsam lese",
+     "opts": [
+      "weil",
+      "obwohl",
+      "damit"
+     ],
+     "a": 0,
+     "why": "السبب → weil."
+    },
+    {
+     "type": "mcq",
+     "q": "___ ich viel geübt habe, war ich nervös",
+     "opts": [
+      "Obwohl",
+      "Weil",
+      "Damit"
+     ],
+     "a": 0,
+     "why": "التناقض → Obwohl."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني bestehen؟",
+     "opts": [
+      "ينجح",
+      "يسقط",
+      "يعاود"
+     ],
+     "a": 0,
+     "why": "bestehen = ينجح فامتحان."
+    }
+   ]
+  }
+ ]
+}

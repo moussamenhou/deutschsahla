@@ -1,0 +1,468 @@
+{
+ "id": "a1-m03",
+ "lessons": [
+  {
+   "id": "a1-m03-l1",
+   "title": "عائلتي",
+   "de": "Meine Familie",
+   "minutes": 15,
+   "goals": [
+    "تسمّي أفراد العائلة",
+    "تستعمل mein/meine بشكل صحيح",
+    "تحكي واش نتا متزوج ولا لا"
+   ],
+   "vocab": [
+    {
+     "de": "die Mutter",
+     "ar": "الأم",
+     "pl": "die Mütter",
+     "ex": "Meine Mutter wohnt in Meknès.",
+     "exAr": "أمي كتسكن فمكناس."
+    },
+    {
+     "de": "der Vater",
+     "ar": "الأب",
+     "pl": "die Väter",
+     "ex": "Mein Vater arbeitet als Mechaniker.",
+     "exAr": "بابا كيخدم ميكانيكي."
+    },
+    {
+     "de": "die Eltern",
+     "ar": "الوالدين",
+     "pl": "",
+     "ex": "Meine Eltern sind in Marokko.",
+     "exAr": "الوالدين ديالي فالمغرب."
+    },
+    {
+     "de": "der Bruder",
+     "ar": "الأخ",
+     "pl": "die Brüder",
+     "ex": "Ich habe zwei Brüder.",
+     "exAr": "عندي جوج خوت."
+    },
+    {
+     "de": "die Schwester",
+     "ar": "الأخت",
+     "pl": "die Schwestern",
+     "ex": "Meine Schwester lernt Medizin.",
+     "exAr": "أختي كتقرا الطب."
+    },
+    {
+     "de": "das Kind",
+     "ar": "الطفل",
+     "pl": "die Kinder",
+     "ex": "Sie haben drei Kinder.",
+     "exAr": "عندهم ثلاثة دراري."
+    },
+    {
+     "de": "verheiratet",
+     "ar": "متزوج",
+     "pl": "",
+     "ex": "Ich bin nicht verheiratet.",
+     "exAr": "أنا ما متزوجش."
+    },
+    {
+     "de": "ledig",
+     "ar": "عازب/غير متزوج",
+     "pl": "",
+     "ex": "Er ist ledig.",
+     "exAr": "هو عازب."
+    }
+   ],
+   "grammar": {
+    "title": "ملكية: mein / meine",
+    "body": "الاسم المذكر والحيادي كياخد mein، المؤنث والجمع كياخد meine. نفس القاعدة مع dein (ديالك).",
+    "table": {
+     "cols": [
+      "الجنس",
+      "مثال",
+      "بالعربية"
+     ],
+     "rows": [
+      [
+       "مذكر (der)",
+       "mein Vater",
+       "بابا ديالي"
+      ],
+      [
+       "مؤنث (die)",
+       "meine Mutter",
+       "أمي ديالي"
+      ],
+      [
+       "حيادي (das)",
+       "mein Kind",
+       "ولدي"
+      ],
+      [
+       "جمع (die)",
+       "meine Eltern",
+       "الوالدين ديالي"
+      ]
+     ]
+    },
+    "tip": "باش تعرف الجنس، تعلم الكلمة مع الـ Artikel ديالها من الأول: die Mutter، der Vater.",
+    "examples": [
+     {
+      "de": "Meine Familie ist groß.",
+      "ar": "عائلتي كبيرة."
+     },
+     {
+      "de": "Mein Bruder ist 20 Jahre alt.",
+      "ar": "خويا عمرو 20 سنة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Lehrerin",
+     "de": "Youssef, erzähl mal: Wie groß ist deine Familie?",
+     "ar": "يوسف، حكينا: شحال كبيرة عائلتك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Wir sind fünf: meine Eltern, meine zwei Brüder und ich.",
+     "ar": "حنا خمسة: الوالدين، خوتي جوج، وأنا."
+    },
+    {
+     "who": "Lehrerin",
+     "de": "Und wo wohnen deine Eltern?",
+     "ar": "وفين كيسكنو الوالدين؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "In Meknès. Meine Schwester wohnt auch dort.",
+     "ar": "فمكناس. أختي حتى هي كتسكن تما."
+    },
+    {
+     "who": "Lehrerin",
+     "de": "Hast du Kinder?",
+     "ar": "واش عندك دراري؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Nein, ich bin ledig.",
+     "ar": "لا، أنا عازب."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„___ Mutter ist Lehrerin.“",
+     "opts": [
+      "Mein",
+      "Meinen",
+      "Meine"
+     ],
+     "a": 2,
+     "why": "Mutter مؤنث → meine."
+    },
+    {
+     "type": "fill",
+     "q": "Ich habe zwei ___. (Bruder)",
+     "a": "Brüder",
+     "why": "جمع Bruder = Brüder."
+    },
+    {
+     "type": "mcq",
+     "q": "„Meine ___ sind in Marokko.“",
+     "opts": [
+      "Vater",
+      "Eltern",
+      "Mutter"
+     ],
+     "a": 1,
+     "why": "Eltern جمع."
+    },
+    {
+     "type": "fill",
+     "q": "Er ist ___, er hat keine Frau. (عازب)",
+     "a": "ledig",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: أختي كتسكن فبرلين.",
+     "a": "Meine Schwester wohnt in Berlin.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شحال من خو عندو؟",
+     "say": "Ich habe zwei Brüder.",
+     "opts": [
+      "2",
+      "5",
+      "3"
+     ],
+     "a": 0,
+     "why": "zwei = 2."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ Vater arbeitet hier.“",
+     "opts": [
+      "Mein",
+      "Meiner",
+      "Meine"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "جمع „das Kind“ =",
+     "opts": [
+      "Kinds",
+      "Kinder",
+      "Kinden"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich bin verheiratet“ =",
+     "opts": [
+      "مطلق",
+      "متزوج",
+      "عازب"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a1-m03-l2",
+   "title": "كيفاش كتشوف الناس",
+   "de": "Wie sind die Menschen?",
+   "minutes": 14,
+   "goals": [
+    "توصف الشكل والسن",
+    "توصف الطبع بجملة بسيطة",
+    "تفهم الوصف فالأنونس والسيرة"
+   ],
+   "vocab": [
+    {
+     "de": "groß",
+     "ar": "طويل / كبير",
+     "pl": "",
+     "ex": "Mein Bruder ist sehr groß.",
+     "exAr": "خويا طويل بزاف."
+    },
+    {
+     "de": "klein",
+     "ar": "قصير / صغير",
+     "pl": "",
+     "ex": "Ich bin nicht klein, ich bin 1,80.",
+     "exAr": "أنا ما رانيش قصير، عندي 1,80."
+    },
+    {
+     "de": "jung",
+     "ar": "صغير فالسن",
+     "pl": "",
+     "ex": "Sie ist noch jung.",
+     "exAr": "مازال صغيرة."
+    },
+    {
+     "de": "alt",
+     "ar": "كبير فالسن",
+     "pl": "",
+     "ex": "Wie alt bist du?",
+     "exAr": "شحال فعمرك؟"
+    },
+    {
+     "de": "nett",
+     "ar": "مزيان/لطيف",
+     "pl": "",
+     "ex": "Die Nachbarn sind sehr nett.",
+     "exAr": "الجيران لطفاء بزاف."
+    },
+    {
+     "de": "ruhig",
+     "ar": "هادئ",
+     "pl": "",
+     "ex": "Er ist ein ruhiger Mensch.",
+     "exAr": "هو إنسان هادئ."
+    },
+    {
+     "de": "die Haare",
+     "ar": "الشعر",
+     "pl": "",
+     "ex": "Sie hat lange Haare.",
+     "exAr": "عندها شعر طويل."
+    },
+    {
+     "de": "die Augen",
+     "ar": "العينين",
+     "pl": "",
+     "ex": "Er hat blaue Augen.",
+     "exAr": "عندو عينين زرقاء."
+    }
+   ],
+   "grammar": {
+    "title": "وصف بسيط: sein + صفة",
+    "body": "فالألمانية الوصف كيجي بعد الفعل: Das Kind ist klein. ماشي „الطفل الصغير“ بحال العربية. كتقول: Er ist nett.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Er ist groß.",
+       "هو طويل."
+      ],
+      [
+       "Sie ist jung.",
+       "هي صغيرة."
+      ],
+      [
+       "Wir sind müde.",
+       "حنا عيّانين."
+      ],
+      [
+       "Ihr seid nett.",
+       "نتوما لطفاء."
+      ]
+     ]
+    },
+    "tip": "الصفة قبل الاسم كتاخد نهاية: ein großer Mann، eine junge Frau. دابا ركز على الجملة البسيطة.",
+    "examples": [
+     {
+      "de": "Meine Schwester ist jung und nett.",
+      "ar": "أختي صغيرة ولطيفة."
+     },
+     {
+      "de": "Ich habe kurze Haare.",
+      "ar": "عندي شعر قصير."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Wer ist das auf dem Foto?",
+     "ar": "شكون هادا فالتصويرة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Das ist mein Bruder. Er ist 18.",
+     "ar": "هادا خويا. عمرو 18."
+    },
+    {
+     "who": "Anna",
+     "de": "Er ist sehr groß! Und er sieht nett aus.",
+     "ar": "طويل بزاف! وكيبان لطيف."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, er ist ruhig, aber sehr sportlich.",
+     "ar": "إيه، هو هادئ، ولكن رياضي بزاف."
+    },
+    {
+     "who": "Anna",
+     "de": "Und das Mädchen?",
+     "ar": "والبنت؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Das ist meine Schwester. Sie hat lange Haare.",
+     "ar": "هادي أختي. عندها شعر طويل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Meine Schwester ___ 22 Jahre alt.“",
+     "opts": [
+      "ist",
+      "hat",
+      "sind"
+     ],
+     "a": 0,
+     "why": "العمر: ist … Jahre alt."
+    },
+    {
+     "type": "fill",
+     "q": "Er ___ lange Haare. (haben)",
+     "a": "hat",
+     "why": "er + haben = hat."
+    },
+    {
+     "type": "mcq",
+     "q": "عكس „alt“:",
+     "opts": [
+      "groß",
+      "nett",
+      "jung"
+     ],
+     "a": 2,
+     "why": "alt ↔ jung."
+    },
+    {
+     "type": "fill",
+     "q": "Sie ist sehr ___. (هادئة)",
+     "a": "ruhig",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: هي عندها عينين زرقاء.",
+     "a": "Sie hat blaue Augen.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: كيفاش هو؟",
+     "say": "Er ist ruhig, aber sehr sportlich.",
+     "opts": [
+      "صغير ورياضي",
+      "هادئ ورياضي",
+      "طويل وهادئ"
+     ],
+     "a": 1,
+     "why": "ruhig = هادئ."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ Kind ist klein.“",
+     "opts": [
+      "Meiner",
+      "Meine",
+      "Mein"
+     ],
+     "a": 2,
+     "why": "Kind حيادي → mein."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wie alt ___ du?“",
+     "opts": [
+      "hat",
+      "bist",
+      "ist"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„nett“ كتعني:",
+     "opts": [
+      "قصير",
+      "لطيف",
+      "طويل"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

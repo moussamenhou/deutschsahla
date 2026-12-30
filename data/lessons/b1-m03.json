@@ -1,0 +1,486 @@
+{
+ "id": "b1-m03",
+ "lessons": [
+  {
+   "id": "b1-m03-l1",
+   "title": "عند الطبيب",
+   "de": "Beim Arzt",
+   "minutes": 17,
+   "goals": [
+    "تفسّر الأعراض ديالك بوضوح عند الطبيب",
+    "تفهم نصيحة الطبيب والوصفة",
+    "تعرف تسول على الشهادة المرضية والموعد الجاي"
+   ],
+   "vocab": [
+    {
+     "de": "die Beschwerden",
+     "ar": "الأعراض (الشكاوى)",
+     "pl": "die Beschwerden",
+     "ex": "Ich habe seit drei Tagen Beschwerden im Hals.",
+     "exAr": "عندي ثلاثة أيام وأنا كنحس بأعراض فالرقبة."
+    },
+    {
+     "de": "die Krankmeldung",
+     "ar": "الشهادة المرضية",
+     "pl": "die Krankmeldungen",
+     "ex": "Die Krankmeldung schicke ich an meinen Arbeitgeber.",
+     "exAr": "الشهادة المرضية كنصيفطها للمشغّل ديالي."
+    },
+    {
+     "de": "das Rezept",
+     "ar": "الوصفة الطبية",
+     "pl": "die Rezepte",
+     "ex": "Der Arzt schreibt mir ein Rezept für Tabletten.",
+     "exAr": "الطبيب كتب ليا وصفة ديال الحبوب."
+    },
+    {
+     "de": "die Tablette",
+     "ar": "الحبة (دوا)",
+     "pl": "die Tabletten",
+     "ex": "Nehmen Sie die Tabletten dreimal täglich.",
+     "exAr": "خد الحبوب ثلاثة مرات فالنهار."
+    },
+    {
+     "de": "sich ausruhen",
+     "ar": "يرتاح",
+     "pl": "",
+     "ex": "Sie sollten sich zwei Tage ausruhen.",
+     "exAr": "خاصك ترتاح جوج أيام."
+    },
+    {
+     "de": "die Überweisung",
+     "ar": "الإحالة لطبيب مختص",
+     "pl": "die Überweisungen",
+     "ex": "Ich brauche eine Überweisung zum Facharzt.",
+     "exAr": "خاصني إحالة لطبيب مختص."
+    },
+    {
+     "de": "der Facharzt",
+     "ar": "الطبيب المختص",
+     "pl": "die Fachärzte",
+     "ex": "Der Hausarzt überweist mich an einen Facharzt.",
+     "exAr": "الطبيب العام كيحولني لطبيب مختص."
+    },
+    {
+     "de": "die Nebenwirkung",
+     "ar": "العرض الجانبي",
+     "pl": "die Nebenwirkungen",
+     "ex": "Diese Tabletten haben wenige Nebenwirkungen.",
+     "exAr": "هاد الحبوب عندهم أعراض جانبية قليلة."
+    }
+   ],
+   "grammar": {
+    "title": "sollte — كيفاش تعطي نصيحة",
+    "body": "sollte هي Konjunktiv II ديال sollen، وكتستعمل باش تعطي نصيحة ماشي أمر: Sie sollten sich ausruhen. فالمحادثة اليومية هي الصيغة العادية ديال النصيحة الطبية.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "sollte",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "ich",
+       "sollte",
+       "خاصني"
+      ],
+      [
+       "du",
+       "solltest",
+       "خاصك"
+      ],
+      [
+       "er / sie",
+       "sollte",
+       "خاصو / خاصها"
+      ],
+      [
+       "wir",
+       "sollten",
+       "خاصنا"
+      ],
+      [
+       "ihr",
+       "solltet",
+       "خاصكم"
+      ],
+      [
+       "sie / Sie",
+       "sollten",
+       "خاصهم / خاصكم (رسمي)"
+      ]
+     ]
+    },
+    "tip": "sollte = نصيحة، müssen = واجب، nicht dürfen = ممنوع. الطبيب كيقول Sie sollten viel trinken، ماشي Sie müssen.",
+    "examples": [
+     {
+      "de": "Sie sollten sich zwei Tage ausruhen.",
+      "ar": "خاصك ترتاح جوج أيام."
+     },
+     {
+      "de": "Du solltest weniger Kaffee trinken.",
+      "ar": "خاصك تشرب قهوة أقل."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Ärztin",
+     "de": "Guten Tag. Was fehlt Ihnen denn?",
+     "ar": "نهار سعيد. شنو كتحس؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.",
+     "ar": "عندي ثلاثة أيام والحرارة وحريقة فالرقبة."
+    },
+    {
+     "who": "Ärztin",
+     "de": "Haben Sie auch Husten oder Kopfschmerzen?",
+     "ar": "واش عندك حتى الكحة ولا الصداع؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, ein bisschen Husten. Aber ich habe keine Kopfschmerzen.",
+     "ar": "إيه، شوية كحة. ولكن ما عنديش الصداع."
+    },
+    {
+     "who": "Ärztin",
+     "de": "Das ist eine Erkältung. Sie sollten viel trinken und sich ausruhen. Hier ist ein Rezept.",
+     "ar": "هادي زكمة. خاصك تشرب بزاف وترتاح. ها الوصفة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Könnten Sie mich bitte krankschreiben? Und wann soll ich wiederkommen?",
+     "ar": "شكراً. واش تقدر تعطيني شهادة مرضية؟ وإيمتى نرجع؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Nehmen Sie die Tabletten zweimal täglich nach dem Essen. — إيمتى خاصك تاخد الدوا؟",
+     "opts": [
+      "مرتين فالنهار من بعد الماكلة",
+      "ثلاث مرات قبل الماكلة",
+      "مرة فالصباح"
+     ],
+     "a": 0,
+     "why": "zweimal täglich = مرتين فالنهار، nach dem Essen = من بعد الماكلة."
+    },
+    {
+     "type": "fill",
+     "q": "Sie ___ viel trinken und sich ausruhen. (sollen → نصيحة)",
+     "a": "sollten",
+     "why": "مع Sie فالنصيحة: sollten."
+    },
+    {
+     "type": "mcq",
+     "q": "Der Arzt schreibt ein ___ für die Apotheke",
+     "opts": [
+      "Rezept",
+      "Termin",
+      "Befund"
+     ],
+     "a": 0,
+     "why": "الوصفة اللي كتاخدها للصيدلية = Rezept."
+    },
+    {
+     "type": "fill",
+     "q": "Ich habe seit zwei Tagen ___. (الحرارة)",
+     "a": "Fieber",
+     "why": "Fieber = الحرارة / السخانة."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: الطبيب قال ليه يبقى فالدار جوج أيام ويشرب بزاف. واش هادشي صحيح؟",
+     "say": "Sie sollten zwei Tage zu Hause bleiben und viel trinken.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "zwei Tage zu Hause bleiben = جوج أيام فالدار، viel trinken = يشرب بزاف."
+    },
+    {
+     "type": "mcq",
+     "q": "Liebe Frau Yilmaz, ich kann morgen nicht zur Arbeit kommen. Ich bin krank und habe einen Termin beim Arzt. Die Krankmeldung schicke ich Ihnen am Nachmittag. Viele Grüße, Youssef — علاش ما غاديش يخدم غدا؟",
+     "opts": [
+      "حيت مريض وعندو موعد عند الطبيب",
+      "حيت مسافر",
+      "حيت عندو عطلة"
+     ],
+     "a": 0,
+     "why": "Ich bin krank = أنا مريض."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Du ___ weniger Kaffee trinken. (نصيحة)",
+     "opts": [
+      "solltest",
+      "sollst du",
+      "sollen"
+     ],
+     "a": 0,
+     "why": "du + sollte = solltest."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich habe ___ drei Tagen Fieber",
+     "opts": [
+      "seit",
+      "vor",
+      "für"
+     ],
+     "a": 0,
+     "why": "seit + Dativ = من مدة (مازال)."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني Nebenwirkung؟",
+     "opts": [
+      "عرض جانبي",
+      "وصفة",
+      "موعد"
+     ],
+     "a": 0,
+     "why": "Nebenwirkung = أثر ثانوي ديال الدوا."
+    }
+   ]
+  },
+  {
+   "id": "b1-m03-l2",
+   "title": "التأمين الصحي والحياة الصحية",
+   "de": "Krankenkasse und gesunder Lebensstil",
+   "minutes": 17,
+   "goals": [
+    "تفهم وثائق التأمين الصحي وشنو كيتغطى",
+    "تحكي على عاداتك الصحية",
+    "تستعمل المبني للمجهول (Passiv) فالجمل ديال الإدارة"
+   ],
+   "vocab": [
+    {
+     "de": "die Krankenkasse",
+     "ar": "صندوق المرض (التأمين الصحي)",
+     "pl": "die Krankenkassen",
+     "ex": "Die Krankenkasse zahlt die Behandlung.",
+     "exAr": "التأمين الصحي كيخلص العلاج."
+    },
+    {
+     "de": "die Versichertenkarte",
+     "ar": "بطاقة التأمين",
+     "pl": "die Versichertenkarten",
+     "ex": "Bitte bringen Sie Ihre Versichertenkarte mit.",
+     "exAr": "جيب معاك بطاقة التأمين عافاك."
+    },
+    {
+     "de": "die Behandlung",
+     "ar": "العلاج",
+     "pl": "die Behandlungen",
+     "ex": "Die Behandlung kostet 80 Euro.",
+     "exAr": "العلاج كيكلف 80 يورو."
+    },
+    {
+     "de": "der Beitrag",
+     "ar": "الاشتراك الشهري",
+     "pl": "die Beiträge",
+     "ex": "Der Beitrag wird jeden Monat vom Gehalt abgezogen.",
+     "exAr": "الاشتراك كيتخصم كل شهر من الأجر."
+    },
+    {
+     "de": "sich ernähren",
+     "ar": "يتغذى",
+     "pl": "",
+     "ex": "Ich ernähre mich gesund: viel Gemüse und wenig Zucker.",
+     "exAr": "كنتغذى بصحة: خضرة بزاف وسكر قليل."
+    },
+    {
+     "de": "die Bewegung",
+     "ar": "الحركة (الرياضة)",
+     "pl": "",
+     "ex": "Bewegung ist wichtig für die Gesundheit.",
+     "exAr": "الحركة مهمة للصحة."
+    },
+    {
+     "de": "die Vorsorge",
+     "ar": "الفحص الوقائي",
+     "pl": "",
+     "ex": "Die Krankenkasse zahlt eine Vorsorge pro Jahr.",
+     "exAr": "التأمين كيخلص فحص وقائي فالعام."
+    },
+    {
+     "de": "der Stress",
+     "ar": "التوتر / الضغط",
+     "pl": "",
+     "ex": "Zu viel Stress macht krank.",
+     "exAr": "التوتر بزاف كيمرض."
+    }
+   ],
+   "grammar": {
+    "title": "المبني للمجهول (Passiv Präsens)",
+    "body": "كنستعملو Passiv ملي المهم هو الفعل، ماشي شكون دارو: Die Behandlung wird bezahlt. التركيب: werden + Partizip II فآخر الجملة.",
+    "table": {
+     "cols": [
+      "الحالة",
+      "التركيب",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Präsens",
+       "werden + Partizip II",
+       "Die Behandlung wird von der Kasse bezahlt."
+      ],
+      [
+       "مع modal verb",
+       "modal + Partizip II + werden",
+       "Die Karte muss mitgebracht werden."
+      ],
+      [
+       "الفاعل",
+       "von + Dativ ولا كيتحيد",
+       "Das Rezept wird vom Arzt geschrieben."
+      ]
+     ]
+    },
+    "tip": "فالإدارة والتأمين، الألمان كيستعملو Passiv بزاف. اللي كيدير الفعل كيجي مع von: vom Arzt = من طرف الطبيب.",
+    "examples": [
+     {
+      "de": "Die Behandlung wird von der Krankenkasse bezahlt.",
+      "ar": "العلاج كيتخلص من طرف التأمين الصحي."
+     },
+     {
+      "de": "Die Versichertenkarte muss mitgebracht werden.",
+      "ar": "بطاقة التأمين خاصها تتجاب معاك."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe eine Frage zu meiner Versicherung.",
+     "ar": "نهار سعيد، عندي سؤال على التأمين ديالي."
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Gern. Wie ist Ihre Versichertennummer?",
+     "ar": "بكل سرور. شنو هو رقم التأمين ديالك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Moment, ich habe die Karte hier. Wird die Behandlung beim Facharzt auch bezahlt?",
+     "ar": "وحدة، ها البطاقة. واش العلاج عند الطبيب المختص كيتخلص حتى هو؟"
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Ja, aber Sie brauchen eine Überweisung vom Hausarzt.",
+     "ar": "إيه، ولكن خاصك إحالة من الطبيب العام."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und wird die Vorsorge einmal im Jahr bezahlt?",
+     "ar": "والفحص الوقائي مرة فالعام، واش كيتخلص؟"
+    },
+    {
+     "who": "Frau Sommer",
+     "de": "Ja, die Vorsorge wird einmal pro Jahr übernommen. Sie sollten trotzdem vorher anrufen.",
+     "ar": "إيه، الفحص الوقائي كيتكلف به التأمين مرة فالعام. ولكن خاصك تعيط قبل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "Die Behandlung wird von der Krankenkasse bezahlt. — شكون كيخلص؟",
+     "opts": [
+      "التأمين الصحي",
+      "المريض",
+      "الطبيب"
+     ],
+     "a": 0,
+     "why": "von der Krankenkasse = من طرف التأمين الصحي."
+    },
+    {
+     "type": "fill",
+     "q": "Die Versichertenkarte muss mitgebracht ___. (Passiv مع modal)",
+     "a": "werden",
+     "why": "modal + Partizip II + werden فآخر الجملة."
+    },
+    {
+     "type": "mcq",
+     "q": "___ wird jeden Monat vom Gehalt abgezogen",
+     "opts": [
+      "Der Beitrag",
+      "Die Beitrag",
+      "Das Beitrag"
+     ],
+     "a": 0,
+     "why": "der Beitrag مذكر → Der Beitrag."
+    },
+    {
+     "type": "fill",
+     "q": "Viel Gemüse ___ täglich gegessen. (werden, 3. Person Singular)",
+     "a": "wird",
+     "why": "المفرد الغائب: wird."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: التأمين كيتكلف بالفحص الوقائي مرة فالعام. واش هادشي صحيح؟",
+     "say": "Die Vorsorge wird einmal pro Jahr von der Krankenkasse übernommen.",
+     "opts": [
+      "richtig",
+      "falsch"
+     ],
+     "a": 0,
+     "why": "einmal pro Jahr = مرة فالعام، übernommen = متكلف به."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich ernähre mich seit einem Jahr gesünder: Ich esse mehr Gemüse, trinke keinen Zucker mehr und gehe dreimal pro Woche joggen. Ich schlafe auch besser. — شنو بدّل فحياتو؟",
+     "opts": [
+      "الماكلة والرياضة والنعاس",
+      "غير الماكلة",
+      "غير الرياضة"
+     ],
+     "a": 0,
+     "why": "الجملة كتحكي على الماكلة، الجوغينغ، والنعاس."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Das Rezept ___ vom Arzt geschrieben",
+     "opts": [
+      "wird",
+      "werden",
+      "wirst"
+     ],
+     "a": 0,
+     "why": "Rezept مفرد → wird."
+    },
+    {
+     "type": "mcq",
+     "q": "Ich ernähre ___ gesund",
+     "opts": [
+      "mich",
+      "mir",
+      "sich"
+     ],
+     "a": 0,
+     "why": "sich ernähren: ich ernähre mich."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني der Beitrag فالتأمين؟",
+     "opts": [
+      "الاشتراك الشهري",
+      "العلاج",
+      "الوصفة"
+     ],
+     "a": 0,
+     "why": "Beitrag = المبلغ اللي كتخلص كل شهر."
+    }
+   ]
+  }
+ ]
+}

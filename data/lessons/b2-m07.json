@@ -1,0 +1,752 @@
+{
+ "id": "b2-m07",
+ "lessons": [
+  {
+   "id": "b2-m07-l1",
+   "title": "التعابير: الكلمات الصغيرة اللي كتبدل النبرة",
+   "de": "Redemittel und Modalpartikeln",
+   "minutes": 18,
+   "goals": [
+    "تفهم الفرق بين doch وja وmal فالكلام",
+    "تستعمل Modalpartikeln باش تبدو طبيعي فالحوار",
+    "تعرف متى تكون الكلمة زايدة ومتى كتبدل المعنى"
+   ],
+   "vocab": [
+    {
+     "de": "die Modalpartikel",
+     "ar": "أداة النبرة",
+     "pl": "die Modalpartikeln",
+     "ex": "Modalpartikeln sind klein, aber wichtig für den Ton.",
+     "exAr": "أدوات النبرة صغيرة، ولكن مهمة فالنبرة."
+    },
+    {
+     "de": "allerdings",
+     "ar": "فعلاً / ولكن",
+     "pl": "",
+     "ex": "Das ist allerdings ein Problem.",
+     "exAr": "ولكن هادا مشكل فعلاً."
+    },
+    {
+     "de": "sozusagen",
+     "ar": "إذا جاز التعبير",
+     "pl": "",
+     "ex": "Er ist sozusagen unser Experte.",
+     "exAr": "هو إذا جاز التعبير الخبير ديالنا."
+    },
+    {
+     "de": "gelten als",
+     "ar": "كيتعبر",
+     "pl": "",
+     "ex": "Die Stadt gilt als teuer.",
+     "exAr": "المدينة كتتعبر غالية."
+    },
+    {
+     "de": "die Nuance",
+     "ar": "الفرق الدقيق",
+     "pl": "die Nuancen",
+     "ex": "Zwischen den beiden Wörtern gibt es eine feine Nuance.",
+     "exAr": "بين الجوج كلمات كاين فرق دقيق."
+    },
+    {
+     "de": "unterstreichen",
+     "ar": "يشدد، يسطر",
+     "pl": "",
+     "ex": "Mit «doch» unterstreichst du deine Aussage.",
+     "exAr": "بـ«doch» كتشدد على كلامك."
+    },
+    {
+     "de": "umgangssprachlich",
+     "ar": "عامي",
+     "pl": "",
+     "ex": "«Halt» ist umgangssprachlich, «eben» etwas neutraler.",
+     "exAr": "«halt» عامية، و«eben» أكثر حياد."
+    },
+    {
+     "de": "verstärken",
+     "ar": "يقوي",
+     "pl": "",
+     "ex": "Partikeln verstärken oft eine Aussage.",
+     "exAr": "أدوات النبرة كتقوي الكلام بزاف."
+    }
+   ],
+   "grammar": {
+    "title": "Modalpartikeln: doch, ja, mal, eben",
+    "body": "هاد الكلمات الصغيرة ما كتترجمش دايمًا، ولكن كتعطي النبرة: حث، تلطيف، أو واقع. بلا بيهم، الألمانية كتبان مترجمة.",
+    "table": {
+     "cols": [
+      "الأداة",
+      "الوظيفة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "doch",
+       "توكيد، حث",
+       "Komm doch mit!"
+      ],
+      [
+       "ja",
+       "حقيقة معروفة للجميع",
+       "Das ist ja klar."
+      ],
+      [
+       "mal",
+       "تلطيف الأمر",
+       "Schau mal hier."
+      ],
+      [
+       "eben / halt",
+       "استسلام واقعي",
+       "Das ist eben so."
+      ],
+      [
+       "denn",
+       "فضول فالسؤال",
+       "Was machst du denn?"
+      ],
+      [
+       "eigentlich",
+       "اهتمام غير مباشر",
+       "Wie heißt du eigentlich?"
+      ]
+     ]
+    },
+    "tip": "الـ Modalpartikel كتجي فوسط الجملة، ماشي فالأول. «Komm doch mal mit» صحيحة، و«Doch komm mal mit» كتبدل المعنى (doch فالأول = ولكن).",
+    "examples": [
+     {
+      "de": "Das ist ja interessant, das wusste ich nicht.",
+      "ar": "هادا مثير، ما كنتش عارف."
+     },
+     {
+      "de": "Ruf mich doch mal an, wenn du Zeit hast.",
+      "ar": "عيط ليا واخا مرة إلا كان عندك وقت."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollege",
+     "de": "Das Meeting ist wieder verschoben worden.",
+     "ar": "الاجتماع تأجل مرة أخرى."
+    },
+    {
+     "who": "Youssef",
+     "de": "Das ist ja typisch. Zum dritten Mal diese Woche.",
+     "ar": "هادا عادي. المرة الثالثة هاد السيمانة."
+    },
+    {
+     "who": "Kollege",
+     "de": "Komm doch mal mit zum Chef und frag nach.",
+     "ar": "أجي معايا للمدير وسول."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich weiß nicht. Das ist eben die Entscheidung von oben.",
+     "ar": "ما عرفتش. هادا قرار من الفوق."
+    },
+    {
+     "who": "Kollege",
+     "de": "Na ja, fragen kostet ja nichts.",
+     "ar": "واخا، السؤال ما كيخسرش والو."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gut, aber du fängst an. Du bist sozusagen der Experte dafür.",
+     "ar": "واخا، ولكن نتا كتبدا. نتا إذا جاز التعبير الخبير فهاد الشي."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا: «Partikeln wie doch oder mal verändern nicht den Inhalt, sondern den Ton einer Aussage.» شنو كتبدل هاد الكلمات؟",
+     "opts": [
+      "النبرة",
+      "المعنى الأساسي",
+      "الزمن"
+     ],
+     "a": 0,
+     "why": "النص: nicht den Inhalt, sondern den Ton."
+    },
+    {
+     "type": "mcq",
+     "q": "«Komm ___ mit!» — بغيتي تحث صاحبك بلا ما تكون قاسح.",
+     "opts": [
+      "doch",
+      "ja",
+      "eben"
+     ],
+     "a": 0,
+     "why": "doch كتحث وكتلطف فحال هادا."
+    },
+    {
+     "type": "fill",
+     "q": "Das ist ___ klar, das weiß jeder. (حقيقة معروفة)",
+     "a": "ja",
+     "why": "ja كتأكد على حقيقة معروفة."
+    },
+    {
+     "type": "mcq",
+     "q": "«Was machst du ___ am Wochenende?» — سؤال بفضول خفيف.",
+     "opts": [
+      "denn",
+      "doch",
+      "eben"
+     ],
+     "a": 0,
+     "why": "denn فالسؤال كتعطي فضول."
+    },
+    {
+     "type": "fill",
+     "q": "Schau ___ hier, da steht es. (تلطيف)",
+     "a": "mal",
+     "why": "mal كتلطف الأمر."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو نبرة المتكلم؟",
+     "say": "Das ist eben die Entscheidung von oben.",
+     "opts": [
+      "استسلام واقعي",
+      "غضب شديد",
+      "فرح"
+     ],
+     "a": 0,
+     "why": "eben = هكذا هو الأمر، بلا مقاومة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Das ist ___ typisch für ihn.»",
+     "opts": [
+      "ja",
+      "mal",
+      "denn"
+     ],
+     "a": 0,
+     "why": "ja = حقيقة معروفة."
+    },
+    {
+     "type": "mcq",
+     "q": "أي أداة كتلطف الأمر؟",
+     "opts": [
+      "mal",
+      "ja",
+      "eben"
+     ],
+     "a": 0,
+     "why": "mal كتلطف."
+    },
+    {
+     "type": "mcq",
+     "q": "«Na ja, fragen kostet ___ nichts.»",
+     "opts": [
+      "ja",
+      "mal",
+      "doch"
+     ],
+     "a": 0,
+     "why": "ja كتأكد على حقيقة بديهية."
+    }
+   ]
+  },
+  {
+   "id": "b2-m07-l2",
+   "title": "الأسلوب: من الفعل للاسم",
+   "de": "Stil",
+   "minutes": 18,
+   "goals": [
+    "تفرّق بين الأسلوب الاسمي والأسلوب الفعلي",
+    "تعرف متى يكون الأسلوب الرسمي مناسب ومتى كيخنق النص",
+    "تستعمل السوابق واللواحق باش تبني كلمات جديدة"
+   ],
+   "vocab": [
+    {
+     "de": "der Stil",
+     "ar": "الأسلوب",
+     "pl": "die Stile",
+     "ex": "Der Stil ist zu förmlich für eine E-Mail an Freunde.",
+     "exAr": "الأسلوب رسمي بزاف لإيميل لصحابك."
+    },
+    {
+     "de": "die Wortbildung",
+     "ar": "تكوين الكلمات",
+     "pl": "",
+     "ex": "Die deutsche Wortbildung ist sehr produktiv.",
+     "exAr": "تكوين الكلمات فالألمانية منتج بزاف."
+    },
+    {
+     "de": "die Formulierung",
+     "ar": "الصياغة",
+     "pl": "die Formulierungen",
+     "ex": "Diese Formulierung ist höflicher.",
+     "exAr": "هاد الصياغة أكثر تهذيب."
+    },
+    {
+     "de": "präzise",
+     "ar": "دقيق",
+     "pl": "",
+     "ex": "Ein präziser Satz ist besser als drei unklare.",
+     "exAr": "جملة دقيقة خير من ثلاثة ماشي واضحين."
+    },
+    {
+     "de": "verständlich",
+     "ar": "مفهوم",
+     "pl": "",
+     "ex": "Schreib verständlich, nicht kompliziert.",
+     "exAr": "كتب بشكل مفهوم، ماشي معقد."
+    },
+    {
+     "de": "gehoben",
+     "ar": "راقي، فصيح",
+     "pl": "",
+     "ex": "«Verweilen» ist gehoben, «bleiben» ist neutral.",
+     "exAr": "«verweilen» راقية، و«bleiben» عادية."
+    },
+    {
+     "de": "die Nominalisierung",
+     "ar": "الاسمية",
+     "pl": "die Nominalisierungen",
+     "ex": "Zu viele Nominalisierungen machen den Text schwer.",
+     "exAr": "بزاف من الأسماء كيخلي النص ثقيل."
+    },
+    {
+     "de": "überarbeiten",
+     "ar": "يراجع ويحسّن",
+     "pl": "",
+     "ex": "Ich habe den Brief noch einmal überarbeitet.",
+     "exAr": "عاودت راجعت الرسالة مرة أخرى."
+    }
+   ],
+   "grammar": {
+    "title": "Nominalstil وVerbalstil + Wortbildung",
+    "body": "الجملة الاسمية كتكون قصيرة ورسمية، ولكن بزاف منها كيخلي النص ثقيل. الأسلوب المزيان كيخلط بيناتهم حسب المخاطب.",
+    "table": {
+     "cols": [
+      "الظاهرة",
+      "المثال",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "Verbalstil",
+       "Nachdem wir die Daten geprüft hatten, …",
+       "أسلوب فعلي، واضح"
+      ],
+      [
+       "Nominalstil",
+       "Nach der Prüfung der Daten …",
+       "أسلوب اسمي، رسمي"
+      ],
+      [
+       "un-",
+       "klar ← unklar",
+       "نفي"
+      ],
+      [
+       "miss-",
+       "verstehen ← missverstehen",
+       "فهم غالط"
+      ],
+      [
+       "-bar",
+       "machen ← machbar",
+       "قابل للـ"
+      ],
+      [
+       "-heit / -keit",
+       "frei ← Freiheit",
+       "تحويل لاسم"
+      ]
+     ]
+    },
+    "tip": "فالإيميل الرسمي، جملة اسمية وحدة كافية. فالنص اللي كيقراه الناس، الأسلوب الفعلي أوضح. القاعدة: قد ما كان المخاطب بعيد، قد ما زادت الأسماء.",
+    "examples": [
+     {
+      "de": "Nach der Prüfung der Unterlagen erhalten Sie den Bescheid.",
+      "ar": "من بعد مراجعة الوثائق، غادي تتوصل بالجواب."
+     },
+     {
+      "de": "Diese Aufgabe ist ohne Hilfe nicht machbar.",
+      "ar": "هاد المهمة ما يمكنش تدار بلا مساعدة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollegin",
+     "de": "Kannst du meinen Text kurz lesen? Er klingt so kompliziert.",
+     "ar": "واش تقدر تقرا النص ديالي بسرعة؟ كيبان معقد بزاف."
+    },
+    {
+     "who": "Youssef",
+     "de": "Der Grund ist einfach: zu viele Nominalisierungen.",
+     "ar": "السبب بسيط: بزاف من الأسماء."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Zum Beispiel?",
+     "ar": "مثلاً؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "«Die Durchführung der Prüfung» ist schwer. Schreib: «Wir prüfen die Daten».",
+     "ar": "«Die Durchführung der Prüfung» ثقيلة. كتب: «Wir prüfen die Daten»."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Aber ist das nicht zu einfach für ein offizielles Schreiben?",
+     "ar": "ولكن واش هادا ساهل بزاف لرسالة رسمية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Nicht zu einfach, nur verständlich. Zwei Nominalisierungen reichen pro Absatz.",
+     "ar": "ماشي ساهل بزاف، غير مفهوم. جوج أسماء فكل فقرة كافيين."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا: «Ein guter Stil richtet sich nach dem Leser, nicht nach dem Autor.» شنو كيحدد الأسلوب المزيان؟",
+     "opts": [
+      "القارئ",
+      "الكاتب",
+      "طول النص"
+     ],
+     "a": 0,
+     "why": "النص: nach dem Leser."
+    },
+    {
+     "type": "mcq",
+     "q": "حوّل للأسلوب الفعلي: «Nach der Prüfung der Daten …»",
+     "opts": [
+      "Nachdem wir die Daten geprüft haben, …",
+      "Nach die Prüfung der Daten …",
+      "Die Prüfung nach den Daten …"
+     ],
+     "a": 0,
+     "why": "Akti: nachdem wir geprüft haben."
+    },
+    {
+     "type": "fill",
+     "q": "Diese Aufgabe ist ohne Hilfe nicht ___. (machen + -bar)",
+     "a": "machbar",
+     "why": "machen + -bar = machbar (قابل للعمل)."
+    },
+    {
+     "type": "mcq",
+     "q": "أي كلمة كتعني «مفهوم»؟",
+     "opts": [
+      "verständlich",
+      "gehoben",
+      "präzise"
+     ],
+     "a": 0,
+     "why": "verständlich = مفهوم."
+    },
+    {
+     "type": "fill",
+     "q": "Das ist eine ___ (möglich ← اسم).",
+     "a": "Möglichkeit",
+     "why": "möglich + -keit = Möglichkeit."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو كيقترح المتكلم؟",
+     "say": "Nicht zu einfach, nur verständlich. Zwei Nominalisierungen reichen pro Absatz.",
+     "opts": [
+      "جوج أسماء فكل فقرة كافيين",
+      "يحيد كل الأسماء",
+      "يزيد أسماء أكثر"
+     ],
+     "a": 0,
+     "why": "zwei … reichen = جوج كافيين."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "أي جملة أسلوبها اسمي؟",
+     "opts": [
+      "Nach der Prüfung der Daten …",
+      "Nachdem wir geprüft haben …",
+      "Wir prüfen die Daten."
+     ],
+     "a": 0,
+     "why": "Nominalstil = اسم + حرف جر."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو كتعني السابقة miss- فـ missverstehen؟",
+     "opts": [
+      "فهم غالط",
+      "فهم كامل",
+      "ما فهمش"
+     ],
+     "a": 0,
+     "why": "miss- = غالط."
+    },
+    {
+     "type": "mcq",
+     "q": "«frei» ← شنو الاسم؟",
+     "opts": [
+      "die Freiheit",
+      "die Freibar",
+      "die Freiung"
+     ],
+     "a": 0,
+     "why": "frei + -heit = Freiheit."
+    }
+   ]
+  },
+  {
+   "id": "b2-m07-l3",
+   "title": "الروابط المزدوجة",
+   "de": "Konnektoren",
+   "minutes": 18,
+   "goals": [
+    "تربط جوج أفكار فجملة وحدة بروابط مزدوجة",
+    "تستعمل entweder … oder وweder … noch وsowohl … als auch",
+    "تنظم مقالك: تعداد، تناقض، استنتاج"
+   ],
+   "vocab": [
+    {
+     "de": "entweder … oder",
+     "ar": "إما… أو",
+     "pl": "",
+     "ex": "Entweder wir sparen oder wir nehmen einen Kredit.",
+     "exAr": "إما نوفرو وإما ناخدو قرض."
+    },
+    {
+     "de": "weder … noch",
+     "ar": "لا… ولا",
+     "pl": "",
+     "ex": "Das ist weder neu noch nützlich.",
+     "exAr": "هادا لا جديد ولا مفيد."
+    },
+    {
+     "de": "sowohl … als auch",
+     "ar": "سواء… أو كذلك",
+     "pl": "",
+     "ex": "Das ist sowohl teuer als auch riskant.",
+     "exAr": "هادا غالي وخطر فحال فحال."
+    },
+    {
+     "de": "der Gegensatz",
+     "ar": "التناقض",
+     "pl": "die Gegensätze",
+     "ex": "Der Gegensatz zwischen arm und reich wächst.",
+     "exAr": "التناقض بين الغني والفقير كيكبر."
+    },
+    {
+     "de": "die Aufzählung",
+     "ar": "التعداد",
+     "pl": "die Aufzählungen",
+     "ex": "Eine Aufzählung braucht klare Konnektoren.",
+     "exAr": "التعداد كيحتاج روابط واضحة."
+    },
+    {
+     "de": "die Schlussfolgerung",
+     "ar": "الاستنتاج",
+     "pl": "die Schlussfolgerungen",
+     "ex": "Die Schlussfolgerung steht im letzten Absatz.",
+     "exAr": "الاستنتاج كاين فالفقرة الأخيرة."
+    },
+    {
+     "de": "die Bedingung",
+     "ar": "الشرط",
+     "pl": "die Bedingungen",
+     "ex": "Unter diesen Bedingungen ist das Projekt möglich.",
+     "exAr": "فهاد الشروط، المشروع ممكن."
+    },
+    {
+     "de": "je nachdem",
+     "ar": "حسب، على حسب",
+     "pl": "",
+     "ex": "Je nachdem, wie das Wetter ist, bleiben wir hier.",
+     "exAr": "حسب الجو، غادي نبقاو هنا."
+    }
+   ],
+   "grammar": {
+    "title": "الروابط المزدوجة Zweiteilige Konnektoren",
+    "body": "الروابط المزدوجة كتربط جوج عناصر فجملة وحدة. كل واحد عندو وظيفة: اختيار، نفي مزدوج، جمع، أو تعداد.",
+    "table": {
+     "cols": [
+      "الرابط",
+      "الوظيفة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "entweder … oder",
+       "اختيار",
+       "Entweder wir sparen oder wir nehmen einen Kredit."
+      ],
+      [
+       "sowohl … als auch",
+       "الجوج",
+       "Das ist sowohl teuer als auch riskant."
+      ],
+      [
+       "nicht nur … sondern auch",
+       "زيادة",
+       "Er ist nicht nur schnell, sondern auch genau."
+      ],
+      [
+       "weder … noch",
+       "نفي الجوج",
+       "Das ist weder neu noch nützlich."
+      ],
+      [
+       "je nachdem",
+       "حسب الحالة",
+       "Je nachdem, wie das Wetter ist, bleiben wir hier."
+      ],
+      [
+       "zum einen … zum anderen",
+       "جوج جهات",
+       "Zum einen spart es Zeit, zum anderen kostet es Geld."
+      ]
+     ]
+    },
+    "tip": "weder … noch = نفي الجوج، وما كتززش «nicht» معاها. وentweder … oder كتخلي الترتيب عادي فالجملة، ماشي بحال الجملة التبعية.",
+    "examples": [
+     {
+      "de": "Das Angebot ist sowohl günstig als auch nachhaltig.",
+      "ar": "العرض رخيص ومستدام فحال فحال."
+     },
+     {
+      "de": "Weder die Firma noch die Kunden waren zufrieden.",
+      "ar": "لا الشركة ولا العملاء كانو راضيين."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollegin",
+     "de": "Sollen wir den Text kürzen oder ganz neu schreiben?",
+     "ar": "واش نختصرو النص ولا نكتبوه من جديد كامل؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Entweder wir kürzen ihn auf zwei Seiten oder wir fangen neu an.",
+     "ar": "إما نختصروه لصفحتين وإما نبداو من جديد."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Was ist realistischer?",
+     "ar": "شنو هو الأكثر واقعية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Kürzen. Neu schreiben kostet sowohl Zeit als auch Nerven.",
+     "ar": "الاختصار. الكتابة من جديد كتاخد وقت وأعصاب."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Aber weder die Struktur noch die Beispiele passen im Moment.",
+     "ar": "ولكن لا البنية ولا الأمثلة مناسبين دابا."
+    },
+    {
+     "who": "Youssef",
+     "de": "Je nachdem, wie viel Zeit wir haben, machen wir beides: erst kürzen, dann die Beispiele ersetzen.",
+     "ar": "حسب الوقت اللي عندنا، نديرو الجوج: أولاً نختصرو، من بعد نبدلو الأمثلة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا: «Ein Text wird klar, wenn die Konnektoren die Beziehung zwischen den Sätzen zeigen.» شنو وظيفة الروابط؟",
+     "opts": [
+      "كتبيّن العلاقة بين الجمل",
+      "كتطوّل النص",
+      "كتزين النص"
+     ],
+     "a": 0,
+     "why": "النص: die Beziehung zwischen den Sätzen."
+    },
+    {
+     "type": "mcq",
+     "q": "اختار: «Das ist ___ teuer ___ riskant.»",
+     "opts": [
+      "sowohl … als auch",
+      "weder … noch",
+      "entweder … oder"
+     ],
+     "a": 0,
+     "why": "الجوج كاينين: sowohl … als auch."
+    },
+    {
+     "type": "fill",
+     "q": "Das ist ___ neu noch nützlich.",
+     "a": "weder",
+     "why": "weder … noch = لا… ولا."
+    },
+    {
+     "type": "mcq",
+     "q": "«Er ist nicht nur schnell, ___ auch genau.»",
+     "opts": [
+      "sondern",
+      "aber",
+      "oder"
+     ],
+     "a": 0,
+     "why": "nicht nur … sondern auch."
+    },
+    {
+     "type": "fill",
+     "q": "___ wir sparen oder wir nehmen einen Kredit. (إما)",
+     "a": "Entweder",
+     "why": "Entweder … oder = إما… أو."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو القرار؟",
+     "say": "Entweder wir kürzen den Text auf zwei Seiten oder wir fangen neu an.",
+     "opts": [
+      "يختصرو ولا يبداو من جديد",
+      "يطبعوه",
+      "يترجموه"
+     ],
+     "a": 0,
+     "why": "entweder … oder."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«___ die Firma noch die Kunden waren zufrieden.»",
+     "opts": [
+      "Weder",
+      "Entweder",
+      "Sowohl"
+     ],
+     "a": 0,
+     "why": "weder … noch."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو معنى die Schlussfolgerung؟",
+     "opts": [
+      "الاستنتاج",
+      "المقدمة",
+      "التعداد"
+     ],
+     "a": 0,
+     "why": "Schlussfolgerung = استنتاج."
+    },
+    {
+     "type": "mcq",
+     "q": "«___ wie das Wetter ist, bleiben wir hier.»",
+     "opts": [
+      "Je nachdem",
+      "Entweder",
+      "Sowohl"
+     ],
+     "a": 0,
+     "why": "je nachdem, wie … = حسب."
+    }
+   ]
+  }
+ ]
+}

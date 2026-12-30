@@ -45,7 +45,10 @@ export default async function lessonPage(id){
   for(const m of c.modules.filter(x=>x.status==='ready')){
     if(m.lessons.some(l=>l.id===id)){mod=m;break;}
   }
-  if(!mod){const e=await D.lessons('m01');mod={id:'m01',title:'',lessons:[]};}
+  if(!mod){
+    const lvl=(id.split('-')[0]||'a1');
+    mod={id:lvl+'-m01',level:lvl,title:'',lessons:[]};
+  }
   const data=await D.lessons(mod.id);
   les=data.lessons.find(l=>l.id===id);
   if(!les)return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد الدرس</h1><a class="btn btn-navy" href="#/learn">ارجع للمسار</a></div>`,{active:'learn'});
@@ -57,12 +60,12 @@ export default async function lessonPage(id){
 
   const html=shell(`
   <div class="lesson-top"><div class="wrap">
-    <a class="icon-btn" href="#/learn/a1" aria-label="ارجع">${ICON.arrow}</a>
+    <a class="icon-btn" href="#/learn/${mod.level||'a1'}" aria-label="ارجع">${ICON.arrow}</a>
     <div class="bar"><i id="lbar" style="width:0%"></i></div>
     <span class="tiny num" id="lcount">0/${total}</span>
   </div></div>
   <div class="lesson-wrap">
-    <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><a href="#/learn/a1">A1</a><span class="sep">/</span><span>${esc(mod.title)}</span></div>
+    <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><a href="#/learn/${mod.level||'a1'}">${(mod.level||'a1').toUpperCase()}</a><span class="sep">/</span><span>${esc(mod.title)}</span></div>
     <h1 class="lesson-h1">${esc(les.title)}</h1>
     <div class="lesson-de"><span class="de" style="display:inline">${esc(les.de)}</span> <span style="opacity:.5">·</span> ${les.minutes} دقيقة</div>
     ${done?`<div class="chip chip-ok" style="margin-top:.6rem">✓ مكمّل — عاود منين بغيت</div>`:''}
@@ -139,7 +142,7 @@ export default async function lessonPage(id){
 
     <div class="row-between" style="margin-top:2rem;border-top:1px solid var(--line);padding-top:1rem;gap:.6rem;flex-wrap:wrap">
       ${prev?`<a class="btn btn-sm btn-ghost" href="#/lesson/${prev.id}">${ICON.arrow} الدرس السابق</a>`:'<span></span>'}
-      ${next?`<a class="btn btn-sm btn-navy" href="#/lesson/${next.lesson.id}">الدرس الجاي ${ICON.arrow}</a>`:`<a class="btn btn-sm btn-navy" href="#/learn/a1">كمّل المسار</a>`}
+      ${next?`<a class="btn btn-sm btn-navy" href="#/lesson/${next.lesson.id}">الدرس الجاي ${ICON.arrow}</a>`:`<a class="btn btn-sm btn-navy" href="#/learn/${mod.level||'a1'}">كمّل المسار</a>`}
     </div>
   </div>`,{active:'learn'});
 

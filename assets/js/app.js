@@ -5,7 +5,7 @@ import {learnIndex,levelPage} from './pages/learn.js';
 import lessonPage from './pages/lesson.js';
 import {dictPage,cardsPage} from './pages/study.js';
 import {examIndex,examRun,examResult} from './pages/exam.js';
-import {progressPage,planPage,placementPage,premiumPage,certPage} from './pages/me.js';
+import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 
 applyTheme();
 const app=document.getElementById('app');
@@ -24,7 +24,8 @@ const routes=[
   [/^\/plan\/?$/,planPage],
   [/^\/placement\/?$/,placementPage],
   [/^\/premium\/?$/,premiumPage],
-  [/^\/cert\/([a-z0-9]+)\/?$/,certPage]
+  [/^\/cert\/([a-z0-9]+)\/?$/,certPage],
+  [/^\/sources\/?$/,sourcesPage]
 ];
 
 let currentCleanup=null;

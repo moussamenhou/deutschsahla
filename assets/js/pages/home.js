@@ -3,8 +3,12 @@ import * as D from '../data.js';
 import {shell} from '../ui.js';
 
 export default async function home(){
-  const [st,c,site,l1]=await Promise.all([D.stats(),D.course(),D.site(),D.lessons('m01')]);
+  const [st,c,site,l1,ex]=await Promise.all([D.stats(),D.course(),D.site(),D.lessons('a1-m01'),D.exams()]);
+  const examLevels=[...new Set((ex.exams||[]).map(x=>String(x.level).toUpperCase()))];
   const lv=c.levels;
+  const ready=lv.filter(x=>x.status==='ready');
+  const soon=lv.filter(x=>x.status!=='ready');
+  const lvNames=a=>a.map(x=>x.name).join(' و ');
   const demo=l1.lessons[0].dialog.slice(0,3);
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
   const a1=lv.find(x=>x.id==='a1');
@@ -78,11 +82,11 @@ export default async function home(){
 </div></section>
 
 <section class="sect sect-alt"><div class="wrap">
-  <div class="sect-head"><div class="kicker">المسار</div><h2 class="h2">أربع مستويات، من A1 حتى B2</h2>
-    <p>A1 مكتوب كامل ودابا مفتوح. A2 و B1 و B2 مبنيين بالوحدات ديالهم، والمحتوى كيتزاد عليه تدريجياً.</p></div>
+  <div class="sect-head"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} حتى ${lv[lv.length-1].name}</h2>
+    <p>${ready.length?`${lvNames(ready)} مفتوحين دابا بمحتوى مكتوب كامل.`:'مازال ما فتحناش حتى مستوى.'}${soon.length?` ${lvNames(soon)} الوحدات ديالهم مبنية والدروس كتزاد.`:''}</p></div>
   <div class="level-ladder">
     ${lv.map(x=>`<div class="level-card ${x.status==='ready'?'ready':''}">
-      <div class="lvl">${x.name}<em>${x.status==='ready'?'مفتوح دابا':'قادم'}</em></div>
+      <div class="lvl">${x.name}<em>${x.status==='ready'?`مفتوح · ${x.readyLessons} درس`:'قادم'}</em></div>
       <div class="h4">${esc(x.title)}</div>
       <p class="small" style="margin:0">${esc(x.desc)}</p>
       <ul><li>${x.modules} وحدة</li><li>${x.lessons} درس</li><li>${x.hours} ساعة تقديرية</li></ul>
@@ -131,15 +135,15 @@ export default async function home(){
     <p>ما غانبيعكش شي حاجة ماشي موجودة. هادا اللي كيخدم اليوم، وهاد اللي غادي يتزاد.</p></div>
   <div class="honest">
     <div class="honest-card now"><h3>${ICON.check} متوفر دابا، مجاناً</h3><ul>
-      <li>${st.lessons} درس A1 كاملين: مفردات، قواعد، حوارات، وتمارين</li>
+      <li>${st.lessons} درس كاملين فـ ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
       <li>قاموس ${st.words} كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
-      <li>${st.exams} امتحان تجريبي بمؤقت (A1 و A2) بنماذج جواب</li>
+      <li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')} بمؤقت${examLevels.length?` (${examLevels.join(' و ')})`:''} بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
       <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، ماشي من telc)</li>
     </ul></div>
     <div class="honest-card soon"><h3>${ICON.lock} مازال ما جاهزش</h3><ul>
-      <li>محتوى A2 و B1 و B2 (الوحدات مبنية، الدروس كتزاد)</li>
+      ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} درس مخطط، الدروس كتزاد)</li>`:''}
       <li>تصحيح الكتابة والمحادثة — دابا كتقارن راسك بنموذج جواب</li>
       <li>تصحيح بشري من أستاذ</li>
       <li>جلسات مباشرة أسبوعية</li>
@@ -156,14 +160,14 @@ export default async function home(){
     <div class="plan">
       <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح دابا</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل دروس A1 (${st.lessons} درس)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>امتحانات A1 و A2 التجريبية</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <ul><li>كل الدروس المتوفرة (${st.lessons} درس فـ ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' و ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
       <a class="btn btn-navy btn-block" href="#/learn">ابدأ دابا</a>
       <div class="note">بلا تسجيل: التقدم كيتسجل فالمتصفح ديالك.</div>
     </div>
     <div class="plan hot">
       <div class="row-between"><div class="h3" style="color:#F7F4EC">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
       <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
-      <ul><li>A2 و B1 و B2 كاملين</li><li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية للتمرين 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
+      <ul>${soon.length?`<li>${lvNames(soon)} كاملين</li>`:`<li>كل المستويات ${lv[0].name} → ${lv[lv.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية للتمرين 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
       <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
       <div class="note">${site.premium.price} ${site.premium.currency} فالسنة. ما غانطلبوش منك فلوس قبل ما تكون الخدمة واجدة.</div>
     </div>
@@ -174,7 +178,7 @@ export default async function home(){
   <div class="sect-head"><div class="kicker">أسئلة</div><h2 class="h2">أسئلة كيتسولو عليها الناس</h2></div>
   <div class="faq">
     ${[
-      ['واش المحتوى كامل من A1 حتى B2؟','A1 مكتوب كامل ودابا مفتوح: 12 وحدة و24 درس. A2 و B1 و B2 الوحدات ديالهم مبنية، ولكن الدروس مازال كتزاد. ما غانقولوش ليك عندنا 600 درس واحنا ما عندناش.'],
+      ['واش المحتوى كامل من A1 حتى B2؟',`${ready.length?`${lvNames(ready)} مكتوبين كاملين ودابا مفتوحين: ${ready.reduce((n,x)=>n+x.readyLessons,0)} درس فـ ${ready.reduce((n,x)=>n+x.readyModules,0)} وحدة.`:'مازال ما فتحناش محتوى.'}${soon.length?` ${lvNames(soon)} الوحدات ديالهم مبنية، ولكن الدروس مازال كتزاد.`:''} ما غانقولوش ليك عندنا 600 درس واحنا ما عندناش.`],
       ['واش الشهادة معتمدة؟','لا. الشهادة اللي كتعطيها ألمانيتي هي شهادة إتمام داخلية كتوري التقدم ديالك، ماشي شهادة telc رسمية. الشهادة الرسمية كتاخدها غير من امتحان telc فمركز معتمد.'],
       ['واش خاصني نخلص باش نبدا؟','لا. كل اللي كاين اليوم مفتوح ومجاني. النسخة الكاملة (A2-B2 + تصحيح + جلسات) مازال ما طلقتش، ووقتها غادي نعلنو على الثمن وطريقة الدفع.'],
       ['واش كيخدم بلا إنترنت؟','إلا حملتي الصفحة مرة، كتخدم بلا إنترنت: الدروس والقواعد والتمارين محفوظين. الملفات الصوتية كتحفظ من بعد أول مرة كتسمعها.'],
@@ -200,6 +204,7 @@ export default async function home(){
       <li><a href="#/placement">اختبار المستوى</a></li>
       <li><a href="#/plan">خطة الدراسة</a></li>
       <li><a href="#/premium">الثمن</a></li>
+      <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>
   <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب فألمانيا</span></div>

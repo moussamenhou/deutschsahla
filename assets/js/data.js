@@ -1,35 +1,65 @@
-/* Almaniti — content loading */
+/* Almaniti — content loading
+   Level availability is derived from the module data, never hard-coded:
+   a level is "ready" as soon as at least one of its modules is ready. */
 const cache=new Map();
 async function getJSON(path){
   if(cache.has(path))return cache.get(path);
   const p=fetch(path).then(r=>{if(!r.ok)throw new Error(path+' '+r.status);return r.json()});
   cache.set(path,p);return p;
 }
-export const course=()=>getJSON('data/course.json');
+function normalize(c){
+  if(!c||c.__norm)return c;
+  const mods=(c.modules||[]).map(m=>({...m,status:m.status||'soon',lessons:m.lessons||[]}));
+  c.modules=mods;
+  c.levels=(c.levels||[]).map(lv=>{
+    const ms=mods.filter(m=>m.level===lv.id);
+    const ready=ms.filter(m=>m.status==='ready');
+    return {...lv,
+      modules:ms.length,
+      readyModules:ready.length,
+      lessons:ms.reduce((n,m)=>n+m.lessons.length,0),
+      readyLessons:ready.reduce((n,m)=>n+m.lessons.length,0),
+      hours:Math.round(ms.reduce((n,m)=>n+m.lessons.reduce((k,l)=>k+(l.minutes||12),0),0)/6)/10,
+      status:ready.length?'ready':'soon'};
+  });
+  c.__norm=1;
+  return c;
+}
+export const course=async()=>normalize(await getJSON('data/course.json'));
 export const lessons=(m)=>getJSON(`data/lessons/${m}.json`);
 export const dict=()=>getJSON('data/dict.json');
 export const exams=()=>getJSON('data/exams.json');
 export const placement=()=>getJSON('data/placement.json');
 export const site=()=>getJSON('data/site.json');
 
-export async function allLessons(){
+export async function allLessons(level){
   const c=await course();const out=[];
-  for(const m of c.modules.filter(x=>x.status==='ready')){
-    try{const l=await lessons(m.id);out.push(...l.lessons);}catch(e){}
+  for(const m of c.modules.filter(x=>x.status==='ready'&&(!level||x.level===level))){
+    try{const l=await lessons(m.id);out.push(...(l.lessons||[]));}catch(e){}
   }
   return out;
+}
+export async function levelsView(){
+  const [c,e]=await Promise.all([course(),exams()]);
+  const examBy={};(e.exams||[]).forEach(x=>{(examBy[x.level]=examBy[x.level]||[]).push(x.id)});
+  return c.levels.map(lv=>({...lv,examIds:examBy[lv.id]||[]}));
 }
 export async function stats(){
   const [c,d,e,pl]=await Promise.all([course(),dict(),exams(),placement()]);
   const l=await allLessons();
   let vocab=0,ex=0,q=0;
-  for(const x of l){vocab+=x.vocab.length;ex+=x.exercises.length;q+=x.quiz?x.quiz.length:0;}
-  const eq=e.exams.reduce((n,x)=>n+(x.items||0),0);
+  for(const x of l){vocab+=(x.vocab||[]).length;ex+=(x.exercises||[]).length;q+=(x.quiz||[]).length;}
+  const eq=(e.exams||[]).reduce((n,x)=>n+(x.items||0),0);
   return {
-    lessons:l.length, modules:c.modules.filter(m=>m.status==='ready').length, vocab:vocab+d.length,
-    exercises:ex+q+eq+pl.questions.length, words:d.length, examItems:eq, exams:e.exams.length,
-    questions:eq+pl.questions.length,
+    lessons:l.length,
+    modules:c.modules.filter(m=>m.status==='ready').length,
+    vocab:vocab+d.length,
+    exercises:ex+q+eq+(pl.questions||[]).length,
+    words:d.length, examItems:eq, exams:(e.exams||[]).length,
+    questions:eq+(pl.questions||[]).length,
     minutes:l.reduce((n,x)=>n+(x.minutes||12),0)+Math.round(eq*0.8),
-    levels:c.levels.length
+    levels:c.levels.length,
+    readyLevels:c.levels.filter(x=>x.status==='ready').map(x=>x.name),
+    soonLevels:c.levels.filter(x=>x.status!=='ready').map(x=>x.name)
   };
 }

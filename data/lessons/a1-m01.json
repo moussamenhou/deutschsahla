@@ -1,0 +1,500 @@
+{
+ "id": "a1-m01",
+ "lessons": [
+  {
+   "id": "a1-m01-l1",
+   "title": "السلام والتعريف بالاسم",
+   "de": "Hallo! Ich heiße …",
+   "minutes": 14,
+   "goals": [
+    "تسلّم على الناس فالوقت المناسب (صباح/نهار/ليل)",
+    "تعرف على الاسم بالسؤال Wie heißt du?",
+    "تعرف نتا على راسك بالجملة Ich heiße …"
+   ],
+   "vocab": [
+    {
+     "de": "der Tag",
+     "ar": "النهار / اليوم",
+     "pl": "die Tage",
+     "ex": "Guten Tag, Frau Weber!",
+     "exAr": "نهار سعيد، مدام فيبر!"
+    },
+    {
+     "de": "der Morgen",
+     "ar": "الصباح",
+     "pl": "die Morgen",
+     "ex": "Guten Morgen! Wie geht es Ihnen?",
+     "exAr": "صباح الخير! كيف حالك؟"
+    },
+    {
+     "de": "der Abend",
+     "ar": "المساء/العشية",
+     "pl": "die Abende",
+     "ex": "Guten Abend, zusammen!",
+     "exAr": "مسا الخير للجميع!"
+    },
+    {
+     "de": "die Nacht",
+     "ar": "الليل",
+     "pl": "die Nächte",
+     "ex": "Gute Nacht, bis morgen!",
+     "exAr": "تصبح على خير، حتى غدا!"
+    },
+    {
+     "de": "heißen",
+     "ar": "يتسمّى / اسمه",
+     "pl": "",
+     "ex": "Wie heißt du?",
+     "exAr": "شنو سميتك؟"
+    },
+    {
+     "de": "der Name",
+     "ar": "الاسم",
+     "pl": "die Namen",
+     "ex": "Mein Name ist Youssef.",
+     "exAr": "سميتي يوسف."
+    },
+    {
+     "de": "kommen aus",
+     "ar": "يجي من",
+     "pl": "",
+     "ex": "Ich komme aus Marokko.",
+     "exAr": "أنا من المغرب."
+    },
+    {
+     "de": "wohnen",
+     "ar": "يسكن",
+     "pl": "",
+     "ex": "Ich wohne in Köln.",
+     "exAr": "كنسكن فكولونيا."
+    }
+   ],
+   "grammar": {
+    "title": "فعل sein (يكون) والضمائر",
+    "body": "الفعل sein هو أهم فعل فالألمانية. كيتبدل مع كل ضمير، وحتاجه باش تعرّف على راسك: Ich bin Youssef.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "sein",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "ich",
+       "bin",
+       "أنا"
+      ],
+      [
+       "du",
+       "bist",
+       "نتا/نتي (غير رسمي)"
+      ],
+      [
+       "er / sie",
+       "ist",
+       "هو / هي"
+      ],
+      [
+       "wir",
+       "sind",
+       "حنا"
+      ],
+      [
+       "ihr",
+       "seid",
+       "نتوما"
+      ],
+      [
+       "sie / Sie",
+       "sind",
+       "هم / أنتم (رسمي)"
+      ]
+     ]
+    },
+    "tip": "الفرق بين du و Sie مهم: du مع الأصحاب والعائلة، Sie مع الغرباء وفالإدارة. كتب Sie دايمًا بحرف كبير.",
+    "examples": [
+     {
+      "de": "Ich bin Anna.",
+      "ar": "أنا آنا."
+     },
+     {
+      "de": "Wie heißen Sie?",
+      "ar": "شنو سميتكم؟ (رسمي)"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Hallo! Ich heiße Anna. Und du?",
+     "ar": "أهلا! أنا آنا. ونتا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Hallo Anna. Ich bin Youssef.",
+     "ar": "أهلا آنا. أنا يوسف."
+    },
+    {
+     "who": "Anna",
+     "de": "Woher kommst du, Youssef?",
+     "ar": "منين نتا يا يوسف؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich komme aus Marokko. Und du?",
+     "ar": "أنا من المغرب. ونتي؟"
+    },
+    {
+     "who": "Anna",
+     "de": "Ich komme aus Österreich. Ich wohne jetzt in Köln.",
+     "ar": "أنا من النمسا. دابا كنسكن فكولونيا."
+    },
+    {
+     "who": "Youssef",
+     "de": "Schön! Ich wohne auch in Köln.",
+     "ar": "زوينة! أنا حتى أنا كنسكن فكولونيا."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "شنو الجواب الصحيح: „___ heiße Youssef.“",
+     "opts": [
+      "Er",
+      "Ich",
+      "Du"
+     ],
+     "a": 1,
+     "why": "مع المتكلم كنسعملو Ich + الفعل فالمفرد."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ aus Marokko. (kommen)",
+     "a": "komme",
+     "why": "ich + kommen = komme."
+    },
+    {
+     "type": "mcq",
+     "q": "كيفاش تسلّم على واحد الصباح؟",
+     "opts": [
+      "Guten Abend!",
+      "Gute Nacht!",
+      "Guten Morgen!"
+     ],
+     "a": 2,
+     "why": "الصباح = Guten Morgen، الليل = Gute Nacht."
+    },
+    {
+     "type": "fill",
+     "q": "Wie ___ du? (heißen)",
+     "a": "heißt",
+     "why": "du + heißen = heißt (ß)."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: أنا كنسكن فبرلين.",
+     "a": "Ich wohne in Berlin.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع الجملة واختار المعنى",
+     "say": "Guten Abend, Frau Weber!",
+     "opts": [
+      "صباح الخير مدام فيبر",
+      "تصبح على خير مدام فيبر",
+      "مسا الخير مدام فيبر"
+     ],
+     "a": 2,
+     "why": "Guten Abend = مسا الخير."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ bin Youssef.“",
+     "opts": [
+      "Wir",
+      "Ich",
+      "Sie"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Woher ___ du?“",
+     "opts": [
+      "kommst",
+      "kommt",
+      "kommen"
+     ],
+     "a": 0,
+     "why": "du + kommen = kommst."
+    },
+    {
+     "type": "mcq",
+     "q": "مع المدير فالإدارة كتستعمل:",
+     "opts": [
+      "ihr",
+      "Sie",
+      "du"
+     ],
+     "a": 1,
+     "why": "الرسمي دايمًا Sie."
+    }
+   ]
+  },
+  {
+   "id": "a1-m01-l2",
+   "title": "منين نتا وفين كتسكن",
+   "de": "Woher kommen Sie?",
+   "minutes": 15,
+   "goals": [
+    "تسأل على البلاد والمدينة واللغة",
+    "تفرّق بين du و Sie فالسؤال",
+    "تصرف الأفعال العادية فالحاضر"
+   ],
+   "vocab": [
+    {
+     "de": "das Land",
+     "ar": "البلاد",
+     "pl": "die Länder",
+     "ex": "Aus welchem Land kommst du?",
+     "exAr": "من أي بلاد نتا؟"
+    },
+    {
+     "de": "die Stadt",
+     "ar": "المدينة",
+     "pl": "die Städte",
+     "ex": "München ist eine große Stadt.",
+     "exAr": "ميونخ مدينة كبيرة."
+    },
+    {
+     "de": "die Sprache",
+     "ar": "اللغة",
+     "pl": "die Sprachen",
+     "ex": "Deutsch ist eine schwere Sprache.",
+     "exAr": "الألمانية لغة صعيبة."
+    },
+    {
+     "de": "sprechen",
+     "ar": "يهدر / كيهدر",
+     "pl": "",
+     "ex": "Sprechen Sie Englisch?",
+     "exAr": "كتّهدر الإنجليزية؟"
+    },
+    {
+     "de": "lernen",
+     "ar": "يتعلم",
+     "pl": "",
+     "ex": "Ich lerne Deutsch seit drei Monaten.",
+     "exAr": "كنتعلم الألمانية من ثلاثة شهور."
+    },
+    {
+     "de": "der Kurs",
+     "ar": "الدورة/الحصة",
+     "pl": "die Kurse",
+     "ex": "Der Kurs beginnt um neun Uhr.",
+     "exAr": "الدورة كتبدا فالتاسعة."
+    },
+    {
+     "de": "die Lehrerin",
+     "ar": "الأستاذة",
+     "pl": "die Lehrerinnen",
+     "ex": "Die Lehrerin heißt Frau Klein.",
+     "exAr": "الأستاذة سميتها مدام كلاين."
+    },
+    {
+     "de": "der Freund",
+     "ar": "الصاحب",
+     "pl": "die Freunde",
+     "ex": "Mein Freund wohnt in Hamburg.",
+     "exAr": "صحابي كيسكن فهامبورغ."
+    }
+   ],
+   "grammar": {
+    "title": "تصريف الفعل فالحاضر (Präsens)",
+    "body": "الأفعال المنتظمة كتاخد النهايات: -e, -st, -t, -en, -t, -en. الفعل lernen كمثال.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "lernen",
+      "kommen",
+      "wohnen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "lerne",
+       "komme",
+       "wohne"
+      ],
+      [
+       "du",
+       "lernst",
+       "kommst",
+       "wohnst"
+      ],
+      [
+       "er/sie/es",
+       "lernt",
+       "kommt",
+       "wohnt"
+      ],
+      [
+       "wir",
+       "lernen",
+       "kommen",
+       "wohnen"
+      ],
+      [
+       "ihr",
+       "lernt",
+       "kommt",
+       "wohnt"
+      ],
+      [
+       "sie/Sie",
+       "lernen",
+       "kommen",
+       "wohnen"
+      ]
+     ]
+    },
+    "tip": "فعل sprechen كيتبدل شوية: du sprichst، er spricht. هاد التبديل (e → i) كيتكرر فبزاف من الأفعال.",
+    "examples": [
+     {
+      "de": "Woher kommen Sie?",
+      "ar": "منين نتوم؟"
+     },
+     {
+      "de": "Ich spreche ein bisschen Deutsch.",
+      "ar": "كنّهدر شوية ألمانية."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Lehrerin",
+     "de": "Guten Morgen! Woher kommen Sie?",
+     "ar": "صباح الخير! منين نتوم؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich komme aus Marokko, aus Meknès.",
+     "ar": "أنا من المغرب، من مكناس."
+    },
+    {
+     "who": "Lehrerin",
+     "de": "Und was machen Sie in Deutschland?",
+     "ar": "و شنو كديرو فألمانيا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich lerne Deutsch. Ich möchte hier arbeiten.",
+     "ar": "كنتعلم الألمانية. بغيت نخدم هنا."
+    },
+    {
+     "who": "Lehrerin",
+     "de": "Sprechen Sie auch Englisch?",
+     "ar": "كتّهدر حتى الإنجليزية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, ein bisschen. Aber Deutsch ist wichtig für mich.",
+     "ar": "إيه، شوية. ولكن الألمانية مهمة ليا."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "Woher ___ Sie? (kommen)",
+     "a": "kommen",
+     "why": "مع Sie كنستعملو نفس صيغة sie: kommen."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich ___ aus Casablanca.“",
+     "opts": [
+      "komme",
+      "kommt",
+      "kommst"
+     ],
+     "a": 0,
+     "why": "ich + kommen = komme."
+    },
+    {
+     "type": "fill",
+     "q": "Sie ___ Deutsch. (sprechen)",
+     "a": "spricht",
+     "why": "er/sie + sprechen = spricht (e→i)."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو معنى „Ich lerne Deutsch seit drei Monaten“؟",
+     "opts": [
+      "غانتعلم الألمانية من ثلاثة شهور",
+      "تعلمت الألمانية ثلاثة شهور",
+      "كنتعلم الألمانية من ثلاثة شهور"
+     ],
+     "a": 2,
+     "why": "seit = من (بداية مستمرة)."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: هي كتّهدر الألمانية والإنجليزية.",
+     "a": "Sie spricht Deutsch und Englisch.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو كيبغي يدير هنا؟",
+     "say": "Ich möchte hier arbeiten.",
+     "opts": [
+      "يسكن هنا",
+      "يتعلم هنا",
+      "يخدم هنا"
+     ],
+     "a": 2,
+     "why": "arbeiten = يخدم."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ sprechen Sie?“ — السؤال على اللغة",
+     "opts": [
+      "Wo",
+      "Welche",
+      "Was"
+     ],
+     "a": 1,
+     "why": "Welche Sprache = أي لغة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wir ___ aus Marokko.“",
+     "opts": [
+      "kommt",
+      "kommen",
+      "komme"
+     ],
+     "a": 1,
+     "why": "wir + kommen = kommen."
+    },
+    {
+     "type": "mcq",
+     "q": "الفرق بين du و Sie:",
+     "opts": [
+      "du للرسمي",
+      "Sie للرسمي",
+      "ما كاين حتى فرق"
+     ],
+     "a": 1,
+     "why": "Sie للرسمي."
+    }
+   ]
+  }
+ ]
+}
