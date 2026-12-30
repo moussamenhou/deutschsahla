@@ -324,8 +324,9 @@ def level_page(base, lv, course):
 
 
 def exam_page(base, exams, levels):
-    title = f"امتحانات telc تجريبية A1 A2 B1 B2 C1 بمؤقت ({len(exams)} نماذج) | ألمانيتي"
-    desc = ('أربعة نماذج امتحان telc تجريبية بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — '
+    lv_names = ' '.join(l['name'] for l in levels)
+    title = f"امتحانات telc تجريبية {lv_names} بمؤقت ({len(exams)} نماذج) | ألمانيتي"
+    desc = (f'{len(exams)} نماذج امتحان telc تجريبية بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — '
             'بنفس بنية الامتحان الرسمية: الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح.')
     items = []
     rows = []
@@ -412,14 +413,14 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
             {
                 '@type': 'Course',
                 '@id': base + '#course',
-                'name': 'الألمانية من الصفر إلى B2 — بالعربية، بمنهج telc',
+                'name': 'الألمانية من الصفر إلى C1 — بالعربية، بمنهج telc',
                 'alternateName': 'Deutsch A1 bis C1 für Arabischsprachige',
                 'description': (f'{lessons_total} درس مكتوب بالعربية من A1 إلى C1: مفردات بالنطق الألماني، قواعد مشروحة، '
-                                f'حوارات، تمارين كتصحح راسها، قاموس من {words} كلمة، وأربعة نماذج امتحان telc بمؤقت.'),
+                                f'حوارات، تمارين كتصحح راسها، قاموس من {words} كلمة، وخمسة نماذج امتحان telc بمؤقت.'),
                 'url': base,
                 'inLanguage': 'ar',
-                'teaches': ['الألمانية A1', 'الألمانية A2', 'الألمانية B1', 'الألمانية B2',
-                            'Hören', 'Lesen', 'Schreiben', 'Sprechen'],
+                'teaches': [f'الألمانية {lv["name"]}' for lv in levels] +
+                            ['Hören', 'Lesen', 'Schreiben', 'Sprechen'],
                 'educationalLevel': [lv['name'] for lv in levels],
                 'isAccessibleForFree': True,
                 'provider': {'@id': base + '#org'},
