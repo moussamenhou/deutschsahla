@@ -1,0 +1,484 @@
+{
+  "id": "en-a2-m01",
+  "level": "en-a2",
+  "lessons": [
+    {
+      "id": "en-a2-m01-l1",
+      "title": "الويكاند اللي فات",
+      "de": "We visited Fez last week.",
+      "minutes": 15,
+      "goals": [
+        "تحكي على حاجة كملات فالماضي بالفعل + ed",
+        "تعرف قواعد الكتابة: stop → stopped و study → studied",
+        "تستعمل yesterday / last week / two days ago"
+      ],
+      "vocab": [
+        {
+          "de": "visited",
+          "ar": "زرت / مشيت لـ",
+          "pl": "",
+          "ex": "We visited Fez last week.",
+          "exAr": "زرنا فاس الأسبوع اللي فات."
+        },
+        {
+          "de": "stayed",
+          "ar": "بقيت / بتّ",
+          "pl": "",
+          "ex": "We stayed in a small hotel.",
+          "exAr": "بقينا ففندق صغير."
+        },
+        {
+          "de": "walked",
+          "ar": "تمشيت على رجليا",
+          "pl": "",
+          "ex": "We walked around the old town.",
+          "exAr": "تمشينا فالمدينة القديمة."
+        },
+        {
+          "de": "cooked",
+          "ar": "طيبت",
+          "pl": "",
+          "ex": "My mother cooked couscous on Friday.",
+          "exAr": "ماما طيبت الكسكس نهار الجمعة."
+        },
+        {
+          "de": "studied",
+          "ar": "قريت / درست",
+          "pl": "",
+          "ex": "I studied English at school.",
+          "exAr": "قريت الإنجليزية فالمدرسة."
+        },
+        {
+          "de": "stopped",
+          "ar": "وقف",
+          "pl": "",
+          "ex": "The bus stopped near the market.",
+          "exAr": "الطوبيس وقف قريب من السوق."
+        },
+        {
+          "de": "watched",
+          "ar": "تبعت / شفت",
+          "pl": "",
+          "ex": "We watched a film last night.",
+          "exAr": "تبعنا فيلم البارح فالليل."
+        },
+        {
+          "de": "yesterday",
+          "ar": "البارح",
+          "pl": "",
+          "ex": "I called you yesterday.",
+          "exAr": "عيطت ليك البارح."
+        }
+      ],
+      "grammar": {
+        "title": "الماضي البسيط: الفعل + ed",
+        "body": "منين كتحكي على حاجة كملات فالماضي، الفعل كياخد -ed: visit → visited، watch → watched. القاعدة ساهلة، ولكن خاصك تعرف الكتابة: الفعل اللي كيسالي بحرف ساكن ومسبوق بحرف علّة كيتضاعف (stop → stopped)، واللي كيسالي بـ y من بعد حرف ساكن كيولي ied (study → studied). والعبارات الزمنية كتعاونك تعرف واش الهدرة على الماضي: yesterday, last week, two days ago.",
+        "table": {
+          "cols": [
+            "الفعل",
+            "الماضي",
+            "ملاحظة"
+          ],
+          "rows": [
+            [
+              "visit",
+              "visited",
+              "+ ed عادي"
+            ],
+            [
+              "watch",
+              "watched",
+              "+ ed عادي"
+            ],
+            [
+              "stop",
+              "stopped",
+              "الحرف الساكن كيتضاعف"
+            ],
+            [
+              "study",
+              "studied",
+              "y كتولي ied"
+            ],
+            [
+              "cook",
+              "cooked",
+              "+ ed عادي"
+            ]
+          ]
+        },
+        "tip": "النطق كيتبدل: watched بحال /t/، cleaned بحال /d/، visited بحال /ɪd/. المهم فالكتابة دايمًا -ed.",
+        "examples": [
+          {
+            "de": "We visited my grandmother last Friday.",
+            "ar": "زرنا جدتي الجمعة اللي فاتت."
+          },
+          {
+            "de": "The train stopped at every station.",
+            "ar": "الطرين وقف فكل محطة."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Sara",
+          "de": "Hi Omar! How was your weekend?",
+          "ar": "أهلا عمر! كيفاش داز ليك الويكاند؟"
+        },
+        {
+          "who": "Omar",
+          "de": "Hi Sara! It was great. I visited my brother in Rabat.",
+          "ar": "أهلا سارة! كان زوين. زرت خويا فالرباط."
+        },
+        {
+          "who": "Sara",
+          "de": "Lucky you. I stayed in Meknes and worked on Saturday.",
+          "ar": "مبروك عليك. أنا بقيت فمكناس وخدمت نهار السبت."
+        },
+        {
+          "who": "Omar",
+          "de": "You worked on Saturday? That is hard.",
+          "ar": "خدمتي نهار السبت؟ هادي صعيبة."
+        },
+        {
+          "who": "Sara",
+          "de": "Yes, but I cooked a big lunch on Sunday and watched a film.",
+          "ar": "إيه، ولكن طيبت ماكلة كبيرة نهار الحد وتبعت فيلم."
+        },
+        {
+          "who": "Omar",
+          "de": "Perfect. I walked around the old town and played football with my cousins.",
+          "ar": "زوين. أنا تمشيت فالمدينة القديمة ولعبت الكورة مع ولاد خالتي."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„We ___ the museum last Sunday.“⁩",
+          "opts": [
+            "⁦visited⁩",
+            "⁦visit⁩",
+            "⁦visiting⁩"
+          ],
+          "a": 0,
+          "why": "last Sunday → ماضي، و visit كتولي visited."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I ___ TV last night. (watch)⁩",
+          "a": "watched",
+          "why": "watch كتاخد ed، فكتولي watched."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„She ___ for the bus at the corner.“⁩",
+          "opts": [
+            "⁦stop⁩",
+            "⁦stopped⁩",
+            "⁦stopping⁩"
+          ],
+          "a": 1,
+          "why": "stop كيتضاعف الحرف الساكن: stopped."
+        },
+        {
+          "type": "fill",
+          "q": "⁦They ___ English in school. (study)⁩",
+          "a": "studied",
+          "why": "study → studied، الـ y كتولي ied."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: بقينا ففندق صغير.",
+          "a": "We stayed in a small hotel.",
+          "why": "الفعل فالماضي + in + البلاصة."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو دارت ماما",
+          "say": "My mother cooked couscous on Friday.",
+          "opts": [
+            "ماما طيبت الكسكس نهار الجمعة",
+            "ماما شرات الكسكس نهار الجمعة",
+            "ماما ما طيبتش الكسكس نهار الجمعة"
+          ],
+          "a": 0,
+          "why": "cooked = طيبت، والكسكس هو الماكلة."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„Last week we ___ my aunt in Casablanca.“⁩",
+          "opts": [
+            "⁦visit⁩",
+            "⁦visited⁩",
+            "⁦visits⁩"
+          ],
+          "a": 1,
+          "why": "Last week → الماضي، و visit → visited."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„He ___ two hours for the train.“⁩",
+          "opts": [
+            "⁦waited⁩",
+            "⁦wait⁩",
+            "⁦waiting⁩"
+          ],
+          "a": 0,
+          "why": "wait كتاخد ed، فكتولي waited."
+        },
+        {
+          "type": "mcq",
+          "q": "شنو الكلمة اللي كتعني «البارح»؟",
+          "opts": [
+            "⁦Tomorrow⁩",
+            "⁦Yesterday⁩",
+            "⁦Today⁩"
+          ],
+          "a": 1,
+          "why": "Yesterday = البارح."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-m01-l2",
+      "title": "واش مشيت؟",
+      "de": "Did you go to the market?",
+      "minutes": 15,
+      "goals": [
+        "تسأل فالماضي بـ Did + الفعل فالأصل",
+        "تنفي بـ didn't",
+        "تجيب بـ Yes, I did / No, I didn't، وتستعمل was / were"
+      ],
+      "vocab": [
+        {
+          "de": "did",
+          "ar": "واش (أداة السؤال فالماضي)",
+          "pl": "",
+          "ex": "Did you like the film?",
+          "exAr": "واش عجبك الفيلم؟"
+        },
+        {
+          "de": "didn't",
+          "ar": "ما ... ش (نفي الماضي)",
+          "pl": "",
+          "ex": "I didn't see him yesterday.",
+          "exAr": "ما شفتوش البارح."
+        },
+        {
+          "de": "was",
+          "ar": "كان / كنت",
+          "pl": "",
+          "ex": "The film was long.",
+          "exAr": "الفيلم كان طويل."
+        },
+        {
+          "de": "were",
+          "ar": "كانو / كنتم",
+          "pl": "",
+          "ex": "They were at home.",
+          "exAr": "كانو فالدار."
+        },
+        {
+          "de": "last night",
+          "ar": "البارح فالليل",
+          "pl": "",
+          "ex": "I didn't sleep well last night.",
+          "exAr": "ما نعستش مزيان البارح فالليل."
+        },
+        {
+          "de": "two days ago",
+          "ar": "جوج أيام هادي",
+          "pl": "",
+          "ex": "She called me two days ago.",
+          "exAr": "عيطت ليا جوج أيام هادي."
+        },
+        {
+          "de": "weekend",
+          "ar": "الويكاند",
+          "pl": "",
+          "ex": "Did you work at the weekend?",
+          "exAr": "واش خدمت فالويكاند؟"
+        },
+        {
+          "de": "answer",
+          "ar": "جواب",
+          "pl": "answers",
+          "ex": "Your answer is correct.",
+          "exAr": "الجواب ديالك صحيح."
+        }
+      ],
+      "grammar": {
+        "title": "السؤال والنفي فالماضي: did / didn't",
+        "body": "فالسؤال كتحط Did فالبداية والفعل كيرجع للأصل: Did you visit? ماشي Did you visited. فالنفي كتقول didn't + الفعل الأصلي: I didn't visit. والفعل to be عندو حالو: was / were، وبلا did: Was the film good? وكتجاوب: Yes, I did. / No, I didn't.",
+        "table": {
+          "cols": [
+            "الشكل",
+            "كيفاش",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "مثبت",
+              "فعل + ed",
+              "I visited my aunt."
+            ],
+            [
+              "سؤال",
+              "Did + فاعل + فعل أصلي؟",
+              "Did you visit your aunt?"
+            ],
+            [
+              "نفي",
+              "didn't + فعل أصلي",
+              "I didn't visit my aunt."
+            ],
+            [
+              "to be",
+              "was / were",
+              "The film was good. Were you there?"
+            ],
+            [
+              "جواب قصير",
+              "Yes, I did. / No, I didn't.",
+              "Yes, I did."
+            ]
+          ]
+        },
+        "tip": "Did كتحمل وحدها علامة الماضي، والفعل كيرجع للحاضر. «Did you went؟» غلط: الصح Did you go?",
+        "examples": [
+          {
+            "de": "Did you like the food? — Yes, I did. It was delicious.",
+            "ar": "واش عجبك الماكلا؟ — إيه، كانت بنينة."
+          },
+          {
+            "de": "I didn't go out because I was tired.",
+            "ar": "ما خرجتش حيت كنت عيان."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Nadia",
+          "de": "Hi Karim! Did you go to Salma's wedding?",
+          "ar": "أهلا كريم! واش مشيت للعرس ديال سلمى؟"
+        },
+        {
+          "who": "Karim",
+          "de": "Yes, I did. It was beautiful.",
+          "ar": "إيه، مشيت. كان زوين بزاف."
+        },
+        {
+          "who": "Nadia",
+          "de": "Did you dance?",
+          "ar": "واش شطحت؟"
+        },
+        {
+          "who": "Karim",
+          "de": "No, I didn't. I was too tired, but I ate a lot.",
+          "ar": "لا، ما شطحتش. كنت عيان بزاف، ولكن كلت بزاف."
+        },
+        {
+          "who": "Nadia",
+          "de": "Was the food good?",
+          "ar": "واش الماكلا كانت بنينة؟"
+        },
+        {
+          "who": "Karim",
+          "de": "It was delicious. I didn't want to go home!",
+          "ar": "كانت بنينة بزاف. ما بغيتش نمشي للدار!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„___ you call your mother yesterday?“⁩",
+          "opts": [
+            "⁦Do⁩",
+            "⁦Did⁩",
+            "⁦Were⁩"
+          ],
+          "a": 1,
+          "why": "السؤال فالماضي كيبدا بـ Did."
+        },
+        {
+          "type": "fill",
+          "q": "⁦Where ___ you buy that jacket?⁩",
+          "a": "did",
+          "why": "السؤال فالماضي: did + فاعل + فعل أصلي."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„___ the film good?“⁩",
+          "opts": [
+            "⁦Did⁩",
+            "⁦Was⁩",
+            "⁦Were⁩"
+          ],
+          "a": 1,
+          "why": "to be فالماضي: was، وبلا did."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: ما شفتو والو.",
+          "a": "I didn't see anything.",
+          "why": "didn't + فعل أصلي، و anything فالنفي."
+        },
+        {
+          "type": "fill",
+          "q": "⁦They ___ very happy at the party. (be)⁩",
+          "a": "were",
+          "why": "they + be فالماضي = were."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار المعنى",
+          "say": "Did you sleep well last night?",
+          "opts": [
+            "واش نعست مزيان البارح فالليل؟",
+            "واش نعست نهار كامل؟",
+            "واش غادي تنعس دابا؟"
+          ],
+          "a": 0,
+          "why": "last night = البارح فالليل."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„___ you at home last night?“⁩",
+          "opts": [
+            "⁦Was⁩",
+            "⁦Were⁩",
+            "⁦Did⁩"
+          ],
+          "a": 1,
+          "why": "you + be فالماضي = were."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„He didn't ___ to the meeting.“⁩",
+          "opts": [
+            "⁦came⁩",
+            "⁦come⁩",
+            "⁦coming⁩"
+          ],
+          "a": 1,
+          "why": "من بعد didn't الفعل كيرجع للأصل."
+        },
+        {
+          "type": "mcq",
+          "q": "كيفاش تنفي «I visited Fez»؟",
+          "opts": [
+            "⁦I didn't visited Fez.⁩",
+            "⁦I didn't visit Fez.⁩",
+            "⁦I don't visited Fez.⁩"
+          ],
+          "a": 1,
+          "why": "didn't + الفعل فالأصل: didn't visit."
+        }
+      ]
+    }
+  ]
+}

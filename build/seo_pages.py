@@ -107,12 +107,12 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         '<meta property="og:image:type" content="image/png">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        '<meta property="og:image:alt" content="ألمانيتي — الألمانية من الصفر حتى B2 بالعربية، بمنهج telc">',
+        '<meta property="og:image:alt" content="ألمانيتي — الألمانية من الصفر حتى C1 بالعربية، بمنهج telc">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{esc(image)}">',
-        '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر حتى B2 بالعربية، بمنهج telc">',
+        '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر حتى C1 بالعربية، بمنهج telc">',
         f'<link rel="stylesheet" href="{esc(base)}assets/fonts/fonts.css">',
         f'<link rel="stylesheet" href="{esc(base)}assets/css/prerender.css">',
     ]
@@ -143,7 +143,7 @@ def chrome_top(base, crumb, current):
 def chrome_bottom(base):
     return f'''</main>
 <footer><div class="wrap">
-  <span>ألمانيتي — الألمانية من الصفر حتى B2، بالعربية وبمنهج telc.</span>
+  <span>ألمانيتي — الألمانية من الصفر حتى C1، بالعربية وبمنهج telc.</span>
   <a href="{esc(base)}learn/">المسار</a>
   <a href="{esc(base)}exam/">الامتحان</a>
   <a href="{esc(base)}#/sources">المصادر</a>
@@ -216,8 +216,8 @@ def learn_index(base, levels, course, exams, words):
     total_lessons = sum(l['lesson_count'] for l in levels)
     total_mods = sum(len(l['modules']) for l in levels)
     total_hours = round(sum(l['hours'] for l in levels))
-    title = f'المسار الكامل: دروس الألمانية من A1 إلى B2 ({total_lessons} درس) | ألمانيتي'
-    desc = (f'مسار ألمانيتي كامل: {total_lessons} درس ف{total_mods} وحدة من A1 حتى B2، بالعربية وعلى منهج telc — '
+    title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({total_lessons} درس) | ألمانيتي'
+    desc = (f'مسار ألمانيتي كامل: {total_lessons} درس ف{total_mods} وحدة من A1 حتى C1، بالعربية وعلى منهج telc — '
             'مفردات بالنطق، قواعد مشروحة، حوارات، وتمارين كتصحح راسها. اختار المستوى اللي كتقلب عليه.')
     jsonld = {
         '@context': 'https://schema.org',
@@ -251,9 +251,9 @@ def learn_index(base, levels, course, exams, words):
 </li>''')
     body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn')
     body += f'''
-  <h1>المسار الكامل: من A1 حتى B2</h1>
+  <h1>المسار الكامل: من A1 حتى C1</h1>
   <p class="lead">{esc(desc)}</p>
-  <p class="de">Deutsch lernen auf Arabisch — A1 bis B2, telc-Vorbereitung, mit Wortschatz, Grammatik und Dialogen.</p>
+  <p class="de">Deutsch lernen auf Arabisch — A1 bis C1, telc-Vorbereitung, mit Wortschatz, Grammatik und Dialogen.</p>
   <ul class="facts">
     <li><b>{total_lessons}</b><span>درس مكتوب</span></li>
     <li><b>{total_mods}</b><span>وحدة</span></li>
@@ -324,7 +324,7 @@ def level_page(base, lv, course):
 
 
 def exam_page(base, exams, levels):
-    title = f"امتحانات telc تجريبية A1 A2 B1 B2 بمؤقت ({len(exams)} نماذج) | ألمانيتي"
+    title = f"امتحانات telc تجريبية A1 A2 B1 B2 C1 بمؤقت ({len(exams)} نماذج) | ألمانيتي"
     desc = ('أربعة نماذج امتحان telc تجريبية بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — '
             'بنفس بنية الامتحان الرسمية: الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح.')
     items = []
@@ -368,7 +368,7 @@ def exam_page(base, exams, levels):
     body += f'''
   <h1>امتحانات telc تجريبية بمؤقت</h1>
   <p class="lead">{esc(desc)}</p>
-  <p class="de">telc Prüfungstraining A1 bis B2 — Testmodelle mit Timer, auf Arabisch erklärt.</p>
+  <p class="de">telc Prüfungstraining A1 bis C1 — Testmodelle mit Timer, auf Arabisch erklärt.</p>
   <div class="cta"><a class="btn" href="{esc(base)}#/exam">افتح الامتحانات فالتطبيق</a></div>
   {''.join(rows)}
   <div class="note">النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، الوقت، النقط، ومعدل النجاح)، وبلا أي نص ولا سؤال ولا صوت من telc.
@@ -396,7 +396,7 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 'name': 'ألمانيتي',
                 'alternateName': ['Almaniti', 'Deutsch lernen auf Arabisch', 'تعلم الألمانية بالعربية'],
                 'inLanguage': 'ar',
-                'description': ('دروس ألمانية مكتوبة بالعربية من A1 إلى B2 على منهج telc: مفردات بالنطق، قواعد، '
+                'description': ('دروس ألمانية مكتوبة بالعربية من A1 إلى C1 على منهج telc: مفردات بالنطق، قواعد، '
                                 'حوارات، وامتحانات telc تجريبية بمؤقت.'),
                 'publisher': {'@id': base + '#org'},
             },
@@ -413,8 +413,8 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 '@type': 'Course',
                 '@id': base + '#course',
                 'name': 'الألمانية من الصفر إلى B2 — بالعربية، بمنهج telc',
-                'alternateName': 'Deutsch A1 bis B2 für Arabischsprachige',
-                'description': (f'{lessons_total} درس مكتوب بالعربية من A1 إلى B2: مفردات بالنطق الألماني، قواعد مشروحة، '
+                'alternateName': 'Deutsch A1 bis C1 für Arabischsprachige',
+                'description': (f'{lessons_total} درس مكتوب بالعربية من A1 إلى C1: مفردات بالنطق الألماني، قواعد مشروحة، '
                                 f'حوارات، تمارين كتصحح راسها، قاموس من {words} كلمة، وأربعة نماذج امتحان telc بمؤقت.'),
                 'url': base,
                 'inLanguage': 'ar',

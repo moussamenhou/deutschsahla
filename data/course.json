@@ -39,6 +39,16 @@
    "modules": 8,
    "lessons": 24,
    "hours": 7.2
+  },
+  {
+   "id": "c1",
+   "name": "C1",
+   "title": "الاحتراف",
+   "desc": "الكتابة الأكاديمية والإدارية، الأسلوب، والنصوص الطويلة — مع نموذج telc C1 Hochschule.",
+   "status": "ready",
+   "modules": 12,
+   "lessons": 24,
+   "hours": 9.1
   }
  ],
  "modules": [
@@ -1099,6 +1109,282 @@
      "title": "الكتابة والمحادثة: قالب الامتحان",
      "de": "Schreiben und Sprechen",
      "minutes": 18
+    }
+   ]
+  },
+  {
+   "id": "c1-m01",
+   "level": "c1",
+   "n": 1,
+   "title": "الأسلوب الاسمي والكتابة الرسمية",
+   "titleDe": "Nominalstil und Schriftsprache",
+   "desc": "علاش الألمانية الرسمية كتحب الأسماء، وكيفاش ترجع الجملة فعلية بلا ما تخسر الدقة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m01-l1",
+     "title": "Nominalisierung: الفعل اللي كيولي اسم",
+     "de": "Nominalisierung: vom Verb zum Nomen",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m01-l2",
+     "title": "Nominalstil نرجعوه verbal",
+     "de": "Nominalstil in Verbalstil umschreiben",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m02",
+   "level": "c1",
+   "n": 2,
+   "title": "الكلام المنقول",
+   "titleDe": "Indirekte Rede",
+   "desc": "تنقل كلام الآخرين بKonjunktiv I فالأخبار والمحاضر والبحث، بلا ما تتبنى مسؤولية الخبر.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m02-l1",
+     "title": "Konjunktiv I: الكلام المنقول",
+     "de": "Konjunktiv I: indirekte Rede",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m02-l2",
+     "title": "الكلام المنقول فالأخبار والعلم والمحضر",
+     "de": "Indirekte Rede in Nachrichten, Wissenschaft und Protokoll",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m03",
+   "level": "c1",
+   "n": 3,
+   "title": "الافتراض والندم والأدب",
+   "titleDe": "Konjunktiv II",
+   "desc": "hätte, wäre, könnte, müsste: الشرط اللي ما تحققش، الندم، والطلب المهني المؤدب.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m03-l1",
+     "title": "Konjunktiv II: الماضي والندم",
+     "de": "Konjunktiv II der Vergangenheit",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m03-l2",
+     "title": "Konjunktiv II: الأدب، الشك، والافتراض",
+     "de": "Konjunktiv II: Modalverben, Höflichkeit, Irreales",
+     "minutes": 22
+    }
+   ]
+  },
+  {
+   "id": "c1-m04",
+   "level": "c1",
+   "n": 4,
+   "title": "المبني للمجهول وبدايلو",
+   "titleDe": "Passiv und Passiversatz",
+   "desc": "«خاصو يتدار» بكل صيغها، والبدائل اللي كتخفف النص الإداري: ist zu prüfen، lässt sich، -bar.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m04-l1",
+     "title": "Passiv مع Modalverben: «خاصو يتدار»",
+     "de": "Passiv mit Modalverben",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m04-l2",
+     "title": "بدائل الـPassiv: كتابة أخف وأدق",
+     "de": "Passiversatzformen",
+     "minutes": 22
+    }
+   ]
+  },
+  {
+   "id": "c1-m05",
+   "level": "c1",
+   "n": 5,
+   "title": "الجمل المتداخلة وترتيب الكلام",
+   "titleDe": "Satzbau und Wortstellung",
+   "desc": "جمل فرعية متداخلة، Korrelat، وترتيب الوسط: من كيجي قبل من، وعلاش الترتيب كيبدل المعنى.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m05-l1",
+     "title": "الجمل المتداخلة: شنو كيدخل فشنو",
+     "de": "Komplexe Satzgefüge und Wortstellung",
+     "minutes": 23
+    },
+    {
+     "id": "c1-m05-l2",
+     "title": "ترتيب وسط الجملة: من كيجي قبل من",
+     "de": "Wortstellung im Mittelfeld",
+     "minutes": 22
+    }
+   ]
+  },
+  {
+   "id": "c1-m06",
+   "level": "c1",
+   "n": 6,
+   "title": "Partizip كصفة",
+   "titleDe": "Partizipialkonstruktionen",
+   "desc": "«القرار المتخذ» و«الطلب اللي خاصو يتفحص»: الأوصاف الموسعة وكيفاش تفككها.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m06-l1",
+     "title": "Partizip كصفة: «القرار المتخذ»",
+     "de": "Partizip I und II als Adjektiv",
+     "minutes": 23
+    },
+    {
+     "id": "c1-m06-l2",
+     "title": "Partizipialkonstruktionen: نبدلو بين الأسلوبين",
+     "de": "Partizipialkonstruktionen umformen",
+     "minutes": 22
+    }
+   ]
+  },
+  {
+   "id": "c1-m07",
+   "level": "c1",
+   "n": 7,
+   "title": "روابط الحجة",
+   "titleDe": "Argumentationskonnektoren",
+   "desc": "dennoch، folglich، insofern، zumal: كل رابط ووظيفتو، وبناء حجة من الأطروحة للاستنتاج.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m07-l1",
+     "title": "روابط الحجة: dennoch، folglich، zumal",
+     "de": "Konnektoren der Argumentation",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m07-l2",
+     "title": "بناء الحجة: الإقرار والموازنة والاستنتاج",
+     "de": "Argumentationsfiguren: Einräumen und Abwägen",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m08",
+   "level": "c1",
+   "n": 8,
+   "title": "مستوى اللغة: كتابي وكلام",
+   "titleDe": "Register",
+   "desc": "الفرق بين لغة التقرير ولغة الهدرة، والمخاطبة فالإيميل المهني من الأول للختام.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m08-l1",
+     "title": "Register: الكتابي الرسمي مقابل الكلام",
+     "de": "Register: Schriftsprache und Mündlichkeit",
+     "minutes": 22
+    },
+    {
+     "id": "c1-m08-l2",
+     "title": "الإيميل الرسمي: من المخاطبة للختام",
+     "de": "Anrede, Distanz und Höflichkeit in E-Mails",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m09",
+   "level": "c1",
+   "n": 9,
+   "title": "Erörterung وZusammenfassung",
+   "titleDe": "Erörterung und Zusammenfassung",
+   "desc": "المقالة الحجاجية بخطواتها، والتلخيص اللي كيحيد كلشي غير الجوهر.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m09-l1",
+     "title": "Erörterung: المقالة الحجاجية",
+     "de": "Die Erörterung",
+     "minutes": 24
+    },
+    {
+     "id": "c1-m09-l2",
+     "title": "Zusammenfassung: تلخيص بلا نسخ",
+     "de": "Zusammenfassung und Inhaltsangabe",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m10",
+   "level": "c1",
+   "n": 10,
+   "title": "Bericht، Protokoll، Leserbrief",
+   "titleDe": "Textsorten der Verwaltung",
+   "desc": "تقرير ومحضر ورسالة قارئ: كتابة الوقائع، وكتابة الموقف، والفرق بيناتهم.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m10-l1",
+     "title": "Bericht وProtokoll: كتابة الوقائع",
+     "de": "Bericht und Protokoll",
+     "minutes": 23
+    },
+    {
+     "id": "c1-m10-l2",
+     "title": "Leserbrief وBewerbung: تقول موقفك",
+     "de": "Leserbrief und Bewerbung",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m11",
+   "level": "c1",
+   "n": 11,
+   "title": "لغة العلم والشغل",
+   "titleDe": "Wissenschafts- und Berufssprache",
+   "desc": "التعريف والدليل والمرجع فالبحث، والعرض والتفاوض فالاجتماع.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m11-l1",
+     "title": "لغة العلم: التعريف والدليل والمرجع",
+     "de": "Wissenschaftssprache: Definieren und Belegen",
+     "minutes": 23
+    },
+    {
+     "id": "c1-m11-l2",
+     "title": "فالشغل: العرض والتفاوض والاجتماع",
+     "de": "Berufssprache: Präsentieren und Verhandeln",
+     "minutes": 23
+    }
+   ]
+  },
+  {
+   "id": "c1-m12",
+   "level": "c1",
+   "n": 12,
+   "title": "التعابير والامتحان",
+   "titleDe": "Idiomatik und Prüfungstraining",
+   "desc": "الكولوكاسيون الصحيحة، وبنية telc C1 Hochschule بالأرقام والاستراتيجية.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m12-l1",
+     "title": "Idiomatik وKollokationen: الكلمة مع الكلمة",
+     "de": "Idiomatik und Kollokationen",
+     "minutes": 23
+    },
+    {
+     "id": "c1-m12-l2",
+     "title": "Prüfungstraining C1: الاستراتيجية والنموذج",
+     "de": "Prüfungstraining C1 Hochschule",
+     "minutes": 25
     }
    ]
   }

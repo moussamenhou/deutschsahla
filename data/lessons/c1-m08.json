@@ -1,0 +1,504 @@
+{
+ "id": "c1-m08",
+ "lessons": [
+  {
+   "id": "c1-m08-l1",
+   "title": "Register: الكتابي الرسمي مقابل الكلام",
+   "de": "Register: Schriftsprache und Mündlichkeit",
+   "minutes": 22,
+   "goals": [
+    "تفرّق بين الكلمات والعبارات ديال الكلام والكتابة الرسمية",
+    "تعرف علامات الكلام (Ellipsen, Modalpartikeln) وعلاش ما كتمشيش فالتقرير",
+    "تبدل نص عامي لنص رسمي بلا ما تفقد المعنى"
+   ],
+   "vocab": [
+    {
+     "de": "das Register",
+     "ar": "المستوى اللغوي",
+     "pl": "die Register",
+     "ex": "Der Bericht wechselt mitten im Absatz das Register.",
+     "exAr": "التقرير كيبدل المستوى اللغوي فوسط الفقرة."
+    },
+    {
+     "de": "umgangssprachlich",
+     "ar": "عامي، ديال الكلام",
+     "pl": "",
+     "ex": "Umgangssprachliche Wendungen gehören nicht in einen Bescheid.",
+     "exAr": "التعابير العامية ما كتمشيش فقرار رسمي."
+    },
+    {
+     "de": "gehoben",
+     "ar": "راقٍ، فصيح",
+     "pl": "",
+     "ex": "Der Ton ist gehoben, aber nicht übertrieben.",
+     "exAr": "النبرة راقية، ولكن ماشي مبالغة."
+    },
+    {
+     "de": "die Ellipse",
+     "ar": "الحذف (جملة ناقصة)",
+     "pl": "die Ellipsen",
+     "ex": "Ellipsen wie «Kannst gleich kommen» wirken mündlich.",
+     "exAr": "الحذف بحال «تقدر تجي دغيا» كيبان شفوي."
+    },
+    {
+     "de": "die Modalpartikel",
+     "ar": "أداة النبرة (halt, eben, ja)",
+     "pl": "die Modalpartikeln",
+     "ex": "Modalpartikeln wie halt und eben tragen keine Information.",
+     "exAr": "أدوات النبرة بحال halt وeben ما كتحملش معلومات."
+    },
+    {
+     "de": "salopp",
+     "ar": "غير متكلف، مرخي",
+     "pl": "",
+     "ex": "Die Formulierung ist zu salopp für eine Bewerbung.",
+     "exAr": "الصياغة مرخية بزاف على طلب توظيف."
+    },
+    {
+     "de": "die Anrede",
+     "ar": "المخاطبة (du/Sie)",
+     "pl": "die Anreden",
+     "ex": "Die Anrede wurde im Text dreimal gewechselt.",
+     "exAr": "المخاطبة تبدلات ثلاث مرات فالنص."
+    },
+    {
+     "de": "distanziert",
+     "ar": "متحفظ، بمسافة",
+     "pl": "",
+     "ex": "Die Antwort ist korrekt, aber sehr distanziert.",
+     "exAr": "الجواب صحيح، ولكن بمسافة كبيرة."
+    }
+   ],
+   "grammar": {
+    "title": "جوج ألمانية: وحدة كتكتب ووحدة كتهدر",
+    "body": "الكلام فيه حذف: «Kannst gleich kommen?» عوض «Kannst du gleich kommen?». فيه أدوات نبرة: halt, eben, ja, doch, mal — ما كيزيدوش معلومات، غير كيعدلو النبرة: «Das ist halt so» ماشي «Das ist so». وفيه أفعال مركبة بسيطة: kriegen, machen, tun. الكتابة الرسمية كتعكس الاتجاه: أفعال اسمية (Funktionsverbgefüge)، Passiv، Konjunktiv II للأدب، و«man» عوض «ich». مقارنة: «Ich hab da mal angerufen, die wussten von nix» ← «Ich habe telefonisch nachgefragt; die zuständige Stelle hatte keine Kenntnis von dem Vorgang». المشكل ماشي الكلام فحد ذاتو — المشكل هو الخلط: تقرير فيه «halt» ولا إيميل رسمي فيه «Hey». وحدة من الجوج كافية باش القارئ يحكم على النص كامل.",
+    "table": {
+     "cols": [
+      "الكلام",
+      "الكتابة الرسمية",
+      "شنو تبدل"
+     ],
+     "rows": [
+      [
+       "Ich hab keine Ahnung.",
+       "Ich kann dazu keine Angabe machen.",
+       "اختصار + تعبير عامي"
+      ],
+      [
+       "Das klappt schon.",
+       "Das dürfte sich umsetzen lassen.",
+       "Konjunktiv + فعل رسمي"
+      ],
+      [
+       "Die haben nix gesagt.",
+       "Die zuständige Stelle hat keine Auskunft erteilt.",
+       "man/Stelle + Nominalstil"
+      ],
+      [
+       "Ruf mich mal an.",
+       "Bitte kontaktieren Sie mich telefonisch.",
+       "Imperativ + Sie + Adverb"
+      ],
+      [
+       "Das ist halt so.",
+       "Dies ergibt sich aus den Vorgaben.",
+       "حذف الـModalpartikel"
+      ],
+      [
+       "Wegen Umbau zu.",
+       "Wegen Umbau geschlossen.",
+       "اختصار ماشي مقبول فالإعلان الرسمي"
+      ]
+     ]
+    },
+    "tip": "الـModalpartikeln هي الفرق الأكبر بين الجوج. «Das ist ja interessant» كتعني حاجة، و«Das ist interessant» كتعني حاجة أخرى. فالتقرير، حيّدهم كاملين: ما كيزيدوش معلومة، ولكن كيخلقو نبرة ما كتليقش.",
+    "examples": [
+     {
+      "de": "Die zuständige Stelle hat auf die Anfrage nicht reagiert.",
+      "ar": "الجهة المختصة ما تفاعلاتش مع الطلب."
+     },
+     {
+      "de": "Es wird darum gebeten, den Antrag vollständig einzureichen.",
+      "ar": "كيتطلب الأمر إيداع الطلب كامل."
+     },
+     {
+      "de": "Der Vorgang konnte nicht abgeschlossen werden, da Unterlagen fehlten.",
+      "ar": "المسطرة ما قدرتش تكمل حيت الوثائق كانت ناقصة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollegin",
+     "de": "Lies mal: Wir haben da mal nachgefragt, die hatten aber keinen Plan.",
+     "ar": "قرا: سولنا تمّا، ولكن ما كانش عندهم فكرة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Das ist gesprochene Sprache. Im Bericht: Auf Nachfrage teilte die Stelle mit, dass keine Informationen vorlägen.",
+     "ar": "هادشي لغة كلام. فالتقرير: على إثر الاستفسار، أفادت الجهة بعدم توفر معلومات."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Klingt steif, oder?",
+     "ar": "كيبان جامد، واخا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ein bisschen, aber ein Bericht darf steif sein. Was er nicht darf: unklar sein.",
+     "ar": "شوية، ولكن التقرير مسموح ليه يكون جامد. اللي ما مسموحش ليه: يكون غامض."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Und wenn ich es persönlicher will?",
+     "ar": "وإلا بغيتو أكثر شخصي؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann schreib eine E-Mail, nicht einen Bericht. Aber auch dort: kein halt, kein mal, kein nix.",
+     "ar": "إذن كتب إيميل، ماشي تقرير. ولكن حتى تمّا: بلا halt، بلا mal، بلا nix."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Wer beruflich schreibt, kennt den Unterschied zwischen Nähe und Distanz. Eine Nachricht an die Kollegin nebenan beginnt mit «Hi, hast du kurz Zeit?», eine Nachricht an die Geschäftsführung mit «Sehr geehrte Frau Doktor Berger, ich wende mich mit einer Frage zur Freigabe an Sie». Dazwischen liegen nicht nur Wörter, sondern Erwartungen: Wer die Anrede verwechselt, wirkt unhöflich; wer sie übertreibt, wirkt befremdlich. In Unternehmen mit flachen Hierarchien ist der Wechsel besonders schwierig, weil die Grenze nirgends festgeschrieben ist. Empfohlen wird, sich am Ton der ersten Nachricht des Gegenübers zu orientieren: Wer «Hallo» schreibt, darf «Hallo» antworten; wer «Sehr geehrte» schreibt, antwortet formell. Wer unsicher ist, bleibt eine Stufe formeller als das Gegenüber.» — شنو كيوصي النص إلا ما كنتيش متأكد؟",
+     "opts": [
+      "تبقى درجة أكثر رسمية من اللي كتب ليك",
+      "تكتب بحال اللي كتب ليك بالضبط",
+      "تكتب عامية"
+     ],
+     "a": 0,
+     "why": "النص: Wer unsicher ist, bleibt eine Stufe formeller als das Gegenüber."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة كتليق بتقرير رسمي؟",
+     "opts": [
+      "Die Stelle hat auf die Anfrage nicht reagiert.",
+      "Die haben halt nix gesagt.",
+      "Kein Plan, was da los war."
+     ],
+     "a": 0,
+     "why": "بلا حذف وبلا Modalpartikeln وبلا تعابير عامية."
+    },
+    {
+     "type": "fill",
+     "q": "بدّل «Die haben nix gesagt» بشكل رسمي: Die zuständige Stelle hat keine Auskunft ___ .",
+     "a": "erteilt",
+     "why": "Auskunft erteilen = يعطي معلومة (أسلوب رسمي)."
+    },
+    {
+     "type": "fill",
+     "q": "«Das ist ___ so» كتستعمل فالكلام، وما كتمشيش فالتقرير.",
+     "a": "halt",
+     "why": "halt هي Modalpartikel ديال الكلام."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة الرسمية:",
+     "a": "Es wird darum gebeten den Antrag vollständig einzureichen."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: أشمن نبرة كتستعمل المتحدثة؟",
+     "say": "Sehr geehrte Damen und Herren, ich wende mich an Sie mit der Bitte um Auskunft über den Stand des Verfahrens. Eine Rückmeldung bis Ende der Woche wäre hilfreich.",
+     "opts": [
+      "نبرة رسمية مؤدبة",
+      "نبرة عامية",
+      "نبرة عدائية"
+     ],
+     "a": 0,
+     "why": "Sehr geehrte ... ich wende mich an Sie mit der Bitte ... = رسمي ومؤدب."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«halt» و«eben» هما:",
+     "opts": [
+      "Modalpartikeln",
+      "أفعال",
+      "حروف جر"
+     ],
+     "a": 0,
+     "why": "أدوات نبرة كتستعمل فالكلام."
+    },
+    {
+     "type": "mcq",
+     "q": "فالكتابة الرسمية، «ich» كيتبدل غالباً بـ:",
+     "opts": [
+      "man",
+      "du",
+      "wir nur"
+     ],
+     "a": 0,
+     "why": "man كتبعّد المسؤولية وكتعطي نبرة رسمية."
+    },
+    {
+     "type": "mcq",
+     "q": "«salopp» كتعني:",
+     "opts": [
+      "مرخي، غير متكلف",
+      "راقٍ",
+      "تقني"
+     ],
+     "a": 0,
+     "why": "أسلوب مرخي ما كيليقش فالسياق الرسمي."
+    }
+   ]
+  },
+  {
+   "id": "c1-m08-l2",
+   "title": "الإيميل الرسمي: من المخاطبة للختام",
+   "de": "Anrede, Distanz und Höflichkeit in E-Mails",
+   "minutes": 23,
+   "goals": [
+    "تختار المخاطبة الصحيحة (du/Sie) وتلتزم بها من الأول للآخر",
+    "تكتب طلب مؤدب بلا ما تكون ضعيف ولا متسلط",
+    "تعرف صيغ الختام والتحفظ اللي كتليق بكل سياق مهني"
+   ],
+   "vocab": [
+    {
+     "de": "die Betreffzeile",
+     "ar": "سطر الموضوع",
+     "pl": "die Betreffzeilen",
+     "ex": "Die Betreffzeile sollte das Anliegen nennen.",
+     "exAr": "سطر الموضوع خاصو يذكر الطلب."
+    },
+    {
+     "de": "das Anliegen",
+     "ar": "الطلب، الشأن",
+     "pl": "die Anliegen",
+     "ex": "Mein Anliegen betrifft die Verlängerung der Frist.",
+     "exAr": "طلبي كيخص تمديد الأجل."
+    },
+    {
+     "de": "sich wenden an",
+     "ar": "يتوجه إلى",
+     "pl": "",
+     "ex": "Ich wende mich an Sie mit einer kurzen Frage.",
+     "exAr": "كنتوجه ليك بسؤال قصير."
+    },
+    {
+     "de": "die Rückmeldung",
+     "ar": "الرد، الإجابة",
+     "pl": "die Rückmeldungen",
+     "ex": "Eine Rückmeldung bis Freitag wäre hilfreich.",
+     "exAr": "رد حتى الجمعة غادي يكون مفيد."
+    },
+    {
+     "de": "verbindlich",
+     "ar": "ملزم، مؤكد",
+     "pl": "",
+     "ex": "Wir bitten um eine verbindliche Zusage.",
+     "exAr": "كنطلبو تعهد ملزم."
+    },
+    {
+     "de": "die Fristsetzung",
+     "ar": "تحديد الأجل",
+     "pl": "die Fristsetzungen",
+     "ex": "Eine Fristsetzung ist hier unangemessen.",
+     "exAr": "تحديد الأجل هنا ماشي مناسب."
+    },
+    {
+     "de": "um Verständnis bitten",
+     "ar": "يلتمس التفهم",
+     "pl": "",
+     "ex": "Wir bitten um Verständnis für die Verzögerung.",
+     "exAr": "كنلتمسو التفهم على التأخير."
+    },
+    {
+     "de": "mit freundlichen Grüßen",
+     "ar": "مع تحياتي (ختام رسمي)",
+     "pl": "",
+     "ex": "Der Brief endet mit freundlichen Grüßen.",
+     "exAr": "الرسالة كتسالي بـmit freundlichen Grüßen."
+    }
+   ],
+   "grammar": {
+    "title": "خمس قرارات فكل إيميل مهني",
+    "body": "القرار الأول: المخاطبة. Sie ولا du؟ إلا ما عرفتيش، Sie. ومن بعد ما تبدلش فوسط الرسالة: «Sehr geehrte Frau Berger, ... Könnten Sie ...?» ولا مرة كتنتقل لـdu. القرار الثاني: الموضوع. سطر واحد كيقول الطلب: «Antrag auf Verlängerung der Frist» ماشي «Frage». القرار الثالث: الافتتاح. بلا «Hallo» فالإيميل الرسمي: «Sehr geehrte Frau Berger,» ومن بعد مباشرة الهدف بلا مقدمة طويلة. القرار الرابع: الطلب. ثلاث درجات: «Könnten Sie ...?» (مؤدب)، «Bitte senden Sie ...» (مباشر مهني)، «Sie müssen ...» (أمر — غير فحالة نادرة). القرار الخامس: الختام. «Mit freundlichen Grüßen» رسمي، «Freundliche Grüße» أخف، «Beste Grüße» ودّي. وإلا كان الطلب مستعجل، كتضيف جملة تبرير ماشي تهديد: «Da die Frist am Freitag endet, wäre eine Rückmeldung bis Donnerstag hilfreich.»",
+    "table": {
+     "cols": [
+      "الموقف",
+      "الصيغة",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "افتتاح رسمي",
+       "Sehr geehrte Frau Dr. Berger,",
+       "اسم العائلة مع اللقب"
+      ],
+      [
+       "افتتاح أقل رسمية",
+       "Guten Tag Frau Berger,",
+       "مقبول فبزاف من الشركات"
+      ],
+      [
+       "طلب مؤدب",
+       "Könnten Sie mir ... zusenden?",
+       "Konjunktiv II"
+      ],
+      [
+       "طلب مباشر مهني",
+       "Bitte senden Sie mir ... bis Freitag.",
+       "بلا تلطف زايد"
+      ],
+      [
+       "تحديد أجل",
+       "Ich wäre Ihnen dankbar, wenn ... bis Freitag ...",
+       "أدب + وضوح"
+      ],
+      [
+       "ختام رسمي",
+       "Mit freundlichen Grüßen",
+       "المعيار"
+      ],
+      [
+       "اعتذار",
+       "Ich bitte um Entschuldigung für die Verzögerung.",
+       "بلا مبالغة"
+      ]
+     ]
+    },
+    "tip": "إلا كتبتي «du» وفوسط الرسالة «Sie»، القارئ كيحس بالغلط حتى إلا ما عرفش علاش. رد بالك من الضمائر المخفية: «Können Sie mir helfen?» فيها Sie، و«Kannst du mir helfen?» فيها du. الاختيار خاصو يكون واحد من الأول للآخر.",
+    "examples": [
+     {
+      "de": "Sehr geehrte Frau Berger, ich wende mich an Sie mit der Bitte um Verlängerung der Frist bis zum 30. Juni.",
+      "ar": "السيدة برغر المحترمة، كنتوجه ليك بطلب تمديد الأجل حتى 30 يونيو."
+     },
+     {
+      "de": "Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag eine kurze Rückmeldung geben könnten.",
+      "ar": "غادي نكون شاكر ليك إلا قدرت تعطيني رد قصير حتى الجمعة."
+     },
+     {
+      "de": "Für Ihr Verständnis danke ich Ihnen im Voraus.",
+      "ar": "كنشكرك مقدماً على تفهمك."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollege",
+     "de": "Soll ich «Hi Frau Berger» schreiben? Wir duzen uns eigentlich nicht.",
+     "ar": "واش نكتب «Hi Frau Berger»؟ فالحقيقة حنا ما كنتدازاوش."
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann nicht. «Sehr geehrte Frau Berger» und dann direkt zum Punkt.",
+     "ar": "إذن لا. «Sehr geehrte Frau Berger» ومن بعد دغيا للموضوع."
+    },
+    {
+     "who": "Kollege",
+     "de": "Und wie formuliere ich die Frist, ohne unhöflich zu wirken?",
+     "ar": "وكيفاش نصيغ الأجل بلا ما نبان قليل الأدب؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Mit einer Begründung: Da die Frist am Freitag endet, wäre eine Rückmeldung bis Donnerstag hilfreich.",
+     "ar": "بتعليل: حيت الأجل كيسالي نهار الجمعة، رد حتى الخميس غادي يكون مفيد."
+    },
+    {
+     "who": "Kollege",
+     "de": "Und wenn nichts kommt?",
+     "ar": "وإلا ما جا والو؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann erinnerst du sachlich: Ich erlaube mir eine kurze Nachfrage zu meiner Mail vom Montag. Kein Vorwurf, keine Drohung.",
+     "ar": "إذن كتذكر بموضوعية: كنسمح لراسي نسول سؤال قصير على الإيميل ديال الاثنين. بلا عتاب وبلا تهديد."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد الإيميل: «Sehr geehrte Frau Dr. Neumann, vielen Dank für Ihre schnelle Antwort. Ich wende mich heute mit einem weiteren Anliegen an Sie: Für die Bewerbung um das Stipendium benötige ich eine Bestätigung meiner Immatrikulation. Das Formular habe ich bereits ausgefüllt und beigelegt. Da die Frist am 15. Juli endet, wäre ich Ihnen dankbar, wenn Sie mir die Bestätigung bis zum 10. Juli zusenden könnten. Sollten weitere Unterlagen erforderlich sein, lassen Sie es mich bitte wissen. Für Ihre Mühe danke ich Ihnen im Voraus. Mit freundlichen Grüßen, Sara El Fassi» — شنو كيطلب الكاتب؟",
+     "opts": [
+      "شهادة تسجيل، قبل 10 يوليوز",
+      "استمارة جديدة",
+      "تمديد الأجل حتى 15 يوليوز"
+     ],
+     "a": 0,
+     "why": "eine Bestätigung meiner Immatrikulation، bis zum 10. Juli."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن صيغة هي الأنسب للطلب المهني؟",
+     "opts": [
+      "Könnten Sie mir die Unterlagen bis Freitag zusenden?",
+      "Schick mir die Unterlagen bis Freitag.",
+      "Sie müssen die Unterlagen bis Freitag senden."
+     ],
+     "a": 0,
+     "why": "Konjunktiv II كيعطي طلب مؤدب بلا ما يكون أمر."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ mich an Sie mit einer kurzen Frage.",
+     "a": "wende",
+     "why": "sich wenden an: ich wende mich an Sie."
+    },
+    {
+     "type": "fill",
+     "q": "Für Ihre Mühe danke ich Ihnen im ___ .",
+     "a": "Voraus",
+     "why": "im Voraus = مقدماً."
+    },
+    {
+     "type": "order",
+     "q": "رتّب صيغة الطلب المؤدب:",
+     "a": "Ich wäre Ihnen dankbar wenn Sie mir bis Freitag eine Rückmeldung geben könnten."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو الطلب بالضبط؟",
+     "say": "Sehr geehrte Frau Weber, ich wende mich an Sie mit der Bitte um eine Bestätigung meiner Anmeldung. Da die Frist am Montag endet, wäre eine Rückmeldung bis Freitag hilfreich.",
+     "opts": [
+      "شهادة التسجيل قبل الجمعة",
+      "تمديد الأجل حتى الاثنين",
+      "إلغاء التسجيل"
+     ],
+     "a": 0,
+     "why": "Bestätigung meiner Anmeldung، Rückmeldung bis Freitag."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "أشمن ختام هو الأكثر رسمية؟",
+     "opts": [
+      "Mit freundlichen Grüßen",
+      "Beste Grüße",
+      "Bis dann"
+     ],
+     "a": 0,
+     "why": "Mit freundlichen Grüßen هو المعيار الرسمي."
+    },
+    {
+     "type": "mcq",
+     "q": "إلا ما عرفتيش واش du ولا Sie، شنو كتختار؟",
+     "opts": [
+      "Sie",
+      "du",
+      "بلا ضمير"
+     ],
+     "a": 0,
+     "why": "Sie هي الخيار الآمن فالشك."
+    },
+    {
+     "type": "mcq",
+     "q": "«Ich erlaube mir eine Nachfrage» كتعني:",
+     "opts": [
+      "كنسمح لراسي نسول (مؤدب)",
+      "كنمنع السؤال",
+      "كنرفض الجواب"
+     ],
+     "a": 0,
+     "why": "صيغة مؤدبة باش تعاود تسول."
+    }
+   ]
+  }
+ ]
+}

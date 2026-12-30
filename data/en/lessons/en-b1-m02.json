@@ -1,0 +1,484 @@
+{
+  "id": "en-b1-m02",
+  "level": "en-b1",
+  "lessons": [
+    {
+      "id": "en-b1-m02-l1",
+      "title": "كان داز قبل",
+      "de": "The train had left before we arrived.",
+      "minutes": 17,
+      "goals": [
+        "تصاوب الماضي التام: had + الفعل الثالث",
+        "تربط بـ before / after / by the time",
+        "تعرف الترتيب الحقيقي ديال الأحداث"
+      ],
+      "vocab": [
+        {
+          "de": "had left",
+          "ar": "كان مشى / خرج",
+          "pl": "",
+          "ex": "The train had left before we arrived.",
+          "exAr": "الطرين كان خرج قبل ما نوصلو."
+        },
+        {
+          "de": "had finished",
+          "ar": "كان كمل",
+          "pl": "",
+          "ex": "She had finished work before six.",
+          "exAr": "كانت كملت الخدمة قبل الستة."
+        },
+        {
+          "de": "before",
+          "ar": "قبل ما",
+          "pl": "",
+          "ex": "I had eaten before he called.",
+          "exAr": "كنت كليت قبل ما يعيط."
+        },
+        {
+          "de": "after",
+          "ar": "من بعد ما",
+          "pl": "",
+          "ex": "After we had eaten, we went out.",
+          "exAr": "من بعد ما كلينا، خرجنا."
+        },
+        {
+          "de": "by the time",
+          "ar": "حتى منين",
+          "pl": "",
+          "ex": "By the time I arrived, the film had started.",
+          "exAr": "حتى منين وصلت، الفيلم كان بدا."
+        },
+        {
+          "de": "already",
+          "ar": "ديجا",
+          "pl": "",
+          "ex": "He had already paid when I asked.",
+          "exAr": "كان ديجا خلص منين سولت."
+        },
+        {
+          "de": "never",
+          "ar": "عمري ما",
+          "pl": "",
+          "ex": "I had never seen the sea before that day.",
+          "exAr": "عمري ما شفت البحر قبل داك النهار."
+        },
+        {
+          "de": "realise",
+          "ar": "يفطن / يدرك",
+          "pl": "",
+          "ex": "I realised I had forgotten my keys.",
+          "exAr": "فطنت بلي كنت نسيت السفاتح."
+        }
+      ],
+      "grammar": {
+        "title": "الماضي التام: had + V3",
+        "body": "الماضي التام كيوصف حاجة وقعات قبل حاجة أخرى فالماضي. الشكل ديما had + الفعل الثالث، وما كيتبدلش مع الضمائر: I had gone, she had gone. وكتستعمل before و after و by the time باش توضح الترتيب، ولكن الماضي التام وحدو كافي: When I arrived, she had left.",
+        "table": {
+          "cols": [
+            "الشكل",
+            "المعنى",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "had + V3",
+              "قبل الماضي",
+              "They had gone home."
+            ],
+            [
+              "before",
+              "الحدث التاني من بعد",
+              "We had eaten before he came."
+            ],
+            [
+              "after",
+              "الأول من بعد had",
+              "After she had left, I called."
+            ],
+            [
+              "by the time",
+              "حتى منين",
+              "By the time we arrived, it had closed."
+            ],
+            [
+              "نفي",
+              "hadn't + V3",
+              "I hadn't seen him before."
+            ]
+          ]
+        },
+        "tip": "إلا كان الترتيب واضح بـ before ولا after، تقدر تستعمل الماضي البسيط فالجوج: After we ate, we went out. ولكن الماضي التام أدق، وخاصك فـ by the time.",
+        "examples": [
+          {
+            "de": "When I got to the station, the bus had already left.",
+            "ar": "منين وصلت للمحطة، الطوبيس كان ديجا خرج."
+          },
+          {
+            "de": "She had never flown before that trip.",
+            "ar": "عمري ما طارت قبل ديك السفرة."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Nadia",
+          "de": "You are late! What happened?",
+          "ar": "تأخرتي! شنو وقع؟"
+        },
+        {
+          "who": "Karim",
+          "de": "When I got to the station, the train had already left.",
+          "ar": "منين وصلت للمحطة، الطرين كان ديجا خرج."
+        },
+        {
+          "who": "Nadia",
+          "de": "Oh no. Had you bought the ticket?",
+          "ar": "أو لا. واش كنت شريتي التيكي؟"
+        },
+        {
+          "who": "Karim",
+          "de": "Yes, I had. I had paid for it online the night before.",
+          "ar": "إيه، شريت. كنت خلصتو أونلاين الليلة اللي قبل."
+        },
+        {
+          "who": "Nadia",
+          "de": "So what did you do?",
+          "ar": "إذن شنو درتي؟"
+        },
+        {
+          "who": "Karim",
+          "de": "I went to the office. They were kind because they realised I had made a mistake with the time.",
+          "ar": "مشيت للمكتب. كانو طيبين حيت فطنو بلي غلطت فالوقت."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„When we arrived, the film ___ .“⁩",
+          "opts": [
+            "⁦started⁩",
+            "⁦had started⁩",
+            "⁦has started⁩"
+          ],
+          "a": 1,
+          "why": "الفيلم بدا قبل وصولنا → had started."
+        },
+        {
+          "type": "fill",
+          "q": "⁦She ___ already eaten when I called. (have)⁩",
+          "a": "had",
+          "why": "الماضي التام: had + V3."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„By the time I found the address, it ___ raining.“⁩",
+          "opts": [
+            "⁦had stopped⁩",
+            "⁦stops⁩",
+            "⁦has stopped⁩"
+          ],
+          "a": 0,
+          "why": "by the time + الماضي التام."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I realised I ___ forgotten my phone at home. (have)⁩",
+          "a": "had",
+          "why": "had + forgotten: الماضي التام."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: كان خرج قبل ما نوصلو.",
+          "a": "He had left before we arrived.",
+          "why": "had + الفعل الثالث + before."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو وقع",
+          "say": "The train had left before we arrived.",
+          "opts": [
+            "الطرين كان خرج قبل ما نوصلو",
+            "الطرين خرج منين وصلنا",
+            "الطرين مازال ما خرجش"
+          ],
+          "a": 0,
+          "why": "had left before = كان خرج قبل."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„They ___ the match before we turned on the TV.“⁩",
+          "opts": [
+            "⁦had finished⁩",
+            "⁦finished⁩",
+            "⁦have finished⁩"
+          ],
+          "a": 0,
+          "why": "كمل قبل ما نشعلو التلفازة → had finished."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„After she ___ , I went to bed.“⁩",
+          "opts": [
+            "⁦had left⁩",
+            "⁦leaves⁩",
+            "⁦has left⁩"
+          ],
+          "a": 0,
+          "why": "after + الماضي التام."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة كتوريك الترتيب الصحيح؟",
+          "opts": [
+            "⁦When I arrived, she had left.⁩",
+            "⁦When I arrived, she left.⁩",
+            "⁦When I had arrived, she left.⁩"
+          ],
+          "a": 0,
+          "why": "had left = خرجت قبل وصولي."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-m02-l2",
+      "title": "الحكاية كاملة",
+      "de": "I had never seen anything like it.",
+      "minutes": 17,
+      "goals": [
+        "تحكي حكاية بثلاثة أزمنة: ماضي تام، ماضي بسيط، وماضي مستمر",
+        "تستعمل الماضي التام للخلفية والسبب",
+        "تربط الأحداث بـ because / so / when"
+      ],
+      "vocab": [
+        {
+          "de": "had never seen",
+          "ar": "عمري ما شفت (قبل ديك اللحظة)",
+          "pl": "",
+          "ex": "I had never seen anything like it.",
+          "exAr": "عمري ما شفت شي حاجة بحالها."
+        },
+        {
+          "de": "had been waiting",
+          "ar": "كان كيتسنى",
+          "pl": "",
+          "ex": "They had been waiting for two hours.",
+          "exAr": "كانو كيتسناو ساعتين."
+        },
+        {
+          "de": "because",
+          "ar": "حيت",
+          "pl": "",
+          "ex": "I was tired because I had worked all day.",
+          "exAr": "كنت عيان حيت خدمت النهار كامل."
+        },
+        {
+          "de": "so",
+          "ar": "فـ / إذن",
+          "pl": "",
+          "ex": "It had rained, so the ground was wet.",
+          "exAr": "كانت شتات، فالأرض كانت مبلولة."
+        },
+        {
+          "de": "suddenly",
+          "ar": "بغتة",
+          "pl": "",
+          "ex": "Suddenly I remembered I had left the door open.",
+          "exAr": "بغتة تذكرت بلي خليت الباب محلول."
+        },
+        {
+          "de": "luckily",
+          "ar": "بالحمد لله",
+          "pl": "",
+          "ex": "Luckily, I had saved the file.",
+          "exAr": "بالحمد لله، كنت سجلت الفيشر."
+        },
+        {
+          "de": "nobody",
+          "ar": "حتى واحد",
+          "pl": "",
+          "ex": "Nobody had told me about the change.",
+          "exAr": "حتى واحد ما خبارني على التبديل."
+        },
+        {
+          "de": "as soon as",
+          "ar": "غير منين",
+          "pl": "",
+          "ex": "As soon as I had finished, I called her.",
+          "exAr": "غير منين كملت، عيطت ليها."
+        }
+      ],
+      "grammar": {
+        "title": "الماضي التام فالحكاية: السبب والخلفية",
+        "body": "فالحكاية، الماضي البسيط كيمشي الأحداث للقدام (I arrived, I saw, I left)، والماضي التام كيرجع للور ويشرح السبب ولا الخلفية: I was late because the bus had broken down. والماضي المستمر كيوصف الخلفية اللي كانت كتدوز: It was raining and people were waiting outside.",
+        "table": {
+          "cols": [
+            "الزمن",
+            "الدور فالحكاية",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "ماضي بسيط",
+              "الأحداث بالترتيب",
+              "I arrived and saw the crowd."
+            ],
+            [
+              "ماضي تام",
+              "السبب / ما وقع قبل",
+              "The bus had broken down."
+            ],
+            [
+              "ماضي مستمر",
+              "الخلفية",
+              "People were waiting."
+            ],
+            [
+              "because",
+              "يربط السبب",
+              "I was late because ..."
+            ],
+            [
+              "as soon as",
+              "غير منين",
+              "As soon as I had paid, I left."
+            ]
+          ]
+        },
+        "tip": "ما كتحتاجش الماضي التام فكل جملة. استعملو غير منين بغيتي توضح بلي حاجة وقعات قبل حاجة أخرى، وإلا غادي تخلط الحكاية.",
+        "examples": [
+          {
+            "de": "When we got to the cinema, the film had already started, so we waited for the next one.",
+            "ar": "منين وصلنا للسينما، الفيلم كان ديجا بدا، فتسناو اللي من بعد."
+          },
+          {
+            "de": "Nobody had warned us about the road, and it had been raining all night.",
+            "ar": "حتى واحد ما حذرنا على الطريق، وكانت كتشتي الليل كامل."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Sara",
+          "de": "Tell me about your trip. What happened?",
+          "ar": "حكي ليا على السفرة ديالك. شنو وقع؟"
+        },
+        {
+          "who": "Omar",
+          "de": "It was a disaster. We got to the hotel at midnight, but nobody had told us it was closed.",
+          "ar": "كانت كارثة. وصلنا للفندق فنص الليل، ولكن حتى واحد ما خبارنا بلي كان مسدود."
+        },
+        {
+          "who": "Sara",
+          "de": "What did you do?",
+          "ar": "شنو درتو؟"
+        },
+        {
+          "who": "Omar",
+          "de": "We had booked it online, so I showed the email. The manager said the booking had been cancelled.",
+          "ar": "كنا حجزناه أونلاين، فوريت ليه الإيميل. المدير قال بلي الحجز تلغى."
+        },
+        {
+          "who": "Sara",
+          "de": "That is terrible. Had you paid?",
+          "ar": "هادي خايبة. واش كنتو خلصتو؟"
+        },
+        {
+          "who": "Omar",
+          "de": "Yes, but luckily I had saved the receipt, and they gave us another room.",
+          "ar": "إيه، ولكن بالحمد لله كنت سجلت الوصل، وعطاونا بيت آخر."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I was late because I ___ my keys.“⁩",
+          "opts": [
+            "⁦lost⁩",
+            "⁦had lost⁩",
+            "⁦have lost⁩"
+          ],
+          "a": 1,
+          "why": "السبب وقع قبل → had lost."
+        },
+        {
+          "type": "fill",
+          "q": "⁦Nobody ___ told me about the meeting. (have)⁩",
+          "a": "had",
+          "why": "had told، الماضي التام."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„It was dark and it ___ raining, so we stayed inside.“⁩",
+          "opts": [
+            "⁦had been⁩",
+            "⁦has been⁩",
+            "⁦is⁩"
+          ],
+          "a": 0,
+          "why": "الخلفية فالماضي → had been raining."
+        },
+        {
+          "type": "fill",
+          "q": "⁦___ soon as I had finished, I called her. (as)⁩",
+          "a": "As",
+          "why": "As soon as = غير منين."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: عمري ما شفت شي حاجة بحالها.",
+          "a": "I had never seen anything like it.",
+          "why": "had never + الفعل الثالث."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار علاش تأخر",
+          "say": "I was late because the bus had broken down.",
+          "opts": [
+            "تأخر حيت الطوبيس تخسر",
+            "تأخر حيت الطوبيس تأخر",
+            "تأخر حيت ما لقاش الطاكسي"
+          ],
+          "a": 0,
+          "why": "had broken down = تخسر قبل."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„She was tired because she ___ all day.“⁩",
+          "opts": [
+            "⁦worked⁩",
+            "⁦had been working⁩",
+            "⁦has worked⁩"
+          ],
+          "a": 1,
+          "why": "الخلفية المستمرة → had been working."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„We could not enter because we ___ the tickets at home.“⁩",
+          "opts": [
+            "⁦left⁩",
+            "⁦had left⁩",
+            "⁦leave⁩"
+          ],
+          "a": 1,
+          "why": "قبل الدخول → had left."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن رابط كيشرح السبب؟",
+          "opts": [
+            "⁦so⁩",
+            "⁦because⁩",
+            "⁦then⁩"
+          ],
+          "a": 1,
+          "why": "because = حيت."
+        }
+      ]
+    }
+  ]
+}

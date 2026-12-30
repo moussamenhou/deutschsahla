@@ -1,0 +1,484 @@
+{
+  "id": "en-b1-m01",
+  "level": "en-b1",
+  "lessons": [
+    {
+      "id": "en-b1-m01-l1",
+      "title": "شحال هادي؟",
+      "de": "I have worked here for five years.",
+      "minutes": 17,
+      "goals": [
+        "تستعمل for و since مع المضارع التام",
+        "تسأل How long have you ...?",
+        "تفرّق بين المضارع التام والماضي البسيط"
+      ],
+      "vocab": [
+        {
+          "de": "for",
+          "ar": "لمدة",
+          "pl": "",
+          "ex": "I have worked here for five years.",
+          "exAr": "كنخدم هنا خمسة ديال العوام."
+        },
+        {
+          "de": "since",
+          "ar": "من (وقت محدد)",
+          "pl": "",
+          "ex": "She has lived in Rabat since 2019.",
+          "exAr": "كتسكن فالرباط من 2019."
+        },
+        {
+          "de": "how long",
+          "ar": "شحال هادي",
+          "pl": "",
+          "ex": "How long have you known him?",
+          "exAr": "شحال هادي كتعرفو؟"
+        },
+        {
+          "de": "recently",
+          "ar": "مؤخرًا",
+          "pl": "",
+          "ex": "I have recently started a new course.",
+          "exAr": "مؤخرًا بديت كورس جديد."
+        },
+        {
+          "de": "so far",
+          "ar": "حتى دابا",
+          "pl": "",
+          "ex": "So far, we have finished three units.",
+          "exAr": "حتى دابا كملنا تلاتة ديال الوحدات."
+        },
+        {
+          "de": "experience",
+          "ar": "تجربة",
+          "pl": "experiences",
+          "ex": "It is a good experience for me.",
+          "exAr": "هادي تجربة زوينة عليا."
+        },
+        {
+          "de": "ever",
+          "ar": "عمرك",
+          "pl": "",
+          "ex": "Have you ever worked abroad?",
+          "exAr": "عمرك خدمتي برا؟"
+        },
+        {
+          "de": "twice",
+          "ar": "جوج مرات",
+          "pl": "",
+          "ex": "I have been there twice.",
+          "exAr": "مشيت تما جوج مرات."
+        }
+      ],
+      "grammar": {
+        "title": "المضارع التام مع for و since",
+        "body": "المضارع التام كيربط الماضي بالدابا. مع for كتحط المدة (for five years, for two months)، ومع since كتحط نقطة البداية (since 2019, since Monday). والسؤال How long have you ...? وكتجاوب: I have worked here for three years. ما كتقولش «I work here since three years».",
+        "table": {
+          "cols": [
+            "الشكل",
+            "المعنى",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "have/has + V3",
+              "حالة بدات ومازالة",
+              "I have lived here for a year."
+            ],
+            [
+              "for + مدة",
+              "لمدة",
+              "for six months, for a long time"
+            ],
+            [
+              "since + نقطة",
+              "من",
+              "since 2020, since last April"
+            ],
+            [
+              "How long ...?",
+              "شحال هادي",
+              "How long have you had it?"
+            ],
+            [
+              "مع وقت منتهي",
+              "ماضي بسيط",
+              "I met him last year."
+            ]
+          ]
+        },
+        "tip": "الفرق المهم: I have worked here for five years (مازال كنخدم) / I worked there for five years (كملت ومشيت). وإلا ذكرت وقت منتهي (last year, in 2020) كتستعمل الماضي البسيط.",
+        "examples": [
+          {
+            "de": "How long have you been a teacher? — Since 2018.",
+            "ar": "شحال هادي وأنت أستاذ؟ — من 2018."
+          },
+          {
+            "de": "I have known her for ten years, but I have never met her family.",
+            "ar": "كنعرفها عشر سنين، ولكن عمري ما شفت عائلتها."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Interviewer",
+          "de": "How long have you worked in sales?",
+          "ar": "شحال هادي وأنت كتخدم فالبيع؟"
+        },
+        {
+          "who": "Youssef",
+          "de": "For four years. I have worked for two companies since 2020.",
+          "ar": "أربعة ديال العوام. خدمت مع جوج شركات من 2020."
+        },
+        {
+          "who": "Interviewer",
+          "de": "And what have you learned so far?",
+          "ar": "وشنو تعلمتي حتى دابا؟"
+        },
+        {
+          "who": "Youssef",
+          "de": "I have learned how to deal with difficult customers, and I have recently finished a management course.",
+          "ar": "تعلمت كيفاش نتعامل مع الكليان الصعاب، ومؤخرًا كملت كورس فالإدارة."
+        },
+        {
+          "who": "Interviewer",
+          "de": "Have you ever worked in a team of more than ten people?",
+          "ar": "عمرك خدمتي ففريق فيه كتر من عشرة ديال الناس؟"
+        },
+        {
+          "who": "Youssef",
+          "de": "Yes, twice. It was a good experience for me.",
+          "ar": "إيه، جوج مرات. كانت تجربة زوينة عليا."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I have lived in Meknes ___ 2018.“⁩",
+          "opts": [
+            "⁦for⁩",
+            "⁦since⁩",
+            "⁦from⁩"
+          ],
+          "a": 1,
+          "why": "نقطة بداية → since."
+        },
+        {
+          "type": "fill",
+          "q": "⁦She has worked here ___ three years. (for / since)⁩",
+          "a": "for",
+          "why": "مدة → for."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„How long ___ you known her?“⁩",
+          "opts": [
+            "⁦do⁩",
+            "⁦have⁩",
+            "⁦are⁩"
+          ],
+          "a": 1,
+          "why": "السؤال على المدة: How long have you ...?"
+        },
+        {
+          "type": "fill",
+          "q": "⁦I have ___ finished the report, so we can send it. (حتى دابا)⁩",
+          "a": "just",
+          "why": "just = غير دابا."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: كنعرفو من 2019.",
+          "a": "I have known him since 2019.",
+          "why": "have + الفعل الثالث + since."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شحال هادي",
+          "say": "I have worked here for five years.",
+          "opts": [
+            "كنخدم هنا خمسة ديال العوام",
+            "كنخدم هنا من خمسة ديال الشهور",
+            "خدمت هنا خمسة ديال العوام ودرت"
+          ],
+          "a": 0,
+          "why": "for five years ومازال كيخدم."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„We ___ each other since we were children.“⁩",
+          "opts": [
+            "⁦know⁩",
+            "⁦have known⁩",
+            "⁦are knowing⁩"
+          ],
+          "a": 1,
+          "why": "since + مازال → المضارع التام، و know ما كتاخدش ing."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„I ___ him last year at a conference.“⁩",
+          "opts": [
+            "⁦have met⁩",
+            "⁦met⁩",
+            "⁦have meet⁩"
+          ],
+          "a": 1,
+          "why": "last year = وقت منتهي → ماضي بسيط."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة صحيحة؟",
+          "opts": [
+            "⁦I work here since 2020.⁩",
+            "⁦I have worked here since 2020.⁩",
+            "⁦I am working here since 2020.⁩"
+          ],
+          "a": 1,
+          "why": "since كتحتاج المضارع التام."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-m01-l2",
+      "title": "كنت كندير هادشي",
+      "de": "I have been waiting for an hour.",
+      "minutes": 17,
+      "goals": [
+        "تصاوب المضارع التام المستمر: have been + ing",
+        "تحكي على نشاط بدا ومازال كيدوز",
+        "تفرّق بين النتيجة (simple) والنشاط (continuous)"
+      ],
+      "vocab": [
+        {
+          "de": "have been waiting",
+          "ar": "كنت كنتسنى (ومازال)",
+          "pl": "",
+          "ex": "I have been waiting for an hour.",
+          "exAr": "كنت كنتسنى ساعة."
+        },
+        {
+          "de": "all morning",
+          "ar": "الصباح كامل",
+          "pl": "",
+          "ex": "It has been raining all morning.",
+          "exAr": "الصباح كامل وهي كتشتي."
+        },
+        {
+          "de": "lately",
+          "ar": "هاد الأيام",
+          "pl": "",
+          "ex": "I have been sleeping badly lately.",
+          "exAr": "هاد الأيام كنعس مزيان."
+        },
+        {
+          "de": "for hours",
+          "ar": "لساعات",
+          "pl": "",
+          "ex": "They have been playing for hours.",
+          "exAr": "كيلعبو لساعات."
+        },
+        {
+          "de": "busy",
+          "ar": "مشغول",
+          "pl": "",
+          "ex": "She has been very busy this week.",
+          "exAr": "كانت مشغولة بزاف هاد السيمانة."
+        },
+        {
+          "de": "how long",
+          "ar": "شحال هادي",
+          "pl": "",
+          "ex": "How long have you been studying English?",
+          "exAr": "شحال هادي وأنت كتقرا الإنجليزية؟"
+        },
+        {
+          "de": "tired",
+          "ar": "عيان",
+          "pl": "",
+          "ex": "You look tired. Have you been working all night?",
+          "exAr": "كتبان عيان. واش كنت كتخدم الليل كامل؟"
+        },
+        {
+          "de": "since Monday",
+          "ar": "من نهار الاثنين",
+          "pl": "",
+          "ex": "He has been ill since Monday.",
+          "exAr": "مريض من نهار الاثنين."
+        }
+      ],
+      "grammar": {
+        "title": "المضارع التام المستمر: have been + ing",
+        "body": "هاد الزمن كيركز على النشاط نفسو، ماشي على النتيجة: I have been reading (كنت كنقرا، ومازال). كتستعملو منين النشاط بدا فالماضي ومازال كيدوز، ولا كمل غير دابا وأثر عليه باين: I am tired because I have been working all day. وما كتستعملوش مع أفعال الحالة بحال know, be, have (ملكية).",
+        "table": {
+          "cols": [
+            "الشكل",
+            "الاستعمال",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "have/has been + ing",
+              "نشاط مستمر",
+              "I have been studying since six."
+            ],
+            [
+              "النتيجة باينة",
+              "علاش عيان",
+              "I have been running."
+            ],
+            [
+              "How long ...?",
+              "المدة",
+              "How long have you been waiting?"
+            ],
+            [
+              "ماشي مع الحالة",
+              "know / be / have",
+              "I have known her for years."
+            ],
+            [
+              "الفرق",
+              "simple = كمل",
+              "I have painted the door."
+            ]
+          ]
+        },
+        "tip": "I have painted the door = كملت الصباغة (النتيجة). I have been painting the door = كنت كنصبغ (النشاط، ويمكن مازال).",
+        "examples": [
+          {
+            "de": "I have been learning English for two years and I have finished three levels.",
+            "ar": "كنت كنقرا الإنجليزية عامين وكملت تلاتة ديال المستويات."
+          },
+          {
+            "de": "Why are your hands dirty? — I have been repairing my bike.",
+            "ar": "علاش يديك موسخين؟ — كنت كنصلح البيسكليت ديالي."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Hicham",
+          "de": "Sorry I am late. Have you been waiting long?",
+          "ar": "سمح ليا على التأخير. شحال هادي وأنت كتسنى؟"
+        },
+        {
+          "who": "Salma",
+          "de": "For half an hour. I have been standing in the rain.",
+          "ar": "نص ساعة. كنت واقفة فالشتا."
+        },
+        {
+          "who": "Hicham",
+          "de": "I am really sorry. The bus has not been coming on time lately.",
+          "ar": "سمح ليا بزاف. الطوبيس ما بقاش كيجي فوقتو هاد الأيام."
+        },
+        {
+          "who": "Salma",
+          "de": "It is OK. Have you been working all morning?",
+          "ar": "مزيان. واش كنت كتخدم الصباح كامل؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "Yes, I have been preparing the report since eight.",
+          "ar": "إيه، كنت كنوجد الروبوغ من الثمنية."
+        },
+        {
+          "who": "Salma",
+          "de": "Then let's have a coffee. You look tired.",
+          "ar": "يلاه نشربو قهوة. كتبان عيان."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„My hands are dirty because I ___ the car.“⁩",
+          "opts": [
+            "⁦have repaired⁩",
+            "⁦have been repairing⁩",
+            "⁦repair⁩"
+          ],
+          "a": 1,
+          "why": "النشاط وأثره باين → have been repairing."
+        },
+        {
+          "type": "fill",
+          "q": "⁦She has been ___ for the bus for twenty minutes. (wait)⁩",
+          "a": "waiting",
+          "why": "have been + الفعل + ing."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„How long ___ you been learning English?“⁩",
+          "opts": [
+            "⁦do⁩",
+            "⁦have⁩",
+            "⁦are⁩"
+          ],
+          "a": 1,
+          "why": "السؤال: How long have you been ...?"
+        },
+        {
+          "type": "fill",
+          "q": "⁦I have ___ her for ten years. (know)⁩",
+          "a": "known",
+          "why": "know ما كتاخدش ing: have known."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: الصباح كامل وهي كتشتي.",
+          "a": "It has been raining all morning.",
+          "why": "has been + الفعل + ing."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شحال هادي",
+          "say": "I have been waiting for an hour.",
+          "opts": [
+            "كنت كنتسنى ساعة",
+            "تسنا ساعة ودرت",
+            "غادي نتسنى ساعة"
+          ],
+          "a": 0,
+          "why": "have been waiting = مازال كيتسنى."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„I ___ three emails this morning, so the box is empty now.“⁩",
+          "opts": [
+            "⁦have been writing⁩",
+            "⁦have written⁩",
+            "⁦write⁩"
+          ],
+          "a": 1,
+          "why": "النتيجة كملات → المضارع التام البسيط."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„He has been ill ___ Monday.“⁩",
+          "opts": [
+            "⁦for⁩",
+            "⁦since⁩",
+            "⁦from⁩"
+          ],
+          "a": 1,
+          "why": "نقطة بداية → since."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة كتركز على النشاط؟",
+          "opts": [
+            "⁦I have painted the wall.⁩",
+            "⁦I have been painting the wall.⁩",
+            "⁦I painted the wall.⁩"
+          ],
+          "a": 1,
+          "why": "been + ing = النشاط نفسو."
+        }
+      ]
+    }
+  ]
+}

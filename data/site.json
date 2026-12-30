@@ -1,9 +1,20 @@
 {
-  "name": "ألمانيتي",
-  "nameDe": "Almaniti",
-  "tagline": "الألمانية من الصفر إلى B2 — بالعربية، وبمنهج telc.",
-  "whatsapp": "212639766974",
-  "whatsappText": "سلام، بغيت معلومات على ألمانيتي (النسخة الكاملة).",
-  "premium": {"price": 199, "currency": "درهم", "period": "السنة", "status": "soon"},
-  "levels": ["a1", "a2", "b1", "b2"]
+ "name": "ألمانيتي",
+ "nameDe": "Almaniti",
+ "tagline": "الألمانية من الصفر إلى C1 — بالعربية، وبمنهج telc.",
+ "whatsapp": "212639766974",
+ "whatsappText": "سلام، بغيت معلومات على ألمانيتي (النسخة الكاملة).",
+ "premium": {
+  "price": 199,
+  "currency": "درهم",
+  "period": "السنة",
+  "status": "soon"
+ },
+ "levels": [
+  "a1",
+  "a2",
+  "b1",
+  "b2",
+  "c1"
+ ]
 }

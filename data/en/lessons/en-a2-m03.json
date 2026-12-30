@@ -1,0 +1,479 @@
+{
+  "id": "en-a2-m03",
+  "level": "en-a2",
+  "lessons": [
+    {
+      "id": "en-a2-m03-l1",
+      "title": "شنو كنت كدير؟",
+      "de": "I was watching TV at eight.",
+      "minutes": 15,
+      "goals": [
+        "تصاوب الماضي المستمر: was / were + الفعل + ing",
+        "تسأل What were you doing?",
+        "تستعمل while مع الحدث اللي كان كيدوز"
+      ],
+      "vocab": [
+        {
+          "de": "was watching",
+          "ar": "كنت كنتفرج",
+          "pl": "",
+          "ex": "I was watching TV at eight.",
+          "exAr": "كنت كنتفرج فالتلفازة فالثمانية."
+        },
+        {
+          "de": "were playing",
+          "ar": "كانو كيلعبو",
+          "pl": "",
+          "ex": "The children were playing outside.",
+          "exAr": "الدراري كانو كيلعبو برا."
+        },
+        {
+          "de": "was raining",
+          "ar": "كانت كتشتي",
+          "pl": "",
+          "ex": "It was raining all night.",
+          "exAr": "كانت كتشتي الليل كامل."
+        },
+        {
+          "de": "was working",
+          "ar": "كنت كنخدم",
+          "pl": "",
+          "ex": "She was working when I called.",
+          "exAr": "كانت كتخدم منين عيطت."
+        },
+        {
+          "de": "was sleeping",
+          "ar": "كنت كنعس",
+          "pl": "",
+          "ex": "I was sleeping at ten o'clock.",
+          "exAr": "كنت كنعس فالعشرة."
+        },
+        {
+          "de": "while",
+          "ar": "بينما",
+          "pl": "",
+          "ex": "While I was cooking, he cleaned the kitchen.",
+          "exAr": "بينما كنت كنطيب، هو نقى الكوزينة."
+        },
+        {
+          "de": "all day",
+          "ar": "النهار كامل",
+          "pl": "",
+          "ex": "It was raining all day yesterday.",
+          "exAr": "كانت كتشتي النهار كامل البارح."
+        },
+        {
+          "de": "at that moment",
+          "ar": "فداك الوقت",
+          "pl": "",
+          "ex": "At that moment, I was driving home.",
+          "exAr": "فداك الوقت، كنت كنسوق للدار."
+        }
+      ],
+      "grammar": {
+        "title": "الماضي المستمر: was / were + ing",
+        "body": "الماضي المستمر كيوصف حاجة كانت كتدوز فوقت معين فالماضي، ماشي حاجة كملات. كتصاوبو بـ was ولا were + الفعل + ing: I was cooking at seven. فالسؤال كتقدّم was/were: What were you doing? والنفي: I wasn't sleeping. مع while كتحكي على الحدث الطويل.",
+        "table": {
+          "cols": [
+            "الضمير",
+            "الشكل",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "I / he / she / it",
+              "was + ing",
+              "He was reading."
+            ],
+            [
+              "you / we / they",
+              "were + ing",
+              "They were talking."
+            ],
+            [
+              "سؤال",
+              "Was/Were + فاعل + ing؟",
+              "Were you working?"
+            ],
+            [
+              "نفي",
+              "wasn't / weren't + ing",
+              "I wasn't listening."
+            ],
+            [
+              "while",
+              "while + ماضي مستمر",
+              "While I was cooking, ..."
+            ]
+          ]
+        },
+        "tip": "الفعل كيزيد ing: cook → cooking، run → running (الحرف الساكن كيتضاعف)، make → making (الـ e كتحيد).",
+        "examples": [
+          {
+            "de": "At nine o'clock I was having breakfast.",
+            "ar": "فالتسعة كنت كنتفطر."
+          },
+          {
+            "de": "They were not listening to the teacher.",
+            "ar": "ما كانوش كيسمعو للأستاذة."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Omar",
+          "de": "I called you at eight last night. Where were you?",
+          "ar": "عيطت ليك فالثمانية البارح. فين كنت؟"
+        },
+        {
+          "who": "Nadia",
+          "de": "I was at home. I was cooking dinner.",
+          "ar": "كنت فالدار. كنت كنطيب العشا."
+        },
+        {
+          "who": "Omar",
+          "de": "Were you alone?",
+          "ar": "واش كنتي بوحدك؟"
+        },
+        {
+          "who": "Nadia",
+          "de": "No, my sister was studying in her room and the kids were playing.",
+          "ar": "لا، خوتي كانت كتقرا فبيتها والدراري كانو كيلعبو."
+        },
+        {
+          "who": "Omar",
+          "de": "That is why you didn't answer. It was raining here.",
+          "ar": "ديك هي علاش ما جاوبتيش. هنا كانت كتشتي."
+        },
+        {
+          "who": "Nadia",
+          "de": "Really? It was not raining here at all.",
+          "ar": "بصح؟ هنا ما كانتش كتشتي بالمرة."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„At ten o'clock I ___ TV.“⁩",
+          "opts": [
+            "⁦watched⁩",
+            "⁦was watching⁩",
+            "⁦watch⁩"
+          ],
+          "a": 1,
+          "why": "حاجة كانت كتدوز فوقت معين → was watching."
+        },
+        {
+          "type": "fill",
+          "q": "⁦They ___ playing football when it started to rain. (be)⁩",
+          "a": "were",
+          "why": "they + were + playing: الجمع كياخد were."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„What ___ you doing at six?“⁩",
+          "opts": [
+            "⁦was⁩",
+            "⁦were⁩",
+            "⁦did⁩"
+          ],
+          "a": 1,
+          "why": "you + were + ing فالسؤال."
+        },
+        {
+          "type": "fill",
+          "q": "⁦He was ___ a book when I arrived. (read)⁩",
+          "a": "reading",
+          "why": "من بعد was الفعل كياخد ing: reading."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: كنت كنعس منين عيطتي.",
+          "a": "I was sleeping when you called.",
+          "why": "was + ing + when + ماضي بسيط."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار واش كانت كتشتي",
+          "say": "It was raining all night.",
+          "opts": [
+            "كانت كتشتي الليل كامل",
+            "كانت كتشتي غير شوية",
+            "ما كانتش كتشتي"
+          ],
+          "a": 0,
+          "why": "all night = الليل كامل."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„While I ___ , the phone rang.“⁩",
+          "opts": [
+            "⁦cooked⁩",
+            "⁦was cooking⁩",
+            "⁦cook⁩"
+          ],
+          "a": 1,
+          "why": "while + الماضي المستمر."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„We ___ at the bus stop at seven.“⁩",
+          "opts": [
+            "⁦waited⁩",
+            "⁦were waiting⁩",
+            "⁦wait⁩"
+          ],
+          "a": 1,
+          "why": "we كتاخد were، ومن بعدها الفعل + ing."
+        },
+        {
+          "type": "mcq",
+          "q": "كيفاش تقول «ما كنتش كنسمع»؟",
+          "opts": [
+            "⁦I didn't listening.⁩",
+            "⁦I wasn't listening.⁩",
+            "⁦I were not listening.⁩"
+          ],
+          "a": 1,
+          "why": "النفي: wasn't + ing."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-m03-l2",
+      "title": "قطع ليا التيليفون",
+      "de": "I was having a shower when you called.",
+      "minutes": 16,
+      "goals": [
+        "تجمع الماضي البسيط والمستمر فجملة وحدة",
+        "تستعمل when للحدث القصير و while للحدث الطويل",
+        "تحكي على حاجة قطعات عليك"
+      ],
+      "vocab": [
+        {
+          "de": "when",
+          "ar": "منين",
+          "pl": "",
+          "ex": "I was cooking when he arrived.",
+          "exAr": "كنت كنطيب منين وصل."
+        },
+        {
+          "de": "rang",
+          "ar": "ضرب (التليفون)",
+          "pl": "",
+          "ex": "The phone rang at midnight.",
+          "exAr": "التليفون ضرب فنص الليل."
+        },
+        {
+          "de": "fell",
+          "ar": "طاح",
+          "pl": "",
+          "ex": "He fell while he was running.",
+          "exAr": "طاح بينما كان كيجري."
+        },
+        {
+          "de": "broke",
+          "ar": "تحل / خسر",
+          "pl": "",
+          "ex": "I broke my phone last week.",
+          "exAr": "خسرت التيليفون ديالي الأسبوع اللي فات."
+        },
+        {
+          "de": "heard",
+          "ar": "سمعت",
+          "pl": "",
+          "ex": "I heard a strange noise.",
+          "exAr": "سمعت صوت غريب."
+        },
+        {
+          "de": "started",
+          "ar": "بدا",
+          "pl": "",
+          "ex": "It started to rain while we were walking.",
+          "exAr": "بدا الشتا بينما كنا كنمشيو."
+        },
+        {
+          "de": "came in",
+          "ar": "دخل",
+          "pl": "",
+          "ex": "She came in while I was talking.",
+          "exAr": "دخلت بينما كنت كنهدر."
+        },
+        {
+          "de": "noise",
+          "ar": "صوت / ضجة",
+          "pl": "noises",
+          "ex": "What was that noise?",
+          "exAr": "شنو كان داك الصوت؟"
+        }
+      ],
+      "grammar": {
+        "title": "when و while: حدث طويل وحدث قصير",
+        "body": "منين كتحكي، غالبًا كاين حدث طويل كان كيدوز (ماضي مستمر) وحدث قصير قطعه (ماضي بسيط). الحدث الطويل كيجي مع while، والقصير كيجي مع when: While I was cooking, the phone rang. ولا I was cooking when the phone rang. الترتيب كيتبدل، ولكن المعنى واحد.",
+        "table": {
+          "cols": [
+            "الحدث",
+            "الزمن",
+            "الرابط"
+          ],
+          "rows": [
+            [
+              "كان كيدوز (طويل)",
+              "was/were + ing",
+              "while"
+            ],
+            [
+              "وقع بغتة (قصير)",
+              "ماضي بسيط",
+              "when"
+            ],
+            [
+              "الجملة",
+              "was + ing + when + past",
+              "I was reading when she came."
+            ],
+            [
+              "الجملة",
+              "While + was + ing, past",
+              "While I was reading, she came."
+            ]
+          ]
+        },
+        "tip": "ما كتقولش «When I was cooking, the phone was ringing» إلا كنت باغي تقول بجوج كانو كيدوزو فنفس الوقت. الحدث اللي كيقطع كيجي ماضي بسيط.",
+        "examples": [
+          {
+            "de": "I was having a shower when the lights went off.",
+            "ar": "كنت كنتحمم منين طفا الضو."
+          },
+          {
+            "de": "While they were eating, someone knocked at the door.",
+            "ar": "بينما كانو كياكلو، شي واحد ضرب الباب."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Leila",
+          "de": "Sorry I didn't answer. I was having a shower when you called.",
+          "ar": "سمح ليا ما جاوبتش. كنت كنتحمم منين عيطتي."
+        },
+        {
+          "who": "Karim",
+          "de": "No problem. I was worried because it was late.",
+          "ar": "ماشي مشكل. كنت مقلق حيت كان الوقت متأخر."
+        },
+        {
+          "who": "Leila",
+          "de": "What happened? You sound strange.",
+          "ar": "شنو وقع؟ كتبان غريب."
+        },
+        {
+          "who": "Karim",
+          "de": "While I was walking home, I heard a noise and I fell.",
+          "ar": "بينما كنت كنمشي للدار، سمعت صوت وطحت."
+        },
+        {
+          "who": "Leila",
+          "de": "Are you OK? Did you hurt your leg?",
+          "ar": "واش نتا مزيان؟ واش جرحتي رجلك؟"
+        },
+        {
+          "who": "Karim",
+          "de": "I am fine. I broke my phone, that is all.",
+          "ar": "أنا مزيان. خسرت التيليفون، غير هادشي."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I was walking home ___ I saw Ahmed.“⁩",
+          "opts": [
+            "⁦while⁩",
+            "⁦when⁩",
+            "⁦then⁩"
+          ],
+          "a": 1,
+          "why": "الحدث القصير كيجي مع when."
+        },
+        {
+          "type": "fill",
+          "q": "⁦While she ___ (cook), the phone rang.⁩",
+          "a": "was",
+          "why": "while كتجي مع الماضي المستمر: was cooking."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„He ___ when he heard the news.“⁩",
+          "opts": [
+            "⁦was driving⁩",
+            "⁦drove⁩",
+            "⁦drives⁩"
+          ],
+          "a": 0,
+          "why": "حاجة كانت كتدوز → was driving."
+        },
+        {
+          "type": "fill",
+          "q": "⁦The phone ___ at three in the morning. (ring)⁩",
+          "a": "rang",
+          "why": "ring كتولي rang، فعل غير منتظم."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: كنت كنتحمم منين عيطتي.",
+          "a": "I was having a shower when you called.",
+          "why": "was + ing + when + ماضي بسيط."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو وقع",
+          "say": "While I was walking home, I heard a noise.",
+          "opts": [
+            "بينما كنت كنمشي للدار سمعت صوت",
+            "بينما كنت كنسوق سمعت صوت",
+            "بينما كنت كنعس سمعت صوت"
+          ],
+          "a": 0,
+          "why": "walking home = كنمشي للدار."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„While they ___ , someone knocked at the door.“⁩",
+          "opts": [
+            "⁦ate⁩",
+            "⁦were eating⁩",
+            "⁦eat⁩"
+          ],
+          "a": 1,
+          "why": "while + ماضي مستمر."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„I ___ my phone while I was running.“⁩",
+          "opts": [
+            "⁦broke⁩",
+            "⁦was breaking⁩",
+            "⁦break⁩"
+          ],
+          "a": 0,
+          "why": "الحدث القصير: ماضي بسيط."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة صحيحة؟",
+          "opts": [
+            "⁦When I was cooking, the phone rang.⁩",
+            "⁦When I cooked, the phone was ringing.⁩",
+            "⁦When I was cooking, the phone was rang.⁩"
+          ],
+          "a": 0,
+          "why": "الحدث الطويل + when + الحدث القصير."
+        }
+      ]
+    }
+  ]
+}

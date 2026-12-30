@@ -2748,6 +2748,1116 @@
     }
    ],
    "format": "b2"
+  },
+  {
+   "id": "telc-c1",
+   "level": "c1",
+   "title": "نموذج امتحان telc C1 Hochschule",
+   "sub": "telc Deutsch C1 Hochschule · نموذج ألمانيتي",
+   "desc": "امتحان تجريبي بنفس بنية telc Deutsch C1 Hochschule: Leseverstehen 3 Teile (24 سؤال، 48 نقطة)، Sprachbausteine (22 فراغ، 22 نقطة)، Hörverstehen 3 Teile (28 سؤال، 48 نقطة)، Schriftlicher Ausdruck مقالة 350 كلمة (48 نقطة)، Mündlicher Ausdruck 3 مهام (48 نقطة). المجموع 214 نقطة، والنجاح بـ60 فالمية من المجموع ومن كل شق. 90 دقيقة للقراءة والقواعد، 20 دقيقة راحة، 40 للسمع، و70 للكتابة.",
+   "format": "telc Deutsch C1 Hochschule",
+   "duration": 200,
+   "items": 74,
+   "total": 214,
+   "pass": 128,
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Lesen — القراءة",
+     "type": "mcq",
+     "minutes": 90,
+     "points": 48,
+     "teile": 3,
+     "intro": "Leseverstehen: 3 Teile، 24 سؤال، 48 نقطة، و90 دقيقة مشتركة مع Sprachbausteine. Teil 1 (6 أسئلة، 2 نقط لكل واحد): Textrekonstruktion — 6 جمل خاصهم يدخلو لبلاصتهم فالنص. Teil 2 (6 أسئلة): Selektives Verstehen — كل سؤال كيشير لقسم من A حتى E. Teil 3 (12 سؤال): Detailverstehen — 11 جمل richtig/falsch/nicht im Text، وسؤال واحد على العنوان.",
+     "questions": [
+      {
+       "q": "Lücke 1 — أشمن جملة كتمشي فبلاصة ▢1؟",
+       "opts": [
+        "Diese Annahme hat sich als unvollständig erwiesen.",
+        "Die Debatte wird inzwischen auch in der Politik geführt.",
+        "Neue Routinen brauchen mehr Zeit, als Ratgeber versprechen.",
+        "Die Gewohnheit ist stärker als die Anweisung."
+       ],
+       "a": 0,
+       "why": "الجملة اللي بعدها كتبدا بـ«Entscheidend sei vielmehr»، يعني الافتراض القديم ما كفاش.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "text": "Wer jeden Morgen dieselbe Strecke zur Arbeit fährt und dabei nicht bemerkt, dass die Straße gesperrt ist, kennt das Phänomen: Gewohnheiten übernehmen einen Teil unserer Entscheidungen. ▢0 Für die Forschung ist das kein Mangel, sondern eine Voraussetzung: Das Gehirn gibt Ressourcen frei, wenn Abläufe wiederholt werden, und nutzt sie für alles, was neu ist.\n\nLange galt die Wiederholung als einziger Faktor. ▢1 Entscheidend sei vielmehr, ob eine Handlung mit einem unmittelbaren Signal verknüpft ist: dem Ort, der Uhrzeit, dem Geräusch der Kaffeemaschine. Wer abends gegen acht auf dem Sofa sitzt, greift nicht deshalb zum Handy, weil er es beschlossen hat, sondern weil das Sofa der Auslöser ist.\n\nAus dieser Erkenntnis folgt eine unbequeme Konsequenz. ▢2 Nicht der Wille entscheidet, sondern die Umgebung.\n\nKritiker halten dagegen, dass damit Verantwortung verlagert wird. ▢3 Sie verweisen auf Studien, in denen Probanden ihre Gewohnheiten dauerhaft änderten, sobald sie verstanden, wozu die Veränderung dient.\n\nBemerkenswert ist, wie lange die Umsetzung trotzdem dauert. ▢4 Zwei Monate gelten inzwischen als realistische Untergrenze, nicht die oft zitierten drei Wochen.\n\nFür Unternehmen ist die Frage längst wirtschaftlich relevant. ▢5 Wer eine neue Software einführt, kann nicht erwarten, dass die Belegschaft sie nach einer Schulung nutzt. ▢6 Erst wenn der alte Weg unbequem wird, ändert sich das Verhalten – und diese Unbequemlichkeit muss geplant werden.\n\nOptionen: z) Das gilt auch für das, was wir für eine bewusste Entscheidung halten. | a) Diese Annahme hat sich als unvollständig erwiesen. | b) Wer sein Verhalten ändern will, muss zuerst die Auslöser ändern. | c) Ihr Argument lautet: Wer die Umgebung für alles verantwortlich macht, spricht den Menschen die Fähigkeit zur Einsicht ab. | d) Neue Routinen brauchen mehr Zeit, als Ratgeber versprechen. | e) Fortbildungen allein verändern selten etwas, weil sie die Auslöser nicht berühren. | f) Die Gewohnheit ist stärker als die Anweisung. | g) Die Debatte wird inzwischen auch in der Politik geführt. | h) Dabei spielt die Tageszeit eine größere Rolle als der Ort."
+      },
+      {
+       "q": "Lücke 2 — أشمن جملة كتمشي فبلاصة ▢2؟",
+       "opts": [
+        "Wer sein Verhalten ändern will, muss zuerst die Auslöser ändern.",
+        "Dabei spielt die Tageszeit eine größere Rolle als der Ort.",
+        "Ihr Argument lautet: Wer die Umgebung für alles verantwortlich macht, spricht den Menschen die Fähigkeit zur Einsicht ab.",
+        "Fortbildungen allein verändern selten etwas, weil sie die Auslöser nicht berühren."
+       ],
+       "a": 0,
+       "why": "«eine unbequeme Konsequenz» كتطلب نتيجة مباشرة، والجملة اللي بعدها كتفسرها.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion"
+      },
+      {
+       "q": "Lücke 3 — أشمن جملة كتمشي فبلاصة ▢3؟",
+       "opts": [
+        "Ihr Argument lautet: Wer die Umgebung für alles verantwortlich macht, spricht den Menschen die Fähigkeit zur Einsicht ab.",
+        "Diese Annahme hat sich als unvollständig erwiesen.",
+        "Die Gewohnheit ist stärker als die Anweisung.",
+        "Neue Routinen brauchen mehr Zeit, als Ratgeber versprechen."
+       ],
+       "a": 0,
+       "why": "«Sie verweisen auf Studien» كترجع للكلمة اللي قبلها، و«Ihr Argument» كتحضر الضمير Sie.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion"
+      },
+      {
+       "q": "Lücke 4 — أشمن جملة كتمشي فبلاصة ▢4؟",
+       "opts": [
+        "Neue Routinen brauchen mehr Zeit, als Ratgeber versprechen.",
+        "Fortbildungen allein verändern selten etwas, weil sie die Auslöser nicht berühren.",
+        "Wer sein Verhalten ändern will, muss zuerst die Auslöser ändern.",
+        "Die Debatte wird inzwischen auch in der Politik geführt."
+       ],
+       "a": 0,
+       "why": "الجملة اللي بعدها كتعطي المدة (شهرين) وكترد على وعد «ثلاثة أسابيع».",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion"
+      },
+      {
+       "q": "Lücke 5 — أشمن جملة كتمشي فبلاصة ▢5؟",
+       "opts": [
+        "Fortbildungen allein verändern selten etwas, weil sie die Auslöser nicht berühren.",
+        "Die Gewohnheit ist stärker als die Anweisung.",
+        "Ihr Argument lautet: Wer die Umgebung für alles verantwortlich macht, spricht den Menschen die Fähigkeit zur Einsicht ab.",
+        "Diese Annahme hat sich als unvollständig erwiesen."
+       ],
+       "a": 0,
+       "why": "من بعد «wirtschaftlich relevant» كتجي فكرة التكوين اللي ما كيبدلش شي حاجة.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion"
+      },
+      {
+       "q": "Lücke 6 — أشمن جملة كتمشي فبلاصة ▢6؟",
+       "opts": [
+        "Die Gewohnheit ist stärker als die Anweisung.",
+        "Dabei spielt die Tageszeit eine größere Rolle als der Ort.",
+        "Wer sein Verhalten ändern will, muss zuerst die Auslöser ändern.",
+        "Neue Routinen brauchen mehr Zeit, als Ratgeber versprechen."
+       ],
+       "a": 0,
+       "why": "الجملة كتخلص الفكرة: العادة أقوى من التعليمات.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Viele entscheiden sich für ein Fach, ohne es vorher ausprobiert zu haben?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 0,
+       "why": "القسم A: weder eine Vorlesung besucht noch mit Absolventen gesprochen.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "text": "A) Wer heute Studienanfänger fragt, warum sie ihr Fach gewählt haben, hört selten einen Berufswunsch. Häufiger fallen Wörter wie Interesse, Neugier oder Empfehlung. Die Entscheidung fällt damit früher als die Information, auf der sie beruhen könnte: Wer sich für ein Fach entscheidet, hat meist weder eine Vorlesung besucht noch mit Absolventen gesprochen. Beratungsstellen beobachten, dass diejenigen, die vorher ein Praktikum oder ein Schnupperstudium absolviert haben, später seltener wechseln.\n\nB) Über den Studienabbruch wird viel gesprochen, über den Fachwechsel wenig. Dabei ist der Wechsel häufig die vernünftigere Lösung: Wer im dritten Semester merkt, dass ihn die Inhalte nicht tragen, verliert bei einem Wechsel ein Semester, bei einem Abbruch unter Umständen zwei Jahre. Die Zahlen zeigen allerdings, dass Wechselnde im Durchschnitt länger brauchen als die, die von Anfang an das Richtige gewählt haben. Der Unterschied beträgt etwa ein Semester und ist damit kleiner als oft behauptet.\n\nC) Ein Faktor wird in der Debatte regelmäßig übersehen: die Wohnsituation. Wer täglich zwei Stunden pendelt, hat weniger Zeit für Seminare, Lerngruppen und Bibliothek. Erreichbarkeit ist keine Bequemlichkeit, sondern eine Studienbedingung. Hochschulen, die günstigen Wohnraum in Campusnähe schaffen, verbessern damit nicht die Lehre, aber die Bedingungen, unter denen Lehre stattfindet. Der Effekt zeigt sich vor allem in den ersten zwei Semestern.\n\nD) Dass Beratung wirkt, ist belegt, aber sie erreicht die Falschen. Wer bereits wechseln will, kommt zur Beratung; wer unsicher ist, bleibt zu Hause. Einige Hochschulen haben deshalb die Reihenfolge geändert: Sie verpflichten alle Erstsemester zu einem Gespräch im ersten Semester, unabhängig von Problemen. Die Teilnahmezahlen steigen dadurch deutlich, der Verwaltungsaufwand ebenfalls. Ob sich der Aufwand lohnt, lässt sich erst nach mehreren Jahren beurteilen.\n\nE) Was am Ende hilft, ist unspektakulär: Information vor der Entscheidung, Begleitung im ersten Jahr, und eine Kultur, in der ein Wechsel kein Scheitern ist. Keine dieser Maßnahmen ist neu, keine ist teuer, und keine wirkt allein. Die Erfahrung zeigt, dass Hochschulen, die alle drei Elemente verbinden, die Abbruchquote senken. Wer nur eines davon einführt, verändert Zahlen kaum."
+      },
+      {
+       "q": "In welchem Abschnitt steht: Ein Wechsel kostet weniger Zeit als ein Abbruch?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 1,
+       "why": "القسم B: ein Semester Verlust مقابل عامين.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Die Entfernung zum Campus beeinflusst das Studium?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 2,
+       "why": "القسم C: Wer täglich zwei Stunden pendelt, hat weniger Zeit.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Beratung wird vor allem von denen genutzt, die sie nicht brauchen?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 3,
+       "why": "القسم D: sie erreicht die Falschen.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Mehrere Maßnahmen zusammen wirken, einzeln nicht?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 4,
+       "why": "القسم E: keine wirkt allein.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Eine Pflichtveranstaltung erhöht die Teilnahme?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 3,
+       "why": "القسم D: Sie verpflichten alle Erstsemester zu einem Gespräch.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen"
+      },
+      {
+       "q": "13. 1990 gaben vier Prozent der Befragten an, täglich mehr als eine Stunde am Bildschirm zu lesen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: 1990 lag dieser Anteil bei vier Prozent.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "text": "Die These, das Lesen sterbe, hält sich seit Jahrzehnten. Sie ist inzwischen so alt, dass sie selbst Gegenstand der Forschung geworden ist. Die Zahlen, mit denen sie begründet wird, sind eindeutig: In einer Erhebung aus dem Jahr 2024 gaben 41 Prozent der Befragten an, täglich mehr als eine Stunde am Bildschirm zu lesen; 1990 lag dieser Anteil bei vier Prozent. Gleichzeitig sank der Anteil derer, die monatlich mindestens ein Buch beenden, von 38 auf 29 Prozent. Wer nur diese beiden Zahlen kennt, wird den Untergang des Lesens für ausgemacht halten.\n\nDie Debatte verläuft seit Jahren in zwei Lagern. Die einen sprechen von Verfall: Wer nur Nachrichten und Kommentare lese, verliere die Fähigkeit, einem Gedanken über mehrere Seiten zu folgen. Die anderen sprechen von einer Ausweitung: Gelesen werde mehr als je zuvor, nur anders, kürzer, häufiger und über mehr Geräte verteilt. Beide Lager streiten über Mengen, nicht über Arten. Und beide übersehen den Punkt, um den es eigentlich geht: Entscheidend ist nicht, wie viel gelesen wird, sondern ob ein Text die Zeit bekommt, die er braucht.\n\nEine Untersuchung, über die 2023 breit berichtet wurde, hat diesen Punkt geprüft. Zweihundert Studierende lasen denselben Text, die eine Hälfte auf Papier, die andere am Bildschirm. Anschließend beantworteten sie Fragen zu Details und zu Zusammenhängen. Bei den Details unterschieden sich die Gruppen nicht. Bei den Zusammenhängen schnitt die Papiergruppe besser ab, allerdings nur unter einer Bedingung: Die Bildschirmgruppe hatte unter Zeitdruck gelesen. Ohne Zeitdruck verschwand der Unterschied.\n\nDie Kritik an der Studie ließ nicht lange auf sich warten. Die Stichprobe sei klein, die Lesezeit kurz, die Situation künstlich. Der Autor räumt alle drei Punkte ein und verlangt selbst eine Wiederholung mit größerer Gruppe und längeren Texten. Was er nicht einräumt, ist die Schlussfolgerung, die ihm zugeschrieben wurde: dass Bildschirme das Verstehen grundsätzlich behindern. Seine Daten tragen diese Behauptung nicht.\n\nFür die Schule folgt daraus weniger, als beide Lager behaupten. Verbote von Geräten sind populär und schlecht belegt. Wirksamer sind Aufgaben, die Zusammenhänge verlangen: Zusammenfassungen, Vergleiche, Widersprüche im Text finden. Eine Gesamtschule führte vor drei Jahren feste Lesestunden ohne Gerät ein und berichtet nach zwei Jahren von uneindeutigen Ergebnissen: Die Lesemenge stieg, die Ergebnisse in Verstehenstests blieben nahezu gleich.\n\nDie Frage lautet also nicht Papier oder Bildschirm. Sie lautet, ob ein Text Zeit bekommt. Wer in fünf Minuten vier Absätze überfliegt, versteht weniger als jemand, der einen Absatz in fünf Minuten liest, und das unabhängig vom Träger. Die Debatte über das Lesen ist damit vor allem eine Debatte über Aufmerksamkeit."
+      },
+      {
+       "q": "14. Der Anteil derer, die monatlich ein Buch beenden, ist gestiegen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص كيقول sank: من 38 لـ29، يعني نقص.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "15. Beide Lager in der Debatte argumentieren mit der Menge des Gelesenen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: Beide Lager streiten über Mengen, nicht über Arten.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "16. In der Untersuchung schnitt die Papiergruppe bei Detailfragen besser ab.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: Bei den Details unterschieden sich die Gruppen nicht.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "17. Der Unterschied bei den Zusammenhängen zeigte sich nur unter Zeitdruck.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: Ohne Zeitdruck verschwand der Unterschied.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "18. Die Untersuchung wurde von einer Universität in Auftrag gegeben.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيذكرش شكون أمر بالدراسة.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "19. Der Autor der Studie hält eine Wiederholung für notwendig.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: verlangt selbst eine Wiederholung.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "20. Die Stichprobe umfasste zweihundert Personen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: Zweihundert Studierende lasen denselben Text.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "21. Die Schule, die Lesestunden einführte, verbesserte ihre Ergebnisse in Verstehenstests deutlich.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: die Ergebnisse blieben nahezu gleich.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "22. Der Text empfiehlt, Geräte in Schulen zu verbieten.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: Verbote sind populär und schlecht belegt.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "23. In anderen Ländern gibt es ähnliche Untersuchungen mit gleichem Ergebnis.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيهدرش على دراسات فبلدان أخرى.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      },
+      {
+       "q": "24. Welche Überschrift passt am besten zum gesamten Text?",
+       "opts": [
+        "Lesen braucht Zeit, nicht Papier",
+        "Warum Bücher verschwinden",
+        "Die Rückkehr der Bibliothek"
+       ],
+       "a": 0,
+       "why": "النص كيخلص: Sie lautet, ob ein Text Zeit bekommt.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine — القواعد والمفردات",
+     "type": "mcq",
+     "minutes": 25,
+     "points": 22,
+     "teile": 1,
+     "intro": "Sprachbausteine: 22 فراغ (25–46)، 22 نقطة، نقطة لكل فراغ. اقرا الرسالة كاملة الأول، من بعد اختار الكلمة اللي كتكمل الجملة. كل فراغ عندو 4 اختيارات وواحد غير صحيح. الوقت: حوالي 25 دقيقة من الـ90 ديال القراءة.",
+     "questions": [
+      {
+       "q": "Lücke 1 — Rückmeldung ___ den Antrag",
+       "opts": [
+        "zu",
+        "auf",
+        "über",
+        "für"
+       ],
+       "a": 0,
+       "why": "die Rückmeldung zu etwas (Dativ) هي التركيب الصحيح.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "text": "Sehr geehrte Frau Professorin Neumann,\n\nvielen Dank für Ihre Rückmeldung ▢1 den Antrag zur Verlängerung des Projekts. Wir haben die Unterlagen ▢2 geprüft und kommen zu dem Ergebnis, ▢3 die beantragte Summe ▢4 begründet ist.\n\n▢5 der bisherigen Ergebnisse lässt sich festhalten, dass die erste Phase erfolgreich verlaufen ist. ▢6 die Zahl der Teilnehmenden hinter den Erwartungen zurückblieb, konnten alle geplanten Erhebungen abgeschlossen ▢7.\n\nKritisch sehen wir ▢8 die Personalplanung. ▢9 die Stelle der wissenschaftlichen Mitarbeiterin erst im März besetzt werden konnte, ▢10 im Herbst mit Verzögerungen zu rechnen.\n\nWir ▢11 Ihnen daher nahelegen, den Zeitplan ▢12 überarbeiten und die Zwischenberichte ▢13. ▢14 dies nicht möglich sein sollte, ▢15 wir um eine kurze Stellungnahme bis zum 15. Mai.\n\n▢16 die Mittelverwendung betrifft, bestehen keine Bedenken. Die Ausgaben ▢17 im Rahmen des Bewilligten und ▢18 vollständig belegt.\n\nWir bitten ▢19 Verständnis, dass eine Entscheidung ▢20 der nächsten Sitzung des Ausschusses nicht möglich ist. ▢21 Sie weitere Fragen haben, stehen wir Ihnen ▢22 zur Verfügung.\n\nMit freundlichen Grüßen\nDr. Katharina Berger\nReferat Forschungsförderung"
+      },
+      {
+       "q": "Lücke 2 — Wir haben die Unterlagen ___ geprüft",
+       "opts": [
+        "sorgfältig",
+        "sorgfältige",
+        "sorgfältigen",
+        "Sorgfalt"
+       ],
+       "a": 0,
+       "why": "هنا ظرف كيوصف الفعل geprüft، إذن بلا لواحق: sorgfältig.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 3 — wir kommen zu dem Ergebnis, ___ ...",
+       "opts": [
+        "dass",
+        "ob",
+        "weil",
+        "sofern"
+       ],
+       "a": 0,
+       "why": "zu dem Ergebnis kommen, dass ... كتعطي نتيجة مؤكدة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 4 — die Summe ist ___ begründet",
+       "opts": [
+        "hinreichend",
+        "hinreichende",
+        "hinreichenden",
+        "Hinreichendes"
+       ],
+       "a": 0,
+       "why": "ظرف قبل الصفة: hinreichend begründet.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 5 — ___ der bisherigen Ergebnisse lässt sich festhalten",
+       "opts": [
+        "Aufgrund",
+        "Trotz",
+        "Statt",
+        "Laut"
+       ],
+       "a": 0,
+       "why": "aufgrund + Genitiv = على أساس. المعنى: على أساس النتائج.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 6 — ___ die Zahl zurückblieb, konnten alle Erhebungen abgeschlossen werden",
+       "opts": [
+        "Obwohl",
+        "Weil",
+        "Damit",
+        "Sobald"
+       ],
+       "a": 0,
+       "why": "التناقض: رغم أن العدد نقص، كملو كلشي. Obwohl.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 7 — konnten alle Erhebungen abgeschlossen ___",
+       "opts": [
+        "werden",
+        "worden",
+        "wurde",
+        "würden"
+       ],
+       "a": 0,
+       "why": "Passiv مع modalverb: abgeschlossen werden (المصدر فالأخير).",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 8 — Kritisch sehen wir ___ die Personalplanung",
+       "opts": [
+        "jedoch",
+        "deshalb",
+        "zumal",
+        "insofern"
+       ],
+       "a": 0,
+       "why": "jedoch = ولكن، كتعارض مع الإيجابي اللي قبل.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 9 — ___ die Stelle erst im März besetzt werden konnte, ...",
+       "opts": [
+        "Da",
+        "Damit",
+        "Sofern",
+        "Bevor"
+       ],
+       "a": 0,
+       "why": "Da = حيت (سبب)، والفعل فالأخير.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 10 — ... ___ im Herbst mit Verzögerungen zu rechnen",
+       "opts": [
+        "ist",
+        "sind",
+        "wird",
+        "haben"
+       ],
+       "a": 0,
+       "why": "es ist mit etwas zu rechnen — الفاعل es، إذن ist.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 11 — Wir ___ Ihnen daher nahelegen, ...",
+       "opts": [
+        "möchten",
+        "mögen",
+        "müssten",
+        "durften"
+       ],
+       "a": 0,
+       "why": "möchten هي الصيغة المهنية للعرض/الاقتراح.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 12 — den Zeitplan ___ überarbeiten",
+       "opts": [
+        "zu",
+        "um",
+        "ohne",
+        "statt"
+       ],
+       "a": 0,
+       "why": "nahelegen, etwas zu tun: الفعل فالمصدر بـzu.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 13 — und die Zwischenberichte ___",
+       "opts": [
+        "anzupassen",
+        "anpassen",
+        "angepasst",
+        "anpassend"
+       ],
+       "a": 0,
+       "why": "نفس التركيب: ... und die Zwischenberichte anzupassen.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 14 — ___ dies nicht möglich sein sollte, ...",
+       "opts": [
+        "Sollte",
+        "Wollte",
+        "Müsste",
+        "Dürfte"
+       ],
+       "a": 0,
+       "why": "شرط محتمل بلا wenn: Sollte dies ... sein.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 15 — ... ___ wir um eine kurze Stellungnahme",
+       "opts": [
+        "bitten",
+        "bäten",
+        "bat",
+        "gebeten"
+       ],
+       "a": 0,
+       "why": "الجملة الرئيسية كتاخد الفعل المصرّف: bitten.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 16 — ___ die Mittelverwendung betrifft, bestehen keine Bedenken",
+       "opts": [
+        "Was",
+        "Wie",
+        "Das",
+        "Worauf"
+       ],
+       "a": 0,
+       "why": "was ... betrifft = فيما يخص.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 17 — Die Ausgaben ___ im Rahmen des Bewilligten",
+       "opts": [
+        "liegen",
+        "liegt",
+        "legen",
+        "legt"
+       ],
+       "a": 0,
+       "why": "الفاعل جمع (die Ausgaben): liegen.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 18 — ... und ___ vollständig belegt",
+       "opts": [
+        "sind",
+        "ist",
+        "wurde",
+        "hat"
+       ],
+       "a": 0,
+       "why": "معطوف على die Ausgaben: sind belegt.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 19 — Wir bitten ___ Verständnis",
+       "opts": [
+        "um",
+        "für",
+        "auf",
+        "über"
+       ],
+       "a": 0,
+       "why": "jemanden um etwas bitten: um Verständnis bitten.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 20 — eine Entscheidung ___ der nächsten Sitzung nicht möglich ist",
+       "opts": [
+        "vor",
+        "seit",
+        "während",
+        "binnen"
+       ],
+       "a": 0,
+       "why": "vor + Dativ = قبل. القرار ما ممكنش قبل الاجتماع.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 21 — ___ Sie weitere Fragen haben, ...",
+       "opts": [
+        "Sollten",
+        "Sollte",
+        "Würden",
+        "Hätten"
+       ],
+       "a": 0,
+       "why": "Sollten Sie ... haben = إلا كان عندكم. الجمع: Sollten.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      },
+      {
+       "q": "Lücke 22 — stehen wir Ihnen ___ zur Verfügung",
+       "opts": [
+        "jederzeit",
+        "jederzeitige",
+        "jederzeitigen",
+        "jederzeitlich"
+       ],
+       "a": 0,
+       "why": "jederzeit = فكل وقت، ظرف بلا لواحق.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik"
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hören — السمع",
+     "type": "listen",
+     "minutes": 40,
+     "points": 48,
+     "teile": 3,
+     "intro": "Hörverstehen: 3 Teile، 28 سؤال، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): 8 رسائل قصيرة. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. فـ telc كتسمع كل نص مرة وحدة (Teil 1) ولا مرتين (Teil 2 و3)؛ هنا كل سؤال عندو زر الصوت وتقدر تعاود.",
+     "questions": [
+      {
+       "q": "1. الموظف غادي يخدم من الدار نهار الخميس.",
+       "say": "Guten Morgen Frau Lang, hier ist Tolga Demir. Ich wollte nur kurz Bescheid geben: Wegen der Bauarbeiten komme ich morgen nicht ins Büro, ich arbeite von zu Hause aus. Erreichbar bin ich wie immer.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "قال: ich arbeite von zu Hause aus، وغدا هو نهار الخميس.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "2. السيمينار تبدلت بلاصتو ولكن الوقت باقي هو هو.",
+       "say": "Achtung, eine Mitteilung für alle Teilnehmenden des Seminars Wissenschaftliches Schreiben: Der Kurs findet heute nicht in Raum 204 statt, sondern im Hörsaal C. Die Uhrzeit bleibt unverändert.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "تبدلت القاعة، و«Die Uhrzeit bleibt unverändert».",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "3. المكتبة كتسد بكري الأسبوع الجاي.",
+       "say": "Liebe Nutzerinnen und Nutzer, die Bibliothek bleibt am kommenden Wochenende geschlossen. Ab Montag gelten wieder die gewohnten Öffnungszeiten. Die Rückgabe ist am Automaten weiterhin möglich.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "السد غير فنهاية الأسبوع، ماشي الأسبوع كامل.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "4. الباص غادي يجي متأخر بسبب الأشغال.",
+       "say": "Information für die Fahrgäste der Linie 14: Wegen einer Umleitung kann es in den nächsten Tagen zu Verspätungen von bis zu zehn Minuten kommen. Bitte planen Sie zusätzliche Zeit ein.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "Verspätungen von bis zu zehn Minuten بسبب Umleitung.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "5. المترشح خاصو يعاود يصيفط الوثائق كاملة.",
+       "say": "Sehr geehrter Herr Aksoy, Ihre Bewerbung ist bei uns eingegangen. Es fehlt lediglich das Zeugnis der letzten Tätigkeit. Alle anderen Unterlagen liegen vollständig vor.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "غير شهادة وحدة ناقصة، والباقي كامل: mاشي كلشي.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "6. الاجتماع تأجل بجوج أيام.",
+       "say": "Hallo zusammen, das Treffen am Dienstag müssen wir leider verschieben. Der neue Termin ist Donnerstag zur gleichen Zeit, gleicher Raum.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "من الثلاثاء للخميس = جوج أيام، ونفس الوقت.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "7. التكوين مجاني للمشاركين.",
+       "say": "Die Fortbildung am Samstag ist kostenpflichtig; der Beitrag von vierzig Euro wird vor Ort erhoben. Für Studierende der Hochschule entfällt die Gebühr.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "التكوين مؤدى، والاستثناء غير للطلبة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "8. الطبيب كيقبل غير بالموعد.",
+       "say": "Praxis Doktor Albrecht: In dieser Woche behandeln wir ausschließlich nach Terminvergabe. Akutfälle wenden sich bitte an die Notfallpraxis am Klinikum.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "ausschließlich nach Terminvergabe = غير بالموعد.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen"
+      },
+      {
+       "q": "1. علاش الشركة جربات السيمانة ديال ربعة أيام؟",
+       "say": "Interviewerin: Frau Ostrowski, Sie haben in Ihrem Unternehmen die Vier-Tage-Woche eingeführt. Was war der Auslöser? — Ostrowski: Der Auslöser war nicht die Idee, sondern die Not. Wir haben innerhalb von zwei Jahren elf Fachkräfte verloren, und keine einzige Stelle konnten wir vergleichbar besetzen.",
+       "opts": [
+        "بسبب صعوبة جلب كفاءات جديدة",
+        "بسبب ضغط من النقابة",
+        "بسبب قانون جديد"
+       ],
+       "a": 0,
+       "why": "elf Fachkräfte verloren + keine Stelle vergleichbar besetzt.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "2. شنو وقع فالإنتاجية؟",
+       "say": "Interviewerin: Und die Produktivität? — Ostrowski: Wir haben sie gemessen, monatlich, über achtzehn Monate. Die Produktion pro Kopf ist um neun Prozent gestiegen. Das klingt nach wenig, ist aber erheblich, weil wir vorher zwei Jahre Stagnation hatten.",
+       "opts": [
+        "زادت بـ9 فالمية",
+        "بقات كيفما كانت",
+        "نقصات بـ9 فالمية"
+       ],
+       "a": 0,
+       "why": "um neun Prozent gestiegen.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "3. شنو المشكل اللي ما كانش متوقع؟",
+       "say": "Ostrowski: Das größte Problem war nicht die Produktion, sondern die Kundenerreichbarkeit. Unsere Kunden arbeiten freitags, wir nicht. Wir mussten eine Notbesetzung einrichten, die zunächst niemand wollte.",
+       "opts": [
+        "الزبناء كيخدمو نهار الجمعة والشركة لا",
+        "الموظفين ما بغاوش يخدمو",
+        "الإنتاج نقص"
+       ],
+       "a": 0,
+       "why": "Unsere Kunden arbeiten freitags, wir nicht.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "4. كيفاش تحل المشكل ديال الجمعة؟",
+       "say": "Ostrowski: Wir haben die Notbesetzung freiwillig besetzt und besser bezahlt. Überraschenderweise haben sich mehr Leute gemeldet als nötig. Wer freitags arbeitet, bekommt einen Zuschlag von zwanzig Prozent.",
+       "opts": [
+        "بتطوع مع تعويض إضافي",
+        "بإلزام الجميع",
+        "بتوظيف شركة خارجية"
+       ],
+       "a": 0,
+       "why": "freiwillig + Zuschlag von zwanzig Prozent.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "5. شنو قالو الموظفين على الوقت الحر؟",
+       "say": "Interviewerin: Was berichten die Beschäftigten? — Ostrowski: Interessant ist, dass fast niemand den freien Tag für Nebenjobs nutzt. Die meisten verwenden ihn für Behördengänge, Kinder und Arzttermine. Das entlastet die anderen Tage messbar.",
+       "opts": [
+        "كيستعملوه فالمشاوير الشخصية والعائلة",
+        "كيخدمو فيه خدمة ثانية",
+        "ما كيعرفوش شنو يديرو"
+       ],
+       "a": 0,
+       "why": "Behördengänge, Kinder und Arzttermine، وfast niemand nutzt ihn für Nebenjobs.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "6. شنو كتقول على Krankheitsquote؟",
+       "say": "Ostrowski: Die Krankheitstage sind um dreißig Prozent gesunken. Das ist der Effekt, der uns selbst überrascht hat. Allerdings stieg die Zahl der kurzen Erkrankungen, während die langen zurückgingen.",
+       "opts": [
+        "نقصو بـ30 فالمية",
+        "زادو بـ30 فالمية",
+        "ما تبدلوش"
+       ],
+       "a": 0,
+       "why": "um dreißig Prozent gesunken.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "7. شنو الشرط اللي كتعتبرو ضروري؟",
+       "say": "Ostrowski: Die Vier-Tage-Woche funktioniert nur mit einer Bedingung: Die Aufgaben müssen vorher priorisiert werden. Wer einfach einen Tag streicht und dieselbe Arbeit erwartet, scheitert innerhalb von drei Monaten.",
+       "opts": [
+        "ترتيب الأولويات قبل",
+        "زيادة الرواتب",
+        "تكوين طويل"
+       ],
+       "a": 0,
+       "why": "Die Aufgaben müssen vorher priorisiert werden.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "8. شنو كتقول على التجربة فالمصانع؟",
+       "say": "Interviewerin: Lässt sich das auf Produktionsbetriebe übertragen? — Ostrowski: Nur begrenzt. In der Fertigung hängt die Auslastung an Maschinen, nicht an Köpfen. Dort braucht es Schichtmodelle, nicht weniger Tage.",
+       "opts": [
+        "كتصلح بشكل محدود، وخاصها نماذج بالورديات",
+        "كتصلح بلا مشاكل",
+        "مستحيلة تماماً"
+       ],
+       "a": 0,
+       "why": "Nur begrenzt + Schichtmodelle.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "9. شنو كتقول على التكلفة؟",
+       "say": "Ostrowski: Unterm Strich ist es für uns nicht teurer. Wir zahlen dasselbe Gehalt, sparen aber durch weniger Fluktuation und weniger Krankheit. Die Rechnung geht auf, aber erst nach etwa einem Jahr.",
+       "opts": [
+        "ما كتزيدش التكلفة، ولكن النتيجة كتبان من بعد عام",
+        "كتزيد التكلفة بـ20 فالمية",
+        "كتوفر من الشهر الأول"
+       ],
+       "a": 0,
+       "why": "nicht teurer + erst nach etwa einem Jahr.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "10. شنو النصيحة اللي كتعطيها؟",
+       "say": "Ostrowski: Mein Rat: nicht als Projekt, sondern als Regel einführen. Wer es zunächst für sechs Monate testet, signalisiert, dass es auch wieder abgeschafft werden kann, und dann engagiert sich niemand.",
+       "opts": [
+        "تطبقو كقاعدة دائمة ماشي كتجربة",
+        "تجربوه ستة شهور الأول",
+        "تستناو القانون"
+       ],
+       "a": 0,
+       "why": "nicht als Projekt, sondern als Regel einführen.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen"
+      },
+      {
+       "q": "1. شحال من درجة كتفرق بين حي فيه الشجر وحي بلا شجر فنفس المدينة؟",
+       "say": "Guten Abend. Mein Vortrag handelt von Stadtbäumen als Infrastruktur. Eine Zahl vorweg: Der Temperaturunterschied zwischen einem dicht begrünten Quartier und einem unbepflanzten Quartier derselben Stadt beträgt an heißen Tagen bis zu acht Grad.",
+       "opts": [
+        "حتى 8 درجات",
+        "حتى 2 درجات",
+        "حتى 15 درجة"
+       ],
+       "a": 0,
+       "why": "bis zu acht Grad.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "2. علاش الشجر كيبرد البلاصة؟",
+       "say": "Bäume kühlen nicht in erster Linie durch Schatten, sondern durch Verdunstung. Ein ausgewachsener Baum verdunstet an einem heißen Tag mehrere hundert Liter Wasser und entzieht der Luft dabei Wärme.",
+       "opts": [
+        "بالتبخر، ماشي غير بالظل",
+        "غير بالظل",
+        "بالهوا اللي كيدور"
+       ],
+       "a": 0,
+       "why": "nicht in erster Linie durch Schatten, sondern durch Verdunstung.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "3. شنو كيوقع مع الأسفلت بالنسبة للماء؟",
+       "say": "Asphalt und Beton nehmen kaum Wasser auf. Regen fließt ab, verdunstet nicht, und die Fläche heizt sich am nächsten Tag erneut auf. Begrünung unterbricht diesen Kreislauf.",
+       "opts": [
+        "ما كيشربش الماء، فالماء كيجري وكيسخن السطح",
+        "كيشرب الماء بزاف",
+        "كيبرد السطح"
+       ],
+       "a": 0,
+       "why": "Asphalt nimmt kaum Wasser auf + heizt sich erneut auf.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "4. شنو المشكل الرئيسي مع الشجر الجديد؟",
+       "say": "Das Problem ist nicht das Pflanzen, sondern das Anwachsen. In den ersten fünf Jahren braucht ein Straßenbaum Wasser, Pflege und Schutz. Genau in diesen fünf Jahren wird an Pflege am meisten gespart.",
+       "opts": [
+        "السنين الخمسة الأولى ديال النمو",
+        "الثمن ديال الشجرة",
+        "الاختيار ديال النوع"
+       ],
+       "a": 0,
+       "why": "In den ersten fünf Jahren ... wird an Pflege am meisten gespart.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "5. شحال كتعيش شجرة فالمدينة فالمتوسط؟",
+       "say": "Die durchschnittliche Lebensdauer eines Straßenbaums in deutschen Städten liegt bei etwa dreißig Jahren. Auf dem Land werden dieselben Arten hundert Jahre und älter. Der Unterschied liegt an den Bedingungen, nicht an der Art.",
+       "opts": [
+        "حوالي 30 عام",
+        "حوالي 100 عام",
+        "حوالي 5 سنين"
+       ],
+       "a": 0,
+       "why": "etwa dreißig Jahren مقابل hundert Jahre فال countryside.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "6. شنو كتقول على الأبحاث حول النوع المناسب؟",
+       "say": "Bei der Artenwahl gibt es keine einfache Antwort. Studien empfehlen eine Mischung, weil einzelne Arten auf Hitze, Trockenheit und Schädlinge unterschiedlich reagieren. Monokulturen fallen schneller aus.",
+       "opts": [
+        "خاص يمزجو الأنواع",
+        "خاص نوع واحد",
+        "ما كاينش دراسة"
+       ],
+       "a": 0,
+       "why": "Studien empfehlen eine Mischung.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "7. شكون كيتحمل التكلفة حسب المحاضرة؟",
+       "say": "Die Kosten sind der politische Kern. Ein Straßenbaum kostet über seine Lebensdauer gerechnet zwischen dreitausend und achttausend Euro. Kommunen tragen diese Kosten, während der Nutzen dem ganzen Quartier zugutekommt.",
+       "opts": [
+        "البلديات كتحمل التكلفة، والنفع للحي كامل",
+        "الساكنة كتخلص",
+        "الشركات الخاصة"
+       ],
+       "a": 0,
+       "why": "Kommunen tragen diese Kosten + Nutzen dem Quartier.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "8. شنو كيقترح باش تتحل مشكلة التمويل؟",
+       "say": "Mein Vorschlag ist ein Fonds, in den alle profitierenden Grundstücke einzahlen. Wer von Kühlung profitiert, beteiligt sich an den Kosten. In zwei Städten wird das bereits erprobt, die Ergebnisse sind vielversprechend.",
+       "opts": [
+        "صندوق كتشارك فيه العقارات المستفيدة",
+        "زيادة الضرائب على الساكنة",
+        "تبرعات"
+       ],
+       "a": 0,
+       "why": "ein Fonds, in den alle profitierenden Grundstücke einzahlen.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "9. شنو كيقول على تجربة إزالة الشجر؟",
+       "say": "Ein warnendes Beispiel: Eine Stadt hat in den neunziger Jahren aus Sicherheitsgründen mehrere hundert Straßenbäume gefällt. Die Temperaturen in diesen Straßen stiegen, und die Renovierung der Fassaden wurde teurer. Heute pflanzt dieselbe Stadt wieder.",
+       "opts": [
+        "الحرارة طلعات والصيانة غلات، ودابا عاودو غرسو",
+        "ما وقع والو",
+        "المدينة ما عاودتش تغرس"
+       ],
+       "a": 0,
+       "why": "Temperaturen stiegen + Fassaden teurer + pflanzt wieder.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      },
+      {
+       "q": "10. شنو الخلاصة ديال المحاضرة؟",
+       "say": "Meine Schlussfolgerung: Bäume sind keine Dekoration, sondern Infrastruktur. Wer sie so behandelt wie eine Wasserleitung, also plant, finanziert und pflegt, spart an anderer Stelle ein Vielfaches.",
+       "opts": [
+        "الشجر بنية تحتية، ماشي ديكور",
+        "الشجر ديكور فقط",
+        "خاص نحيّدو الشجر من المدن"
+       ],
+       "a": 0,
+       "why": "Bäume sind keine Dekoration, sondern Infrastruktur.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer"
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schreiben — الكتابة",
+     "type": "write",
+     "minutes": 70,
+     "points": 48,
+     "teile": 1,
+     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. كتختار موضوع واحد من الجوج. خاصك تاخد بعين الاعتبار الجوج جمل المتناقضين اللي فالموضوع، وتناقشهم، وتقول موقفك. التصحيح كيتم على 4 معايير: Aufgabengerechtheit (واش جاوبتي على المطلوب)، Korrektheit (الصحة اللغوية)، Repertoire (الثروة اللغوية)، Kommunikative Gestaltung (البناء والتواصل).",
+     "tasks": [
+      {
+       "id": "c1-w1",
+       "title": "Aufgabe 1: Studiengebühren",
+       "prompt": "الموضوع: «Studiengebühren sind gerecht: Wer studiert, profitiert später vom höheren Einkommen und sollte sich an den Kosten beteiligen.» — «Bildung ist ein öffentliches Gut. Gebühren schließen genau die aus, die Bildung am dringendsten brauchen.»\n\nالمهمة: اكتب نصاً تناقش فيه الجوج جمل. تناول: (1) الحجة الاقتصادية ديال الجملة الأولى، (2) الحجة الاجتماعية ديال الجملة الثانية، (3) موازنة بيناتهم، (4) موقفك بالدليل. 350 كلمة على الأقل، بلا مقدمة طويلة، وبهيكل واضح.",
+       "model": "Die Frage nach Studiengebühren wird seit Jahren mit denselben Argumenten geführt, und selten mit Blick auf die Folgen. Beide Positionen enthalten einen richtigen Kern, und beide übersehen einen Teil der Wirklichkeit.\n\nFür Gebühren spricht zunächst ein naheliegendes Argument: Wer von einem Abschluss finanziell profitiert, kann an den Kosten beteiligt werden. Tatsächlich verdienen Akademikerinnen und Akademiker im Durchschnitt mehr als Beschäftigte ohne Abschluss. Der Vorteil entsteht allerdings nicht am Tag der Immatrikulation, sondern über ein ganzes Berufsleben, und er ist nicht für alle Fächer gleich. Wer Lehramt studiert, wird kaum in den Genuss der Einkommensvorteile kommen, die das Argument voraussetzt.\n\nGegen Gebühren spricht ein ebenso einfaches Argument: Sie wirken nicht auf die, die es sich leisten können, sondern auf die, die kalkulieren müssen. Untersuchungen aus Ländern mit hohen Gebühren zeigen, dass die Studierendenzahl insgesamt nicht sinkt, wohl aber der Anteil derer, deren Eltern nicht studiert haben. Die soziale Selektion geschieht also nicht durch Leistung, sondern durch Herkunft.\n\nIn der Abwägung ist für mich entscheidend, dass die beiden Argumente nicht gleich schwer wiegen. Der fiskalische Nutzen von Gebühren ist begrenzt: Sie decken in den meisten Modellen einen kleinen Teil der tatsächlichen Kosten. Der gesellschaftliche Schaden einer verschlossenen Tür ist dagegen dauerhaft, weil er sich über Generationen fortschreibt.\n\nDeshalb halte ich eine Beteiligung für vertretbar, aber nicht als Einstiegshürde, sondern nachgelagert: Wer nach dem Abschluss ein hohes Einkommen erzielt, kann einen Beitrag leisten; wer nicht, zahlt nicht. Damit bleibt der Zugang offen, und die Finanzierung folgt dem Vorteil. Der Vorschlag ist nicht spektakulär, aber er hält beide Argumente aus.",
+       "redemittel": [
+        "Die Frage nach ... wird seit Jahren geführt.",
+        "Für ... spricht zunächst ein naheliegendes Argument:",
+        "Gegen ... spricht ein ebenso einfaches Argument:",
+        "Tatsächlich zeigt sich, dass ...",
+        "In der Abwägung ist für mich entscheidend, dass ...",
+        "Deshalb halte ich ... für vertretbar, aber ...",
+        "Damit bleibt ... offen, und ... folgt ..."
+       ],
+       "teil": 1,
+       "teilTitle": "Erörterung",
+       "points": 48
+      },
+      {
+       "id": "c1-w2",
+       "title": "Aufgabe 2: Anwesenheitspflicht",
+       "prompt": "الموضوع: «Anwesenheitspflicht in Seminaren ist pädagogisch sinnvoll: Lernen braucht Austausch, und Austausch braucht Anwesenheit.» — «Wer studiert, ist erwachsen. Eine Pflicht ersetzt keine Motivation und vertreibt die, die arbeiten müssen.»\n\nالمهمة: اكتب نصاً تناقش فيه الجوج جمل. تناول: (1) فائدة الحضور للتعلم، (2) وضع الطلبة اللي كيخدمو، (3) البدائل الممكنة، (4) موقفك. 350 كلمة على الأقل.",
+       "model": "Die Anwesenheitspflicht ist ein Thema, bei dem beide Seiten recht haben und beide Seiten zu weit gehen. Wer sie abschafft, verliert Seminare; wer sie starr handhabt, verliert Studierende.\n\nFür die Pflicht spricht, dass Lernen in Gruppen nicht durch Lesen ersetzt werden kann. Ein Seminar lebt von Einwänden, von Nachfragen, von der Erfahrung, dass eine eigene Position nicht standhält. Wer fehlt, fehlt nicht nur sich selbst, sondern der Gruppe: Die Diskussion wird ärmer, und die anderen tragen die Kosten der Abwesenheit mit. Zahlreiche Untersuchungen zeigen zudem, dass die Prüfungsergebnisse mit der Teilnahme zusammenhängen.\n\nGegen die Pflicht spricht, dass sie ein Problem löst, das sie nicht kennt. Ein erheblicher Teil der Studierenden arbeitet regelmäßig, viele in Schichten. Eine Pflicht, die keine Rücksicht nimmt, trifft nicht die Bequemen, sondern die, die ohnehin wenig Zeit haben. Hinzu kommt ein pädagogisches Argument: Wer nur wegen einer Liste kommt, stört die Diskussion mehr, als er beiträgt.\n\nEntscheidend ist deshalb nicht die Pflicht, sondern ihre Gestaltung. Sinnvoll wären Regeln, die Anwesenheit verlangen, aber Ausnahmen vorsehen: eine begrenzte Zahl entschuldigter Termine, Ersatzleistungen für die, die arbeiten müssen, und klare Konsequenzen, die nicht im ersten Semester alle überraschen.\n\nMein Vorschlag ist daher eine Pflicht mit Spielraum. Sie erhält, was das Seminar braucht, und verlangt von den Lehrenden, was sie ohnehin leisten sollten: die Gruppe im Blick zu behalten. Eine starre Regel wäre einfacher zu verwalten, aber sie würde genau die ausschließen, deren Studium ohnehin schwieriger ist.",
+       "redemittel": [
+        "Beide Seiten haben recht und beide Seiten gehen zu weit.",
+        "Für ... spricht, dass ...",
+        "Gegen ... spricht, dass ...",
+        "Hinzu kommt ein weiteres Argument:",
+        "Entscheidend ist deshalb nicht ..., sondern ...",
+        "Sinnvoll wären Regeln, die ..., aber ...",
+        "Mein Vorschlag ist daher ..."
+       ],
+       "teil": 1,
+       "teilTitle": "Erörterung",
+       "points": 48
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Sprechen — المحادثة",
+     "type": "speak",
+     "minutes": 16,
+     "points": 48,
+     "teile": 2,
+     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة (زواج). Teil 1A: Präsentation على موضوع من جوج (6 نقط). Teil 1B: تلخيص عرض الشريك + أسئلة (4 نقط). Teil 2: مناقشة اقتباس (6 نقط). و32 نقطة على الجودة اللغوية فالمجموع. هنا تدريب: سمع النموذج، من بعد عاود بصوتك وقارن.",
+     "tasks": [
+      {
+       "id": "c1-s1a",
+       "title": "Teil 1A: Präsentation — Stadt und Hitze",
+       "prompt": "الموضوع: «Städte müssen sich an Hitze anpassen. Wie kann das gelingen?»\n\nقدم عرض من 3 دقايق بهاد الهيكل: (1) تقديم الموضوع وعلاش مهم، (2) جوج ولا ثلاثة حلول مع مثال لكل واحد، (3) تقييم: شنو واقعي وشنو صعيب، (4) خاتمة بجملة وحدة. بلا قراءة من ورقة. 3 دقايق تقريباً.",
+       "model": "Ich möchte über die Anpassung von Städten an Hitze sprechen. Das Thema betrifft uns alle, weil zwei Drittel der Europäer in Städten leben und die Zahl der Hitzetage seit den achtziger Jahren deutlich zugenommen hat. Besonders betroffen sind ältere Menschen, kleine Kinder und alle, die im Freien arbeiten.\n\nIch sehe drei Ansätze. Erstens die Begrünung: Bäume kühlen durch Verdunstung, nicht nur durch Schatten. In einer Stadt, die ich gut kenne, wurde eine Straße mit Bäumen bepflanzt, und die Temperatur sank messbar. Zweitens die Entsiegelung: Wo Asphalt durch Rasen oder Kies ersetzt wird, kann Regen versickern, und die Fläche heizt sich weniger auf. Drittens die Organisation des Alltags: Öffnungszeiten von Schwimmbädern, kühle Räume für alte Menschen, angepasste Arbeitszeiten.\n\nRealistisch ist die Begrünung dort, wo Platz und Geld vorhanden sind; sie wirkt aber erst nach Jahren, weil junge Bäume Pflege brauchen. Entsiegelung ist billiger, stößt aber auf Widerstand, weil Parkplätze wegfallen. Die organisatorischen Maßnahmen sind sofort möglich und kosten wenig, aber sie verändern die Stadt nicht.\n\nMein Fazit: Keine Maßnahme reicht allein. Wer nur pflanzt und nicht pflegt, verliert die Bäume nach fünf Jahren; wer nur organisiert, verschiebt das Problem. Entscheidend ist ein Plan, der über Jahrzehnte gilt, nicht ein Projekt für ein Jahr.",
+       "redemittel": [
+        "Ich möchte über ... sprechen.",
+        "Das Thema betrifft uns alle, weil ...",
+        "Ich sehe drei Ansätze.",
+        "Erstens ... Zweitens ... Drittens ...",
+        "Realistisch ist ... dort, wo ...",
+        "Mein Fazit: Keine Maßnahme reicht allein.",
+        "Entscheidend ist ..., nicht ..."
+       ],
+       "teil": 1,
+       "teilTitle": "Präsentation",
+       "points": 6
+      },
+      {
+       "id": "c1-s1b",
+       "title": "Teil 1B: Zusammenfassung und Anschlussfragen",
+       "prompt": "بعد ما تسالي الشريك ديالك العرض ديالو: لخص أهم 3 نقط فـ30 ثانية، من بعد سول سؤالين حقيقيين (ماشي سؤال ديال الاختبار): واحد على التفاصيل وواحد على التقييم.\n\nمثال على الشكل: «Du hast drei Maßnahmen genannt. Die zweite, die Entsiegelung, hast du als billig bezeichnet. Wie hoch wären die Kosten für eine ganze Straße?»",
+       "model": "Du hast über die Anpassung von Städten an Hitze gesprochen und drei Ansätze genannt: Begrünung, Entsiegelung und organisatorische Maßnahmen. Du hast betont, dass Begrünung langfristig wirkt, Entsiegelung auf Widerstand stößt und organisatorische Maßnahmen schnell umsetzbar sind. Dein Fazit war, dass ein langfristiger Plan nötig ist. — Zwei Fragen: Erstens, du hast gesagt, Bäume kühlen vor allem durch Verdunstung. Wie viel Wasser braucht eine Straße mit zwanzig Bäumen pro Tag? Zweitens, du hast die organisatorischen Maßnahmen als wenig wirksam bezeichnet. Würdest du sie trotzdem empfehlen, und wenn ja, für welche Gruppen zuerst?",
+       "redemittel": [
+        "Du hast über ... gesprochen und ... genannt.",
+        "Du hast betont, dass ...",
+        "Dein Fazit war, dass ...",
+        "Zwei Fragen: Erstens ..., zweitens ...",
+        "Wie würdest du ... einschätzen?",
+        "Für welche Gruppen zuerst?"
+       ],
+       "teil": 1,
+       "teilTitle": "Zusammenfassung und Anschlussfragen",
+       "points": 4
+      },
+      {
+       "id": "c1-s2",
+       "title": "Teil 2: Diskussion — Zitat",
+       "prompt": "الجملة للمناقشة: «Niemand kann einem anderen das Denken abnehmen; man kann ihm nur die Gelegenheit geben, es zu üben.»\n\nناقش: (1) شنو كيعني الاقتباس فسياق الجامعة، (2) واش صحيح دايماً، (3) شنو كيقول على دور الأستاذ، (4) ختم بموقف واضح. خد 3-4 دقايق مع الشريك.",
+       "model": "Die Aussage behauptet, Denken lasse sich nicht übertragen; möglich sei nur, jemandem die Gelegenheit zu geben, es selbst zu üben. Auf die Universität übertragen heißt das: Vorlesungen können Wissen vermitteln, aber Verstehen entsteht erst, wenn jemand selbst nachdenkt.\n\nIch halte den ersten Teil für zu streng formuliert. Man kann sehr wohl etwas lehren: Eine Grammatikregel, ein Rechenverfahren, eine Methode. Was man nicht lehren kann, ist die Einsicht, warum die Regel gilt. Und genau dort setzt der zweite Teil des Zitats an, und dort hat es recht.\n\nFür die Rolle der Lehrenden folgt daraus eine Verschiebung: weniger Vortrag, mehr Aufgaben, mehr Fragen, mehr Fehler, aus denen gelernt wird. Das ist anstrengender als Vorlesen, und es lässt sich schlechter messen.\n\nMein Schluss: Die Aussage ist keine Didaktik, sondern eine Warnung. Wer glaubt, Wissen lasse sich übertragen wie Wasser in ein Glas, wird enttäuscht. Wer glaubt, man müsse nur entdecken lassen, wird auch enttäuscht. Gute Lehre liegt dazwischen: Sie gibt ein Gerüst und lässt dann los.",
+       "redemittel": [
+        "Die Aussage behauptet, ...",
+        "Auf die Universität übertragen heißt das: ...",
+        "Ich halte den ersten Teil für übertrieben.",
+        "Was man nicht lehren kann, ist ...",
+        "Daraus folgt für die Rolle der Lehrenden ...",
+        "Mein Schluss: ... ist keine Didaktik, sondern eine Warnung.",
+        "Gute Lehre liegt dazwischen: ..."
+       ],
+       "teil": 2,
+       "teilTitle": "Diskussion",
+       "points": 6
+      }
+     ]
+    }
+   ]
   }
  ],
  "notice": "النماذج ديالنا مبنية على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقط)، ولكنها ماشي امتحانات telc وماشي مواد ديال telc. كل الأسئلة مكتوبة عندنا. النقط كتحسب على الأجزاء الموضوعية (Hören و Lesen)، والكتابة والمحادثة كتقارنهم بنموذج جواب."

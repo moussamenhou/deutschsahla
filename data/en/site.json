@@ -1,9 +1,18 @@
 {
  "name": "ألمانيتي",
  "nameEn": "Almaniti English",
- "tagline": "الإنجليزية A1 — بالعربية، وبمستوى واحد كامل.",
+ "tagline": "الإنجليزية A1 و A2 و B1 — بالعربية، وبمحتوى مكتوب كامل.",
  "whatsapp": "212639766974",
  "whatsappText": "سلام، بغيت معلومات على الإنجليزية فـ ألمانيتي.",
- "premium": {"price": 199, "currency": "درهم", "period": "السنة", "status": "soon"},
- "levels": ["en-a1"]
+ "premium": {
+  "price": 199,
+  "currency": "درهم",
+  "period": "السنة",
+  "status": "soon"
+ },
+ "levels": [
+  "en-a1",
+  "en-a2",
+  "en-b1"
+ ]
 }

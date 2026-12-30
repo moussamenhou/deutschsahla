@@ -1,0 +1,504 @@
+{
+ "id": "c1-m01",
+ "lessons": [
+  {
+   "id": "c1-m01-l1",
+   "title": "Nominalisierung: الفعل اللي كيولي اسم",
+   "de": "Nominalisierung: vom Verb zum Nomen",
+   "minutes": 22,
+   "goals": [
+    "تعرف كيفاش كتتحول الأفعال لأسماء فالألمانية الرسمية، وشنو كتربح وشنو كتخسر",
+    "تستعمل الأسماء ديال الفعل مع حروف الجر الصحيحة: bei, nach, unter, durch, zur",
+    "تفرّق بين جملة اسمية ثقيلة وجملة فعلية واضحة، وتختار على حساب النص"
+   ],
+   "vocab": [
+    {
+     "de": "die Durchführung",
+     "ar": "التنفيذ، الإجراء",
+     "pl": "die Durchführungen",
+     "ex": "Die Durchführung der Studie übernahm ein externes Institut.",
+     "exAr": "تنفيذ الدراسة تولاه معهد خارجي."
+    },
+    {
+     "de": "die Berücksichtigung",
+     "ar": "المراعاة، الأخذ بعين الاعتبار",
+     "pl": "die Berücksichtigungen",
+     "ex": "Unter Berücksichtigung aller Kosten bleibt ein Defizit.",
+     "exAr": "مع مراعاة جميع التكاليف، كيبقى عجز."
+    },
+    {
+     "de": "die Zunahme",
+     "ar": "الزيادة، التزايد",
+     "pl": "die Zunahmen",
+     "ex": "Die Zunahme der Mieten belastet viele Haushalte.",
+     "exAr": "الزيادة فالكري كتثقل على بزاف من الأسر."
+    },
+    {
+     "de": "die Erhebung",
+     "ar": "جمع البيانات، الاستقصاء",
+     "pl": "die Erhebungen",
+     "ex": "Die Daten stammen aus einer Erhebung von 2024.",
+     "exAr": "البيانات جاية من استقصاء ديال 2024."
+    },
+    {
+     "de": "die Voraussetzung",
+     "ar": "الشرط المسبق",
+     "pl": "die Voraussetzungen",
+     "ex": "Eine abgeschlossene Ausbildung ist die Voraussetzung für die Stelle.",
+     "exAr": "تكوين مكمّل هو الشرط المسبق للخدمة."
+    },
+    {
+     "de": "die Senkung",
+     "ar": "التخفيض",
+     "pl": "die Senkungen",
+     "ex": "Eine Senkung der Emissionen ist dringend erforderlich.",
+     "exAr": "تخفيض الانبعاثات ضروري بشكل مستعجل."
+    },
+    {
+     "de": "die Auseinandersetzung",
+     "ar": "التعامل مع، النقاش، المواجهة",
+     "pl": "die Auseinandersetzungen",
+     "ex": "Die Auseinandersetzung mit dem Text fiel den Studierenden schwer.",
+     "exAr": "التعامل مع النص كان صعيب على الطلبة."
+    },
+    {
+     "de": "das Bestreben",
+     "ar": "السعي، المجهود",
+     "pl": "die Bestrebungen",
+     "ex": "Ihr Bestreben, alles zu kontrollieren, lähmt das Team.",
+     "exAr": "السعي ديالها باش تتحكم فكل شي كيشلّق الفريق."
+    }
+   ],
+   "grammar": {
+    "title": "Nominalisierung: كيفاش الفعل كيولي اسم",
+    "body": "الألمانية الرسمية كتحب الأسماء. عوض ما تقول «Das Institut hat die Studie durchgeführt»، كتقول «Die Durchführung der Studie erfolgte durch das Institut». هاد الشي كيسمّى Nominalstil. الفعل كيتحول لاسم بـ -ung (durchführen ← die Durchführung)، ولا بـ -heit/-keit (frei ← die Freiheit)، ولا بالمصدر المكبّر (das Lesen)، ولا كلمة جديدة (zunehmen ← die Zunahme). المهم: الاسم الجديد كياخد حروف جر خاصة بيه. bei + Dativ معناها «فوقت»، nach + Dativ معناها «من بعد»، unter + Dativ معناها «مع مراعاة»، durch + Akkusativ معناها «عن طريق»، وzur + Dativ معناها «باش». والاسم كياخد Genitiv: die Durchführung der Studie، die Zunahme der Mieten.",
+    "table": {
+     "cols": [
+      "الفعل",
+      "الاسم",
+      "كيفاش كيتستعمل"
+     ],
+     "rows": [
+      [
+       "durchführen",
+       "die Durchführung",
+       "die Durchführung der Studie (Genitiv)"
+      ],
+      [
+       "untersuchen",
+       "die Untersuchung",
+       "bei der Untersuchung (فوقت الفحص)"
+      ],
+      [
+       "zunehmen",
+       "die Zunahme",
+       "eine Zunahme um fünf Prozent"
+      ],
+      [
+       "sich weigern",
+       "die Weigerung",
+       "die Weigerung, den Vertrag zu unterschreiben"
+      ],
+      [
+       "berücksichtigen",
+       "die Berücksichtigung",
+       "unter Berücksichtigung aller Kosten"
+      ],
+      [
+       "erheben",
+       "die Erhebung",
+       "nach der Erhebung der Daten"
+      ],
+      [
+       "bestehen auf",
+       "das Bestehen auf",
+       "das Bestehen auf einer schriftlichen Bestätigung"
+      ]
+     ]
+    },
+    "tip": "الأسلوب الاسمي ماشي غير تبديل الكلمة: خاص الفاعل يبقى باين. «Die Durchführung erfolgte» ما كتقولش شكون دار. إلا كان الفاعل مهم، رجّع الفعل: «Das Institut führte die Durchführung durch» ماشي مزيانة، ولكن «Das Institut führte die Befragung durch» مزيانة.",
+    "examples": [
+     {
+      "de": "Nach Abschluss der Prüfung erfolgt die Bekanntgabe der Ergebnisse.",
+      "ar": "من بعد إتمام الامتحان كيتعلن على النتائج."
+     },
+     {
+      "de": "Unter Berücksichtigung der aktuellen Lage halten wir eine Verschiebung für sinnvoll.",
+      "ar": "مع مراعاة الوضع الحالي، كنشوفو أن التأجيل معقول."
+     },
+     {
+      "de": "Die Zunahme der Studierendenzahl erfordert zusätzliche Räume.",
+      "ar": "الزيادة فعدد الطلبة كتطلب قاعات زايدة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Hast du den Abschnitt zur Erhebung schon überarbeitet?",
+     "ar": "واش عاودتي كتبتي الجزء ديال جمع البيانات؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, aber ich fürchte, der Nominalstil macht den Text unlesbar. Vier Substantive in einem Satz sind zu viel.",
+     "ar": "إيه، ولكن كنخاف أن الأسلوب الاسمي كيخلي النص ما يتقراش. ربعة ديال الأسماء فجملة وحدة بزاف."
+    },
+    {
+     "who": "Anna",
+     "de": "Das stimmt. Die Durchführung der Befragung durch ein externes Institut erwähnen wir trotzdem dreimal.",
+     "ar": "صحيح. تنفيذ الاستقصاء من طرف معهد خارجي كنذكروه ثلاث مرات واخا هكاك."
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann formuliere ich das verbal um: Das Institut führte die Befragung im März durch.",
+     "ar": "إذن غادي نبدلها بصيغة فعلية: المعهد دار الاستقصاء فمارس."
+    },
+    {
+     "who": "Anna",
+     "de": "Gut. Achte aber darauf, dass der Bericht sachlich bleibt, sonst wirkt er wie ein Blogbeitrag.",
+     "ar": "مزيان. ولكن رد بالك يبقى التقرير موضوعي، وإلا كيبان بحال شي مقال ديال بلوغ."
+    },
+    {
+     "who": "Youssef",
+     "de": "Einverstanden. Ich schicke dir die Fassung bis morgen, damit wir sie gemeinsam prüfen können.",
+     "ar": "متافق. غادي نصيفط ليك النسخة حتى لغدا باش نراجعوها بجوج."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Wer in Deutschland einen Antrag stellt, kennt das Problem: Die Sprache der Verwaltung ist eine Sprache der Substantive. Aus «wir prüfen den Antrag» wird «die Prüfung des Antrags», aus «wir entscheiden später» wird «eine Entscheidung bleibt vorbehalten». Verwaltungsfachleute verteidigen diese Form: Sie mache Texte eindeutig und für alle Sachbearbeiter gleich lesbar. Bürgerinitiativen sehen das anders. Eine Untersuchung des Bundesverwaltungsamts aus dem Jahr 2023 zeigt, dass Antragstellende Formulare mit vielen Nominalisierungen deutlich häufiger falsch ausfüllen und öfter nachfragen. Die Autorinnen empfehlen deshalb, nicht die Fachbegriffe zu ersetzen, sondern die Satzstruktur zu vereinfachen: ein Vorgang, ein Verb, ein Satz.» — شنو كتوصي الدراسة؟",
+     "opts": [
+      "يبدلو المصطلحات التقنية بكلمات عامية",
+      "يبسطو بنية الجملة ويحافظو على المصطلحات",
+      "يلغيو الاستمارات الورقية"
+     ],
+     "a": 1,
+     "why": "النص كيقول بوضوح: nicht die Fachbegriffe zu ersetzen, sondern die Satzstruktur zu vereinfachen."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة فيها Nominalstil؟",
+     "opts": [
+      "Die Kommission prüfte den Vorschlag im Frühjahr.",
+      "Die Prüfung des Vorschlags durch die Kommission erfolgte im Frühjahr.",
+      "Die Kommission hat den Vorschlag geprüft."
+     ],
+     "a": 1,
+     "why": "الفعل prüfen ولّى اسم die Prüfung، والفاعل ولّى فـGenitiv مع durch."
+    },
+    {
+     "type": "fill",
+     "q": "Die ___ (durchführen) der Befragung übernahm ein externes Institut.",
+     "a": "Durchführung",
+     "why": "من الفعل durchführen كيطلع الاسم die Durchführung، وهنا فحالة Nominativ."
+    },
+    {
+     "type": "fill",
+     "q": "___ Berücksichtigung aller Kosten bleibt ein Defizit von zwei Millionen.",
+     "a": "Unter",
+     "why": "التعبير الثابت هو unter Berücksichtigung + Genitiv."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة باش تكون Nominalstil صحيح:",
+     "a": "Die Zunahme der Mieten zwingt viele Familien zum Umzug."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو المشكل اللي كيقول عليه المتكلم؟",
+     "say": "Nach Abschluss des Verfahrens erfolgt die Bekanntgabe der Entscheidung. Eine Begründung der Ablehnung ist nicht vorgesehen. Betroffene können innerhalb eines Monats Widerspruch einlegen.",
+     "opts": [
+      "القرار كيتعلن بلا تعليل، والإنسان خاصو يعترض فشهر",
+      "القرار كيتعلن مع تعليل مفصل",
+      "ما كاينش إمكانية للاعتراض"
+     ],
+     "a": 0,
+     "why": "النص كيقول: eine Begründung ist nicht vorgesehen، والاعتراض فشهر واحد."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "من الفعل entscheiden، أشمن اسم صحيح؟",
+     "opts": [
+      "die Entscheidung",
+      "die Entscheid",
+      "das Entscheidenheit"
+     ],
+     "a": 0,
+     "why": "اللاحقة -ung كتعطي die Entscheidung."
+    },
+    {
+     "type": "mcq",
+     "q": "«bei der Untersuchung» معناها:",
+     "opts": [
+      "من بعد الفحص",
+      "فوقت الفحص",
+      "بدون فحص"
+     ],
+     "a": 1,
+     "why": "bei + Dativ كتعني فوقت وقوع الشي."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن حرف جر كيمشي مع Berücksichtigung؟",
+     "opts": [
+      "mit",
+      "unter",
+      "auf"
+     ],
+     "a": 1,
+     "why": "unter Berücksichtigung + Genitiv."
+    }
+   ]
+  },
+  {
+   "id": "c1-m01-l2",
+   "title": "Nominalstil نرجعوه verbal",
+   "de": "Nominalstil in Verbalstil umschreiben",
+   "minutes": 23,
+   "goals": [
+    "تحول الجمل الاسمية الثقيلة لجمل فعلية بلا ما تخسر المعنى",
+    "تعرف Funktionsverbgefüge بحال zur Anwendung kommen وكيفاش ترجعو فعل واحد",
+    "تعرف وين خاصك تخلي Nominalstil حيت كيخدم النص ماشي كيضرّو"
+   ],
+   "vocab": [
+    {
+     "de": "das Verfahren",
+     "ar": "المسطرة، الطريقة، الإجراء",
+     "pl": "die Verfahren",
+     "ex": "Das Verfahren wurde 2024 vereinfacht.",
+     "exAr": "المسطرة تبسطات فـ2024."
+    },
+    {
+     "de": "der Vorgang",
+     "ar": "العملية، الواقعة",
+     "pl": "die Vorgänge",
+     "ex": "Der Vorgang ist im System dokumentiert.",
+     "exAr": "العملية موثقة فالنظام."
+    },
+    {
+     "de": "erfolgen",
+     "ar": "يتم، يقع",
+     "pl": "",
+     "ex": "Die Auszahlung erfolgt innerhalb von zehn Tagen.",
+     "exAr": "الأداء كيتم فخلال عشر أيام."
+    },
+    {
+     "de": "vorsehen",
+     "ar": "ينص على، كيخطط ل",
+     "pl": "",
+     "ex": "Der Vertrag sieht eine Kündigungsfrist von drei Monaten vor.",
+     "exAr": "العقد كينص على أجل إشعار بثلاثة شهور."
+    },
+    {
+     "de": "die Stellungnahme",
+     "ar": "الرأي المكتوب، البيان",
+     "pl": "die Stellungnahmen",
+     "ex": "Die Behörde hat eine Stellungnahme angekündigt.",
+     "exAr": "الإدارة علنات أنها غادي تعطي رأيها المكتوب."
+    },
+    {
+     "de": "die Begründung",
+     "ar": "التعليل",
+     "pl": "die Begründungen",
+     "ex": "Ohne Begründung ist der Bescheid angreifbar.",
+     "exAr": "بلا تعليل، القرار كيتعرض للطعن."
+    },
+    {
+     "de": "in Frage stellen",
+     "ar": "يشكك ف، كيطرح للسؤال",
+     "pl": "",
+     "ex": "Die neuen Zahlen stellen die bisherige Annahme in Frage.",
+     "exAr": "الأرقام الجديدة كتشكك فالفكرة اللي كانت."
+    },
+    {
+     "de": "zur Anwendung kommen",
+     "ar": "كيتطبق، كيتستعمل",
+     "pl": "",
+     "ex": "Die Regelung kommt erst ab Januar zur Anwendung.",
+     "exAr": "هاد التنظيم كيتطبق غير من يناير."
+    }
+   ],
+   "grammar": {
+    "title": "من الاسم للفعل: أدوات التحويل",
+    "body": "التحويل كيتم بأربع حركات. الأولى: Funktionsverbgefüge كيتفكّ: «zur Anwendung kommen» كتولي «angewendet werden»، و«Berücksichtigung finden» كتولي «berücksichtigt werden». الثانية: اسم + sein/erfolgen كتولي فعل فالمبني للمعلوم ولا للمجهول: «Die Prüfung erfolgt durch die Behörde» ← «Die Behörde prüft». الثالثة: حرف جر + مصدر كيولي جملة بـdass ولا بـwenn: «unter der Voraussetzung, dass ...» ← «wenn ...». الرابعة: Genitiv المزدوج كيتفكك: «die Ablehnung des Antrags durch die Behörde» ← «dass die Behörde den Antrag abgelehnt hat». ولكن ماشي كل اسم خاصو يتفك. فالنص العلمي، الاسم كيخدم كمرجع: «Diese Entscheidung» كترجع لنقطة سابقة بلا ما تعاودها. حيّد غير الأسماء اللي كتخفي الفاعل ولا كتكدّس ثلاث ولا ربعة فجملة وحدة.",
+    "table": {
+     "cols": [
+      "الأسلوب الاسمي",
+      "الأسلوب الفعلي",
+      "شنو وقع"
+     ],
+     "rows": [
+      [
+       "Die Prüfung des Antrags erfolgt durch die Behörde.",
+       "Die Behörde prüft den Antrag.",
+       "الفاعل رجع باين"
+      ],
+      [
+       "Das Verfahren kam zur Anwendung.",
+       "Das Verfahren wurde angewendet.",
+       "Funktionsverbgefüge تفكّ"
+      ],
+      [
+       "Die Berücksichtigung der Frist ist erforderlich.",
+       "Die Frist muss berücksichtigt werden.",
+       "اسم + sein ولّى modal + Passiv"
+      ],
+      [
+       "Unter der Voraussetzung, dass alle zustimmen, ...",
+       "Wenn alle zustimmen, ...",
+       "حرف جر + dass ولّى wenn"
+      ],
+      [
+       "die Ablehnung des Antrags durch die Behörde",
+       "dass die Behörde den Antrag abgelehnt hat",
+       "Genitiv + durch ولّى جملة"
+      ],
+      [
+       "Es besteht die Möglichkeit der Verlängerung.",
+       "Der Vertrag kann verlängert werden.",
+       "اسم مجرد ولّى modal"
+      ]
+     ]
+    },
+    "tip": "ما تحولش كلشي. النص اللي كيبدل كل اسم بجملة كيولي طويل ومقطّع. القاعدة العملية: كل جملة فيها زوج أسماء مجردة ولا أكثر = عاود صيغها. وجملة فيها اسم واحد كمرجع = خليها.",
+    "examples": [
+     {
+      "de": "Nach der Prüfung des Antrags erfolgt die Mitteilung der Entscheidung.",
+      "ar": "من بعد فحص الطلب كيتم الإعلان على القرار."
+     },
+     {
+      "de": "Wenn die Frist berücksichtigt wird, kann das Verfahren fortgesetzt werden.",
+      "ar": "إلا تراعات المدة، المسطرة تقدر تكمل."
+     },
+     {
+      "de": "Die Regelung kommt erst zur Anwendung, wenn der Vertrag unterschrieben ist.",
+      "ar": "التنظيم كيتطبق غير منين يتسنا العقد."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Leiterin",
+     "de": "Herr El Amrani, dieser Absatz ist unverständlich. Was steht da genau?",
+     "ar": "السيد العمراني، هاد الفقرة ما كتفهمش. شنو مكتوب فيها بالضبط؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Wörtlich: Die Berücksichtigung der Fristen erfolgt durch die zuständige Stelle nach Eingang der Unterlagen.",
+     "ar": "حرفياً: مراعاة الآجال كتتم من طرف الجهة المختصة من بعد توصل الوثائق."
+    },
+    {
+     "who": "Leiterin",
+     "de": "Das heißt: Die Stelle prüft die Fristen, sobald die Unterlagen da sind. Warum schreiben Sie das nicht so?",
+     "ar": "يعني: الجهة كتراجع الآجال منين توصل الوثائق. علاش ما كتكتبهاش هكاك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Weil der Nominalstil offizieller wirkt. Aber ich sehe ein, dass er hier den Leser im Stich lässt.",
+     "ar": "حيت الأسلوب الاسمي كيبان أكثر رسمية. ولكن كنعترف أنه هنا كيخلي القارئ تايه."
+    },
+    {
+     "who": "Leiterin",
+     "de": "Behalten Sie die Fachbegriffe, aber bauen Sie die Sätze um. Und streichen Sie das Funktionsverbgefüge in Zeile vier.",
+     "ar": "خلي المصطلحات التقنية، ولكن عاود بناء الجمل. وحيّد التعبير الاسمي اللي فالسطر الرابع."
+    },
+    {
+     "who": "Youssef",
+     "de": "Mache ich. Ich schicke Ihnen die Neufassung heute Abend, damit die Frist gewahrt bleibt.",
+     "ar": "غادي نديرها. غادي نصيفط ليك النسخة الجديدة هاد الليلة باش يتحافظ على الأجل."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Die Debatte über die Sprache der Wissenschaft wird seit Jahren mit Vehemenz geführt. Auf der einen Seite stehen jene, die im Nominalstil ein Werkzeug der Präzision sehen: Wer von der Erhebung der Daten spricht, unterscheide sauber zwischen Tätigkeit und Ergebnis. Auf der anderen Seite mehren sich Stimmen, die darin eine Abschottung sehen. Eine Analyse von 300 Aufsätzen aus den Geisteswissenschaften ergab, dass Texte mit hoher Nominaldichte von Fachfremden zwar als kompetent, aber als deutlich weniger verständlich beurteilt wurden. Bemerkenswert ist der Befund, dass dieselben Leser die Aussagen solcher Texte seltener korrekt wiedergeben konnten. Die Autorinnen plädieren daher nicht für einen Verzicht auf Fachsprache, sondern für eine bewusste Mischung: Nominalstil dort, wo Begriffe gebündelt werden, Verbalstil dort, wo Zusammenhänge erklärt werden.» — شنو كتقترح التحليل؟",
+     "opts": [
+      "يتخلى العلماء على المصطلحات التقنية",
+      "يمزجو بين الأسلوبين حسب الوظيفة",
+      "يكتبو كلشي بالأسلوب الاسمي باش يبانو مختصين"
+     ],
+     "a": 1,
+     "why": "النص كيقول: nicht für einen Verzicht, sondern für eine bewusste Mischung."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة هي الترجمة الفعلية لـ«Das Verfahren kam am Montag zur Anwendung»؟",
+     "opts": [
+      "Das Verfahren wurde am Montag angewendet.",
+      "Das Verfahren kam am Montag an.",
+      "Das Verfahren wendet am Montag."
+     ],
+     "a": 0,
+     "why": "zur Anwendung kommen = angewendet werden."
+    },
+    {
+     "type": "fill",
+     "q": "Es besteht die ___ , den Vertrag um ein Jahr zu verlängern.",
+     "a": "Möglichkeit",
+     "why": "التعبير الثابت: es besteht die Möglichkeit, etwas zu tun."
+    },
+    {
+     "type": "fill",
+     "q": "Unter der ___ , dass alle zustimmen, verschieben wir den Termin.",
+     "a": "Voraussetzung",
+     "why": "unter der Voraussetzung, dass ... = بشرط أن ..."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة بالأسلوب الفعلي:",
+     "a": "Die zuständige Stelle prüft die Fristen nach Eingang der Unterlagen."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو المطلوب من المواطن؟",
+     "say": "Die Berücksichtigung der Fristen erfolgt ausschließlich durch die zuständige Stelle. Eine vorherige Kontrolle der Unterlagen durch die Antragstellenden ist nicht vorgesehen. Rückfragen sind erst nach Ablauf von vier Wochen möglich.",
+     "opts": [
+      "خاصو يراجع الوثائق قبل ما يصيفط",
+      "ما خاصوش يراجع، والمراجعة كتدار من بعد أربعة أسابيع",
+      "خاصو يعيط قبل ما يصيفط"
+     ],
+     "a": 1,
+     "why": "النص كيقول: eine vorherige Kontrolle ist nicht vorgesehen، والاتصال ممكن غير من بعد أربعة أسابيع."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«Berücksichtigung finden» كتعني:",
+     "opts": [
+      "يتلقى اعتبار",
+      "كيتستعمل",
+      "كيتبدل"
+     ],
+     "a": 1,
+     "why": "berücksichtigt werden = كيتستعمل / كيتاخد بعين الاعتبار."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن واحد ماشي Funktionsverbgefüge؟",
+     "opts": [
+      "zur Verfügung stellen",
+      "in Frage stellen",
+      "die Frage stellen"
+     ],
+     "a": 2,
+     "why": "die Frage stellen فعل عادي بمعنى طرح سؤال، ماشي تعبير اسمي."
+    },
+    {
+     "type": "mcq",
+     "q": "علاش كنخليو شي أسماء فالنص العلمي؟",
+     "opts": [
+      "حيت كيقصرو ويخدمو كمرجع",
+      "حيت كيخليو النص أصعب",
+      "حيت ما كاين بديل"
+     ],
+     "a": 0,
+     "why": "الاسم كيرجع لفكرة سابقة بلا ما تعاود الجملة كاملة."
+    }
+   ]
+  }
+ ]
+}

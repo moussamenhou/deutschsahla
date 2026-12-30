@@ -1,0 +1,499 @@
+{
+ "id": "c1-m06",
+ "lessons": [
+  {
+   "id": "c1-m06-l1",
+   "title": "Partizip كصفة: «القرار المتخذ»",
+   "de": "Partizip I und II als Adjektiv",
+   "minutes": 23,
+   "goals": [
+    "تفرّق بين Partizip I (كيدير) وPartizip II (كيتدار عليه) فالوصف",
+    "تفكك الـerweitertes Partizipialattribut وترجعو جملة نسبية",
+    "تستعمل هاد الشكل فالنصوص الرسمية والعلمية بلا ما تعقّد"
+   ],
+   "vocab": [
+    {
+     "de": "die Regelung",
+     "ar": "التنظيم، القرار التنظيمي",
+     "pl": "die Regelungen",
+     "ex": "Die 2024 beschlossene Regelung tritt im Juli in Kraft.",
+     "exAr": "التنظيم اللي تقرر ف2024 كيدخل حيز التنفيذ فيوليوز."
+    },
+    {
+     "de": "beschließen",
+     "ar": "يقرر",
+     "pl": "",
+     "ex": "Der Ausschuss beschloss die neue Fassung einstimmig.",
+     "exAr": "اللجنة قررت النسخة الجديدة بالإجماع."
+    },
+    {
+     "de": "zunehmend",
+     "ar": "بشكل متزايد",
+     "pl": "",
+     "ex": "Zunehmend strengere Auflagen erschweren den Bau.",
+     "exAr": "شروط أكثر صرامة بشكل متزايد كتصعب البناء."
+    },
+    {
+     "de": "die Maßnahme",
+     "ar": "الإجراء",
+     "pl": "die Maßnahmen",
+     "ex": "Die geplanten Maßnahmen greifen erst 2027.",
+     "exAr": "الإجراءات المخططة كتبدا غير ف2027."
+    },
+    {
+     "de": "betroffen",
+     "ar": "معني، متضرر",
+     "pl": "",
+     "ex": "Die betroffenen Familien erhalten eine Entschädigung.",
+     "exAr": "الأسر المعنية كتاخد تعويض."
+    },
+    {
+     "de": "umstritten",
+     "ar": "مثير للجدل",
+     "pl": "",
+     "ex": "Die seit Jahren umstrittene Regelung bleibt bestehen.",
+     "exAr": "التنظيم المثير للجدل من سنين باقي."
+    },
+    {
+     "de": "die Entwicklung",
+     "ar": "التطور",
+     "pl": "die Entwicklungen",
+     "ex": "Die zu beobachtende Entwicklung überrascht Fachleute.",
+     "exAr": "التطور اللي كيتلاحظ كيفاجئ المختصين."
+    },
+    {
+     "de": "nachhaltig",
+     "ar": "مستدام، عميق الأثر",
+     "pl": "",
+     "ex": "Eine nachhaltig wirkende Reform braucht Zeit.",
+     "exAr": "إصلاح بأثر مستدام كيحتاج وقت."
+    }
+   ],
+   "grammar": {
+    "title": "Partizip I وPartizip II فالوصف",
+    "body": "Partizip I = الفعل + d: lesend, steigend, zunehmend. كيعطي معنى نشيط ومتزامن: «der lesende Student» = الطالب اللي كيقرا دابا. Partizip II كيعطي معنى مكتمل ولا واقع على الاسم: «das gelesene Buch» = الكتاب المقروء. مع الأفعال المتعدية، Partizip II دايماً كتعني أن الاسم هو اللي وقع عليه الفعل: «die beschlossene Regelung» = التنظيم اللي تقرر. المشكل كيبدا منين كتزيد معطيات: «die von der Kommission im März nach langen Beratungen beschlossene Regelung» — هادشي هو erweitertes Partizipialattribut: كل المعطيات كتدخل بين الarticل والاسم. صحيح فالألمانية الرسمية، ولكن إلا زادت على أربع ولا خمس كلمات، القارئ كيتوه. الحل: رجعها جملة نسبية: «die Regelung, die von der Kommission im März nach langen Beratungen beschlossen wurde».",
+    "table": {
+     "cols": [
+      "الشكل",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Partizip I + Nomen",
+       "كيدير الفعل دابا",
+       "der steigende Bedarf"
+      ],
+      [
+       "Partizip II + Nomen",
+       "وقع عليه الفعل",
+       "der gestiegene Bedarf"
+      ],
+      [
+       "Partizip I + zu + Nomen",
+       "خاصو يتدار",
+       "die zu prüfenden Anträge"
+      ],
+      [
+       "Partizip II + von",
+       "الفاعل معروف",
+       "die von der Kommission geprüfte Zahl"
+      ],
+      [
+       "erweitertes Attribut",
+       "معطيات زايدة",
+       "die im März beschlossene neue Fassung"
+      ],
+      [
+       "تفكيك",
+       "جملة نسبية",
+       "die Fassung, die im März beschlossen wurde"
+      ]
+     ]
+    },
+    "tip": "«die zu prüfenden Anträge» = الطلبات اللي خاصها تتفاحص. و«die geprüften Anträge» = الطلبات اللي تفاحصات. زيد حرف واحد (zu) وكيتبدل المعنى كامل — هادي من أكثر الأخطاء اللي كتوقع فالنصوص الإدارية.",
+    "examples": [
+     {
+      "de": "Die zu erwartenden Kosten übersteigen den bewilligten Rahmen.",
+      "ar": "التكاليف المتوقعة كتفوت الإطار اللي تمت الموافقة عليه."
+     },
+     {
+      "de": "Die von der Kommission im März beschlossene Regelung tritt im Juli in Kraft.",
+      "ar": "التنظيم اللي قررتو اللجنة فمارس كيدخل حيز التنفيذ فيوليوز."
+     },
+     {
+      "de": "Die seit Jahren umstrittene Maßnahme wurde schließlich zurückgenommen.",
+      "ar": "الإجراء المثير للجدل من سنين تسحب فالأخير."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Gutachterin",
+     "de": "Dieser Satz ist korrekt, aber kaum lesbar: die von der Behörde im Rahmen des Verfahrens nach Prüfung aller Unterlagen getroffene Entscheidung.",
+     "ar": "هاد الجملة صحيحة، ولكن ما كتقراش: القرار اللي خداتو الإدارة فإطار المسطرة من بعد مراجعة جميع الوثائق."
+    },
+    {
+     "who": "Youssef",
+     "de": "Soll ich sie in einen Relativsatz umbauen?",
+     "ar": "واش نعاودها كجملة نسبية؟"
+    },
+    {
+     "who": "Gutachterin",
+     "de": "Ja, oder in zwei Sätze: Die Behörde hat alle Unterlagen geprüft. Danach traf sie ihre Entscheidung.",
+     "ar": "إيه، ولا فجوج جمل: الإدارة راجعت جميع الوثائق. من بعد خدات قرارها."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und wann ist das erweiterte Attribut trotzdem besser?",
+     "ar": "وإمتى كيبقى هاد الشكل أحسن واخا هكاك؟"
+    },
+    {
+     "who": "Gutachterin",
+     "de": "Wenn der Bezug eindeutig bleibt und das Attribut kurz ist: die im März beschlossene Fassung. Drei bis vier Wörter sind in Ordnung.",
+     "ar": "منين يبقى المرجع واضح والوصف قصير: النسخة اللي تقررت فمارس. من ثلاثة لأربعة كلمات مزيان."
+    },
+    {
+     "who": "Youssef",
+     "de": "Alles klar. Ich kürze die Attribute auf maximal vier Wörter und baue den Rest zu Relativsätzen um.",
+     "ar": "واضح. غادي نقصر الأوصاف على أربعة كلمات وغادي نحول الباقي لجمل نسبية."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Die in den vergangenen Jahren zunehmend kritisierte Praxis, Studienplätze vor allem nach Abiturnote zu vergeben, gerät unter Druck. Eine im Auftrag mehrerer Länder erstellte Studie kommt zu dem Ergebnis, dass die getroffene Auswahl zwar rechtlich zulässig, aber sozial selektiv wirkt. Die befragten Hochschulen verweisen auf fehlende Alternativen; die zu erwartenden Kosten neuer Verfahren seien erheblich. Bemerkenswert ist, dass die seit Jahren geforderte Öffnung für beruflich Qualifizierte bislang nicht umgesetzt wurde.» — شنو نتيجة الدراسة؟",
+     "opts": [
+      "الاختيار قانوني ولكن فيه انتقاء اجتماعي",
+      "الاختيار ممنوع قانونياً",
+      "الاختيار كافي وعدل"
+     ],
+     "a": 0,
+     "why": "النص: rechtlich zulässig, aber sozial selektiv."
+    },
+    {
+     "type": "mcq",
+     "q": "شنو الفرق بين «die zu prüfenden Anträge» و«die geprüften Anträge»؟",
+     "opts": [
+      "الأولى خاصها تتفاحص، والثانية تفاحصات",
+      "بجوج نفس المعنى",
+      "الأولى تفاحصات، والثانية خاصها تتفاحص"
+     ],
+     "a": 0,
+     "why": "Partizip I + zu = إلزام مستقبل؛ Partizip II = مكتمل."
+    },
+    {
+     "type": "fill",
+     "q": "Die im März ___ (beschließen) Regelung tritt im Juli in Kraft.",
+     "a": "beschlossene",
+     "why": "Partizip II + e فنهاية الصفة: beschlossene."
+    },
+    {
+     "type": "fill",
+     "q": "Der ___ (steigen) Bedarf erfordert neue Räume.",
+     "a": "steigende",
+     "why": "Partizip I = steigend + e: der steigende Bedarf."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة بالوصف الموسع:",
+     "a": "Die von der Kommission im März beschlossene Regelung tritt im Juli in Kraft."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو خاصو يتدار على الإجراءات؟",
+     "say": "Die geplanten Maßnahmen greifen erst im kommenden Jahr. Die davon betroffenen Betriebe erhalten eine Übergangsfrist von sechs Monaten. Eine endgültige Bewertung ist erst nach Vorlage der zu erwartenden Zahlen möglich.",
+     "opts": [
+      "المؤسسات المعنية كتاخد مهلة انتقالية ديال ستة شهور",
+      "الإجراءات كتدخل حيز التنفيذ دغيا",
+      "ما كاينش تقييم"
+     ],
+     "a": 0,
+     "why": "Die davon betroffenen Betriebe erhalten eine Übergangsfrist von sechs Monaten."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Partizip I كتعني:",
+     "opts": [
+      "الفعل كيتدار دابا / نشيط",
+      "الفعل مكتمل",
+      "الفعل ممنوع"
+     ],
+     "a": 0,
+     "why": "lesend = اللي كيقرا دابا."
+    },
+    {
+     "type": "mcq",
+     "q": "«die getroffene Entscheidung» كتعني:",
+     "opts": [
+      "القرار اللي تخد",
+      "القرار اللي خاصو يتخد",
+      "القرار المرفوض"
+     ],
+     "a": 0,
+     "why": "Partizip II ديال treffen: getroffen = متخذ."
+    },
+    {
+     "type": "mcq",
+     "q": "إمتى كنرجعو الوصف الموسع لجملة نسبية؟",
+     "opts": [
+      "منين كيولي طويل وغامض",
+      "ديما",
+      "عمرها"
+     ],
+     "a": 0,
+     "why": "منين كتفوت أربعة/خمسة كلمات وكيضيع المرجع."
+    }
+   ]
+  },
+  {
+   "id": "c1-m06-l2",
+   "title": "Partizipialkonstruktionen: نبدلو بين الأسلوبين",
+   "de": "Partizipialkonstruktionen umformen",
+   "minutes": 22,
+   "goals": [
+    "تحول Partizipialsatz لجملة فرعية والعكس",
+    "تعرف إمتى هاد الاختصار كيخدم وإمتى كيخلق لبس",
+    "تكتب فقرة رسمية بأوصاف قصيرة بلا جمل طويلة"
+   ],
+   "vocab": [
+    {
+     "de": "die Gleichzeitigkeit",
+     "ar": "التزامن",
+     "pl": "",
+     "ex": "Partizip I drückt Gleichzeitigkeit aus.",
+     "exAr": "Partizip I كتعبر على التزامن."
+    },
+    {
+     "de": "die Vorzeitigkeit",
+     "ar": "التقدم الزمني",
+     "pl": "",
+     "ex": "Partizip II zeigt meist Vorzeitigkeit.",
+     "exAr": "Partizip II كتعبر غالباً على التقدم الزمني."
+    },
+    {
+     "de": "der Bezug",
+     "ar": "المرجع، الارتباط",
+     "pl": "die Bezüge",
+     "ex": "Der Bezug des Partizips muss eindeutig sein.",
+     "exAr": "مرجع الـPartizip خاصو يكون واضح."
+    },
+    {
+     "de": "missverständlich",
+     "ar": "قابل لسوء الفهم",
+     "pl": "",
+     "ex": "Der Satz ist missverständlich formuliert.",
+     "exAr": "الجملة مصاغة بشكل قابل لسوء الفهم."
+    },
+    {
+     "de": "die Konstruktion",
+     "ar": "البنية، التركيب",
+     "pl": "die Konstruktionen",
+     "ex": "Diese Konstruktion wirkt in einem Bericht zu literarisch.",
+     "exAr": "هاد البنية فالتقرير كتبان أدبية بزاف."
+    },
+    {
+     "de": "umformen",
+     "ar": "يعيد الصياغة",
+     "pl": "",
+     "ex": "Formen Sie den Satz in einen Nebensatz um.",
+     "exAr": "عاود صيغ الجملة كجملة فرعية."
+    },
+    {
+     "de": "eindeutig",
+     "ar": "واضح بلا لبس",
+     "pl": "",
+     "ex": "Die Zuständigkeit muss eindeutig geregelt sein.",
+     "exAr": "الاختصاص خاصو يكون منظم بوضوح."
+    },
+    {
+     "de": "die Verkürzung",
+     "ar": "الاختصار",
+     "pl": "die Verkürzungen",
+     "ex": "Verkürzungen sparen Platz, kosten aber Klarheit.",
+     "exAr": "الاختصارات كتوفر المساحة ولكن كتضحي بالوضوح."
+    }
+   ],
+   "grammar": {
+    "title": "من Partizip لجملة، ومن جملة لـPartizip",
+    "body": "Partizipialsatz هو جملة مختصرة بلا فاعل وبلا رابط: «Vor dem Haus stehend, rauchte er eine Zigarette» = وهو واقف قدام الدار، كيدخن. «Aus dem Urlaub zurückgekehrt, begann sie sofort zu arbeiten» = من بعد ما رجعت من العطلة، بدات تخدم دغيا. القاعدة: Partizip I كتعطي تزامن (فوقت واحد)، Partizip II كتعطي تقدم (وقع قبل). التحويل: زيد الرابط اللي مناسب (während, als, nachdem, weil) وزيد الفاعل: «Während er vor dem Haus stand, rauchte er». ولكن هاد الاختصار عندو شرط: الفاعل ديال الـPartizip خاصو يكون هو نفس الفاعل ديال الجملة الرئيسية. «Vor dem Haus stehend, rauchte die Zigarette» كتعني أن السيجارة هي اللي واقفة — خطأ مضحك. فالنصوص الرسمية، هاد البنية كتستعمل بزاف فالأوصاف: «die aus dem Ausland zurückgekehrten Fachkräfte».",
+    "table": {
+     "cols": [
+      "الاختصار",
+      "الجملة الكاملة",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "Vor dem Haus stehend, wartete er.",
+       "Während er vor dem Haus stand, wartete er.",
+       "تزامن"
+      ],
+      [
+       "Nach der Prüfung gefragt, antwortete sie knapp.",
+       "Als sie nach der Prüfung gefragt wurde, antwortete sie knapp.",
+       "تقدم + مجهول"
+      ],
+      [
+       "Aus dem Urlaub zurückgekehrt, begann er sofort.",
+       "Nachdem er aus dem Urlaub zurückgekehrt war, begann er sofort.",
+       "تقدم"
+      ],
+      [
+       "Von den Kosten überzeugt, stimmte der Rat zu.",
+       "Weil der Rat von den Kosten überzeugt war, stimmte er zu.",
+       "سبب"
+      ],
+      [
+       "die im Ausland ausgebildeten Fachkräfte",
+       "die Fachkräfte, die im Ausland ausgebildet wurden",
+       "وصف"
+      ],
+      [
+       "die zu erwartenden Kosten",
+       "die Kosten, die zu erwarten sind",
+       "وصف مستقبلي"
+      ]
+     ]
+    },
+    "tip": "قبل ما تستعمل Partizipialsatz، شوف الفاعل: شكون كيدير الفعل؟ إلا كان الفاعل ديال الجملة الرئيسية مختلف، كتب جملة فرعية عادية. الاختصار اللي كيخلق لبس أسوأ من الجملة الطويلة.",
+    "examples": [
+     {
+      "de": "Von den Zahlen überrascht, ordnete die Leitung eine Prüfung an.",
+      "ar": "متفاجئة بالأرقام، الإدارة أمرت بمراجعة."
+     },
+     {
+      "de": "Nach Abschluss des Verfahrens informiert, legte sie Widerspruch ein.",
+      "ar": "من بعد ما تخبرات بإغلاق المسطرة، قدمت اعتراض."
+     },
+     {
+      "de": "Die im Ausland ausgebildeten Fachkräfte werden gesucht.",
+      "ar": "الكفاءات اللي تكوّنات فالخارج مطلوبة."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Redakteurin",
+     "de": "Dieser Partizipialsatz bezieht sich auf das falsche Subjekt: Von den Kosten überzeugt, stimmte der Antrag zu.",
+     "ar": "هاد الـPartizipialsatz كيرجع لفاعل غالط: مقتنع بالتكاليف، الطلب وافق."
+    },
+    {
+     "who": "Youssef",
+     "de": "Stimmt, der Antrag kann nicht überzeugt sein. Ich schreibe: Weil der Rat von den Kosten überzeugt war, stimmte er zu.",
+     "ar": "صحيح، الطلب ما يمكنش يكون مقتنع. غادي نكتب: حيت المجلس كان مقتنع بالتكاليف، وافق."
+    },
+    {
+     "who": "Redakteurin",
+     "de": "Gut. Und im Bericht selbst? Da steht: Aus dem Ausland zurückgekehrt, nahm die Behörde Kontakt auf.",
+     "ar": "مزيان. وفالتقرير نفسو؟ مكتوب: راجعة من الخارج، الإدارة اتصلت."
+    },
+    {
+     "who": "Youssef",
+     "de": "Da ist der Bezug auch schief. Besser: Nachdem die Fachkraft aus dem Ausland zurückgekehrt war, nahm die Behörde Kontakt auf.",
+     "ar": "تمّا حتى المرجع ما واضحش. أحسن: من بعد ما رجعت الكفاءة من الخارج، الإدارة اتصلت."
+    },
+    {
+     "who": "Redakteurin",
+     "de": "Genau. Partizipien sind ein Werkzeug, kein Pflichtprogramm.",
+     "ar": "بالضبط. الـPartizipien أداة، ماشي واجب."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich prüfe alle Partizipialsätze im Text und behalte nur die, bei denen der Bezug klar ist.",
+     "ar": "غادي نراجع كل الـPartizipialsätze فالنص ونخلي غير اللي المرجع فيهم واضح."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Von den Ergebnissen der Umfrage überrascht, kündigte das Ministerium eine Überprüfung an. Die Befragten hatten mehrheitlich angegeben, die neuen Regelungen nicht zu verstehen. Nach der Veröffentlichung der Zahlen kritisierten Verbände die Kommunikation: Man habe die Betroffenen zu spät informiert. Aus dem Ministerium verlautete, die Überprüfung solle bis zum Herbst abgeschlossen sein. Beobachter werten den Vorgang als Beleg dafür, dass Reformen ohne begleitende Erklärung scheitern.» — شنو دار الوزير من بعد ما تفاجأ بالنتائج؟",
+     "opts": [
+      "أمر بمراجعة",
+      "ألغى الاستقصاء",
+      "ما دار والو"
+     ],
+     "a": 0,
+     "why": "النص: kündigte das Ministerium eine Überprüfung an."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة فيها Partizipialsatz صحيح؟",
+     "opts": [
+      "Von den Zahlen überrascht, ordnete die Leitung eine Prüfung an.",
+      "Von den Zahlen überrascht, ordnete eine Prüfung die Leitung an.",
+      "Von den Zahlen überraschend, ordnete die Leitung an."
+     ],
+     "a": 0,
+     "why": "الفاعل ديال الـPartizip هو نفس الفاعل ديال الجملة الرئيسية: die Leitung."
+    },
+    {
+     "type": "fill",
+     "q": "Nachdem er zurückgekehrt ___, begann er sofort zu arbeiten.",
+     "a": "war",
+     "why": "nachdem + Plusquamperfekt: war zurückgekehrt."
+    },
+    {
+     "type": "fill",
+     "q": "Die im Ausland ___ (ausbilden) Fachkräfte sind gefragt.",
+     "a": "ausgebildeten",
+     "why": "Partizip II كصفة: ausgebildeten."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة بالـPartizipialsatz:",
+     "a": "Von den Ergebnissen überrascht kündigte das Ministerium eine Überprüfung an."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو كيتنتقد؟",
+     "say": "Nach der Veröffentlichung der Zahlen kritisierten die Verbände die Kommunikation. Man habe die Betroffenen zu spät informiert, und die Begründung sei unklar geblieben.",
+     "opts": [
+      "التواصل كان متأخر والتعليل ما واضحش",
+      "الأرقام كانت غالطة",
+      "الجمعيات ما تكلمتش"
+     ],
+     "a": 0,
+     "why": "zu spät informiert، die Begründung sei unklar geblieben."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Partizip I فبداية الجملة كتعبر على:",
+     "opts": [
+      "التزامن",
+      "التقدم",
+      "السبب فقط"
+     ],
+     "a": 0,
+     "why": "stehend = وهو واقف فداك الوقت."
+    },
+    {
+     "type": "mcq",
+     "q": "شرط الـPartizipialsatz هو:",
+     "opts": [
+      "نفس الفاعل",
+      "نفس الزمن",
+      "نفس الفعل"
+     ],
+     "a": 0,
+     "why": "الفاعل خاصو يكون واحد باش ما يوقعش لبس."
+    },
+    {
+     "type": "mcq",
+     "q": "«die zu erwartenden Kosten» كتعني:",
+     "opts": [
+      "التكاليف المتوقعة",
+      "التكاليف اللي فاتت",
+      "التكاليف الملغية"
+     ],
+     "a": 0,
+     "why": "Partizip I + zu = اللي كيتسنى وقوعها."
+    }
+   ]
+  }
+ ]
+}

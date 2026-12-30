@@ -1,0 +1,499 @@
+{
+  "id": "en-b1-m12",
+  "level": "en-b1",
+  "lessons": [
+    {
+      "id": "en-b1-m12-l1",
+      "title": "كيفاش كيتدار",
+      "de": "First, the beans are washed.",
+      "minutes": 18,
+      "goals": [
+        "تشرح عملية بخطوات مرتبة",
+        "تستعمل المجهول فوصف الصناعة",
+        "تستعمل first / next / once / finally"
+      ],
+      "vocab": [
+        {
+          "de": "first",
+          "ar": "أولاً",
+          "pl": "",
+          "ex": "First, the beans are washed.",
+          "exAr": "أولاً، الحبوب كيتغسلو."
+        },
+        {
+          "de": "next",
+          "ar": "من بعد",
+          "pl": "",
+          "ex": "Next, they are dried in the sun.",
+          "exAr": "من بعد، كيتنشفو فالشمس."
+        },
+        {
+          "de": "once",
+          "ar": "غير منين",
+          "pl": "",
+          "ex": "Once they are dry, they are packed.",
+          "exAr": "غير منين ينشفو، كيتعمارو."
+        },
+        {
+          "de": "finally",
+          "ar": "فالأخير",
+          "pl": "",
+          "ex": "Finally, the boxes are sent to the shops.",
+          "exAr": "فالأخير، الصناديق كتتصيفط للحوانت."
+        },
+        {
+          "de": "process",
+          "ar": "عملية",
+          "pl": "processes",
+          "ex": "The process takes three days.",
+          "exAr": "العملية كتاخد تلاتة ديال الأيام."
+        },
+        {
+          "de": "step",
+          "ar": "خطوة",
+          "pl": "steps",
+          "ex": "There are five steps.",
+          "exAr": "كاينين خمسة ديال الخطوات."
+        },
+        {
+          "de": "machine",
+          "ar": "ماكينة",
+          "pl": "machines",
+          "ex": "The machine sorts the beans.",
+          "exAr": "الماكينة كتفرز الحبوب."
+        },
+        {
+          "de": "produce",
+          "ar": "ينتج",
+          "pl": "",
+          "ex": "This region produces olive oil.",
+          "exAr": "هاد المنطقة كتنتج زيت الزيتون."
+        }
+      ],
+      "grammar": {
+        "title": "وصف العملية: خطوات + مجهول",
+        "body": "منين كتشرح عملية، كترتب الخطوات بـ First, Next, Then, Once, After that, Finally، وكتستعمل المبني للمجهول حيت المهم هو العملية ماشي اللي كيديرها: The beans are washed and then dried. و Once كتعني «غير منين» وكتجي مع فعل ماضي ولا حاضر.",
+        "table": {
+          "cols": [
+            "الخطوة",
+            "الرابط",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "1",
+              "First,",
+              "First, the coffee is picked."
+            ],
+            [
+              "2",
+              "Next, / Then,",
+              "Next, it is dried."
+            ],
+            [
+              "3",
+              "Once ... ,",
+              "Once it is dry, it is packed."
+            ],
+            [
+              "4",
+              "After that,",
+              "After that, it is sent."
+            ],
+            [
+              "5",
+              "Finally,",
+              "Finally, it is sold."
+            ]
+          ]
+        },
+        "tip": "فوصف العملية كتستعمل المضارع المجهول (is washed, are packed)، ماشي الماضي، حيت العملية كتتدار دايمًا.",
+        "examples": [
+          {
+            "de": "Once the milk is heated, it is mixed with the other ingredients.",
+            "ar": "غير منين يسخن الحليب، كيتخلط مع المكونات الأخرى."
+          },
+          {
+            "de": "The whole process takes about six hours from start to finish.",
+            "ar": "العملية كاملة كتاخد شي ستة ديال السوايع من البداية حتى النهاية."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Visitor",
+          "de": "How is olive oil made?",
+          "ar": "كيفاش كيتدار زيت الزيتون؟"
+        },
+        {
+          "who": "Guide",
+          "de": "First, the olives are collected from the trees.",
+          "ar": "أولاً، الزيتون كيتجمع من الشجر."
+        },
+        {
+          "who": "Visitor",
+          "de": "By hand?",
+          "ar": "باليد؟"
+        },
+        {
+          "who": "Guide",
+          "de": "Some by hand, some by machine. Next, the olives are washed and the leaves are removed.",
+          "ar": "شي باليد وشي بالماكينة. من بعد، الزيتون كيتغسل وكتحيدو الورق."
+        },
+        {
+          "who": "Visitor",
+          "de": "And then?",
+          "ar": "ومن بعد؟"
+        },
+        {
+          "who": "Guide",
+          "de": "Then they are pressed. Once the oil is separated, it is stored in large containers.",
+          "ar": "من بعد كيتعصرو. غير منين يتفرز الزيت، كيتخزن فحاويات كبار."
+        },
+        {
+          "who": "Visitor",
+          "de": "How long does the whole process take?",
+          "ar": "شحال كتاخد العملية كاملة؟"
+        },
+        {
+          "who": "Guide",
+          "de": "Finally, after about four hours, the oil is ready to be bottled.",
+          "ar": "فالأخير، من بعد شي ربعة ديال السوايع، الزيت كيكون واجد باش يتعمر فالقوارير."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„First, the beans ___ washed.“⁩",
+          "opts": [
+            "⁦is⁩",
+            "⁦are⁩",
+            "⁦be⁩"
+          ],
+          "a": 1,
+          "why": "الجمع + المجهول: are washed."
+        },
+        {
+          "type": "fill",
+          "q": "⁦___ they are dry, they are packed. (غير منين)⁩",
+          "a": "Once",
+          "why": "once = غير منين."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„The oil ___ in large containers.“⁩",
+          "opts": [
+            "⁦is stored⁩",
+            "⁦stores⁩",
+            "⁦storing⁩"
+          ],
+          "a": 0,
+          "why": "المجهول فالحاضر: is stored."
+        },
+        {
+          "type": "fill",
+          "q": "⁦___, the boxes are sent to the shops. (فالأخير)⁩",
+          "a": "Finally",
+          "why": "finally = فالأخير."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: من بعد كيتغسلو ويتنشفو.",
+          "a": "Next they are washed and dried.",
+          "why": "next + مجهول."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو كيتدار أولاً",
+          "say": "First, the olives are collected from the trees.",
+          "opts": [
+            "أولاً الزيتون كيتجمع من الشجر",
+            "أولاً الزيتون كيتغسل",
+            "أولاً الزيتون كيتعصر"
+          ],
+          "a": 0,
+          "why": "are collected = كيتجمع."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„After that, the mixture ___ for two hours.“⁩",
+          "opts": [
+            "⁦is heated⁩",
+            "⁦heats⁩",
+            "⁦heating⁩"
+          ],
+          "a": 0,
+          "why": "المجهول: is heated."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„The process ___ about six hours.“⁩",
+          "opts": [
+            "⁦take⁩",
+            "⁦takes⁩",
+            "⁦is taken⁩"
+          ],
+          "a": 1,
+          "why": "العملية كتاخد: takes."
+        },
+        {
+          "type": "mcq",
+          "q": "علاش كنستعملو المجهول فوصف العملية؟",
+          "opts": [
+            "⁦حيت العملية هي المهمة، ماشي اللي كيديرها⁩",
+            "⁦حيت ما كاينش فاعل⁩",
+            "⁦حيت أسهل⁩"
+          ],
+          "a": 0,
+          "why": "المجهول كيركز على العملية."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-m12-l2",
+      "title": "حكاية طريفة",
+      "de": "You won't believe what happened to me.",
+      "minutes": 18,
+      "goals": [
+        "تحكي حكاية بترتيب ومتعة",
+        "تخلط الماضي البسيط والمستمر والتام",
+        "تزيد ردود فعل وتعبيرات باش تشد السامع"
+      ],
+      "vocab": [
+        {
+          "de": "you won't believe",
+          "ar": "ما غاديش تصدق",
+          "pl": "",
+          "ex": "You won't believe what happened to me.",
+          "exAr": "ما غاديش تصدق شنو وقع ليا."
+        },
+        {
+          "de": "anyway",
+          "ar": "على كل حال",
+          "pl": "",
+          "ex": "Anyway, we finally found the place.",
+          "exAr": "على كل حال، فالأخير لقينا البلاصة."
+        },
+        {
+          "de": "in the end",
+          "ar": "فالآخر",
+          "pl": "",
+          "ex": "In the end, everything was fine.",
+          "exAr": "فالآخر، كلشي كان مزيان."
+        },
+        {
+          "de": "embarrassed",
+          "ar": "محرج",
+          "pl": "",
+          "ex": "I was so embarrassed.",
+          "exAr": "كنت محرج بزاف."
+        },
+        {
+          "de": "funny",
+          "ar": "طريف",
+          "pl": "",
+          "ex": "It is funny now, but not then.",
+          "exAr": "طريف دابا، ولكن ماشي داك الساع."
+        },
+        {
+          "de": "luckily",
+          "ar": "بالحمد لله",
+          "pl": "",
+          "ex": "Luckily, a neighbour helped us.",
+          "exAr": "بالحمد لله، شي جار عاونا."
+        },
+        {
+          "de": "turn out",
+          "ar": "يتبين / يطلع",
+          "pl": "",
+          "ex": "It turned out to be the wrong address.",
+          "exAr": "تبين بلي كان العنوان غالط."
+        },
+        {
+          "de": "imagine",
+          "ar": "تخيل",
+          "pl": "",
+          "ex": "Imagine my face!",
+          "exAr": "تخيل وجهي!"
+        }
+      ],
+      "grammar": {
+        "title": "بنية الحكاية: خلفية، حدث، نتيجة",
+        "body": "الحكاية الزوينة كتبدا بخلفية (ماضي مستمر: I was walking home)، ومن بعد الحدث (ماضي بسيط: I saw an old friend)، ومن بعد التفاصيل والسبب (ماضي تام: he had forgotten his keys)، وكتسالي بردة فعل (I couldn't believe it). و anyway كترجع للحكاية، و in the end كتساليها.",
+        "table": {
+          "cols": [
+            "الجزء",
+            "الزمن",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "الخلفية",
+              "ماضي مستمر",
+              "I was waiting for the bus."
+            ],
+            [
+              "الحدث",
+              "ماضي بسيط",
+              "A man ran past me."
+            ],
+            [
+              "السبب",
+              "ماضي تام",
+              "He had missed his train."
+            ],
+            [
+              "الترتيب",
+              "then / so / anyway",
+              "So I called a taxi."
+            ],
+            [
+              "النتيجة",
+              "in the end",
+              "In the end, we laughed."
+            ]
+          ]
+        },
+        "tip": "الردود كتزيد الحياة للحكاية: You won't believe it!، I couldn't believe my eyes، It was so embarrassing. ولكن ما تكثرش منها، وحدة ولا جوج كافيين.",
+        "examples": [
+          {
+            "de": "I was walking home when I realised I had left my phone in the taxi.",
+            "ar": "كنت كنمشي للدار منين فطنت بلي خليت التيليفون فالطاكسي."
+          },
+          {
+            "de": "Anyway, the driver called me an hour later, and in the end I got it back.",
+            "ar": "على كل حال، الشوفور عيط ليا ساعة من بعد، وفالآخر رجعتو."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Leila",
+          "de": "You won't believe what happened to me yesterday.",
+          "ar": "ما غاديش تصدقي شنو وقع ليا البارح."
+        },
+        {
+          "who": "Sara",
+          "de": "Tell me!",
+          "ar": "حكي ليا!"
+        },
+        {
+          "who": "Leila",
+          "de": "I was waiting for the bus when I realised I had left my bag at the café.",
+          "ar": "كنت كنتسنى الطوبيس منين فطنت بلي خليت الشيكارة فالقهوة."
+        },
+        {
+          "who": "Sara",
+          "de": "Oh no. What did you do?",
+          "ar": "أو لا. شنو درتي؟"
+        },
+        {
+          "who": "Leila",
+          "de": "I ran back, but the café was closed. Luckily, the waiter had kept it behind the counter.",
+          "ar": "جريت راجع، ولكن القهوة كانت مسدودة. بالحمد لله، الغارسون كان خلاها من ورا الكونتوار."
+        },
+        {
+          "who": "Sara",
+          "de": "So it turned out fine!",
+          "ar": "إذن تبين بلي كلشي مزيان!"
+        },
+        {
+          "who": "Leila",
+          "de": "Yes, but imagine my face when I saw the door closed!",
+          "ar": "إيه، ولكن تخيلي وجهي منين شفت الباب مسدود!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I ___ home when I saw the accident.“⁩",
+          "opts": [
+            "⁦walked⁩",
+            "⁦was walking⁩",
+            "⁦had walked⁩"
+          ],
+          "a": 1,
+          "why": "الخلفية → ماضي مستمر."
+        },
+        {
+          "type": "fill",
+          "q": "⁦He had ___ his keys, so he could not enter. (forget)⁩",
+          "a": "forgotten",
+          "why": "الماضي التام: had + forgotten."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„___, everything was fine.“⁩",
+          "opts": [
+            "⁦In the end⁩",
+            "⁦At the end⁩",
+            "⁦On the end⁩"
+          ],
+          "a": 0,
+          "why": "in the end = فالآخر."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I was so ___ when I fell in front of everybody. (محرج)⁩",
+          "a": "embarrassed",
+          "why": "embarrassed = محرج."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: ما غاديش تصدق شنو وقع ليا.",
+          "a": "You won't believe what happened to me.",
+          "why": "الصيغة: what happened to me."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو وقع ليها",
+          "say": "I was waiting for the bus when I realised I had left my bag at the café.",
+          "opts": [
+            "كانت كتسنى الطوبيس وفطنت بلي خلات الشيكارة فالقهوة",
+            "كانت فالقهوة ونسات الطوبيس",
+            "كانت كتسنى الطوبيس ونسات الفلوس"
+          ],
+          "a": 0,
+          "why": "left my bag = خليت الشيكارة."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„It ___ out that the address was wrong.“⁩",
+          "opts": [
+            "⁦turned⁩",
+            "⁦turn⁩",
+            "⁦turns⁩"
+          ],
+          "a": 0,
+          "why": "الماضي: turned out."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„___, we found the place and had a great evening.“⁩",
+          "opts": [
+            "⁦Anyway⁩",
+            "⁦However⁩",
+            "⁦Because⁩"
+          ],
+          "a": 0,
+          "why": "anyway كترجع للحكاية."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن تعبير كيرجعك للحكاية؟",
+          "opts": [
+            "⁦Anyway,⁩",
+            "⁦In the end,⁩",
+            "⁦Finally,⁩"
+          ],
+          "a": 0,
+          "why": "anyway = على كل حال، نرجع للحكاية."
+        }
+      ]
+    }
+  ]
+}

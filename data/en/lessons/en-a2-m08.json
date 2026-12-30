@@ -1,0 +1,484 @@
+{
+  "id": "en-a2-m08",
+  "level": "en-a2",
+  "lessons": [
+    {
+      "id": "en-a2-m08-l1",
+      "title": "شحال من ...؟",
+      "de": "How much milk do we need?",
+      "minutes": 15,
+      "goals": [
+        "تفرّق بين الأسماء اللي كتتعد واللي ما كتتعدش",
+        "تستعمل some و any",
+        "تختار بين much و many و a lot of"
+      ],
+      "vocab": [
+        {
+          "de": "much",
+          "ar": "بزاف (مع غير المعدود)",
+          "pl": "",
+          "ex": "We don't have much time.",
+          "exAr": "ما عندناش بزاف ديال الوقت."
+        },
+        {
+          "de": "many",
+          "ar": "بزاف (مع المعدود)",
+          "pl": "",
+          "ex": "How many eggs are there?",
+          "exAr": "شحال من بيضة كاينة؟"
+        },
+        {
+          "de": "a lot of",
+          "ar": "بزاف (مع الجوج)",
+          "pl": "",
+          "ex": "She has a lot of friends.",
+          "exAr": "عندها بزاف ديال الصحاب."
+        },
+        {
+          "de": "some",
+          "ar": "شي (فالمثبت)",
+          "pl": "",
+          "ex": "I need some bread.",
+          "exAr": "خاصني شي خبز."
+        },
+        {
+          "de": "any",
+          "ar": "حتى شي (فالسؤال والنفي)",
+          "pl": "",
+          "ex": "We don't have any milk.",
+          "exAr": "ما عندناش الحليب."
+        },
+        {
+          "de": "money",
+          "ar": "فلوس",
+          "pl": "",
+          "ex": "I don't have much money.",
+          "exAr": "ما عنديش بزاف ديال الفلوس."
+        },
+        {
+          "de": "water",
+          "ar": "ما",
+          "pl": "",
+          "ex": "Can I have some water, please?",
+          "exAr": "عافاك شي ما؟"
+        },
+        {
+          "de": "bread",
+          "ar": "خبز",
+          "pl": "",
+          "ex": "There is some bread on the table.",
+          "exAr": "كاين شي خبز على الطبلة."
+        }
+      ],
+      "grammar": {
+        "title": "المعدود وغير المعدود: some / any / much / many",
+        "body": "الأسماء اللي كتتعد كيتحسبو: one egg, two eggs، وهاذو كياخدو many و a few. الأسماء اللي ما كتتعدش ما كيتحسبوش: milk, water, money, bread، وهاذو كياخدو much و a little. some فالمثبت، و any فالسؤال والنفي. و a lot of كتخدم مع الجوج.",
+        "table": {
+          "cols": [
+            "النوع",
+            "أمثلة",
+            "الكمية"
+          ],
+          "rows": [
+            [
+              "معدود",
+              "egg, book, chair",
+              "many / a few / how many"
+            ],
+            [
+              "غير معدود",
+              "milk, money, bread",
+              "much / a little / how much"
+            ],
+            [
+              "الجوج",
+              "a lot of / some / any",
+              "a lot of water, a lot of books"
+            ],
+            [
+              "مثبت",
+              "some",
+              "I need some sugar."
+            ],
+            [
+              "سؤال / نفي",
+              "any",
+              "Do you have any sugar?"
+            ]
+          ]
+        },
+        "tip": "money دايمًا غير معدودة: ما كتقولش «many money» ولا «a money». وكتقول much money / a lot of money.",
+        "examples": [
+          {
+            "de": "How many people are coming? — About twenty.",
+            "ar": "شحال من واحد غادي يجي؟ — شي عشرين."
+          },
+          {
+            "de": "We don't have much time, so let's start now.",
+            "ar": "ما عندناش بزاف ديال الوقت، فيلا نبداو دابا."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Salma",
+          "de": "We need to buy things for the picnic. How many people are coming?",
+          "ar": "خاصنا نشريو حوايج للبيكنيك. شحال من واحد غادي يجي؟"
+        },
+        {
+          "who": "Karim",
+          "de": "Eight people. So we need some bread and a lot of water.",
+          "ar": "تمنية ديال الناس. فيلا خاصنا شي خبز وبزاف ديال الما."
+        },
+        {
+          "who": "Salma",
+          "de": "How much water? Two bottles?",
+          "ar": "شحال من ما؟ جوج قوارير؟"
+        },
+        {
+          "who": "Karim",
+          "de": "Three, it is going to be hot. Do we have any fruit?",
+          "ar": "تلاتة، غادي يسخن. واش عندنا شي فاكية؟"
+        },
+        {
+          "who": "Salma",
+          "de": "No, we don't have any. I will buy some oranges.",
+          "ar": "لا، ما عندناش. غادي نشري شي ليمونات."
+        },
+        {
+          "who": "Karim",
+          "de": "Good. And don't buy many cakes, the children eat too much sugar.",
+          "ar": "زوين. وما تشريش بزاف ديال الكيك، الدراري كياكلو السكر بزاف."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„How ___ eggs do we need?“⁩",
+          "opts": [
+            "⁦much⁩",
+            "⁦many⁩",
+            "⁦any⁩"
+          ],
+          "a": 1,
+          "why": "eggs معدودة → many."
+        },
+        {
+          "type": "fill",
+          "q": "⁦There isn't ___ milk in the fridge. (any)⁩",
+          "a": "any",
+          "why": "فالنفي كتستعمل any."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„I don't have ___ time today.“⁩",
+          "opts": [
+            "⁦many⁩",
+            "⁦much⁩",
+            "⁦a lot⁩"
+          ],
+          "a": 1,
+          "why": "time غير معدود → much."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I need ___ bread for breakfast. (some)⁩",
+          "a": "some",
+          "why": "فالمثبت كتستعمل some."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: ما عندناش بزاف ديال الفلوس.",
+          "a": "We don't have much money.",
+          "why": "much + اسم غير معدود."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شحال من واحد",
+          "say": "How many people are coming?",
+          "opts": [
+            "شحال من واحد غادي يجي؟",
+            "شحال من وقت عندنا؟",
+            "شحال من ما بغينا؟"
+          ],
+          "a": 0,
+          "why": "How many people = شحال من واحد."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„She has ___ friends in Rabat.“⁩",
+          "opts": [
+            "⁦much⁩",
+            "⁦a lot of⁩",
+            "⁦any⁩"
+          ],
+          "a": 1,
+          "why": "a lot of كتخدم مع المعدود."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„Do you have ___ questions?“⁩",
+          "opts": [
+            "⁦some⁩",
+            "⁦any⁩",
+            "⁦much⁩"
+          ],
+          "a": 1,
+          "why": "فالسؤال كتستعمل any."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن اسم غير معدود؟",
+          "opts": [
+            "⁦chair⁩",
+            "⁦water⁩",
+            "⁦book⁩"
+          ],
+          "a": 1,
+          "why": "water ما كتتعدش."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-m08-l2",
+      "title": "شوية وشحال",
+      "de": "A few apples and a little sugar.",
+      "minutes": 15,
+      "goals": [
+        "تستعمل a few مع المعدود و a little مع غير المعدود",
+        "تسأل How much / How many",
+        "تحكي على الكمية بالعلب والكيلو: a bottle of, a kilo of"
+      ],
+      "vocab": [
+        {
+          "de": "a few",
+          "ar": "شوية (معدود)",
+          "pl": "",
+          "ex": "I bought a few apples.",
+          "exAr": "شريت شوية ديال التفاح."
+        },
+        {
+          "de": "a little",
+          "ar": "شوية (غير معدود)",
+          "pl": "",
+          "ex": "Add a little sugar.",
+          "exAr": "زيد شوية ديال السكر."
+        },
+        {
+          "de": "a bottle of",
+          "ar": "قارورة ديال",
+          "pl": "",
+          "ex": "We need a bottle of oil.",
+          "exAr": "خاصنا قارورة ديال الزيت."
+        },
+        {
+          "de": "a packet of",
+          "ar": "باكية ديال",
+          "pl": "",
+          "ex": "Buy a packet of tea, please.",
+          "exAr": "شري باكية ديال التاي عافاك."
+        },
+        {
+          "de": "a kilo of",
+          "ar": "كيلو ديال",
+          "pl": "",
+          "ex": "A kilo of tomatoes, please.",
+          "exAr": "كيلو ديال الطماطم عافاك."
+        },
+        {
+          "de": "a cup of",
+          "ar": "كاس ديال",
+          "pl": "",
+          "ex": "I would like a cup of coffee.",
+          "exAr": "بغيت كاس ديال القهوة."
+        },
+        {
+          "de": "how many",
+          "ar": "شحال من (معدود)",
+          "pl": "",
+          "ex": "How many kilos do you want?",
+          "exAr": "شحال من كيلو بغيتي؟"
+        },
+        {
+          "de": "how much",
+          "ar": "شحال (الثمن / غير معدود)",
+          "pl": "",
+          "ex": "How much is it?",
+          "exAr": "شحال هادي؟"
+        }
+      ],
+      "grammar": {
+        "title": "a few / a little و How much / How many",
+        "body": "a few كتجي مع الأسماء اللي كتتعد: a few apples. a little كتجي مع اللي ما كتتعدش: a little sugar. و How many كتسأل على العدد (how many apples?) و How much كتسأل على الكمية ولا الثمن (how much sugar? / how much is it?). والكميات كتتحسب بعلب: a bottle of water, a kilo of meat.",
+        "table": {
+          "cols": [
+            "الشكل",
+            "مع شنو",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "a few",
+              "معدود",
+              "a few oranges"
+            ],
+            [
+              "a little",
+              "غير معدود",
+              "a little milk"
+            ],
+            [
+              "How many ...?",
+              "العدد",
+              "How many eggs?"
+            ],
+            [
+              "How much ...?",
+              "الكمية / الثمن",
+              "How much rice? / How much is it?"
+            ],
+            [
+              "كمية بوحدة",
+              "a + وحدة + of",
+              "a kilo of rice"
+            ]
+          ]
+        },
+        "tip": "a few كتعني «شوية ولكن كافيين»، و few بوحدها كتعني «شحال قليل» بالحسرة. فالسوق استعمل a few دايمًا.",
+        "examples": [
+          {
+            "de": "I need a few things from the market: a bottle of oil and a kilo of rice.",
+            "ar": "خاصني شي حوايج من السوق: قارورة ديال الزيت وكيلو ديال الروز."
+          },
+          {
+            "de": "How much sugar do you take in your tea? — Just a little.",
+            "ar": "شحال من سكر كتحط فالتاي؟ — غير شوية."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Fatima",
+          "de": "I am going to the market. What do we need?",
+          "ar": "غادي نمشي للسوق. شنو خاصنا؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "A few things. A kilo of tomatoes and a packet of tea.",
+          "ar": "شي حوايج. كيلو ديال الطماطم وباكية ديال التاي."
+        },
+        {
+          "who": "Fatima",
+          "de": "And how much rice do we have?",
+          "ar": "وشحال من روز عندنا؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "A little. Buy a kilo of rice too.",
+          "ar": "شوية. شري كيلو ديال الروز حتى هو."
+        },
+        {
+          "who": "Fatima",
+          "de": "OK. How many lemons?",
+          "ar": "مزيان. شحال من ليمونة؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "Just a few, four or five. And a bottle of oil.",
+          "ar": "غير شوية، ربعة ولا خمسة. وقارورة ديال الزيت."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I have ___ questions about the lesson.“⁩",
+          "opts": [
+            "⁦a little⁩",
+            "⁦a few⁩",
+            "⁦much⁩"
+          ],
+          "a": 1,
+          "why": "questions معدودة → a few."
+        },
+        {
+          "type": "fill",
+          "q": "⁦Add a ___ of salt to the soup. (شوية، غير معدود)⁩",
+          "a": "little",
+          "why": "a little + اسم غير معدود."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„___ money do you have with you?“⁩",
+          "opts": [
+            "⁦How many⁩",
+            "⁦How much⁩",
+            "⁦How old⁩"
+          ],
+          "a": 1,
+          "why": "money غير معدودة → How much."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I would like ___ cup of tea. (a)⁩",
+          "a": "a",
+          "why": "التعبير هو a cup of + اسم: a cup of tea."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: بغيت كاس ديال القهوة.",
+          "a": "I would like a cup of coffee.",
+          "why": "a cup of + اسم."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو شرا",
+          "say": "I bought a few apples and a little sugar.",
+          "opts": [
+            "شوية ديال التفاح وشوية ديال السكر",
+            "بزاف ديال التفاح وشوية ديال السكر",
+            "شوية ديال التفاح وبزاف ديال السكر"
+          ],
+          "a": 0,
+          "why": "a few = شوية معدودة، a little = شوية غير معدودة."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„How ___ kilos of oranges?“⁩",
+          "opts": [
+            "⁦much⁩",
+            "⁦many⁩",
+            "⁦little⁩"
+          ],
+          "a": 1,
+          "why": "kilos معدود → How many."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„There is only ___ milk left.“⁩",
+          "opts": [
+            "⁦a few⁩",
+            "⁦a little⁩",
+            "⁦many⁩"
+          ],
+          "a": 1,
+          "why": "milk غير معدود → a little."
+        },
+        {
+          "type": "mcq",
+          "q": "شنو كنسألو باش نعرفو الثمن؟",
+          "opts": [
+            "⁦How many is it?⁩",
+            "⁦How much is it?⁩",
+            "⁦How much are they cost?⁩"
+          ],
+          "a": 1,
+          "why": "الثمن بـ How much is it?"
+        }
+      ]
+    }
+  ]
+}

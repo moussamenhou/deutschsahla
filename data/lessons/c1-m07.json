@@ -1,0 +1,499 @@
+{
+ "id": "c1-m07",
+ "lessons": [
+  {
+   "id": "c1-m07-l1",
+   "title": "روابط الحجة: dennoch، folglich، zumal",
+   "de": "Konnektoren der Argumentation",
+   "minutes": 22,
+   "goals": [
+    "تستعمل روابط التناقض والنتيجة والاستثناء بدقة",
+    "تعرف موقع كل رابط فالجملة وشنو كيبدل فالنبرة",
+    "تبني حجة كاملة برابط مناسب لكل خطوة"
+   ],
+   "vocab": [
+    {
+     "de": "dennoch",
+     "ar": "ومع ذلك",
+     "pl": "",
+     "ex": "Die Kosten sind hoch, dennoch bleibt die Nachfrage stabil.",
+     "exAr": "التكاليف عالية، ومع ذلك الطلب باقي مستقر."
+    },
+    {
+     "de": "gleichwohl",
+     "ar": "ومع ذلك (رسمي)",
+     "pl": "",
+     "ex": "Die Kritik war scharf; gleichwohl wurde der Plan angenommen.",
+     "exAr": "الانتقاد كان حاداً؛ ومع ذلك الخطة تقبلات."
+    },
+    {
+     "de": "folglich",
+     "ar": "وبالتالي",
+     "pl": "",
+     "ex": "Die Frist ist abgelaufen, folglich ist der Antrag ungültig.",
+     "exAr": "الأجل سالا، وبالتالي الطلب باطل."
+    },
+    {
+     "de": "infolgedessen",
+     "ar": "ونتيجة لذلك",
+     "pl": "",
+     "ex": "Die Mittel fehlten; infolgedessen wurde das Projekt gestoppt.",
+     "exAr": "الموارد نقصات؛ ونتيجة لذلك المشروع توقف."
+    },
+    {
+     "de": "insofern",
+     "ar": "من هذه الناحية، إلى هذا الحد",
+     "pl": "",
+     "ex": "Der Einwand ist insofern berechtigt, als die Kosten unklar bleiben.",
+     "exAr": "الاعتراض صحيح من هاد الناحية، حيت التكاليف باقية غامضة."
+    },
+    {
+     "de": "zumal",
+     "ar": "خاصة أن",
+     "pl": "",
+     "ex": "Eine Verschiebung ist sinnvoll, zumal die Zahlen fehlen.",
+     "exAr": "التأجيل معقول، خاصة أن الأرقام ناقصة."
+    },
+    {
+     "de": "wenngleich",
+     "ar": "ولو أن",
+     "pl": "",
+     "ex": "Das Ergebnis überzeugt, wenngleich Details fehlen.",
+     "exAr": "النتيجة مقنعة، ولو أن التفاصيل ناقصة."
+    },
+    {
+     "de": "somit",
+     "ar": "وهكذا، بذلك",
+     "pl": "",
+     "ex": "Somit ist die Frage beantwortet.",
+     "exAr": "وهكذا السؤال تجاوب."
+    }
+   ],
+   "grammar": {
+    "title": "خمس عائلات من الروابط",
+    "body": "كل رابط كيدير خدمة وحدة. التناقض: dennoch وgleichwohl (رسمي) كيجيو فالأول والفعل من بعدهم: «Die Kosten sind hoch, dennoch bleibt die Nachfrage stabil». obwohl وwenngleich كيجيو فجملة فرعية والفعل فالأخير. النتيجة: folglich, infolgedessen, somit, also — كلهم كيعنيو «إذن/بالتالي»، ولكن folglich وinfolgedessen رسميين، وalso كيتستعمل فأسلوب أقل رسمية. التحديد: insofern كتحدد فشنو الحجة صحيحة: «insofern, als ...» = من هاد الناحية اللي. السبب المضاف: zumal كتزيد سبب أقوى من اللي قبل: «Wir sollten warten, zumal die Daten fehlen». إلا خلطتي بين dennoch وdeshalb، الحجة كتقلب كاملة: dennoch = رغم هادشي، deshalb = بسبب هادشي.",
+    "table": {
+     "cols": [
+      "الوظيفة",
+      "الروابط",
+      "الموقع"
+     ],
+     "rows": [
+      [
+       "تناقض",
+       "dennoch, gleichwohl, nichtsdestoweniger",
+       "الموضع الأول + الفعل"
+      ],
+      [
+       "تناقض (جملة فرعية)",
+       "obwohl, wenngleich, auch wenn",
+       "الفعل فالأخير"
+      ],
+      [
+       "نتيجة",
+       "folglich, infolgedessen, somit",
+       "الموضع الأول + الفعل"
+      ],
+      [
+       "نتيجة (أقل رسمية)",
+       "deshalb, daher, also",
+       "الموضع الأول + الفعل"
+      ],
+      [
+       "تحديد",
+       "insofern (als)",
+       "الموضع الأول + الفعل"
+      ],
+      [
+       "سبب مضاف",
+       "zumal, umso mehr als",
+       "جملة فرعية، الفعل فالأخير"
+      ]
+     ]
+    },
+    "tip": "dennoch وdeshalb كيتشابهو فالشكل وكيختلفو فالمعنى. «Er ist krank, deshalb bleibt er zu Hause» (سبب)، «Er ist krank, dennoch geht er zur Arbeit» (تناقض). إلا غلطتي فيهم، القارئ كيقرا حجة معاكسة.",
+    "examples": [
+     {
+      "de": "Die Datenlage ist dünn, dennoch zieht die Studie weitreichende Schlüsse.",
+      "ar": "المعطيات ضعيفة، ومع ذلك الدراسة كتستنتج استنتاجات بعيدة."
+     },
+     {
+      "de": "Die Frist wurde versäumt; folglich ist der Antrag nicht mehr zu berücksichtigen.",
+      "ar": "الأجل تفوّت؛ وبالتالي الطلب ما بقاش كيتاخد بعين الاعتبار."
+     },
+     {
+      "de": "Eine zweite Erhebung ist nötig, zumal die erste nur 80 Personen umfasste.",
+      "ar": "استقصاء ثاني ضروري، خاصة أن الأول شمل غير 80 شخص."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kommilitone",
+     "de": "Ich habe geschrieben: Die Studie ist schwach, deshalb ist ihr Ergebnis richtig. Das klingt falsch.",
+     "ar": "كتبت: الدراسة ضعيفة، لهذا نتيجتها صحيحة. كيبان غالط."
+    },
+    {
+     "who": "Youssef",
+     "de": "Es ist falsch. Du meinst einen Gegensatz, also dennoch: Die Studie ist methodisch schwach, dennoch ist ihr Ergebnis plausibel.",
+     "ar": "غالط. أنت كتقصد تناقض، إذن dennoch: الدراسة ضعيفة منهجياً، ومع ذلك نتيجتها معقولة."
+    },
+    {
+     "who": "Kommilitone",
+     "de": "Und wenn ich die Schwäche als Grund für Zweifel nehmen will?",
+     "ar": "وإلا بغيت ناخد الضعف كسبب للشك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann folglich: Die Stichprobe ist klein, folglich sind die Ergebnisse nur begrenzt belastbar.",
+     "ar": "إذن folglich: العينة صغيرة، وبالتالي النتائج محدودة الاعتماد."
+    },
+    {
+     "who": "Kommilitone",
+     "de": "Und zumal? Wo passt das hin?",
+     "ar": "وzumal؟ فين كيمشي؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Wenn du einen zusätzlichen, stärkeren Grund anhängst: Eine Wiederholung ist nötig, zumal die erste Erhebung nur 80 Personen umfasste.",
+     "ar": "منين كتزيد سبب أقوى: إعادة الاستقصاء ضرورية، خاصة أن الأول شمل غير 80 شخص."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Die Digitalisierung der Verwaltung gilt als Erfolgsgeschichte: Anträge können online gestellt werden, Bearbeitungszeiten wurden verkürzt, und die Zahl der Nachfragen ist gesunken. Dennoch bleibt ein Problem bestehen. Wer keinen Internetzugang hat oder die Formulare nicht versteht, ist auf Hilfe angewiesen, die es nicht überall gibt. Eine Untersuchung kommt folglich zu dem Schluss, dass digitale Angebote analoge Wege nicht ersetzen, sondern ergänzen sollten. Insofern ist die Rede vom Erfolg berechtigt, wenngleich sie die Verlierer der Umstellung ausblendet. Zumal die Zahl der älteren Antragstellenden steigt, wäre eine Doppelstrategie sinnvoll.» — شنو الاستنتاج اللي كيوصل ليه التحقيق؟",
+     "opts": [
+      "الخدمات الرقمية خاصها تكمل المسارات الورقية ماشي تعوضها",
+      "الخدمات الرقمية خاصها تعوض كلشي",
+      "الخدمات الرقمية خاصها تتلغى"
+     ],
+     "a": 0,
+     "why": "النص: digitale Angebote analoge Wege nicht ersetzen, sondern ergänzen."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن رابط كيعبر على التناقض؟",
+     "opts": [
+      "folglich",
+      "dennoch",
+      "zumal"
+     ],
+     "a": 1,
+     "why": "dennoch = رغم هادشي."
+    },
+    {
+     "type": "fill",
+     "q": "Die Frist ist abgelaufen, ___ ist der Antrag ungültig.",
+     "a": "folglich",
+     "why": "النتيجة: folglich."
+    },
+    {
+     "type": "fill",
+     "q": "Eine zweite Runde ist nötig, ___ die erste zu klein war.",
+     "a": "zumal",
+     "why": "zumal = خاصة أن، كتزيد سبب أقوى."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة بالتناقض:",
+     "a": "Die Kosten sind hoch dennoch bleibt die Nachfrage stabil."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو العلاقة بين الجملتين؟",
+     "say": "Die Bearbeitungszeit wurde halbiert. Gleichwohl beschweren sich mehr Antragstellende als zuvor, zumal die Formulare komplizierter geworden sind.",
+     "opts": [
+      "تناقض: الوقت نقص ولكن الشكايات زادت",
+      "نتيجة: الوقت نقص لهذا الشكايات زادت",
+      "سبب: الشكايات زادت لهذا الوقت نقص"
+     ],
+     "a": 0,
+     "why": "gleichwohl = ومع ذلك، وzumal كتزيد السبب."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«insofern, als» كتعني:",
+     "opts": [
+      "من هاد الناحية اللي",
+      "حيت",
+      "باش"
+     ],
+     "a": 0,
+     "why": "كتحدد فشنو الحجة صحيحة."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن رابط رسمي أكثر؟",
+     "opts": [
+      "also",
+      "gleichwohl",
+      "deshalb"
+     ],
+     "a": 1,
+     "why": "gleichwohl أسلوب رسمي."
+    },
+    {
+     "type": "mcq",
+     "q": "«somit» كتعني:",
+     "opts": [
+      "وهكذا / بذلك",
+      "رغم ذلك",
+      "خاصة أن"
+     ],
+     "a": 0,
+     "why": "somit = نتيجة نهائية."
+    }
+   ]
+  },
+  {
+   "id": "c1-m07-l2",
+   "title": "بناء الحجة: الإقرار والموازنة والاستنتاج",
+   "de": "Argumentationsfiguren: Einräumen und Abwägen",
+   "minutes": 23,
+   "goals": [
+    "تقر بحجة الخصم بلا ما تخسر موقفك",
+    "توازن بين حجتين وتعطي وزن لكل واحدة بكلمات دقيقة",
+    "تختم باستنتاج واضح ماشي بجملة معلقة"
+   ],
+   "vocab": [
+    {
+     "de": "die Abwägung",
+     "ar": "الموازنة بين الخيارات",
+     "pl": "die Abwägungen",
+     "ex": "Die Abwägung der Risiken fiel knapp aus.",
+     "exAr": "الموازنة بين المخاطر كانت ضيقة."
+    },
+    {
+     "de": "abwägen",
+     "ar": "يوازن، يزن",
+     "pl": "",
+     "ex": "Man muss die Folgen sorgfältig abwägen.",
+     "exAr": "خاص الواحد يزن التبعات بعناية."
+    },
+    {
+     "de": "ausschlaggebend",
+     "ar": "حاسم، مرجّح",
+     "pl": "",
+     "ex": "Ausschlaggebend war die Frage der Kosten.",
+     "exAr": "الحاسم كان سؤال التكاليف."
+    },
+    {
+     "de": "das Kriterium",
+     "ar": "المعيار",
+     "pl": "die Kriterien",
+     "ex": "Ein wichtiges Kriterium ist die Verlässlichkeit.",
+     "exAr": "معيار مهم هو الموثوقية."
+    },
+    {
+     "de": "der Einwand",
+     "ar": "الاعتراض",
+     "pl": "die Einwände",
+     "ex": "Der Einwand ist berechtigt, greift aber zu kurz.",
+     "exAr": "الاعتراض صحيح، ولكن قصير بزاف."
+    },
+    {
+     "de": "überzeugend",
+     "ar": "مقنع",
+     "pl": "",
+     "ex": "Das Argument ist nicht überzeugend, weil es Zahlen ignoriert.",
+     "exAr": "الحجة ماشي مقنعة، حيت كتجاهل الأرقام."
+    },
+    {
+     "de": "die Schlussfolgerung",
+     "ar": "الاستنتاج",
+     "pl": "die Schlussfolgerungen",
+     "ex": "Aus den Daten lässt sich diese Schlussfolgerung nicht ziehen.",
+     "exAr": "من البيانات ما يمكنش نستنتجو هاد الاستنتاج."
+    },
+    {
+     "de": "vertretbar",
+     "ar": "قابل للدفاع عنه، مقبول",
+     "pl": "",
+     "ex": "Beide Positionen sind vertretbar.",
+     "exAr": "الجوج مواقف قابلين للدفاع عنه."
+    }
+   ],
+   "grammar": {
+    "title": "أربع حركات فالحجة",
+    "body": "الأولى: الإقرار (Einräumung). كتعطي الخصم حقو باش تبان موضوعي: «Zwar stimmt es, dass die Kosten steigen, jedoch ...»، «Sicherlich lässt sich einwenden, dass ...», «Ich räume ein, dass ...». الثانية: الموازنة (Abwägung): «Einerseits ... andererseits ...»، «Im Gegensatz dazu ...»، «Während die eine Seite ... betont, ...». الثالثة: الوزن (Gewichtung): «Ausschlaggebend ist jedoch ...»، «Entscheidend dürfte sein, dass ...»، «Schwerer wiegt ...». الرابعة: الاستنتاج (Schlussfolgerung): «Daraus ergibt sich, dass ...»، «Insgesamt überwiegen die Vorteile»، «Somit lässt sich festhalten, dass ...». الخطأ الشائع: تقر بحجة الخصم ومن بعد تنساها. لازم تجاوب عليها بكلمة واحدة على الأقل: «Der Einwand ist berechtigt, greift aber zu kurz, weil ...».",
+    "table": {
+     "cols": [
+      "الحركة",
+      "الصيغ",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "إقرار",
+       "zwar ... aber, sicherlich ... jedoch",
+       "Zwar stimmt es, dass die Kosten steigen, jedoch nur kurzfristig."
+      ],
+      [
+       "إقرار صريح",
+       "ich räume ein, dass ...",
+       "Ich räume ein, dass die Datenlage dünn ist."
+      ],
+      [
+       "موازنة",
+       "einerseits ... andererseits",
+       "Einerseits spart die Regelung Zeit, andererseits schafft sie Unsicherheit."
+      ],
+      [
+       "وزن",
+       "ausschlaggebend ist ...",
+       "Ausschlaggebend ist die Frage der Finanzierung."
+      ],
+      [
+       "استنتاج",
+       "daraus ergibt sich, dass ...",
+       "Daraus ergibt sich, dass eine Übergangsfrist nötig ist."
+      ],
+      [
+       "تحفظ",
+       "es dürfte ... , lässt sich vermuten",
+       "Es dürfte sich um ein Übergangsproblem handeln."
+      ]
+     ]
+    },
+    "tip": "«Zwar ... aber» كتخدم فقط إلا كان الجوج أجزاء فنفس الجملة. إلا فصلتيهم بجملة، خاصك «jedoch» ولا «dennoch» فالجملة الثانية: «Zwar steigen die Kosten. Die Qualität jedoch rechtfertigt sie.»",
+    "examples": [
+     {
+      "de": "Zwar lässt sich einwenden, dass die Stichprobe klein ist, jedoch stützen mehrere Studien das Ergebnis.",
+      "ar": "صحيح أنه يمكن الاعتراض بأن العينة صغيرة، ولكن عدة دراسات كتدعم النتيجة."
+     },
+     {
+      "de": "Ausschlaggebend dürfte sein, dass die Frist nicht mehr zu halten ist.",
+      "ar": "الحاسم غالباً هو أن الأجل ما بقاش ممكن يتحافظ عليه."
+     },
+     {
+      "de": "Insgesamt überwiegen die Vorteile, auch wenn die Kosten höher liegen als geplant.",
+      "ar": "فالمجموع، الإيجابيات كتفوق، واخا التكاليف أعلى من المخطط."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Dein Text ist eine Liste von Argumenten. Es fehlt die Abwägung.",
+     "ar": "النص ديالك ليستة ديال الحجج. ناقصة الموازنة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Stimmt. Ich fange mit dem Einwand an: Zwar kostet die Umstellung zunächst Geld, jedoch spart sie langfristig Personal.",
+     "ar": "صحيح. غادي نبدا بالاعتراض: صحيح أن التغيير كيكلف فلوس فالأول، ولكن كيوفر الموظفين على المدى الطويل."
+    },
+    {
+     "who": "Sara",
+     "de": "Gut. Und welches Argument wiegt schwerer?",
+     "ar": "مزيان. وأشمن حجة كتوزن أكثر؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ausschlaggebend ist die Zeitersparnis, weil sie messbar ist. Die Kosten sind schwer zu schätzen.",
+     "ar": "الحاسم هو توفير الوقت، حيت قابل للقياس. التكاليف صعيبة التقدير."
+    },
+    {
+     "who": "Sara",
+     "de": "Dann schreib das so, und schließe mit einer klaren Folgerung.",
+     "ar": "إذن كتبها هكاك، وسالي باستنتاج واضح."
+    },
+    {
+     "who": "Youssef",
+     "de": "Also: Insgesamt überwiegen die Vorteile, sodass eine schrittweise Einführung vertretbar ist.",
+     "ar": "إذن: فالمجموع الإيجابيات كتفوق، بحيث أن إدخال تدريجي مقبول."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Sollten Studierende für die Nutzung von Sprachmodellen bestraft werden? Zwar lässt sich einwenden, dass solche Programme das eigenständige Denken behindern können, jedoch zeigen erste Untersuchungen ein differenzierteres Bild: Wer die Werkzeuge reflektiert einsetzt, prüft seine Ergebnisse häufiger und korrigiert Fehler schneller. Andererseits entstehen neue Abhängigkeiten, besonders bei Aufgaben, die ohne Hilfsmittel gelöst werden sollen. Ausschlaggebend dürfte daher nicht die Frage sein, ob die Programme genutzt werden, sondern wie. Daraus ergibt sich, dass Prüfungsformate angepasst werden müssen, nicht die Studierenden bestraft.» — شنو كيستنتج الكاتب؟",
+     "opts": [
+      "خاص يتغيرو أشكال الامتحانات ماشي معاقبة الطلبة",
+      "خاص يتعاقبو الطلبة",
+      "خاص تمنع البرامج نهائياً"
+     ],
+     "a": 0,
+     "why": "النص: Prüfungsformate angepasst werden müssen, nicht die Studierenden bestraft."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن جملة فيها إقرار صحيح؟",
+     "opts": [
+      "Zwar steigen die Kosten, jedoch bleibt der Nutzen hoch.",
+      "Zwar steigen die Kosten, deshalb bleibt der Nutzen hoch.",
+      "Zwar steigen die Kosten. Der Nutzen bleibt hoch."
+     ],
+     "a": 0,
+     "why": "zwar ... jedoch كيعطيو التناقض داخل نفس الجملة."
+    },
+    {
+     "type": "fill",
+     "q": "___ ist die Frage der Finanzierung, nicht die der Technik.",
+     "a": "Ausschlaggebend",
+     "why": "Ausschlaggebend ist ... = الحاسم هو ..."
+    },
+    {
+     "type": "fill",
+     "q": "Daraus ___ sich, dass eine Übergangsfrist nötig ist.",
+     "a": "ergibt",
+     "why": "daraus ergibt sich, dass ... = من هادشي كيتنتج أن ..."
+    },
+    {
+     "type": "order",
+     "q": "رتّب جملة الموازنة:",
+     "a": "Einerseits spart die Regelung Zeit andererseits schafft sie Unsicherheit."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو الحاسم حسب المتحدث؟",
+     "say": "Zwar ist der Preis ein wichtiges Kriterium, jedoch nicht das ausschlaggebende. Entscheidend ist die Verlässlichkeit des Anbieters, zumal wir langfristig planen.",
+     "opts": [
+      "الموثوقية ماشي الثمن",
+      "الثمن هو الحاسم",
+      "الجوج ما مهمينش"
+     ],
+     "a": 0,
+     "why": "nicht das ausschlaggebende. Entscheidend ist die Verlässlichkeit."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«greift zu kurz» كتعني:",
+     "opts": [
+      "ما كافياش، قصيرة بزاف",
+      "قوية بزاف",
+      "غالطة"
+     ],
+     "a": 0,
+     "why": "تعبير: الحجة ما كتغطيش الموضوع كامل."
+    },
+    {
+     "type": "mcq",
+     "q": "«Einerseits ... andererseits» كتستعمل لـ:",
+     "opts": [
+      "الموازنة",
+      "النتيجة",
+      "السبب"
+     ],
+     "a": 0,
+     "why": "كتعطي جوج جوانب متقابلين."
+    },
+    {
+     "type": "mcq",
+     "q": "«Insgesamt überwiegen die Vorteile» كتعني:",
+     "opts": [
+      "فالمجموع الإيجابيات كتفوق",
+      "الإيجابيات قليلة",
+      "ما كاينش إيجابيات"
+     ],
+     "a": 0,
+     "why": "überwiegen = يفوق فالأغلبية."
+    }
+   ]
+  }
+ ]
+}

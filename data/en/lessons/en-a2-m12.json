@@ -1,0 +1,494 @@
+{
+  "id": "en-a2-m12",
+  "level": "en-a2",
+  "lessons": [
+    {
+      "id": "en-a2-m12-l1",
+      "title": "عند الطبيب",
+      "de": "I have a sore throat.",
+      "minutes": 16,
+      "goals": [
+        "توصف الأعراض: I have a headache / My back hurts",
+        "تاخد نصيحة الطبيب: should / shouldn't",
+        "تفهم الوصفة والصيدلية"
+      ],
+      "vocab": [
+        {
+          "de": "headache",
+          "ar": "صداع",
+          "pl": "headaches",
+          "ex": "I have a bad headache.",
+          "exAr": "عندي صداع قوي."
+        },
+        {
+          "de": "sore throat",
+          "ar": "حلق موجع",
+          "pl": "",
+          "ex": "I have a sore throat and a cough.",
+          "exAr": "عندي الحلق موجع وكحة."
+        },
+        {
+          "de": "temperature",
+          "ar": "سخانة",
+          "pl": "",
+          "ex": "Do you have a temperature?",
+          "exAr": "واش عندك سخانة؟"
+        },
+        {
+          "de": "cough",
+          "ar": "كحة",
+          "pl": "coughs",
+          "ex": "This cough is worse at night.",
+          "exAr": "هاد الكحة كتزيد فالليل."
+        },
+        {
+          "de": "prescription",
+          "ar": "الوصفة الطبية",
+          "pl": "prescriptions",
+          "ex": "Here is your prescription.",
+          "exAr": "ها هي الوصفة ديالك."
+        },
+        {
+          "de": "pharmacy",
+          "ar": "الصيدلية",
+          "pl": "pharmacies",
+          "ex": "The pharmacy is open until nine.",
+          "exAr": "الصيدلية مفتوحة حتى التسعة."
+        },
+        {
+          "de": "painkiller",
+          "ar": "دوا ضد الألم",
+          "pl": "painkillers",
+          "ex": "Take a painkiller after lunch.",
+          "exAr": "خد دوا ضد الألم من بعد الفطور."
+        },
+        {
+          "de": "hurt",
+          "ar": "يوجع",
+          "pl": "",
+          "ex": "My back hurts when I sit.",
+          "exAr": "ظهري كيوجعني منين كنقعد."
+        }
+      ],
+      "grammar": {
+        "title": "وصف المرض: I have ... / It hurts",
+        "body": "منين كتوصف المرض، كتستعمل I have a + العرَض: a headache, a cough, a temperature. ومنين كتحس بالألم فبلاصة، كتقول My head hurts / My back hurts. والطبيب كيعطيك نصيحة بـ should: You should rest. You shouldn't drink coffee.",
+        "table": {
+          "cols": [
+            "الشكل",
+            "المثال",
+            "ملاحظة"
+          ],
+          "rows": [
+            [
+              "I have a + عرَض",
+              "I have a headache.",
+              "مع a"
+            ],
+            [
+              "I have + عرَض بلا a",
+              "I have a cough / a temperature.",
+              "a دايمًا"
+            ],
+            [
+              "البلاصة + hurts",
+              "My throat hurts.",
+              "بلا a"
+            ],
+            [
+              "نصيحة",
+              "You should rest.",
+              "should + فعل"
+            ],
+            [
+              "سؤال الطبيب",
+              "How long have you had it?",
+              "شحال هادي"
+            ]
+          ]
+        },
+        "tip": "hurts كتجي مع الجزء ديال الجسم: My leg hurts. ولكن مع الاسم: I have a pain in my leg. ما كتقولش «I have hurt my leg» إلا كنت جرحتي راسك فعلاً.",
+        "examples": [
+          {
+            "de": "I have a headache and a temperature, and my body hurts.",
+            "ar": "عندي صداع وسخانة وجسمي كيوجعني."
+          },
+          {
+            "de": "You should drink water and you shouldn't go to work today.",
+            "ar": "خاصك تشرب الما وما خاصكش تمشي للخدمة اليوم."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Doctor",
+          "de": "Good morning. What is the problem?",
+          "ar": "صباح الخير. شنو المشكل؟"
+        },
+        {
+          "who": "Karim",
+          "de": "I have a sore throat and a headache.",
+          "ar": "عندي الحلق موجع وصداع."
+        },
+        {
+          "who": "Doctor",
+          "de": "Do you have a temperature?",
+          "ar": "واش عندك سخانة؟"
+        },
+        {
+          "who": "Karim",
+          "de": "Yes, since yesterday evening. And I have a cough at night.",
+          "ar": "إيه، من البارح فالعشية. وعندي كحة فالليل."
+        },
+        {
+          "who": "Doctor",
+          "de": "It is a bad cold. You should rest and drink a lot of water.",
+          "ar": "هادي زكمة قوية. خاصك ترتاح وتشرب الما بزاف."
+        },
+        {
+          "who": "Karim",
+          "de": "Should I take anything?",
+          "ar": "واش خاصني ناخد شي دوا؟"
+        },
+        {
+          "who": "Doctor",
+          "de": "Yes, here is a prescription. Take one painkiller after lunch, and you shouldn't go to work for two days.",
+          "ar": "إيه، ها هي الوصفة. خد دوا ضد الألم واحد من بعد الفطور، وما خاصكش تمشي للخدمة جوج أيام."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„I have ___ sore throat.“⁩",
+          "opts": [
+            "⁦a⁩",
+            "⁦the⁩",
+            "⁦—⁩"
+          ],
+          "a": 0,
+          "why": "مع العرَض كتجي a: a sore throat."
+        },
+        {
+          "type": "fill",
+          "q": "⁦My back ___ when I sit down. (يوجع)⁩",
+          "a": "hurts",
+          "why": "البلاصة + hurts."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„You ___ drink coffee at night; it is bad for sleep.“⁩",
+          "opts": [
+            "⁦shouldn't⁩",
+            "⁦don't have to⁩",
+            "⁦must⁩"
+          ],
+          "a": 0,
+          "why": "نصيحة سلبية → shouldn't."
+        },
+        {
+          "type": "fill",
+          "q": "⁦The doctor gave me a ___ for antibiotics. (الوصفة)⁩",
+          "a": "prescription",
+          "why": "prescription = الوصفة."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: عندي صداع وسخانة.",
+          "a": "I have a headache and a temperature.",
+          "why": "have a + عرَض."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو عندو",
+          "say": "I have a sore throat and a cough.",
+          "opts": [
+            "عندو الحلق موجع وكحة",
+            "عندو صداع وسخانة",
+            "عندو وجع فظهرو"
+          ],
+          "a": 0,
+          "why": "sore throat = الحلق موجع، cough = كحة."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„She has ___ temperature.“⁩",
+          "opts": [
+            "⁦a⁩",
+            "⁦the⁩",
+            "⁦—⁩"
+          ],
+          "a": 0,
+          "why": "a temperature = سخانة."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„You ___ eat before the operation.“⁩",
+          "opts": [
+            "⁦shouldn't⁩",
+            "⁦don't have to⁩",
+            "⁦haven't⁩"
+          ],
+          "a": 0,
+          "why": "منع طبي → shouldn't."
+        },
+        {
+          "type": "mcq",
+          "q": "شنو كتعني painkiller؟",
+          "opts": [
+            "⁦مضاد حيوي⁩",
+            "⁦دوا ضد الألم⁩",
+            "⁦شراب للسعال⁩"
+          ],
+          "a": 1,
+          "why": "painkiller = دوا ضد الألم."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-m12-l2",
+      "title": "التليفون والخدمة",
+      "de": "Can I take a message?",
+      "minutes": 16,
+      "goals": [
+        "تعيّط وتجاوب فالتليفون بهدرة مهنية",
+        "تاخد رسالة وتعاود تعيّط",
+        "ترتب موعد: Shall we meet on Tuesday?"
+      ],
+      "vocab": [
+        {
+          "de": "hold on",
+          "ar": "تسنى شوية",
+          "pl": "",
+          "ex": "Hold on, please. I will check.",
+          "exAr": "تسنى عافاك. غادي نشوف."
+        },
+        {
+          "de": "take a message",
+          "ar": "ياخد رسالة",
+          "pl": "",
+          "ex": "Can I take a message?",
+          "exAr": "واش ناخد ليك رسالة؟"
+        },
+        {
+          "de": "call back",
+          "ar": "يعاود يعيّط",
+          "pl": "",
+          "ex": "I will call you back in ten minutes.",
+          "exAr": "غادي نعاود نعيط ليك فالعشر دقايق."
+        },
+        {
+          "de": "meeting",
+          "ar": "اجتماع",
+          "pl": "meetings",
+          "ex": "The meeting starts at nine.",
+          "exAr": "الاجتماع كيبدا فالتسعة."
+        },
+        {
+          "de": "available",
+          "ar": "متوفر / فاضي",
+          "pl": "",
+          "ex": "Is Mr Brown available?",
+          "exAr": "واش السيد براون فاضي؟"
+        },
+        {
+          "de": "arrange",
+          "ar": "يرتب",
+          "pl": "",
+          "ex": "Let's arrange a time for the meeting.",
+          "exAr": "يلاه نرتبو وقت للاجتماع."
+        },
+        {
+          "de": "confirm",
+          "ar": "يأكد",
+          "pl": "",
+          "ex": "I am calling to confirm my appointment.",
+          "exAr": "كنعيط باش نأكد الموعد ديالي."
+        },
+        {
+          "de": "appointment",
+          "ar": "موعد",
+          "pl": "appointments",
+          "ex": "I have an appointment at four.",
+          "exAr": "عندي موعد فالربعة."
+        }
+      ],
+      "grammar": {
+        "title": "التليفون والترتيب: Shall we ...? / We could ...",
+        "body": "فالتليفون كتستعمل This is ... باش تعرف على راسك، و Can I speak to ...? باش تطلب واحد، و Can I take a message? باش تاخد رسالة. ومنين كترتب موعد كتستعمل Shall we ...? ولا We could ...? ولا المضارع المستمر: I am meeting him on Tuesday.",
+        "table": {
+          "cols": [
+            "المرحلة",
+            "الجملة",
+            "ملاحظة"
+          ],
+          "rows": [
+            [
+              "التعريف",
+              "This is Sara from Almaniti.",
+              "فالتليفون This is"
+            ],
+            [
+              "الطلب",
+              "Can I speak to Mr Brown?",
+              "مؤدب"
+            ],
+            [
+              "الانتظار",
+              "Hold on, please.",
+              "تسنى"
+            ],
+            [
+              "رسالة",
+              "Can I take a message?",
+              "تسجيل"
+            ],
+            [
+              "ترتيب",
+              "Shall we meet at ten?",
+              "اقتراح"
+            ],
+            [
+              "تأكيد",
+              "I am calling to confirm ...",
+              "تأكيد"
+            ]
+          ]
+        },
+        "tip": "فالتليفون كتقول This is Youssef، ماشي I am Youssef. و Hold on كتعني تسنى شوية، و call back = عاود عيّط.",
+        "examples": [
+          {
+            "de": "Could I speak to the manager, please? — Hold on, I will put you through.",
+            "ar": "واش نقدر نهدر مع المدير عافاك؟ — تسنى، غادي نوصلك بيه."
+          },
+          {
+            "de": "Shall we meet on Tuesday at ten? I will send you the address.",
+            "ar": "نتلاقاو الثلاثاء فالعشرة؟ غادي نصيفط ليك العنوان."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Receptionist",
+          "de": "Good morning, Almaniti. How can I help you?",
+          "ar": "صباح الخير، ألمانيتي. كيفاش نعاونك؟"
+        },
+        {
+          "who": "Omar",
+          "de": "Hello. This is Omar Benali. Can I speak to Mrs Zahra, please?",
+          "ar": "أهلا. أنا عمر بنعلي. واش نقدر نهدر مع السيدة زهرة عافاك؟"
+        },
+        {
+          "who": "Receptionist",
+          "de": "Hold on, please. ... I am afraid she is in a meeting.",
+          "ar": "تسنى عافاك. ... سمح ليا، هي فاجتماع."
+        },
+        {
+          "who": "Omar",
+          "de": "Can I take a message? Could you ask her to call me back?",
+          "ar": "نقدر نخلي رسالة؟ واش تقدر تقول ليها تعاود تعيط ليا؟"
+        },
+        {
+          "who": "Receptionist",
+          "de": "Of course. And shall I arrange an appointment for you?",
+          "ar": "بكل تأكيد. وواش نرتب ليك موعد؟"
+        },
+        {
+          "who": "Omar",
+          "de": "Yes, please. I am free on Tuesday morning.",
+          "ar": "إيه عافاك. أنا فاضي الثلاثاء فالصباح."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„Hello, ___ is Nadia from the office.“⁩",
+          "opts": [
+            "⁦I am⁩",
+            "⁦this⁩",
+            "⁦here⁩"
+          ],
+          "a": 1,
+          "why": "فالتليفون: This is ..."
+        },
+        {
+          "type": "fill",
+          "q": "⁦___ on, please. I will check. (تسنى)⁩",
+          "a": "Hold",
+          "why": "Hold on = تسنى."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„Can I ___ a message?“⁩",
+          "opts": [
+            "⁦take⁩",
+            "⁦make⁩",
+            "⁦do⁩"
+          ],
+          "a": 0,
+          "why": "take a message = ياخد رسالة."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I am calling to ___ my appointment. (يأكد)⁩",
+          "a": "confirm",
+          "why": "confirm = يأكد."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: واش نقدر نهدر مع المدير؟",
+          "a": "Can I speak to the manager?",
+          "why": "Can I speak to + الشخص."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو بغا",
+          "say": "Could you ask her to call me back?",
+          "opts": [
+            "بغاها تعاود تعيط ليه",
+            "بغاها تجي دابا",
+            "بغا ياخد موعد جديد"
+          ],
+          "a": 0,
+          "why": "call me back = تعاود تعيط ليا."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„___ we meet on Tuesday at ten?“⁩",
+          "opts": [
+            "⁦Shall⁩",
+            "⁦Will⁩",
+            "⁦Do⁩"
+          ],
+          "a": 0,
+          "why": "الاقتراح: Shall we ...?"
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„She is not ___ today; she is out of the office.“⁩",
+          "opts": [
+            "⁦available⁩",
+            "⁦free time⁩",
+            "⁦ready for⁩"
+          ],
+          "a": 0,
+          "why": "available = متوفر."
+        },
+        {
+          "type": "mcq",
+          "q": "كيفاش تعرف على راسك فالتليفون؟",
+          "opts": [
+            "⁦I am Sara.⁩",
+            "⁦This is Sara.⁩",
+            "⁦Me Sara.⁩"
+          ],
+          "a": 1,
+          "why": "فالتليفون: This is Sara."
+        }
+      ]
+    }
+  ]
+}

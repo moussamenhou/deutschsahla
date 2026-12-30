@@ -129,6 +129,40 @@
    "url": "https://github.com/googlefonts/cairo",
    "licence": "SIL Open Font License 1.1 — already bundled with the site in assets/fonts/",
    "author": "Mohamed Gaber, Accademia di Belle Arti di Urbino"
+  },
+  {
+   "id": "telc-c1-hochschule-format",
+   "title": "telc Deutsch C1 Hochschule — Aufbau und Ablauf der Prüfung (Teile, Itemzahlen, Punkte, Zeiten, Bestehensgrenze)",
+   "url": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-c1-hochschule/",
+   "licence": "Format reference only — no text, item or audio reused",
+   "author": "telc gGmbH"
+  },
+  {
+   "id": "telc-c1-hochschule-handbuch",
+   "title": "Handbuch telc Deutsch C1 Hochschule (4. Auflage) — Prüfungsformat und Bewertung",
+   "url": "https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_c1_hochschule_Handbuch.pdf",
+   "licence": "Format reference only — no text reused or redistributed",
+   "author": "telc gGmbH"
+  },
+  {
+   "id": "almaniti-c1-original",
+   "title": "C1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for Almaniti",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Original work created for Almaniti; no third-party text reused",
+   "author": "Almaniti"
+  },
+  {
+   "id": "almaniti-c1-audio",
+   "title": "C1 audio clips (422 clips, one per German line)",
+   "url": "https://moussamenhou.github.io/almaniti/",
+   "licence": "Speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%), same voice and rate as the rest of the site",
+   "author": "Almaniti"
+  },
+  {
+   "id": "licence-file-c1",
+   "title": "ملف التراخيص — C1",
+   "file": "data/licences/c1-licences.md",
+   "licence": "LICENCES.md"
   }
  ]
 }

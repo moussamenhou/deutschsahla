@@ -1,0 +1,511 @@
+{
+ "id": "c1-m12",
+ "lessons": [
+  {
+   "id": "c1-m12-l1",
+   "title": "Idiomatik وKollokationen: الكلمة مع الكلمة",
+   "de": "Idiomatik und Kollokationen",
+   "minutes": 23,
+   "goals": [
+    "تعرف الكلمات اللي كتمشي مع بعضها ولا كتغلط",
+    "تستعمل Funktionsverbgefüge بحال zur Verfügung stellen بشكل صحيح",
+    "تعرف التعابير الاصطلاحية الشائعة فالمستوى C1 بلا ما تبالغ فيها"
+   ],
+   "vocab": [
+    {
+     "de": "eine Entscheidung treffen",
+     "ar": "يتخذ قراراً",
+     "pl": "",
+     "ex": "Der Ausschuss trifft die Entscheidung im Juni.",
+     "exAr": "اللجنة كتاخد القرار فيونيو."
+    },
+    {
+     "de": "Kritik üben an",
+     "ar": "ينتقد",
+     "pl": "",
+     "ex": "Die Verbände übten scharfe Kritik an dem Plan.",
+     "exAr": "الجمعيات انتقدات الخطة بحدة."
+    },
+    {
+     "de": "zur Verfügung stellen",
+     "ar": "يضع تحت التصرف",
+     "pl": "",
+     "ex": "Die Stadt stellt die Räume kostenlos zur Verfügung.",
+     "exAr": "المدينة كتحط القاعات مجاناً تحت التصرف."
+    },
+    {
+     "de": "in Kauf nehmen",
+     "ar": "يتقبل التبعات",
+     "pl": "",
+     "ex": "Wer schneller liefert, muss höhere Kosten in Kauf nehmen.",
+     "exAr": "اللي كيسلم بسرعة خاصو يتقبل تكاليف أعلى."
+    },
+    {
+     "de": "eine Rolle spielen",
+     "ar": "يلعب دوراً",
+     "pl": "",
+     "ex": "Die Herkunft spielt bei der Bewerbung eine Rolle.",
+     "exAr": "الأصل كيلعب دور فطلب التوظيف."
+    },
+    {
+     "de": "auf Widerstand stoßen",
+     "ar": "يواجه مقاومة",
+     "pl": "",
+     "ex": "Der Vorschlag stieß auf Widerstand.",
+     "exAr": "الاقتراح واجه مقاومة."
+    },
+    {
+     "de": "den Rahmen sprengen",
+     "ar": "يخرج عن الإطار",
+     "pl": "",
+     "ex": "Die Kosten würden den Rahmen sprengen.",
+     "exAr": "التكاليف غادي تخرج عن الإطار."
+    },
+    {
+     "de": "ins Gewicht fallen",
+     "ar": "يكون له وزن",
+     "pl": "",
+     "ex": "Die Personalkosten fallen kaum ins Gewicht.",
+     "exAr": "تكاليف الموظفين ما عندها وزن كبير."
+    }
+   ],
+   "grammar": {
+    "title": "الكولوكاسيون: الكلمة الصحيحة مع الكلمة الصحيحة",
+    "body": "فالألمانية، الفعل ماشي حر: كتقول eine Entscheidung treffen ماشي eine Entscheidung machen، وKritik üben ماشي Kritik machen. هادو Kollokationen، وكيتبنو بالسمع ماشي بالمنطق. Funktionsverbgefüge هي عائلة خاصة: اسم + فعل خفيف (bringen, stellen, nehmen, treffen, üben, leisten) = فعل واحد بمعنى كامل. «zur Verfügung stellen» = يوفر، «in Frage stellen» = يشكك، «in Kauf nehmen» = يتقبل التبعات. التعابير الاصطلاحية (Redewendungen) بحال «ins Gewicht fallen» كتزين النص، ولكن كثرتها كتخليه يبان أدبي بزاف. القاعدة: تعبير واحد فكل نص رسمي، وباقي النص واضح.",
+    "table": {
+     "cols": [
+      "الصحيح",
+      "الغلط الشائع",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "eine Entscheidung treffen",
+       "eine Entscheidung machen",
+       "يتخذ قراراً"
+      ],
+      [
+       "Kritik üben an",
+       "Kritik machen über",
+       "ينتقد"
+      ],
+      [
+       "zur Verfügung stellen",
+       "zur Verfügung geben",
+       "يضع تحت التصرف"
+      ],
+      [
+       "in Kauf nehmen",
+       "in Kauf nehmen lassen",
+       "يتقبل التبعات"
+      ],
+      [
+       "eine Rolle spielen",
+       "eine Rolle machen",
+       "يلعب دوراً"
+      ],
+      [
+       "auf Widerstand stoßen",
+       "Widerstand treffen",
+       "يواجه مقاومة"
+      ],
+      [
+       "ins Gewicht fallen",
+       "im Gewicht fallen",
+       "يكون له وزن"
+      ]
+     ]
+    },
+    "tip": "Funktionsverbgefüge كيتبنى مع حرف جر ثابت: «zur Verfügung stehen» (يكون متوفر) و«zur Verfügung stellen» (يوفر). الفرق فالفاعل: إلا كان الفاعل هو اللي كياخد، استعمل stehen؛ وإلا كيعطي، استعمل stellen.",
+    "examples": [
+     {
+      "de": "Die Kommission trifft die Entscheidung erst, wenn alle Unterlagen vorliegen.",
+      "ar": "اللجنة كتاخد القرار غير منين تكون جميع الوثائق موجودة."
+     },
+     {
+      "de": "Der Vorschlag stieß bei den Betroffenen auf Widerstand.",
+      "ar": "الاقتراح واجه مقاومة عند المعنيين."
+     },
+     {
+      "de": "Die zusätzlichen Kosten fallen kaum ins Gewicht.",
+      "ar": "التكاليف الزايدة ما عندها وزن كبير."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kollegin",
+     "de": "Hier steht: Wir machen eine Entscheidung über den Antrag. Klingt falsch.",
+     "ar": "هنا مكتوب: حنا كنديرو قرار على الطلب. كيبان غالط."
+    },
+    {
+     "who": "Youssef",
+     "de": "Es ist falsch. Es heißt: Wir treffen eine Entscheidung über den Antrag. Entscheidungen trifft man, man macht sie nicht.",
+     "ar": "غالط. كيتقال: حنا كناخدو قرار فالطلب. القرار كيتاخد، ما كيتدارش."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Und «Kritik machen»?",
+     "ar": "و«Kritik machen»؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Auch falsch: Kritik üben an etwas. Oder einfach kritisieren.",
+     "ar": "حتى هو غالط: Kritik üben an. ولا ببساطة kritisieren."
+    },
+    {
+     "who": "Kollegin",
+     "de": "Woran erkenne ich solche Paare?",
+     "ar": "كيفاش نعرف هاد الأزواج؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "An der Quelle. Lies Berichte und Zeitungen und markiere die Verbindungen, nicht die Wörter.",
+     "ar": "من المصدر. قرا التقارير والجرائد وعلّم الروابط، ماشي الكلمات."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Die Frage, ob Unternehmen ihre Beschäftigten nachts erreichen dürfen, wird in vielen Betrieben neu verhandelt. Eine Untersuchung unter 500 Firmen kommt zu dem Ergebnis, dass klare Regeln die Zahl der Beschwerden senken, ohne dass die Erreichbarkeit insgesamt abnimmt. Die Autoren treffen dabei eine Unterscheidung, die in der Debatte oft fehlt: Es macht einen Unterschied, ob jemand erreichbar sein muss oder erreichbar sein darf. Wer Erreichbarkeit zur Pflicht macht, nimmt in Kauf, dass Beschäftigte Grenzen nicht mehr ziehen. Wer sie freiwillig lässt, muss akzeptieren, dass manche nicht antworten. Ins Gewicht fällt vor allem die Führung: Wo Vorgesetzte selbst spät schreiben, sinkt die Hemmschwelle.» — شنو كيبين أنه الأهم؟",
+     "opts": [
+      "سلوك المسؤولين",
+      "عدد الشركات",
+      "الراتب"
+     ],
+     "a": 0,
+     "why": "النص: Ins Gewicht fällt vor allem die Führung."
+    },
+    {
+     "type": "mcq",
+     "q": "أشمن تركيب صحيح؟",
+     "opts": [
+      "eine Entscheidung treffen",
+      "eine Entscheidung machen",
+      "eine Entscheidung geben"
+     ],
+     "a": 0,
+     "why": "الكولوكاسيون الصحيحة: eine Entscheidung treffen."
+    },
+    {
+     "type": "fill",
+     "q": "Die Stadt stellt die Räume kostenlos zur ___ .",
+     "a": "Verfügung",
+     "why": "zur Verfügung stellen = يضع تحت التصرف."
+    },
+    {
+     "type": "fill",
+     "q": "Der Vorschlag stieß auf ___ .",
+     "a": "Widerstand",
+     "why": "auf Widerstand stoßen = يواجه مقاومة."
+    },
+    {
+     "type": "order",
+     "q": "رتّب الجملة:",
+     "a": "Die Kommission trifft die Entscheidung erst wenn alle Unterlagen vorliegen."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو التكلفة اللي خاصها الشركة تتقبلها؟",
+     "say": "Wer schneller liefert, muss höhere Kosten in Kauf nehmen. Die zusätzlichen Personalkosten fallen jedoch kaum ins Gewicht, weil die Nachfrage stabil bleibt.",
+     "opts": [
+      "تكاليف أعلى مقابل سرعة التسليم",
+      "خسارة العملاء",
+      "توقف الإنتاج"
+     ],
+     "a": 0,
+     "why": "höhere Kosten in Kauf nehmen مقابل أسرع تسليم."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "«ins Gewicht fallen» كتعني:",
+     "opts": [
+      "يكون له وزن",
+      "يسقط",
+      "يزيد الوزن"
+     ],
+     "a": 0,
+     "why": "تعبير: يكون مهم/مؤثر."
+    },
+    {
+     "type": "mcq",
+     "q": "«zur Verfügung stehen» كتعني:",
+     "opts": [
+      "يكون متوفر",
+      "يوفر",
+      "يبيع"
+     ],
+     "a": 0,
+     "why": "stehen = متوفر؛ stellen = يوفر."
+    },
+    {
+     "type": "mcq",
+     "q": "«Kritik üben an» كتعني:",
+     "opts": [
+      "ينتقد",
+      "يمدح",
+      "يسأل"
+     ],
+     "a": 0,
+     "why": "الكولوكاسيون ديال الانتقاد."
+    }
+   ]
+  },
+  {
+   "id": "c1-m12-l2",
+   "title": "Prüfungstraining C1: الاستراتيجية والنموذج",
+   "de": "Prüfungstraining C1 Hochschule",
+   "minutes": 25,
+   "goals": [
+    "تعرف بنية امتحان telc C1 Hochschule: الأجزاء، النقط، والوقت",
+    "تستعمل استراتيجية لكل جزء: القراءة، السمع، الكتابة، والمحادثة",
+    "تعرف الأخطاء اللي كتضيع النقط بلا سبب"
+   ],
+   "vocab": [
+    {
+     "de": "die Prüfungsordnung",
+     "ar": "نظام الامتحان",
+     "pl": "die Prüfungsordnungen",
+     "ex": "Die Prüfungsordnung regelt die Bewertung.",
+     "exAr": "نظام الامتحان كينظم التصحيح."
+    },
+    {
+     "de": "der Prüfungsteil",
+     "ar": "جزء الامتحان",
+     "pl": "die Prüfungsteile",
+     "ex": "Jeder Prüfungsteil wird einzeln bewertet.",
+     "exAr": "كل جزء من الامتحان كيتصحح بوحدو."
+    },
+    {
+     "de": "die Aufgabenstellung",
+     "ar": "صياغة المهمة",
+     "pl": "die Aufgabenstellungen",
+     "ex": "Lies die Aufgabenstellung zweimal.",
+     "exAr": "قرا صياغة المهمة جوج مرات."
+    },
+    {
+     "de": "der Lösungsbogen",
+     "ar": "ورقة الأجوبة",
+     "pl": "die Lösungsbögen",
+     "ex": "Die Lösungen werden auf den Lösungsbogen übertragen.",
+     "exAr": "الأجوبة كتنقل لورقة الأجوبة."
+    },
+    {
+     "de": "die Gewichtung",
+     "ar": "التوزين، النقط",
+     "pl": "die Gewichtungen",
+     "ex": "Die Gewichtung ist im Handbuch festgelegt.",
+     "exAr": "التوزين محدد فالدليل."
+    },
+    {
+     "de": "die Bestehensgrenze",
+     "ar": "عتبة النجاح",
+     "pl": "die Bestehensgrenzen",
+     "ex": "Die Bestehensgrenze liegt bei 60 Prozent.",
+     "exAr": "عتبة النجاح هي 60 فالمية."
+    },
+    {
+     "de": "die Zeitvorgabe",
+     "ar": "الوقت المحدد",
+     "pl": "die Zeitvorgaben",
+     "ex": "Halte dich an die Zeitvorgaben.",
+     "exAr": "التزم بالوقت المحدد."
+    },
+    {
+     "de": "die Sprachbausteine",
+     "ar": "تمارين اللغة (قواعد ومفردات)",
+     "pl": "",
+     "ex": "Die Sprachbausteine umfassen 22 Lücken.",
+     "exAr": "تمارين اللغة فيها 22 فراغ."
+    }
+   ],
+   "grammar": {
+    "title": "بنية telc C1 Hochschule بالأرقام",
+    "body": "الامتحان فيه 214 نقطة. الشق الكتابي 166 نقطة، والشفوي 48. Leseverstehen: 3 Teile، 24 سؤال، 48 نقطة، و90 دقيقة مشتركة مع Sprachbausteine. Sprachbausteine: 22 فراغ، 22 نقطة، فحال نص ديال 320-350 كلمة. Hörverstehen: 3 Teile، 28 سؤال، 48 نقطة، حوالي 40 دقيقة: Teil 1 فيه 8 رسائل قصيرة و10 جمل (8 نقط)، Teil 2 مقابلة بـ10 أسئلة (20 نقطة)، Teil 3 محاضرة بـ10 معلومات (20 نقطة). Schriftlicher Ausdruck: مقالة من 350 كلمة على الأقل، 70 دقيقة، 48 نقطة، وكتختار من جوج مواضيع. Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة: Präsentation (6 نقط)، Zusammenfassung والأسئلة (4 نقط)، Diskussion (6 نقط)، و32 نقطة للجودة اللغوية فالمجموع. النجاح: 60 فالمية من المجموع، و60 فالمية فكل شق.",
+    "table": {
+     "cols": [
+      "الجزء",
+      "الأسئلة",
+      "النقط",
+      "الوقت"
+     ],
+     "rows": [
+      [
+       "Leseverstehen (3 Teile)",
+       "24",
+       "48",
+       "فالـ90 دقيقة"
+      ],
+      [
+       "Sprachbausteine",
+       "22",
+       "22",
+       "فالـ90 دقيقة"
+      ],
+      [
+       "Hörverstehen (3 Teile)",
+       "28",
+       "48",
+       "~40 دقيقة"
+      ],
+      [
+       "Schriftlicher Ausdruck",
+       "مقالة 350+ كلمة",
+       "48",
+       "70 دقيقة"
+      ],
+      [
+       "Mündlicher Ausdruck",
+       "3 مهام",
+       "48",
+       "16 دقيقة + 20 تحضير"
+      ],
+      [
+       "المجموع",
+       "74 سؤال موضوعي",
+       "214",
+       "~200 دقيقة"
+      ]
+     ]
+    },
+    "tip": "فالقراءة، ما تقراش النص كامل قبل الأسئلة. Teil 3 عندو 11 سؤال richtig/falsch/nicht im Text: «nicht im Text» ماشي «falsch». إلا ما لقيتيش المعلومة فالنص، هي «nicht im Text»، ماشي غالطة. هاد الفرق كيضيع نقط كثيرة.",
+    "examples": [
+     {
+      "de": "Die Bestehensgrenze liegt bei 60 Prozent der Gesamtpunktzahl.",
+      "ar": "عتبة النجاح هي 60 فالمية من مجموع النقط."
+     },
+     {
+      "de": "Im Leseverstehen zählt jede richtige Lösung zwei Punkte.",
+      "ar": "فالقراءة كل جواب صحيح كيسوى جوج نقط."
+     },
+     {
+      "de": "Der schriftliche Ausdruck umfasst mindestens 350 Wörter.",
+      "ar": "التعبير الكتابي كيتطلب 350 كلمة على الأقل."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kursteilnehmerin",
+     "de": "Ich verliere in Teil 3 immer Punkte. Woran liegt das?",
+     "ar": "كنضيع النقط دايماً فالجزء 3. علاش؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Weil du «falsch» und «nicht im Text» verwechselst. Wenn die Aussage nicht im Text steht, ist sie nicht falsch.",
+     "ar": "حيت كتخلط بين «غالط» و«ماشي فالنص». إلا كانت الجملة ماشي فالنص، راهي ماشي غالطة."
+    },
+    {
+     "who": "Kursteilnehmerin",
+     "de": "Und beim Hören? Ich verliere den Anfang.",
+     "ar": "والسمع؟ كنضيع البداية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Lies vor dem Hören die Aussagen. Du hörst nicht alles, du hörst gezielt: Zahl, Name, Widerspruch.",
+     "ar": "قرا الجمل قبل السمع. ما كتسمعش كلشي، كتسمع بالهدف: رقم، اسم، تناقض."
+    },
+    {
+     "who": "Kursteilnehmerin",
+     "de": "Und im Schreiben?",
+     "ar": "والكتابة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Fünf Minuten Planung, 60 Minuten Schreiben, fünf Minuten Prüfen. Und beide Aussagen im Input erwähnen, sonst fehlt die Hälfte der Aufgabe.",
+     "ar": "خمس دقايق تخطيط، 60 دقيقة كتابة، وخمس دقايق مراجعة. وذكر الجوج جمل اللي فالموضوع، وإلا نصف المهمة ناقص."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "اقرا هاد النص: «Wer eine Prüfung zum ersten Mal ablegt, unterschätzt meist nicht das Können, sondern die Organisation. Das zeigt sich besonders im Leseverstehen: 24 Aufgaben in 90 Minuten, gemeinsam mit den Sprachbausteinen, verleiten dazu, jeden Text vollständig zu lesen. Wer das tut, verliert am Ende Zeit für die Aufgaben, die Punkte bringen. Erfahrene Prüflinge arbeiten umgekehrt: Sie lesen zuerst die Aufgaben, markieren Schlüsselwörter und suchen dann im Text. Das klingt nach einem Trick, ist aber eine Kompetenz, die im Studium gebraucht wird: Texte gezielt nach Informationen durchsuchen, ohne sie zu lesen. Wer das beherrscht, spart nicht nur Zeit, sondern versteht auch, welche Informationen ein Text nicht enthält.» — شنو كيوصي النص؟",
+     "opts": [
+      "قراءة الأسئلة أولاً ومن بعد البحث فالنص",
+      "قراءة النص كامل قبل الأسئلة",
+      "ترك جزء القراءة"
+     ],
+     "a": 0,
+     "why": "النص: Sie lesen zuerst die Aufgaben ... und suchen dann im Text."
+    },
+    {
+     "type": "mcq",
+     "q": "فـLeseverstehen Teil 3، إلا ما كانتش المعلومة فالنص، الجواب هو:",
+     "opts": [
+      "nicht im Text",
+      "falsch",
+      "richtig"
+     ],
+     "a": 0,
+     "why": "«nicht im Text» ماشي «falsch»."
+    },
+    {
+     "type": "fill",
+     "q": "Die Bestehensgrenze liegt bei 60 Prozent der ___ .",
+     "a": "Gesamtpunktzahl",
+     "why": "Gesamtpunktzahl = مجموع النقط."
+    },
+    {
+     "type": "fill",
+     "q": "Im Leseverstehen ___ jede richtige Lösung zwei Punkte.",
+     "a": "zählt",
+     "why": "zählen = يسوى / كيتحسب."
+    },
+    {
+     "type": "order",
+     "q": "رتّب جملة الاستراتيجية:",
+     "a": "Sie lesen zuerst die Aufgaben und suchen dann im Text."
+    },
+    {
+     "type": "listen",
+     "q": "سمع: شنو خاصك تدير قبل السمع؟",
+     "say": "Lesen Sie vor dem Hören die Aussagen. Sie hören jeden Text einmal, deshalb müssen Sie gezielt auf Zahlen, Namen und Widersprüche achten.",
+     "opts": [
+      "قرا الجمل قبل السمع وركز على الأرقام والأسماء والتناقضات",
+      "سمع مرة وحدة بلا قراءة",
+      "كتب كلشي"
+     ],
+     "a": 0,
+     "why": "vor dem Hören die Aussagen lesen + gezielt auf Zahlen, Namen, Widersprüche achten."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "شحال مجموع نقط telc C1 Hochschule؟",
+     "opts": [
+      "214",
+      "300",
+      "188"
+     ],
+     "a": 0,
+     "why": "48+22+48+48+48 = 214."
+    },
+    {
+     "type": "mcq",
+     "q": "شحال كتاخد Schriftlicher Ausdruck؟",
+     "opts": [
+      "70 دقيقة",
+      "40 دقيقة",
+      "90 دقيقة"
+     ],
+     "a": 0,
+     "why": "70 دقيقة و350 كلمة على الأقل."
+    },
+    {
+     "type": "mcq",
+     "q": "Hörverstehen فيه شحال من سؤال؟",
+     "opts": [
+      "28",
+      "22",
+      "24"
+     ],
+     "a": 0,
+     "why": "8 + 10 + 10 = 28 سؤال."
+    }
+   ]
+  }
+ ]
+}

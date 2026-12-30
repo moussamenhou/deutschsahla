@@ -1,0 +1,484 @@
+{
+  "id": "en-b1-m03",
+  "level": "en-b1",
+  "lessons": [
+    {
+      "id": "en-b1-m03-l1",
+      "title": "إلا درت هادشي",
+      "de": "If you hurry, you will catch the train.",
+      "minutes": 17,
+      "goals": [
+        "تصاوب الشرط الأول: if + حاضر، will + فعل",
+        "تستعمل unless بمعنى «إلا ما»",
+        "تعطي وعود وتحذيرات مشروطة"
+      ],
+      "vocab": [
+        {
+          "de": "if",
+          "ar": "إلا / واش",
+          "pl": "",
+          "ex": "If it rains, we will stay at home.",
+          "exAr": "إلا شتات، غادي نبقاو فالدار."
+        },
+        {
+          "de": "unless",
+          "ar": "إلا ما",
+          "pl": "",
+          "ex": "You will be late unless you leave now.",
+          "exAr": "غادي تتأخر إلا ما خرجتيش دابا."
+        },
+        {
+          "de": "as soon as",
+          "ar": "غير منين",
+          "pl": "",
+          "ex": "I will call you as soon as I arrive.",
+          "exAr": "غادي نعيط ليك غير منين نوصل."
+        },
+        {
+          "de": "hurry",
+          "ar": "يعجل",
+          "pl": "",
+          "ex": "If you hurry, you will catch the train.",
+          "exAr": "إلا عجلتي، غادي تلحق الطرين."
+        },
+        {
+          "de": "miss",
+          "ar": "يفوت",
+          "pl": "",
+          "ex": "If you don't hurry, you will miss the bus.",
+          "exAr": "إلا ما عجلتيش، غادي تفوتك الطوبيس."
+        },
+        {
+          "de": "promise",
+          "ar": "يوعد",
+          "pl": "",
+          "ex": "I will help you if you ask me.",
+          "exAr": "غادي نعاونك إلا طلبتي مني."
+        },
+        {
+          "de": "weather",
+          "ar": "الجو",
+          "pl": "",
+          "ex": "We will go out if the weather is good.",
+          "exAr": "غادي نخرجو إلا كان الجو مزيان."
+        },
+        {
+          "de": "depend on",
+          "ar": "يتوقف على",
+          "pl": "",
+          "ex": "It depends on the price.",
+          "exAr": "كيتوقف على الثمن."
+        }
+      ],
+      "grammar": {
+        "title": "الشرط الأول: if + حاضر، will + فعل",
+        "body": "الشرط الأول كيتكلم على حاجة ممكنة فالمستقبل. القاعدة: if + المضارع البسيط، ومن بعد will + الفعل فالأصل: If it rains, we will stay at home. ما كتقولش «If it will rain». و unless كتعني if not: Unless you leave now = If you don't leave now.",
+        "table": {
+          "cols": [
+            "الجزء",
+            "الشكل",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "الشرط",
+              "if + حاضر بسيط",
+              "If you study,"
+            ],
+            [
+              "النتيجة",
+              "will + فعل",
+              "you will pass."
+            ],
+            [
+              "unless",
+              "unless + حاضر",
+              "Unless you study, you will fail."
+            ],
+            [
+              "أمر",
+              "if + حاضر + أمر",
+              "If you see him, tell him."
+            ],
+            [
+              "ممكن حتى",
+              "can / must",
+              "If you finish, you can go."
+            ]
+          ]
+        },
+        "tip": "الجزء اللي فيه if ما كياخدش will. وإلا بغيتي تكون مؤدب، استعمل could ولا can فالنتيجة: If you wait, I can help you.",
+        "examples": [
+          {
+            "de": "If you book today, the ticket will be cheaper.",
+            "ar": "إلا حجزتي اليوم، التيكي غادي يكون أرخص."
+          },
+          {
+            "de": "I will send you the address as soon as I get home.",
+            "ar": "غادي نصيفط ليك العنوان غير منين نوصل للدار."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Salma",
+          "de": "What are we doing tomorrow?",
+          "ar": "شنو غادي نديرو غدا؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "If the weather is good, we will go to the beach.",
+          "ar": "إلا كان الجو مزيان، غادي نمشيو للبحر."
+        },
+        {
+          "who": "Salma",
+          "de": "And if it rains?",
+          "ar": "وإلا شتات؟"
+        },
+        {
+          "who": "Hicham",
+          "de": "If it rains, we will stay at home and watch a film.",
+          "ar": "إلا شتات، غادي نبقاو فالدار ونتبعو فيلم."
+        },
+        {
+          "who": "Salma",
+          "de": "I will bring some food unless you want to cook.",
+          "ar": "غادي نجيب شي ماكلة إلا ما بغيتيش تطيب."
+        },
+        {
+          "who": "Hicham",
+          "de": "Bring it, please. As soon as you arrive, we will leave.",
+          "ar": "جيبها عافاك. غير منين توصل، غادي نمشيو."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„If it ___ tomorrow, we will cancel the trip.“⁩",
+          "opts": [
+            "⁦will rain⁩",
+            "⁦rains⁩",
+            "⁦rained⁩"
+          ],
+          "a": 1,
+          "why": "من بعد if كتستعمل الحاضر، ماشي will."
+        },
+        {
+          "type": "fill",
+          "q": "⁦If you hurry, you ___ catch the train. (will)⁩",
+          "a": "will",
+          "why": "النتيجة: will + فعل."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„You will be late ___ you leave now.“⁩",
+          "opts": [
+            "⁦unless⁩",
+            "⁦if⁩",
+            "⁦when⁩"
+          ],
+          "a": 0,
+          "why": "unless = إلا ما."
+        },
+        {
+          "type": "fill",
+          "q": "⁦I will call you as soon as I ___ (arrive).⁩",
+          "a": "arrive",
+          "why": "as soon as + حاضر."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: إلا درتي هادشي غادي تندم.",
+          "a": "If you do that, you will regret it.",
+          "why": "if + حاضر + will."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو غادي يوقع",
+          "say": "If you don't hurry, you will miss the bus.",
+          "opts": [
+            "إلا ما عجلتيش غادي تفوتك الطوبيس",
+            "إلا عجلتي غادي تفوتك الطوبيس",
+            "إلا ما عجلتيش غادي تلحق الطوبيس"
+          ],
+          "a": 0,
+          "why": "miss the bus = تفوتك الطوبيس."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„I ___ you if I have time.“⁩",
+          "opts": [
+            "⁦will help⁩",
+            "⁦help⁩",
+            "⁦helped⁩"
+          ],
+          "a": 0,
+          "why": "النتيجة كتاخد will."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„If you see Ahmed, ___ him to call me.“⁩",
+          "opts": [
+            "⁦tell⁩",
+            "⁦you tell⁩",
+            "⁦telling⁩"
+          ],
+          "a": 0,
+          "why": "الأمر من بعد الشرط."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة صحيحة؟",
+          "opts": [
+            "⁦If it will be sunny, we go out.⁩",
+            "⁦If it is sunny, we will go out.⁩",
+            "⁦If it is sunny, we would go out.⁩"
+          ],
+          "a": 1,
+          "why": "if + حاضر، will + فعل."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-m03-l2",
+      "title": "لو كان عندي",
+      "de": "If I had more time, I would travel.",
+      "minutes": 17,
+      "goals": [
+        "تصاوب الشرط الثاني: if + ماضي بسيط، would + فعل",
+        "تستعمل were مع كل الضمائر",
+        "تنصح بـ If I were you, I'd ..."
+      ],
+      "vocab": [
+        {
+          "de": "would",
+          "ar": "كنت غادي (شرط غير حقيقي)",
+          "pl": "",
+          "ex": "I would travel more if I had money.",
+          "exAr": "كنت غادي نسافر كتر لو كان عندي الفلوس."
+        },
+        {
+          "de": "if I were",
+          "ar": "لو كنت",
+          "pl": "",
+          "ex": "If I were you, I would call him.",
+          "exAr": "لو كنت أنا فبلاصتك، كنت غادي نعيط ليه."
+        },
+        {
+          "de": "could",
+          "ar": "كنت نقدر",
+          "pl": "",
+          "ex": "If I could, I would help you.",
+          "exAr": "لو قدرت، كنت غادي نعاونك."
+        },
+        {
+          "de": "rich",
+          "ar": "غني",
+          "pl": "",
+          "ex": "If I were rich, I would buy a house.",
+          "exAr": "لو كنت غني، كنت غادي نشري دار."
+        },
+        {
+          "de": "imagine",
+          "ar": "تخيل",
+          "pl": "",
+          "ex": "Imagine you had a free year.",
+          "exAr": "تخيل عندك عام فاضي."
+        },
+        {
+          "de": "dream",
+          "ar": "حلم",
+          "pl": "dreams",
+          "ex": "It is my dream to open a café.",
+          "exAr": "هادا حلمي: نحل قهوة."
+        },
+        {
+          "de": "instead",
+          "ar": "بدلاً",
+          "pl": "",
+          "ex": "I would work instead of studying.",
+          "exAr": "كنت غادي نخدم بدل ما نقرا."
+        },
+        {
+          "de": "advice",
+          "ar": "نصيحة",
+          "pl": "",
+          "ex": "If I were you, I would take the advice.",
+          "exAr": "لو كنت أنا فبلاصتك، كنت غادي ناخد النصيحة."
+        }
+      ],
+      "grammar": {
+        "title": "الشرط الثاني: if + ماضي بسيط، would + فعل",
+        "body": "الشرط الثاني كيتكلم على حاجة غير حقيقية ولا خيالية فالحاضر: If I had a car, I would drive to work. القاعدة: if + الماضي البسيط، و would + الفعل فالأصل. و were كتستعمل مع كل الضمائر فالحالات الرسمية والنصيحة: If I were you, I'd apologise.",
+        "table": {
+          "cols": [
+            "الجزء",
+            "الشكل",
+            "مثال"
+          ],
+          "rows": [
+            [
+              "الشرط",
+              "if + ماضي بسيط",
+              "If I had time,"
+            ],
+            [
+              "النتيجة",
+              "would + فعل",
+              "I would learn Italian."
+            ],
+            [
+              "were",
+              "if I / he / she were",
+              "If I were rich,"
+            ],
+            [
+              "could",
+              "القدرة",
+              "If I could swim,"
+            ],
+            [
+              "نصيحة",
+              "If I were you, I'd ...",
+              "If I were you, I'd wait."
+            ]
+          ]
+        },
+        "tip": "الشرط الأول حقيقي وممكن: If I have time, I will come. الشرط الثاني خيالي: If I had time, I would come (ولكن ما عنديش). نفس الفعل، المعنى مختلف.",
+        "examples": [
+          {
+            "de": "If I lived near the sea, I would swim every morning.",
+            "ar": "لو كنت ساكن قريب من البحر، كنت غادي نعوم كل صباح."
+          },
+          {
+            "de": "If I were you, I would speak to the manager.",
+            "ar": "لو كنت أنا فبلاصتك، كنت غادي نهدر مع المدير."
+          }
+        ]
+      },
+      "dialog": [
+        {
+          "who": "Nadia",
+          "de": "What would you do with a free year?",
+          "ar": "شنو كنتي غادي تدير بعام فاضي؟"
+        },
+        {
+          "who": "Karim",
+          "de": "If I had a free year, I would travel around Asia.",
+          "ar": "لو كان عندي عام فاضي، كنت غادي ندور آسيا."
+        },
+        {
+          "who": "Nadia",
+          "de": "Would you work?",
+          "ar": "واش كنتي غادي تخدم؟"
+        },
+        {
+          "who": "Karim",
+          "de": "No, I would not work. I would write a book instead.",
+          "ar": "لا، ما كنتش غادي نخدم. كنت غادي نكتب كتاب بدلاً."
+        },
+        {
+          "who": "Nadia",
+          "de": "And if you ran out of money?",
+          "ar": "وإلا كملات ليك الفلوس؟"
+        },
+        {
+          "who": "Karim",
+          "de": "If I ran out of money, I would come home and find a job.",
+          "ar": "لو كملات ليا الفلوس، كنت غادي نرجع للدار ونلقى خدمة."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "⁦„If I ___ more money, I would buy a car.“⁩",
+          "opts": [
+            "⁦have⁩",
+            "⁦had⁩",
+            "⁦will have⁩"
+          ],
+          "a": 1,
+          "why": "الشرط الثاني: if + ماضي بسيط."
+        },
+        {
+          "type": "fill",
+          "q": "⁦If I were you, I ___ apologise. (would)⁩",
+          "a": "would",
+          "why": "would + فعل."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„If I ___ you, I would tell the truth.“⁩",
+          "opts": [
+            "⁦was⁩",
+            "⁦were⁩",
+            "⁦am⁩"
+          ],
+          "a": 1,
+          "why": "If I were you، هي الصيغة الصحيحة."
+        },
+        {
+          "type": "fill",
+          "q": "⁦If she had time, she ___ learn Italian. (will / would)⁩",
+          "a": "would",
+          "why": "النتيجة: would + فعل."
+        },
+        {
+          "type": "order",
+          "q": "رتّب: لو كنت غني كنت غادي نسافر.",
+          "a": "If I were rich, I would travel.",
+          "why": "if + were + would + فعل."
+        },
+        {
+          "type": "listen",
+          "q": "سمع واختار شنو غادي يدير",
+          "say": "If I had a free year, I would travel around Asia.",
+          "opts": [
+            "لو كان عندو عام فاضي غادي يدور آسيا",
+            "لو كان عندو فلوس غادي يدور آسيا",
+            "غادي يدور آسيا هاد العام"
+          ],
+          "a": 0,
+          "why": "if I had = لو كان."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "⁦„We ___ go out if it were not raining.“⁩",
+          "opts": [
+            "⁦will⁩",
+            "⁦would⁩",
+            "⁦are⁩"
+          ],
+          "a": 1,
+          "why": "الشرط الثاني كياخد would."
+        },
+        {
+          "type": "mcq",
+          "q": "⁦„If he studied, he ___ pass the exam.“⁩",
+          "opts": [
+            "⁦will⁩",
+            "⁦would⁩",
+            "⁦is⁩"
+          ],
+          "a": 1,
+          "why": "نتيجة خيالية → would."
+        },
+        {
+          "type": "mcq",
+          "q": "أشمن جملة كتحكي على حاجة خيالية؟",
+          "opts": [
+            "⁦If it rains, we will stay.⁩",
+            "⁦If it rained, we would stay.⁩",
+            "⁦If it rained, we stayed.⁩"
+          ],
+          "a": 1,
+          "why": "الشرط الثاني = خيالي."
+        }
+      ]
+    }
+  ]
+}

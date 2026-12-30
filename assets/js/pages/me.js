@@ -3,6 +3,10 @@ import * as D from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
 
+/* level ids are language-prefixed in English (en-a1 …); German ones are bare (a1 …) */
+function lvHref(id){const en=D.getLang()==='en';return en&&!/^en-/.test(id)?'en-'+id:id;}
+
+
 const DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 const DAYS_SHORT=['أحد','اثن','ثلا','أرب','خمي','جمع','سبت'];
 const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
@@ -242,8 +246,8 @@ export async function placementPage(){
         </div>
         <p class="small" style="margin-top:.8rem">${rec==='a1'?'تبدا من A1: الأساسيات كاملة، ومن بعد كتطلع.':'المستوى اللي كتقدر تبدا منو هو '+rec.toUpperCase()+'. تقدر ديراً تبدا من A1 باش تسد الثغرات، ولا دوز ديركت للمستوى ديالك.'}</p>
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
-          <a class="btn btn-primary btn-sm" href="#/learn/${rec==='a2'?'a2':'a1'}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
-          <a class="btn btn-ghost btn-sm" href="#/learn/a1">دخل A1 على كل حال</a>
+          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(rec==='a2'?'a2':'a1')}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
+          <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
           <a class="btn btn-ghost btn-sm" href="#/plan">صاوب خطة</a>
         </div>
         <hr class="divider">
