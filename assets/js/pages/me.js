@@ -198,7 +198,7 @@ export async function placementPage(){
   const data=await D.placement();
   const qs=data.questions;
   const html=shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">اختبار تحديد المستوى</div><h1 class="h2">${qs.length} سؤال، من A1 حتى B2</h1>
+    <div class="page-head"><div class="kicker">اختبار تحديد المستوى</div><h1 class="h2">${qs.length} سؤال، ${esc(data.range||'من A1 حتى B2')}</h1>
       <p class="lead" style="margin:0">جاوب على اللي فاهم. ما كاينش وقت محدد، وما كاينش غش: النتيجة كتوريك منين تبدا.</p></div>
     <div class="bar" style="margin-bottom:1rem"><i id="pbar" style="width:0%"></i></div>
     <div id="stage"></div>
@@ -226,14 +226,18 @@ export async function placementPage(){
     };
     const result=()=>{
       pbar.style.width='100%';
-      const lv=['a1','a2','b1','b2'];
+      /* the levels come from the data file, so a new level needs no code change */
+      const lv=[...new Set(qs.map(q=>q.level))];
       const sc={};lv.forEach(l=>{const xs=ans.filter(a=>a.level===l);sc[l]={ok:xs.filter(a=>a.ok).length,n:xs.length};});
-      let rec='a1';
-      for(const l of lv){const s=sc[l];if(s.n&&s.ok/s.n>=0.6)rec=l;}
+      /* pass[l]: share of that level's items needed; requires[l]: levels that must also pass */
+      const pass=data.pass||{},req=data.requires||{};
+      const okLv=l=>{const s=sc[l];if(!s||!s.n)return false;return s.ok/s.n>=(pass[l]!==undefined?pass[l]:0.6);};
+      let rec=lv[0]||'a1';
+      for(const l of lv){if(okLv(l)&&(req[l]||[]).every(okLv))rec=l;}
       const totalOk=ans.filter(a=>a.ok).length;
-      store.s.profile.placement={level:rec,pct:Math.round(totalOk/ans.length*100),at:todayStr()};
+      store.s.profile.placement={level:rec,pct:ans.length?Math.round(totalOk/ans.length*100):0,at:todayStr()};
       store.save();
-      const label={a1:'A1 — البداية',a2:'A2 — الاستقلال',b1:'B1 — الثقة',b2:'B2 — الإتقان'};
+      const label={a1:'A1 — البداية',a2:'A2 — الاستقلال',b1:'B1 — الثقة',b2:'B2 — الإتقان',c1:'C1 — الاحتراف',...data.labels};
       stage.innerHTML=`<div class="result-hero">
         <div class="ar-kicker" style="color:rgba(245,241,230,.6)">المستوى المقترح</div>
         <div class="big" style="font-family:var(--f-disp)">${rec.toUpperCase()}</div>
@@ -246,7 +250,7 @@ export async function placementPage(){
         </div>
         <p class="small" style="margin-top:.8rem">${rec==='a1'?'تبدا من A1: الأساسيات كاملة، ومن بعد كتطلع.':'المستوى اللي كتقدر تبدا منو هو '+rec.toUpperCase()+'. تقدر ديراً تبدا من A1 باش تسد الثغرات، ولا دوز ديركت للمستوى ديالك.'}</p>
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
-          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(rec==='a2'?'a2':'a1')}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
+          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(rec)}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
           <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
           <a class="btn btn-ghost btn-sm" href="#/plan">صاوب خطة</a>
         </div>

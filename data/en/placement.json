@@ -1,4 +1,209 @@
 {
- "questions": [],
- "notice": "اختبار تحديد المستوى ماشي متوفر دابا. المستويات المفتوحة: A1، A2 و B1 — تقدر تدخل لأي واحد فيهم مباشرة من صفحة المسار."
+ "questions": [
+  {
+   "level": "a1",
+   "q": "They ___ from Spain.",
+   "opts": [
+    "am",
+    "is",
+    "are"
+   ],
+   "a": 2,
+   "why": "they دايمًا معاها are. am غير مع I، وis مع he/she/it."
+  },
+  {
+   "level": "a1",
+   "q": "My brother ___ in Berlin.",
+   "opts": [
+    "live",
+    "lives",
+    "living"
+   ],
+   "a": 1,
+   "why": "my brother = he → الحاضر البسيط كيزيد s: lives."
+  },
+  {
+   "level": "a1",
+   "q": "There ___ two bedrooms and a kitchen.",
+   "opts": [
+    "is",
+    "are",
+    "be"
+   ],
+   "a": 1,
+   "why": "two bedrooms جمع → there are."
+  },
+  {
+   "level": "a1",
+   "q": "___ you like coffee?",
+   "opts": [
+    "Do",
+    "Are",
+    "Does"
+   ],
+   "a": 0,
+   "why": "السؤال فالحاضر البسيط مع you كيبدا بـDo. Does غير مع he/she/it."
+  },
+  {
+   "level": "a1",
+   "q": "I ___ to the market yesterday.",
+   "opts": [
+    "go",
+    "goed",
+    "went"
+   ],
+   "a": 2,
+   "why": "yesterday = الماضي، وgo فعل غير منتظم: go → went. «goed» ما كايناش."
+  },
+  {
+   "level": "a1",
+   "q": "How ___ money do you need?",
+   "opts": [
+    "much",
+    "many",
+    "some"
+   ],
+   "a": 0,
+   "why": "money غير معدود → how much. how many غير مع المعدود."
+  },
+  {
+   "level": "a2",
+   "q": "I ___ TV when the phone rang.",
+   "opts": [
+    "watched",
+    "was watching",
+    "watch"
+   ],
+   "a": 1,
+   "why": "حدث طويل كان خدام (كنت كندير) وحدث قصير قطعو (rang) → was watching."
+  },
+  {
+   "level": "a2",
+   "q": "This bag is ___ than that one.",
+   "opts": [
+    "cheap",
+    "cheaper",
+    "cheapest"
+   ],
+   "a": 1,
+   "why": "مقارنة بين جوج + than → -er: cheaper."
+  },
+  {
+   "level": "a2",
+   "q": "I ___ in Meknes since 2019.",
+   "opts": [
+    "live",
+    "lived",
+    "have lived"
+   ],
+   "a": 2,
+   "why": "since + نقطة فالزمن كتطلب المضارع التام: have lived. «lived» كتقطع على الماضي."
+  },
+  {
+   "level": "a2",
+   "q": "You ___ take an umbrella — it's going to rain.",
+   "opts": [
+    "should",
+    "mustn't",
+    "don't have to"
+   ],
+   "a": 0,
+   "why": "نصيحة → should. mustn't = ممنوع، وdon't have to = ماشي ضروري، ومعاهم الجملة كتقلب."
+  },
+  {
+   "level": "a2",
+   "q": "___ you open the window, please?",
+   "opts": [
+    "Could",
+    "Should",
+    "Must"
+   ],
+   "a": 0,
+   "why": "الطلب المؤدب كيبدا بـCould: Could you …? Should كتعطي نصيحة، وMust كتعطي إلزام، وما كيمشيوش مع طلب بـplease."
+  },
+  {
+   "level": "a2",
+   "q": "The meeting is ___ Monday morning.",
+   "opts": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 1,
+   "why": "الأيام والتواريخ → on: on Monday morning. in مع الشهر والسنة، وat مع الساعة."
+  },
+  {
+   "level": "b1",
+   "q": "If I ___ more time, I would learn Spanish.",
+   "opts": [
+    "have",
+    "had",
+    "would have"
+   ],
+   "a": 1,
+   "why": "الشرط الثاني (غير واقعي دابا): if + الماضي البسيط، وwould + الفعل."
+  },
+  {
+   "level": "b1",
+   "q": "The man ___ car was stolen called the police.",
+   "opts": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "a": 2,
+   "why": "whose = ديال شكون: الكار ديالو تسرق. who للفاعل وwhich للأشياء."
+  },
+  {
+   "level": "b1",
+   "q": "He told me he ___ finished the report the day before.",
+   "opts": [
+    "has",
+    "had",
+    "have"
+   ],
+   "a": 1,
+   "why": "الكلام المنقول كيرجع الزمن للور: has finished → had finished، و«the day before» كتأكدها."
+  },
+  {
+   "level": "b1",
+   "q": "This bridge ___ in 1998.",
+   "opts": [
+    "built",
+    "was built",
+    "is built"
+   ],
+   "a": 1,
+   "why": "الجسر بني (ماشي هو اللي بنى) وفـ1998 → المجهول فالماضي: was built."
+  },
+  {
+   "level": "b1",
+   "q": "I'm looking forward to ___ you again.",
+   "opts": [
+    "see",
+    "seeing",
+    "to see"
+   ],
+   "a": 1,
+   "why": "look forward to + الفعل + ing: to هنا حرف جر، ماشي مصدر."
+  },
+  {
+   "level": "b1",
+   "q": "The meeting was ___ because of the storm.",
+   "opts": [
+    "called off",
+    "called on",
+    "called up"
+   ],
+   "a": 0,
+   "why": "call off = لغى. call on = زار/طلب من شي واحد، وcall up = عيّط بالتليفون."
+  }
+ ],
+ "notice": "18 سؤال من A1 حتى B1. ما كاينش وقت محدد: جاوب بلا ما تفتح الترجمة ولا القاموس.",
+ "range": "من A1 حتى B1",
+ "labels": {
+  "a1": "A1 — البداية",
+  "a2": "A2 — الاستقلال",
+  "b1": "B1 — الثقة"
+ }
 }

@@ -27,7 +27,7 @@ export async function learnIndex(){
   return shell(`
   <div class="page">
     <div class="page-head">
-      <div class="kicker">المسار</div>
+      <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
       <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} حتى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
       <p class="lead" style="margin:0">اختر المستوى، ودخل للوحدات. كل درس فيه مفردات، قاعدة، حوار، وتمارين كتصحح راسها.</p>
     </div>

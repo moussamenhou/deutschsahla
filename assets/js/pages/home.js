@@ -91,7 +91,7 @@ export default async function home(){
   <div class="sect-head rv"><div class="kicker">كيف كتخدم</div><h2 class="h2">أربع خطوات، وبلا تعقيد</h2>
     <p>ما كاينش تسجيل وما كاينش التزام. حدد مستواك، وتبع المسار، وتمرن كل نهار شي 15 دقيقة.</p></div>
   <div class="steps rv">
-    <div class="step"><div class="n">01</div><b>حدد مستواك</b><p>اختبار 24 سؤال من A1 حتى B2، وكيعطيك المستوى اللي تبدا منو.</p></div>
+    <div class="step"><div class="n">01</div><b>حدد مستواك</b><p>اختبار 34 سؤال من A1 حتى C1، وكيعطيك المستوى اللي تبدا منو.</p></div>
     <div class="step"><div class="n">02</div><b>تبع المسار</b><p>وحدات مرتبة: مفردات، قاعدة، حوار، وتمارين فكل درس.</p></div>
     <div class="step"><div class="n">03</div><b>تمرن كل نهار</b><p>بطاقات المفردات كتعاود ليك الكلمات فالوقت المناسب.</p></div>
     <div class="step"><div class="n">04</div><b>جرب الامتحان</b><p>نماذج telc بمؤقت، وتصحيح مع شرح كل جواب.</p></div>

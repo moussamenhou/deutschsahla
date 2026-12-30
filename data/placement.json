@@ -224,12 +224,12 @@
    "level": "b2",
    "q": "___ man die Kosten senkt, steigt die Nachfrage.",
    "opts": [
-    "Sobald",
+    "Trotzdem",
     "Damit",
     "Indem"
    ],
    "a": 2,
-   "why": "indem = بطريقة أن."
+   "why": "indem = بطريقة أن: الطريقة اللي كتخلي الطلب يزيد هي تخفيض الكلفة. Trotzdem وDamit ما كياخدوش جملة فرعية بالفعل فالأخير هنا."
   },
   {
    "level": "b2",
@@ -263,7 +263,133 @@
    ],
    "a": 2,
    "why": "je … desto …."
+  },
+  {
+   "level": "c1",
+   "q": "«Die Ablehnung des Antrags durch die Behörde» heißt im Verbalstil:",
+   "opts": [
+    "Die Behörde hat den Antrag abgelehnt.",
+    "Der Antrag hat die Behörde abgelehnt.",
+    "Die Behörde wurde durch den Antrag abgelehnt."
+   ],
+   "a": 0,
+   "why": "die Ablehnung + Genitiv (des Antrags) + durch = الفاعل. غير الجملة الأولى كتحافظ على الأدوار: البهيردة هي اللي رفضت، والطلب هو اللي ترفض."
+  },
+  {
+   "level": "c1",
+   "q": "«Das Verfahren kam zur Anwendung.» heißt:",
+   "opts": [
+    "Das Verfahren wurde angewendet.",
+    "Das Verfahren kam zur Sprache.",
+    "Das Verfahren kam zustande."
+   ],
+   "a": 0,
+   "why": "zur Anwendung kommen = Funktionsverbgefüge، ومعناها «تستعمل» → wurde angewendet. zur Sprache kommen (تطرق ليه) وzustande kommen (تحقق) معاني أخرى."
+  },
+  {
+   "level": "c1",
+   "q": "Konjunktiv I von «können», 3. Person Singular:",
+   "opts": [
+    "könne",
+    "könnte",
+    "konnte"
+   ],
+   "a": 0,
+   "why": "könne = Konjunktiv I (نقل الكلام). könnte = Konjunktiv II، وkonnte = الماضي البسيط."
+  },
+  {
+   "level": "c1",
+   "q": "«Sie sagten, sie kämen später.» — warum «kämen» und nicht «kommen»?",
+   "opts": [
+    "Weil «kommen» im Konjunktiv I wie der Indikativ aussieht",
+    "Weil es um die Vergangenheit geht",
+    "Weil «kommen» keinen Konjunktiv I hat"
+   ],
+   "a": 0,
+   "why": "Konjunktiv I ديال sie kommen هو «kommen»، بحال الـIndikativ، فالفرق ما كيبانش. باش يبقى النقل باين كتستعمل Konjunktiv II: kämen."
+  },
+  {
+   "level": "c1",
+   "q": "«Der Antrag ist bis Freitag zu prüfen» bedeutet:",
+   "opts": [
+    "Der Antrag muss bis Freitag geprüft werden.",
+    "Der Antrag wird bis Freitag geprüft.",
+    "Der Antrag ist bis Freitag geprüft."
+   ],
+   "a": 0,
+   "why": "sein + zu + Infinitiv = بديل الـPassiv بمعنى «خاصو يتدار». الخيار 2 غير وعد بالمستقبل، والخيار 3 كيقول أنه سالا."
+  },
+  {
+   "level": "c1",
+   "q": "«Sie bekommt die Kosten erstattet.» bedeutet:",
+   "opts": [
+    "Sie erhält das Geld zurück.",
+    "Sie erstattet die Kosten.",
+    "Die Kosten werden ihr gekürzt."
+   ],
+   "a": 0,
+   "why": "bekommen-Passiv: الفاعل كياخد، ماشي كيدير. «bekommt erstattet» = كيسترجع الفلوس. الخيار 2 كيقلب الأدوار."
+  },
+  {
+   "level": "c1",
+   "q": "Die ___ Regelung tritt im März in Kraft.",
+   "opts": [
+    "von der Kommission im Januar beschlossene",
+    "von der Kommission im Januar beschließende",
+    "von der Kommission im Januar beschlossen"
+   ],
+   "a": 0,
+   "why": "Partizip II (beschlossen) + النهاية -e كتوصف الاسم: القرار اللي تاخد. beschließende = Partizip I (اللي كيقرر)، وبلا -e الجملة غالطة."
+  },
+  {
+   "level": "c1",
+   "q": "Die Kosten sind deutlich gestiegen. ___ bleibt die Nachfrage stabil.",
+   "opts": [
+    "Dennoch",
+    "Deshalb",
+    "Infolgedessen"
+   ],
+   "a": 0,
+   "why": "الجملة الثانية كتعاند الأولى: رغم الزيادة، الطلب باقي ثابت → dennoch. deshalb وinfolgedessen كيعنيو «بسبب هادشي»، وكيقلبو المعنى."
+  },
+  {
+   "level": "c1",
+   "q": "Wir sollten mit der Entscheidung warten, ___ die Daten noch fehlen.",
+   "opts": [
+    "zumal",
+    "trotzdem",
+    "deshalb"
+   ],
+   "a": 0,
+   "why": "zumal كتزيد سبب أقوى، وكتدخل جملة فرعية بالفعل فالأخير. trotzdem وdeshalb جوج حروف حال (الموضع الأول والفعل من بعدهم)، فما كيقدروش ياخدو «die Daten noch fehlen» بالفعل فالأخير."
+  },
+  {
+   "level": "c1",
+   "q": "Welcher Satz gehört in einen formellen Bericht?",
+   "opts": [
+    "Die zuständige Stelle hat keine Auskunft erteilt.",
+    "Die haben nix gesagt.",
+    "Die ham halt nichts gesagt."
+   ],
+   "a": 0,
+   "why": "التقرير الرسمي كيطلب فعل رسمي وNominalstil: «keine Auskunft erteilt». «nix» و«ham halt» عاميين، وحتى الاختصار ديال die/haben ماشي مقبول فالتقرير."
   }
  ],
- "notice": "24 سؤال من A1 حتى B2. ما كاينش وقت محدد: جاوب بلا ما تقلب فالقاموس."
+ "notice": "34 سؤال من A1 حتى C1. ما كاينش وقت محدد: جاوب بلا ما تقلب فالقاموس.",
+ "range": "من A1 حتى C1",
+ "labels": {
+  "a1": "A1 — البداية",
+  "a2": "A2 — الاستقلال",
+  "b1": "B1 — الثقة",
+  "b2": "B2 — الإتقان",
+  "c1": "C1 — الاحتراف"
+ },
+ "pass": {
+  "c1": 0.7
+ },
+ "requires": {
+  "c1": [
+   "b2"
+  ]
+ }
 }

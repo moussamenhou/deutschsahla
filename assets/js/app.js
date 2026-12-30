@@ -79,14 +79,14 @@ function syncScroll(){
 
 function syncLang(path){
   if(/^\/check/.test(path)||/en-/.test(path))setLang('en');
-  else if(/\/(a1|a2|b1|b2)(-|\/|$)/.test(path))setLang('de');
+  else if(/\/(a1|a2|b1|b2|c1)(-|\/|$)/.test(path))setLang('de');
 }
 export async function render(){
   const hash=location.hash.replace(/^#/,'')||'/';
   let path=hash.split('?')[0];
   syncLang(path);
   applyMeta(path);
-  if(getLang()==='en'&&(path==='/'||path==='/placement'))path='/learn';
+  if(getLang()==='en'&&path==='/')path='/learn';
   let page=null,params=[];
   for(const [re,fn] of routes){const m=path.match(re);if(m){page=fn;params=m.slice(1);break;}}
   if(!page){page=home;params=[];}
