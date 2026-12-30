@@ -53,18 +53,26 @@ function lvLabel(id){const m=/^(?:en-|fr-)?([a-z]\d)$/.exec(id||'');const code=(
   if(/^fr-/.test(id||''))return code+' · الفرنسية';
   return code;}
 
-export default async function lessonPage(id){
+export default async function lessonPage(idIn){
   const c=await D.course();
-  let mod=null,les=null;
-  for(const m of c.modules.filter(x=>x.status==='ready')){
-    if(m.lessons.some(l=>l.id===id)){mod=m;break;}
+  const ready=c.modules.filter(x=>x.status==='ready');
+  let id=idIn;
+  let mod=ready.find(m=>m.lessons.some(l=>l.id===id))||null;
+  if(!mod){
+    /* the link may name a module rather than a lesson: open that module's first lesson
+       instead of asking for a lesson file that cannot exist */
+    const asMod=ready.find(m=>m.id===id);
+    if(asMod&&asMod.lessons.length){id=asMod.lessons[0].id;mod=asMod;}
   }
   if(!mod){
-    const lvl=(id.split('-')[0]||'a1');
-    mod={id:lvl+'-m01',level:lvl,title:'',lessons:[]};
+    /* nothing matches: say so plainly and offer the way back. Never claim the site is
+       missing a section when the link is simply wrong. */
+    return shell(`<div class="page"><h1 class="h2">لم نجد هذا الدرس</h1>
+      <p class="small">الرابط الذي فتحته لا يطابق درساً في هذا الموقع. ربما تغيّر الرابط أو فيه خطأ مطبعي.</p>
+      <a class="btn btn-navy" href="#/learn">ارجع إلى المسار</a></div>`,{active:'learn'});
   }
   const data=await D.lessons(mod.id);
-  les=data.lessons.find(l=>l.id===id);
+  const les=data.lessons.find(l=>l.id===id);
   if(!les)return shell(`<div class="page"><h1 class="h2">لم نجد هذا الدرس</h1><a class="btn btn-navy" href="#/learn">ارجع للمسار</a></div>`,{active:'learn'});
   const idx=mod.lessons.findIndex(l=>l.id===id);
   const next=mod.lessons[idx+1]?{mod,lesson:mod.lessons[idx+1]}:null;
