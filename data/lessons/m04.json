@@ -1,0 +1,468 @@
+{
+ "id": "m04",
+ "lessons": [
+  {
+   "id": "a1-m04-l1",
+   "title": "الشقة والأنونس",
+   "de": "Die Wohnung",
+   "minutes": 15,
+   "goals": [
+    "تسمّي أجزاء الشقة",
+    "تفهم أنونس كراء",
+    "تسأل على الكراء والمساحة"
+   ],
+   "vocab": [
+    {
+     "de": "die Wohnung",
+     "ar": "الشقة",
+     "pl": "die Wohnungen",
+     "ex": "Die Wohnung hat zwei Zimmer.",
+     "exAr": "الشقة فيها جوج بيوت."
+    },
+    {
+     "de": "das Zimmer",
+     "ar": "البيت/الغرفة",
+     "pl": "die Zimmer",
+     "ex": "Das Zimmer ist hell.",
+     "exAr": "البيت مضوي."
+    },
+    {
+     "de": "die Küche",
+     "ar": "الكوزينة",
+     "pl": "die Küchen",
+     "ex": "Die Küche ist neu.",
+     "exAr": "الكوزينة جديدة."
+    },
+    {
+     "de": "das Bad",
+     "ar": "الحمام",
+     "pl": "die Bäder",
+     "ex": "Das Bad ist klein.",
+     "exAr": "الحمام صغير."
+    },
+    {
+     "de": "der Balkon",
+     "ar": "البالكون",
+     "pl": "die Balkone",
+     "ex": "Wir haben einen Balkon.",
+     "exAr": "عندنا بالكون."
+    },
+    {
+     "de": "die Miete",
+     "ar": "الكراء",
+     "pl": "die Mieten",
+     "ex": "Die Miete ist 600 Euro.",
+     "exAr": "الكراء 600 يورو."
+    },
+    {
+     "de": "die Anzeige",
+     "ar": "الأنونس",
+     "pl": "die Anzeigen",
+     "ex": "Ich lese die Anzeigen jeden Tag.",
+     "exAr": "كنقرا الأنونسات كل نهار."
+    },
+    {
+     "de": "möbliert",
+     "ar": "مفروشة",
+     "pl": "",
+     "ex": "Die Wohnung ist möbliert.",
+     "exAr": "الشقة مفروشة."
+    }
+   ],
+   "grammar": {
+    "title": "es gibt + Akkusativ",
+    "body": "باش تقول „كاين“ كتستعمل es gibt + الاسم فالـ Akkusativ: Es gibt einen Balkon، Es gibt eine Küche، Es gibt ein Bad.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Es gibt einen Balkon.",
+       "كاين بالكون."
+      ],
+      [
+       "Es gibt eine Küche.",
+       "كاينة كوزينة."
+      ],
+      [
+       "Es gibt ein Bad.",
+       "كاين حمام."
+      ],
+      [
+       "Es gibt keine Garage.",
+       "ما كاينش غراج."
+      ]
+     ]
+    },
+    "tip": "الكلمات die Wohnung, die Küche, das Bad, der Balkon كتجي دايمًا فالأنونس. حفظهم مع الجنس.",
+    "examples": [
+     {
+      "de": "Es gibt eine Küche und ein Bad.",
+      "ar": "كاينة كوزينة وحمام."
+     },
+     {
+      "de": "Die Wohnung kostet 650 Euro warm.",
+      "ar": "الشقة بـ650 يورو مع المصاريف."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
+     "ar": "نهار سعيد، كنتصل بخصوص الأنونس. الشقة مازال خاوية؟"
+    },
+    {
+     "who": "Vermieter",
+     "de": "Ja, die Wohnung ist frei. Sie hat 45 Quadratmeter.",
+     "ar": "إيه، الشقة خاوية. فيها 45 متر مربع."
+    },
+    {
+     "who": "Youssef",
+     "de": "Wie hoch ist die Miete?",
+     "ar": "شحال الكراء؟"
+    },
+    {
+     "who": "Vermieter",
+     "de": "650 Euro warm, plus Kaution.",
+     "ar": "650 يورو مع المصاريف، زايد الضمان."
+    },
+    {
+     "who": "Youssef",
+     "de": "Gibt es einen Balkon?",
+     "ar": "واش كاين بالكون؟"
+    },
+    {
+     "who": "Vermieter",
+     "de": "Ja, und die Küche ist neu.",
+     "ar": "إيه، والكوزينة جديدة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„___ gibt einen Balkon.“",
+     "opts": [
+      "Das",
+      "Es",
+      "Er"
+     ],
+     "a": 1,
+     "why": "es gibt دايمًا."
+    },
+    {
+     "type": "fill",
+     "q": "Es gibt ___ Küche. (eine)",
+     "a": "eine",
+     "why": "Küche مؤنث → eine."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die Wohnung ist frei“ =",
+     "opts": [
+      "الشقة خاوية",
+      "الشقة مبنية",
+      "الشقة مفرشة"
+     ],
+     "a": 0,
+     "why": "frei = خاوية/متاحة."
+    },
+    {
+     "type": "fill",
+     "q": "Die ___ ist 650 Euro. (الكراء)",
+     "a": "Miete",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: عندنا جوج بيوت وكوزينة.",
+     "a": "Wir haben zwei Zimmer und eine Küche.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شحال من متر؟",
+     "say": "Die Wohnung hat 45 Quadratmeter.",
+     "opts": [
+      "45",
+      "54",
+      "35"
+     ],
+     "a": 0,
+     "why": "fünfundvierzig = 45."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Es gibt ___ Bad.“",
+     "opts": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "a": 1,
+     "why": "Bad حيادي → ein."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wie hoch ist die ___?“",
+     "opts": [
+      "Zimmer",
+      "Miete",
+      "Anzeige"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„möbliert“ =",
+     "opts": [
+      "مفروشة",
+      "خاوية",
+      "جديدة"
+     ],
+     "a": 0,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a1-m04-l2",
+   "title": "النقل والجيران",
+   "de": "Umzug und Nachbarn",
+   "minutes": 15,
+   "goals": [
+    "تفهم شروط العقد والضمان",
+    "تهدر مع الجار بلطف",
+    "تستعمل الأمر (Imperativ)"
+   ],
+   "vocab": [
+    {
+     "de": "der Nachbar",
+     "ar": "الجار",
+     "pl": "die Nachbarn",
+     "ex": "Mein Nachbar ist freundlich.",
+     "exAr": "جاري ودود."
+    },
+    {
+     "de": "umziehen",
+     "ar": "ينقل سكناه",
+     "pl": "",
+     "ex": "Ich ziehe im März um.",
+     "exAr": "غانقل فمارس."
+    },
+    {
+     "de": "der Vertrag",
+     "ar": "العقد",
+     "pl": "die Verträge",
+     "ex": "Ich lese den Vertrag genau.",
+     "exAr": "كنقرا العقد بالتفصيل."
+    },
+    {
+     "de": "die Kaution",
+     "ar": "الضمان",
+     "pl": "die Kautionen",
+     "ex": "Die Kaution ist drei Monatsmieten.",
+     "exAr": "الضمان ثلاثة شهور كراء."
+    },
+    {
+     "de": "die Hausordnung",
+     "ar": "قانون العمارة",
+     "pl": "die Hausordnungen",
+     "ex": "Die Hausordnung hängt im Flur.",
+     "exAr": "قانون العمارة معلق فالكوريدور."
+    },
+    {
+     "de": "leise",
+     "ar": "بهدوء",
+     "pl": "",
+     "ex": "Bitte seid leise nach 22 Uhr.",
+     "exAr": "عافاكم هدو بعد 22."
+    },
+    {
+     "de": "helfen",
+     "ar": "يعاون",
+     "pl": "",
+     "ex": "Kannst du mir helfen?",
+     "exAr": "واش تقدر تعاوني؟"
+    },
+    {
+     "de": "die Möbel",
+     "ar": "الأثاث",
+     "pl": "",
+     "ex": "Die Möbel sind alt.",
+     "exAr": "الأثاث قديم."
+    }
+   ],
+   "grammar": {
+    "title": "الأمر (Imperativ)",
+    "body": "مع du: الفعل بلا -st (Mach die Musik leiser!). مع Sie: الفعل + Sie (Machen Sie die Musik leiser!). مع ihr: الفعل بلا -t.",
+    "table": {
+     "cols": [
+      "الحالة",
+      "du",
+      "Sie"
+     ],
+     "rows": [
+      [
+       "machen",
+       "Mach!",
+       "Machen Sie!"
+      ],
+      [
+       "kommen",
+       "Komm!",
+       "Kommen Sie!"
+      ],
+      [
+       "sein",
+       "Sei!",
+       "Seien Sie!"
+      ],
+      [
+       "aufpassen",
+       "Pass auf!",
+       "Passen Sie auf!"
+      ]
+     ]
+    },
+    "tip": "فالإدارة والمالك ديال الشقة كتستعمل Sie. مع الجار اللي عندك معاه الثقة تقدر du.",
+    "examples": [
+     {
+      "de": "Machen Sie die Musik bitte leiser.",
+      "ar": "عافاكم نقصو من الصوت."
+     },
+     {
+      "de": "Komm bitte rein!",
+      "ar": "دخل عافاك!"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Abend, ich bin der neue Mieter, Wohnung 12.",
+     "ar": "مسا الخير، أنا الساكن الجديد، الشقة 12."
+    },
+    {
+     "who": "Nachbarin",
+     "de": "Ah, willkommen! Ich wohne nebenan.",
+     "ar": "آه، مرحبا! أنا كنسكن الحداني."
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Kann ich Sie etwas fragen?",
+     "ar": "شكرا. واش نقدر نسولك شي حاجة؟"
+    },
+    {
+     "who": "Nachbarin",
+     "de": "Natürlich.",
+     "ar": "طبعا."
+    },
+    {
+     "who": "Youssef",
+     "de": "Wo sind die Mülltonnen?",
+     "ar": "فين كاينين الحاويات؟"
+    },
+    {
+     "who": "Nachbarin",
+     "de": "Im Hof. Und bitte: die Musik nach 22 Uhr nicht so laut.",
+     "ar": "فالحوش. وعافاك: الموسيقى بعد 22 ماشي عالية."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "مع Sie: „___ Sie die Tür!“ (machen)",
+     "opts": [
+      "Machen",
+      "Macht",
+      "Mach"
+     ],
+     "a": 0,
+     "why": "Sie + الفعل + Sie."
+    },
+    {
+     "type": "fill",
+     "q": "Bitte ___ leise! (sein، مع du)",
+     "a": "Sei",
+     "why": "sein مع du فالأمر = Sei!"
+    },
+    {
+     "type": "mcq",
+     "q": "„die Kaution“ =",
+     "opts": [
+      "الكراء",
+      "العقد",
+      "الضمان"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Kannst du mir ___? (helfen)",
+     "a": "helfen",
+     "why": "helfen فالمصدر."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: أنا غانقل فمارس.",
+     "a": "Ich ziehe im März um.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو كيطلب الجار؟",
+     "say": "Bitte die Musik nach 22 Uhr nicht so laut.",
+     "opts": [
+      "يزيد فالصوت",
+      "ينقص من الصوت بعد 22",
+      "يحبس الموسيقى نهائيا"
+     ],
+     "a": 1,
+     "why": "nicht so laut = ماشي عالية."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ Sie bitte langsam!“ (sprechen)",
+     "opts": [
+      "Sprecht",
+      "Sprechen",
+      "Sprich"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„umziehen“ كتعني:",
+     "opts": [
+      "يتزوج",
+      "ينقل سكناه",
+      "يخدم"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Die Hausordnung“ =",
+     "opts": [
+      "الأثاث",
+      "الضمان",
+      "قانون العمارة"
+     ],
+     "a": 2,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

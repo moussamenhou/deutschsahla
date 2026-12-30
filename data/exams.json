@@ -1,0 +1,739 @@
+{
+ "exams": [
+  {
+   "id": "telc-a1",
+   "level": "a1",
+   "title": "نموذج امتحان telc A1",
+   "sub": "Deutsch A1 · Start Deutsch 1",
+   "desc": "امتحان تجريبي بنفس بنية telc A1: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية كتصحح أوتوماتيكيا، والكتابة والمحادثة عندهم نموذج جواب.",
+   "duration": 65,
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Lesen — القراءة",
+     "minutes": 25,
+     "type": "mcq",
+     "intro": "اقرا النص القصير وجاوب. عندك 25 دقيقة.",
+     "questions": [
+      {
+       "q": "«Ich heiße Laura und wohne in Wien.» فين كتسكن لورا؟",
+       "opts": [
+        "في ميونخ",
+        "في فيينا",
+        "في برلين"
+       ],
+       "a": 1,
+       "why": "wohnen in + مدينة = كتسكن فـ."
+      },
+      {
+       "q": "«Der Kurs beginnt am Montag um 9 Uhr.» إيمتى كتبدا الدورة؟",
+       "opts": [
+        "الاثنين فالتاسعة",
+        "الأحد فالتاسعة",
+        "الاثنين فالعشرة"
+       ],
+       "a": 0,
+       "why": "am Montag = نهار الاثنين، um 9 = فالتاسعة."
+      },
+      {
+       "q": "«Bitte bringen Sie Ihren Pass mit.» شنو خاصك تجيب؟",
+       "opts": [
+        "الباسبور",
+        "الكتاب",
+        "التذكرة"
+       ],
+       "a": 0,
+       "why": "der Pass = الباسبور."
+      },
+      {
+       "q": "«Die Wohnung hat zwei Zimmer und eine Küche.» شحال من بيت؟",
+       "opts": [
+        "3",
+        "1",
+        "2"
+       ],
+       "a": 2,
+       "why": "zwei = 2."
+      },
+      {
+       "q": "«Ich arbeite von acht bis vier.» إيمتى كيسالي الخدمة؟",
+       "opts": [
+        "فالأربعة",
+        "فالثمانية",
+        "فالتسعة"
+       ],
+       "a": 0,
+       "why": "bis vier = حتى الأربعة."
+      },
+      {
+       "q": "«Heute ist die Apotheke geschlossen.» شنو معنى الجملة؟",
+       "opts": [
+        "الصيدلية مسدودة اليوم",
+        "الصيدلية بعيدة",
+        "الصيدلية محلولة اليوم"
+       ],
+       "a": 0,
+       "why": "geschlossen = مسدودة."
+      },
+      {
+       "q": "«Zahlen Sie bitte an der Kasse.» فين كتخلص؟",
+       "opts": [
+        "فالباب",
+        "فالكاشير",
+        "فالمكتب"
+       ],
+       "a": 1,
+       "why": "die Kasse = الكاشير."
+      },
+      {
+       "q": "«Mein Bruder ist verheiratet und hat zwei Kinder.» شنو عندو؟",
+       "opts": [
+        "جوج خوت",
+        "جوج دراري",
+        "جوج شقق"
+       ],
+       "a": 1,
+       "why": "Kinder = دراري."
+      },
+      {
+       "q": "«Der Zug hat zwanzig Minuten Verspätung.» شنو وقع؟",
+       "opts": [
+        "الطرين سالا",
+        "الطرين متأخر 20 دقيقة",
+        "الطرين خرج بكري"
+       ],
+       "a": 1,
+       "why": "Verspätung = تأخير."
+      },
+      {
+       "q": "«Ich möchte einen Termin am Dienstag.» شنو بغى؟",
+       "opts": [
+        "تذكرة",
+        "موعد نهار الثلاثاء",
+        "موعد نهار الاثنين"
+       ],
+       "a": 1,
+       "why": "Termin = موعد، Dienstag = الثلاثاء."
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hören — السمع",
+     "minutes": 20,
+     "type": "listen",
+     "intro": "سمع كل جملة مرتين وجاوب. تقدر تعاود بالضغط على زر الصوت.",
+     "questions": [
+      {
+       "q": "سمع واختار: إيمتى الفطور؟",
+       "say": "Das Frühstück ist um sieben Uhr.",
+       "opts": [
+        "8:00",
+        "7:00",
+        "6:00"
+       ],
+       "a": 1,
+       "why": "sieben = 7."
+      },
+      {
+       "q": "سمع واختار: شنو بغى الراجل؟",
+       "say": "Ich hätte gern ein Wasser, bitte.",
+       "opts": [
+        "قهوة",
+        "أتاي",
+        "ما"
+       ],
+       "a": 2,
+       "why": "Wasser = ما."
+      },
+      {
+       "q": "سمع واختار: فين كيمشي؟",
+       "say": "Ich fahre mit dem Bus zum Bahnhof.",
+       "opts": [
+        "للمطعم",
+        "للمدرسة",
+        "لمحطة القطار"
+       ],
+       "a": 2,
+       "why": "Bahnhof = محطة القطار."
+      },
+      {
+       "q": "سمع واختار: شحال الثمن؟",
+       "say": "Das kostet neunzehn Euro fünfzig.",
+       "opts": [
+        "90,50",
+        "19,50",
+        "19,05"
+       ],
+       "a": 1,
+       "why": "neunzehn = 19."
+      },
+      {
+       "q": "سمع واختار: شنو كيوجعو؟",
+       "say": "Mir tut der Kopf weh.",
+       "opts": [
+        "الكرش",
+        "الراس",
+        "الرجل"
+       ],
+       "a": 1,
+       "why": "der Kopf = الراس."
+      },
+      {
+       "q": "سمع واختار: إيمتى الموعد؟",
+       "say": "Der Termin ist am Donnerstag um zehn Uhr.",
+       "opts": [
+        "الخميس 10:00",
+        "الخميس 12:00",
+        "الثلاثاء 10:00"
+       ],
+       "a": 0,
+       "why": "Donnerstag = الخميس."
+      },
+      {
+       "q": "سمع واختار: شنو كيدير الصباح؟",
+       "say": "Ich stehe um sechs Uhr auf und frühstücke.",
+       "opts": [
+        "كيمشي للخدمة",
+        "كيقرا",
+        "كينوض وكيتفطر"
+       ],
+       "a": 2,
+       "why": "aufstehen = ينوض."
+      },
+      {
+       "q": "سمع واختار: كيفاش مشاو؟",
+       "say": "Wir sind mit dem Zug nach Berlin gefahren.",
+       "opts": [
+        "بالباص",
+        "بالطوموبيل",
+        "بالطرين"
+       ],
+       "a": 2,
+       "why": "Zug = طرين."
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine — القواعد",
+     "minutes": 10,
+     "type": "mcq",
+     "intro": "عمّر الفراغ بالكلمة الصحيحة.",
+     "questions": [
+      {
+       "q": "Ich ___ aus Marokko.",
+       "opts": [
+        "kommt",
+        "komme",
+        "kommst"
+       ],
+       "a": 1,
+       "why": "ich + kommen = komme."
+      },
+      {
+       "q": "Wie ___ du?",
+       "opts": [
+        "heiße",
+        "heißen",
+        "heißt"
+       ],
+       "a": 2,
+       "why": "du + heißen = heißt."
+      },
+      {
+       "q": "Ich kaufe ___ Apfel.",
+       "opts": [
+        "ein",
+        "einen",
+        "eine"
+       ],
+       "a": 1,
+       "why": "Apfel مذكر Akkusativ = einen."
+      },
+      {
+       "q": "Der Termin ist ___ Montag.",
+       "opts": [
+        "im",
+        "um",
+        "am"
+       ],
+       "a": 2,
+       "why": "am + النهار."
+      },
+      {
+       "q": "Ich fahre ___ dem Bus.",
+       "opts": [
+        "auf",
+        "mit",
+        "in"
+       ],
+       "a": 1,
+       "why": "mit + Dativ."
+      },
+      {
+       "q": "Ich ___ gestern gearbeitet.",
+       "opts": [
+        "habe",
+        "bin",
+        "hat"
+       ],
+       "a": 0,
+       "why": "arbeiten + haben."
+      },
+      {
+       "q": "Wir ___ nach Berlin gefahren.",
+       "opts": [
+        "sind",
+        "ist",
+        "haben"
+       ],
+       "a": 0,
+       "why": "fahren + sein."
+      },
+      {
+       "q": "Mir ___ der Kopf weh.",
+       "opts": [
+        "tun",
+        "tut",
+        "hat"
+       ],
+       "a": 1,
+       "why": "wehtun: mir tut … weh."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schreiben — الكتابة",
+     "minutes": 20,
+     "type": "write",
+     "intro": "كتب رسالة قصيرة. من بعد قارن جوابك بالنموذج.",
+     "tasks": [
+      {
+       "id": "a1-w1",
+       "title": "رسالة قصيرة لصاحبك",
+       "prompt": "كتب رسالة قصيرة لصاحبك توماس: قول ليه بلي ما تقدرش تجي نهار السبت، وعلاش، واقترح نهار آخر. (3-4 جمل)",
+       "model": "Lieber Thomas,\nleider kann ich am Samstag nicht kommen. Ich muss am Samstag arbeiten. Können wir uns am Sonntag treffen?\nViele Grüße\nYoussef",
+       "redemittel": [
+        "Liebe/Lieber …",
+        "leider kann ich nicht …",
+        "Ich muss …",
+        "Können wir …?",
+        "Viele Grüße"
+       ]
+      },
+      {
+       "id": "a1-w2",
+       "title": "استمارة تسجيل",
+       "prompt": "عمّر استمارة تسجيل فدورة ألمانية: الاسم، السن، البلاد، اللغة، والموعد اللي بغيت. (5 أسطر)",
+       "model": "Name: Youssef El Amrani\nAlter: 24 Jahre\nLand: Marokko\nSprache: Arabisch, Französisch, ein bisschen Deutsch\nKurs: A1, Montag und Mittwoch um 18 Uhr",
+       "redemittel": [
+        "Name: …",
+        "Alter: … Jahre",
+        "Land: …",
+        "Ich möchte den Kurs am …"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Sprechen — المحادثة",
+     "minutes": 15,
+     "type": "speak",
+     "intro": "جاوب بصوت عالي، من بعد سمع النموذج وقارن.",
+     "tasks": [
+      {
+       "id": "a1-s1",
+       "title": "الجزء 1: عرّف على راسك",
+       "prompt": "سميتك، عمرك، منين نتا، فين كتسكن، وشنو كتخدم. (5 جمل)",
+       "model": "Ich heiße Youssef El Amrani. Ich bin 24 Jahre alt. Ich komme aus Marokko und wohne in Köln. Ich arbeite als Lagerhelfer. Ich lerne Deutsch."
+      },
+      {
+       "id": "a1-s2",
+       "title": "الجزء 2: سول على معلومات",
+       "prompt": "سول صاحبك 4 أسئلة: الاسم، السكن، اللغة، والمواعيد.",
+       "model": "Wie heißt du? Wo wohnst du? Welche Sprachen sprichst du? Wann hast du Zeit?"
+      },
+      {
+       "id": "a1-s3",
+       "title": "الجزء 3: طلبات",
+       "prompt": "طلب 3 حوايج بأدب: تحل التاقة، تعاود الجملة، وتعطيك الستيلو.",
+       "model": "Könnten Sie bitte das Fenster öffnen? Können Sie das bitte wiederholen? Könnten Sie mir einen Stift geben?"
+      }
+     ]
+    }
+   ],
+   "items": 26
+  },
+  {
+   "id": "telc-a2",
+   "level": "a2",
+   "title": "نموذج امتحان telc A2",
+   "sub": "Deutsch A2 · telc Deutsch A2",
+   "desc": "امتحان تجريبي بمستوى A2: نصوص أطول، سمع، قواعد، كتابة رسمية، ومحادثة.",
+   "duration": 70,
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Lesen — القراءة",
+     "minutes": 30,
+     "type": "mcq",
+     "intro": "اقرا وجاوب. عندك 30 دقيقة.",
+     "questions": [
+      {
+       "q": "«Sehr geehrte Frau Weber, leider muss ich unseren Termin am Donnerstag absagen. Ich bin krank.» علاش لغى الموعد؟",
+       "opts": [
+        "حيت مريض",
+        "حيت مسافر",
+        "حيت مشغول فالخدمة"
+       ],
+       "a": 0,
+       "why": "krank = مريض."
+      },
+      {
+       "q": "«Die Wohnung ist ab 1. März frei. Die Miete beträgt 720 Euro warm.» إيمتى تقدر تسكن؟",
+       "opts": [
+        "من فاتح ماي",
+        "من فاتح مارس",
+        "دابا"
+       ],
+       "a": 1,
+       "why": "ab 1. März = من فاتح مارس."
+      },
+      {
+       "q": "«Bitte beachten Sie: Die Praxis ist am Freitag geschlossen.» شنو خاصك تعرف؟",
+       "opts": [
+        "العيادة تبدلت",
+        "العيادة مسدودة نهار الجمعة",
+        "العيادة محلولة نهار الجمعة"
+       ],
+       "a": 1,
+       "why": "geschlossen = مسدودة."
+      },
+      {
+       "q": "«Ich habe mich für den Kurs angemeldet und die Bestätigung per E-Mail bekommen.» شنو توصل؟",
+       "opts": [
+        "التذكرة",
+        "تأكيد بالإيميل",
+        "الفاتورة"
+       ],
+       "a": 1,
+       "why": "Bestätigung = تأكيد."
+      },
+      {
+       "q": "«Der Zug fällt heute aus. Bitte nutzen Sie den Bus.» شنو وقع؟",
+       "opts": [
+        "الطرين تلغى",
+        "الباص تلغى",
+        "الطرين تأخر"
+       ],
+       "a": 0,
+       "why": "ausfallen = يتلغى."
+      },
+      {
+       "q": "«Sie sollten sich zwei Tage ausruhen und viel trinken.» شنو النصيحة؟",
+       "opts": [
+        "ما يشربش",
+        "يرتاح ويشرب بزاف",
+        "يخدم جوج أيام"
+       ],
+       "a": 1,
+       "why": "sich ausruhen = يرتاح."
+      },
+      {
+       "q": "«Die Kaution beträgt drei Monatsmieten.» شحال الضمان؟",
+       "opts": [
+        "3 أسابيع",
+        "3 شهور كراء",
+        "شهر واحد"
+       ],
+       "a": 1,
+       "why": "Kaution = ضمان."
+      },
+      {
+       "q": "«Ich bewerbe mich um die Stelle als Verkäufer.» شنو كيدير؟",
+       "opts": [
+        "كيشري منصب",
+        "كيقدم على منصب",
+        "كيلغي منصب"
+       ],
+       "a": 1,
+       "why": "sich bewerben um = يقدم على."
+      },
+      {
+       "q": "«Das Paket konnte nicht zugestellt werden. Bitte holen Sie es in der Filiale ab.» شنو خاصك تدير؟",
+       "opts": [
+        "تعيط للشرطة",
+        "تتسنى فالحم",
+        "تمشي تاخدو من الفرع"
+       ],
+       "a": 2,
+       "why": "abholen = ياخد من البلاصة."
+      },
+      {
+       "q": "«Wir suchen eine Person mit Erfahrung im Lager und Führerschein.» شنو خاص؟",
+       "opts": [
+        "شهادة جامعية",
+        "لغة إنجليزية فقط",
+        "تجربة ورخصة"
+       ],
+       "a": 2,
+       "why": "Führerschein = رخصة السياقة."
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hören — السمع",
+     "minutes": 20,
+     "type": "listen",
+     "intro": "سمع وجاوب. كل جملة كتسمعها جوج مرات.",
+     "questions": [
+      {
+       "q": "سمع واختار: شنو خاصك تدير؟",
+       "say": "Bitte rufen Sie mich morgen zwischen neun und elf Uhr zurück.",
+       "opts": [
+        "تعيط ليه غدا الصباح",
+        "تعيط ليه اليوم",
+        "تمشي عندو"
+       ],
+       "a": 0,
+       "why": "zurückrufen = يعاود يعيط."
+      },
+      {
+       "q": "سمع واختار: فين الموعد؟",
+       "say": "Der Termin ist im Bürgeramt, Zimmer 204, zweiter Stock.",
+       "opts": [
+        "المدرسة، الطابق 2",
+        "المستشفى، بيت 204",
+        "الإدارة، بيت 204"
+       ],
+       "a": 2,
+       "why": "Bürgeramt = إدارة المواطن."
+      },
+      {
+       "q": "سمع واختار: شنو المشكل؟",
+       "say": "Die Heizung funktioniert nicht. Können Sie einen Techniker schicken?",
+       "opts": [
+        "الباب محلول",
+        "التاقة مهرسة",
+        "الشوفاج ما كيخدمش"
+       ],
+       "a": 2,
+       "why": "Heizung = شوفاج."
+      },
+      {
+       "q": "سمع واختار: شحال من شخص؟",
+       "say": "Die Führung ist für maximal zwölf Personen.",
+       "opts": [
+        "20",
+        "2",
+        "12"
+       ],
+       "a": 2,
+       "why": "zwölf = 12."
+      },
+      {
+       "q": "سمع واختار: إيمتى كتسالي الخدمة؟",
+       "say": "Meine Arbeitszeit ist von acht bis sechzehn Uhr dreißig.",
+       "opts": [
+        "16:30",
+        "8:30",
+        "18:30"
+       ],
+       "a": 0,
+       "why": "sechzehn Uhr dreißig = 16:30."
+      },
+      {
+       "q": "سمع واختار: شنو كيقترح؟",
+       "say": "Wir könnten den Termin auf Montag verschieben.",
+       "opts": [
+        "يلغيو الموعد",
+        "يبدلو البلاصة",
+        "يأجلو الموعد للاثنين"
+       ],
+       "a": 2,
+       "why": "verschieben = يأجل."
+      },
+      {
+       "q": "سمع واختار: شنو خاصك تجيب؟",
+       "say": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+       "opts": [
+        "الوصفة",
+        "الباسبور",
+        "كارت التأمين"
+       ],
+       "a": 2,
+       "why": "Versichertenkarte = كارت التأمين."
+      },
+      {
+       "q": "سمع واختار: شحال الكراء؟",
+       "say": "Die Miete kostet siebenhundertzwanzig Euro warm.",
+       "opts": [
+        "720",
+        "270",
+        "702"
+       ],
+       "a": 0,
+       "why": "siebenhundertzwanzig = 720."
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine — القواعد",
+     "minutes": 10,
+     "type": "mcq",
+     "intro": "اختار الكلمة الصحيحة.",
+     "questions": [
+      {
+       "q": "Ich habe ___ zwei Jahren Erfahrung im Lager.",
+       "opts": [
+        "seit",
+        "für",
+        "vor"
+       ],
+       "a": 0,
+       "why": "seit + مدة مستمرة."
+      },
+      {
+       "q": "Wenn ich Zeit ___, komme ich mit.",
+       "opts": [
+        "haben",
+        "hat",
+        "habe"
+       ],
+       "a": 2,
+       "why": "ich habe."
+      },
+      {
+       "q": "Das ist der Mann, ___ neben mir wohnt.",
+       "opts": [
+        "dem",
+        "der",
+        "den"
+       ],
+       "a": 1,
+       "why": "فاعل → der."
+      },
+      {
+       "q": "Ich freue mich ___ deinen Besuch.",
+       "opts": [
+        "auf",
+        "über",
+        "für"
+       ],
+       "a": 0,
+       "why": "sich freuen auf = يتشوق لـ."
+      },
+      {
+       "q": "___ ich krank war, bin ich zu Hause geblieben.",
+       "opts": [
+        "Aber",
+        "Denn",
+        "Weil"
+       ],
+       "a": 2,
+       "why": "weil + فعل فآخر الجملة."
+      },
+      {
+       "q": "Sie sollten ___ Arzt gehen.",
+       "opts": [
+        "zum",
+        "zur",
+        "im"
+       ],
+       "a": 0,
+       "why": "der Arzt → zum."
+      },
+      {
+       "q": "Ich bin ___ dem Bus gekommen.",
+       "opts": [
+        "von",
+        "mit",
+        "in"
+       ],
+       "a": 1,
+       "why": "mit + Dativ."
+      },
+      {
+       "q": "Könnten Sie mir bitte ___?",
+       "opts": [
+        "helfen",
+        "geholfen",
+        "hilfst"
+       ],
+       "a": 0,
+       "why": "مع modal: المصدر فآخر الجملة."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schreiben — الكتابة",
+     "minutes": 20,
+     "type": "write",
+     "intro": "رسالة رسمية قصيرة. قارن من بعد بالنموذج.",
+     "tasks": [
+      {
+       "id": "a2-w1",
+       "title": "رسالة رسمية للمالك",
+       "prompt": "كتب رسالة رسمية للمالك: الشوفاج ما كيخدمش من ثلاثة أيام، وطلب منو يجيب تقني. (4-5 جمل، بلا أخطاء فالتحية)",
+       "model": "Sehr geehrter Herr Weber,\nleider funktioniert die Heizung in meiner Wohnung seit drei Tagen nicht. Es ist sehr kalt. Könnten Sie bitte einen Techniker schicken?\nMit freundlichen Grüßen\nYoussef El Amrani",
+       "redemittel": [
+        "Sehr geehrte/r …",
+        "leider …",
+        "seit drei Tagen",
+        "Könnten Sie bitte …?",
+        "Mit freundlichen Grüßen"
+       ]
+      },
+      {
+       "id": "a2-w2",
+       "title": "اعتذار على موعد",
+       "prompt": "كتب للمكتب: ما تقدرش تجي للموعد نهار الخميس، وطلب موعد جديد.",
+       "model": "Guten Tag,\nleider kann ich meinen Termin am Donnerstag nicht wahrnehmen, weil ich arbeiten muss. Könnten Sie mir einen neuen Termin geben? Am Montag habe ich Zeit.\nMit freundlichen Grüßen\nYoussef El Amrani",
+       "redemittel": [
+        "leider kann ich … nicht wahrnehmen",
+        "weil …",
+        "Könnten Sie …?",
+        "Mit freundlichen Grüßen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Sprechen — المحادثة",
+     "minutes": 15,
+     "type": "speak",
+     "intro": "جاوب بصوت عالي، وسجل راسك باش تسمع الفرق.",
+     "tasks": [
+      {
+       "id": "a2-s1",
+       "title": "الجزء 1: عرّف على راسك",
+       "prompt": "حكي على الخدمة ديالك، علاش جيت لألمانيا، وشنو كتدير فالوقت الحر.",
+       "model": "Ich arbeite als Lagerhelfer bei einer Firma in Köln. Ich bin nach Deutschland gekommen, weil ich hier eine Ausbildung machen möchte. In meiner Freizeit lerne ich Deutsch und treffe Freunde."
+      },
+      {
+       "id": "a2-s2",
+       "title": "الجزء 2: حوار مع صاحبك",
+       "prompt": "اقترح على صاحبك نخرجو نهاية الأسبوع، واتفقو على الوقت والبلاصة.",
+       "model": "Hast du am Samstag Zeit? Wir könnten ins Kino gehen. Der Film beginnt um acht. Treffen wir uns um sieben vor dem Kino?"
+      },
+      {
+       "id": "a2-s3",
+       "title": "الجزء 3: حل مشكل",
+       "prompt": "شريت حاجة وما كتخدمش. عاود للمحل وطلب تبديل.",
+       "model": "Guten Tag, ich habe dieses Gerät letzte Woche gekauft, aber es funktioniert nicht. Hier ist die Quittung. Könnten Sie es umtauschen?"
+      }
+     ]
+    }
+   ],
+   "items": 26
+  }
+ ],
+ "notice": "النماذج ديالنا مبنية على نفس بنية telc، ولكنها ماشي امتحانات رسمية من telc. النقط اللي كتاخد هنا هي تقييم ذاتي ديالك."
+}

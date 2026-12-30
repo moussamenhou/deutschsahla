@@ -1,0 +1,1250 @@
+{
+ "levels": [
+  {
+   "id": "a1",
+   "name": "A1",
+   "title": "البداية",
+   "desc": "الأساسيات: التحيات، الأرقام، التسوق، السكن، والماضي القريب.",
+   "status": "ready",
+   "modules": 12,
+   "lessons": 24,
+   "hours": 6.0
+  },
+  {
+   "id": "a2",
+   "name": "A2",
+   "title": "الاستقلال",
+   "desc": "الحياة اليومية كاملة: الخدمة، الإدارة، الصحة، والسفر.",
+   "status": "soon",
+   "modules": 12,
+   "lessons": 36,
+   "hours": 9.0
+  },
+  {
+   "id": "b1",
+   "name": "B1",
+   "title": "الثقة",
+   "desc": "الرأي والحجة، ومواضيع telc B1 Sprechen.",
+   "status": "soon",
+   "modules": 12,
+   "lessons": 36,
+   "hours": 9.0
+  },
+  {
+   "id": "b2",
+   "name": "B2",
+   "title": "الإتقان",
+   "desc": "النقاش المتقدم، العمل، والأسلوب.",
+   "status": "soon",
+   "modules": 8,
+   "lessons": 24,
+   "hours": 6.0
+  }
+ ],
+ "modules": [
+  {
+   "id": "m01",
+   "level": "a1",
+   "n": 1,
+   "title": "التحيات والتعريف بالنفس",
+   "titleDe": "Begrüßung und sich vorstellen",
+   "desc": "أول كلمات كتحتاجها فكل حوار: السلام، الاسم، منين نتا، وفين كتسكن.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m01-l1",
+     "title": "السلام والتعريف بالاسم",
+     "de": "Hallo! Ich heiße …",
+     "minutes": 14
+    },
+    {
+     "id": "a1-m01-l2",
+     "title": "منين نتا وفين كتسكن",
+     "de": "Woher kommen Sie?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "level": "a1",
+   "n": 2,
+   "title": "الأرقام والوقت",
+   "titleDe": "Zahlen, Uhrzeit und Datum",
+   "desc": "من 0 حتى 100، والوقت، وأيام الأسبوع: باش تحجز موعد وما تتأخرش.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m02-l1",
+     "title": "الأرقام والهاتف",
+     "de": "Zahlen und Telefonnummern",
+     "minutes": 14
+    },
+    {
+     "id": "a1-m02-l2",
+     "title": "الساعة والمواعيد",
+     "de": "Wie spät ist es?",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "level": "a1",
+   "n": 3,
+   "title": "العائلة والناس",
+   "titleDe": "Familie und Menschen",
+   "desc": "تحكي على عائلتك، على حالتك الاجتماعية، وكتوصف الناس بالصفات.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m03-l1",
+     "title": "عائلتي",
+     "de": "Meine Familie",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m03-l2",
+     "title": "كيفاش كتشوف الناس",
+     "de": "Wie sind die Menschen?",
+     "minutes": 14
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "level": "a1",
+   "n": 4,
+   "title": "السكن والبيت",
+   "titleDe": "Wohnen",
+   "desc": "تقلّب على شقة، تفهم الأنونس، وتهدر مع الجيران والمالك.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m04-l1",
+     "title": "الشقة والأنونس",
+     "de": "Die Wohnung",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m04-l2",
+     "title": "النقل والجيران",
+     "de": "Umzug und Nachbarn",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "level": "a1",
+   "n": 5,
+   "title": "اليوم والمواعيد",
+   "titleDe": "Alltag und Termine",
+   "desc": "نهارك من الصباح حتى الليل، والمواعيد اللي كتنقلب عليك فالإدارة والخدمة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m05-l1",
+     "title": "نهاري",
+     "de": "Mein Tag",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m05-l2",
+     "title": "المواعيد والتأجيل",
+     "de": "Termine machen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "level": "a1",
+   "n": 6,
+   "title": "التسوق",
+   "titleDe": "Einkaufen",
+   "desc": "السوبيرماركي، اللبسة، المقاسات، والتفاوض على الثمن بلغة بسيطة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m06-l1",
+     "title": "فالسوبيرماركي",
+     "de": "Im Supermarkt",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m06-l2",
+     "title": "اللبسة والمقاس",
+     "de": "Kleidung und Größen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "level": "a1",
+   "n": 7,
+   "title": "الأكل والمطعم",
+   "titleDe": "Essen und Restaurant",
+   "desc": "تفطر، تطلب فالمطعم، وتخلص الحساب بلا حشمة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m07-l1",
+     "title": "الوجبات والطلب",
+     "de": "Mahlzeiten und möchten",
+     "minutes": 14
+    },
+    {
+     "id": "a1-m07-l2",
+     "title": "فالمطعم",
+     "de": "Im Restaurant",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "level": "a1",
+   "n": 8,
+   "title": "التنقل والمواصلات",
+   "titleDe": "Unterwegs",
+   "desc": "الباص، الطرين، التذكرة، والطريق من غير ما تضيع.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m08-l1",
+     "title": "التذكرة والطرين",
+     "de": "Bus, Bahn, Fahrkarte",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m08-l2",
+     "title": "الطريق والسؤال",
+     "de": "Nach dem Weg fragen",
+     "minutes": 14
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "level": "a1",
+   "n": 9,
+   "title": "الخدمة والمهنة",
+   "titleDe": "Arbeit und Beruf",
+   "desc": "تعرف على المهنة ديالك، تفهم عقد الخدمة، وتهدر فالتليفون مع الشركة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m09-l1",
+     "title": "المهنة والخدمة",
+     "de": "Berufe und Arbeitsplatz",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m09-l2",
+     "title": "التليفون والبريفي",
+     "de": "Telefon und Bewerbung",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "level": "a1",
+   "n": 10,
+   "title": "الصحة والطبيب",
+   "titleDe": "Gesundheit und Arzt",
+   "desc": "عند الطبيب: تقول فين كتحس بالوجع، تفهم الوصفة، وتحجز موعد.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m10-l1",
+     "title": "عند الطبيب",
+     "de": "Beim Arzt",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m10-l2",
+     "title": "الموعد والصيدلية",
+     "de": "Termin und Apotheke",
+     "minutes": 14
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "level": "a1",
+   "n": 11,
+   "title": "الماضي",
+   "titleDe": "Vergangenheit (Perfekt)",
+   "desc": "تحكي على البارح والأسبوع اللي فات: شنو درت، فين مشيت.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m11-l1",
+     "title": "شنو درت البارح",
+     "de": "Was hast du gemacht?",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m11-l2",
+     "title": "مشيت وجيت",
+     "de": "Ich bin gefahren",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "level": "a1",
+   "n": 12,
+   "title": "تدريب على امتحان A1",
+   "titleDe": "Prüfungstraining A1",
+   "desc": "مراجعة شاملة + نموذج صغير بشكل امتحان، مع نصائح ديال يوم الامتحان.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m12-l1",
+     "title": "مراجعة شاملة",
+     "de": "Wiederholung",
+     "minutes": 16
+    },
+    {
+     "id": "a1-m12-l2",
+     "title": "نموذج صغير",
+     "de": "Mini-Prüfung",
+     "minutes": 18
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "level": "a2",
+   "n": 1,
+   "title": "الخدمة والبريفي",
+   "titleDe": "Arbeit und Bewerbung",
+   "desc": "من الأنونس حتى المقابلة، بالألمانية الرسمية.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m01-l1",
+     "title": "الإعلان والوثائق",
+     "de": "Stellenanzeige und Unterlagen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m01-l2",
+     "title": "البريفي الرسمي",
+     "de": "Das Anschreiben",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m01-l3",
+     "title": "المقابلة",
+     "de": "Das Vorstellungsgespräch",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "level": "a2",
+   "n": 2,
+   "title": "السكن والعقد",
+   "titleDe": "Wohnen und Vertrag",
+   "desc": "العقد، الضمان، والمشاكل مع المالك.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m02-l1",
+     "title": "الشقة والزيارة",
+     "de": "Wohnungsbesichtigung",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m02-l2",
+     "title": "العقد والضمان",
+     "de": "Vertrag und Kaution",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m02-l3",
+     "title": "مشاكل الجيران",
+     "de": "Nachbarschaftskonflikte",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "level": "a2",
+   "n": 3,
+   "title": "الصحة والمواعيد",
+   "titleDe": "Gesundheit",
+   "desc": "عند الطبيب، التأمين، والحالات المستعجلة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m03-l1",
+     "title": "عند الطبيب",
+     "de": "Beim Arzt",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m03-l2",
+     "title": "التأمين الصحي",
+     "de": "Krankenkasse",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m03-l3",
+     "title": "المستعجلات",
+     "de": "Notfall",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "level": "a2",
+   "n": 4,
+   "title": "السفر والعطلة",
+   "titleDe": "Reisen und Urlaub",
+   "desc": "تخطط لرحلة، تحجز، وكتشكي إلا كان مشكل.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m04-l1",
+     "title": "تخطيط الرحلة",
+     "de": "Reise planen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m04-l2",
+     "title": "الفندق والشكاية",
+     "de": "Hotel und Beschwerde",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m04-l3",
+     "title": "المواصلات",
+     "de": "Verkehrsmittel",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "level": "a2",
+   "n": 5,
+   "title": "الشراء والاستهلاك",
+   "titleDe": "Einkaufen und Konsum",
+   "desc": "ترجع سلعة، تشري أونلاين، وتقارن الأثمنة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m05-l1",
+     "title": "إرجاع السلعة",
+     "de": "Reklamation",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m05-l2",
+     "title": "الشراء أونلاين",
+     "de": "Online bestellen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m05-l3",
+     "title": "مقارنة الأثمنة",
+     "de": "Preise vergleichen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "level": "a2",
+   "n": 6,
+   "title": "الماضي والحكايات",
+   "titleDe": "Vergangenheit",
+   "desc": "تحكي قصة كاملة: Perfekt و Präteritum.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m06-l1",
+     "title": "Perfekt كامل",
+     "de": "Perfekt vertiefen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m06-l2",
+     "title": "Präteritum",
+     "de": "Präteritum",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m06-l3",
+     "title": "السيرة ديالك",
+     "de": "Biografie erzählen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "level": "a2",
+   "n": 7,
+   "title": "المستقبل والخطط",
+   "titleDe": "Pläne und Zukunft",
+   "desc": "شنو غادي تدير، وشنو كنتتمنى.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m07-l1",
+     "title": "Futur",
+     "de": "Futur",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m07-l2",
+     "title": "التمني",
+     "de": "Wünsche",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m07-l3",
+     "title": "Konjunktiv II بسيط",
+     "de": "Konjunktiv II",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "level": "a2",
+   "n": 8,
+   "title": "الإدارة والاستمارات",
+   "titleDe": "Behörden und Formulare",
+   "desc": "تفهم الرسائل الرسمية وتعمر الاستمارات.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m08-l1",
+     "title": "الرسائل الرسمية",
+     "de": "Amtliche Briefe",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m08-l2",
+     "title": "الاستمارات",
+     "de": "Formulare",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m08-l3",
+     "title": "المواعيد",
+     "de": "Termine bei der Behörde",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "level": "a2",
+   "n": 9,
+   "title": "الإعلام والرأي",
+   "titleDe": "Medien und Meinung",
+   "desc": "تعطي رأيك وتفهم الأخبار المبسطة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m09-l1",
+     "title": "الأخبار المبسطة",
+     "de": "Nachrichten",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m09-l2",
+     "title": "الرأي",
+     "de": "Meinung sagen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m09-l3",
+     "title": "النقاش",
+     "de": "Diskussion",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "level": "a2",
+   "n": 10,
+   "title": "العائلة والعلاقات",
+   "titleDe": "Familie und Beziehungen",
+   "desc": "الأدوار، الخلافات، والنصيحة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m10-l1",
+     "title": "الأدوار",
+     "de": "Rollen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m10-l2",
+     "title": "الخلاف",
+     "de": "Konflikt",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m10-l3",
+     "title": "النصيحة",
+     "de": "Ratschläge",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "level": "a2",
+   "n": 11,
+   "title": "البيئة والنهار",
+   "titleDe": "Umwelt und Alltag",
+   "desc": "الفرز، الطاقة، وقوانين العمارة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m11-l1",
+     "title": "فرز النفايات",
+     "de": "Mülltrennung",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m11-l2",
+     "title": "الطاقة",
+     "de": "Energie sparen",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m11-l3",
+     "title": "القوانين",
+     "de": "Regeln im Alltag",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "level": "a2",
+   "n": 12,
+   "title": "تدريب A2",
+   "titleDe": "Prüfungstraining A2",
+   "desc": "الأربعة ديال telc A2 بنماذج.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "a2-m12-l1",
+     "title": "قراءة وسمع",
+     "de": "Lesen und Hören",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m12-l2",
+     "title": "كتابة",
+     "de": "Schreiben",
+     "minutes": 15
+    },
+    {
+     "id": "a2-m12-l3",
+     "title": "محادثة",
+     "de": "Sprechen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "level": "b1",
+   "n": 1,
+   "title": "الخدمة والمسار",
+   "titleDe": "Arbeit und Karriere",
+   "desc": "تقدم نفسك فالخدمة وتهدر على خبرتك.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m01-l1",
+     "title": "السيرة والتجربة",
+     "de": "Lebenslauf und Erfahrung",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m01-l2",
+     "title": "الشغل الجماعي",
+     "de": "Teamarbeit",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m01-l3",
+     "title": "المشاكل فالخدمة",
+     "de": "Probleme am Arbeitsplatz",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "level": "b1",
+   "n": 2,
+   "title": "السكن والمدينة",
+   "titleDe": "Wohnen und Stadt",
+   "desc": "المدينة، النقل، والحياة اليومية.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m02-l1",
+     "title": "السكن",
+     "de": "Wohnen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m02-l2",
+     "title": "النقل العام",
+     "de": "Nahverkehr",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m02-l3",
+     "title": "الحياة فالمدينة",
+     "de": "Leben in der Stadt",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "level": "b1",
+   "n": 3,
+   "title": "الصحة والتغذية",
+   "titleDe": "Gesundheit und Ernährung",
+   "desc": "نمط الحياة والصحة النفسية.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m03-l1",
+     "title": "التغذية",
+     "de": "Ernährung",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m03-l2",
+     "title": "الرياضة",
+     "de": "Sport",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m03-l3",
+     "title": "الصحة النفسية",
+     "de": "Psychische Gesundheit",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "level": "b1",
+   "n": 4,
+   "title": "السفر والثقافة",
+   "titleDe": "Reisen und Kultur",
+   "desc": "رحلات، عادات، وفروق ثقافية.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m04-l1",
+     "title": "الرحلات",
+     "de": "Reisen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m04-l2",
+     "title": "العادات",
+     "de": "Bräuche",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m04-l3",
+     "title": "الفروق الثقافية",
+     "de": "Kulturunterschiede",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "level": "b1",
+   "n": 5,
+   "title": "الإعلام والرأي",
+   "titleDe": "Medien und Meinungen",
+   "desc": "تفهم مقال وتبني حجة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m05-l1",
+     "title": "مقال",
+     "de": "Artikel verstehen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m05-l2",
+     "title": "الحجة",
+     "de": "Argumentieren",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m05-l3",
+     "title": "النقاش فالامتحان",
+     "de": "Diskussion",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "level": "b1",
+   "n": 6,
+   "title": "البيئة والمجتمع",
+   "titleDe": "Umwelt und Gesellschaft",
+   "desc": "قضايا مجتمعية بلغة بسيطة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m06-l1",
+     "title": "البيئة",
+     "de": "Umwelt",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m06-l2",
+     "title": "المجتمع",
+     "de": "Gesellschaft",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m06-l3",
+     "title": "المبادرات",
+     "de": "Initiativen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "level": "b1",
+   "n": 7,
+   "title": "العلاقات والخلافات",
+   "titleDe": "Beziehungen und Konflikte",
+   "desc": "تحل مشكل وتهدر على المشاعر.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m07-l1",
+     "title": "العلاقات",
+     "de": "Beziehungen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m07-l2",
+     "title": "الخلاف والحل",
+     "de": "Konflikt lösen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m07-l3",
+     "title": "الاعتذار",
+     "de": "Entschuldigung",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "level": "b1",
+   "n": 8,
+   "title": "التعليم والتكوين",
+   "titleDe": "Bildung",
+   "desc": "النظام التعليمي والتكوين المهني.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m08-l1",
+     "title": "النظام الألماني",
+     "de": "Das deutsche System",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m08-l2",
+     "title": "التكوين المهني",
+     "de": "Ausbildung",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m08-l3",
+     "title": "التعلم المستمر",
+     "de": "Weiterbildung",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "level": "b1",
+   "n": 9,
+   "title": "الإدارة والقانون",
+   "titleDe": "Behörden und Recht",
+   "desc": "حقوقك فالخدمة والسكن.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m09-l1",
+     "title": "العقود",
+     "de": "Verträge",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m09-l2",
+     "title": "الحقوق",
+     "de": "Rechte",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m09-l3",
+     "title": "الشكاية",
+     "de": "Beschwerde",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "level": "b1",
+   "n": 10,
+   "title": "Bewerbung",
+   "titleDe": "Bewerbung und Interview",
+   "desc": "بريفي ومقابلة بمستوى B1.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m10-l1",
+     "title": "البريفي",
+     "de": "Anschreiben",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m10-l2",
+     "title": "المقابلة",
+     "de": "Interview",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m10-l3",
+     "title": "الأسئلة الصعيبة",
+     "de": "Schwierige Fragen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "level": "b1",
+   "n": 11,
+   "title": "Sprechen B1",
+   "titleDe": "telc B1 Sprechen",
+   "desc": "مواضيع Teil 2 و Teil 3 ديال telc.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m11-l1",
+     "title": "عرض موضوع",
+     "de": "Präsentation",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m11-l2",
+     "title": "النقاش",
+     "de": "Diskussion",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m11-l3",
+     "title": "حل مشكل",
+     "de": "Problem lösen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "level": "b1",
+   "n": 12,
+   "title": "تدريب B1",
+   "titleDe": "Prüfungstraining B1",
+   "desc": "امتحان كامل بنمط telc B1.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b1-m12-l1",
+     "title": "قراءة",
+     "de": "Lesen",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m12-l2",
+     "title": "سمع",
+     "de": "Hören",
+     "minutes": 15
+    },
+    {
+     "id": "b1-m12-l3",
+     "title": "كتابة ومحادثة",
+     "de": "Schreiben und Sprechen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "level": "b2",
+   "n": 1,
+   "title": "المناقشة المتقدمة",
+   "titleDe": "Argumentation",
+   "desc": "تبني حجة وترد على حجة.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m01-l1",
+     "title": "بنية الحجة",
+     "de": "Argumentationsstruktur",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m01-l2",
+     "title": "الرد",
+     "de": "Widersprechen",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m01-l3",
+     "title": "التلخيص",
+     "de": "Zusammenfassen",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "level": "b2",
+   "n": 2,
+   "title": "عالم الشغل",
+   "titleDe": "Arbeitswelt B2",
+   "desc": "الرقمنة، القيادة، والتوازن.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m02-l1",
+     "title": "الرقمنة",
+     "de": "Digitalisierung",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m02-l2",
+     "title": "القيادة",
+     "de": "Führung",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m02-l3",
+     "title": "التوازن",
+     "de": "Work-Life-Balance",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "level": "b2",
+   "n": 3,
+   "title": "العلم والتقنية",
+   "titleDe": "Wissenschaft und Technik",
+   "desc": "الذكاء الاصطناعي والبحث.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m03-l1",
+     "title": "البحث",
+     "de": "Forschung",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m03-l2",
+     "title": "الذكاء الاصطناعي",
+     "de": "KI",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m03-l3",
+     "title": "الأخلاق",
+     "de": "Ethik",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "level": "b2",
+   "n": 4,
+   "title": "المجتمع والسياسة",
+   "titleDe": "Gesellschaft und Politik",
+   "desc": "المؤسسات والقضايا الحالية.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m04-l1",
+     "title": "المؤسسات",
+     "de": "Institutionen",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m04-l2",
+     "title": "الانتخابات",
+     "de": "Wahlen",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m04-l3",
+     "title": "القضايا",
+     "de": "Debatten",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "level": "b2",
+   "n": 5,
+   "title": "الثقافة والأدب",
+   "titleDe": "Kultur und Literatur",
+   "desc": "نصوص أدبية وتحليل بسيط.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m05-l1",
+     "title": "قصة قصيرة",
+     "de": "Kurzgeschichte",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m05-l2",
+     "title": "الشعر",
+     "de": "Lyrik",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m05-l3",
+     "title": "التحليل",
+     "de": "Analyse",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "level": "b2",
+   "n": 6,
+   "title": "الاقتصاد",
+   "titleDe": "Wirtschaft",
+   "desc": "السوق، العملة، والاستهلاك.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m06-l1",
+     "title": "السوق",
+     "de": "Markt",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m06-l2",
+     "title": "المال",
+     "de": "Geld",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m06-l3",
+     "title": "الاستهلاك",
+     "de": "Konsum",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "level": "b2",
+   "n": 7,
+   "title": "الأسلوب والتعابير",
+   "titleDe": "Stil und Redemittel",
+   "desc": "تكتب بأسلوب راقي.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m07-l1",
+     "title": "التعابير",
+     "de": "Redemittel",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m07-l2",
+     "title": "الأسلوب",
+     "de": "Stil",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m07-l3",
+     "title": "الربط",
+     "de": "Konnektoren",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "level": "b2",
+   "n": "8",
+   "title": "تدريب B2",
+   "titleDe": "Prüfungstraining B2",
+   "desc": "امتحان كامل بنمط telb B2.",
+   "status": "soon",
+   "lessons": [
+    {
+     "id": "b2-m08-l1",
+     "title": "قراءة",
+     "de": "Lesen",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m08-l2",
+     "title": "سمع",
+     "de": "Hören",
+     "minutes": 15
+    },
+    {
+     "id": "b2-m08-l3",
+     "title": "كتابة ومحادثة",
+     "de": "Schreiben und Sprechen",
+     "minutes": 15
+    }
+   ]
+  }
+ ]
+}

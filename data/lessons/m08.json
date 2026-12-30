@@ -1,0 +1,459 @@
+{
+ "id": "m08",
+ "lessons": [
+  {
+   "id": "a1-m08-l1",
+   "title": "التذكرة والطرين",
+   "de": "Bus, Bahn, Fahrkarte",
+   "minutes": 15,
+   "goals": [
+    "تشري تذكرة وتفهم المحطة",
+    "تستعمل mit + Dativ",
+    "تسأل على الرحلة والتأخير"
+   ],
+   "vocab": [
+    {
+     "de": "der Bahnhof",
+     "ar": "محطة القطار",
+     "pl": "die Bahnhöfe",
+     "ex": "Der Bahnhof ist im Zentrum.",
+     "exAr": "المحطة فالوسط."
+    },
+    {
+     "de": "der Zug",
+     "ar": "القطار/الطرين",
+     "pl": "die Züge",
+     "ex": "Der Zug fährt um acht.",
+     "exAr": "الطرين كيمشي فالثمانية."
+    },
+    {
+     "de": "der Bus",
+     "ar": "الباص",
+     "pl": "die Busse",
+     "ex": "Der Bus kommt in fünf Minuten.",
+     "exAr": "الباص كيجي فعشر دقايق."
+    },
+    {
+     "de": "die Fahrkarte",
+     "ar": "التذكرة",
+     "pl": "die Fahrkarten",
+     "ex": "Eine Fahrkarte nach Bonn, bitte.",
+     "exAr": "تذكرة لبون، عافاك."
+    },
+    {
+     "de": "umsteigen",
+     "ar": "يبدل الطرين/الباص",
+     "pl": "",
+     "ex": "Du musst in Köln umsteigen.",
+     "exAr": "خاصك تبدل فكولونيا."
+    },
+    {
+     "de": "die Haltestelle",
+     "ar": "المحطة (باص)",
+     "pl": "die Haltestellen",
+     "ex": "Die Haltestelle ist dort.",
+     "exAr": "المحطة تما."
+    },
+    {
+     "de": "fahren",
+     "ar": "يمشي (بمركبة)",
+     "pl": "",
+     "ex": "Ich fahre mit dem Zug.",
+     "exAr": "كنمشي بالطرين."
+    },
+    {
+     "de": "zu Fuß",
+     "ar": "على رجليه",
+     "pl": "",
+     "ex": "Ich gehe zu Fuß.",
+     "exAr": "كنمشي على رجليا."
+    }
+   ],
+   "grammar": {
+    "title": "mit + Dativ: كيفاش كتمشي",
+    "body": "mit dem Bus، mit der Bahn، mit dem Fahrrad. الرجل: zu Fuß. أما السيارة: mit dem Auto.",
+    "table": {
+     "cols": [
+      "الوسيلة",
+      "الجملة"
+     ],
+     "rows": [
+      [
+       "der Bus",
+       "mit dem Bus"
+      ],
+      [
+       "die Bahn",
+       "mit der Bahn"
+      ],
+      [
+       "das Fahrrad",
+       "mit dem Fahrrad"
+      ],
+      [
+       "الرجل",
+       "zu Fuß"
+      ]
+     ]
+    },
+    "tip": "فالـ Dativ: der → dem، die → der، das → dem. نفس الشي بعد in، auf، bei.",
+    "examples": [
+     {
+      "de": "Ich fahre mit dem Bus zur Arbeit.",
+      "ar": "كنمشي بالباص للخدمة."
+     },
+     {
+      "de": "Der Zug hat zwanzig Minuten Verspätung.",
+      "ar": "الطرين عندو عشرين دقيقة تأخير."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Entschuldigung, wann fährt der nächste Zug nach Bonn?",
+     "ar": "العفو، إيمتى كيمشي الطرين الجاي لبون؟"
+    },
+    {
+     "who": "Beamter",
+     "de": "Um neun Uhr zwanzig, Gleis fünf.",
+     "ar": "فتسعة وعشرين، الرصيف خمسة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Muss ich umsteigen?",
+     "ar": "واش خاصني نبدل؟"
+    },
+    {
+     "who": "Beamter",
+     "de": "Nein, der Zug fährt direkt.",
+     "ar": "لا، الطرين كيمشي مباشرة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und was kostet die Fahrkarte?",
+     "ar": "وبشحال التذكرة؟"
+    },
+    {
+     "who": "Beamter",
+     "de": "Acht Euro vierzig.",
+     "ar": "تمنية وأربعين."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich fahre ___ dem Bus.“",
+     "opts": [
+      "in",
+      "mit",
+      "auf"
+     ],
+     "a": 1,
+     "why": "mit + Dativ."
+    },
+    {
+     "type": "fill",
+     "q": "Ich gehe ___ Fuß. (على رجليا)",
+     "a": "zu",
+     "why": "zu Fuß ثابتة."
+    },
+    {
+     "type": "mcq",
+     "q": "„umsteigen“ =",
+     "opts": [
+      "يبدل الوسيلة",
+      "يطلع",
+      "ينزل"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Der Zug hat ___ Minuten Verspätung. (عشرين)",
+     "a": "zwanzig",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت تذكرة لبون.",
+     "a": "Ich möchte eine Fahrkarte nach Bonn.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: من أي رصيف؟",
+     "say": "Der Zug fährt von Gleis fünf.",
+     "opts": [
+      "9",
+      "5",
+      "4"
+     ],
+     "a": 1,
+     "why": "fünf = 5."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„mit ___ Bahn“",
+     "opts": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "a": 0,
+     "why": "die Bahn → der (Dativ)."
+    },
+    {
+     "type": "mcq",
+     "q": "„die Haltestelle“ =",
+     "opts": [
+      "محطة القطار",
+      "محطة الباص",
+      "التذكرة"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Zug fährt direkt.“ =",
+     "opts": [
+      "كيتأخر",
+      "كيمشي مباشرة",
+      "كيبدل"
+     ],
+     "a": 1,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "a1-m08-l2",
+   "title": "الطريق والسؤال",
+   "de": "Nach dem Weg fragen",
+   "minutes": 14,
+   "goals": [
+    "تسأل على الطريق",
+    "تفهم الجواب (يمين/يسار/قريب)",
+    "تستعمل الأمر فالاتجاهات"
+   ],
+   "vocab": [
+    {
+     "de": "links",
+     "ar": "على اليسار",
+     "pl": "",
+     "ex": "Gehen Sie links.",
+     "exAr": "مشي على اليسار."
+    },
+    {
+     "de": "rechts",
+     "ar": "على اليمين",
+     "pl": "",
+     "ex": "Die Apotheke ist rechts.",
+     "exAr": "الفارماسيان على اليمين."
+    },
+    {
+     "de": "geradeaus",
+     "ar": "نيشان",
+     "pl": "",
+     "ex": "Gehen Sie geradeaus.",
+     "exAr": "مشي نيشان."
+    },
+    {
+     "de": "die Kreuzung",
+     "ar": "التقاطع",
+     "pl": "die Kreuzungen",
+     "ex": "An der Kreuzung links.",
+     "exAr": "فالتقاطع على اليسار."
+    },
+    {
+     "de": "die Straße",
+     "ar": "الزنقة",
+     "pl": "die Straßen",
+     "ex": "Welche Straße ist das?",
+     "exAr": "أناي زنقة هادي؟"
+    },
+    {
+     "de": "weit",
+     "ar": "بعيد",
+     "pl": "",
+     "ex": "Ist es weit?",
+     "exAr": "واش بعيد؟"
+    },
+    {
+     "de": "nah",
+     "ar": "قريب",
+     "pl": "",
+     "ex": "Nein, ganz nah.",
+     "exAr": "لا، قريب بزاف."
+    },
+    {
+     "de": "abbiegen",
+     "ar": "يلف",
+     "pl": "",
+     "ex": "Biegen Sie rechts ab.",
+     "exAr": "لف على اليمين."
+    }
+   ],
+   "grammar": {
+    "title": "السؤال على الطريق",
+    "body": "Wie komme ich zum Bahnhof? (كيفاش نوصل لمحطة القطار؟) الجواب كيبدا بالفعل فالأمر: Gehen Sie …، Nehmen Sie …",
+    "table": {
+     "cols": [
+      "السؤال",
+      "الجواب"
+     ],
+     "rows": [
+      [
+       "Wie komme ich zum Zentrum?",
+       "Gehen Sie geradeaus."
+      ],
+      [
+       "Wo ist die Apotheke?",
+       "Die ist rechts."
+      ],
+      [
+       "Ist es weit von hier?",
+       "Nein, zehn Minuten zu Fuß."
+      ]
+     ]
+    },
+    "tip": "zum = zu + dem (مذكر/حيادي)، zur = zu + der (مؤنث): zum Bahnhof، zur Post.",
+    "examples": [
+     {
+      "de": "Wie komme ich zum Bahnhof?",
+      "ar": "كيفاش نوصل لمحطة القطار؟"
+     },
+     {
+      "de": "Biegen Sie an der Kreuzung links ab.",
+      "ar": "لف على اليسار فالتقاطع."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Entschuldigung, wie komme ich zum Bürgeramt?",
+     "ar": "العفو، كيفاش نوصل لدار المواطن؟"
+    },
+    {
+     "who": "Passantin",
+     "de": "Gehen Sie hier geradeaus, dann die zweite Straße links.",
+     "ar": "مشي من هنا نيشان، ومن بعد الزنقة الثانية على اليسار."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und dann?",
+     "ar": "ومن بعد؟"
+    },
+    {
+     "who": "Passantin",
+     "de": "An der Kreuzung rechts. Das Amt ist neben der Post.",
+     "ar": "فالتقاطع على اليمين. الإدارة حدى البوسطا."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ist es weit?",
+     "ar": "واش بعيد؟"
+    },
+    {
+     "who": "Passantin",
+     "de": "Nein, fünf Minuten zu Fuß.",
+     "ar": "لا، خمس دقايق على الرجلين."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Gehen Sie ___ .“ (نيشان)",
+     "opts": [
+      "geradeaus",
+      "weit",
+      "links"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Biegen Sie rechts ___ . (يلف)",
+     "a": "ab",
+     "why": "abbiegen فعل منفصل: Biegen Sie … ab."
+    },
+    {
+     "type": "mcq",
+     "q": "„nah“ =",
+     "opts": [
+      "طويل",
+      "بعيد",
+      "قريب"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Wie komme ich ___ Bahnhof? (zum/zur)",
+     "a": "zum",
+     "why": "der Bahnhof → zum."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: الإدارة حدى البوسطا.",
+     "a": "Das Amt ist neben der Post.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شحال من دقيقة؟",
+     "say": "Nein, fünf Minuten zu Fuß.",
+     "opts": [
+      "50",
+      "15",
+      "5"
+     ],
+     "a": 2,
+     "why": "fünf = 5."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„zur“ كتستعمل مع:",
+     "opts": [
+      "المذكر",
+      "الجمع",
+      "المؤنث"
+     ],
+     "a": 2,
+     "why": "zu + der = zur."
+    },
+    {
+     "type": "mcq",
+     "q": "„die Kreuzung“ =",
+     "opts": [
+      "الزنقة",
+      "المحطة",
+      "التقاطع"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Gehen Sie die zweite Straße ___ .“",
+     "opts": [
+      "linke",
+      "linken",
+      "links"
+     ],
+     "a": 2,
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

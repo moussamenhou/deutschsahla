@@ -1,0 +1,468 @@
+{
+ "id": "m07",
+ "lessons": [
+  {
+   "id": "a1-m07-l1",
+   "title": "الوجبات والطلب",
+   "de": "Mahlzeiten und möchten",
+   "minutes": 14,
+   "goals": [
+    "تسمّي الوجبات والمشروبات",
+    "تطلب بأدب بـ ich möchte",
+    "تحكي على واش نتا فايق ولا جيعان"
+   ],
+   "vocab": [
+    {
+     "de": "das Frühstück",
+     "ar": "الفطور",
+     "pl": "die Frühstücke",
+     "ex": "Das Frühstück ist um sieben.",
+     "exAr": "الفطور فالسابعة."
+    },
+    {
+     "de": "das Mittagessen",
+     "ar": "الغدا",
+     "pl": "die Mittagessen",
+     "ex": "Zum Mittagessen esse ich Reis.",
+     "exAr": "فالغدا كناكل الروز."
+    },
+    {
+     "de": "das Abendessen",
+     "ar": "العشا",
+     "pl": "die Abendessen",
+     "ex": "Das Abendessen ist um acht.",
+     "exAr": "العشا فالثمانية."
+    },
+    {
+     "de": "der Kaffee",
+     "ar": "القهوة",
+     "pl": "die Kaffees",
+     "ex": "Ich trinke Kaffee ohne Zucker.",
+     "exAr": "كنشرب القهوة بلا سكر."
+    },
+    {
+     "de": "das Wasser",
+     "ar": "الماء",
+     "pl": "",
+     "ex": "Ein Glas Wasser, bitte.",
+     "exAr": "كاس ما، عافاك."
+    },
+    {
+     "de": "hungrig",
+     "ar": "جيعان",
+     "pl": "",
+     "ex": "Ich bin sehr hungrig.",
+     "exAr": "أنا جيعان بزاف."
+    },
+    {
+     "de": "satt",
+     "ar": "شبعان",
+     "pl": "",
+     "ex": "Nein danke, ich bin satt.",
+     "exAr": "لا شكرا، أنا شبعان."
+    },
+    {
+     "de": "möchten",
+     "ar": "يبغي (بأدب)",
+     "pl": "",
+     "ex": "Ich möchte einen Tee.",
+     "exAr": "بغيت أتاي."
+    }
+   ],
+   "grammar": {
+    "title": "möchten: الطلب بأدب",
+    "body": "möchten كتستعمل باش تطلب: ich möchte …، wir möchten … . فالمطعم هي أنسب من „ich will“.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "möchten",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "ich",
+       "möchte",
+       "Ich möchte einen Kaffee."
+      ],
+      [
+       "du",
+       "möchtest",
+       "Möchtest du Tee?"
+      ],
+      [
+       "er/sie",
+       "möchte",
+       "Er möchte Wasser."
+      ],
+      [
+       "wir",
+       "möchten",
+       "Wir möchten zahlen."
+      ]
+     ]
+    },
+    "tip": "زيد bitte فآخر الجملة ولا فبدايتها: Einen Kaffee, bitte.",
+    "examples": [
+     {
+      "de": "Ich möchte ein Wasser, bitte.",
+      "ar": "بغيت ما، عافاك."
+     },
+     {
+      "de": "Möchtest du auch etwas?",
+      "ar": "واش بغيتي حتى نتا شي حاجة؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Was isst du zum Frühstück?",
+     "ar": "شنو كتاكل فالفطور؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich esse Brot mit Käse und ich trinke Tee.",
+     "ar": "كناكل الخبز مع الفروماج وكنشرب أتاي."
+    },
+    {
+     "who": "Anna",
+     "de": "Und zu Mittag?",
+     "ar": "وفالغدا؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Meistens Reis mit Gemüse. Ich esse kein Fleisch.",
+     "ar": "غالبا الروز مع الخضرة. ما كناكلش اللحم."
+    },
+    {
+     "who": "Anna",
+     "de": "Möchtest du einen Kaffee?",
+     "ar": "واش بغيتي قهوة؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Nein danke, ich bin satt.",
+     "ar": "لا شكرا، أنا شبعان."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich ___ einen Tee.“ (طلب بأدب)",
+     "opts": [
+      "will",
+      "möchte",
+      "muss"
+     ],
+     "a": 1,
+     "why": "möchten هي الأدب."
+    },
+    {
+     "type": "fill",
+     "q": "Ich bin ___, ich habe Hunger. (جيعان)",
+     "a": "hungrig",
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„das Abendessen“ =",
+     "opts": [
+      "الغدا",
+      "العشا",
+      "الفطور"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Wir ___ zahlen, bitte. (möchten)",
+     "a": "möchten",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت قهوة بلا سكر.",
+     "a": "Ich möchte einen Kaffee ohne Zucker.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو كيشرب فالفطور؟",
+     "say": "Ich trinke morgens Tee mit Milch.",
+     "opts": [
+      "أتاي بالحليب",
+      "ما",
+      "قهوة"
+     ],
+     "a": 0,
+     "why": "Tee = أتاي."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Möchtest du auch etwas?“ كتعني:",
+     "opts": [
+      "واش بغيتي حتى نتا شي حاجة؟",
+      "واش عندك ما؟",
+      "واش كليتي؟"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„satt“ =",
+     "opts": [
+      "عطشان",
+      "جيعان",
+      "شبعان"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich esse ___ Fleisch.“ (نفي)",
+     "opts": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "a": 0,
+     "why": "Fleisch حيادي → kein."
+    }
+   ]
+  },
+  {
+   "id": "a1-m07-l2",
+   "title": "فالمطعم",
+   "de": "Im Restaurant",
+   "minutes": 15,
+   "goals": [
+    "تقرا السعرات وكتطلب",
+    "تسأل على النصيحة",
+    "تخلص وتعطي بقشيش"
+   ],
+   "vocab": [
+    {
+     "de": "die Speisekarte",
+     "ar": "قائمة الأكل",
+     "pl": "die Speisekarten",
+     "ex": "Die Speisekarte, bitte.",
+     "exAr": "القائمة، عافاك."
+    },
+    {
+     "de": "bestellen",
+     "ar": "يطلب",
+     "pl": "",
+     "ex": "Wir möchten bestellen.",
+     "exAr": "بغينا نطلبو."
+    },
+    {
+     "de": "die Rechnung",
+     "ar": "الحساب",
+     "pl": "die Rechnungen",
+     "ex": "Die Rechnung, bitte!",
+     "exAr": "الحساب، عافاك!"
+    },
+    {
+     "de": "bezahlen",
+     "ar": "يخلص",
+     "pl": "",
+     "ex": "Ich möchte mit Karte bezahlen.",
+     "exAr": "بغيت نخلص بالكارت."
+    },
+    {
+     "de": "der Kellner",
+     "ar": "الجرسون",
+     "pl": "die Kellner",
+     "ex": "Der Kellner ist sehr freundlich.",
+     "exAr": "الجرسون ودود بزاف."
+    },
+    {
+     "de": "schmecken",
+     "ar": "يكون بنين",
+     "pl": "",
+     "ex": "Das schmeckt sehr gut!",
+     "exAr": "هادا بنين بزاف!"
+    },
+    {
+     "de": "empfehlen",
+     "ar": "ينصح",
+     "pl": "",
+     "ex": "Was empfehlen Sie?",
+     "exAr": "شنو كتنصح؟"
+    },
+    {
+     "de": "das Trinkgeld",
+     "ar": "البقشيش",
+     "pl": "die Trinkgelder",
+     "ex": "Das Trinkgeld ist inklusive.",
+     "exAr": "البقشيش داخل."
+    }
+   ],
+   "grammar": {
+    "title": "طلبات مؤدبة",
+    "body": "Ich hätte gern … (كنبغي ناخد …) و Könnten Sie …? (واش تقدر …؟) هما الصيغ اللي كتسمع فالمطاعم.",
+    "table": {
+     "cols": [
+      "الصيغة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Ich hätte gern ein Wasser.",
+       "بغيت ما."
+      ],
+      [
+       "Könnten Sie mir helfen?",
+       "واش تقدر تعاوني؟"
+      ],
+      [
+       "Was empfehlen Sie?",
+       "شنو كتنصح؟"
+      ],
+      [
+       "Zusammen oder getrennt?",
+       "مع بعض ولا مفرقين؟"
+      ]
+     ]
+    },
+    "tip": "„Zusammen oder getrennt?“ كيسولك الجرسون واش كل واحد يخلص راسو. جواب: Zusammen, bitte.",
+    "examples": [
+     {
+      "de": "Ich hätte gern die Rechnung.",
+      "ar": "بغيت الحساب."
+     },
+     {
+      "de": "Das Essen schmeckt hervorragend.",
+      "ar": "الأكل بنين بزاف."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Kellner",
+     "de": "Guten Abend! Möchten Sie bestellen?",
+     "ar": "مسا الخير! بغيتو تطلبو؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, ich hätte gern die Tagessuppe und ein Wasser.",
+     "ar": "إيه، بغيت شوربة النهار وما."
+    },
+    {
+     "who": "Kellner",
+     "de": "Sehr gern. Und danach?",
+     "ar": "بكل سرور. ومن بعد؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Was empfehlen Sie?",
+     "ar": "شنو كتنصح؟"
+    },
+    {
+     "who": "Kellner",
+     "de": "Der Fisch ist heute sehr gut.",
+     "ar": "الحوت اليوم بنين بزاف."
+    },
+    {
+     "who": "Youssef",
+     "de": "Dann nehme ich den Fisch. Danke!",
+     "ar": "إذن غاناخد الحوت. شكرا!"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„___ hätte gern ein Wasser.“",
+     "opts": [
+      "Du",
+      "Sie",
+      "Ich"
+     ],
+     "a": 2,
+     "why": "Ich hätte gern = الصيغة المؤدبة."
+    },
+    {
+     "type": "fill",
+     "q": "Die ___, bitte! (الحساب)",
+     "a": "Rechnung",
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Das schmeckt gut“ =",
+     "opts": [
+      "هادا غالي",
+      "هادا بارد",
+      "هادا بنين"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Könnten Sie mir bitte ___? (يعاون)",
+     "a": "helfen",
+     "why": ""
+    },
+    {
+     "type": "order",
+     "q": "رتّب: بغيت نخلص بالكارت.",
+     "a": "Ich möchte mit Karte bezahlen.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو كتنصح الجرسونة؟",
+     "say": "Der Fisch ist heute sehr gut.",
+     "opts": [
+      "الشوربة",
+      "الحوت",
+      "اللحم"
+     ],
+     "a": 1,
+     "why": "Fisch = الحوت."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Zusammen oder getrennt?“ معناها:",
+     "opts": [
+      "بارد ولا سخون",
+      "داخل ولا برا",
+      "مع بعض ولا مفرقين فالحساب"
+     ],
+     "a": 2,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„der Kellner“ =",
+     "opts": [
+      "الجرسون",
+      "الطباخ",
+      "الزبون"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich nehme ___ Fisch.“",
+     "opts": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "a": 0,
+     "why": "مذكر Akkusativ."
+    }
+   ]
+  }
+ ]
+}

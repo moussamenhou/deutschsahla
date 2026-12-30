@@ -1,0 +1,141 @@
+/* Almaniti — state, storage, xp, badges, audio, helpers */
+const KEY='almaniti.v1';
+export const todayStr=()=>new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD local
+export const dayDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
+export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+export const uid=()=>Math.random().toString(36).slice(2,9);
+
+const fresh=()=>({
+  v:1,profile:{name:'',level:'a1',targetDate:'',minutes:20,days:5,placement:null,startedAt:todayStr()},
+  xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},
+  daily:{date:'',done:false,score:0},plan:null,writing:{},badges:[],theme:'light',seen:{}
+});
+
+export const store={
+  s:fresh(),
+  load(){try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);this.s={...fresh(),...p,profile:{...fresh().profile,...(p.profile||{})},streak:{...fresh().streak,...(p.streak||{})}};}}catch(e){}return this.s},
+  save(){try{localStorage.setItem(KEY,JSON.stringify(this.s))}catch(e){}},
+  reset(){this.s=fresh();this.save()}
+};
+store.load();
+
+/* ---------- xp, streak, days ---------- */
+export const RANKS=[
+  {min:0,name:'البداية',icon:'seed'},{min:300,name:'مبتدئ',icon:'book'},{min:800,name:'متعلّم',icon:'book'},
+  {min:1600,name:'متمكّن',icon:'book'},{min:3000,name:'متقدّم',icon:'star'},{min:5000,name:'محترف',icon:'target'}
+];
+export const rank=()=>RANKS.slice().reverse().find(r=>store.s.xp>=r.min)||RANKS[0];
+export const nextRank=()=>RANKS.find(r=>r.min>store.s.xp)||null;
+
+export function touchDay(){
+  const t=todayStr(),st=store.s.streak;
+  if(st.last===t)return;
+  if(st.last && dayDiff(st.last,t)===1)st.count+=1; else st.count=1;
+  st.last=t; st.best=Math.max(st.best,st.count);
+  if(!store.s.days[t])store.s.days[t]={xp:0,lessons:0,items:0};
+}
+export function addXp(n,{lesson=false}={}){
+  if(!n)return;
+  touchDay();store.s.xp+=n;
+  const d=store.s.days[todayStr()]||(store.s.days[todayStr()]={xp:0,lessons:0,items:0});
+  d.xp+=n; if(lesson)d.lessons+=1;
+  store.save();checkBadges();
+}
+
+/* ---------- badges ---------- */
+export const BADGES=[
+  {id:'first',name:'الخطوة الأولى',desc:'أول درس كامل',ic:'play',check:s=>Object.keys(s.lessons).length>=1},
+  {id:'five',name:'خمسة دروس',desc:'5 دروس مكتملة',ic:'book',check:s=>Object.keys(s.lessons).length>=5},
+  {id:'ten',name:'عشرة دروس',desc:'10 دروس مكتملة',ic:'target',check:s=>Object.keys(s.lessons).length>=10},
+  {id:'streak3',name:'ثلاثة أيام',desc:'3 أيام متتالية',ic:'flame',check:s=>s.streak.best>=3},
+  {id:'streak7',name:'أسبوع كامل',desc:'7 أيام متتالية',ic:'flame',check:s=>s.streak.best>=7},
+  {id:'cards50',name:'جامع الكلمات',desc:'50 كلمة فالبطاقات',ic:'cards',check:s=>Object.keys(s.cards).length>=50},
+  {id:'cards200',name:'قاموس متنقّل',desc:'200 كلمة فالبطاقات',ic:'dict',check:s=>Object.keys(s.cards).length>=200},
+  {id:'exam1',name:'يوم الامتحان',desc:'أول امتحان تجريبي',ic:'exam',check:s=>Object.keys(s.exams).length>=1},
+  {id:'exampass',name:'ناجح',desc:'60% ولا أكثر فامتحان',ic:'star',check:s=>Object.values(s.exams).some(e=>e.pct>=60)},
+  {id:'perfect',name:'بلا غلطة',desc:'درس بلا غلطة وحدة',ic:'check',check:s=>Object.values(s.lessons).some(l=>l.perfect)},
+  {id:'xp500',name:'500 نقطة',desc:'500 XP',ic:'star',check:s=>s.xp>=500},
+  {id:'module',name:'وحدة كاملة',desc:'وحدة كاملة مكملة',ic:'lock',check:s=>s.seen.modules&&s.seen.modules.length>0}
+];
+export function checkBadges(){const s=store.s;let gained=[];
+  for(const b of BADGES){if(!s.badges.includes(b.id)&&b.check(s)){s.badges.push(b.id);gained.push(b);}}
+  if(gained.length){store.save();gained.forEach(b=>toast(`شارة جديدة: ${b.name}`));}
+  return gained;
+}
+
+/* ---------- toast ---------- */
+let toastT;
+export function toast(msg){
+  const el=document.getElementById('toast');if(!el)return;
+  el.textContent=msg;el.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('show'),2600);
+}
+
+/* ---------- audio ---------- */
+let manifest=null,curAudio=null,curBtn=null;
+export async function loadAudioManifest(){
+  if(manifest)return manifest;
+  try{const r=await fetch('data/audio.json');manifest=await r.json();}catch(e){manifest={};}
+  return manifest;
+}
+export function audioUrl(text){
+  if(!manifest||!text)return null;
+  const k=norm(text);const f=manifest[k];
+  return f?`assets/audio/v/${f}`:null;
+}
+export function norm(t){return String(t||'').toLowerCase().replace(/[.,!?;:„“"'’()\[\]]/g,'').replace(/\s+/g,' ').trim();}
+export async function playText(text,btn){
+  await loadAudioManifest();
+  const url=audioUrl(text);
+  if(!url){toast('الملف الصوتي ما لقيناهش.');return;}
+  if(curAudio){curAudio.pause();if(curBtn)curBtn.classList.remove('playing');}
+  const a=new Audio(url);curAudio=a;curBtn=btn||null;
+  if(btn)btn.classList.add('playing');
+  a.onended=()=>{if(btn)btn.classList.remove('playing');};
+  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.');};
+  a.play().catch(()=>{if(btn)btn.classList.remove('playing');toast('ما قدرناش نشغّلو الصوت. عاود الضغط.');});
+  return a;
+}
+export const audioBtn=(text,size='')=>`<button class="audio-btn ${size}" data-say="${esc(text)}" aria-label="اسمع">${ICON.speaker}</button>`;
+
+/* ---------- icons ---------- */
+export const ICON={
+  speaker:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
+  arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+  book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+  dict:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h7a3 3 0 0 1 3 3v11a2.5 2.5 0 0 0-2.5-2.5H4z"/><path d="M20 6h-3a3 3 0 0 0-3 3v11a2.5 2.5 0 0 1 2.5-2.5H20z"/></svg>',
+  cards:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg>',
+  exam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 3h4v15H4V6h4z"/><path d="M9 12h6M9 16h4"/></svg>',
+  chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  calendar:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>',
+  target:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
+  lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
+  home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>',
+  moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  flame:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 4 5 9a5 5 0 0 1-10 0c0-2 1-3 1-3s.5 2 2 2c0-3 2-6 2-8z"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.4 1.2 6.1L12 17.2 6.4 20l1.2-6.1L3 9.5l6.3-.8z"/></svg>',
+  pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
+  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
+};
+
+/* ---------- theme ---------- */
+export function applyTheme(){
+  const t=store.s.theme||'light';
+  document.documentElement.dataset.theme=t;
+  const m=document.querySelector('meta[name=theme-color]');
+  if(m)m.setAttribute('content',t==='dark'?'#060F22':'#0A1730');
+}
+export function toggleTheme(){store.s.theme=store.s.theme==='dark'?'light':'dark';store.save();applyTheme();}
+
+/* ---------- misc ---------- */
+export function download(name,text,type='text/plain'){
+  const b=new Blob([text],{type:type+';charset=utf-8'});const u=URL.createObjectURL(b);
+  const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
+}
+export const fmtDate=(d)=>new Date(d+'T12:00').toLocaleDateString('ar-MA',{weekday:'short',day:'numeric',month:'short'});

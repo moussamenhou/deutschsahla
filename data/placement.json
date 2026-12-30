@@ -1,0 +1,269 @@
+{
+ "questions": [
+  {
+   "level": "a1",
+   "q": "Ich ___ Youssef.",
+   "opts": [
+    "bin",
+    "bist",
+    "ist"
+   ],
+   "a": 0,
+   "why": "sein مع ich = bin."
+  },
+  {
+   "level": "a1",
+   "q": "Wie ___ du?",
+   "opts": [
+    "heißen",
+    "heißt",
+    "heiße"
+   ],
+   "a": 1,
+   "why": "du + heißen = heißt."
+  },
+  {
+   "level": "a1",
+   "q": "Ich komme ___ Marokko.",
+   "opts": [
+    "von",
+    "in",
+    "aus"
+   ],
+   "a": 2,
+   "why": "kommen aus + البلاد."
+  },
+  {
+   "level": "a1",
+   "q": "Das ist ___ Bruder.",
+   "opts": [
+    "meine",
+    "meinen",
+    "mein"
+   ],
+   "a": 2,
+   "why": "Bruder مذكر → mein."
+  },
+  {
+   "level": "a1",
+   "q": "Ich kaufe ___ Brot.",
+   "opts": [
+    "ein",
+    "eine",
+    "einen"
+   ],
+   "a": 0,
+   "why": "Brot حيادي → ein."
+  },
+  {
+   "level": "a1",
+   "q": "Es ist halb ___ . (7:30)",
+   "opts": [
+    "sieben",
+    "siebzig",
+    "acht"
+   ],
+   "a": 2,
+   "why": "halb acht = 7:30."
+  },
+  {
+   "level": "a2",
+   "q": "Ich habe ___ zwei Jahren Erfahrung.",
+   "opts": [
+    "für",
+    "seit",
+    "vor"
+   ],
+   "a": 1,
+   "why": "seit + مدة مستمرة."
+  },
+  {
+   "level": "a2",
+   "q": "Wenn ich Zeit ___ , komme ich mit.",
+   "opts": [
+    "habe",
+    "haben",
+    "hat"
+   ],
+   "a": 0,
+   "why": "ich habe."
+  },
+  {
+   "level": "a2",
+   "q": "Ich freue mich ___ deinen Besuch.",
+   "opts": [
+    "an",
+    "auf",
+    "über"
+   ],
+   "a": 1,
+   "why": "sich freuen auf."
+  },
+  {
+   "level": "a2",
+   "q": "Das ist der Mann, ___ neben mir wohnt.",
+   "opts": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "a": 0,
+   "why": "فاعل → der."
+  },
+  {
+   "level": "a2",
+   "q": "Sie sollten ___ Arzt gehen.",
+   "opts": [
+    "zum",
+    "zur",
+    "im"
+   ],
+   "a": 0,
+   "why": "der Arzt → zum."
+  },
+  {
+   "level": "a2",
+   "q": "Ich bin gestern zu Hause ___ .",
+   "opts": [
+    "bleiben",
+    "gebleibt",
+    "geblieben"
+   ],
+   "a": 2,
+   "why": "bleiben → geblieben."
+  },
+  {
+   "level": "b1",
+   "q": "___ ich das gewusst hätte, wäre ich früher gekommen.",
+   "opts": [
+    "Als",
+    "Dass",
+    "Wenn"
+   ],
+   "a": 2,
+   "why": "شرط غير واقعي: Wenn + Konjunktiv II."
+  },
+  {
+   "level": "b1",
+   "q": "Die Firma, ___ ich arbeite, ist international.",
+   "opts": [
+    "bei das",
+    "bei der",
+    "bei die"
+   ],
+   "a": 1,
+   "why": "bei + Dativ (die Firma → der)."
+  },
+  {
+   "level": "b1",
+   "q": "Er hat sich ___ die Stelle beworben.",
+   "opts": [
+    "auf",
+    "um",
+    "für"
+   ],
+   "a": 1,
+   "why": "sich bewerben um."
+  },
+  {
+   "level": "b1",
+   "q": "Das Projekt wurde letztes Jahr ___ .",
+   "opts": [
+    "abschließen",
+    "abgeschlossen",
+    "abgeschlossen wurde"
+   ],
+   "a": 1,
+   "why": "Passiv Vergangenheit: wurde + Partizip."
+  },
+  {
+   "level": "b1",
+   "q": "Ich hätte gern mehr Zeit, ___ ich mehr lesen könnte.",
+   "opts": [
+    "weil",
+    "damit",
+    "um"
+   ],
+   "a": 1,
+   "why": "damit + Nebensatz مع modal."
+  },
+  {
+   "level": "b1",
+   "q": "Trotz ___ Regens sind wir gewandert.",
+   "opts": [
+    "dem",
+    "des",
+    "der"
+   ],
+   "a": 1,
+   "why": "trotz + Genitiv: des Regens."
+  },
+  {
+   "level": "b2",
+   "q": "Es wäre sinnvoll, die Ergebnisse ___ zu präsentieren.",
+   "opts": [
+    "klaren",
+    "klare",
+    "klar"
+   ],
+   "a": 2,
+   "why": "الصفة قبل المصدر بلا نهاية."
+  },
+  {
+   "level": "b2",
+   "q": "Die Maßnahme stieß auf breite ___ .",
+   "opts": [
+    "Ablehnens",
+    "Ablehnungen",
+    "Ablehnung"
+   ],
+   "a": 2,
+   "why": "auf Ablehnung stoßen = يلقى رفض."
+  },
+  {
+   "level": "b2",
+   "q": "___ man die Kosten senkt, steigt die Nachfrage.",
+   "opts": [
+    "Sobald",
+    "Damit",
+    "Indem"
+   ],
+   "a": 2,
+   "why": "indem = بطريقة أن."
+  },
+  {
+   "level": "b2",
+   "q": "Der Bericht, ___ gestern veröffentlicht wurde, sorgt für Diskussionen.",
+   "opts": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "a": 0,
+   "why": "فاعل → der."
+  },
+  {
+   "level": "b2",
+   "q": "Sie hat sich ___ die Kritik nicht beeindrucken lassen.",
+   "opts": [
+    "mit",
+    "von",
+    "durch"
+   ],
+   "a": 1,
+   "why": "sich von … beeindrucken lassen."
+  },
+  {
+   "level": "b2",
+   "q": "Je früher man anfängt, ___ besser sind die Chancen.",
+   "opts": [
+    "umso mehr",
+    "je",
+    "desto"
+   ],
+   "a": 2,
+   "why": "je … desto …."
+  }
+ ],
+ "notice": "24 سؤال من A1 حتى B2. ما كاينش وقت محدد: جاوب بلا ما تقلب فالقاموس."
+}

@@ -1,0 +1,463 @@
+{
+ "id": "m05",
+ "lessons": [
+  {
+   "id": "a1-m05-l1",
+   "title": "نهاري",
+   "de": "Mein Tag",
+   "minutes": 15,
+   "goals": [
+    "تحكي على نهارك بالترتيب",
+    "تستعمل الأفعال المنفصلة (trennbare Verben)",
+    "تقول إيمتى كتفيق وإيمتى كتخدم"
+   ],
+   "vocab": [
+    {
+     "de": "aufstehen",
+     "ar": "يفيق/ينوض",
+     "pl": "",
+     "ex": "Ich stehe um sechs Uhr auf.",
+     "exAr": "كنوض فالسداسية."
+    },
+    {
+     "de": "frühstücken",
+     "ar": "يتفطر",
+     "pl": "",
+     "ex": "Ich frühstücke um sieben.",
+     "exAr": "كنتفطر فالسابعة."
+    },
+    {
+     "de": "arbeiten",
+     "ar": "يخدم",
+     "pl": "",
+     "ex": "Ich arbeite von acht bis vier.",
+     "exAr": "كنخدم من الثمانية حتى الأربعة."
+    },
+    {
+     "de": "einkaufen",
+     "ar": "يشري",
+     "pl": "",
+     "ex": "Am Samstag kaufe ich ein.",
+     "exAr": "نهار السبت كنشري."
+    },
+    {
+     "de": "kochen",
+     "ar": "يطيب",
+     "pl": "",
+     "ex": "Meine Mutter kocht sehr gut.",
+     "exAr": "أمي كتطيب مزيان."
+    },
+    {
+     "de": "der Wecker",
+     "ar": "المنبه",
+     "pl": "die Wecker",
+     "ex": "Mein Wecker klingelt um fünf.",
+     "exAr": "المنبه ديالي كيضرب فالخمسة."
+    },
+    {
+     "de": "der Feierabend",
+     "ar": "آخر النهار",
+     "pl": "die Feierabende",
+     "ex": "Endlich Feierabend!",
+     "exAr": "أخيرا سالا الخدمة!"
+    },
+    {
+     "de": "schlafen",
+     "ar": "ينعس",
+     "pl": "",
+     "ex": "Ich schlafe um elf Uhr.",
+     "exAr": "كنعس فالحادية عشر."
+    }
+   ],
+   "grammar": {
+    "title": "الأفعال المنفصلة",
+    "body": "بعض الأفعال كتتفرق: البادئة كتمشي لآخر الجملة. aufstehen → ich stehe … auf.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Ich stehe um 6 Uhr auf.",
+       "كنوض فالسداسية."
+      ],
+      [
+       "Ich kaufe im Supermarkt ein.",
+       "كنشري فالسوبيرماركي."
+      ],
+      [
+       "Der Kurs fängt um 9 an.",
+       "الدورة كتبدا فالتاسعة."
+      ],
+      [
+       "Ich rufe dich später an.",
+       "غانعيط ليك من بعد."
+      ]
+     ]
+    },
+    "tip": "إلا كان الفعل فآخر الجملة (مع modal)، كيرجع كامل: Ich muss um 6 Uhr aufstehen.",
+    "examples": [
+     {
+      "de": "Ich stehe jeden Tag um sieben auf.",
+      "ar": "كنوض كل نهار فالسابعة."
+     },
+     {
+      "de": "Wann fängt der Kurs an?",
+      "ar": "إيمتى كتبدا الدورة؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Anna",
+     "de": "Wie sieht dein Tag aus?",
+     "ar": "كيفاش داير نهارك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich stehe um sechs auf und frühstücke um halb sieben.",
+     "ar": "كنوض فالسداسية وكنتفطر فنص لسبعة."
+    },
+    {
+     "who": "Anna",
+     "de": "Und dann?",
+     "ar": "ومن بعد؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Um acht fange ich mit dem Deutschkurs an.",
+     "ar": "فالثمانية كنبدا دورة الألمانية."
+    },
+    {
+     "who": "Anna",
+     "de": "Arbeitest du auch?",
+     "ar": "وكتخدم حتى؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, im Lager. Ich arbeite von zwei bis zehn.",
+     "ar": "إيه، فالمخزن. كنخدم من الجوج حتى العشرة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich ___ um sechs Uhr ___.“ (aufstehen)",
+     "opts": [
+      "stehe … auf",
+      "aufstehe …",
+      "stehe auf …"
+     ],
+     "a": 0,
+     "why": "البادئة كتمشي لآخر الجملة."
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ im Supermarkt ___. (einkaufen)",
+     "a": "kaufe … ein",
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„der Feierabend“ =",
+     "opts": [
+      "المنبه",
+      "آخر النهار",
+      "الصباح"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Wann ___ der Kurs an? (anfangen)",
+     "a": "fängt",
+     "why": "anfangen مع er/sie = fängt … an."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: كنخدم من الثمانية حتى الأربعة.",
+     "a": "Ich arbeite von acht bis vier.",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: إيمتى كينوض؟",
+     "say": "Ich stehe jeden Tag um sechs Uhr auf.",
+     "opts": [
+      "8:00",
+      "6:00",
+      "7:00"
+     ],
+     "a": 1,
+     "why": "sechs = 6."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Der Wecker ___ um fünf.“",
+     "opts": [
+      "klingeln",
+      "klingelt",
+      "klingele"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich ___ dich später ___.“ (anrufen)",
+     "opts": [
+      "rufe an …",
+      "rufe … an",
+      "anrufe …"
+     ],
+     "a": 1,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„von acht ___ vier“",
+     "opts": [
+      "nach",
+      "bis",
+      "zu"
+     ],
+     "a": 1,
+     "why": "von … bis = من … حتى."
+    }
+   ]
+  },
+  {
+   "id": "a1-m05-l2",
+   "title": "المواعيد والتأجيل",
+   "de": "Termine machen",
+   "minutes": 15,
+   "goals": [
+    "تحدد موعد وتأجلو ولا تلغيه",
+    "تستعمل können و müssen",
+    "تعتذر على التأخير"
+   ],
+   "vocab": [
+    {
+     "de": "der Termin",
+     "ar": "الموعد",
+     "pl": "die Termine",
+     "ex": "Ich möchte einen Termin machen.",
+     "exAr": "بغيت ندير موعد."
+    },
+    {
+     "de": "verschieben",
+     "ar": "يأجل",
+     "pl": "",
+     "ex": "Können wir den Termin verschieben?",
+     "exAr": "واش نقدر نأجل الموعد؟"
+    },
+    {
+     "de": "absagen",
+     "ar": "يلغي",
+     "pl": "",
+     "ex": "Ich muss den Termin leider absagen.",
+     "exAr": "للأسف خاصني نلغي الموعد."
+    },
+    {
+     "de": "wichtig",
+     "ar": "مهم",
+     "pl": "",
+     "ex": "Das ist sehr wichtig für mich.",
+     "exAr": "هادا مهم بزاف ليا."
+    },
+    {
+     "de": "frei",
+     "ar": "خاوي/متاح",
+     "pl": "",
+     "ex": "Haben Sie am Dienstag einen Termin frei?",
+     "exAr": "واش عندكم موعد خاوي نهار الثلاثاء؟"
+    },
+    {
+     "de": "der Kalender",
+     "ar": "الأجندة",
+     "pl": "die Kalender",
+     "ex": "Ich schreibe es in den Kalender.",
+     "exAr": "غانكتبو فالأجندة."
+    },
+    {
+     "de": "warten",
+     "ar": "يتسنى",
+     "pl": "",
+     "ex": "Ich warte seit zehn Minuten.",
+     "exAr": "كنتسنى من عشر دقايق."
+    },
+    {
+     "de": "die Entschuldigung",
+     "ar": "الاعتذار",
+     "pl": "die Entschuldigungen",
+     "ex": "Entschuldigung, ich bin spät.",
+     "exAr": "سمح ليا، أنا متأخر."
+    }
+   ],
+   "grammar": {
+    "title": "können و müssen + الفعل فآخر الجملة",
+    "body": "الفعل المساعد كياخد التصريف، والفعل الرئيسي كيبقى فالمصدر فآخر الجملة.",
+    "table": {
+     "cols": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "Ich kann morgen kommen.",
+       "نقدر نجي غدا."
+      ],
+      [
+       "Ich muss heute arbeiten.",
+       "خاصني نخدم اليوم."
+      ],
+      [
+       "Können Sie am Montag?",
+       "واش ممكن نهار الاثنين؟"
+      ],
+      [
+       "Wir müssen den Termin verschieben.",
+       "خاصنا نأجلو الموعد."
+      ]
+     ]
+    },
+    "tip": "können: ich kann, du kannst, er kann, wir können. müssen: ich muss, du musst, er muss, wir müssen.",
+    "examples": [
+     {
+      "de": "Ich kann leider nicht kommen.",
+      "ar": "للأسف ما نقدرش نجي."
+     },
+     {
+      "de": "Muss ich das Formular ausfüllen?",
+      "ar": "واش خاصني نعمر الاستمارة؟"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag, ich habe einen Termin am Donnerstag.",
+     "ar": "نهار سعيد، عندي موعد نهار الخميس."
+    },
+    {
+     "who": "Sekretärin",
+     "de": "Ja, um zehn Uhr, oder?",
+     "ar": "إيه، فالعشرة، صحيح؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Genau. Aber ich muss den Termin leider verschieben.",
+     "ar": "بالضبط. ولكن للأسف خاصني نأجلو."
+    },
+    {
+     "who": "Sekretärin",
+     "de": "Kein Problem. Können Sie am Montag um vierzehn Uhr?",
+     "ar": "ماشي مشكل. واش ممكن نهار الاثنين فأربعة عشر؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja, das passt. Vielen Dank!",
+     "ar": "إيه، هادا مناسب. شكرا بزاف!"
+    },
+    {
+     "who": "Sekretärin",
+     "de": "Bitte bringen Sie Ihren Pass mit.",
+     "ar": "عافاك جيب معاك الباسبور ديالك."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich ___ heute arbeiten.“ (ضرورة)",
+     "opts": [
+      "muss",
+      "möchte",
+      "kann"
+     ],
+     "a": 0,
+     "why": "ضرورة = müssen."
+    },
+    {
+     "type": "fill",
+     "q": "Können Sie den Termin ___? (verschieben)",
+     "a": "verschieben",
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich muss den Termin ___ .“ (يلغي)",
+     "opts": [
+      "absagen",
+      "warten",
+      "verschieben"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "fill",
+     "q": "Ich ___ leider nicht kommen. (können)",
+     "a": "kann",
+     "why": "ich + können = kann."
+    },
+    {
+     "type": "order",
+     "q": "رتّب: واش ممكن نهار الاثنين؟",
+     "a": "Können Sie am Montag?",
+     "why": ""
+    },
+    {
+     "type": "listen",
+     "q": "سمع واختار: شنو خاصو يجيب؟",
+     "say": "Bitte bringen Sie Ihren Pass mit.",
+     "opts": [
+      "التصويرة",
+      "الباسبور",
+      "الاستمارة"
+     ],
+     "a": 1,
+     "why": "der Pass = الباسبور."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Du ___ den Termin absagen.“",
+     "opts": [
+      "müssen",
+      "muss",
+      "musst"
+     ],
+     "a": 2,
+     "why": "du + müssen = musst."
+    },
+    {
+     "type": "mcq",
+     "q": "„einen Termin verschieben“ =",
+     "opts": [
+      "يأجل موعد",
+      "يدير موعد",
+      "يلغي موعد"
+     ],
+     "a": 0,
+     "why": ""
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich warte ___ zehn Minuten.“",
+     "opts": [
+      "für",
+      "vor",
+      "seit"
+     ],
+     "a": 2,
+     "why": "seit = من (مدة مستمرة)."
+    }
+   ]
+  }
+ ]
+}

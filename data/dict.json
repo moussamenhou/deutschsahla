@@ -1,0 +1,2620 @@
+[
+{
+"de": "der Tag",
+"ar": "النهار",
+"pl": "die Tage",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "der Morgen",
+"ar": "الصباح",
+"pl": "die Morgen",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "der Abend",
+"ar": "المساء",
+"pl": "die Abende",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "die Nacht",
+"ar": "الليل",
+"pl": "die Nächte",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "der Name",
+"ar": "الاسم",
+"pl": "die Namen",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "die Frau",
+"ar": "المرأة/السيدة",
+"pl": "die Frauen",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "der Mann",
+"ar": "الرجل",
+"pl": "die Männer",
+"theme": "greet",
+"pos": "n"
+},
+{
+"de": "das Kind",
+"ar": "الطفل",
+"pl": "die Kinder",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "der Freund",
+"ar": "الصاحب",
+"pl": "die Freunde",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "die Freundin",
+"ar": "الصاحبة",
+"pl": "die Freundinnen",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "der Nachbar",
+"ar": "الجار",
+"pl": "die Nachbarn",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "der Mensch",
+"ar": "الإنسان",
+"pl": "die Menschen",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "die Familie",
+"ar": "العائلة",
+"pl": "die Familien",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Mutter",
+"ar": "الأم",
+"pl": "die Mütter",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Vater",
+"ar": "الأب",
+"pl": "die Väter",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Eltern",
+"ar": "الوالدين",
+"pl": "",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Bruder",
+"ar": "الأخ",
+"pl": "die Brüder",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Schwester",
+"ar": "الأخت",
+"pl": "die Schwestern",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Sohn",
+"ar": "الابن",
+"pl": "die Söhne",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Tochter",
+"ar": "البنت",
+"pl": "die Töchter",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Großmutter",
+"ar": "الجدة",
+"pl": "die Großmütter",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Großvater",
+"ar": "الجد",
+"pl": "die Großväter",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Onkel",
+"ar": "العم/الخال",
+"pl": "die Onkel",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "die Tante",
+"ar": "العمة/الخالة",
+"pl": "die Tanten",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "das Baby",
+"ar": "الرضيع",
+"pl": "die Babys",
+"theme": "family",
+"pos": "n"
+},
+{
+"de": "der Junge",
+"ar": "الولد",
+"pl": "die Jungen",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "das Mädchen",
+"ar": "البنت",
+"pl": "die Mädchen",
+"theme": "people",
+"pos": "n"
+},
+{
+"de": "die Zahl",
+"ar": "الرقم",
+"pl": "die Zahlen",
+"theme": "numbers",
+"pos": "n"
+},
+{
+"de": "die Nummer",
+"ar": "النمرة",
+"pl": "die Nummern",
+"theme": "numbers",
+"pos": "n"
+},
+{
+"de": "die Uhr",
+"ar": "الساعة",
+"pl": "die Uhren",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "die Stunde",
+"ar": "ساعة (مدة)",
+"pl": "die Stunden",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "die Minute",
+"ar": "الدقيقة",
+"pl": "die Minuten",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "die Woche",
+"ar": "الأسبوع",
+"pl": "die Wochen",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "der Monat",
+"ar": "الشهر",
+"pl": "die Monate",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "das Jahr",
+"ar": "السنة",
+"pl": "die Jahre",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "der Termin",
+"ar": "الموعد",
+"pl": "die Termine",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "der Kalender",
+"ar": "الأجندة",
+"pl": "die Kalender",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "die Zeit",
+"ar": "الوقت",
+"pl": "",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "der Geburtstag",
+"ar": "عيد الميلاد",
+"pl": "die Geburtstage",
+"theme": "time",
+"pos": "n"
+},
+{
+"de": "das Frühstück",
+"ar": "الفطور",
+"pl": "die Frühstücke",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Mittagessen",
+"ar": "الغدا",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Abendessen",
+"ar": "العشا",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Brot",
+"ar": "الخبز",
+"pl": "die Brote",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "die Milch",
+"ar": "الحليب",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Käse",
+"ar": "الفروماج",
+"pl": "die Käse",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Ei",
+"ar": "البيضة",
+"pl": "die Eier",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Fleisch",
+"ar": "اللحم",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Fisch",
+"ar": "الحوت",
+"pl": "die Fische",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Obst",
+"ar": "الفواكه",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Gemüse",
+"ar": "الخضرة",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Apfel",
+"ar": "التفاحة",
+"pl": "die Äpfel",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "die Kartoffel",
+"ar": "البطاطا",
+"pl": "die Kartoffeln",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Reis",
+"ar": "الروز",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "die Suppe",
+"ar": "الشوربة",
+"pl": "die Suppen",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Salat",
+"ar": "السلطة",
+"pl": "die Salate",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Zucker",
+"ar": "السكر",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Salz",
+"ar": "الملح",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Kaffee",
+"ar": "القهوة",
+"pl": "die Kaffees",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Tee",
+"ar": "الأتاي",
+"pl": "die Tees",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Wasser",
+"ar": "الماء",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Saft",
+"ar": "العصير",
+"pl": "die Säfte",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Bier",
+"ar": "البيرة",
+"pl": "die Biere",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Restaurant",
+"ar": "المطعم",
+"pl": "die Restaurants",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "die Speisekarte",
+"ar": "قائمة الأكل",
+"pl": "die Speisekarten",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "die Rechnung",
+"ar": "الحساب",
+"pl": "die Rechnungen",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "das Trinkgeld",
+"ar": "البقشيش",
+"pl": "",
+"theme": "food",
+"pos": "n"
+},
+{
+"de": "der Supermarkt",
+"ar": "السوبيرماركي",
+"pl": "die Supermärkte",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "der Markt",
+"ar": "السوق",
+"pl": "die Märkte",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "das Geschäft",
+"ar": "المحل",
+"pl": "die Geschäfte",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "der Preis",
+"ar": "الثمن",
+"pl": "die Preise",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "das Geld",
+"ar": "الفلوس",
+"pl": "",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "der Euro",
+"ar": "اليورو",
+"pl": "die Euro",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "die Kasse",
+"ar": "الكاشير",
+"pl": "die Kassen",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "die Tüte",
+"ar": "الكيس",
+"pl": "die Tüten",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "die Quittung",
+"ar": "الوصل",
+"pl": "die Quittungen",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "das Angebot",
+"ar": "العرض",
+"pl": "die Angebote",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "die Größe",
+"ar": "المقاس",
+"pl": "die Größen",
+"theme": "shop",
+"pos": "n"
+},
+{
+"de": "das Hemd",
+"ar": "القميص",
+"pl": "die Hemden",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Hose",
+"ar": "السروال",
+"pl": "die Hosen",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "das Kleid",
+"ar": "الروب",
+"pl": "die Kleider",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Jacke",
+"ar": "الجاكيط",
+"pl": "die Jacken",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "der Schuh",
+"ar": "الصباط",
+"pl": "die Schuhe",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Schuhe",
+"ar": "الصبابط",
+"pl": "",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "der Mantel",
+"ar": "المانطو",
+"pl": "die Mäntel",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "der Pullover",
+"ar": "البولوفير",
+"pl": "die Pullover",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Mütze",
+"ar": "البونية",
+"pl": "die Mützen",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "das T-Shirt",
+"ar": "التيشيرت",
+"pl": "die T-Shirts",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Farbe",
+"ar": "اللون",
+"pl": "die Farben",
+"theme": "clothes",
+"pos": "n"
+},
+{
+"de": "die Wohnung",
+"ar": "الشقة",
+"pl": "die Wohnungen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Haus",
+"ar": "الدار",
+"pl": "die Häuser",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Zimmer",
+"ar": "البيت/الغرفة",
+"pl": "die Zimmer",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Küche",
+"ar": "الكوزينة",
+"pl": "die Küchen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Bad",
+"ar": "الحمام",
+"pl": "die Bäder",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Schlafzimmer",
+"ar": "بيت النعاس",
+"pl": "die Schlafzimmer",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Balkon",
+"ar": "البالكون",
+"pl": "die Balkone",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Miete",
+"ar": "الكراء",
+"pl": "die Mieten",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Kaution",
+"ar": "الضمان",
+"pl": "die Kautionen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Vertrag",
+"ar": "العقد",
+"pl": "die Verträge",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Möbel",
+"ar": "الأثاث",
+"pl": "",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Tisch",
+"ar": "الطاولة",
+"pl": "die Tische",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Stuhl",
+"ar": "الكاروسة",
+"pl": "die Stühle",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Bett",
+"ar": "النمارق",
+"pl": "die Betten",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Tür",
+"ar": "الباب",
+"pl": "die Türen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "das Fenster",
+"ar": "التاقة",
+"pl": "die Fenster",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Treppe",
+"ar": "الدرج",
+"pl": "die Treppen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Aufzug",
+"ar": "الأسنسير",
+"pl": "die Aufzüge",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Heizung",
+"ar": "الشوفاج",
+"pl": "die Heizungen",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "der Schlüssel",
+"ar": "الساروت",
+"pl": "die Schlüssel",
+"theme": "home",
+"pos": "n"
+},
+{
+"de": "die Arbeit",
+"ar": "الخدمة",
+"pl": "die Arbeiten",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Beruf",
+"ar": "المهنة",
+"pl": "die Berufe",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Stelle",
+"ar": "المنصب",
+"pl": "die Stellen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Firma",
+"ar": "الشركة",
+"pl": "die Firmen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Chef",
+"ar": "الشيف/المدير",
+"pl": "die Chefs",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Kollegin",
+"ar": "الزميلة",
+"pl": "die Kolleginnen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "das Büro",
+"ar": "المكتب",
+"pl": "die Büros",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Ausbildung",
+"ar": "التكوين",
+"pl": "die Ausbildungen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Erfahrung",
+"ar": "التجربة",
+"pl": "die Erfahrungen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Bewerbung",
+"ar": "طلب الخدمة",
+"pl": "die Bewerbungen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Lebenslauf",
+"ar": "السيرة الذاتية",
+"pl": "die Lebensläufe",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "das Gespräch",
+"ar": "المقابلة/الحوار",
+"pl": "die Gespräche",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Lohn",
+"ar": "الأجر",
+"pl": "die Löhne",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Urlaub",
+"ar": "العطلة",
+"pl": "die Urlaube",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "die Pause",
+"ar": "الراحة",
+"pl": "die Pausen",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Feierabend",
+"ar": "آخر النهار",
+"pl": "die Feierabende",
+"theme": "work",
+"pos": "n"
+},
+{
+"de": "der Bahnhof",
+"ar": "محطة القطار",
+"pl": "die Bahnhöfe",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Zug",
+"ar": "القطار",
+"pl": "die Züge",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Bus",
+"ar": "الباص",
+"pl": "die Busse",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Straßenbahn",
+"ar": "الطرامواي",
+"pl": "die Straßenbahnen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "das Flugzeug",
+"ar": "الطيارة",
+"pl": "die Flugzeuge",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "das Auto",
+"ar": "الطوموبيل",
+"pl": "die Autos",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "das Fahrrad",
+"ar": "البشكليت",
+"pl": "die Fahrräder",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Fahrkarte",
+"ar": "التذكرة",
+"pl": "die Fahrkarten",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Haltestelle",
+"ar": "محطة الباص",
+"pl": "die Haltestellen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Flughafen",
+"ar": "المطار",
+"pl": "die Flughäfen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Reise",
+"ar": "الرحلة",
+"pl": "die Reisen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "das Hotel",
+"ar": "الأوطيل",
+"pl": "die Hotels",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Weg",
+"ar": "الطريق",
+"pl": "die Wege",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Straße",
+"ar": "الزنقة",
+"pl": "die Straßen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Kreuzung",
+"ar": "التقاطع",
+"pl": "die Kreuzungen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Karte",
+"ar": "الخريطة/الكارت",
+"pl": "die Karten",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Pass",
+"ar": "الباسبور",
+"pl": "die Pässe",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "das Gepäck",
+"ar": "الأمتعة",
+"pl": "",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "die Verspätung",
+"ar": "التأخير",
+"pl": "die Verspätungen",
+"theme": "travel",
+"pos": "n"
+},
+{
+"de": "der Arzt",
+"ar": "الطبيب",
+"pl": "die Ärzte",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Ärztin",
+"ar": "الطبيبة",
+"pl": "die Ärztinnen",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Praxis",
+"ar": "العيادة",
+"pl": "die Praxen",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "das Krankenhaus",
+"ar": "المستشفى",
+"pl": "die Krankenhäuser",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Apotheke",
+"ar": "الصيدلية",
+"pl": "die Apotheken",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "das Rezept",
+"ar": "الوصفة",
+"pl": "die Rezepte",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Tablette",
+"ar": "القرص",
+"pl": "die Tabletten",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Schmerzen",
+"ar": "الوجع",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "das Fieber",
+"ar": "السخانة",
+"pl": "",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Erkältung",
+"ar": "الزكام",
+"pl": "die Erkältungen",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Krankenkasse",
+"ar": "صندوق المرض",
+"pl": "die Krankenkassen",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "die Bescheinigung",
+"ar": "الشهادة",
+"pl": "die Bescheinigungen",
+"theme": "health",
+"pos": "n"
+},
+{
+"de": "der Kopf",
+"ar": "الراس",
+"pl": "die Köpfe",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "der Bauch",
+"ar": "الكرش",
+"pl": "die Bäuche",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "der Hals",
+"ar": "الحلق",
+"pl": "die Hälse",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "der Arm",
+"ar": "الدراع",
+"pl": "die Arme",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "das Bein",
+"ar": "الرجل",
+"pl": "die Beine",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "die Hand",
+"ar": "اليد",
+"pl": "die Hände",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "das Auge",
+"ar": "العين",
+"pl": "die Augen",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "das Haar",
+"ar": "الشعر",
+"pl": "die Haare",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "der Zahn",
+"ar": "السنة",
+"pl": "die Zähne",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "der Rücken",
+"ar": "الظهر",
+"pl": "die Rücken",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "das Herz",
+"ar": "القلب",
+"pl": "die Herzen",
+"theme": "body",
+"pos": "n"
+},
+{
+"de": "die Schule",
+"ar": "المدرسة",
+"pl": "die Schulen",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Kurs",
+"ar": "الدورة",
+"pl": "die Kurse",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Lehrer",
+"ar": "الأستاذ",
+"pl": "die Lehrer",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Lehrerin",
+"ar": "الأستاذة",
+"pl": "die Lehrerinnen",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Schüler",
+"ar": "التلميذ",
+"pl": "die Schüler",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "das Buch",
+"ar": "الكتاب",
+"pl": "die Bücher",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "das Heft",
+"ar": "الكناش",
+"pl": "die Hefte",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Stift",
+"ar": "الستيلو",
+"pl": "die Stifte",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Prüfung",
+"ar": "الامتحان",
+"pl": "die Prüfungen",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Aufgabe",
+"ar": "التمرين",
+"pl": "die Aufgaben",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Antwort",
+"ar": "الجواب",
+"pl": "die Antworten",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Frage",
+"ar": "السؤال",
+"pl": "die Fragen",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "das Wort",
+"ar": "الكلمة",
+"pl": "die Wörter",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Satz",
+"ar": "الجملة",
+"pl": "die Sätze",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Sprache",
+"ar": "اللغة",
+"pl": "die Sprachen",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "das Ergebnis",
+"ar": "النتيجة",
+"pl": "die Ergebnisse",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Note",
+"ar": "النقطة",
+"pl": "die Noten",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "der Fehler",
+"ar": "الخطأ",
+"pl": "die Fehler",
+"theme": "study",
+"pos": "n"
+},
+{
+"de": "die Stadt",
+"ar": "المدينة",
+"pl": "die Städte",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Dorf",
+"ar": "الدوار",
+"pl": "die Dörfer",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Land",
+"ar": "البلاد",
+"pl": "die Länder",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Amt",
+"ar": "الإدارة",
+"pl": "die Ämter",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Post",
+"ar": "البوسطا",
+"pl": "",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Bank",
+"ar": "البنك",
+"pl": "die Banken",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Kirche",
+"ar": "الجامع/الكنيسة",
+"pl": "die Kirchen",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "der Park",
+"ar": "الحديقة",
+"pl": "die Parks",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Kino",
+"ar": "السينما",
+"pl": "die Kinos",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Bibliothek",
+"ar": "المكتبة",
+"pl": "die Bibliotheken",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Museum",
+"ar": "المتحف",
+"pl": "die Museen",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Rathaus",
+"ar": "البلدية",
+"pl": "die Rathäuser",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Feuerwehr",
+"ar": "الوقاية المدنية",
+"pl": "",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "die Polizei",
+"ar": "البوليس",
+"pl": "",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "der Platz",
+"ar": "الساحة",
+"pl": "die Plätze",
+"theme": "city",
+"pos": "n"
+},
+{
+"de": "das Wetter",
+"ar": "الطقس",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "die Sonne",
+"ar": "الشمس",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "der Regen",
+"ar": "الشتا",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "der Schnee",
+"ar": "التلج",
+"pl": "",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "der Wind",
+"ar": "الريح",
+"pl": "die Winde",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "die Wolke",
+"ar": "السحابة",
+"pl": "die Wolken",
+"theme": "weather",
+"pos": "n"
+},
+{
+"de": "warm",
+"ar": "دافي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "kalt",
+"ar": "بارد",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "heiß",
+"ar": "سخون",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "groß",
+"ar": "كبير",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "klein",
+"ar": "صغير",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "lang",
+"ar": "طويل",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "kurz",
+"ar": "قصير",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "neu",
+"ar": "جديد",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "alt",
+"ar": "قديم/كبير فالسن",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "gut",
+"ar": "مزيان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "schlecht",
+"ar": "خايب",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "schön",
+"ar": "زوين",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "hässlich",
+"ar": "خايب فالمنظر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "schnell",
+"ar": "دغيا",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "langsam",
+"ar": "بالشوية",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "teuer",
+"ar": "غالي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "billig",
+"ar": "رخيص",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "leicht",
+"ar": "ساهل/خفيف",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "schwer",
+"ar": "صعيب/تقيل",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "richtig",
+"ar": "صحيح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "falsch",
+"ar": "غلط",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "müde",
+"ar": "عيّان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "hungrig",
+"ar": "جيعان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "durstig",
+"ar": "عطشان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "krank",
+"ar": "مريض",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "gesund",
+"ar": "صحيح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "glücklich",
+"ar": "فرحان",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "traurig",
+"ar": "حزين",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "nett",
+"ar": "لطيف",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "freundlich",
+"ar": "ودود",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "ruhig",
+"ar": "هادئ",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "laut",
+"ar": "عالي (الصوت)",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "wichtig",
+"ar": "مهم",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "frei",
+"ar": "خاوي/متاح",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "voll",
+"ar": "عامر",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "sauber",
+"ar": "نقي",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "schmutzig",
+"ar": "موسخ",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "möglich",
+"ar": "ممكن",
+"pl": "",
+"theme": "adj",
+"pos": "adj"
+},
+{
+"de": "sein",
+"ar": "يكون",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "haben",
+"ar": "عندو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "werden",
+"ar": "يولي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "gehen",
+"ar": "يمشي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "kommen",
+"ar": "يجي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "fahren",
+"ar": "يمشي بمركبة",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "fliegen",
+"ar": "يطير",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wohnen",
+"ar": "يسكن",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "heißen",
+"ar": "يتسمى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "sprechen",
+"ar": "يهدر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "sagen",
+"ar": "يقول",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "fragen",
+"ar": "يسول",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "antworten",
+"ar": "يجاوب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "lernen",
+"ar": "يتعلم",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "arbeiten",
+"ar": "يخدم",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "machen",
+"ar": "يدير",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "kaufen",
+"ar": "يشري",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "verkaufen",
+"ar": "يبيع",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "essen",
+"ar": "ياكل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "trinken",
+"ar": "يشرب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "schlafen",
+"ar": "ينعس",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "aufstehen",
+"ar": "ينوض",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "einkaufen",
+"ar": "يشري",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "kochen",
+"ar": "يطيب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "bezahlen",
+"ar": "يخلص",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "bestellen",
+"ar": "يطلب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "suchen",
+"ar": "يقلب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "finden",
+"ar": "يلقى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "brauchen",
+"ar": "يحتاج",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "helfen",
+"ar": "يعاون",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "warten",
+"ar": "يتسنى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "verstehen",
+"ar": "يفهم",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "hören",
+"ar": "يسمع",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "sehen",
+"ar": "يشوف",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "lesen",
+"ar": "يقرا",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "schreiben",
+"ar": "يكتب",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "öffnen",
+"ar": "يحل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "schließen",
+"ar": "يسد",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "anfangen",
+"ar": "يبدا",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "aufhören",
+"ar": "يحبس",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "nehmen",
+"ar": "ياخد",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "geben",
+"ar": "يعطي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "zeigen",
+"ar": "يوري",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "erklären",
+"ar": "يشرح",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wiederholen",
+"ar": "يعاود",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "üben",
+"ar": "يتمرن",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "vergessen",
+"ar": "ينسى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "denken",
+"ar": "يفكر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "glauben",
+"ar": "يصدق/يظن",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wissen",
+"ar": "يعرف",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "kennen",
+"ar": "يعرف (شخص/بلاصة)",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "mögen",
+"ar": "يعجبو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "können",
+"ar": "يقدر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "müssen",
+"ar": "خاصو",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wollen",
+"ar": "يبغي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "sollen",
+"ar": "خاصو (نصيحة)",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "dürfen",
+"ar": "مسموح ليه",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "bleiben",
+"ar": "يبقى",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "umziehen",
+"ar": "ينقل سكناه",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "anrufen",
+"ar": "يعيط",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "absagen",
+"ar": "يلغي",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "verschieben",
+"ar": "يأجل",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "empfehlen",
+"ar": "ينصح",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "schmecken",
+"ar": "يكون بنين",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "passen",
+"ar": "يجي على القياس",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "anprobieren",
+"ar": "يجرب حاجة",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "umtauschen",
+"ar": "يبدل السلعة",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "reisen",
+"ar": "يسافر",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "arbeiten als",
+"ar": "يخدم كـ",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "aufpassen",
+"ar": "يراقب/يركز",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "anfangen mit",
+"ar": "يبدا بـ",
+"pl": "",
+"theme": "verb",
+"pos": "v"
+},
+{
+"de": "wer",
+"ar": "شكون",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "was",
+"ar": "شنو",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wo",
+"ar": "فين",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "woher",
+"ar": "منين",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wohin",
+"ar": "لفين",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wann",
+"ar": "إيمتى",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wie",
+"ar": "كيفاش",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "warum",
+"ar": "علاش",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wie viel",
+"ar": "شحال",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wie viele",
+"ar": "شحال (عدد)",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "wie lange",
+"ar": "شحال من وقت",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "welcher",
+"ar": "أناي",
+"pl": "",
+"theme": "q",
+"pos": "x"
+},
+{
+"de": "und",
+"ar": "و",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "aber",
+"ar": "ولكن",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "oder",
+"ar": "ولا",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "denn",
+"ar": "حيت",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "weil",
+"ar": "على خاطر",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "dass",
+"ar": "بأن",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "wenn",
+"ar": "إلا/إيمتى",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "dann",
+"ar": "من بعد/إذن",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "zuerst",
+"ar": "فالأول",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "danach",
+"ar": "من بعد",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "auch",
+"ar": "حتى",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "nicht",
+"ar": "ماشي",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "kein",
+"ar": "حتى واحد (نفي)",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "sehr",
+"ar": "بزاف",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "immer",
+"ar": "دائما",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "oft",
+"ar": "بزاف (مرات)",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "manchmal",
+"ar": "بعض المرات",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "nie",
+"ar": "أبدا",
+"pl": "",
+"theme": "conn",
+"pos": "x"
+},
+{
+"de": "heute",
+"ar": "اليوم",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "morgen",
+"ar": "غدا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "gestern",
+"ar": "البارح",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "jetzt",
+"ar": "دابا",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "bald",
+"ar": "قريب",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "früh",
+"ar": "بكري",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "spät",
+"ar": "متأخر",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "pünktlich",
+"ar": "فالوقت",
+"pl": "",
+"theme": "time",
+"pos": "x"
+},
+{
+"de": "links",
+"ar": "على اليسار",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "rechts",
+"ar": "على اليمين",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "geradeaus",
+"ar": "نيشان",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "weit",
+"ar": "بعيد",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "nah",
+"ar": "قريب",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "oben",
+"ar": "فوق",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "unten",
+"ar": "تحت",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "hier",
+"ar": "هنا",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "dort",
+"ar": "تما",
+"pl": "",
+"theme": "dir",
+"pos": "x"
+},
+{
+"de": "mit",
+"ar": "مع",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "ohne",
+"ar": "بلا",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "für",
+"ar": "من أجل",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "gegen",
+"ar": "ضد",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "von",
+"ar": "من",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "bis",
+"ar": "حتى",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "bei",
+"ar": "عند",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "nach",
+"ar": "من بعد/لـ",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "seit",
+"ar": "من (مدة)",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "über",
+"ar": "على/حول",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "unter",
+"ar": "تحت",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "zwischen",
+"ar": "بين",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+},
+{
+"de": "vor",
+"ar": "قبل/قدام",
+"pl": "",
+"theme": "prep",
+"pos": "x"
+}
+]
