@@ -35,7 +35,7 @@
     },
     {
      "de": "die Ausbildung",
-     "ar": "التكوين المهني",
+     "ar": "التدريب المهني",
      "pl": "die Ausbildungen",
      "ex": "Er macht eine Ausbildung als Koch.",
      "exAr": "يقوم بتكوين مهني كطاهٍ."
@@ -63,7 +63,7 @@
     },
     {
      "de": "sich bewerben",
-     "ar": "يترشّح",
+     "ar": "يقدم طلب توظيف",
      "pl": "",
      "ex": "Ich bewerbe mich um die Stelle.",
      "exAr": "أترشح للوظيفة."
@@ -296,7 +296,7 @@
     },
     {
      "de": "antworten",
-     "ar": "يجاوب",
+     "ar": "يجيب",
      "pl": "",
      "ex": "Er antwortet ruhig und klar.",
      "exAr": "يجيب بهدوء ووضوح."

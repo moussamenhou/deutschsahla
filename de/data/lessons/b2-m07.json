@@ -49,7 +49,7 @@
     },
     {
      "de": "unterstreichen",
-     "ar": "يشدد، يسطر",
+     "ar": "يشدد، يؤكد",
      "pl": "",
      "ex": "Mit «doch» unterstreichst du deine Aussage.",
      "exAr": "بـ«doch» تشدد على كلامك."
@@ -305,7 +305,7 @@
     },
     {
      "de": "die Nominalisierung",
-     "ar": "الاسمية",
+     "ar": "التحويل إلى اسم",
      "pl": "die Nominalisierungen",
      "ex": "Zu viele Nominalisierungen machen den Text schwer.",
      "exAr": "كثرة الأسماء تجعل النص ثقيلاً."
@@ -315,7 +315,7 @@
      "ar": "يراجع ويحسّن",
      "pl": "",
      "ex": "Ich habe den Brief noch einmal überarbeitet.",
-     "exAr": "عاودت راجعت الرسالة مرة أخرى."
+     "exAr": "راجعت الرسالة مرة أخرى."
     }
    ],
    "grammar": {
@@ -526,7 +526,7 @@
     },
     {
      "de": "sowohl … als auch",
-     "ar": "سواء… أو كذلك",
+     "ar": "سواء… أو أيضاً",
      "pl": "",
      "ex": "Das ist sowohl teuer als auch riskant.",
      "exAr": "هذا غالٍ وخطر في آن واحد."
@@ -561,7 +561,7 @@
     },
     {
      "de": "je nachdem",
-     "ar": "حسب، على حسب",
+     "ar": "حسب، وفقاً لـ",
      "pl": "",
      "ex": "Je nachdem, wie das Wetter ist, bleiben wir hier.",
      "exAr": "حسب حالة الجو، سنبقى هنا."

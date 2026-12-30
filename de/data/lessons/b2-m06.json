@@ -305,7 +305,7 @@
     },
     {
      "de": "das Einkommen",
-     "ar": "المدخول",
+     "ar": "الدخل",
      "pl": "die Einkommen",
      "ex": "Das Einkommen reicht für die Miete nicht.",
      "exAr": "المدخول لا يكفي للإيجار."
@@ -533,7 +533,7 @@
     },
     {
      "de": "die Werbung",
-     "ar": "الإشهار",
+     "ar": "الإعلان",
      "pl": "die Werbungen",
      "ex": "Die Werbung verspricht mehr, als sie hält.",
      "exAr": "الإعلان يعد بأكثر مما يعطي."
@@ -561,7 +561,7 @@
     },
     {
      "de": "die Reklamation",
-     "ar": "الشكاية",
+     "ar": "الشكوى (على خدمة)",
      "pl": "die Reklamationen",
      "ex": "Die Reklamation wurde sofort bearbeitet.",
      "exAr": "تمت معالجة الشكوى فوراً."

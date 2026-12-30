@@ -28,7 +28,7 @@
     },
     {
      "de": "der Gesichtspunkt",
-     "ar": "وجه النظر، الجانب",
+     "ar": "وجهة النظر، الجانب",
      "pl": "die Gesichtspunkte",
      "ex": "Ein wichtiger Gesichtspunkt ist die Chancengleichheit.",
      "exAr": "جانب مهم هو تكافؤ الفرص."
@@ -299,7 +299,7 @@
     },
     {
      "de": "weglassen",
-     "ar": "يحيد، يتجاهل",
+     "ar": "يحذف، يتجاهل",
      "pl": "",
      "ex": "Beispiele lassen sich in einer Zusammenfassung weglassen.",
      "exAr": "يمكن حذف الأمثلة في التلخيص."

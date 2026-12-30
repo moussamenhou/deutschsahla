@@ -14,7 +14,7 @@
    "vocab": [
     {
      "de": "die Miete",
-     "ar": "الكراء",
+     "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete beträgt 720 Euro warm.",
      "exAr": "الكراء 720 يورو شامل المصاريف."
@@ -56,7 +56,7 @@
     },
     {
      "de": "der Vermieter",
-     "ar": "المالك (الذي يُكري)",
+     "ar": "المالك (الذي يؤجّر)",
      "pl": "die Vermieter",
      "ex": "Der Vermieter möchte die letzten Gehaltsnachweise sehen.",
      "exAr": "المالك يريد أن يرى آخر كشوف الأجر."
@@ -267,7 +267,7 @@
     },
     {
      "de": "die Hausordnung",
-     "ar": "قواعد العمارة",
+     "ar": "النظام الداخلي للبناية",
      "pl": "die Hausordnungen",
      "ex": "In der Hausordnung steht, dass man nach 22 Uhr leise sein muss.",
      "exAr": "في قواعد العمارة مكتوب أن عليك أن تكون هادئاً بعد 22."
@@ -295,14 +295,14 @@
     },
     {
      "de": "die Verwaltung",
-     "ar": "إدارة العمارة",
+     "ar": "إدارة البناية",
      "pl": "die Verwaltungen",
      "ex": "Die Verwaltung hat einen Brief geschickt.",
      "exAr": "الإدارة صيفطت برية."
     },
     {
      "de": "sich einigen",
-     "ar": "يتفقو",
+     "ar": "يتفقون",
      "pl": "",
      "ex": "Wir haben uns auf einen Kompromiss geeinigt.",
      "exAr": "تفقنا على حل وسط."

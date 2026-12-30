@@ -21,7 +21,7 @@
     },
     {
      "de": "die Arbeit",
-     "ar": "الخدمة",
+     "ar": "العمل",
      "pl": "die Arbeiten",
      "ex": "Die Arbeit beginnt um sieben.",
      "exAr": "يبدأ العمل في السابعة."
@@ -35,7 +35,7 @@
     },
     {
      "de": "der Chef",
-     "ar": "المدير/الشيف",
+     "ar": "المدير",
      "pl": "die Chefs",
      "ex": "Der Chef ist heute nicht da.",
      "exAr": "المدير غير موجود اليوم."
@@ -49,7 +49,7 @@
     },
     {
      "de": "die Ausbildung",
-     "ar": "التكوين",
+     "ar": "التدريب المهني",
      "pl": "die Ausbildungen",
      "ex": "Ich mache eine Ausbildung.",
      "exAr": "أتابع تكويناً."
@@ -243,7 +243,7 @@
    "vocab": [
     {
      "de": "die Bewerbung",
-     "ar": "طلب الخدمة",
+     "ar": "طلب التوظيف",
      "pl": "die Bewerbungen",
      "ex": "Ich schicke meine Bewerbung.",
      "exAr": "أرسل طلب التوظيف الخاص بي."
@@ -257,7 +257,7 @@
     },
     {
      "de": "die Erfahrung",
-     "ar": "التجربة",
+     "ar": "الخبرة",
      "pl": "die Erfahrungen",
      "ex": "Ich habe zwei Jahre Erfahrung.",
      "exAr": "عندي عامين تجربة."
@@ -271,10 +271,10 @@
     },
     {
      "de": "anrufen",
-     "ar": "يعيط",
+     "ar": "يتصل",
      "pl": "",
      "ex": "Ich rufe morgen an.",
-     "exAr": "غانعيط غدا."
+     "exAr": "سأتصل غداً."
     },
     {
      "de": "das Gespräch",
@@ -285,7 +285,7 @@
     },
     {
      "de": "sich vorstellen",
-     "ar": "يعرّف على راسو",
+     "ar": "يعرّف عن نفسه",
      "pl": "",
      "ex": "Können Sie sich kurz vorstellen?",
      "exAr": "هل يمكنك تقديم نفسك بإيجاز؟"
@@ -406,7 +406,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: غانعيط غدا الصباح.",
+     "q": "رتّب: سأتصل غداً في الصباح.",
      "a": "Ich rufe morgen früh an.",
      "why": ""
     },

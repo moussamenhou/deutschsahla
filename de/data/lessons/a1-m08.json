@@ -21,14 +21,14 @@
     },
     {
      "de": "der Zug",
-     "ar": "القطار/الطرين",
+     "ar": "القطار",
      "pl": "die Züge",
      "ex": "Der Zug fährt um acht.",
      "exAr": "القطار ينطلق في الثامنة."
     },
     {
      "de": "der Bus",
-     "ar": "الباص",
+     "ar": "الحافلة",
      "pl": "die Busse",
      "ex": "Der Bus kommt in fünf Minuten.",
      "exAr": "الحافلة تصل بعد عشر دقائق."
@@ -42,28 +42,28 @@
     },
     {
      "de": "umsteigen",
-     "ar": "يبدل الطرين/الباص",
+     "ar": "يبدّل القطار",
      "pl": "",
      "ex": "Du musst in Köln umsteigen.",
      "exAr": "عليك التبديل في كولونيا."
     },
     {
      "de": "die Haltestelle",
-     "ar": "المحطة (باص)",
+     "ar": "محطة الحافلات",
      "pl": "die Haltestellen",
      "ex": "Die Haltestelle ist dort.",
      "exAr": "الموقف هناك."
     },
     {
      "de": "fahren",
-     "ar": "يمشي (بمركبة)",
+     "ar": "يقود",
      "pl": "",
      "ex": "Ich fahre mit dem Zug.",
      "exAr": "أذهب بالقطار."
     },
     {
      "de": "zu Fuß",
-     "ar": "على رجليه",
+     "ar": "على قدميه",
      "pl": "",
      "ex": "Ich gehe zu Fuß.",
      "exAr": "أذهب على قدمي."
@@ -257,7 +257,7 @@
     },
     {
      "de": "geradeaus",
-     "ar": "نيشان",
+     "ar": "إلى الأمام",
      "pl": "",
      "ex": "Gehen Sie geradeaus.",
      "exAr": "مشي نيشان."
@@ -271,7 +271,7 @@
     },
     {
      "de": "die Straße",
-     "ar": "الزنقة",
+     "ar": "الشارع",
      "pl": "die Straßen",
      "ex": "Welche Straße ist das?",
      "exAr": "أي شارع هذا؟"

@@ -52,11 +52,11 @@
      "ar": "الشرط المطلوب",
      "pl": "die Voraussetzungen",
      "ex": "Eine Voraussetzung ist Deutsch auf B1.",
-     "exAr": "واحد من الشروط هو الألمانية فمستوى B1."
+     "exAr": "أحد الشروط هو الألمانية في مستوى B1."
     },
     {
      "de": "die Vollzeit",
-     "ar": "دوام كامل",
+     "ar": "الدوام الكامل",
      "pl": "",
      "ex": "Ich suche eine Stelle in Vollzeit.",
      "exAr": "أبحث عن وظيفة بدوام كامل."
@@ -117,7 +117,7 @@
     {
      "who": "Salma",
      "de": "Schau mal, hier ist eine Anzeige: Verkäufer im Supermarkt, Vollzeit.",
-     "ar": "انظري، ها إعلان: بائع في السوبرماركت، دوام كامل."
+     "ar": "انظري، هذا إعلان: بائع في السوبرماركت، دوام كامل."
     },
     {
      "who": "Youssef",
@@ -260,7 +260,7 @@
     },
     {
      "de": "der Arbeitgeber",
-     "ar": "المشغّل",
+     "ar": "صاحب العمل",
      "pl": "die Arbeitgeber",
      "ex": "Der Arbeitgeber bietet einen Vertrag an.",
      "exAr": "صاحب العمل يعرض عقداً."
@@ -302,7 +302,7 @@
     },
     {
      "de": "sich vorstellen",
-     "ar": "يعرّف على راسه",
+     "ar": "يعرّف عن نفسه",
      "pl": "",
      "ex": "Könnten Sie sich kurz vorstellen?",
      "exAr": "هل يمكنك تقديم نفسك باختصار؟"

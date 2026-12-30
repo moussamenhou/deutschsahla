@@ -42,7 +42,7 @@
     },
     {
      "de": "unterlassen",
-     "ar": "يمتنع عن، يحيد",
+     "ar": "يمتنع عن، يكف",
      "pl": "",
      "ex": "Er hätte die Bemerkung besser unterlassen.",
      "exAr": "كان أفضل له أن يحذف تلك الملاحظة."
@@ -56,7 +56,7 @@
     },
     {
      "de": "vermeidbar",
-     "ar": "قابل للتجنب",
+     "ar": "يمكن تجنبه",
      "pl": "",
      "ex": "Der Fehler war vermeidbar.",
      "exAr": "الخطأ كان قابل للتجنب."
@@ -292,7 +292,7 @@
      "ar": "التحفظ، الشرط",
      "pl": "die Vorbehalte",
      "ex": "Die Zustimmung gilt unter einem Vorbehalt.",
-     "exAr": "الموافقة كتنطبق بتحفظ."
+     "exAr": "الموافقة تنطبق بتحفظ."
     },
     {
      "de": "es sei denn",

@@ -17,7 +17,7 @@
      "ar": "المراجعة",
      "pl": "die Wiederholungen",
      "ex": "Heute machen wir eine Wiederholung.",
-     "exAr": "اليوم غانديرو مراجعة."
+     "exAr": "اليوم سنقوم بمراجعة."
     },
     {
      "de": "die Prüfung",
@@ -28,7 +28,7 @@
     },
     {
      "de": "die Aufgabe",
-     "ar": "التمرين/السؤال",
+     "ar": "التمرين",
      "pl": "die Aufgaben",
      "ex": "Diese Aufgabe ist leicht.",
      "exAr": "هذا التمرين سهل."
@@ -56,7 +56,7 @@
     },
     {
      "de": "üben",
-     "ar": "يتمرن",
+     "ar": "يتدرب",
      "pl": "",
      "ex": "Ich übe jeden Tag.",
      "exAr": "أتدرب كل يوم."
@@ -279,14 +279,14 @@
     },
     {
      "de": "der Brief",
-     "ar": "الرسالة",
+     "ar": "الخطاب",
      "pl": "die Briefe",
      "ex": "Schreiben Sie einen kurzen Brief.",
      "exAr": "كتب رسالة قصيرة."
     },
     {
      "de": "die Anrede",
-     "ar": "التحية في البداية",
+     "ar": "التحية في بداية الرسالة",
      "pl": "die Anreden",
      "ex": "Die Anrede ist „Liebe Anna“.",
      "exAr": "البداية هي „Liebe Anna“."
@@ -300,7 +300,7 @@
     },
     {
      "de": "die Punkte",
-     "ar": "النقط",
+     "ar": "النقاط",
      "pl": "",
      "ex": "Sie brauchen sechzig Punkte.",
      "exAr": "تحتاج ستين نقطة."
@@ -314,7 +314,7 @@
     },
     {
      "de": "ruhig",
-     "ar": "بهدوء/مطمئن",
+     "ar": "هادئ",
      "pl": "",
      "ex": "Bleiben Sie ruhig!",
      "exAr": "بقى مطمئن!"
@@ -373,7 +373,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier bitte.",
-     "ar": "نعم، ها هي من فضلك."
+     "ar": "نعم، هذه هي من فضلك."
     },
     {
      "who": "Prüferin",
@@ -393,7 +393,7 @@
     {
      "who": "Youssef",
      "de": "Okay, ich fange an.",
-     "ar": "واخا، غانبدا."
+     "ar": "حسناً، سأبدأ."
     }
    ],
    "exercises": [

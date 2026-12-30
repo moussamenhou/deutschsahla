@@ -270,7 +270,7 @@
     },
     {
      "de": "die Durchsage",
-     "ar": "إعلان عبر الميكرو",
+     "ar": "إعلان عبر المكبر",
      "pl": "die Durchsagen",
      "ex": "Achte auf die Durchsage am Gleis.",
      "exAr": "انتبه إلى الإعلان على الرصيف."
@@ -312,7 +312,7 @@
     },
     {
      "de": "die Nachricht",
-     "ar": "الرسالة، الخبر",
+     "ar": "الرسالة",
      "pl": "die Nachrichten",
      "ex": "Die Nachricht kam gestern Abend.",
      "exAr": "الرسالة وصلت أمس بالليل."
@@ -518,7 +518,7 @@
    "vocab": [
     {
      "de": "die Anrede",
-     "ar": "التحية فبداية الرسالة",
+     "ar": "التحية في بداية الرسالة",
      "pl": "die Anreden",
      "ex": "Die Anrede muss zum Empfänger passen.",
      "exAr": "يجب أن تكون التحية مناسبة للمرسَل إليه."
@@ -546,7 +546,7 @@
     },
     {
      "de": "Stellung nehmen",
-     "ar": "ياخد موقف",
+     "ar": "يتخذ موقفاً",
      "pl": "",
      "ex": "Nehmen Sie Stellung zu dieser Frage.",
      "exAr": "اتخذ موقفاً من هذا السؤال."

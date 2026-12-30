@@ -14,21 +14,21 @@
    "vocab": [
     {
      "de": "machen",
-     "ar": "يدير",
+     "ar": "يفعل",
      "pl": "",
      "ex": "Was hast du gemacht?",
      "exAr": "ماذا فعلت؟"
     },
     {
      "de": "arbeiten",
-     "ar": "يخدم",
+     "ar": "يعمل",
      "pl": "",
      "ex": "Ich habe gestern gearbeitet.",
      "exAr": "أمس خدمت."
     },
     {
      "de": "kaufen",
-     "ar": "يشري",
+     "ar": "يشتري",
      "pl": "",
      "ex": "Ich habe Brot gekauft.",
      "exAr": "شريت الخبز."
@@ -63,7 +63,7 @@
     },
     {
      "de": "danach",
-     "ar": "من بعد",
+     "ar": "بعد ذلك",
      "pl": "",
      "ex": "Danach bin ich einkaufen gegangen.",
      "exAr": "من بعد مشيت نشري."
@@ -127,7 +127,7 @@
     {
      "who": "Anna",
      "de": "Und am Nachmittag?",
-     "ar": "وفالعشية؟"
+     "ar": "وفي المساء؟"
     },
     {
      "who": "Youssef",
@@ -248,21 +248,21 @@
    "vocab": [
     {
      "de": "gehen",
-     "ar": "يمشي",
+     "ar": "يذهب",
      "pl": "",
      "ex": "Ich bin zu Fuß gegangen.",
      "exAr": "مشيت على رجليا."
     },
     {
      "de": "fahren",
-     "ar": "يمشي بمركبة",
+     "ar": "يقود",
      "pl": "",
      "ex": "Wir sind nach Berlin gefahren.",
      "exAr": "مشينا لبرلين."
     },
     {
      "de": "kommen",
-     "ar": "يجي",
+     "ar": "يأتي",
      "pl": "",
      "ex": "Er ist spät gekommen.",
      "exAr": "جا متأخر."
@@ -276,14 +276,14 @@
     },
     {
      "de": "sehen",
-     "ar": "يشوف",
+     "ar": "يرى",
      "pl": "",
      "ex": "Ich habe einen Film gesehen.",
      "exAr": "شفت فيلم."
     },
     {
      "de": "essen",
-     "ar": "ياكل",
+     "ar": "يأكل",
      "pl": "",
      "ex": "Wir haben Fisch gegessen.",
      "exAr": "أكلنا السمك."
@@ -297,7 +297,7 @@
     },
     {
      "de": "die Reise",
-     "ar": "السفر/الرحلة",
+     "ar": "الرحلة",
      "pl": "die Reisen",
      "ex": "Die Reise war schön.",
      "exAr": "كانت الرحلة جميلة."

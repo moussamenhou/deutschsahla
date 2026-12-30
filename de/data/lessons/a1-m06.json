@@ -28,14 +28,14 @@
     },
     {
      "de": "das Obst",
-     "ar": "الفواكه",
+     "ar": "الفاكهة",
      "pl": "",
      "ex": "Obst ist gesund.",
      "exAr": "الفواكه صحية."
     },
     {
      "de": "das Gemüse",
-     "ar": "الخضرة",
+     "ar": "الخضروات",
      "pl": "",
      "ex": "Ich esse viel Gemüse.",
      "exAr": "آكل كثيراً من الخضر."
@@ -49,7 +49,7 @@
     },
     {
      "de": "die Kasse",
-     "ar": "الكاشير",
+     "ar": "الصندوق",
      "pl": "die Kassen",
      "ex": "Bitte zahlen Sie an der Kasse.",
      "exAr": "من فضلك ادفع عند الصندوق."
@@ -255,21 +255,21 @@
     },
     {
      "de": "die Hose",
-     "ar": "السروال",
+     "ar": "البنطال",
      "pl": "die Hosen",
      "ex": "Ich brauche eine schwarze Hose.",
      "exAr": "أحتاج بنطالاً أسود."
     },
     {
      "de": "das Kleid",
-     "ar": "الروب",
+     "ar": "الفستان",
      "pl": "die Kleider",
      "ex": "Das Kleid ist schön.",
      "exAr": "الفستان جميل."
     },
     {
      "de": "die Schuhe",
-     "ar": "الصبابط",
+     "ar": "الأحذية",
      "pl": "",
      "ex": "Die Schuhe passen gut.",
      "exAr": "الحذاء مقاسه مناسب."
@@ -283,21 +283,21 @@
     },
     {
      "de": "anprobieren",
-     "ar": "يجرب",
+     "ar": "يقيس (الملابس)",
      "pl": "",
      "ex": "Kann ich das anprobieren?",
      "exAr": "هل يمكنني تجربته؟"
     },
     {
      "de": "passen",
-     "ar": "يجي على القياس",
+     "ar": "يناسب المقاس",
      "pl": "",
      "ex": "Das passt mir nicht.",
      "exAr": "هذا لا يناسبني."
     },
     {
      "de": "umtauschen",
-     "ar": "يبدل السلعة",
+     "ar": "يستبدل السلعة",
      "pl": "",
      "ex": "Kann ich es umtauschen?",
      "exAr": "هل يمكنني تبديله؟"
@@ -361,7 +361,7 @@
     {
      "who": "Verkäuferin",
      "de": "Ja, hier. Die Umkleidekabine ist dort.",
-     "ar": "نعم، ها هو. غرفة القياس هناك."
+     "ar": "نعم، هذا هو. غرفة القياس هناك."
     },
     {
      "who": "Youssef",

@@ -56,14 +56,14 @@
     },
     {
      "de": "die Störung",
-     "ar": "العطب",
+     "ar": "العطل",
      "pl": "die Störungen",
      "ex": "Es gibt eine Störung im Netz.",
      "exAr": "يوجد عطل في الشبكة."
     },
     {
      "de": "erreichbar",
-     "ar": "يمكن الوصول ليه",
+     "ar": "يمكن الوصول إليه",
      "pl": "",
      "ex": "Sie sind im Moment nicht erreichbar.",
      "exAr": "الآن لا يمكن الوصول إليكم."
@@ -247,7 +247,7 @@
    "vocab": [
     {
      "de": "die Nachricht",
-     "ar": "الخبر",
+     "ar": "الرسالة",
      "pl": "die Nachrichten",
      "ex": "Ich lese die Nachrichten jeden Morgen.",
      "exAr": "أقرأ الأخبار كل صباح."
@@ -261,7 +261,7 @@
     },
     {
      "de": "die Werbung",
-     "ar": "الإشهار",
+     "ar": "الإعلان",
      "pl": "die Werbungen",
      "ex": "Im Internet gibt es zu viel Werbung.",
      "exAr": "على الإنترنت يوجد إعلان كثير."
@@ -282,14 +282,14 @@
     },
     {
      "de": "das Profil",
-     "ar": "الحساب (البروفايل)",
+     "ar": "الملف الشخصي",
      "pl": "die Profile",
      "ex": "Ich habe mein Profil gelöscht.",
      "exAr": "حذفت حسابي."
     },
     {
      "de": "löschen",
-     "ar": "يمسح",
+     "ar": "يحذف",
      "pl": "",
      "ex": "Ich lösche die Nachricht sofort.",
      "exAr": "أمسح الخبر فوراً."

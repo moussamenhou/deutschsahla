@@ -28,7 +28,7 @@
     },
     {
      "de": "die Eltern",
-     "ar": "الوالدين",
+     "ar": "الوالدان",
      "pl": "",
      "ex": "Meine Eltern sind in Marokko.",
      "exAr": "والداي في المغرب."
@@ -262,7 +262,7 @@
     },
     {
      "de": "jung",
-     "ar": "صغير السن",
+     "ar": "صغير في السن",
      "pl": "",
      "ex": "Sie ist noch jung.",
      "exAr": "مازال صغيرة."
@@ -276,7 +276,7 @@
     },
     {
      "de": "nett",
-     "ar": "جيد/لطيف",
+     "ar": "لطيف",
      "pl": "",
      "ex": "Die Nachbarn sind sehr nett.",
      "exAr": "الجيران لطفاء جداً."
@@ -297,7 +297,7 @@
     },
     {
      "de": "die Augen",
-     "ar": "العينين",
+     "ar": "العينان",
      "pl": "",
      "ex": "Er hat blaue Augen.",
      "exAr": "لديه عينين زرقاء."

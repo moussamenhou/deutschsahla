@@ -56,7 +56,7 @@
     },
     {
      "de": "hoffentlich",
-     "ar": "إن شاء الله / أتمنى",
+     "ar": "آمل أن",
      "pl": "",
      "ex": "Hoffentlich klappt es mit der Stelle.",
      "exAr": "إن شاء الله تمشي مع الوظيفة."
@@ -273,14 +273,14 @@
     },
     {
      "de": "der Lösungsschlüssel",
-     "ar": "مفتاح الأجوبة",
+     "ar": "مفتاح الإجابات",
      "pl": "die Lösungsschlüssel",
      "ex": "Vergleiche deine Antworten mit dem Lösungsschlüssel.",
      "exAr": "قارن أجوبتك بمفتاح الأجوبة."
     },
     {
      "de": "die Note",
-     "ar": "النقطة",
+     "ar": "الدرجة",
      "pl": "die Noten",
      "ex": "Ich brauche mindestens 60 Prozent.",
      "exAr": "أحتاج 60 في المائة على الأقل."
@@ -294,7 +294,7 @@
     },
     {
      "de": "üben",
-     "ar": "يتمرن",
+     "ar": "يتدرب",
      "pl": "",
      "ex": "Ich übe jeden Tag 30 Minuten.",
      "exAr": "أتدرب 30 دقيقة كل يوم."

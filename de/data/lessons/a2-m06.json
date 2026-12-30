@@ -14,14 +14,14 @@
    "vocab": [
     {
      "de": "das Wochenende",
-     "ar": "آخر الأسبوع",
+     "ar": "نهاية الأسبوع",
      "pl": "die Wochenenden",
      "ex": "Am Wochenende war ich in Bonn.",
      "exAr": "فآخر الأسبوع كنت فبون."
     },
     {
      "de": "der Ausflug",
-     "ar": "الخرجة / الرحلة القصيرة",
+     "ar": "النزهة / الرحلة القصيرة",
      "pl": "die Ausflüge",
      "ex": "Wir haben einen Ausflug gemacht.",
      "exAr": "درنا خرجة."
@@ -63,7 +63,7 @@
     },
     {
      "de": "danach",
-     "ar": "من بعد",
+     "ar": "بعد ذلك",
      "pl": "",
      "ex": "Danach sind wir nach Hause gefahren.",
      "exAr": "من بعد مشينا للدار."
@@ -260,14 +260,14 @@
     },
     {
      "de": "früher",
-     "ar": "قديماً / مبكراً",
+     "ar": "قديماً / سابقاً",
      "pl": "",
      "ex": "Früher haben wir oft Fußball gespielt.",
      "exAr": "كنا نلعب كرة القدم كثيراً في السابق."
     },
     {
      "de": "der Ort",
-     "ar": "البلاصة / المكان",
+     "ar": "المكان",
      "pl": "die Orte",
      "ex": "Der Ort liegt am Meer.",
      "exAr": "المكان يقع على البحر."
@@ -288,7 +288,7 @@
     },
     {
      "de": "das Dorf",
-     "ar": "الدوار",
+     "ar": "القرية",
      "pl": "die Dörfer",
      "ex": "Wir wohnten in einem kleinen Dorf.",
      "exAr": "كنا ساكنين فدوار صغير."
@@ -302,7 +302,7 @@
     },
     {
      "de": "der Spielplatz",
-     "ar": "الملعب (ملعب الأطفال)",
+     "ar": "ملعب الأطفال",
      "pl": "die Spielplätze",
      "ex": "Es gab einen großen Spielplatz.",
      "exAr": "كان هناك ملعب كبير."

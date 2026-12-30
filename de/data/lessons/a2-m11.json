@@ -28,7 +28,7 @@
     },
     {
      "de": "die Flasche",
-     "ar": "القنينة",
+     "ar": "القارورة",
      "pl": "die Flaschen",
      "ex": "Die Flaschen kommen in den Glascontainer.",
      "exAr": "تُوضع القنينات في حاوية الزجاج."
@@ -255,7 +255,7 @@
     },
     {
      "de": "sich treffen",
-     "ar": "يتلاقى",
+     "ar": "يلتقون",
      "pl": "",
      "ex": "Wir treffen uns um sechs.",
      "exAr": "نتقابل في السادسة."
@@ -269,7 +269,7 @@
     },
     {
      "de": "sich waschen",
-     "ar": "يغسل (راسه)",
+     "ar": "يغسل (نفسه)",
      "pl": "",
      "ex": "Ich wasche mich morgens kalt.",
      "exAr": "أغسل نفسي بالماء البارد في الصباح."

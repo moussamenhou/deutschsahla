@@ -287,14 +287,14 @@
     },
     {
      "de": "der Lösungsbogen",
-     "ar": "ورقة الأجوبة",
+     "ar": "ورقة الإجابات",
      "pl": "die Lösungsbögen",
      "ex": "Die Lösungen werden auf den Lösungsbogen übertragen.",
      "exAr": "الأجوبة كتنقل لورقة الأجوبة."
     },
     {
      "de": "die Gewichtung",
-     "ar": "التوزين، النقط",
+     "ar": "الترجيح، النقاط",
      "pl": "die Gewichtungen",
      "ex": "Die Gewichtung ist im Handbuch festgelegt.",
      "exAr": "التوزين محدد في الدليل."

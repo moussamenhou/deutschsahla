@@ -21,14 +21,14 @@
     },
     {
      "de": "gratulieren",
-     "ar": "يهنّي",
+     "ar": "يهنّئ",
      "pl": "",
      "ex": "Ich gratuliere dir zum Geburtstag.",
      "exAr": "أهنئك بعيد الميلاد."
     },
     {
      "de": "gehören",
-     "ar": "يكون ملك لـ",
+     "ar": "يكون ملكاً لـ",
      "pl": "",
      "ex": "Das Fahrrad gehört meinem Bruder.",
      "exAr": "البيسكليت ملك لخويا."
@@ -42,7 +42,7 @@
     },
     {
      "de": "helfen",
-     "ar": "يعاون",
+     "ar": "يساعد",
      "pl": "",
      "ex": "Kannst du mir helfen?",
      "exAr": "هل يمكنك مساعدتي؟"
@@ -56,7 +56,7 @@
     },
     {
      "de": "passen",
-     "ar": "يكون على القياس / مناسب",
+     "ar": "يناسب المقاس",
      "pl": "",
      "ex": "Die Jacke passt mir nicht.",
      "exAr": "الجاكيط ما جانيش."
@@ -122,7 +122,7 @@
     {
      "who": "Samira",
      "de": "Guten Abend! Herzlichen Glückwunsch zum Geburtstag. Hier ist ein kleines Geschenk.",
-     "ar": "مسا الخير! مبروك عيد الميلاد. ها هدية صغيرة."
+     "ar": "مساء الخير! مبروك عيد الميلاد. هذه هدية صغيرة."
     },
     {
      "who": "Youssef",
@@ -274,7 +274,7 @@
     },
     {
      "de": "absagen",
-     "ar": "يعتذر / يلغي",
+     "ar": "يلغي",
      "pl": "",
      "ex": "Leider muss ich absagen.",
      "exAr": "للأسف عليّ أن أعتذر."

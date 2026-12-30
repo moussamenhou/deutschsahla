@@ -21,7 +21,7 @@
     },
     {
      "de": "ausfüllen",
-     "ar": "يعمّر",
+     "ar": "يملأ",
      "pl": "",
      "ex": "Ich fülle das Formular am Computer aus.",
      "exAr": "أملأ الاستمارة على الحاسوب."
@@ -127,7 +127,7 @@
     {
      "who": "Youssef",
      "de": "Hier bitte. Muss ich auch das Formular ausfüllen?",
-     "ar": "ها هم. هل عليّ أن أملأ الاستمارة أيضاً؟"
+     "ar": "هؤلاء. هل عليّ أن أملأ الاستمارة أيضاً؟"
     },
     {
      "who": "Frau Adler",
@@ -265,7 +265,7 @@
      "ar": "الأجل / المدة المحددة",
      "pl": "die Fristen",
      "ex": "Die Frist ist der dreißigste November.",
-     "exAr": "الأجل هو تلاتين نونبر."
+     "exAr": "الأجل هو ثلاثين نوفمبر."
     },
     {
      "de": "das Schreiben",

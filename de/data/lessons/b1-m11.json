@@ -42,7 +42,7 @@
     },
     {
      "de": "sich treffen",
-     "ar": "يتلاقاو",
+     "ar": "يلتقون",
      "pl": "",
      "ex": "Wir treffen uns jeden Dienstag.",
      "exAr": "نتقابل كل يوم ثلاثاء."
@@ -282,7 +282,7 @@
     },
     {
      "de": "die Gemeinschaft",
-     "ar": "الجماعة",
+     "ar": "المجتمع",
      "pl": "die Gemeinschaften",
      "ex": "Das Fest stärkt die Gemeinschaft.",
      "exAr": "العيد يقوّي الجماعة."
@@ -296,10 +296,10 @@
     },
     {
      "de": "sinnvoll",
-     "ar": "مفيد / فيه معنى",
+     "ar": "مفيد / ذو معنى",
      "pl": "",
      "ex": "Die Arbeit ist sinnvoll und macht Spaß.",
-     "exAr": "الخدمة مفيدة وكتعجب."
+     "exAr": "العمل مفيد ويعجب."
     }
    ],
    "grammar": {

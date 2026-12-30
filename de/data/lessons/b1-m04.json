@@ -14,7 +14,7 @@
    "vocab": [
     {
      "de": "die Ausbildung",
-     "ar": "التكوين المهني",
+     "ar": "التدريب المهني",
      "pl": "die Ausbildungen",
      "ex": "Ich mache eine Ausbildung als Elektriker.",
      "exAr": "أقوم بتكوين مهني ككهربائي."
@@ -42,7 +42,7 @@
     },
     {
      "de": "die Bewerbungsfrist",
-     "ar": "آخر أجل للترشيح",
+     "ar": "آخر موعد للتقديم",
      "pl": "die Bewerbungsfristen",
      "ex": "Die Bewerbungsfrist endet am 31. Mai.",
      "exAr": "آخر أجل للترشيح ينتهي في 31 مايو."
@@ -268,7 +268,7 @@
     },
     {
      "de": "die Pause",
-     "ar": "الراحة",
+     "ar": "الاستراحة",
      "pl": "die Pausen",
      "ex": "Nach 25 Minuten brauche ich eine kurze Pause.",
      "exAr": "بعد 25 دقيقة أحتاج استراحة قصيرة."

@@ -28,7 +28,7 @@
     },
     {
      "de": "die Lösung",
-     "ar": "الجواب / الحل",
+     "ar": "الحل",
      "pl": "die Lösungen",
      "ex": "Schreiben Sie die Lösung auf den Bogen.",
      "exAr": "اكتب الجواب على الورقة."
@@ -42,7 +42,7 @@
     },
     {
      "de": "ankreuzen",
-     "ar": "يعلم (بـ X)",
+     "ar": "يعلّم (بـ X)",
      "pl": "",
      "ex": "Kreuzen Sie a, b oder c an.",
      "exAr": "علّم a أو b أو c."
@@ -56,14 +56,14 @@
     },
     {
      "de": "falsch",
-     "ar": "غلط",
+     "ar": "خطأ",
      "pl": "",
      "ex": "Diese Antwort ist falsch.",
      "exAr": "هذا الجواب خطأ."
     },
     {
      "de": "zuordnen",
-     "ar": "يطابق (يوصل)",
+     "ar": "يطابق (يصل)",
      "pl": "",
      "ex": "Ordnen Sie die Anzeigen zu.",
      "exAr": "طابق الإعلانات."
@@ -260,7 +260,7 @@
     },
     {
      "de": "die Anrede",
-     "ar": "التحية في البداية",
+     "ar": "التحية في بداية الرسالة",
      "pl": "die Anreden",
      "ex": "Die Anrede ist sehr wichtig.",
      "exAr": "التحية في البداية مهمة جداً."

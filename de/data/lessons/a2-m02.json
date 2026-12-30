@@ -21,28 +21,28 @@
     },
     {
      "de": "die Miete",
-     "ar": "السومة (الكرا)",
+     "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete ist 780 Euro warm.",
      "exAr": "السومة 780 يورو بالصوارد."
     },
     {
      "de": "die Nebenkosten",
-     "ar": "المصاريف الإضافية (الما، الضو)",
+     "ar": "المصاريف الإضافية",
      "pl": "",
      "ex": "Die Nebenkosten sind im Preis nicht enthalten.",
      "exAr": "المصاريف الإضافية غير داخلة في الثمن."
     },
     {
      "de": "das Zimmer",
-     "ar": "البيت (الغرفة)",
+     "ar": "الغرفة",
      "pl": "die Zimmer",
      "ex": "Die Wohnung hat zwei Zimmer.",
      "exAr": "الشقة فيها بيتان."
     },
     {
      "de": "der Balkon",
-     "ar": "البلكون",
+     "ar": "الشرفة",
      "pl": "die Balkone",
      "ex": "Wir haben einen kleinen Balkon.",
      "exAr": "عندنا بلكون صغير."
@@ -63,7 +63,7 @@
     },
     {
      "de": "umziehen",
-     "ar": "ينتقل (من منزل إلى منزل)",
+     "ar": "ينتقل إلى سكن آخر",
      "pl": "",
      "ex": "Wir ziehen im Juli um.",
      "exAr": "سننتقل في شهر يوليو."
@@ -276,7 +276,7 @@
     },
     {
      "de": "kaputt",
-     "ar": "معطوب / محطّم",
+     "ar": "معطوب / مكسور",
      "pl": "",
      "ex": "Das Fenster ist kaputt.",
      "exAr": "النافذة معطوبة."
@@ -290,14 +290,14 @@
     },
     {
      "de": "der Lärm",
-     "ar": "الصداع (الضوضاء)",
+     "ar": "الضجيج",
      "pl": "",
      "ex": "Der Lärm von der Straße ist schlimm.",
      "exAr": "الضجيج القادم من الشارع سيئ."
     },
     {
      "de": "sich beschweren",
-     "ar": "يشكي",
+     "ar": "يشتكي",
      "pl": "",
      "ex": "Ich beschwere mich beim Vermieter.",
      "exAr": "أشكو عند المالك."

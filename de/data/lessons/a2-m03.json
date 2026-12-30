@@ -28,21 +28,21 @@
     },
     {
      "de": "die Schmerzen",
-     "ar": "الأوجاع",
+     "ar": "الألم",
      "pl": "",
      "ex": "Ich habe Schmerzen im Rücken.",
      "exAr": "عندي آلام في الظهر."
     },
     {
      "de": "das Fieber",
-     "ar": "الحرارة",
+     "ar": "الحمى",
      "pl": "",
      "ex": "Er hat hohes Fieber.",
      "exAr": "لديه حرارة عالية."
     },
     {
      "de": "der Husten",
-     "ar": "الكحة",
+     "ar": "السعال",
      "pl": "",
      "ex": "Der Husten ist seit einer Woche da.",
      "exAr": "السعال موجود منذ أسبوع."
@@ -279,7 +279,7 @@
     },
     {
      "de": "die Tablette",
-     "ar": "القرص (الحبة)",
+     "ar": "القرص",
      "pl": "die Tabletten",
      "ex": "Nehmen Sie zwei Tabletten am Tag.",
      "exAr": "تناول حبتين في اليوم."
@@ -307,7 +307,7 @@
     },
     {
      "de": "der Hustensaft",
-     "ar": "شراب الكحة",
+     "ar": "شراب السعال",
      "pl": "die Hustensäfte",
      "ex": "Der Hustensaft hilft schnell.",
      "exAr": "شراب السعال يساعد بسرعة."
@@ -377,7 +377,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier bitte. Ist das Medikament teuer?",
-     "ar": "نعم، ها هو. هل الدواء غالٍ؟"
+     "ar": "نعم، هذا هو. هل الدواء غالٍ؟"
     },
     {
      "who": "Frau Sommer",

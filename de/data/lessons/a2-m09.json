@@ -14,7 +14,7 @@
    "vocab": [
     {
      "de": "die Nachricht",
-     "ar": "الخبر",
+     "ar": "الرسالة",
      "pl": "die Nachrichten",
      "ex": "Hast du die Nachrichten gehört?",
      "exAr": "سمعتي الأخبار؟"
@@ -49,7 +49,7 @@
     },
     {
      "de": "die Werbung",
-     "ar": "الإشهار",
+     "ar": "الإعلان",
      "pl": "die Werbungen",
      "ex": "Es gibt zu viel Werbung.",
      "exAr": "يوجد إعلان كثير."
@@ -132,7 +132,7 @@
     {
      "who": "Samira",
      "de": "In München ist es noch schlimmer. München ist am teuersten.",
-     "ar": "فميونخ أزيد. ميونخ هي الأغلى."
+     "ar": "في ميونخ أكثر. ميونخ هي الأغلى."
     },
     {
      "who": "Youssef",

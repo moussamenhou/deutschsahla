@@ -35,7 +35,7 @@
     },
     {
      "de": "die Tablette",
-     "ar": "الحبة (دوا)",
+     "ar": "القرص",
      "pl": "die Tabletten",
      "ex": "Nehmen Sie die Tabletten dreimal täglich.",
      "exAr": "تناول الحبوب ثلاث مرات في اليوم."
@@ -63,7 +63,7 @@
     },
     {
      "de": "die Nebenwirkung",
-     "ar": "العرض الجانبي",
+     "ar": "الأثر الجانبي",
      "pl": "die Nebenwirkungen",
      "ex": "Diese Tabletten haben wenige Nebenwirkungen.",
      "exAr": "لهذه الحبوب أعراض جانبية قليلة."
@@ -147,7 +147,7 @@
     {
      "who": "Ärztin",
      "de": "Das ist eine Erkältung. Sie sollten viel trinken und sich ausruhen. Hier ist ein Rezept.",
-     "ar": "هذا زكام. عليك أن تشرب كثيراً وتستريح. ها الوصفة."
+     "ar": "هذا زكام. عليك أن تشرب كثيراً وتستريح. هذه الوصفة."
     },
     {
      "who": "Youssef",
@@ -262,7 +262,7 @@
    "vocab": [
     {
      "de": "die Krankenkasse",
-     "ar": "صندوق المرض (التأمين الصحي)",
+     "ar": "صندوق التأمين الصحي",
      "pl": "die Krankenkassen",
      "ex": "Die Krankenkasse zahlt die Behandlung.",
      "exAr": "التأمين الصحي يدفع تكاليف العلاج."
@@ -370,7 +370,7 @@
     {
      "who": "Youssef",
      "de": "Moment, ich habe die Karte hier. Wird die Behandlung beim Facharzt auch bezahlt?",
-     "ar": "لحظة، ها البطاقة. هل العلاج عند الطبيب المختص يُدفع أيضاً؟"
+     "ar": "لحظة، هذه البطاقة. هل العلاج عند الطبيب المختص يُدفع أيضاً؟"
     },
     {
      "who": "Frau Sommer",

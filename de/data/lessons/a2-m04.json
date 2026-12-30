@@ -14,7 +14,7 @@
    "vocab": [
     {
      "de": "die Reise",
-     "ar": "السفرة / الرحلة",
+     "ar": "الرحلة",
      "pl": "die Reisen",
      "ex": "Die Reise nach Berlin dauert vier Stunden.",
      "exAr": "تستغرق الرحلة إلى برلين أربع ساعات."
@@ -28,14 +28,14 @@
     },
     {
      "de": "die Fahrkarte",
-     "ar": "تذكرة السفر",
+     "ar": "التذكرة",
      "pl": "die Fahrkarten",
      "ex": "Eine Fahrkarte nach München, bitte.",
      "exAr": "تذكرة إلى ميونخ، من فضلك."
     },
     {
      "de": "das Gleis",
-     "ar": "الرصيف (الخاص بالقطار)",
+     "ar": "السكة الحديدية",
      "pl": "die Gleise",
      "ex": "Der Zug fährt von Gleis fünf.",
      "exAr": "ينطلق القطار من الرصيف خمسة."
@@ -56,7 +56,7 @@
     },
     {
      "de": "der Koffer",
-     "ar": "الفاليزة",
+     "ar": "الحقيبة",
      "pl": "die Koffer",
      "ex": "Mein Koffer ist zu schwer.",
      "exAr": "حقيبتي ثقيلة جداً."
@@ -283,7 +283,7 @@
     },
     {
      "de": "verpassen",
-     "ar": "يفوّت",
+     "ar": "يفوت",
      "pl": "",
      "ex": "Ich habe den Zug verpasst.",
      "exAr": "فوّت على القطار."

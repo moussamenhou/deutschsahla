@@ -21,7 +21,7 @@
     },
     {
      "de": "das Zimmer",
-     "ar": "البيت/الغرفة",
+     "ar": "الغرفة",
      "pl": "die Zimmer",
      "ex": "Das Zimmer ist hell.",
      "exAr": "البيت مضوي."
@@ -42,21 +42,21 @@
     },
     {
      "de": "der Balkon",
-     "ar": "البالكون",
+     "ar": "الشرفة",
      "pl": "die Balkone",
      "ex": "Wir haben einen Balkon.",
      "exAr": "عندنا بالكون."
     },
     {
      "de": "die Miete",
-     "ar": "الكراء",
+     "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete ist 600 Euro.",
      "exAr": "الكراء 600 يورو."
     },
     {
      "de": "die Anzeige",
-     "ar": "الأنونس",
+     "ar": "الإعلان",
      "pl": "die Anzeigen",
      "ex": "Ich lese die Anzeigen jeden Tag.",
      "exAr": "أقرأ الإعلانات كل يوم."
@@ -250,10 +250,10 @@
     },
     {
      "de": "umziehen",
-     "ar": "ينقل سكناه",
+     "ar": "ينتقل إلى سكن آخر",
      "pl": "",
      "ex": "Ich ziehe im März um.",
-     "exAr": "غانقل فمارس."
+     "exAr": "سأنتقل في مارس."
     },
     {
      "de": "der Vertrag",
@@ -271,7 +271,7 @@
     },
     {
      "de": "die Hausordnung",
-     "ar": "قانون العمارة",
+     "ar": "النظام الداخلي للبناية",
      "pl": "die Hausordnungen",
      "ex": "Die Hausordnung hängt im Flur.",
      "exAr": "قواعد العمارة معلقة في الممر."
@@ -285,7 +285,7 @@
     },
     {
      "de": "helfen",
-     "ar": "يعاون",
+     "ar": "يساعد",
      "pl": "",
      "ex": "Kannst du mir helfen?",
      "exAr": "هل يمكنك مساعدتي؟"
@@ -346,7 +346,7 @@
     {
      "who": "Youssef",
      "de": "Guten Abend, ich bin der neue Mieter, Wohnung 12.",
-     "ar": "مسا الخير، أنا الساكن الجديد، الشقة 12."
+     "ar": "مساء الخير، أنا الساكن الجديد، الشقة 12."
     },
     {
      "who": "Nachbarin",
@@ -411,7 +411,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: أنا غانقل فمارس.",
+     "q": "رتّب: أنا سأنتقل في مارس.",
      "a": "Ich ziehe im März um.",
      "why": ""
     },

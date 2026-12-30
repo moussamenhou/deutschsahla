@@ -49,7 +49,7 @@
     },
     {
      "de": "das Amt",
-     "ar": "المصلحة / الإدارة",
+     "ar": "الدائرة الحكومية",
      "pl": "die Ämter",
      "ex": "Das Amt ist nur vormittags geöffnet.",
      "exAr": "المصلحة مفتوحة في الصباح فقط."
@@ -145,7 +145,7 @@
      "type": "mcq",
      "q": "Die Anmeldung muss innerhalb von 14 Tagen nach dem Einzug erfolgen. — متى عليك أن تسجل؟",
      "opts": [
-      "ف14 يوم من بعد ما تدخل للدار",
+      "في 14 يوماً بعد أن تدخل البيت",
       "من بعد شهر",
       "من بعد عام"
      ],
@@ -250,7 +250,7 @@
      "ar": "العيد / الحفل",
      "pl": "die Feste",
      "ex": "Das größte Fest in Deutschland ist Weihnachten.",
-     "exAr": "أكبر عيد فألمانيا هو الكريسماس."
+     "exAr": "أكبر عيد في ألمانيا هو الكريسماس."
     },
     {
      "de": "die Tradition",
@@ -275,7 +275,7 @@
     },
     {
      "de": "einladen",
-     "ar": "يعيّط / يدعو",
+     "ar": "يدعو",
      "pl": "",
      "ex": "Ich lade meine Nachbarn zum Essen ein.",
      "exAr": "أدعو جيراني إلى الطعام."
@@ -289,14 +289,14 @@
     },
     {
      "de": "der Feiertag",
-     "ar": "يوم العيد (العطلة)",
+     "ar": "العطلة الرسمية",
      "pl": "die Feiertage",
      "ex": "Der 3. Oktober ist ein Feiertag.",
      "exAr": "3 أكتوبر يوم عيد."
     },
     {
      "de": "teilnehmen an",
-     "ar": "يشارك ف",
+     "ar": "يشارك في",
      "pl": "",
      "ex": "Viele nehmen an dem Fest teil.",
      "exAr": "كثيرون يشاركون في العيد."

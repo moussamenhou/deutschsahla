@@ -14,35 +14,35 @@
    "vocab": [
     {
      "de": "aufstehen",
-     "ar": "يفيق/ينوض",
+     "ar": "يستيقظ",
      "pl": "",
      "ex": "Ich stehe um sechs Uhr auf.",
      "exAr": "أستيقظ في السادسة."
     },
     {
      "de": "frühstücken",
-     "ar": "يتفطر",
+     "ar": "يتناول الفطور",
      "pl": "",
      "ex": "Ich frühstücke um sieben.",
      "exAr": "أتناول الفطور في السابعة."
     },
     {
      "de": "arbeiten",
-     "ar": "يخدم",
+     "ar": "يعمل",
      "pl": "",
      "ex": "Ich arbeite von acht bis vier.",
      "exAr": "أعمل من الثامنة حتى الرابعة."
     },
     {
      "de": "einkaufen",
-     "ar": "يشري",
+     "ar": "يتسوق",
      "pl": "",
      "ex": "Am Samstag kaufe ich ein.",
      "exAr": "يوم السبت أتسوق."
     },
     {
      "de": "kochen",
-     "ar": "يطيب",
+     "ar": "يطبخ",
      "pl": "",
      "ex": "Meine Mutter kocht sehr gut.",
      "exAr": "أمي تطبخ جيداً جداً."
@@ -56,14 +56,14 @@
     },
     {
      "de": "der Feierabend",
-     "ar": "آخر النهار",
+     "ar": "نهاية يوم العمل",
      "pl": "die Feierabende",
      "ex": "Endlich Feierabend!",
      "exAr": "أخيرا سالا الخدمة!"
     },
     {
      "de": "schlafen",
-     "ar": "ينعس",
+     "ar": "ينام",
      "pl": "",
      "ex": "Ich schlafe um elf Uhr.",
      "exAr": "أنام في الحادية عشرة."
@@ -92,7 +92,7 @@
       ],
       [
        "Ich rufe dich später an.",
-       "غانعيط ليك من بعد."
+       "سأتصل بك بعد ذلك."
       ]
      ]
     },
@@ -250,7 +250,7 @@
     },
     {
      "de": "verschieben",
-     "ar": "يأجل",
+     "ar": "يؤجل",
      "pl": "",
      "ex": "Können wir den Termin verschieben?",
      "exAr": "هل يمكنني تأجيل الموعد؟"
@@ -271,21 +271,21 @@
     },
     {
      "de": "frei",
-     "ar": "خاوي/متاح",
+     "ar": "فارغ/متاح",
      "pl": "",
      "ex": "Haben Sie am Dienstag einen Termin frei?",
      "exAr": "هل لديكم موعد شاغر يوم الثلاثاء؟"
     },
     {
      "de": "der Kalender",
-     "ar": "الأجندة",
+     "ar": "التقويم",
      "pl": "die Kalender",
      "ex": "Ich schreibe es in den Kalender.",
      "exAr": "سنكتبه في التقويم."
     },
     {
      "de": "warten",
-     "ar": "يتسنى",
+     "ar": "ينتظر",
      "pl": "",
      "ex": "Ich warte seit zehn Minuten.",
      "exAr": "أنتظر منذ عشر دقائق."

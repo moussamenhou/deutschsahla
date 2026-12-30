@@ -21,14 +21,14 @@
     },
     {
      "de": "das Mittagessen",
-     "ar": "الغدا",
+     "ar": "الغداء",
      "pl": "die Mittagessen",
      "ex": "Zum Mittagessen esse ich Reis.",
      "exAr": "في الغداء آكل الأرز."
     },
     {
      "de": "das Abendessen",
-     "ar": "العشا",
+     "ar": "العشاء",
      "pl": "die Abendessen",
      "ex": "Das Abendessen ist um acht.",
      "exAr": "العشاء في الثامنة."
@@ -49,7 +49,7 @@
     },
     {
      "de": "hungrig",
-     "ar": "جيعان",
+     "ar": "جائع",
      "pl": "",
      "ex": "Ich bin sehr hungrig.",
      "exAr": "أنا جائع جداً."
@@ -63,7 +63,7 @@
     },
     {
      "de": "möchten",
-     "ar": "يرغب (بأدب)",
+     "ar": "يريد (بأدب)",
      "pl": "",
      "ex": "Ich möchte einen Tee.",
      "exAr": "أريد شاياً."
@@ -248,7 +248,7 @@
    "vocab": [
     {
      "de": "die Speisekarte",
-     "ar": "قائمة الأكل",
+     "ar": "قائمة الطعام",
      "pl": "die Speisekarten",
      "ex": "Die Speisekarte, bitte.",
      "exAr": "قائمة الطعام، من فضلك."
@@ -262,21 +262,21 @@
     },
     {
      "de": "die Rechnung",
-     "ar": "الحساب",
+     "ar": "الفاتورة",
      "pl": "die Rechnungen",
      "ex": "Die Rechnung, bitte!",
      "exAr": "الحساب، من فضلك!"
     },
     {
      "de": "bezahlen",
-     "ar": "يخلص",
+     "ar": "يدفع",
      "pl": "",
      "ex": "Ich möchte mit Karte bezahlen.",
      "exAr": "أريد الدفع بالبطاقة."
     },
     {
      "de": "der Kellner",
-     "ar": "الجرسون",
+     "ar": "النادل",
      "pl": "die Kellner",
      "ex": "Der Kellner ist sehr freundlich.",
      "exAr": "النادل ودود جداً."
@@ -297,7 +297,7 @@
     },
     {
      "de": "das Trinkgeld",
-     "ar": "البقشيش",
+     "ar": "الإكرامية",
      "pl": "die Trinkgelder",
      "ex": "Das Trinkgeld ist inklusive.",
      "exAr": "البقشيش داخل."

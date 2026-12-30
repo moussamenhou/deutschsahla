@@ -56,7 +56,7 @@
     },
     {
      "de": "sich informieren über",
-     "ar": "يستفسر على",
+     "ar": "يستفسر عن",
      "pl": "",
      "ex": "Ich möchte mich über die Gebühren informieren.",
      "exAr": "أريد الاستفسار عن الرسوم."
@@ -301,7 +301,7 @@
     },
     {
      "de": "sich wenden an",
-     "ar": "يتوجه لـ",
+     "ar": "يتوجه إلى",
      "pl": "",
      "ex": "Bitte wenden Sie sich an den Kundenservice.",
      "exAr": "من فضلك توجه إلى خدمة العملاء."
@@ -364,7 +364,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier. Seitdem ich den Tarif geändert habe, sind die Beträge höher.",
-     "ar": "نعم، ها هو. منذ أن غيرت العرض، أصبحت المبالغ أعلى."
+     "ar": "نعم، هذا هو. منذ أن غيرت العرض، أصبحت المبالغ أعلى."
     },
     {
      "who": "Frau Haas",

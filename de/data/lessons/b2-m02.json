@@ -42,14 +42,14 @@
     },
     {
      "de": "die Effizienz",
-     "ar": "النجاعة، الفعالية",
+     "ar": "الفعالية، الكفاءة",
      "pl": "",
      "ex": "Die Effizienz ist gestiegen, die Fehler sind seltener geworden.",
      "exAr": "النجاعة طلعت، والأخطاء ولّات قليلة."
     },
     {
      "de": "umstellen auf",
-     "ar": "يحوّل لـ",
+     "ar": "يحوّل إلى",
      "pl": "",
      "ex": "Wir stellen die Buchhaltung auf ein neues System um.",
      "exAr": "نحوّل المحاسبة إلى نظام جديد."
@@ -554,7 +554,7 @@
     },
     {
      "de": "die Grenze",
-     "ar": "الحد",
+     "ar": "الحدود",
      "pl": "die Grenzen",
      "ex": "Man muss lernen, eine Grenze zu setzen.",
      "exAr": "خاص الواحد يتعلم يحط حد."

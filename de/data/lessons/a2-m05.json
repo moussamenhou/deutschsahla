@@ -21,7 +21,7 @@
     },
     {
      "de": "umtauschen",
-     "ar": "يبدّل السلعة",
+     "ar": "يستبدل السلعة",
      "pl": "",
      "ex": "Kann ich die Jacke umtauschen?",
      "exAr": "هل يمكنني تبديل الجاكيت؟"
@@ -35,7 +35,7 @@
     },
     {
      "de": "der Kassenbon",
-     "ar": "وصل الكاشير",
+     "ar": "إيصال الصندوق",
      "pl": "die Kassenbons",
      "ex": "Ohne Kassenbon ist der Umtausch schwierig.",
      "exAr": "بدون فاتورة الصندوق، يصعب التبديل."
@@ -49,7 +49,7 @@
     },
     {
      "de": "zurückgeben",
-     "ar": "يرجّع",
+     "ar": "يُرجع",
      "pl": "",
      "ex": "Ich möchte das Gerät zurückgeben.",
      "exAr": "أريد إرجاع الجهاز."
@@ -63,7 +63,7 @@
     },
     {
      "de": "die Rückerstattung",
-     "ar": "إرجاع النقود",
+     "ar": "إعادة المال",
      "pl": "die Rückerstattungen",
      "ex": "Ich möchte eine Rückerstattung.",
      "exAr": "أريد استرداد المال."
@@ -122,7 +122,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier ist er. Auf das Gerät gibt es doch zwei Jahre Garantie, oder?",
-     "ar": "نعم، ها هو. الجهاز لديه ضمان عامين، صح؟"
+     "ar": "نعم، هذا هو. الجهاز لديه ضمان عامين، صح؟"
     },
     {
      "who": "Frau Baumann",
@@ -250,7 +250,7 @@
     },
     {
      "de": "bestellen",
-     "ar": "يطلب (يشري)",
+     "ar": "يطلب",
      "pl": "",
      "ex": "Ich bestelle das Buch online.",
      "exAr": "أطلب الكتاب عبر الإنترنت."
@@ -271,7 +271,7 @@
     },
     {
      "de": "das Paket",
-     "ar": "الحقيبة",
+     "ar": "الطرد",
      "pl": "die Pakete",
      "ex": "Das Paket ist heute angekommen.",
      "exAr": "الحقيبة وصلت اليوم."

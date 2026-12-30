@@ -28,7 +28,7 @@
     },
     {
      "de": "einreichen",
-     "ar": "يودع، يقدم",
+     "ar": "يقدّم (طلب)",
      "pl": "",
      "ex": "Der Antrag muss bis Freitag eingereicht werden.",
      "exAr": "يجب إيداع الطلب بحلول يوم الجمعة."
@@ -42,7 +42,7 @@
     },
     {
      "de": "die Auflage",
-     "ar": "الشرط الملزم، التحميل",
+     "ar": "الشرط الملزم، التكليف",
      "pl": "die Auflagen",
      "ex": "Die Genehmigung wurde mit strengen Auflagen erteilt.",
      "exAr": "الترخيص تمنح بشروط صعبة."
@@ -282,7 +282,7 @@
     },
     {
      "de": "erstattet bekommen",
-     "ar": "يسترجع (النقود)",
+     "ar": "يسترجع (المال)",
      "pl": "",
      "ex": "Die Kosten werden Ihnen innerhalb von vier Wochen erstattet.",
      "exAr": "ستُرد إليك التكاليف خلال أربعة أسابيع."

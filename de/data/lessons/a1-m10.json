@@ -21,28 +21,28 @@
     },
     {
      "de": "die Schmerzen",
-     "ar": "الوجع",
+     "ar": "الألم",
      "pl": "",
      "ex": "Ich habe Kopfschmerzen.",
      "exAr": "أشعر بصداع."
     },
     {
      "de": "der Kopf",
-     "ar": "الراس",
+     "ar": "الرأس",
      "pl": "die Köpfe",
      "ex": "Mein Kopf tut weh.",
      "exAr": "رأسي يؤلمني."
     },
     {
      "de": "der Bauch",
-     "ar": "الكرش",
+     "ar": "البطن",
      "pl": "die Bäuche",
      "ex": "Mir tut der Bauch weh.",
      "exAr": "بطني يؤلمني."
     },
     {
      "de": "das Fieber",
-     "ar": "الحرارة",
+     "ar": "الحمى",
      "pl": "",
      "ex": "Ich habe Fieber.",
      "exAr": "عندي حرارة."
@@ -56,14 +56,14 @@
     },
     {
      "de": "gesund",
-     "ar": "صحيح",
+     "ar": "سليم",
      "pl": "",
      "ex": "Obst ist gesund.",
      "exAr": "الفواكه صحية."
     },
     {
      "de": "die Praxis",
-     "ar": "عيادة الطبيب",
+     "ar": "العيادة",
      "pl": "die Praxen",
      "ex": "Die Praxis ist geschlossen.",
      "exAr": "العيادة مسدودة."
@@ -250,7 +250,7 @@
     },
     {
      "de": "die Krankenkasse",
-     "ar": "صندوق المرض",
+     "ar": "صندوق التأمين الصحي",
      "pl": "die Krankenkassen",
      "ex": "Die Krankenkasse zahlt.",
      "exAr": "صندوق المرض يدفع."
@@ -260,7 +260,7 @@
      "ar": "الوصفة الطبية",
      "pl": "die Rezepte",
      "ex": "Hier ist mein Rezept.",
-     "exAr": "ها هي وصفتي."
+     "exAr": "هذه وصفتي."
     },
     {
      "de": "die Apotheke",
