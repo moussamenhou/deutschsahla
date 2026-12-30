@@ -718,3 +718,16 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .wr-check{margin-top:.2rem}
 .wr-ci{display:flex;gap:.5rem;align-items:flex-start;padding:.3rem 0;font-size:.86rem;line-height:1.6}
 .wr-ci input{margin-top:.25rem;flex:0 0 auto}
+
+/* ---------- exam history ---------- */
+.ex-hlist,.ex-htable{display:flex;flex-direction:column;gap:.35rem;margin-top:.6rem;min-width:0}
+.ex-hrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1fr);gap:.5rem;align-items:center;
+  padding:.45rem 0;border-bottom:1px solid var(--line-2);min-width:0}
+.ex-hrow:last-child{border-bottom:0}
+.ex-hrow>div{min-width:0}
+.ex-htable .ex-hrow{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1fr)}
+@media(max-width:420px){.ex-hrow,.ex-htable .ex-hrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ex-prev{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;justify-content:center}
+
+/* a token that must not break: dates, and a model name with its level */
+.nb{white-space:nowrap}

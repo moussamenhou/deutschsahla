@@ -8,10 +8,61 @@ const PART_AR={hoeren:'السمع',lesen:'القراءة',sprachbausteine:'ال�
   'sprechen-1':'المحادثة · Teil 1','sprechen-2':'المحادثة · Teil 2','sprechen-3':'المحادثة · Teil 3',
   sprechen_1:'المحادثة · Teil 1',sprechen_2:'المحادثة · Teil 2',sprechen_3:'المحادثة · Teil 3'};
 const partLabel=(id)=>PART_AR[String(id||'').toLowerCase()]||String(id||'');
+/* a title wraps as «نموذج على شكل» / «telc A1»: the model token never leaves its
+   level alone on a line, and a date is one unbreakable token */
+const titleHtml=t=>{
+  const str=String(t||'');
+  const i=str.indexOf('telc');
+  if(i<0)return esc(str);
+  return esc(str.slice(0,i))+'<span class="nb">'+esc(str.slice(i))+'</span>';
+};
+const dateHtml=d=>`<bdi class="nb">${esc(String(d||''))}</bdi>`;
 
 const key=id=>'almaniti.exam.'+id;
 const loadRun=id=>{try{return JSON.parse(sessionStorage.getItem(key(id))||'null')}catch(e){return null}};
 const saveRun=(id,v)=>{try{sessionStorage.setItem(key(id),JSON.stringify(v))}catch(e){}};
+
+const H=()=>{if(!Array.isArray(store.s.examHistory))store.s.examHistory=[];return store.s.examHistory;};
+
+/* the history card: every stored run with its own numbers, and per exam the last
+   run against the best one, so progress is a comparison and not a memory */
+function histCard(exams){
+  const h=H();
+  const titleOf=id=>{const x=(exams||[]).find(y=>y.id===id);return (x&&x.title)||((h.find(r=>r.id===id)||{}).title)||id;};
+  if(!h.length)return `<div class="card card-pad" style="margin-top:1rem">
+    <div class="h4">سجل المحاولات</div>
+    <p class="small" style="margin:.35rem 0 0">لم تخض امتحاناً بعد. كل محاولة تُسجَّل هنا بتاريخها ونقاطها ووقت انتهائها، ليكون عندك ما تقارن به بدل أن تتذكّر.</p>
+  </div>`;
+  const last=h.slice(-12).reverse();
+  const byExam={};
+  for(const r of h){(byExam[r.id]=byExam[r.id]||[]).push(r);}
+  const rows=Object.entries(byExam).map(([id,runs])=>{
+    const best=runs.reduce((a,b)=>(b.points>b.points?a=b:a),runs[0]);
+    const lastRun=runs[runs.length-1];
+    const prev=runs.length>1?runs[runs.length-2]:null;
+    const d=prev?Math.round((lastRun.points-prev.points)*10)/10:null;
+    return `<div class="ex-hrow">
+      <div style="min-width:0"><b>${titleHtml(titleOf(id))}</b><div class="tiny">${runs.length} ${runs.length===1?'محاولة':'محاولات'} · آخرها ${dateHtml(lastRun.at)}</div></div>
+      <div class="tiny">أفضل: <b class="num">${best.points}/${best.pointsMax}</b></div>
+      <div class="tiny">آخر: <b class="num">${lastRun.points}/${lastRun.pointsMax}</b>${d!=null?` <span style="color:${d>0?'var(--ok)':(d<0?'var(--err)':'var(--muted)')}">${d>0?'+':''}${d}</span>`:''}</div>
+    </div>`;
+  }).join('');
+  return `<div class="card card-pad" style="margin-top:1rem">
+    <div class="row-between"><div class="h4">سجل المحاولات</div><span class="chip">${h.length} ${h.length===1?'محاولة':'محاولات'} محفوظة</span></div>
+    <div class="ex-hlist">${rows}</div>
+    <details style="margin-top:.7rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">كل المحاولات (${last.length} الأحدث)</summary>
+      <div class="ex-htable">
+        ${last.map(r=>`<div class="ex-hrow">
+          <div class="tiny">${dateHtml(r.at)}</div>
+          <div class="tiny">${titleHtml(titleOf(r.id))}</div>
+          <div class="tiny"><b class="num">${r.points}/${r.pointsMax}</b> · ${r.pct}%</div>
+          <div class="tiny">${(r.timedOut||[]).length?`انتهى وقت ${r.timedOut.length} جزء`:'كل الأجزاء في وقتها'}</div>
+        </div>`).join('')}
+      </div>
+    </details>
+    <p class="tiny" style="margin:.6rem 0 0">النقاط هنا للأجزاء الموضوعية وحدها. والكتابة والمحادثة بلا رقم في كل محاولة، لأن أحداً لم يصححهما.</p>
+  </div>`;
+}
 
 export async function examIndex(){
   const [e,c]=await Promise.all([D.exams(),D.course()]);
@@ -27,13 +78,21 @@ export async function examIndex(){
     </a>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
-      <p class="lead" style="margin:0">بنفس بنية telc: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية تُصحَّح آلياً، والكتابة والمحادثة لهما نموذج جواب تقارن به.</p></div>
+      <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
+    <div class="card card-pad" style="margin-bottom:1rem;border-color:rgba(216,166,43,.4)">
+      <div class="h4">ما هذه الصفحة وما ليست</div>
+      <ul class="list-plain" style="margin-top:.45rem">
+        <li><span class="ic">•</span><span>هذه نماذج كتبناها بأنفسنا على بنية امتحانات telc: الأجزاء، والوقت، والنقاط. وليست أوراق امتحان رسمية، ولا تُشترى من telc ولا تُنسب إليها.</span></li>
+        <li><span class="ic">•</span><span>لا شهادة هنا: النتيجة رقم لك وحدك في متصفحك، ولا مصحح بشري يراها، ولا جهة تعتمدها.</span></li>
+        <li><span class="ic">•</span><span>الأجزاء الموضوعية (السمع، القراءة، القواعد) تُصحَّح آلياً بنقاط. والكتابة والمحادثة لا يُعطى لهما رقم، لأن إعطاء رقم بلا مصحح كذب.</span></li>
+      </ul>
+    </div>
     <div class="exam-grid">
       ${e.exams.map(x=>{
         const r=done[x.id];
         return `<div class="exam-card ready">
           <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
-            <div style="min-width:0"><div class="h3">${esc(x.title)}</div><div class="tag" style="margin-top:.15rem">${esc(x.sub)}</div></div>
+            <div style="min-width:0"><div class="h3">${titleHtml(x.title)}</div><div class="tag" style="margin-top:.15rem">${esc(x.sub)}</div></div>
             ${r?`<span class="chip ${r.pct>=60?'chip-ok':''}">آخر نتيجة ${r.pct}%</span>`:'<span class="chip chip-gold">جديد</span>'}
           </div>
           <p class="small" style="margin:.2rem 0 0;max-width:66ch">${mix(esc(x.desc))}</p>
@@ -42,7 +101,8 @@ export async function examIndex(){
             <span class="chip">${x.items} سؤال موضوعي</span>
             ${x.total?`<span class="chip">${x.total} نقطة · النجاح ${x.pass}</span>`:''}
           </div>
-          <div class="tiny">بنية telc الرسمية: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
+          <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span></div>
+          <div class="tiny" style="margin-top:.3rem">الأجزاء وأوقاتها: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
             <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'أعد الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
             ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شاهد النتيجة</a>`:''}
@@ -51,6 +111,7 @@ export async function examIndex(){
       ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' · ')}</h3><p>مستوياتها مفتوحة، ونماذج ${missing.map(l=>l.name).join(' · ')} في الطريق. وستكون الأجزاء بالشكل نفسه، بسمع أطول وكتابة بمقال.</p></div>`:''}
       ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' · ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
     </div>
+    ${histCard(e.exams)}
     <p class="tiny" style="margin-top:1.2rem">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
 }
@@ -62,11 +123,12 @@ export async function examRun(id){
   const run=loadRun(id);
   const html=shell(`
   <div class="page page-narrow">
-    <div class="crumb"><a href="#/exam">الامتحانات</a><span class="sep">/</span><span>${esc(ex.title)}</span></div>
+    <div class="crumb"><a href="#/exam">الامتحانات</a><span class="sep">/</span><span>${titleHtml(ex.title)}</span></div>
     <div class="exam-run-head"><div class="wrap" style="max-width:none">
       <div style="flex:1"><div class="tiny" style="color:rgba(245,241,230,.6)" id="partName">${esc(ex.parts[0].name)}</div>
-      <div class="bar" style="background:rgba(245,241,230,.15);margin-top:.35rem"><i id="pbar" style="width:0%"></i></div></div>
-      <div class="timer" id="timer">--:--</div>
+      <div class="bar" style="background:rgba(245,241,230,.15);margin-top:.35rem"><i id="pbar" style="width:0%"></i></div>
+      <div class="tiny" id="ttimer" style="color:rgba(245,241,230,.55);margin-top:.3rem">الامتحان كله: --:--</div></div>
+      <div style="text-align:center"><div class="timer" id="timer">--:--</div><div class="tiny" id="tlabel" style="color:rgba(245,241,230,.55)">وقت هذا الجزء</div></div>
     </div></div>
     <div class="part-nav" id="pnav">${ex.parts.map((p,i)=>`<button data-part="${i}" class="${i===0?'on':''}">${esc(partLabel(p.id))}${p.points?` <span class="num" style="opacity:.6">${p.points}</span>`:''}</button>`).join('')}</div>
     <div id="stage"></div>
@@ -86,20 +148,32 @@ function mountExam(el,ex,run){
   let cur=0;
   const answers=run&&run.answers?run.answers:{};
   const endsAt=run&&run.endsAt?run.endsAt:Date.now()+ex.duration*60000;
-  saveRun(ex.id,{answers,endsAt,startedAt:run?run.startedAt:Date.now()});
-  const stage=el.querySelector('#stage'),timer=el.querySelector('#timer'),pbar=el.querySelector('#pbar'),prog=el.querySelector('#prog'),partName=el.querySelector('#partName');
+  const partEnds=(run&&run.partEnds)||{};
+  const locked=new Set((run&&run.locked)||[]);
+  const persist=()=>saveRun(ex.id,{answers,endsAt,partEnds,locked:[...locked],startedAt:run?run.startedAt:Date.now()});
+  persist();
+  const stage=el.querySelector('#stage'),timer=el.querySelector('#timer'),ttimer=el.querySelector('#ttimer'),
+        tlabel=el.querySelector('#tlabel'),pbar=el.querySelector('#pbar'),prog=el.querySelector('#prog'),partName=el.querySelector('#partName');
 
   const totalQ=ex.items;
   const answeredCount=()=>Object.values(answers).filter(v=>v!==undefined&&v!==null&&v!=='').length;
+  const fmt=ms=>{const l=Math.max(0,ms);return String(Math.floor(l/60000)).padStart(2,'0')+':'+String(Math.floor(l%60000/1000)).padStart(2,'0');};
 
   const draw=()=>{
     const p=ex.parts[cur];
+    /* a part gets its own deadline the first time it is opened; it is stored, so a
+       reload does not hand back a fresh clock */
+    if(p.minutes&&partEnds[cur]==null){partEnds[cur]=Date.now()+p.minutes*60000;persist();}
+    const isLocked=locked.has(cur);
     partName.textContent=partLabel(p.id)+' · '+p.name;
     el.querySelectorAll('#pnav button').forEach((b,i)=>{b.classList.toggle('on',i===cur);});
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:1rem"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} نقطة</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} دقيقة`:''}</p>`;
+      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} دقيقة لهذا الجزء`:''}</p>`;
+    if(isLocked){
+      h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
+    }
     if(p.type==='mcq'||p.type==='listen'){
       h+=p.questions.map((q,qi)=>{
         const k=p.id+':'+qi;
@@ -109,13 +183,14 @@ function mountExam(el,ex,run){
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
-          <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
+          <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
       }).join('');
     }else if(p.type==='write'||p.type==='speak'){
+      h+=`<div class="ls-note" style="margin-bottom:.7rem">هذا الجزء لا يُصحَّح آلياً ولا يراه مصحح بشري: تقارنه بنموذج الجواب بنفسك.</div>`;
       h+=p.tasks.map(t=>`<div class="q-block">
         <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} نقطة</span>`:''}</div>
         <p class="small">${mix(esc(t.prompt))}</p>
-        ${p.type==='write'?`<textarea class="input" dir="ltr" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
+        ${p.type==='write'?`<textarea class="input" dir="ltr" data-write="${t.id}" placeholder="اكتب هنا…" ${isLocked?'disabled':''}>${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
         <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
           <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
@@ -126,14 +201,16 @@ function mountExam(el,ex,run){
     h+='</div>';
     stage.innerHTML=h;
     stage.querySelectorAll('[data-ans]').forEach(b=>b.addEventListener('click',()=>{
+      if(locked.has(cur))return;
       answers[b.dataset.ans]=+b.dataset.v;
-      saveRun(ex.id,{answers,endsAt,startedAt:run?run.startedAt:Date.now()});
+      persist();
       b.closest('.ex-opts').querySelectorAll('[data-ans]').forEach(x=>x.classList.remove('sel'));
       b.classList.add('sel');prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     }));
     stage.querySelectorAll('[data-write]').forEach(t=>t.addEventListener('input',()=>{
+      if(locked.has(cur))return;
       answers['w:'+t.dataset.write]=t.value;
-      saveRun(ex.id,{answers,endsAt,startedAt:run?run.startedAt:Date.now()});
+      persist();
     }));
   };
   el.querySelectorAll('#pnav button').forEach(b=>b.addEventListener('click',()=>{cur=+b.dataset.part;draw();window.scrollTo({top:120,behavior:'smooth'});}));
@@ -142,21 +219,52 @@ function mountExam(el,ex,run){
   el.querySelector('#submit').addEventListener('click',()=>{
     const un=totalQ-answeredCount();
     if(un>0&&!confirm(`بقي ${un} سؤال بلا جواب. هل تريد التسليم؟`))return;
-    finish(ex,answers);
+    finish(ex,answers,[...locked],partEnds);
   });
+  const lockPart=i=>{
+    locked.add(i);persist();
+    const p=ex.parts[i];
+    toast(`انتهى وقت ${partLabel(p.id)}`);
+    if(i===cur)draw();
+  };
   const tick=()=>{
-    const left=Math.max(0,endsAt-Date.now());
-    const m=Math.floor(left/60000),s=Math.floor(left%60000/1000);
-    timer.textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
-    timer.classList.toggle('low',left<5*60000);
-    if(left<=0){clearInterval(iv);toast('سالا الوقت. كنصيفطو الجواب.');finish(ex,answers);}
+    const now=Date.now();
+    const totalLeft=endsAt-now;
+    ttimer.textContent='الامتحان كله: '+fmt(totalLeft);
+    const p=ex.parts[cur];
+    if(p&&p.minutes&&partEnds[cur]!=null){
+      const partLeft=partEnds[cur]-now;
+      timer.textContent=fmt(partLeft);
+      tlabel.textContent='وقت هذا الجزء';
+      timer.classList.toggle('low',partLeft<60000);
+      if(partLeft<=0&&!locked.has(cur))lockPart(cur);
+    }else{
+      timer.textContent=fmt(totalLeft);
+      tlabel.textContent='وقت الامتحان';
+      timer.classList.toggle('low',totalLeft<5*60000);
+    }
+    if(totalLeft<=0){clearInterval(iv);toast('انتهى وقت الامتحان. سلّمنا ما سجّلت.');finish(ex,answers,[...locked],partEnds);}
   };
   const iv=setInterval(tick,1000);tick();
   draw();
   return ()=>clearInterval(iv);
 }
 
-function finish(ex,answers){
+/* the run before this one, so the result can say what changed instead of standing alone */
+function prevLine(exId,rec){
+  const h=H().filter(r=>r.id===exId);
+  if(h.length<2)return '';
+  const prev=h[h.length-2];
+  const d=Math.round((rec.points-prev.points)*10)/10;
+  const same=rec.points===prev.points;
+  return `<div class="ex-prev" style="margin-top:.6rem">
+    <span class="chip">المحاولة السابقة: ${prev.points}/${prev.pointsMax} · ${dateHtml(prev.at)}</span>
+    <span class="chip ${same?'':(d>0?'chip-ok':'chip-err')}">${same?'بلا تغيير':(d>0?'+'+d+' نقطة':d+' نقطة')}</span>
+    <span class="tiny">${h.length} ${h.length===1?'محاولة':'محاولات'} مسجّلة لهذا النموذج.</span>
+  </div>`;
+}
+
+function finish(ex,answers,lockedParts,partEnds){
   const parts={};let right=0,max=0,points=0,pointsMax=0;
   for(const p of ex.parts){
     if(p.type==='mcq'||p.type==='listen'){
@@ -172,9 +280,18 @@ function finish(ex,answers){
   }
   const pct=max?Math.round(right/max*100):0;
   const passMark=pointsMax?Math.round(pointsMax*0.6*2)/2:null;
-  store.s.exams[ex.id]={pct,right,max,parts,points,pointsMax,passMark,
+  const rec={pct,right,max,parts,points,pointsMax,passMark,
     passed:passMark!=null?points>=passMark:null,at:todayStr(),duration:ex.duration,
-    telcTotal:ex.total||null,telcPass:ex.pass||null};
+    telcTotal:ex.total||null,telcPass:ex.pass||null,
+    timedOut:(lockedParts||[]).map(i=>ex.parts[i]&&ex.parts[i].id).filter(Boolean),
+    spent:partEnds?Object.keys(partEnds).length:0};
+  store.s.exams[ex.id]=rec;
+  /* every run is kept, newest last, so the learner can compare runs rather than
+     remember them: the last result alone cannot show progress */
+  if(!Array.isArray(store.s.examHistory))store.s.examHistory=[];
+  store.s.examHistory.push({id:ex.id,level:ex.level||'',title:ex.title,at:todayStr(),ts:Date.now(),
+    pct,right,max,points,pointsMax,parts,timedOut:rec.timedOut});
+  if(store.s.examHistory.length>60)store.s.examHistory=store.s.examHistory.slice(-60);
   store.save();addXp(40);checkBadges();
   location.hash=`#/exam/${ex.id}/result`;
 }
@@ -185,14 +302,14 @@ export async function examResult(id){
   const rec=store.s.exams[id];
   if(!ex||!rec)return shell(`<div class="page"><h1 class="h2">لا توجد نتيجة</h1><a class="btn btn-navy" href="#/exam">ارجع</a></div>`,{active:'exam'});
   const run=loadRun(id)||{answers:{}};
-  return shell(`<div class="page page-narrow">
+  const html=shell(`<div class="page page-narrow">
     <div class="result-hero">
-      <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${esc(ex.title)}</div>
+      <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${titleHtml(ex.title)}</div>
       <div class="big">${rec.points!=null?rec.points:rec.pct}<small>${rec.points!=null?'/'+(rec.pointsMax||0):'%'}</small></div>
       <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} نقطة`:''}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
         ${rec.passed!=null?`<span class="chip ${rec.passed?'chip-ok':''}">${rec.passed?'ناجح في الأجزاء الموضوعية':'لم تصل بعد إلى معدل النجاح'}</span>`:''}
-        ${rec.telcTotal?`<span class="chip">النموذج كامل: ${rec.telcTotal} نقطة · النجاح ${rec.telcPass}</span>`:''}
+        ${rec.telcTotal?`<span class="chip">مقياس النموذج كله (بالكتابة والمحادثة): ${rec.telcTotal} نقطة · العتبة ${rec.telcPass} — وليس حكماً على محاولتك</span>`:''}
         <span class="chip">${esc(rec.at)}</span>
       </div>
     </div>
@@ -200,12 +317,13 @@ export async function examResult(id){
       <div class="h4">التفصيل حسب الجزء</div>
       <div class="skill-list">
         ${Object.entries(rec.parts).map(([k,v])=>v.self?`<div class="skill"><span>${partLabel(k)}</span>
-            <div class="bar"><i style="width:0%"></i></div><span class="v">تصحيح ذاتي</span></div>`:
+            <div class="bar"><i style="width:0%"></i></div><span class="v">بلا رقم</span></div>`:
           `<div class="skill"><span>${partLabel(k)}${v.teile>1?` <span class="tiny">(${v.teile} Teile)</span>`:''}</span>
             <div class="bar"><i style="width:${v.max?Math.round(v.right/v.max*100):0}%"></i></div>
             <span class="v num">${v.right}/${v.max}${v.pointsMax?` · ${v.points}/${v.pointsMax} ن`:''}</span></div>`).join('')}
       </div>
-      <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً: تقارنهما بنموذج الجواب. والنقاط أعلاه تُحتسب على الأجزاء الموضوعية وحدها، ونسبة النجاح 60% كما في telc.</p>
+      <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً ولا رآهما مصحح: تقارنهما بنموذج الجواب. والنقاط أعلاه تُحتسب على الأجزاء الموضوعية وحدها، وعتبة 60% هي عتبة telc في هذه الأجزاء، لا حكم من telc على محاولتك.</p>
+      ${prevLine(ex.id,rec)}
       <hr class="divider">
       <div class="h4">ما تفعله الآن</div>
       <ul class="list-plain" style="margin-top:.4rem">
@@ -213,6 +331,12 @@ export async function examResult(id){
         <li><span class="ic">2</span><span>أضف الكلمات الجديدة إلى البطاقات، وراجعها كل يوم.</span></li>
         <li><span class="ic">3</span><span>شاهد نموذج الجواب في الكتابة والمحادثة، وقارن به ما كتبت أو قلت.</span></li>
       </ul>
+      ${Object.entries(rec.parts).filter(([,v])=>v.self).length?`<hr class="divider">
+      <div class="h4">الأجزاء التي لا رقم لها</div>
+      <p class="small" style="margin:.35rem 0 .5rem">الكتابة والمحادثة في هذه المحاولة لم يصححهما أحد: لا مصحح آلي ولا بشري. اقرأ نموذج الجواب وقارن به ما كتبت أو قلت، ثم علّم بنفسك أنك فعلت — ولا يدخل ذلك في أي مجموع.</p>
+      ${Object.entries(rec.parts).filter(([,v])=>v.self).map(([k])=>`<label class="wr-ci" style="padding:.35rem 0">
+        <input type="checkbox" data-self="${esc(ex.id)}:${esc(k)}" ${(store.s.examSelf||{})[ex.id+':'+k]?'checked':''}>
+        <span>قارنت ${partLabel(k)} بنموذج الجواب وتحققت منه بنفسي.</span></label>`).join('')}`:''}
       <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
         <a class="btn btn-sm btn-primary" href="#/exam/${ex.id}">أعد الامتحان</a>
         <a class="btn btn-sm btn-ghost" href="#/learn">ارجع للدروس</a>
@@ -235,4 +359,11 @@ export async function examResult(id){
       </div>`).join('')}
     </div>
   </div>`,{active:'exam'});
+  return {html,mount:(el)=>{
+    el.querySelectorAll('[data-self]').forEach(c=>c.addEventListener('change',()=>{
+      if(!store.s.examSelf||typeof store.s.examSelf!=='object')store.s.examSelf={};
+      store.s.examSelf[c.dataset.self]=c.checked;
+      store.save();
+    }));
+  }};
 }

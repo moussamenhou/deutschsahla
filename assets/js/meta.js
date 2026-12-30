@@ -186,8 +186,8 @@ async function lessonView(id) {
 
 function examView(id) {
   return {
-    title: 'نموذج امتحان telc بمؤقت | ألمانيتي',
-    desc: 'نموذج امتحان telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية.',
+    title: 'نموذج على شكل telc بمؤقت | ألمانيتي',
+    desc: 'نموذج على شكل telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية.',
     url: SITE + 'exam/'
   };
 }

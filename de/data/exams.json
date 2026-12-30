@@ -4,7 +4,7 @@
    "id": "telc-a1",
    "level": "a1",
    "format": "a1",
-   "title": "نموذج امتحان telc A1",
+   "title": "نموذج على شكل telc A1",
    "sub": "Start Deutsch 1 · بنية الامتحان الرسمية",
    "desc": "بنية telc A1 الحقيقية: Hören 3 أجزاء (15 سؤال)، Lesen 3 أجزاء (15 سؤال)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36.",
    "duration": 75,
@@ -500,7 +500,7 @@
   {
    "id": "telc-a2",
    "level": "a2",
-   "title": "نموذج امتحان telc Deutsch A2",
+   "title": "نموذج على شكل telc Deutsch A2",
    "sub": "telc Deutsch A2 · Start Deutsch 2 · 60 نقطة",
    "desc": "نموذج مبني على بنية امتحان telc Deutsch A2 الرسمية: Hören 3 أجزاء (15 سؤالاً، تقريباً 20 دقيقة)، Lesen 3 أجزاء (15 سؤالاً)، Schreiben جزءان (استمارة + خطاب 40 كلمة)، Sprechen 3 أجزاء (تقريباً 15 دقيقة مع طالب آخر). كل شيء من تأليفنا، لا من امتحان telc الحقيقي. النجاح بـ36 من 60 (60%).",
    "duration": 80,
@@ -1013,7 +1013,7 @@
   {
    "id": "telc-b1",
    "level": "b1",
-   "title": "نموذج امتحان telc B1",
+   "title": "نموذج على شكل telc B1",
    "sub": "Deutsch B1 · Zertifikat Deutsch (telc B1)",
    "desc": "نموذج مبني على نفس بنية امتحان Zertifikat Deutsch / telc Deutsch B1 الرسمي: Lesen 3 أجزاء (20 سؤالاً)، Sprachbausteine جزءان (20 سؤالاً)، Hören 3 أجزاء (20 سؤالاً)، Schreiben إيميل بأربع نقاط، وSprechen 3 أجزاء. المجموع 300 نقطة (225 كتابي + 75 شفوي)، والنجاح 60% في كل جزء على حدة: 135 كتابي و45 شفوي. الأسئلة والأجوبة كاملة من إعدادنا، لا من امتحان telc.",
    "duration": 150,
@@ -1887,7 +1887,7 @@
   {
    "id": "telc-b2",
    "level": "b2",
-   "title": "نموذج امتحان telc B2",
+   "title": "نموذج على شكل telc B2",
    "sub": "Deutsch B2 · telc Deutsch B2",
    "desc": "امتحان تجريبي بنفس بنية telc Deutsch B2: Leseverstehen 3 Teile (20 سؤالاً، 75 نقطة)، Sprachbausteine 2 Teile (20 سؤالاً، 30 نقطة)، Hören 3 Teile (20 سؤالاً، 75 نقطة)، Schreiben إيميل نصف رسمي 150 كلمة (45 نقطة)، Sprechen 3 Teile (75 نقطة). المجموع 300 نقطة: 225 كتابي و75 شفوي، والنجاح بـ60% في كل جزء على حدة (135/225 و45/75). 90 دقيقة للقراءة والقواعد بدون راحة، 20 دقيقة للسمع، 30 للكتابة، و15 للمحادثة + 20 تحضير.",
    "duration": 140,
@@ -2752,7 +2752,7 @@
   {
    "id": "telc-c1",
    "level": "c1",
-   "title": "نموذج امتحان telc C1 Hochschule",
+   "title": "نموذج على شكل telc C1 Hochschule",
    "sub": "telc Deutsch C1 Hochschule · نموذج ألمانيتي",
    "desc": "امتحان تجريبي بنفس بنية telc Deutsch C1 Hochschule: Leseverstehen 3 Teile (24 سؤال، 48 نقطة)، Sprachbausteine (22 فراغ، 22 نقطة)، Hörverstehen 3 Teile (28 سؤال، 48 نقطة)، Schriftlicher Ausdruck مقالة 350 كلمة (48 نقطة)، Mündlicher Ausdruck 3 مهام (48 نقطة). المجموع 214 نقطة، والنجاح بـ60 في المئة من المجموع ومن كل شق. 90 دقيقة للقراءة والقواعد، 20 دقيقة راحة، 40 للسمع، و70 للكتابة.",
    "format": "telc Deutsch C1 Hochschule",
