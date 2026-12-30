@@ -1,6 +1,6 @@
 {
  "id": "/almaniti/fr/",
- "name": "ألمانيتي — الفرنسية",
+ "name": "ألمانيتي",
  "short_name": "ألمانيتي",
  "description": "دروس ألمانية بالعربية من A1 إلى B2 بمنهج telc، مع القاموس وبطاقات المفردات وامتحانات تجريبية. كتخدم بلا إنترنت.",
  "lang": "ar",
@@ -52,21 +52,21 @@
  ],
  "screenshots": [
   {
-   "src": "assets/img/screenshots/home-narrow.png",
+   "src": "../assets/img/screenshots/home-narrow.png",
    "sizes": "1080x1920",
    "type": "image/png",
    "form_factor": "narrow",
    "label": "الرئيسية: المسار من A1 حتى B2"
   },
   {
-   "src": "assets/img/screenshots/lesson-narrow.png",
+   "src": "../assets/img/screenshots/lesson-narrow.png",
    "sizes": "1080x1920",
    "type": "image/png",
    "form_factor": "narrow",
    "label": "درس: مفردات بحوار وصوت ألماني"
   },
   {
-   "src": "assets/img/screenshots/home-wide.png",
+   "src": "../assets/img/screenshots/home-wide.png",
    "sizes": "1920x1080",
    "type": "image/png",
    "form_factor": "wide",

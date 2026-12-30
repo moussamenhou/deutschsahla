@@ -26,6 +26,7 @@ const GROUPS=[
   ]},
   {title:'عن المنصة',items:[
     {href:'#/premium',label:'الدعم والشكر',icon:'star',note:'الموقع مجاني، والدعم اختياري'},
+    {href:'#/download',label:'ثبّت التطبيق',icon:'download',note:'أيقونة على الشاشة الرئيسية، وتفتح بلا إنترنت لما فتحته'},
     {href:'#/sources',label:'المصادر والتراخيص',icon:'book',note:'ما استعملناه كمرجع ورخصة كل عنصر'}
   ]}
 ];

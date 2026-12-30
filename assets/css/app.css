@@ -761,3 +761,12 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 
 /* the landing page carries the bottom bar too: keep the footer clear of it */
 @media(max-width:919px){.foot{padding-bottom:calc(var(--tab) + 1.4rem)}}
+
+/* ---------- install page ---------- */
+.dl-ol{margin:.2rem 0 0;padding-inline-start:1.15rem;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem;line-height:1.75}
+.dl-ol li{min-width:0}
+.dl-ol svg{width:15px;height:15px;vertical-align:-2px;margin:0 .15rem}
+.hero-dl{display:inline-flex;align-items:center;gap:.35rem;color:var(--gold-2);font-weight:700;font-size:.8rem;
+  text-decoration:none;border-bottom:1px solid rgba(235,203,116,.45);padding-bottom:1px}
+.hero-dl svg{width:14px;height:14px}
+.hero-dl:hover{border-bottom-color:var(--gold-2)}

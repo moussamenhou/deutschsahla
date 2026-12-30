@@ -155,8 +155,24 @@ export async function playText(text,btn){
 export const audioBtn=(text,size='')=>`<button class="audio-btn ${size}" data-say="${esc(text)}" aria-label="اسمع">${ICON.speaker}</button>`;
 
 /* ---------- icons ---------- */
+/* the browser's install prompt can be used once, and only from a gesture, so it is
+   captured when it arrives and handed to the download page */
+let installPrompt=null;
+if(typeof window!=='undefined'){
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;
+    try{window.dispatchEvent(new CustomEvent('almaniti:installable'));}catch(err){}});
+}
+export const installPromptRef=()=>installPrompt;
+export const consumeInstallPrompt=()=>{const e=installPrompt;installPrompt=null;return e;};
+export const isStandalone=()=>{
+  try{return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
+  catch(e){return false;}
+};
+
 export const ICON={
   more:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg>',
+  download:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
   plus:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   speaker:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
   play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',

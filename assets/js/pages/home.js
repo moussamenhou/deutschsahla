@@ -52,6 +52,7 @@ export default async function home(){
         <a class="btn btn-ghost btn-lg" href="#/placement">اختبار تحديد المستوى</a>
       </div>
       <div class="hero-note">
+        <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
         <span>${ICON.check} بلا تسجيل</span>
         <span>${ICON.check} بلا بطاقة بنكية</span>
         <span>${ICON.check} كل المحتوى مفتوح الآن</span>
@@ -230,6 +231,7 @@ export default async function home(){
       <li><a href="#/placement">اختبار المستوى</a></li>
       <li><a href="#/plan">خطة الدراسة</a></li>
       <li><a href="#/premium">الدعم والشكر</a></li>
+      <li><a href="#/download">ثبّت التطبيق</a></li>
       <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>
