@@ -37,7 +37,17 @@ const speedChips=(cur,{step=false}={})=>`<div class="ls-pace" data-pace-group>
 
 /* ============================================================ index */
 export async function listenIndex(){
-  const [idx,c]=await Promise.all([LS.ready(),D.course()]);
+  /* Not every site carries the listening lab yet: English has no listening.json.
+     Say that plainly, in Arabic, instead of blaming the connection. */
+  let idx,c;
+  try{ [idx,c]=await Promise.all([LS.ready(),D.course()]); }
+  catch(e){
+    return shell(`<div class="page page-narrow" style="padding-top:2rem">
+      <div class="kicker">مختبر السمع</div>
+      <h1 class="h2">مختبر السمع غير متوفر في هذا الموقع بعد</h1>
+      <p class="small">هذا الموقع لا يحتوي على مواد السمع الخاصة بلغته حتى الآن. المواد الموجودة تعمل عادياً: الدروس، والقاموس، والبطاقات، والتمارين.</p>
+      <a class="btn btn-navy" href="#/learn">إلى الدروس</a></div>`,{active:'listen'});
+  }
   const l=LS.L();
   const level=pickLevel(idx,c);
   const cnt=LS.counts(idx,level);
