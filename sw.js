@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-211cfbc8f2'; /* seo:stamp */
+const VERSION = 'v2-1ae15b78fc'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 const LANGS = ['de', 'en', 'fr'];
 const shellName = lang => 'almaniti-shell-' + lang + '-' + VERSION;
@@ -74,8 +74,11 @@ const SHARED = [
 ];
 
 /* what each site precaches on top of the shared shell: only its own data */
-const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/course.json', 'data/site.json', 'data/dict.json', 'data/audio.json', 'data/exams.json', 'data/placement.json',
-  'data/stories.json', 'data/vocab.json', 'data/listening.json', 'data/trainer.json', 'data/check.json'];
+/* only what the first screen needs. The dictionary, the exams, the stories, the
+   trainer and the audio manifest are megabytes a visitor has not asked for yet;
+   they are cached the first time they are actually opened (see the fetch handler),
+   which is exactly what the download page promises: offline for what you opened. */
+const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/site.json', 'data/course.json'];
 
 const PRECACHE = [
   './',

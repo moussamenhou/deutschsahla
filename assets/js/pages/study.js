@@ -61,7 +61,7 @@ export async function dictPage(){
       <span class="tiny" id="listNote"></span>
     </div>
     <div class="dict-list" id="list"></div>
-    <p class="tiny" style="margin-top:1rem">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${d.filter(w=>!w.level).length} كلمة من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${d.filter(w=>!w.level).length} كلمة من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
   </div>`,{active:'dict'});
   return {html,mount:(el)=>{
     const list=el.querySelector('#list'),q=el.querySelector('#q'),cnt=el.querySelector('#count');

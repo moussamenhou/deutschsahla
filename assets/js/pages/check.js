@@ -31,12 +31,12 @@ export async function checkPage(){
       </ul>
       <p class="tiny" style="margin-top:.6rem">${esc(c.intro||'')}</p>
     </div>
-    <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
+    <div class="row" style="gap:.5rem;margin-top:var(--sp-5);flex-wrap:wrap">
       <button class="btn btn-primary" id="start">${rec?'أعد التقييم':'ابدأ التقييم'} ${ICON.arrow}</button>
       <a class="btn btn-ghost" href="#/learn">ارجع للدروس</a>
     </div>
-    <p class="tiny" style="margin-top:1rem">${esc(c.notice||'')}</p>
-    <div id="stage" style="margin-top:1rem"></div>
+    <p class="tiny" style="margin-top:var(--sp-5)">${esc(c.notice||'')}</p>
+    <div id="stage" style="margin-top:var(--sp-5)"></div>
   </div>`,{active:'exam'});
   return {html,mount:(el)=>mount(el,c,rec)};
 }
@@ -74,7 +74,7 @@ function mount(el,c,rec){
         <div class="big">${s.pct}<small>%</small></div>
         <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">${s.right} من ${s.max} جواب صحيح · ${esc(band.label)}</p>
       </div>
-      <div class="card card-pad" style="margin-top:1rem">
+      <div class="card card-pad" style="margin-top:var(--sp-5)">
         <div class="h4">التفصيل</div>
         <div class="skill-list" style="margin-top:.5rem">
           ${c.parts.map(p=>{
@@ -109,7 +109,7 @@ function mount(el,c,rec){
         <div class="h4">${esc(p.name)}</div>
         <p class="small" style="margin:.3rem 0 .8rem">${esc(p.intro||'')}</p>
         ${(p.tasks||[]).map(t=>`<div class="q-block">
-          <div class="h4" style="font-size:.95rem">${esc(t.title)}</div>
+          <div class="h4">${esc(t.title)}</div>
           <p class="small">${esc(t.prompt)}</p>
           ${p.type==='write'
             ?`<textarea class="input" dir="ltr" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`

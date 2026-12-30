@@ -206,7 +206,7 @@ const scoreChip=s=>s===null||s===undefined?'<span class="chip">بلا نقطة</
 
 /* The choice, asked once per device before recognition can ever run. */
 function consentCard(){
-  return `<div class="card card-pad sp-consent" id="sp-consent" style="margin-top:1rem">
+  return `<div class="card card-pad sp-consent" id="sp-consent" style="margin-top:var(--sp-5)">
     <div class="h4">قبل أن تبدأ: هل يسمعك المتصفح؟</div>
     <p class="small" style="margin:.35rem 0 0">إذا شغّلت التعرّف على الكلام، يرسل المتصفح (Chrome) الصوت إلى خدمة Google لمقارنة نطقك بالجملة. وإذا أغلقتَه، يبقى كل شيء في الجهاز والتقييم تقوم به أنت.</p>
     <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.7rem">
@@ -218,7 +218,7 @@ function consentCard(){
 }
 function statusCard(){
   const has=!!SR();
-  return `<div class="card card-pad" id="sp-rec-card" style="margin-top:1rem">
+  return `<div class="card card-pad" id="sp-rec-card" style="margin-top:var(--sp-5)">
     <div class="row-between">
       <div class="h4">التعرّف على الكلام</div>
       <button class="btn btn-sm ${has&&SPK.recEnabled()?'btn-ghost':'btn-soft'}" data-rec-toggle ${has?'':'disabled'}>
@@ -269,7 +269,7 @@ export async function speakIndex(){
 
     ${has&&!SPK.asked()?consentCard():statusCard()}
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">المستوى</div><span class="tiny">${c.all} جملة فكل المستويات</span></div>
       <div class="sp-chips" data-lv>
         ${SPK.LEVELS.map(x=>`<button type="button" data-set-lv="${x.id}" class="${x.id===lv?'on':''}">${x.name}</button>`).join('')}
@@ -278,7 +278,7 @@ export async function speakIndex(){
     </div>
 
 
-    ${sp.recent.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${sp.recent.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">آخر المحاولات</div><a class="btn btn-sm btn-ghost" href="#/me">في التقدم</a></div>
       <div class="sp-hist">
         ${sp.recent.map(h=>`<div class="sp-hist-row">
@@ -289,14 +289,14 @@ export async function speakIndex(){
       </div>
     </div>`:''}
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">كلمات كتغلط فيها</div>
       ${sp.weak.length?`<div class="sp-weak">${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}<b class="sp-num">×${w.miss}</b></span>`).join('')}</div>
         <p class="tiny" style="margin:.6rem 0 0">هذه الكلمات فاتتك أكثر مما نطقت. والجلسة التالية تبدأ بها.</p>`
       :`<p class="small" style="margin:.35rem 0 0">لم تُجمع بعد أي كلمات ناقصة. سجّل جملة، وستظهر هنا بالضبط ما يجب أن تعيده.</p>`}
     </div>
 
-    <p class="tiny" style="margin-top:1rem">كل شيء يعمل بلا إنترنت إلا التعرّف على الكلام. وفي كل درس زر «تمرّن على النطق» يجلب جمل الدرس وحدها.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">كل شيء يعمل بلا إنترنت إلا التعرّف على الكلام. وفي كل درس زر «تمرّن على النطق» يجلب جمل الدرس وحدها.</p>
   </div>`,{active:'speak'});
   return {html,mount:el=>mountSpeakIndex(el)};
 }
@@ -336,7 +336,7 @@ function emptyPage(title,text,cta){
   return shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">النطق · <span class="de">Sprechen</span></div><h1 class="h2">${esc(title)}</h1></div>
     <div class="sp-state"><b>${esc(title)}</b><span>${esc(text)}</span></div>
-    <div class="row" style="gap:.5rem;margin-top:1rem">${cta||''}<a class="btn btn-ghost" href="#/speak">رجع للنطق</a></div>
+    <div class="row" style="gap:.5rem;margin-top:var(--sp-5)">${cta||''}<a class="btn btn-ghost" href="#/speak">رجع للنطق</a></div>
   </div>`,{active:'speak'});
 }
 const errPage=(t,d)=>emptyPage(t,d,`<a class="btn btn-primary" href="#/speak">إعادة</a>`);

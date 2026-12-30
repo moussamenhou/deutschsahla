@@ -6,7 +6,7 @@
    ========================================================================== */
 
 /* ---------- privacy + environment notes ---------- */
-.sp-privacy{display:flex;align-items:flex-start;gap:.55rem;margin-top:1rem;padding:.6rem .8rem;
+.sp-privacy{display:flex;align-items:flex-start;gap:.55rem;margin-top:var(--sp-5);padding:.6rem .8rem;
   border:1px solid var(--line);border-radius:var(--r);background:var(--card);font-size:.8rem;color:var(--muted);line-height:1.6}
 .sp-privacy svg{width:15px;height:15px;flex:none;margin-top:.18rem;stroke:var(--gold)}
 html[data-theme="dark"] .sp-privacy svg{stroke:var(--gold-2)}
@@ -35,7 +35,7 @@ html[data-theme="dark"] .sp-consent{background:rgba(201,155,46,.1)}
 
 /* ---------- level chips (same shape as the listening lab) ---------- */
 .sp-chips{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.6rem}
-.sp-chips button{padding:.34rem .7rem;border-radius:99px;border:1px solid var(--line);background:var(--card);
+.sp-chips button{padding:.34rem .7rem;border-radius:var(--r-pill);border:1px solid var(--line);background:var(--card);
   font-family:var(--f-lat);font-size:.76rem;font-weight:600;color:var(--muted);letter-spacing:.02em;transition:.15s}
 .sp-chips button:hover{border-color:var(--muted-2);color:var(--ink)}
 .sp-chips button.on{background:var(--navy-900);color:#F5F1E6;border-color:var(--navy-900)}
@@ -77,8 +77,8 @@ html[data-theme="dark"] .sp-chips button.on{background:var(--gold);color:#1A1204
 .sp-rec-live{display:flex;align-items:center;gap:.9rem;width:100%;max-width:340px}
 .sp-rec-side{flex:1;min-width:0;display:flex;flex-direction:column;gap:.35rem}
 .sp-timer{font-size:1.1rem;font-weight:600;color:var(--ink)}
-.sp-meter{height:5px;border-radius:99px;background:var(--line);overflow:hidden}
-.sp-meter i{display:block;height:100%;background:var(--gold);border-radius:99px;transition:width .08s linear}
+.sp-meter{height:5px;border-radius:var(--r-pill);background:var(--line);overflow:hidden}
+.sp-meter i{display:block;height:100%;background:var(--gold);border-radius:var(--r-pill);transition:width .08s linear}
 .sp-live{font-size:.75rem;color:var(--muted-2);line-height:1.5;min-height:1.2em;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 

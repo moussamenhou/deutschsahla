@@ -35,20 +35,20 @@ export async function writeShelf(){
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">الكتابة</div><h1 class="h2">ورشة الكتابة</h1>
       <p class="lead" style="margin:0">مهام الكتابة التي على الموقع، مجموعة في مكان واحد: تكتب، يبقى نصك محفوظاً في متصفحك، ثم تقارن بنموذج الجواب وتمشي على قائمة تحقق بنفسك.</p></div>
-    <div class="card card-pad" style="margin-top:1rem;border-color:rgba(216,166,43,.4)">
+    <div class="card card-pad" style="margin-top:var(--sp-5);border-color:rgba(216,166,43,.4)">
       <div class="h4">ما لا يفعله هذا القسم</div>
       <p class="small" style="margin:.35rem 0 0">لا يوجد تصحيح آلي لنحوِك ولا إملائك، ولا أستاذ يقرأ نصك. الذي عندك: المهمة، عبارات تساعدك، نموذج جواب من المنصة تقارن به، وقائمة تتحقق بها. ومن قال لك إن صفحة تصحح الألمانية بلا نموذج لغوي فهو يبيعك وهماً.</p>
     </div>
-    <div class="stat-grid" style="margin-top:1rem">
+    <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">مهام</div><b>${list.length}</b><div class="sub">${byLevel.map(x=>x.l.toUpperCase()+' '+x.n).join(' · ')}</div></div>
       <div class="stat"><div class="k">مسودات</div><b>${filled}</b><div class="sub">كتبت فيها شيئاً</div></div>
-      <div class="stat"><div class="k">الحفظ</div><b style="font-size:1rem;font-family:var(--f-disp)">في متصفحك</b><div class="sub">بلا حساب وبلا رفع</div></div>
+      <div class="stat"><div class="k">الحفظ</div><b class="tx">في متصفحك</b><div class="sub">بلا حساب وبلا رفع</div></div>
     </div>
     ${LEVELS.map(lid=>{
       const items=list.filter(t=>t.level===lid);
       if(!items.length)return '';
       return `<div class="wr-group">
-        <div class="row-between" style="margin:1.4rem 0 .6rem"><div class="h3">${lid.toUpperCase()}</div><span class="chip">${items.length} مهام</span></div>
+        <div class="row-between" style="margin:var(--sp-6) 0 .6rem"><div class="h3">${lid.toUpperCase()}</div><span class="chip">${items.length} مهام</span></div>
         ${items.map(t=>{
           const d=dr[t.id]||{};
           const txt=d.text||'';
@@ -81,7 +81,7 @@ export async function writeShelf(){
         }).join('')}
       </div>`;
     }).join('')}
-    <p class="tiny" style="margin-top:1.2rem">المهام والنماذج من بيانات الموقع نفسه (بنك تدريب Schreiben). وما تكتبه يبقى في هذا المتصفح وحده.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">المهام والنماذج من بيانات الموقع نفسه (بنك تدريب Schreiben). وما تكتبه يبقى في هذا المتصفح وحده.</p>
   </div>`,{active:'learn'});
   return {html,mount:(el)=>{
     const dr=W();

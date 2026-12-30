@@ -46,6 +46,6 @@ export async function morePage(){
         </a>`).join('')}
       </div>
     </div>`).join('')}
-    <p class="tiny" style="margin-top:1rem">لا حساب ولا تسجيل: تقدمك محفوظ في هذا المتصفح وحده. وإن أردت التواصل: <a href="https://wa.me/${site.whatsapp}" target="_blank" rel="noopener">واتساب</a>.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">لا حساب ولا تسجيل: تقدمك محفوظ في هذا المتصفح وحده. وإن أردت التواصل: <a href="https://wa.me/${site.whatsapp}" target="_blank" rel="noopener">واتساب</a>.</p>
   </div>`,{active:'more'});
 }

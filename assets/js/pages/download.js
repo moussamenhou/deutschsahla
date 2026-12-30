@@ -19,11 +19,11 @@ export async function downloadPage(){
       <p class="lead" style="margin:0">نفس الموقع، لكن بأيقونة على الشاشة الرئيسية، وبلا شريط عنوان، ويفتح بلا إنترنت لما فتحته من قبل. لا متجر ولا حساب جديد: التثبيت من المتصفح نفسه.</p>
     </div>
 
-    <div class="card card-pad" id="dl-state" style="margin-top:1rem">
+    <div class="card card-pad" id="dl-state" style="margin-top:var(--sp-5)">
       <div id="dl-body"><div class="skeleton" style="height:56px;border-radius:12px"></div></div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">ماذا يعطيك التثبيت</div>
       <ul class="list-plain" style="margin-top:.45rem">
         <li><span class="ic">•</span><span>أيقونة «ألمانيتي» على الشاشة الرئيسية، تفتح على الدروس مباشرة.</span></li>
@@ -33,17 +33,17 @@ export async function downloadPage(){
       <p class="tiny" style="margin:.6rem 0 0">والصدق في المقابل: الصوت والقصص التي لم تشغّلها بعد لا تعمل بلا إنترنت حتى تُحمَّل مرة واحدة. والتحديثات تصل حين تفتح التطبيق والاتصال موجود.</p>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">كيف ثبّته على جهازك</div>
       <div class="dl-steps" id="dl-steps" style="margin-top:.5rem"></div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem;border-color:rgba(216,166,43,.4)">
+    <div class="card card-pad" style="margin-top:var(--sp-5);border-color:rgba(216,166,43,.4)">
       <div class="h4">ما هذا بالضبط</div>
       <p class="small" style="margin:.35rem 0 0">هذا «تطبيق ويب» مثبَّت من المتصفح: نفس الصفحات، محفوظة على جهازك. لا يوجد ملف APK من عندنا، ولا نضع زر تحميل لملف لم نبنِه ولم نجرّبه. ومن يريد أيقونة على أندرويد يجدها من قائمة المتصفح كما هو موضح فوق.</p>
     </div>
 
-    <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+    <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-5)">
       <a class="btn btn-primary" href="#/learn">افتح الدروس</a>
       <a class="btn btn-ghost" href="#/more">كل الأقسام</a>
       <a class="btn btn-ghost" href="https://wa.me/${site.whatsapp}" target="_blank" rel="noopener">سؤال على واتساب</a>

@@ -70,7 +70,7 @@ export default async function translatePage(lessonId){
       if(ok)addXp(2);
       if(done===lines.length){
         addXp(5);
-        box.insertAdjacentHTML('beforeend',`<div class="card card-pad" style="margin-top:1rem">
+        box.insertAdjacentHTML('beforeend',`<div class="card card-pad" style="margin-top:var(--sp-5)">
           <div class="h4">${right} من ${lines.length}</div>
           <p class="small">${right===lines.length?'كلها صحيحة.':'الجمل التي لم تطابق حُفظت في قائمة الأخطاء لتعود إليها.'}</p>
           <div class="row" style="gap:.4rem;flex-wrap:wrap">

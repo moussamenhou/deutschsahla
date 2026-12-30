@@ -168,10 +168,10 @@ export async function progressPage(){
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
       <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أفضل نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
-      <div class="stat"><div class="k">الهدف</div><b style="font-size:1.1rem;font-family:var(--f-disp)">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
+      <div class="stat"><div class="k">الهدف</div><b class="tx">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">هذا الأسبوع</div><span class="tiny">${store.s.streak.best} أفضل سلسلة</span></div>
       <div class="week">${week.map(d=>{const act=store.s.days[d];const on=act&&act.xp>0;
         return `<i><b class="${on?'done':''} ${d===todayStr()?'today':''}">${new Date(d+'T12:00').getDate()}</b>${DAYS_SHORT[new Date(d+'T12:00').getDay()]}</i>`}).join('')}</div>
@@ -184,7 +184,7 @@ export async function progressPage(){
       <div class="row-between tiny" style="margin-top:.3rem"><span>${fmtDate(last14[0])}</span><span>اليوم</span></div>
     </div>
 
-    <div class="grid" style="grid-template-columns:minmax(0,1fr);margin-top:1rem">
+    <div class="grid" style="grid-template-columns:minmax(0,1fr);margin-top:var(--sp-5)">
       <div class="card card-pad">
         <div class="h4">المهارات</div>
         <div class="skill-list" style="margin-top:.6rem">
@@ -198,7 +198,7 @@ export async function progressPage(){
       </div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">النطق</div><a class="btn btn-sm btn-ghost" href="#/speak">${sp.attempts?'افتح':'جرّب'}</a></div>
       ${sp.attempts?`<div class="stat-grid" style="grid-template-columns:repeat(3,1fr);margin-top:.6rem">
         <div class="stat"><div class="k">جمل جرّبتيها</div><b>${sp.sentences}</b></div>
@@ -210,14 +210,14 @@ export async function progressPage(){
       :`<p class="small" style="margin:.4rem 0 0">استمع إلى الجملة، أعدها بصوتك، وشاهد الكلمات التي فاتتك — والتسجيل يبقى في جهازك.</p>`}
     </div>
 
-    <div style="margin-top:1.2rem">
+    <div style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h3">الشارات</div><span class="tiny">${earned.length}/${(await import('../core.js')).BADGES.length}</span></div>
       <div class="badge-grid" style="margin-top:.6rem">
         ${(await import('../core.js')).BADGES.map(b=>`<div class="badge ${earned.includes(b.id)?'':'locked'}"><div class="ic">${ICON[b.ic]||ICON.star}</div><b>${b.name}</b><span>${b.desc}</span></div>`).join('')}
       </div>
     </div>
 
-    <div style="margin-top:1.4rem">
+    <div style="margin-top:var(--sp-6)">
       <div class="row-between"><div class="h3">الامتحانات</div><a class="btn btn-sm btn-ghost" href="#/exam">مركز الامتحانات</a></div>
       ${exams.length?`<div class="list-plain" style="margin-top:.6rem">${exams.map(([id,v])=>`<div class="row-between card card-pad" style="padding:.7rem .9rem">
         <div><b style="font-family:var(--f-lat)">${id}</b><div class="tiny">${fmtDate(v.at)} · ${v.right}/${v.max}</div></div>
@@ -225,11 +225,11 @@ export async function progressPage(){
       </div>`).join('')}</div>`:`<p class="small">لم تجرّب أي امتحان بعد. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
     </div>
 
-    ${pct>=80?`<div class="callout" style="margin-top:1.4rem">
+    ${pct>=80?`<div class="callout" style="margin-top:var(--sp-6)">
       <div class="h4" style="color:#F7F4EC">وصلتي لـ ${pct}% من ${readyLv.map(l=>l.name).join(' + ')}</div>
       <p>يمكنك الحصول على شهادة الإتمام من ألمانيتي (وليست شهادة telc رسمية).</p>
       <a class="btn btn-primary btn-sm" href="#/cert/a1">شاهد الشهادة</a>
-    </div>`:`<div class="callout" style="margin-top:1.4rem">
+    </div>`:`<div class="callout" style="margin-top:var(--sp-6)">
       <div class="h4" style="color:#F7F4EC">الخطوة الجاية</div>
       <p>${nx?`باقي ليك ${nx.min- store.s.xp} نقطة للوصول إلى رتبة «${nx.name}».`:'وصلت إلى أعلى رتبة.'} أكمل درساً أو اثنين كل يوم، وراجع البطاقات.</p>
       <a class="btn btn-primary btn-sm" href="#/learn">كمّل المسار</a>
@@ -256,19 +256,19 @@ export async function planPage(){
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">خطة الدراسة</div><h1 class="h2">خطة على قد وقتك</h1>
       <p class="lead" style="margin:0">أدخل هدفك والوقت المتاح لديك، وتقسم المنصة الدروس على الأيام حسب المستويات المفتوحة.</p></div>
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">مختبر السمع</div><a class="btn btn-sm btn-ghost" href="#/listen">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — والسمع هنا ليس من امتحان telc.</p>
     </div>
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">القراءة</div><a class="btn btn-sm btn-ghost" href="#/read">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">نصوص الموقع فقرة فقرة، والترجمة تُفتح حين تحتاجها، ثم أسئلة من مفردات النص نفسه.</p>
     </div>
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">الكتابة</div><a class="btn btn-sm btn-ghost" href="#/write">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">مهام Schreiben كلها في صفحة واحدة: مسودة محفوظة في متصفحك، عدّاد كلمات وجمل، نموذج للمقارنة، وقائمة تحقق بيدك.</p>
     </div>
-    ${D.getLang()==='de'?`<div class="card card-pad" style="margin-top:1rem">
+    ${D.getLang()==='de'?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">قصص قصيرة بالألمانية بترجمة عربية ومفردات، كل واحدة مع فيلمها.</p>
     </div>`:''}
@@ -324,7 +324,7 @@ function renderPlan(plan,lessons){
   const today=todayStr();
   const next=plan.schedule.find(x=>x.date>=today);
   const doneIds=new Set(Object.keys(store.s.lessons));
-  return `<div class="card card-pad" style="margin-top:1rem">
+  return `<div class="card card-pad" style="margin-top:var(--sp-5)">
     <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
       <div class="h4">خطتك</div>
       <div class="row" style="gap:.35rem"><span class="chip">${plan.days} أيام/أسبوع</span><span class="chip">${plan.minutes} د/نهار</span>
@@ -337,7 +337,7 @@ function renderPlan(plan,lessons){
         <a href="#/lesson/${l.id}" style="color:#F7F4EC;font-size:.88rem">${esc(l.title)}</a><span class="tiny" style="color:rgba(245,241,230,.5)">${l.minutes} د</span></div>`).join('')}
       <a class="btn btn-primary btn-sm" href="#/lesson/${next.lessons[0].id}">ابدأ</a>
     </div>`:`<p class="small" style="margin-top:.6rem">الخطة كاملة ولا وصلتي للهدف. ${doneIds.size}/${lessons.length} درس مكمل.</p>`}
-    <div class="list-plain" style="margin-top:1rem;max-height:420px;overflow:auto">
+    <div class="list-plain" style="margin-top:var(--sp-5);max-height:420px;overflow:auto">
       ${plan.schedule.slice(0,40).map(x=>`<div class="row-between" style="padding:.45rem 0;border-bottom:1px solid var(--line-2)">
         <span class="small">${fmtDate(x.date)}</span>
         <span class="tiny" style="text-align:end">${x.lessons.map(l=>esc(l.title)).join(' · ')}</span>
@@ -353,7 +353,7 @@ export async function placementPage(){
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">اختبار تحديد المستوى</div><h1 class="h2">${qs.length} سؤال، ${esc(data.range||'من A1 حتى B2')}</h1>
       <p class="lead" style="margin:0">أجب بحسب ما تفهم. لا وقت محدد ولا غش: النتيجة تُظهر لك من أين تبدأ.</p></div>
-    <div class="bar" style="margin-bottom:1rem"><i id="pbar" style="width:0%"></i></div>
+    <div class="bar" style="margin-bottom:var(--sp-5)"><i id="pbar" style="width:0%"></i></div>
     <div id="stage"></div>
   </div>`,{active:'me'});
   return {html,mount:(el)=>{
@@ -398,7 +398,7 @@ export async function placementPage(){
         <div class="big" style="font-family:var(--f-disp)">${rec.toUpperCase()}</div>
         <p style="color:rgba(247,244,236,.94);margin:.3rem 0 0">${label[rec]} · ${totalOk} من ${ans.length} صحيح</p>
       </div>
-      <div class="card card-pad" style="margin-top:1rem">
+      <div class="card card-pad" style="margin-top:var(--sp-5)">
         <div class="h4">التفصيل</div>
         <div class="skill-list" style="margin-top:.5rem">
           ${lv.map(l=>`<div class="skill"><span>${l.toUpperCase()}</span><div class="bar"><i style="width:${sc[l].n?Math.round(sc[l].ok/sc[l].n*100):0}%"></i></div><span class="v num">${sc[l].ok}/${sc[l].n}</span></div>`).join('')}
@@ -442,7 +442,7 @@ export async function premiumPage(){
       <div class="note">الدفع لا يقع على الموقع: لا نطلب منك بطاقة هنا، ولا يخصم الموقع أي مبلغ. يُتفق عليه في واتساب بإحدى طريقتين: تحويل بنكي إلى CIH، أو بطاقة Mastercard.</div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">على ماذا يذهب الدعم</div>
       <ul class="list-plain" style="margin-top:.4rem">
         <li><span class="ic">•</span><span>استضافة الموقع والنطاق، حتى يبقى مفتوحاً للجميع.</span></li>
@@ -452,12 +452,12 @@ export async function premiumPage(){
       <p class="small" style="margin:.6rem 0 0">ولا يشتري الدعم شيئاً مقفلاً: من لم يدفع يرى ما يرى من دفع.</p>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">شكراً</div>
       <p class="small" style="margin:.4rem 0 0">لا يوجد داعمون بعد، فهذا القسم فارغ اليوم. وأول من يدعم يُكتب اسمه هنا إن أراد، أو يبقى الدعم بلا اسم.</p>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">ما لن نقوله</div>
       <ul class="list-plain" style="margin-top:.4rem">
         <li><span class="ic">•</span><span>لا شهادة معتمدة من telc: تلك لا تُؤخذ إلا من مركز امتحان رسمي.</span></li>
@@ -510,7 +510,7 @@ export async function certPage(level){
         وليست شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، ولا تُغني عن امتحان telc الرسمي.
       </div>
     </div>
-    <div class="row no-print" style="gap:.5rem;justify-content:center;margin-top:1rem;flex-wrap:wrap">
+    <div class="row no-print" style="gap:.5rem;justify-content:center;margin-top:var(--sp-5);flex-wrap:wrap">
       ${ok?`<button class="btn btn-navy" onclick="window.print()">اطبع أو أرسل PDF</button>`:`<a class="btn btn-primary" href="#/learn/${lv.id}">أكمل الدروس (${pct}% حتى الآن)</a>`}
       <a class="btn btn-ghost" href="#/me">ارجع</a>
     </div>

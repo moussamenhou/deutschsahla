@@ -29,7 +29,7 @@ const H=()=>{if(!Array.isArray(store.s.examHistory))store.s.examHistory=[];retur
 function histCard(exams){
   const h=H();
   const titleOf=id=>{const x=(exams||[]).find(y=>y.id===id);return (x&&x.title)||((h.find(r=>r.id===id)||{}).title)||id;};
-  if(!h.length)return `<div class="card card-pad" style="margin-top:1rem">
+  if(!h.length)return `<div class="card card-pad" style="margin-top:var(--sp-5)">
     <div class="h4">سجل المحاولات</div>
     <p class="small" style="margin:.35rem 0 0">لم تخض امتحاناً بعد. كل محاولة تُسجَّل هنا بتاريخها ونقاطها ووقت انتهائها، ليكون عندك ما تقارن به بدل أن تتذكّر.</p>
   </div>`;
@@ -47,7 +47,7 @@ function histCard(exams){
       <div class="tiny">آخر: <b class="num">${lastRun.points}/${lastRun.pointsMax}</b>${d!=null?` <span style="color:${d>0?'var(--ok)':(d<0?'var(--err)':'var(--muted)')}">${d>0?'+':''}${d}</span>`:''}</div>
     </div>`;
   }).join('');
-  return `<div class="card card-pad" style="margin-top:1rem">
+  return `<div class="card card-pad" style="margin-top:var(--sp-5)">
     <div class="row-between"><div class="h4">سجل المحاولات</div><span class="chip">${h.length} ${h.length===1?'محاولة':'محاولات'} محفوظة</span></div>
     <div class="ex-hlist">${rows}</div>
     <details style="margin-top:.7rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">كل المحاولات (${last.length} الأحدث)</summary>
@@ -71,7 +71,7 @@ export async function examIndex(){
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   return shell(`<div class="page">
-    <a class="callout" href="#/trainer" style="display:block;margin-bottom:1rem">
+    <a class="callout" href="#/trainer" style="display:block;margin-bottom:var(--sp-5)">
       <div class="h4">تدريب على جزء واحد</div>
       <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p>
       <span class="btn btn-primary btn-sm">افتح التدريب ${ICON.arrow}</span>
@@ -79,7 +79,7 @@ export async function examIndex(){
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
-    <div class="card card-pad" style="margin-bottom:1rem;border-color:rgba(216,166,43,.4)">
+    <div class="card card-pad" style="margin-bottom:var(--sp-5);border-color:rgba(216,166,43,.4)">
       <div class="h4">ما هذه الصفحة وما ليست</div>
       <ul class="list-plain" style="margin-top:.45rem">
         <li><span class="ic">•</span><span>هذه نماذج كتبناها بأنفسنا على بنية امتحانات telc: الأجزاء، والوقت، والنقاط. وليست أوراق امتحان رسمية، ولا تُشترى من telc ولا تُنسب إليها.</span></li>
@@ -112,7 +112,7 @@ export async function examIndex(){
       ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' · ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
     </div>
     ${histCard(e.exams)}
-    <p class="tiny" style="margin-top:1.2rem">${esc(e.notice)}</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
 }
 
@@ -169,7 +169,7 @@ function mountExam(el,ex,run){
     el.querySelectorAll('#pnav button').forEach((b,i)=>{b.classList.toggle('on',i===cur);});
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
-    let h=`<div class="card card-pad" style="margin-top:1rem"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} نقطة</span>`:''}</div>
+    let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} نقطة</span>`:''}</div>
       <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} دقيقة لهذا الجزء`:''}</p>`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
@@ -178,7 +178,7 @@ function mountExam(el,ex,run){
       h+=p.questions.map((q,qi)=>{
         const k=p.id+':'+qi;
         const prev=qi>0?p.questions[qi-1].teil:null;
-        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:1rem;color:var(--gold)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
+        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
@@ -313,7 +313,7 @@ export async function examResult(id){
         <span class="chip">${esc(rec.at)}</span>
       </div>
     </div>
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">التفصيل حسب الجزء</div>
       <div class="skill-list">
         ${Object.entries(rec.parts).map(([k,v])=>v.self?`<div class="skill"><span>${partLabel(k)}</span>
@@ -337,13 +337,13 @@ export async function examResult(id){
       ${Object.entries(rec.parts).filter(([,v])=>v.self).map(([k])=>`<label class="wr-ci" style="padding:.35rem 0">
         <input type="checkbox" data-self="${esc(ex.id)}:${esc(k)}" ${(store.s.examSelf||{})[ex.id+':'+k]?'checked':''}>
         <span>قارنت ${partLabel(k)} بنموذج الجواب وتحققت منه بنفسي.</span></label>`).join('')}`:''}
-      <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
+      <div class="row" style="gap:.5rem;margin-top:var(--sp-5);flex-wrap:wrap">
         <a class="btn btn-sm btn-primary" href="#/exam/${ex.id}">أعد الامتحان</a>
         <a class="btn btn-sm btn-ghost" href="#/learn">ارجع للدروس</a>
         <a class="btn btn-sm btn-ghost" href="#/me">شاهد التقدم</a>
       </div>
     </div>
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">مراجعة الأجوبة</div>
       <p class="tiny" style="margin:.2rem 0 .6rem">نموذج ألمانيتي على بنية telc الرسمية، لكنه ليس ورقة امتحان من telc. والأسئلة كلها مكتوبة عندنا.</p>
       ${ex.parts.filter(p=>p.type==='mcq'||p.type==='listen').map(p=>`<div style="margin-top:.9rem">

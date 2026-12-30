@@ -74,7 +74,7 @@ export async function cardsHub(){
     <div class="rv-goalbar"><i style="width:${goalPct}%"></i></div>
 
     ${left?`<div class="card card-pad rv-start">
-      <div class="row-between" style="gap:1rem;flex-wrap:wrap">
+      <div class="row-between" style="gap:var(--sp-5);flex-wrap:wrap">
         <div>
           <div class="h3">${num(left)} كلمة</div>
           <div class="tiny">${num(dueLeft)} مستحقة · ${num(newLeft)} جديدة · ${num(st.known)} متقنة من ${num(st.total)}</div>
@@ -92,7 +92,7 @@ export async function cardsHub(){
         <a href="#/cards/progress"><span>${ICON.chart}</span><b>شاهد التقدم</b><span>كم عرفت</span></a>
       </div>
     </div>
-    <p class="tiny center" style="margin-top:1rem">غدا: ${num(tomorrowDue())} كلمة مستحقة</p>`}
+    <p class="tiny center" style="margin-top:var(--sp-5)">غدا: ${num(tomorrowDue())} كلمة مستحقة</p>`}
   </div>`,{active:'cards'});
   return html;
 }
@@ -160,7 +160,7 @@ export async function reviewPage(){
           <div><b class="num">${num(store.s.streak.count||0)}</b><span>أيام متتالية</span></div>
           <div><b class="num">${num(dueTmr)}</b><span>غدا</span></div>
         </div>
-        <div class="rv-goalbar" style="margin-top:1rem"><i style="width:${pct}%"></i></div>
+        <div class="rv-goalbar" style="margin-top:var(--sp-5)"><i style="width:${pct}%"></i></div>
         <p class="tiny" style="margin-top:.4rem">الهدف: ${num(day.done||0)}/${num(c2.goal)} كلمة اليوم</p>
         <div class="row" style="gap:.5rem;justify-content:center;margin-top:1.1rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/cards">رجع للبطاقات</a>
@@ -317,7 +317,7 @@ export async function vocabProgress(){
     </div>
 
     <div class="card card-pad rv-total">
-      <div class="row-between" style="gap:1rem">
+      <div class="row-between" style="gap:var(--sp-5)">
         <div>
           <div class="rv-big"><b class="num">${num(mastered)}</b><span class="tiny"> / ${num(deck.unique)} كلمة</span></div>
           <div class="tiny">كلمة متقنة من أصل ${num(deck.unique)} في القاموس والدروس · ${num(day.done||0)} جواب اليوم</div>

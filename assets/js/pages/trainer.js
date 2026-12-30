@@ -137,7 +137,7 @@ export async function trainerIndex() {
       </div>
     </div>
 
-    ${weakest.length ? `<div class="card card-pad" style="margin-top:1rem">
+    ${weakest.length ? `<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">${scores.length >= 3 ? 'أضعف أجزائك الآن' : 'آخر نتائجك'}</div><a class="tiny" href="#/me" style="color:var(--gold);font-weight:700">تقدمي</a></div>
       <div class="skill-list" style="margin-top:.6rem">
         ${weakest.map(w => `<a class="skill tr-weak" href="#/trainer/${w.level}/${w.part}">
@@ -146,9 +146,9 @@ export async function trainerIndex() {
           <span class="v num">${Math.round(w.pct)}%</span></a>`).join('')}
       </div>
       <p class="tiny" style="margin:.6rem 0 0">${scores.length >= 3 ? 'الترتيب على آخر نتيجة في كل جزء. اضغط على واحد وابدأ تدريباً.' : 'أنجز تدريبات على 3 أجزاء أو أكثر، ثم تُظهر لك هذه المساحة أضعفها بالترتيب.'}</p>
-    </div>` : `<div class="soon-box" style="margin-top:1rem"><h3>${ICON.target} لم تُنجز أي تدريب بعد</h3><p>أنجز أول تدريب على جزء واحد، ثم تمتلئ هذه المساحة بالنتائج وبالأجزاء التي تحتاج تدريباً.</p></div>`}
+    </div>` : `<div class="soon-box" style="margin-top:var(--sp-5)"><h3>${ICON.target} لم تُنجز أي تدريب بعد</h3><p>أنجز أول تدريب على جزء واحد، ثم تمتلئ هذه المساحة بالنتائج وبالأجزاء التي تحتاج تدريباً.</p></div>`}
 
-    <div class="level-ladder" style="margin-top:1.4rem">
+    <div class="level-ladder" style="margin-top:var(--sp-6)">
       ${Object.entries(data.levels).map(([lid, L]) => {
         const parts = L.parts;
         const st = parts.map(p => partStat(lid, p.id)).filter(Boolean);
@@ -168,7 +168,7 @@ export async function trainerIndex() {
       }).join('')}
     </div>
 
-    <p class="tiny" style="margin-top:1.2rem">${esc(data.notice)}</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">${esc(data.notice)}</p>
   </div>`, {active: 'exam'});
 }
 
@@ -218,7 +218,7 @@ export async function trainerLevel(lid) {
       </div>`).join('')}
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">كيف يعمل التدريب</div>
       <ul class="list-plain" style="margin-top:.5rem">
         <li><span class="ic">1</span><span>كل تدريب من 5 إلى 10 أسئلة (أو 1 إلى 3 مهام في الكتابة والمحادثة)، مختارة عشوائياً من البنك.</span></li>
@@ -430,7 +430,7 @@ function mountRun(el, ctx) {
 
   const itemHTML = (it, n, answered, shown) => {
     const a = state.answers[it.id];
-    return `<div class="card card-pad tr-item" style="margin-top:1rem">
+    return `<div class="card card-pad tr-item" style="margin-top:var(--sp-5)">
       <div class="row-between" style="gap:.4rem;flex-wrap:wrap">
         <div class="row" style="gap:.4rem">
           ${it.teil ? `<span class="chip">Teil ${it.teil}${it.teilTitle ? ' · ' + esc(cleanTeil(it.teilTitle)) : ''}</span>` : ''}
@@ -496,7 +496,7 @@ function mountRun(el, ctx) {
     const checks = state.self[it.id] || [];
     const done = checks.filter(Boolean).length;
     const isWrite = part.type === 'write';
-    return `<div class="card card-pad tr-item" style="margin-top:1rem">
+    return `<div class="card card-pad tr-item" style="margin-top:var(--sp-5)">
       <div class="row-between" style="gap:.4rem;flex-wrap:wrap">
         <div class="row" style="gap:.4rem">
           ${it.teil ? `<span class="chip">Teil ${it.teil}</span>` : ''}
@@ -657,7 +657,7 @@ export async function trainerResult(lid, pt) {
       </div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.4rem">
         <div class="h4">ما فاتك</div>
         <span class="tiny">${missed.length ? `${missed.length} من ${rec.n}` : 'ولا واحد'}</span>
@@ -680,7 +680,7 @@ export async function trainerResult(lid, pt) {
       ${missed.length ? `<p class="tiny" style="margin:.6rem 0 0">الأسئلة التي فاتتك تعود في تدريبات أخرى، لأن البنك يُخلط في كل مرة.</p>` : ''}
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">أضعف الأجزاء · ${LEVEL_AR[lid]}</div>
       <div class="skill-list" style="margin-top:.6rem">
         ${L.parts.map(p => {
@@ -698,13 +698,13 @@ export async function trainerResult(lid, pt) {
       : `<p class="small" style="margin:.7rem 0 0">تدرّبت حتى الآن على ${scoredHere === 1 ? 'جزء واحد فقط' : 'هذا الجزء فقط'} في ${LEVEL_AR[lid]}. أنجز تدريباً على جزء آخر لتظهر لك المقارنة، ولتعرف أي جزء يحتاج عملاً.</p>`}
     </div>
 
-    <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
+    <div class="row" style="gap:.5rem;margin-top:var(--sp-5);flex-wrap:wrap">
       <a class="btn btn-primary" href="#/trainer/${lid}/${pt}">أعد نفس الجزء</a>
       <a class="btn btn-ghost" href="#/trainer/${lid}">جزء آخر</a>
       <a class="btn btn-ghost" href="#/exam/${L.examId}">النموذج الكامل</a>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">كل الأجوبة</div>
       <div class="tr-review">
         ${rec.items.map((m, i) => {

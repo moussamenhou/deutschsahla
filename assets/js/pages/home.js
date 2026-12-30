@@ -6,15 +6,22 @@ import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
 export default async function home(){
-  const [st,c,site,l1,ex,man]=await Promise.all([D.stats(),D.course(),D.site(),D.lessons('a1-m01'),D.exams(),loadAudioManifest()]);
-  const examLevels=[...new Set((ex.exams||[]).map(x=>String(x.level).toUpperCase()))];
+  /* critical path: the course and the site only. stats() alone pulls the whole
+     dictionary, every exam paper and all 120 lesson files, and the audio manifest
+     is another 412KB - none of that belongs in the way of the first screen. */
+  const [c,site,l1]=await Promise.all([D.course(),D.site(),D.lessons('a1-m01')]);
+  const st={lessons:'…',vocab:'…',exercises:'…',words:'…',exams:'…',minutes:0};
+  const examLevels=[];
   const lv=c.levels;
   const ready=lv.filter(x=>x.status==='ready');
   const soon=lv.filter(x=>x.status!=='ready');
   const lvNames=a=>a.map(x=>x.name).join(' · ');
+  /* the exam count and its level list are filled after the first paint */
+  const examsLabel=n=>n==='…'?'…':(n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
+  const levelsLabel=()=>examLevels.length?' ('+examLevels.join(' · ')+')':'';
   const les=l1.lessons[0];
   const demo=les.dialog.slice(0,3);
-  const audioCount=man?Object.keys(man).length:0;
+  const audioCount='…';
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
   /* the number as he writes it: international form, shown, not only behind the link */
   const NUM=`+${site.whatsapp}`;
@@ -80,7 +87,7 @@ export default async function home(){
       </div>`:''}
       <div class="dp-foot">
         <span class="pip"></span>
-        <span>${st.lessons} درس · ${audioCount} ملف صوتي</span>
+        <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${audioCount}</span> ملف صوتي</span>
         <a class="go" href="#/lesson/a1-m01-l1">افتح الدرس ${ICON.arrow}</a>
       </div>
     </div>
@@ -88,10 +95,10 @@ export default async function home(){
 </section>
 
 <div class="stats-strip"><div class="wrap">
-  <div><b class="num">${st.lessons}</b><span>درس مكتوب كامل</span></div>
-  <div><b class="num">${st.vocab}</b><span>كلمة بالنطق الألماني</span></div>
-  <div><b class="num">${st.exercises}</b><span>سؤال وتمرين</span></div>
-  <div><b class="num">${Math.round(st.minutes/60)}</b><span>ساعة محتوى</span></div>
+  <div><b class="num" data-st="lessons">${st.lessons}</b><span>درس مكتوب كامل</span></div>
+  <div><b class="num" data-st="vocab">${st.vocab}</b><span>كلمة بالنطق الألماني</span></div>
+  <div><b class="num" data-st="exercises">${st.exercises}</b><span>سؤال وتمرين</span></div>
+  <div><b class="num" data-st="hours">${Math.round(st.minutes/60)}</b><span>ساعة محتوى</span></div>
 </div></div>
 
 <section class="sect"><div class="wrap">
@@ -133,8 +140,8 @@ export default async function home(){
       </div>
       <div class="r"><button class="btn btn-sm btn-ghost" data-reveal="${i}">الترجمة</button></div>
     </div>`).join('')}
-    <div class="row-between" style="margin-top:1.2rem;flex-wrap:wrap;gap:.6rem">
-      <span class="tiny">هذه ${demo.length} جمل من أصل ${st.lessons} درساً. والباقي في المسار.</span>
+    <div class="row-between" style="margin-top:var(--sp-5);flex-wrap:wrap;gap:.6rem">
+      <span class="tiny">هذه ${demo.length} جمل من أصل <span data-st="lessons">${st.lessons}</span> درساً. والباقي في المسار.</span>
       <a class="btn btn-sm btn-primary" href="#/lesson/a1-m01-l1">افتح الدرس كامل ${ICON.arrow}</a>
     </div>
   </div>
@@ -159,10 +166,10 @@ export default async function home(){
     <p>لن نبيعك شيئاً غير موجود. هذا ما يعمل اليوم، وهذا ما سيُضاف.</p></div>
   <div class="honest rv">
     <div class="honest-card now"><h3>${ICON.check} متوفر الآن، مجاناً</h3><ul>
-      <li>${st.lessons} درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
-      <li>قاموس ${st.words} كلمة بالنطق الألماني</li>
+      <li><span data-st="lessons">${st.lessons}</span> درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
+      <li>قاموس <span data-st="words">${st.words}</span> كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
-      <li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')} بمؤقت${examLevels.length?` (${examLevels.join(' · ')})`:''} بنماذج جواب</li>
+      <li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span> بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
       <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، وليست من telc)</li>
     </ul></div>
@@ -184,7 +191,7 @@ export default async function home(){
     <div class="plan">
       <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (${st.lessons} درساً في ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' · ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${st.words}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
       <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
       <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
     </div>
@@ -242,6 +249,23 @@ export default async function home(){
   /* the landing page is the screen he opens first, so it carries the same bar:
      without it the entry screen has no navigation at all */
   return {html:`<main id="main">${html}</main>${tabbar('home')}`,mount:(el)=>{
+    /* the numbers the first screen does not need are fetched after it is painted:
+       dictionary, exam papers, audio manifest - about 800KB that used to sit in
+       front of the hero */
+    const fill=()=>{
+      Promise.all([D.stats(),D.exams(),loadAudioManifest()]).then(([s2,e2,man])=>{
+        const set=(k,v)=>{el.querySelectorAll(`[data-st="${k}"]`).forEach(n=>{n.textContent=v;});};
+        set('lessons',s2.lessons);set('vocab',s2.vocab);set('exercises',s2.exercises);
+        set('hours',Math.round(s2.minutes/60));set('words',s2.words);
+        const n=(e2.exams||[]).length;
+        set('exams',n);
+        set('examsLabel',n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
+        const lvls=[...new Set((e2.exams||[]).map(x=>String(x.level).toUpperCase()))];
+        set('examLevels',lvls.length?' ('+lvls.join(' · ')+')':'');
+        set('audio',man?Object.keys(man).length:0);
+      }).catch(()=>{});
+    };
+    if('requestIdleCallback' in window)requestIdleCallback(fill,{timeout:1200});else setTimeout(fill,300);
     /* the hero exercise answers itself — the product, working */
     const q=el.querySelector('#dpq');
     if(!q)return;

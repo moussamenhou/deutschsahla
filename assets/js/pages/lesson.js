@@ -190,10 +190,10 @@ export default async function lessonPage(idIn){
           </div>
           <button class="btn btn-primary" id="finishBtn">${done?'سجّل مراجعة':'أنهِ الدرس'} ${ICON.arrow}</button>
         </div>
-        <div id="doneBox" hidden style="margin-top:1rem"></div>
+        <div id="doneBox" hidden style="margin-top:var(--sp-5)"></div>
       </section>
 
-      <div class="card card-pad" style="margin-top:1.2rem">
+      <div class="card card-pad" style="margin-top:var(--sp-5)">
         <div class="row-between" style="gap:.5rem;flex-wrap:wrap">
           <div style="min-width:0">
             <div class="h4">ترجم حوار هذا الدرس</div>

@@ -26,7 +26,7 @@ export async function readShelf(){
   return shell(`<div class="page">
     <div class="page-head"><div class="kicker">القراءة</div><h1 class="h2">نصوص للقراءة</h1>
       <p class="lead" style="margin:0">${films.length} نصاً من قصص الموقع نفسه. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
-    <div class="stat-grid" style="margin-top:1rem">
+    <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">نصوص</div><b>${films.length}</b><div class="sub">${done} منها قرأتها</div></div>
       <div class="stat"><div class="k">كلمات</div><b>${words}</b><div class="sub">في كل النصوص</div></div>
       <div class="stat"><div class="k">الوقت</div><b>${mins(words)}</b><div class="sub">دقيقة لقراءتها كلها</div></div>
@@ -40,7 +40,7 @@ export async function readShelf(){
           <div class="tiny" style="margin-top:.45rem">${w} كلمة · ${mins(w)} دقيقة · ${(f.vocab||[]).length} مفردة</div>
         </a>`;}).join('')}
     </div>
-    <p class="tiny" style="margin-top:1rem">هذه نصوص القصص التي على الموقع، لا نصوص امتحان. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">هذه نصوص القصص التي على الموقع، لا نصوص امتحان. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
   </div>`,{active:'learn'});
 }
 
@@ -80,7 +80,7 @@ export async function readText(id){
         <div class="rd-ar" id="rd-ar-${i}" hidden>${esc(b.ar||'')}</div>
       </div>`).join('')}
     </div>
-    ${vocab.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${vocab.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">مفردات هذا النص</div>
       <div class="rd-vocab">
         ${vocab.map(v=>`<div class="rd-vrow">
@@ -94,7 +94,7 @@ export async function readText(id){
         </div>`).join('')}
       </div>
     </div>`:''}
-    ${qs.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${qs.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">هل فهمت النص؟</div><span class="chip">${qs.length} أسئلة من مفردات النص</span></div>
       <p class="tiny" style="margin:.3rem 0 .7rem">كل سؤال عن كلمة وردت في هذا النص. والأسئلة من مفرداته، لا من خارجها.</p>
       <div id="rd-check">
@@ -104,8 +104,8 @@ export async function readText(id){
         </div>`).join('')}
       </div>
       <div id="rd-out" hidden></div>
-    </div>`:`<div class="card card-pad" style="margin-top:1rem"><p class="small" style="margin:0">هذا النص لا يحمل مفردات كافية لبناء أسئلة عليه، فلا نضع أسئلة من خارج النص.</p></div>`}
-    <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+    </div>`:`<div class="card card-pad" style="margin-top:var(--sp-5)"><p class="small" style="margin:0">هذا النص لا يحمل مفردات كافية لبناء أسئلة عليه، فلا نضع أسئلة من خارج النص.</p></div>`}
+    <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-5)">
       <a class="btn btn-primary" href="#/read">نص آخر</a>
       <a class="btn btn-ghost" href="#/stories/${esc(f.id)}">شاهد القصة</a>
     </div>

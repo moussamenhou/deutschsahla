@@ -183,6 +183,8 @@ export async function render(){
        animation after that render, leaving the classes that carry the layout */
     setTimeout(()=>{document.querySelectorAll('.hero-in>*,.stats-strip').forEach(el=>{el.style.setProperty('animation','none','important')});},1300);
     if(out&&out.mount)currentCleanup=await out.mount(app)||null;
+    /* the first real screen is on the glass: the splash may go now */
+    try{if(!window.__almanitiReady){window.__almanitiReady=true;window.dispatchEvent(new CustomEvent('almaniti:ready'));}}catch(e){}
     syncScroll();
     watchReveals(app);
   }catch(err){

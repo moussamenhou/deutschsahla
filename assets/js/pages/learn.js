@@ -35,7 +35,7 @@ export async function learnIndex(landing){
       <div class="kicker">منهج telc · ${c.levels.length>1?`${c.levels[0].name} → ${lastLv}`:`${c.levels[0].name}`} · بالعربية</div>
       <h1 class="h2">${esc(site.tagline)}</h1>
       <p class="lead" style="margin:0">دروس مكتوبة كاملة، وقاموس، وبطاقات مفردات، وتمارين سمع — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
-      <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+      <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-5)">
         <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">ابدأ مجاناً الآن ${ICON.arrow}</a>
         <a class="btn btn-ghost" href="#/placement">اختبار تحديد المستوى</a>
       </div>
@@ -69,7 +69,7 @@ export async function learnIndex(landing){
       </div>
     </div>
 
-    <div class="level-ladder" style="margin-top:1.2rem">
+    <div class="level-ladder" style="margin-top:var(--sp-5)">
       ${c.levels.map(lv=>{
         const d=levelDone(lv.id,c.modules);
         const p=d.total?Math.round(d.done/d.total*100):0;
@@ -122,7 +122,7 @@ export async function levelPage(level){
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
     </div>
-    ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:1.2rem">
+    ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:var(--sp-5)">
       <h3>${ICON.lock} هذا المستوى قيد التحضير</h3>
       <p>الوحدات والدروس مبنية، لكن المحتوى لم يُكتب بعد. والمستويات المفتوحة الآن: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
       ${c.levels.filter(x=>x.status==='ready').slice(0,1).map(x=>`<a class="btn btn-sm btn-primary" href="#/learn/${x.id}" style="margin-top:.7rem">دخل لـ ${x.name}</a>`).join('')}

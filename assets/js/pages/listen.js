@@ -92,7 +92,7 @@ export async function listenIndex(){
       </div>
     </div>
 
-    <div class="ls-settings card card-pad" style="margin-top:1rem">
+    <div class="ls-settings card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div><div class="h4">المستوى</div><div class="tiny">الجمل والمفردات التي ستسمعها في الجلسة.</div></div>
         <div class="ls-chips" data-level-group>${levels.map(x=>`<button type="button" data-lv="${x}" class="${x===level?'on':''}">${lvLabel(x)}</button>`).join('')}</div>
@@ -119,7 +119,7 @@ export async function listenIndex(){
       </a>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
         <div class="h4">ما فاتك</div>
         <span class="chip ${weak.length?'chip-gold':''}">${weak.length} عنصر · ${ww.length} كلمة</span>
@@ -142,7 +142,7 @@ export async function listenIndex(){
       </div>`:`<div class="dict-empty" style="padding:1.2rem .5rem">لا شيء هنا بعد. وحين تكمل أول جلسة، تظهر هنا الكلمات التي فاتتك.</div>`}
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">قواعد الإعادة، بصراحة</div>
       <ul class="list-plain" style="margin-top:.5rem">
         <li><span class="ic">1</span><span>استماع أول + إعادة واحدة <b>عاديين</b>، ولا يُحتسبان ضدك.</span></li>
@@ -152,7 +152,7 @@ export async function listenIndex(){
       </ul>
     </div>
 
-    ${l.hist.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${l.hist.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">آخر الجلسات</div><span class="tiny">${l.hist.length}</span></div>
       <div class="ls-hist">${l.hist.slice(0,6).map(h=>`<div class="ls-hist-row">
         <span class="chip">${MODE[h.mode]?MODE[h.mode].name:h.mode}</span>
@@ -523,7 +523,7 @@ export async function listenResult(){
       </div>
     </div>
 
-    <div class="card card-pad" style="margin-top:1rem">
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
         <div class="h4">${missed.length?'ما فاتك الآن':'ولا حتى جملة ما فاتتك'}</div>
         ${missed.length?`<span class="chip chip-gold">${missed.length} عنصر · ${words.length} كلمة</span>`:`<span class="chip chip-ok">كلشي تسمع</span>`}
@@ -546,7 +546,7 @@ export async function listenResult(){
       :`<p class="small" style="margin:.3rem 0 .7rem">${slow.length?'لكن كانت عناصر سمعتها 3 مرات أو أكثر، وهذه سُجّلت للمراجعة لأن الأذن لم تلتقطها من أول مرة.':'كل عنصر سمعته من أول مرة أو بإعادة واحدة. جيد.'}</p>`}
     </div>
 
-    ${slow.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${slow.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">صحيح، لكنه ثقيل على السمع</div>
       <p class="small" style="margin:.3rem 0 .6rem">هذه أجبت فيها صحيحاً، لكن بعد 3 استماعات أو أكثر — سُجّلت للمراجعة.</p>
       <div class="ls-review">${slow.map(x=>`<div class="ls-rev-row">
@@ -560,7 +560,7 @@ export async function listenResult(){
       </div>`).join('')}</div>
     </div>`:''}
 
-    ${revealed.length?`<div class="card card-pad" style="margin-top:1rem">
+    ${revealed.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">قرأتها لا سمعتها</div><span class="chip chip-err">${revealed.length} عنصر</span></div>
       <p class="small" style="margin:.3rem 0 .6rem">فتحت النص قبل أن تجيب في هذه العناصر، فلم تُحتسب في السماع. والقراءة مع الصوت طريقة صحيحة للتعلّم، لكنها ليست قياساً للأذن.</p>
       <div class="ls-words">${revealed.slice(0,8).map(x=>`<button class="chip de" data-lplay="${esc(x.de)}">${ICON.speaker} ${esc(x.de)}</button>`).join('')}</div>
