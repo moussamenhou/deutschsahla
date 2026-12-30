@@ -28,12 +28,11 @@ const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19
 /* the exam tab follows the language: English has its A1 check, French has the placement
    (no French mock exams yet), German keeps the telc exam centre. */
 /* French mode: a section that still only carries German content says so on the page, in
-   Darija, and points back to what does work in French. Nothing is removed from the nav. */
+   Darija, and points back to what does work in French. Nothing is removed from the nav.
+   Cards, the games and the listening lab are French now, so they are not on this list:
+   a notice stays here only while the section behind it is German-only. */
 const FR_DE_ONLY={
-  cards:'البطاقات مازال ما عمّرناهاش بالفرنسية: البطاقات اللي هنا مفردات ألمانية.',
   trainer:'التدريب على الامتحان مازال بالألمانية: ما كاينش دريل فرنسي دابا.',
-  play:'الألعاب كتخدم بمفردات ألمانية: مازال ما زدناش ألعاب فرنسية.',
-  listen:'مختبر السمع مازال بالألمانية: ما كاينش صوت فرنسي هنا دابا.',
   stories:'القصص والأفلام مازال بالألمانية: ما كاينش فيلم فرنسي دابا.',
   speak:'النطق مازال بالجمل الألمانية: ما كاينش تمرين نطق فرنسي دابا.',
   exam:'الامتحانات التجريبية مازال بالألمانية (telc): ما كاينش نموذج فرنسي دابا.'

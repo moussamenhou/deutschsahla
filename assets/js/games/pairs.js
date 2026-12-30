@@ -1,7 +1,7 @@
 /* Almaniti — game 1: matching pairs (German word vs Arabic meaning, against the clock) */
 import {esc} from '../core.js';
 import {shell} from '../ui.js';
-import {words,pairPool} from './bank.js';
+import {words,pairPool,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,fmt,mmss,byId} from './kit.js';
 
 const PAIRS=6,ROUND=75;
@@ -35,9 +35,9 @@ export default function pairsGame(){
             <span class="tiny">صحيح <span class="num" data-ok>0</span> · خطأ <span class="num" data-bad>0</span></span></div>
           <div class="gx-board">${board.map((t,j)=>`
             <button class="gx-tile" data-j="${j}" data-p="${t.p}">
-              ${t.side==='de'?`<span class="de" lang="de">${esc(t.text)}</span>`:`<span class="gx-ar">${esc(t.text)}</span>`}
+              ${t.side==='de'?`<span class="de" lang="${latLang()}">${esc(t.text)}</span>`:`<span class="gx-ar">${esc(t.text)}</span>`}
             </button>`).join('')}</div>
-          <p class="gx-hint">اضغط على الكلمة الألمانية ومعناها. الزوج الصحيح كيبقى محلول.</p>`;
+          <p class="gx-hint">اضغط على الكلمة ${latLang()==='fr'?'الفرنسية':'الألمانية'} ومعناها. الزوج الصحيح كيبقى محلول.</p>`;
 
         const tilesEl=[...stage.querySelectorAll('.gx-tile')];
         const pairN=stage.querySelector('[data-pairs]');

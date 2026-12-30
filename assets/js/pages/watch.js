@@ -10,7 +10,7 @@
 import {ICON,esc,loadAudioManifest,audioUrl,toast} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
-import {srs,addCard,hasCard,removeCard,keyOf} from '../srs.js';
+import {srs,addCard,hasCard,removeCard,keyOf,setSrsLang} from '../srs.js';
 import {buildIndex,lookup,bare,article} from '../words.js';
 
 const PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>';
@@ -22,7 +22,7 @@ const CLOSE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 let IDX=null;
 async function wordIndex(){
   if(IDX)return IDX;
-  const [deck,st]=await Promise.all([D.vocab(),D.stories()]);
+  const [deck,st]=await Promise.all([D.vocabFor('de'),D.stories()]);
   const extra=[];
   for(const f of st.films||[])for(const v of f.vocab||[]){
     if(v&&v.de)extra.push({...v,fromFilm:f.id});
@@ -49,6 +49,9 @@ function lineHTML(de,hl){
 }
 
 export async function watchPage(id){
+  /* the films are German, so this page reads the German deck and writes German
+     cards even while the interface is in French */
+  setSrsLang('de');
   const [st,ix]=await Promise.all([D.stories(),wordIndex()]);
   await loadAudioManifest();
   const films=st.films||[];
@@ -354,6 +357,7 @@ export async function watchPage(id){
 
 /* no film id: the shelf, in watch mode */
 export async function watchShelf(){
+  setSrsLang('de');
   const [st,ix]=await Promise.all([D.stories(),wordIndex()]);
   const films=st.films||[];
   const rows=Object.values(srs().w||{});

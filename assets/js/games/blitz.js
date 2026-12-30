@@ -1,11 +1,14 @@
 /* Almaniti — game 4: rapid fire (true or false over vocabulary, articles and plurals) */
 import {esc} from '../core.js';
 import {shell} from '../ui.js';
-import {words,articleOf,bareOf} from './bank.js';
+import {words,articleOf,bareOf,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,byId} from './kit.js';
 
 const ROUND=60;
-const ARTS=['der','die','das'];
+/* German asks der/die/das; French has two genders, so it asks un / une. Only
+   entries that carry one of those articles join the gender round. */
+const arts=()=>latLang()==='fr'?['un','une']:['der','die','das'];
+const artCls=a=>a==='un'?'der':a==='une'?'die':a;
 
 export default function blitzGame(){
   const g=byId('blitz');
@@ -13,8 +16,9 @@ export default function blitzGame(){
     html:shell(`<div class="page page-narrow"><div id="gx"></div></div>`,{active:'play'}),
     async mount(el){
       const stage=el.querySelector('#gx');
+      const ARTS=arts();
       const all=await words();
-      const nouns=all.filter(w=>articleOf(w));
+      const nouns=all.filter(w=>ARTS.includes(articleOf(w)));
       const plurable=nouns.filter(w=>w.pl);
       let stop=null,keyHandler=null;
 
@@ -46,7 +50,7 @@ export default function blitzGame(){
           const {improved,xp}=recordRound('blitz',rec);
           stage.innerHTML=resultCard({id:'blitz',score,right,total,seconds:ROUND,improved,xp,missed:rec.missed,
             extra:bestStreak>=3?`<div class="gx-strip">أطول سلسلة: <b class="num">${bestStreak}</b> صحيح متتابع</div>`:'',
-            note:right>=20?'سرعة وحدة، ودقة. هاد المستوى كيبان فالمحادثة.':(right>=12?'مزيان. الأدوات هي اللي كتحتاج شوية ديال التركيز.':'بالراحة شوية، وخلّي der/die/das هو الأول.')});
+            note:right>=20?'سرعة وحدة، ودقة. هاد المستوى كيبان فالمحادثة.':(right>=12?'مزيان. الأدوات هي اللي كتحتاج شوية ديال التركيز.':(latLang()==='fr'?'بالراحة شوية، وخلّي un/une هو الأول.':'بالراحة شوية، وخلّي der/die/das هو الأول.'))});
         };
 
         const makeItem=()=>{
@@ -54,7 +58,8 @@ export default function blitzGame(){
           if(r<0.46){
             const w=nextNoun();
             const good=articleOf(w);
-            const shown=Math.random()<0.5?good:ARTS.filter(a=>a!==good)[Math.floor(Math.random()*2)];
+            const others=ARTS.filter(a=>a!==good);
+            const shown=Math.random()<0.5||!others.length?good:others[Math.floor(Math.random()*others.length)];
             return {kind:'article',w,shown,truth:shown===good,
               fix:`${good} ${bareOf(w)}`};
           }
@@ -77,12 +82,12 @@ export default function blitzGame(){
           current=makeItem();locked=false;
           const it=current;
           const art=it.kind==='article'
-            ? `<div class="gx-card-q"><span class="art ${it.shown}">${it.shown}</span> <span class="de gx-word" lang="de">${esc(bareOf(it.w))}</span></div>
+            ? `<div class="gx-card-q"><span class="art ${artCls(it.shown)}">${it.shown}</span> <span class="de gx-word" lang="${latLang()}">${esc(bareOf(it.w))}</span></div>
                <div class="gx-card-ask">واش الجنس صحيح؟</div>`
             : it.kind==='plural'
-            ? `<div class="gx-card-q"><span class="de gx-word" lang="de">${esc(it.w.de)}</span></div>
-               <div class="gx-card-ask">الجمع: <span class="de gx-pl" lang="de">${esc(it.shown)}</span> — صحيح؟</div>`
-            : `<div class="gx-card-q"><span class="de gx-word" lang="de">${esc(it.w.de)}</span></div>
+            ? `<div class="gx-card-q"><span class="de gx-word" lang="${latLang()}">${esc(it.w.de)}</span></div>
+               <div class="gx-card-ask">الجمع: <span class="de gx-pl" lang="${latLang()}">${esc(it.shown)}</span> — صحيح؟</div>`
+            : `<div class="gx-card-q"><span class="de gx-word" lang="${latLang()}">${esc(it.w.de)}</span></div>
                <div class="gx-card-ask">المعنى: <span class="gx-mean">${esc(it.shownAr)}</span> — صحيح؟</div>`;
           qBox.innerHTML=`
             <div class="gx-tf" data-kind="${it.kind}">

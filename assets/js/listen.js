@@ -16,21 +16,25 @@ export const paceIndex=r=>{const i=PACES.findIndex(p=>Math.abs(p.r-r)<0.001);ret
 export const paceLabel=r=>PACES[paceIndex(r)].label;
 
 /* ---------- persisted state ---------- */
+/* The lab keeps its own state per language: the French weak list, history and
+   pace never touch the German ones. German keeps the original key. */
+const lang=()=>{const l=store.s&&store.s.lang;return l==='fr'?'fr':'de';};
+const stateKey=()=>lang()==='fr'?'listenFr':'listen';
 const defaults=()=>({pace:1,level:'',kind:'mix',weak:{},recent:[],last:null,
   stats:{dict:{n:0,caught:0,total:0},ear:{n:0,caught:0,total:0}},
   best:{dict:0,ear:0},hist:[]});
 export function L(){
-  const s=store.s;
-  if(!s.listen||typeof s.listen!=='object')s.listen=defaults();
-  const d=defaults();
-  for(const k of Object.keys(d))if(s.listen[k]===undefined)s.listen[k]=d[k];
-  s.listen.stats=s.listen.stats||d.stats;
-  for(const m of ['dict','ear'])s.listen.stats[m]=s.listen.stats[m]||d.stats[m];
-  s.listen.best=s.listen.best||d.best;
-  s.listen.weak=s.listen.weak||{};
-  s.listen.recent=s.listen.recent||[];
-  s.listen.hist=s.listen.hist||[];
-  return s.listen;
+  const s=store.s,k=stateKey();
+  if(!s[k]||typeof s[k]!=='object')s[k]=defaults();
+  const d=defaults(),x=s[k];
+  for(const key of Object.keys(d))if(x[key]===undefined)x[key]=d[key];
+  x.stats=x.stats||d.stats;
+  for(const m of ['dict','ear'])x.stats[m]=x.stats[m]||d.stats[m];
+  x.best=x.best||d.best;
+  x.weak=x.weak||{};
+  x.recent=x.recent||[];
+  x.hist=x.hist||[];
+  return x;
 }
 export const pace=()=>L().pace||1;
 export function setPace(r){L().pace=r;store.save();}
@@ -41,12 +45,15 @@ export function stepPace(dir=1){
 export const activeLevel=()=>L().level||store.s.profile.level||'a1';
 
 /* ---------- word keys + marking ---------- */
-const FOLD={'ä':'a','ö':'o','ü':'u','ß':'ss','é':'e','è':'e','ê':'e','á':'a','à':'a','ç':'c','ñ':'n'};
-const fold=t=>String(t||'').toLowerCase().replace(/[äöüßéèêáàçñ]/g,c=>FOLD[c]);
-/* strict: case + punctuation only. loose: umlauts and ß folded too, so a
-   missing umlaut is a spelling note, not a word the learner failed to hear. */
-export const keyStrict=t=>String(t||'').toLowerCase().replace(/[^a-z0-9äöüßéèêáàçñ]/g,'');
-export const keyLoose=t=>fold(t).replace(/[^a-z0-9]/g,'');
+/* Letters, not a fixed alphabet: French adds é è ê à ç ù â î ô û ë ï œ, and a
+   key built from [a-z] alone would silently drop them. */
+const LIG={'œ':'oe','æ':'ae','ß':'ss','ø':'o','đ':'d'};
+const fold=t=>String(t||'').toLowerCase().replace(/[œæßøđ]/g,c=>LIG[c])
+  .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+/* strict: case + punctuation only. loose: accents and ligatures folded too, so
+   a missing accent is a spelling note, not a word the learner failed to hear. */
+export const keyStrict=t=>String(t||'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+export const keyLoose=t=>fold(t).replace(/[^\p{L}\p{N}]/gu,'');
 
 /* words as chips and as review entries: punctuation off, duplicates once */
 export const cleanWords=list=>[...new Set((list||[])
@@ -80,12 +87,14 @@ export function markDictation(de,typed){
 }
 
 /* ---------- pool ---------- */
-let index=null;
+let index=null,indexLang=null;
 export async function loadIndex(){
-  if(index)return index;
-  const r=await fetch('data/listening.json');
-  if(!r.ok)throw new Error('listening.json '+r.status);
-  index=await r.json();
+  const want=lang();
+  if(index&&indexLang===want)return index;
+  const src=want==='fr'?'data/fr/listening.json':'data/listening.json';
+  const r=await fetch(src);
+  if(!r.ok)throw new Error(src+' '+r.status);
+  index=await r.json();indexLang=want;
   return index;
 }
 /* loads the audio map first: pool() only keeps items it can actually play */
@@ -158,7 +167,8 @@ export function rememberSession(items){
 /* four options for ear training: the right meaning plus three from the pool.
    Distractors that look like the target (same level, same kind of word: a noun
    with its article, or not) make the drill about hearing, not about guessing. */
-const isNoun=t=>/^(der|die|das)\s/i.test(String(t||''));
+const ART_RE=/^(der|die|das|le|la|les|un|une|des)\s/i;
+const isNoun=t=>ART_RE.test(String(t||''));
 export function meaningOptions(idx,item,level){
   const rows=(item.mode==='w'?idx.words:idx.sent);
   const items=rows.map(item.mode==='w'?wordItem:sentItem).filter(x=>x.ar&&x.ar!==item.ar);
@@ -200,9 +210,13 @@ export async function playItem(text,btn,rate){
 /* ---------- results ---------- */
 export function saveResult(res){
   const Ls=L();
-  const st=Ls.stats[res.mode]||(Ls.stats[res.mode]={n:0,caught:0,total:0});
+  /* the session pages carry the mode as 'd'/'w'; the counters and best scores are
+     kept as 'dict'/'ear'. Writing res.mode straight in left both at zero for every
+     session that was ever played, in every language. */
+  const key=res.mode==='d'?'dict':'ear';
+  const st=Ls.stats[key]||(Ls.stats[key]={n:0,caught:0,total:0});
   st.n+=1;st.caught+=res.caught;st.total+=res.total;
-  Ls.best[res.mode]=Math.max(Ls.best[res.mode]||0,res.pct);
+  Ls.best[key]=Math.max(Ls.best[key]||0,res.pct);
   Ls.last=res;
   Ls.hist=[{at:res.at,mode:res.mode,level:res.level,caught:res.caught,total:res.total,pct:res.pct,pace:res.pace}]
     .concat(Ls.hist||[]).slice(0,12);

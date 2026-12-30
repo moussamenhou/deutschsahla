@@ -1,8 +1,12 @@
 /* Almaniti — shared scaffolding for the practice games
    Storage, timers, round header and result card. No dependencies on a single game. */
 import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest} from '../core.js';
+import {getLang} from '../data.js';
 
 export const GKEY='almaniti.games.v1';
+/* French rounds keep their own scores: a French best score never overwrites a
+   German one, and the German board reads exactly what it read before. */
+const gkey=()=>getLang()==='fr'?'almaniti.games.fr.v1':GKEY;
 
 /* the four games, in menu order */
 export const GAMES=[
@@ -15,17 +19,30 @@ export const GAMES=[
   {id:'blitz',title:'der / die / das',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
    line:'صحيح ولا خطأ، بسرعة، على المفردات والأدوات.',meta:'جولة سريعة'}
 ];
+/* same four games, same rules, French vocabulary: the words and the sentences
+   come from the French course, and the gender round asks un / une */
+export const GAMES_FR=[
+  {id:'pairs',title:'مطابقة',href:'#/play/pairs',icon:'cards',dur:'75 ثانية',
+   line:'كلمة فرنسية قدام معناها بالعربية. ضد الوقت.',meta:'6 أزواج فالجولة'},
+  {id:'listen',title:'سمع واختار',href:'#/play/listen',icon:'speaker',dur:'8 مقاطع',
+   line:'كلمة كتسمعها، وكتختار الكلمة ولا المعنى.',meta:'8 أسئلة بمؤقت'},
+  {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
+   line:'كلمات مخلوطة، رتّبها جملة فرنسية صحيحة.',meta:'5 جمل + القاعدة'},
+  {id:'blitz',title:'un / une',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
+   line:'صحيح ولا خطأ، بسرعة، على المفردات والجنس.',meta:'جولة سريعة'}
+];
+export const games=()=>getLang()==='fr'?GAMES_FR:GAMES;
 
 /* ---------- local score keeping ---------- */
 const blank=()=>({v:1,best:{},plays:{},last:{}});
 export function gstate(){
   try{
-    const raw=localStorage.getItem(GKEY);
+    const raw=localStorage.getItem(gkey());
     if(raw){const p=JSON.parse(raw);return {...blank(),...p,best:p.best||{},plays:p.plays||{},last:p.last||{}};}
   }catch(e){}
   return blank();
 }
-function gsave(s){try{localStorage.setItem(GKEY,JSON.stringify(s))}catch(e){}}
+function gsave(s){try{localStorage.setItem(gkey(),JSON.stringify(s))}catch(e){}}
 export const bestOf=id=>{const b=gstate().best[id];return b?b.score:0};
 export const lastOf=id=>gstate().last[id]||null;
 export const playsOf=id=>gstate().plays[id]||0;
@@ -134,4 +151,4 @@ export async function playClip(text,btn){
 /* ---------- small helpers ---------- */
 export const shuffle=a=>{const r=a.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]];}return r};
 export const pick=(a,n)=>shuffle(a).slice(0,n);
-export const byId=id=>GAMES.find(g=>g.id===id);
+export const byId=id=>games().find(g=>g.id===id);

@@ -36,9 +36,15 @@ export const lessons=(m)=>getJSON(root()+`lessons/${m}.json`);
 export const dict=()=>getJSON(root()+'dict.json');
 export const exams=()=>getJSON(root()+'exams.json');
 export const placement=()=>getJSON(root()+'placement.json');
-export const vocab=()=>getJSON('data/vocab.json');
+/* The practice layer follows the language: French has its own review deck
+   (data/fr/vocab.json, built by build/make_vocab_fr.py from the French
+   dictionary and lessons) and its own listening index (data/fr/listening.json).
+   German and English keep reading the German files, exactly as before. */
+export const vocabFor=l=>getJSON(l==='fr'?'data/fr/vocab.json':'data/vocab.json');
+export const vocab=()=>vocabFor(getLang());
 export const trainer=()=>getJSON('data/trainer.json');
-export const listening=()=>getJSON('data/listening.json');
+export const listeningFor=l=>getJSON(l==='fr'?'data/fr/listening.json':'data/listening.json');
+export const listening=()=>listeningFor(getLang());
 export const stories=()=>getJSON('data/stories.json');
 export const site=()=>getJSON(root()+'site.json');
 export const check=()=>getJSON(root()+'check.json');

@@ -2,11 +2,17 @@
 import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
-import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX} from '../srs.js';
+import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang} from '../srs.js';
 
-const ART=/^(der|die|das)\s+/i;
-const head=de=>String(de||'').replace(ART,'').trim();
-const article=de=>{const m=ART.exec(String(de||''));return m?m[1].toLowerCase():'';};
+/* The article is the language's own: der/die/das in German, un/une/le/la/des
+   and the elided l' in French. The chip keeps its colour by gender group so
+   the card reads the same way in both languages. */
+const DE_ART=/^(der|die|das)\s+/i;
+const FR_ART=/^(l'|le |la |les |un |une |des )/i;
+const artRe=()=>D.getLang()==='fr'?FR_ART:DE_ART;
+const head=de=>String(de||'').replace(artRe(),'').trim();
+const article=de=>{const m=artRe().exec(String(de||''));return m?m[1].trim().toLowerCase():'';};
+const artClass=a=>a==='un'||a==='le'?'der':a==='une'||a==='la'?'die':a?'das':'';
 const themeName=(deck,id)=>{const t=deck.themes.find(x=>x.id===id);return t?t.name:'بلا تصنيف';};
 const levelName=(deck,id)=>{const l=deck.levels.find(x=>x.id===id);return l?l.name:'قاموس';};
 const byKey=deck=>{const m=new Map();for(const w of deck.words)m.set(w.k,w);return m;};
@@ -30,6 +36,7 @@ function say(text,btn){
 
 /* ============================ today's queue ============================ */
 export async function cardsHub(){
+  setSrsLang(D.getLang());
   const deck=await D.vocab();
   await loadAudioManifest();
   const ses=session(deck);
@@ -92,6 +99,7 @@ export async function cardsHub(){
 
 /* ============================== one card ============================== */
 export async function reviewPage(){
+  setSrsLang(D.getLang());
   const deck=await D.vocab();
   await loadAudioManifest();
   const words=byKey(deck);
@@ -171,7 +179,7 @@ export async function reviewPage(){
         pl:(rec&&rec.pl)||'',theme:'other',lv:[],ex:rec&&rec.ex,exAr:rec&&rec.exAr};
       countEl.textContent=`${num(ses.i+1)}/${num(ses.q.length)}`;
       progEl.style.width=Math.round(ses.i/Math.max(1,ses.q.length)*100)+'%';
-      const art=article(w.de);
+      const art=article(w.de),artC=artClass(art);
       metaEl.innerHTML=`<span class="chip">${esc(levelName(deck,(w.lv&&w.lv[0])||''))}</span>
         <span class="chip">${esc(themeName(deck,w.theme))}</span>
         ${rec&&rec.src?`<span class="chip">${esc(rec.src)}</span>`:''}
@@ -180,7 +188,7 @@ export async function reviewPage(){
       ansEl.hidden=true;acts.hidden=true;tapEl.hidden=false;
       card.classList.remove('open');
       gramEl.innerHTML=[
-        art?`<span class="art ${art}">${art}</span>`:'',
+        art?`<span class="art ${artC}">${art}</span>`:'',
         w.pl?`<span class="rv-pl"><span class="rv-pl-k">الجمع</span><b class="de">${esc(w.pl)}</b></span>`:''
       ].filter(Boolean).join('<span class="rv-dot">·</span>');
       gramEl.hidden=!(art||w.pl);
@@ -250,12 +258,17 @@ export async function reviewPage(){
 
 /* ============================== progress ============================== */
 export async function vocabProgress(){
+  setSrsLang(D.getLang());
   const deck=await D.vocab();
   const cov=coverage(deck);
   const day=dayState(),c=cfg(),st=cardStats();
   const hard=leeches(8);
   const words=byKey(deck);
   const pct=cov.total?Math.round(cov.known/cov.total*100):0;
+  /* the split comes from the deck itself, so the sentence is true for whichever
+     language is on screen instead of repeating one language's numbers */
+  const dictEntries=((deck.levels||[]).find(l=>l.id==='dict')||{}).entries||0;
+  const lessonEntries=(deck.levels||[]).filter(l=>l.id!=='dict').reduce((n,l)=>n+(l.entries||0),0);
   const seg=(n,cls)=>`<i class="${cls}" style="width:${cov.total?(n/cov.total*100):0}%"></i>`;
   const bar=(b)=>`<div class="skill rv-skill">
       <span>${esc(b.name)}</span>
@@ -284,7 +297,7 @@ export async function vocabProgress(){
         <span><i class="l"></i> فالتعلم ${num(cov.learning)}</span>
         <span><i class="f"></i> باقية ${num(cov.fresh)}</span>
       </div>
-      <p class="tiny rv-note">${num(cov.total)} مدخل = 817 كلمة من القاموس + 768 مفردة من الدروس. المراجعة فيها ${num(deck.unique)} كلمة فريدة، المكرر مدموج فبطاقة وحدة. «متقنة» = جاوبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات ولا أكثر.</p>
+      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة فيها ${num(deck.unique)} كلمة فريدة، المكرر مدموج فبطاقة وحدة. «متقنة» = جاوبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات ولا أكثر.</p>
     </div>
 
     <div class="rv-block">

@@ -18,11 +18,24 @@ const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleD
 
 const blank=()=>({v:1,mig:0,cfg:{goal:20,fresh:8,audio:true},w:{},day:{date:'',done:0,knew:0,again:0,intro:0},ses:null});
 
+/* The review state is kept per language. A French card never lands in a
+   German session and never moves a German number: German keeps the original
+   top-level key (so nothing a German learner already has moves), French gets
+   its own slice. A page that only shows one language's content says which one
+   with setSrsLang() before it touches a card (the film player is German-only). */
+let deckLang=null;
+export function setSrsLang(l){deckLang=(l==='fr')?'fr':'de';}
+const lang=()=>deckLang||((store.s&&store.s.lang)==='fr'?'fr':'de');
+const root=()=>{
+  const s=store.s;
+  if(lang()==='fr'){if(!s.srsFr||s.srsFr.v!==1)s.srsFr=blank();return s.srsFr;}
+  if(!s.srs||s.srs.v!==1)s.srs=blank();
+  return s.srs;
+};
+
 /* one place that owns the srs slice of the store */
 export function srs(){
-  const s=store.s;
-  if(!s.srs||s.srs.v!==1)s.srs=blank();
-  const x=s.srs;
+  const x=root();
   if(!x.cfg)x.cfg={goal:20,fresh:8,audio:true};
   if(!x.w)x.w={};
   if(!x.day)x.day={date:'',done:0,knew:0,again:0,intro:0};
@@ -156,10 +169,11 @@ export function answer(key,knew){
 }
 
 /* ---------- progress ---------- */
-/* Coverage counts entries, the way the site counts words: 817 dictionary
-   entries + 768 lesson vocabulary entries = 1585. A word that sits in both a
-   level and the dictionary counts once in each bucket, because it is part of
-   both sets. The review deck itself holds one card per unique word. */
+/* Coverage counts entries, the way the site counts words: the dictionary
+   entries plus the lesson vocabulary entries of the deck being reviewed. A
+   word that sits in both a level and the dictionary counts once in each
+   bucket, because it is part of both sets. The review deck itself holds one
+   card per unique word. */
 export function coverage(deck){
   const x=srs();
   const known=k=>{const w=x.w[k];return !!w&&w.b>=KNOWN_BOX;};

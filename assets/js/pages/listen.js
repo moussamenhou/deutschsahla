@@ -11,6 +11,23 @@ import * as LS from '../listen.js';
 const MODE={d:{name:'إملاء',icon:'pen',href:'#/listen/dictate',title:'سمع واكتب'},
             w:{name:'المعنى',icon:'ear',href:'#/listen/ear',title:'سمع وختار'}};
 const LV_AR={a1:'A1',a2:'A2',b1:'B1',b2:'B2',all:'كل المستويات','':'بلا مستوى'};
+/* French runs the same lab on its own index; the voice is French, the levels are
+   the ones that index actually has (fr-a1 in the course, a1 in the index). */
+const FR=()=>D.getLang()==='fr';
+const VOICE=()=>FR()?'فرنسي':'ألماني';
+const SPELL=()=>FR()?'é / è / ê / à / ç / ù / œ':'ä / ö / ü / ß';
+const levelsOf=(idx,c)=>FR()
+  ? [...new Set([...Object.keys((idx.counts&&idx.counts.sentByLevel)||{}),
+                 ...Object.keys((idx.counts&&idx.counts.wordsByLevel)||{}).filter(x=>x!=='all')]),'all']
+  : [...c.levels.map(x=>x.id),'all'];
+/* the stored level is per language; a level this language does not have falls
+   back to its first one instead of showing an empty session */
+function pickLevel(idx,c){
+  const ls=levelsOf(idx,c),want=LS.activeLevel();
+  if(ls.includes(want))return want;
+  const first=ls.find(x=>x!=='all')||'all';
+  LS.L().level=first;store.save();return first;
+}
 const lvLabel=l=>LV_AR[l]||String(l||'').toUpperCase();
 const pctOf=(a,b)=>b?Math.round(a/b*100):0;
 const speedChips=(cur,{step=false}={})=>`<div class="ls-pace" data-pace-group>
@@ -22,20 +39,20 @@ const speedChips=(cur,{step=false}={})=>`<div class="ls-pace" data-pace-group>
 export async function listenIndex(){
   const [idx,c]=await Promise.all([LS.ready(),D.course()]);
   const l=LS.L();
-  const level=LS.activeLevel();
+  const level=pickLevel(idx,c);
   const cnt=LS.counts(idx,level);
   const sessions=l.stats.dict.n+l.stats.ear.n;
   const best=Math.max(l.best.dict||0,l.best.ear||0);
   const weak=LS.weakList();
   const ww=LS.weakWords();
-  const levels=[...c.levels.map(x=>x.id),'all'];
+  const levels=levelsOf(idx,c);
 
   const html=shell(`
   <div class="page">
     <div class="page-head">
       <div class="kicker">مختبر السمع</div>
       <h1 class="h2">سمع، كتب، وشوف شنو فاتك</h1>
-      <p class="lead" style="margin:0">كلشي هنا مبني على الصوت اللي كاين فالمنصة: <b>${idx.counts.sent}</b> جملة و<b>${idx.counts.words}</b> كلمة مسجلين بصوت ألماني. ما زدناش حتى تسجيل جديد — غير رتبناهم باش تتمرن على الودن.</p>
+      <p class="lead" style="margin:0">كلشي هنا مبني على الصوت اللي كاين فالمنصة: <b>${idx.counts.sent}</b> جملة و<b>${idx.counts.words}</b> كلمة مسجلين بصوت ${VOICE()}. ما زدناش حتى تسجيل جديد — غير رتبناهم باش تتمرن على الودن.</p>
     </div>
 
     <div class="hero-app">
@@ -183,7 +200,7 @@ async function sessionPage(mode){
   const idx=await LS.ready();
   const qs=new URLSearchParams((location.hash.split('?')[1]||''));
   const only=qs.get('w')?'weak':null;
-  const level=LS.activeLevel();
+  const level=pickLevel(idx,await D.course());
   const items=LS.buildSession(idx,mode,{level,only});
   const title=MODE[mode].title;
   if(!items.length){
@@ -271,11 +288,11 @@ function mountSession(el,{idx,mode,items,level}){
         <span class="ls-vic">${caught?ICON.check:'!'}</span>
         <div style="min-width:0">
           <b>${caught?'سمعتيها كاملة':'ما سمعتيش كل الكلمات'}</b>
-          <span>${caught?(slow?'صحيحة، ولكن بعد 3 تسميعات ولا أكثر — غادي ترجع للمراجعة.':'صحيحة من أول مرة ولا بإعادة وحدة.'):`${missed.length} كلمة فاتوك من ${words.length}`}</span>
+          <span>${caught?(slow?'صحيحة، ولكن بعد 3 تسميعات ولا أكثر — غادي ترجع للمراجعة.':'صحيحة من أول مرة ولا بإعادة وحدة.'):`${missed.length} كلمة فاتوك من ${words.filter(w=>!w.gap).length}`}</span>
         </div>
       </div>
       <div class="ls-block">
-        <div class="ls-lbl">الجملة الألمانية</div>
+        <div class="ls-lbl">${FR()?'الجملة الفرنسية':'الجملة الألمانية'}</div>
         <div class="ls-marked de" dir="ltr">${words.map(w=>`<span class="w ${w.hit?'hit':(w.gap?'gap':'miss')}">${esc(w.w)}</span>`).join(' ')}</div>
       </div>
       <div class="ls-ar">${esc(it.ar)}</div>
@@ -288,7 +305,7 @@ function mountSession(el,{idx,mode,items,level}){
         <div class="ls-words">${LS.cleanWords(missed).map(w=>`<span class="chip chip-err de">${esc(w)}</span>`).join('')}</div>
       </div>`:`<div class="ls-block"><div class="ls-ok-note">${ICON.check} ما فاتك حتى كلمة</div></div>`}
       ${extra.length?`<div class="ls-note">زدت كلمات ما كايناش فالجملة: <span class="de">${extra.map(esc).join(' ')}</span></div>`:''}
-      ${spell.length?`<div class="ls-note">الإملاء غير: <span class="de">${spell.map(esc).join(' ')}</span> — الودن سمعاتها، ولكن خاصها ä / ö / ü / ß.</div>`:''}
+      ${spell.length?`<div class="ls-note">الإملاء غير: <span class="de">${spell.map(esc).join(' ')}</span> — الودن سمعاتها، ولكن خاصها ${SPELL()}.</div>`:''}
       <div class="row" style="justify-content:space-between;gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
         <button class="btn btn-ghost btn-sm" data-lplay="${esc(it.de)}">${ICON.replay} عاود سمع</button>
         <button class="btn btn-primary" id="ls-next">${state.i>=items.length-1?'شوف النتيجة':'الجملة الجاية'} ${ICON.arrow}</button>
@@ -309,8 +326,8 @@ function mountSession(el,{idx,mode,items,level}){
       <div class="ls-hint" id="ls-hint">اضغط باش تسمع الجملة. تسميع أول + إعادة وحدة عاديين.</div>
       <div class="ls-speed"><span class="ls-lbl">السرعة</span>${speedChips(LS.pace(),{step:true})}</div>
       <label class="ls-field">
-        <span class="ls-lbl">اكتب اللي سمعتي (بالألمانية)</span>
-        <textarea id="ls-answer" class="input de" dir="ltr" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Ich habe …"></textarea>
+        <span class="ls-lbl">اكتب اللي سمعتي (${FR()?'بالفرنسية':'بالألمانية'})</span>
+        <textarea id="ls-answer" class="input de" dir="ltr" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${FR()?'Je …':'Ich habe …'}"></textarea>
       </label>
       <div class="row" style="gap:.5rem;flex-wrap:wrap">
         <button class="btn btn-primary" id="ls-check">تحقق</button>

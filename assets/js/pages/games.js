@@ -1,7 +1,7 @@
 /* Almaniti — games index (#/play) and the four round routes */
 import {ICON,esc} from '../core.js';
 import {shell} from '../ui.js';
-import {GAMES,bestOf,lastOf,playsOf,fmt} from '../games/kit.js';
+import {games,bestOf,lastOf,playsOf,fmt} from '../games/kit.js';
 import * as D from '../data.js';
 import pairsGame from '../games/pairs.js';
 import listenGame from '../games/listen.js';
@@ -34,8 +34,9 @@ function card(g){
 
 export async function gamesIndex(){
   const totalWords=(await D.dict()).length;
-  const plays=GAMES.reduce((n,g)=>n+playsOf(g.id),0);
-  const bestTotal=GAMES.reduce((n,g)=>n+bestOf(g.id),0);
+  const list=games();
+  const plays=list.reduce((n,g)=>n+playsOf(g.id),0);
+  const bestTotal=list.reduce((n,g)=>n+bestOf(g.id),0);
   return shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">تدريب</div>
@@ -46,7 +47,7 @@ export async function gamesIndex(){
         <span class="chip chip-gold">مجموع أحسن النقط <b class="num">${fmt(bestTotal)}</b></span>
       </div>`:''}
     </div>
-    <div class="gx-grid">${GAMES.map(card).join('')}</div>
+    <div class="gx-grid">${list.map(card).join('')}</div>
     <div class="gx-note-card">
       <div class="h4">كيفاش كتخدم</div>
       <ul class="list-plain" style="margin-top:.5rem">

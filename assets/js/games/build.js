@@ -1,7 +1,7 @@
 /* Almaniti — game 3: word building (assemble the German sentence, with its grammar) */
 import {esc} from '../core.js';
 import {shell} from '../ui.js';
-import {sentences} from './bank.js';
+import {sentences,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,mmss,byId} from './kit.js';
 
 const ITEMS=5,LIMIT=18;
@@ -38,8 +38,13 @@ export default function buildGame(){
           const seconds=elapsed();
           const rec={score,right,total:ITEMS,seconds,missed:missed.slice(0,ITEMS)};
           const {improved,xp}=recordRound('build',rec);
-          stage.innerHTML=resultCard({id:'build',score,right,total:ITEMS,seconds,improved,xp,missed:rec.missed,
-            note:right>=5?'الجملة الألمانية كتتكوّن عندك بلا تفكير.':(right>=3?'مزيان. عاود وشوف فين كيجي الفعل.':'رتّب بالراحة: الفعل كيجي فالبلد الثاني.')});
+          const fr=latLang()==='fr';
+          const note=right>=5
+            ? (fr?'الجملة الفرنسية كتتكوّن عندك بلا تفكير.':'الجملة الألمانية كتتكوّن عندك بلا تفكير.')
+            : right>=3
+              ? 'مزيان. عاود وشوف فين كيجي الفعل.'
+              : (fr?'رتّب بالراحة: الفاعل أولا، ومن بعد الفعل. الكلمات اللي كتقلب (ne… pas) عندها بلاصتها.':'رتّب بالراحة: الفعل كيجي فالبلد الثاني.');
+          stage.innerHTML=resultCard({id:'build',score,right,total:ITEMS,seconds,improved,xp,missed:rec.missed,note});
         };
 
         /* one live sentence at a time; the click handler below reads from S */
@@ -49,10 +54,10 @@ export default function buildGame(){
           const {tokens,chips,slot,settled}=S;
           S.slotEl.classList.toggle('empty',!slot.length);
           S.slotEl.innerHTML=slot.length
-            ? slot.map(c=>`<button class="gx-chip in" lang="de" data-out="${c.id}">${esc(c.text)}</button>`).join('')
+            ? slot.map(c=>`<button class="gx-chip in" lang="${latLang()}" data-out="${c.id}">${esc(c.text)}</button>`).join('')
             : `<span class="gx-slot-hint" dir="rtl">رتّب الكلمات هنا</span>`;
           S.chipsEl.innerHTML=chips.map(c=>
-            `<button class="gx-chip" lang="de" data-in="${c.id}" ${slot.some(x=>x.id===c.id)?'disabled':''}>${esc(c.text)}</button>`).join('');
+            `<button class="gx-chip" lang="${latLang()}" data-in="${c.id}" ${slot.some(x=>x.id===c.id)?'disabled':''}>${esc(c.text)}</button>`).join('');
           S.checkBtn.disabled=settled||slot.length!==tokens.length;
           S.triesEl.textContent=settled?'':(S.tries?`محاولة ${Math.min(S.tries+1,3)} من 3`:'');
         };
@@ -62,7 +67,7 @@ export default function buildGame(){
           S.fb.innerHTML=`
             <div class="gx-gram ${ok?'ok':'no'}">
               <div class="gx-gram-h"><span class="ar-kicker">${ok?'صحيحة':'الجملة الصحيحة'}</span>
-                <b class="de" lang="de">${esc(s.de)}</b><span class="gx-gram-ar">${esc(s.ar)}</span></div>
+                <b class="de" lang="${latLang()}">${esc(s.de)}</b><span class="gx-gram-ar">${esc(s.ar)}</span></div>
               ${s.grammarTitle?`<div class="gx-gram-t"><span class="tiny">القاعدة${s.lessonTitle?' · '+esc(s.lessonTitle):''}</span><b dir="auto">${esc(s.grammarTitle)}</b></div>`:''}
               ${s.grammarTip?`<p class="gx-gram-p">${esc(s.grammarTip)}</p>`:''}
               ${s.why?`<p class="gx-gram-p">${esc(s.why)}</p>`:''}
@@ -141,7 +146,7 @@ export default function buildGame(){
             S.tries++;
             const got=S.slot.map(x=>x.text);
             S.fb.innerHTML=`<div class="gx-wrong">
-              <span>مازال ماشي هي. شوف فين كاين الفعل.</span>
+              <span>${latLang()==='fr'?'مازال ماشي هي. شوف فين كاين الفاعل والفعل.':'مازال ماشي هي. شوف فين كاين الفعل.'}</span>
               <span class="gx-diff" dir="ltr">${S.tokens.map((t,i)=>{
                 const g=got[i]||'';
                 return `<span class="${g===t?'y':'n'}">${esc(t)}</span>`;

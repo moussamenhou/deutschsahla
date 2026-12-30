@@ -1,7 +1,7 @@
 /* Almaniti — game 2: listening quiz (a clip plays, pick the word or the meaning) */
 import {ICON,esc} from '../core.js';
 import {shell} from '../ui.js';
-import {audioPool,near,uniqueBy} from './bank.js';
+import {audioPool,near,uniqueBy,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,mmss,playClip,byId} from './kit.js';
 
 const ITEMS=8,PER_ITEM=11;
@@ -66,7 +66,7 @@ export default function listenGame(){
               </div>
               <div class="gx-opts">${opts.map((o,j)=>`
                 <button class="gx-opt" data-j="${j}" data-ok="${o.de===w.de?1:0}">
-                  ${askWord?`<span class="de" lang="de">${esc(o.de)}</span>`:`<span class="gx-opt-ar">${esc(o.ar)}</span>`}
+                  ${askWord?`<span class="de" lang="${latLang()}">${esc(o.de)}</span>`:`<span class="gx-opt-ar">${esc(o.ar)}</span>`}
                 </button>`).join('')}</div>
             </div>`;
           nEl.textContent=`${idx+1}/${ITEMS}`;

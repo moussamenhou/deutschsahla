@@ -4,22 +4,35 @@
 import * as D from '../data.js';
 import {audioUrl,loadAudioManifest,norm} from '../core.js';
 
-const ART=/^(der|die|das)\s+/i;
-export const articleOf=w=>{const m=ART.exec(String(w&&w.de||''));return m?m[1].toLowerCase():''};
-export const bareOf=w=>String(w&&w.de||'').replace(ART,'');
+/* German der/die/das, French un/une/le/la/des and the elided l' (l'école) */
+const DE_ART=/^(der|die|das)\s+/i;
+const FR_ART=/^(l'|le |la |les |un |une |des )/i;
+const artRe=()=>D.getLang()==='fr'?FR_ART:DE_ART;
+export const articleOf=w=>{const m=artRe().exec(String(w&&w.de||''));return m?m[1].trim().toLowerCase():''};
+export const bareOf=w=>String(w&&w.de||'').replace(artRe(),'');
 export const wc=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
+/* the language code for lang="" on the word elements, so a screen reader and
+   the hyphenation rules get French words as French */
+export const latLang=()=>D.getLang()==='fr'?'fr':'de';
 
-let dictP=null;
+/* caches are per language: switching DE → FR in the running app must not hand
+   the games the deck it loaded a moment ago */
+let dictP=null,dictLang=null;
 export async function words(){
-  if(!dictP)dictP=D.dict().then(d=>d.filter(w=>w&&w.de&&w.ar));
+  const l=D.getLang();
+  if(!dictP||dictLang!==l){
+    dictLang=l;
+    dictP=D.dict().then(d=>d.filter(w=>w&&w.de&&w.ar));
+  }
   return dictP;
 }
 
 /* ---------- pools ---------- */
 /* dictionary words that can be played by ear */
-let audioPoolP=null;
+let audioPoolP=null,audioPoolLang=null;
 export async function audioPool(){
-  if(audioPoolP)return audioPoolP;
+  if(audioPoolP&&audioPoolLang===D.getLang())return audioPoolP;
+  audioPoolLang=D.getLang();
   const [d]=await Promise.all([words(),loadAudioManifest()]);
   audioPoolP=d.filter(w=>audioUrl(w.de));
   return audioPoolP;
@@ -46,9 +59,10 @@ function tidy(de){
   if(!/[.!?…]$/.test(s))s+='.';
   return s;
 }
-let sentP=null;
+let sentP=null,sentLang=null;
 export async function sentences(){
-  if(sentP)return sentP;
+  if(sentP&&sentLang===D.getLang())return sentP;
+  sentLang=D.getLang();
   const c=await D.course();
   const mods=c.modules.filter(m=>m.status==='ready');
   const files=await Promise.all(mods.map(m=>D.lessons(m.id).catch(()=>null)));
