@@ -25,7 +25,7 @@ const blank=()=>({v:1,mig:0,cfg:{goal:20,fresh:8,audio:true},w:{},day:{date:'',d
    with setSrsLang() before it touches a card (the film player is German-only). */
 let deckLang=null;
 export function setSrsLang(l){deckLang=(l==='fr')?'fr':'de';}
-const lang=()=>deckLang||((store.s&&store.s.lang)==='fr'?'fr':'de');
+const lang=()=>deckLang||(typeof window!=='undefined'&&window.ALMANITI_SITE)||((store.s&&store.s.lang)==='fr'?'fr':'de');
 const root=()=>{
   const s=store.s;
   if(lang()==='fr'){if(!s.srsFr||s.srsFr.v!==1)s.srsFr=blank();return s.srsFr;}

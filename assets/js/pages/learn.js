@@ -28,7 +28,7 @@ export async function learnIndex(){
   <div class="page">
     <div class="page-head">
       <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
-      <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} حتى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
+      <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} إلى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
       <p class="lead" style="margin:0">اختر المستوى، ودخل للوحدات. كل درس فيه مفردات، قاعدة، حوار، وتمارين كتصحح راسها.</p>
     </div>
 
@@ -42,7 +42,7 @@ export async function learnIndex(){
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس مفتوحة</span></div>
-        <div class="hero-stat"><b>${pct}%</b><span>من ${firstLv}${readyLv.length>1?' +':''}</span></div>
+        <div class="hero-stat"><b>${pct}%</b><span>${lastLv?`من ${firstLv} إلى ${lastLv}`:`من ${firstLv}`}</span></div>
         <div class="hero-stat"><b>${store.s.xp}</b><span>نقطة</span></div>
         <div class="hero-stat"><b>${store.s.streak.count}</b><span>أيام متتالية</span></div>
       </div>

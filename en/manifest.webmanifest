@@ -1,0 +1,117 @@
+{
+ "id": "/almaniti/en/",
+ "name": "ألمانيتي — الإنجليزية",
+ "short_name": "ألمانيتي",
+ "description": "دروس ألمانية بالعربية من A1 إلى B2 بمنهج telc، مع القاموس وبطاقات المفردات وامتحانات تجريبية. كتخدم بلا إنترنت.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "background_color": "#0A1730",
+ "theme_color": "#0A1730",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "../assets/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../assets/img/icon-192-maskable.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "../assets/img/icon-512-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "../assets/img/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/img/screenshots/home-narrow.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "الرئيسية: المسار من A1 حتى B2"
+  },
+  {
+   "src": "assets/img/screenshots/lesson-narrow.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "درس: مفردات بحوار وصوت ألماني"
+  },
+  {
+   "src": "assets/img/screenshots/home-wide.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "ألمانيتي على الشاشة الكبيرة"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "المسار",
+   "short_name": "المسار",
+   "description": "دروس A1 حتى B2",
+   "url": "./#/learn",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "بطاقات المفردات",
+   "short_name": "البطاقات",
+   "description": "مراجعة الكلمات",
+   "url": "./#/cards",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "امتحان تجريبي",
+   "short_name": "الامتحان",
+   "description": "نماذج telc بمؤقت",
+   "url": "./#/exam",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

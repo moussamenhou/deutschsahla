@@ -85,9 +85,9 @@ export function toast(msg){
 /* ---------- audio ---------- */
 let manifest=null,manifestLang=null,curAudio=null,curBtn=null;
 export async function loadAudioManifest(){
-  const want=(store.s&&store.s.lang)==='en'?'en':(store.s&&store.s.lang)==='fr'?'fr':'de';
+  const want=(typeof window!=='undefined'&&window.ALMANITI_SITE)||((store.s&&store.s.lang)==='en'?'en':(store.s&&store.s.lang)==='fr'?'fr':'de');
   if(manifest&&manifestLang===want)return manifest;
-  const src=want==='en'?'data/en/audio.json':want==='fr'?'data/fr/audio.json':'data/audio.json';
+  const src=(typeof window!=='undefined'&&window.ALMANITI_SITE)?'data/audio.json':(want==='en'?'data/en/audio.json':want==='fr'?'data/fr/audio.json':'data/audio.json');
   try{const r=await fetch(src);manifest=await r.json();manifestLang=want;}catch(e){manifest={};manifestLang=want;}
   return manifest;
 }

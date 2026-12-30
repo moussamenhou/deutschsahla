@@ -10,7 +10,7 @@ import {gamesIndex,playPage} from './pages/games.js';
 import {listenIndex,dictatePage,earPage,listenResult} from './pages/listen.js';
 import {storiesShelf,storyPage} from './pages/stories.js';
 import {checkPage} from './pages/check.js';
-import {setLang,getLang} from './data.js';
+import {setLang,getLang,getSite,idLang} from './data.js';
 import {applyMeta} from './meta.js';
 import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
@@ -85,6 +85,7 @@ function syncScroll(){
 }
 
 function syncLang(path){
+  if(getSite())return;                       /* a site is locked to its own language */
   if(/^\/check/.test(path)||/en-/.test(path))setLang('en');
   else if(/fr-/.test(path))setLang('fr');
   else if(/\/(a1|a2|b1|b2|c1)(-|\/|$)/.test(path))setLang('de');
@@ -94,6 +95,21 @@ export async function render(){
   let path=hash.split('?')[0];
   syncLang(path);
   applyMeta(path);
+  /* a site serves one language only: a level or lesson that belongs to another
+     language is refused here, in Arabic, instead of quietly loading German data. */
+  const site=getSite();
+  if(site){
+    const m=path.match(/^\/(?:learn|lesson)\/([a-z0-9-]+)/);
+    const wrongId=m&&idLang(m[1])!==site;
+    const wrongRoute=site!=='en'&&/^\/check/.test(path);
+    if(wrongId||wrongRoute){
+      app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
+        <h1 class="h2">هذا المحتوى ليس في هذا الموقع</h1>
+        <p class="small">كل لغة لها موقعها المستقل. هذا الموقع مخصص للغة واحدة فقط، والمحتوى المطلوب ينتمي إلى لغة أخرى.</p>
+        <a class="btn btn-navy" href="#/learn">إلى دروس هذا الموقع</a></div>`;
+      return;
+    }
+  }
   if(getLang()!=='de'&&path==='/')path='/learn';
   let page=null,params=[];
   for(const [re,fn] of routes){const m=path.match(re);if(m){page=fn;params=m.slice(1);break;}}
@@ -111,8 +127,8 @@ export async function render(){
   }catch(err){
     console.error(err);
     app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
-      <h1 class="h2">شي حاجة ما مشاتش مزيان</h1>
-      <p class="small">ما قدرناش نحمّلو هاد الصفحة. تحقّق من الإنترنت وعاود.</p>
+      <h1 class="h2">تعذّر تحميل هذه الصفحة</h1>
+      <p class="small">لم نتمكن من تحميل هذه الصفحة. تحقّق من اتصالك بالإنترنت ثم أعد المحاولة.</p>
       <p class="tiny">${esc(String(err&&err.message||err))}</p>
       <a class="btn btn-navy" href="#/">ارجع للرئيسية</a></div>`;
   }
@@ -145,5 +161,5 @@ render();
 
 /* service worker */
 if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{}));
+  window.addEventListener('load',()=>navigator.serviceWorker.register('../sw.js',{updateViaCache:'none'}).catch(()=>{}));
 }

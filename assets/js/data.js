@@ -2,11 +2,17 @@
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
 import {store,norm} from './core.js';
-/* English content lives in data/en/ and French in data/fr/, with exactly the same file names.
-   The chosen language is a stored setting, so every link keeps working. */
-export const getLang=()=>{const l=(store.s&&store.s.lang)||'de';return (l==='en'||l==='fr')?l:'de';};
-export function setLang(l){const v=(l==='en'||l==='fr')?l:'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
-const root=()=>{const l=getLang();return l==='en'?'data/en/':l==='fr'?'data/fr/':'data/';};
+/* Each language is now its own site: /de/, /en/, /fr/, each carrying only its own
+   data/ next to its page. The page sets window.ALMANITI_SITE before the app loads,
+   and from then on the language is fixed: it is not a stored setting any more, so a
+   stale preference or a shared link cannot move a visitor into another language. */
+const SITE=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
+export const getSite=()=>SITE;
+/* which language a level or lesson id belongs to: en-a1 -> en, fr-a1 -> fr, a1 -> de */
+export const idLang=id=>/^en-/.test(id||'')?'en':/^fr-/.test(id||'')?'fr':'de';
+export const getLang=()=>SITE||(()=>{const l=(store.s&&store.s.lang)||'de';return (l==='en'||l==='fr')?l:'de';})();
+export function setLang(l){if(SITE)return;const v=(l==='en'||l==='fr')?l:'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
+const root=()=>{if(SITE)return 'data/';const l=getLang();return l==='en'?'data/en/':l==='fr'?'data/fr/':'data/';};
 const cache=new Map();
 async function getJSON(path){
   if(cache.has(path))return cache.get(path);
@@ -40,10 +46,10 @@ export const placement=()=>getJSON(root()+'placement.json');
    (data/fr/vocab.json, built by build/make_vocab_fr.py from the French
    dictionary and lessons) and its own listening index (data/fr/listening.json).
    German and English keep reading the German files, exactly as before. */
-export const vocabFor=l=>getJSON(l==='fr'?'data/fr/vocab.json':'data/vocab.json');
+export const vocabFor=l=>getJSON(SITE?'data/vocab.json':(l==='fr'?'data/fr/vocab.json':'data/vocab.json'));
 export const vocab=()=>vocabFor(getLang());
 export const trainer=()=>getJSON('data/trainer.json');
-export const listeningFor=l=>getJSON(l==='fr'?'data/fr/listening.json':'data/listening.json');
+export const listeningFor=l=>getJSON(SITE?'data/listening.json':(l==='fr'?'data/fr/listening.json':'data/listening.json'));
 export const listening=()=>listeningFor(getLang());
 export const stories=()=>getJSON('data/stories.json');
 export const site=()=>getJSON(root()+'site.json');

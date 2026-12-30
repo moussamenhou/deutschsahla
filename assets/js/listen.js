@@ -18,7 +18,7 @@ export const paceLabel=r=>PACES[paceIndex(r)].label;
 /* ---------- persisted state ---------- */
 /* The lab keeps its own state per language: the French weak list, history and
    pace never touch the German ones. German keeps the original key. */
-const lang=()=>{const l=store.s&&store.s.lang;return l==='fr'?'fr':'de';};
+const lang=()=>(typeof window!=='undefined'&&window.ALMANITI_SITE)||((store.s&&store.s.lang)==='fr'?'fr':'de');
 const stateKey=()=>lang()==='fr'?'listenFr':'listen';
 const defaults=()=>({pace:1,level:'',kind:'mix',weak:{},recent:[],last:null,
   stats:{dict:{n:0,caught:0,total:0},ear:{n:0,caught:0,total:0}},

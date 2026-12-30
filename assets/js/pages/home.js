@@ -28,7 +28,7 @@ export default async function home(){
   </a>
   <nav class="lp-links" aria-label="أقسام الصفحة">
     <a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
-    <a href="#pricing" data-scroll="#pricing">الثمن</a><a href="#/learn" data-lang="en">English A1</a><a href="#/learn" data-lang="fr">Français A1</a>
+    <a href="#pricing" data-scroll="#pricing">الثمن</a>
   </nav>
   <div class="lp-nav-cta">
     <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>

@@ -1,20 +1,29 @@
-/* Almaniti — service worker
-   - precaches the shell so the app opens with no connection
-   - caches every lesson you open, so visited lessons work offline
+/* Almaniti — service worker, one per site, root scope
+   The site is now three sites: /de/, /en/, /fr/, each carrying only its own data/.
+   This one worker serves all three, and every cache name carries the language of the
+   URL that filled it, so a page can only ever write into its own language's cache:
+   the cache name is derived from the request's own path, never from a stored setting.
+   - precaches the chooser and each site's shell, so any of them opens with no connection
+   - caches every lesson you open, per language
    - caches audio the first time it is played, and answers byte ranges from the cache
-     (an <audio> element asks for ranges; a cached full response has to be sliced by hand)
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-a09b7fa188'; /* seo:stamp */
-const SHELL = 'almaniti-shell-' + VERSION;
-const AUDIO = 'almaniti-audio-v1';
-const MEDIA = 'almaniti-media-v1';
-const KEEP = [SHELL, AUDIO, MEDIA];
+const VERSION = 'v2-51d22ef2b1'; /* seo:stamp */
+const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
+const LANGS = ['de', 'en', 'fr'];
+const shellName = lang => 'almaniti-shell-' + lang + '-' + VERSION;
+const AUDIO = 'almaniti-audio-v2';
+const MEDIA = 'almaniti-media-v2';
+const KEEP = [AUDIO, MEDIA, shellName('root'), ...LANGS.map(shellName)];
 
-const PRECACHE = [
-  './',
-  './index.html',
+/* which site a request belongs to, taken from its own path */
+function siteOf(pathname) {
+  for (const l of LANGS) if (pathname.startsWith(ROOT + l + '/')) return l;
+  return 'root';
+}
+
+const SHARED = [
   './manifest.webmanifest',
   './favicon.ico',
   './assets/css/base.css',
@@ -33,12 +42,13 @@ const PRECACHE = [
   './assets/js/data.js',
   './assets/js/meta.js',
   './assets/js/srs.js',
+  './assets/js/speak.js',
+  './assets/js/words.js',
+  './assets/js/listen.js',
   './assets/js/pages/home.js',
   './assets/js/pages/learn.js',
   './assets/js/pages/lesson.js',
   './assets/js/pages/speak.js',
-  './assets/js/speak.js',
-  './assets/js/words.js',
   './assets/js/pages/watch.js',
   './assets/js/pages/study.js',
   './assets/js/pages/exam.js',
@@ -48,65 +58,42 @@ const PRECACHE = [
   './assets/js/pages/games.js',
   './assets/js/pages/listen.js',
   './assets/js/pages/check.js',
+  './assets/js/pages/stories.js',
   './assets/js/games/kit.js',
   './assets/js/games/bank.js',
   './assets/js/games/pairs.js',
   './assets/js/games/listen.js',
   './assets/js/games/build.js',
   './assets/js/games/blitz.js',
-  './assets/js/listen.js',
   './assets/img/icon.svg',
   './assets/img/icon-192.png',
   './assets/img/icon-512.png',
   './assets/img/icon-192-maskable.png',
   './assets/img/icon-512-maskable.png',
-  './assets/img/apple-touch-icon.png',
-  './data/course.json',
-  './data/dict.json',
-  './data/exams.json',
-  './data/placement.json',
-  './data/site.json',
-  './data/audio.json',
-  './data/exam-format.json',
-  './data/sources.json',
-  './data/vocab.json',
-  './data/trainer.json',
-  './data/listening.json',
-  './data/stories.json',
-  './assets/img/stories/der-schluessel.jpg',
-  './assets/img/stories/der-letzte-zug.jpg',
-  './assets/img/stories/das-paket.jpg',
-  './assets/img/stories/der-hund.jpg',
-  './assets/js/pages/stories.js',
-  './data/en/course.json',
-  './data/en/dict.json',
-  './data/en/audio.json',
-  './data/en/check.json',
-  './data/fr/course.json',
-  './data/fr/dict.json',
-  './data/fr/audio.json',
-  './data/fr/placement.json',
-  './data/fr/site.json',
-  './data/fr/exams.json',
-  './data/fr/listening.json',
-  './data/fr/vocab.json',
-  './data/fr/lessons/fr-a1-m01.json',
-  './data/lessons/a1-m01.json',
-  './learn/',
-  './learn/a1/',
-  './learn/a2/',
-  './learn/b1/',
-  './learn/b2/',
-  './fr/',
-  './learn/fr-a1/',
-  './exam/'
+  './assets/img/apple-touch-icon.png'
 ];
+
+/* what each site precaches on top of the shared shell: only its own data */
+const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/course.json', 'data/site.json', 'data/dict.json', 'data/audio.json', 'data/exams.json', 'data/placement.json'];
+
+const PRECACHE = [
+  './',
+  './index.html',
+  ...SHARED,
+  ...LANGS.flatMap(l => PER_SITE.map(f => './' + l + '/' + f))
+];
+
+
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
-    const cache = await caches.open(SHELL);
-    // one by one, so a single 404 cannot sink the whole install; reload bypasses the HTTP cache
-    await Promise.allSettled(PRECACHE.map(url => cache.add(new Request(url, { cache: 'reload' }))));
+    // every URL goes into the cache of the site its own path belongs to; a 404 cannot sink the install
+    const jobs = PRECACHE.map(async url => {
+      const name = shellName(siteOf(new URL(url, self.location).pathname));
+      const cache = await caches.open(name);
+      return cache.add(new Request(url, { cache: 'reload' }));
+    });
+    await Promise.allSettled(jobs);
     await self.skipWaiting();
   })());
 });
@@ -216,13 +203,17 @@ self.addEventListener('fetch', e => {
     return;
   }
 
+  const site = siteOf(url.pathname);
+  const SHELL = shellName(site);
+
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
         return await networkFirst(req, SHELL, 3500);
       } catch (err) {
         const cache = await caches.open(SHELL);
-        const hit = (await cache.match(req, { ignoreVary: true })) || (await cache.match('./index.html'));
+        const fallback = site === 'root' ? './index.html' : './' + site + '/index.html';
+        const hit = (await cache.match(req, { ignoreVary: true })) || (await cache.match(fallback));
         return hit ? noStore(hit) : new Response('', { status: 504, headers: { 'content-type': 'text/plain' } });
       }
     })());

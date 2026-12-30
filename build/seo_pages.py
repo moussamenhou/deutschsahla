@@ -24,6 +24,7 @@ import html
 import json
 import os
 import re
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -55,8 +56,9 @@ def esc(s):
     return html.escape(str(s if s is not None else ''), quote=True)
 
 
-def load(name):
-    with open(os.path.join(ROOT, 'data', name), encoding='utf-8') as f:
+def load(name, site='de'):
+    """Each site carries its own data/ next to its page: de/data, en/data, fr/data."""
+    with open(os.path.join(ROOT, site, 'data', name), encoding='utf-8') as f:
         return json.load(f)
 
 
@@ -123,8 +125,9 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
     return '\n'.join(blocks)
 
 
-def chrome_top(base, crumb, current):
-    links = [('learn', 'المسار', base + 'learn/'), ('exam', 'الامتحان', base + 'exam/')]
+def chrome_top(base, crumb, current, flat=False):
+    links = ([('learn', 'المسار', base + '#/learn'), ('exam', 'الامتحان', base + '#/exam')] if flat
+             else [('learn', 'المسار', base + 'learn/'), ('exam', 'الامتحان', base + 'exam/')])
     nav = ''.join(
         '<a href="%s"%s>%s</a>' % (esc(href), ' aria-current="page"' if k == current else '', esc(label))
         for k, label, href in links)
@@ -140,18 +143,20 @@ def chrome_top(base, crumb, current):
   <nav class="crumb" aria-label="مسار التصفح">{trail}</nav>'''
 
 
-def chrome_bottom(base):
+def chrome_bottom(base, SWBASE=None, flat=False):
+    # the one worker sits at the Pages root; each site's pages point up at it
+    SWBASE = SWBASE or re.sub(r'(de|en|fr)/$', '', base)
     return f'''</main>
 <footer><div class="wrap">
   <span>ألمانيتي — الألمانية من الصفر حتى C1، بالعربية وبمنهج telc.</span>
-  <a href="{esc(base)}learn/">المسار</a>
-  <a href="{esc(base)}exam/">الامتحان</a>
+  <a href="{esc(base)}{'#/learn' if flat else 'learn/'}">المسار</a>
+  <a href="{esc(base)}{'#/exam' if flat else 'exam/'}">الامتحان</a>
   <a href="{esc(base)}#/sources">المصادر</a>
 </div></footer>
 <script>
 if ('serviceWorker' in navigator) {{
   window.addEventListener('load', function () {{
-    navigator.serviceWorker.register('{base}sw.js', {{ scope: '{base}', updateViaCache: 'none' }}).catch(function () {{}});
+    navigator.serviceWorker.register('{SWBASE}sw.js', {{ scope: '{SWBASE}', updateViaCache: 'none' }}).catch(function () {{}});
   }});
 }}
 </script>
@@ -439,8 +444,8 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
 
 def load_fr():
     """French course + dictionary. French lives in data/fr/ with the same file names as German."""
-    course = load(os.path.join('fr', 'course.json'))
-    words = len(load(os.path.join('fr', 'dict.json')))
+    course = load('course.json', 'fr')
+    words = len(load('dict.json', 'fr'))
     return course, words
 
 
@@ -486,7 +491,7 @@ def fr_home_page(base, course, words):
       f'<li><a href="{esc(base)}#/lesson/{esc(l["id"])}">{esc(l["title"])}<span class="de">{esc(l.get("de", ""))}</span>'
       f'<span class="min">{esc(l.get("minutes", 12))} د</span></a></li>' for l in m.get('lessons', []))}</ul>
 </div>""" for m in mods)
-    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', None)], 'learn')
+    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', None)], 'learn', flat=True)
     body += f'''
   <h1><span class="lvl">A1</span> — الفرنسية من الصفر</h1>
   <p class="lead">{esc(desc)}</p>
@@ -506,8 +511,8 @@ def fr_home_page(base, course, words):
   <div class="note">الفرنسية مفتوحة دابا فمستوى A1. المفردات كلها بالنطق الفرنسي، والقواعد مشروحة بالدارجة،
   والحوارات مسجلة. <a href="{esc(base)}#/sources">المصادر والتراخيص</a>.</div>
 '''
-    body += chrome_bottom(base)
-    return head(base=base, title=title, desc=desc, path='fr/', jsonld=jsonld, og_type='website') + '\n<body>\n' + body
+    body += chrome_bottom(base, flat=True)
+    return head(base=base, title=title, desc=desc, path='learn/', jsonld=jsonld, og_type='website') + '\n<body>\n' + body
 
 
 def fr_level_page(base, course, words):
@@ -554,7 +559,7 @@ def fr_level_page(base, course, words):
             },
         ],
     }
-    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', base + 'fr/'), ('A1', None)], 'learn')
+    body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', base + 'learn/'), ('A1', None)], 'learn', flat=True)
     body += f'''
   <h1><span class="lvl">A1</span> — الفرنسية · البداية</h1>
   <p class="lead">{esc(lv.get('desc', ''))} كل درس فيه مفردات بالنطق الفرنسي، قاعدة مشروحة بالدارجة، حوار، وتمارين كتصحح راسها.</p>
@@ -573,7 +578,7 @@ def fr_level_page(base, course, words):
   {mods_html}
   <div class="note">كتقلب على الألمانية؟ <a href="{esc(base)}learn/">المسار الكامل من A1 حتى C1</a>.</div>
 '''
-    body += chrome_bottom(base)
+    body += chrome_bottom(base, flat=True)
     return head(base=base, title=title, desc=desc, path='learn/fr-a1/', jsonld=jsonld) + '\n<body>\n' + body
 
 
@@ -685,20 +690,24 @@ def main():
 
     lastmod = datetime.now(timezone.utc).strftime('%Y-%m-%d')
     files = {}
-    files['learn/index.html'] = learn_index(base, levels, course, exams, words)
+
+    # German pages live under de/, French under fr/. Every link inside a page is built
+    # from its own site's base, so moving a page one directory deeper changes nothing.
+    de_base = base + 'de/'
+    files['de/learn/index.html'] = learn_index(de_base, levels, course, exams, words)
     for lv in levels:
-        files[f"learn/{lv['id']}/index.html"] = level_page(base, lv, course)
-    files['exam/index.html'] = exam_page(base, exams, levels)
+        files[f"de/learn/{lv['id']}/index.html"] = level_page(de_base, lv, course)
+    files['de/exam/index.html'] = exam_page(de_base, exams, levels)
 
-    # French is a level inside the same engine, served from data/fr/ (like English from data/en/)
     fr_course, fr_words = load_fr()
-    files['fr/index.html'] = fr_home_page(base, fr_course, fr_words)
-    files['learn/fr-a1/index.html'] = fr_level_page(base, fr_course, fr_words)
+    fr_base = base + 'fr/'
+    files['fr/learn/index.html'] = fr_home_page(fr_base, fr_course, fr_words)
+    files['fr/learn/fr-a1/index.html'] = fr_level_page(fr_base, fr_course, fr_words)
 
-    paths = [('', '1.0'), ('learn/', '0.9')]
-    paths += [(f"learn/{lv['id']}/", '0.9') for lv in levels]
-    paths += [('learn/fr-a1/', '0.9'), ('fr/', '0.8')]
-    paths += [('exam/', '0.8')]
+    paths = [('de/', '1.0'), ('de/learn/', '0.9')]
+    paths += [(f"de/learn/{lv['id']}/", '0.9') for lv in levels]
+    paths += [('fr/', '0.8'), ('fr/learn/', '0.8'), ('fr/learn/fr-a1/', '0.8')]
+    paths += [('de/exam/', '0.8')]
     files['sitemap.xml'] = sitemap(base, paths, lastmod)
     files['robots.txt'] = robots(base)
 
@@ -708,8 +717,10 @@ def main():
         print(('would write ' if args.dry_run else 'wrote ') + rel)
 
     if not args.dry_run:
-        changed = patch_index_jsonld(out_root, home_jsonld(base, course, levels, exams, words, lessons_total))
-        print('index.html JSON-LD: ' + ('updated' if changed else 'skipped (no index.html in --out)' if changed is None else 'unchanged'))
+        for site in ('de', 'en', 'fr'):
+            pass  # each site index.html carries its own JSON-LD; the root is the chooser
+        changed = patch_index_jsonld(os.path.join(out_root, 'de'), home_jsonld(base + 'de/', course, levels, exams, words, lessons_total))
+        print('de/index.html JSON-LD: ' + ('updated' if changed else 'skipped' if changed is None else 'unchanged'))
         digest = stamp_sw(out_root)
         print('sw.js stamped v2-' + digest)
 
