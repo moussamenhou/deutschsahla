@@ -327,7 +327,7 @@ export async function certPage(level){
       <h2>شهادة إتمام</h2>
       <p class="small" style="margin:.4rem 0 0">تشهد المنصة أن</p>
       <div class="name">${esc(name)}</div>
-      <p class="small" style="margin:.6rem 0 0">أكمل ${done} من ${lessons.length} درساً فمستوى <b>${lv.name}</b> (${pct}%)</p>
+      <p class="small" style="margin:.6rem 0 0">أكمل ${done} من ${lessons.length} درساً في مستوى <b>${lv.name}</b> (${pct}%)</p>
       <p class="small">بتاريخ ${fmtDate(todayStr())}</p>
       <div class="foot">
         <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من ألمانيتي، تُظهر تقدمك في المنصة.<br>

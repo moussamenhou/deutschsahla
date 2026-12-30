@@ -272,7 +272,7 @@ def learn_index(base, levels, course, exams, words):
     <li><b>{total_mods}</b><span>وحدة</span></li>
     <li><b>{len(levels)}</b><span>مستويات</span></li>
     <li><b>{len(exams)}</b><span>نماذج امتحان</span></li>
-    <li><b>{words}</b><span>كلمة فالقاموس</span></li>
+    <li><b>{words}</b><span>كلمة في القاموس</span></li>
     <li><b>{total_hours}</b><span>ساعة تقديرية</span></li>
   </ul>
   <h2 class="sect">المستويات</h2>
@@ -658,7 +658,7 @@ def fr_home_page(base, course, words):
   <ul class="facts">
     <li><b>{len(lessons)}</b><span>درس</span></li>
     <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة فالقاموس</span></li>
+    <li><b>{words}</b><span>كلمة في القاموس</span></li>
     <li><b>{lv.get('hours', '')}</b><span>ساعة تقديرية</span></li>
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
@@ -726,7 +726,7 @@ def fr_level_page(base, course, words):
   <ul class="facts">
     <li><b>{len(lessons)}</b><span>درس</span></li>
     <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة فالقاموس</span></li>
+    <li><b>{words}</b><span>كلمة في القاموس</span></li>
     <li><b>A1</b><span>المستوى (CEFR)</span></li>
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
