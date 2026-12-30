@@ -1,4 +1,5 @@
 /* Almaniti — shell + shared UI */
+import {levelArt} from './levelart.js';
 import {ICON,store,rank,todayStr,esc} from './core.js';
 import {getLang,getSite} from './data.js';
 
@@ -108,6 +109,56 @@ export function emptyState(title,text,cta){
 /* the four skills, named the way telc names them and numbered in exam order, so the
    order survives any reading direction. `soon` marks a skill this site has no
    material for yet, so the chip tells the truth before it is tapped. */
+/* ---------- level picker ----------
+   One big card per level, the picture behind it coming from assets/js/levelart.js.
+   prog is {levelId:{done,total}} and only decides the percentage line; nothing else
+   about a card is per-level. */
+export function levelCards(levels, prog={}){
+  return `<div class="lvx">
+    ${(levels||[]).map(lv=>{
+      /* keyed by the level name (A1..C1), not the id: de calls its levels a1..c1 while
+         en uses en-a1 and fr fr-a1, and the picture for A1 is the same picture on all three */
+      const art=levelArt(lv.name);
+      const d=prog[lv.id]||null;
+      const pct=d&&d.total?Math.round(d.done/d.total*100):null;
+      const ready=lv.status==='ready';
+      const inner=`
+        ${art?`<img class="lvx-img" src="${art.src}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:''}
+        <span class="lvx-scrim" aria-hidden="true"></span>
+        <span class="lvx-top">
+          <span class="lvx-code">${esc(lv.name)}</span>
+          ${ready?`<span class="lvx-tag">${pct?pct+'%':'مفتوح'}</span>`:`<span class="lvx-tag soon">قيد التحضير</span>`}
+        </span>
+        <span class="lvx-body">
+          <b class="lvx-title">${esc(lv.title)}</b>
+          <span class="lvx-line">${esc(lv.desc)}</span>
+          <span class="lvx-meta"><span>${lv.lessons} درس</span><span>${lv.hours} ساعة</span>${ready?`<span class="lvx-go">ادخل ${ICON.arrow}</span>`:''}</span>
+        </span>`;
+      return ready
+        ? `<a class="lvx-card" href="#/learn/${lv.id}" aria-label="مستوى ${esc(lv.name)}: ${esc(lv.title)}">${inner}</a>`
+        : `<div class="lvx-card is-soon" aria-label="مستوى ${esc(lv.name)}: ${esc(lv.title)}">${inner}</div>`;
+    }).join('')}
+  </div>`;
+}
+
+/* ---------- the four sections inside one level ----------
+   Smaller than the level cards on purpose: the level was the choice, these are
+   the doors inside it. Each one opens the lab that exists for it. */
+export function skillCards({schreibenSoon=false}={}){
+  const one=(href,icon,de,ar,note)=>`<a class="secx-card" href="${href}">
+    <span class="secx-ic">${ICON[icon]||ICON.book}</span>
+    <b class="secx-de">${de}</b>
+    <span class="secx-ar">${ar}</span>
+    <span class="secx-go">${note||'افتح'} ${ICON.arrow}</span>
+  </a>`;
+  return `<div class="secx">
+    ${one('#/listen','ear','Hören','مختبر السمع: مقاطع وكلمات بالنطق')}
+    ${one('#/read','book','Lesen','القراءة: نصوص ودروس مقروءة')}
+    ${one('#/write','pen','Schreiben','الكتابة: تمارين تصحح نفسها',schreibenSoon?'قريباً':'اكتب')}
+    ${one('#/speak','mic','Sprechen','النطق: جمل تقولها وتسمع نفسك')}
+  </div>`;
+}
+
 export function skillStrip({schreibenSoon=false,onLight=false}={}){
   return `<div class="skill-strip${onLight?' on-light':''}" aria-label="المهارات الأربع بالترتيب">
     <a class="skill-chip" href="#/listen"><i class="n">1</i><b>Hören</b><span>مختبر السمع</span></a>

@@ -1,5 +1,5 @@
-import {ICON,esc,mix} from '../core.js';
-import {skillStrip,tabbar} from '../ui.js';
+import {ICON,esc,mix,store} from '../core.js';
+import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
 
@@ -13,6 +13,12 @@ export default async function home(){
   const st={lessons:'…',vocab:'…',exercises:'…',words:'…',exams:'…',minutes:0};
   const examLevels=[];
   const lv=c.levels;
+  /* how far into each level the reader is, from the same store the level page reads */
+  const homeProg={};
+  for(const x of lv){
+    const ids=c.modules.filter(m=>m.level===x.id&&m.status==='ready').flatMap(m=>m.lessons.map(l=>l.id));
+    if(ids.length)homeProg[x.id]={done:ids.filter(id=>store.s.lessons[id]).length,total:ids.length};
+  }
   const ready=lv.filter(x=>x.status==='ready');
   const soon=lv.filter(x=>x.status!=='ready');
   const lvNames=a=>a.map(x=>x.name).join(' · ');
@@ -115,16 +121,8 @@ export default async function home(){
 <section class="sect sect-alt"><div class="wrap">
   <div class="sect-head rv"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} إلى ${lv[lv.length-1].name}</h2>
     <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
-  <div class="levels rv">
-    ${lv.map(x=>`<div class="lvl-cell">
-      <div class="code">${x.name}<em>${x.status==='ready'?'مفتوح':'قريباً'}</em></div>
-      <div class="nm">${esc(x.title)}</div>
-      <div class="ds">${esc(x.desc)}</div>
-      <div class="mt">
-        <span>${x.lessons} درس · ${x.hours} ساعة</span>
-        ${x.status==='ready'?`<a class="go" href="#/learn/${x.id}">ادخل ${ICON.arrow}</a>`:`<span class="chip chip-soon">قيد التحضير</span>`}
-      </div>
-    </div>`).join('')}
+  <div class="rv">
+    ${levelCards(lv,homeProg)}
   </div>
 </div></section>
 

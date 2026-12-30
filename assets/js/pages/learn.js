@@ -1,6 +1,6 @@
 import {ICON,esc,mix,store,toast} from '../core.js';
 import * as D from '../data.js';
-import {shell,barRow,skillStrip} from '../ui.js';
+import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
 
 function levelDone(level,modules){
   const want=Array.isArray(level)?level:[level];
@@ -29,6 +29,10 @@ export async function learnIndex(landing){
   const pct=all.total?Math.round(all.done/all.total*100):0;
   const readyMods=c.modules.filter(m=>m.status==='ready');
   const firstLv=readyLv[0]?readyLv[0].name:'';
+  /* the picker shows how far into each level the reader is; the number is the same
+     levelDone() the level page prints, so the two can never disagree */
+  const progBy={};
+  for(const lv of c.levels){const d=levelDone(lv.id,c.modules);if(d.total)progBy[lv.id]=d;}
   const lastLv=c.levels.length?c.levels[c.levels.length-1].name:'';
   /* built only on the opening page: a page that is not the opening one has no site object */
   const intro=!isLanding?'':`<div class="page-head">
@@ -69,36 +73,10 @@ export async function learnIndex(landing){
       </div>
     </div>
 
-    <div class="level-ladder" style="margin-top:var(--sp-5)">
-      ${c.levels.map(lv=>{
-        const d=levelDone(lv.id,c.modules);
-        const p=d.total?Math.round(d.done/d.total*100):0;
-        return `<a class="level-card ${lv.status==='ready'?'ready':''}" href="#/learn/${lv.id}" style="display:flex">
-          <div class="row-between"><div class="lvl">${lv.name}<em>${lv.status==='ready'?'مفتوح':'قريباً'}</em></div>
-          ${lv.status==='ready'?`<span class="tag num">${p}%</span>`:`<span class="chip chip-soon">قيد التحضير</span>`}</div>
-          <div class="h4">${esc(lv.title)}</div>
-          <p class="small" style="margin:0">${esc(lv.desc)}</p>
-          <div class="bar" style="margin-top:.5rem"><i style="width:${p}%"></i></div>
-          <div class="lc-foot"><span class="tiny">${lv.lessons} درس · ${lv.hours} ساعة</span><span class="tiny" style="color:var(--ink);font-weight:700">شاهد ${ICON.arrow}</span></div>
-        </a>`}).join('')}
+    <div style="margin-top:var(--sp-5)">
+      ${levelCards(c.levels,progBy)}
     </div>
 
-    ${readyLv.map(lv=>{
-      const mods=readyMods.filter(m=>m.level===lv.id);
-      return `<div style="margin-top:2.4rem">
-        <div class="row-between"><h2 class="h3">وحدات ${lv.name}</h2><span class="chip">${mods.length} وحدة · ${mods.reduce((n,m)=>n+m.lessons.length,0)} درس</span></div>
-        <div class="module-list">
-          ${mods.map(m=>{
-            const done=m.lessons.filter(l=>store.s.lessons[l.id]).length;
-            return `<div class="module">
-              <a class="module-head" href="#/lesson/${m.lessons[0].id}">
-                <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
-                <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
-                <span class="right"><span class="tiny num">${done}/${m.lessons.length}</span><span class="chip ${done===m.lessons.length?'chip-ok':''}">${done===m.lessons.length?'كاملة':'دخل'}</span></span>
-              </a>
-            </div>`}).join('')}
-        </div>
-      </div>`}).join('')}
     ${isLanding?`<p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>`:''}
   </div>`,{active:'learn'});
 }
@@ -122,6 +100,8 @@ export async function levelPage(level){
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
     </div>
+    <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>
+    ${skillCards()}
     ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:var(--sp-5)">
       <h3>${ICON.lock} هذا المستوى قيد التحضير</h3>
       <p>الوحدات والدروس مبنية، لكن المحتوى لم يُكتب بعد. والمستويات المفتوحة الآن: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>

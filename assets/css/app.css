@@ -771,3 +771,60 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
   text-decoration:none;border-bottom:1px solid rgba(235,203,116,.45);padding-bottom:1px}
 .hero-dl svg{width:14px;height:14px}
 .hero-dl:hover{border-bottom-color:var(--gold-2)}
+
+/* ---------- level picker: the picture is a field, not a framed photo ----------
+   One image per level comes from assets/js/levelart.js, never from the markup.
+   It sits on a pseudo-element inset past the card edges and scaled 1.14, so the
+   blur has no seam and no hard border; the card's own navy is the fallback when a
+   file is missing. A two-stop scrim carries the text: the code and the tag ride
+   the top stop, the name and counts ride the bottom one, and the middle stop is
+   the only place the picture is allowed to show through.
+   The blur is 16px at card scale; at 2x that is a 32px kernel on an 800x500 file,
+   which turns the subject into a soft field but keeps its silhouette readable. */
+.lvx{display:grid;gap:var(--sp-4)}
+@media(min-width:760px){.lvx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvx-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
+  gap:var(--sp-6);min-height:11.6rem;padding:1rem 1.05rem 1.05rem;border-radius:var(--r-xl);
+  background:var(--navy-900);color:#F7F4EC;text-decoration:none;border:1px solid rgba(247,244,236,.16);
+  box-shadow:0 18px 40px -28px rgba(5,12,27,.7)}
+/* the field: a real <img>, inset past the card edges and scaled so the blur has no
+   seam and no hard border, blurred in place. A missing file paints nothing (alt="")
+   and the card's own navy shows through. */
+.lvx-img{position:absolute;inset:-9%;width:118%;height:118%;object-fit:cover;object-position:center;z-index:0;
+  filter:blur(12px) saturate(1.06);pointer-events:none;user-select:none}
+/* the scrim: the top stop carries the level code and its tag, the bottom stop the
+   name, the one line and the counts; the middle stop is the only place the picture
+   is allowed to show through, and no text sits there. */
+.lvx-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(5,12,27,.80) 0%,rgba(5,12,27,.55) 22%,rgba(5,12,27,.30) 44%,rgba(5,12,27,.74) 74%,rgba(5,12,27,.92) 100%)}
+.lvx-top,.lvx-body{position:relative;z-index:2}
+.lvx-card:hover{border-color:rgba(201,155,46,.55)}
+.lvx-card.is-soon{opacity:.92}
+.lvx-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.lvx-code{font-family:var(--f-lat);font-weight:700;font-size:2.15rem;line-height:1;letter-spacing:-.03em;color:#FDFBF4;
+  text-shadow:0 1px 2px rgba(5,12,27,.6)}
+.lvx-tag{font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:var(--r-pill);
+  background:rgba(247,244,236,.14);border:1px solid rgba(247,244,236,.3);color:#FDFBF4;white-space:nowrap}
+.lvx-tag.soon{background:rgba(247,244,236,.08);border-color:rgba(247,244,236,.22);color:rgba(247,244,236,.82)}
+.lvx-body{display:flex;flex-direction:column;gap:.22rem;min-width:0}
+.lvx-title{font-family:var(--f-disp);font-weight:700;font-size:1.22rem;line-height:1.22;color:#FDFBF4}
+.lvx-line{font-size:.79rem;line-height:1.5;color:rgba(247,244,236,.86);display:block}
+.lvx-meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-top:.35rem;font-size:.73rem;
+  font-weight:600;color:rgba(247,244,236,.8);font-variant-numeric:tabular-nums}
+.lvx-go{display:inline-flex;align-items:center;gap:.3em;margin-inline-start:auto;color:var(--gold-2);font-weight:700}
+.lvx-go svg{width:13px;height:13px}
+@media(prefers-reduced-transparency:reduce){.lvx-card::before{filter:blur(10px)}}
+
+/* ---------- the four sections inside a level: smaller, and on paper ---------- */
+.secx-head{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;margin:var(--sp-6) 0 var(--sp-3)}
+.secx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+@media(min-width:760px){.secx{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.secx-card{display:flex;flex-direction:column;gap:.2rem;padding:var(--sp-4);min-height:6.9rem;border-radius:var(--r-lg);
+  background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.secx-card:hover{border-color:rgba(201,155,46,.5)}
+.secx-ic{width:34px;height:34px;border-radius:var(--r-md);display:grid;place-items:center;background:var(--gold-soft);color:var(--gold-ink);margin-bottom:.35rem}
+.secx-ic svg{width:18px;height:18px}
+.secx-de{font-family:var(--f-lat);font-weight:700;font-size:.92rem;letter-spacing:-.01em}
+.secx-ar{font-size:.75rem;line-height:1.45;color:var(--muted);display:block}
+.secx-go{margin-top:auto;padding-top:.45rem;font-size:.74rem;font-weight:700;color:var(--gold-ink);display:inline-flex;align-items:center;gap:.3em}
+.secx-go svg{width:12px;height:12px}

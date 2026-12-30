@@ -426,3 +426,28 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - `sw.js`: `data/stats.json` added to PER_SITE so the counts are there offline; VERSION v2-65b128622d. Verified: SW activated, offline reload renders the strip 120 / 1279 / 1370 / 39, words 1279, bar present.
 - en and fr home pages have no stats strip at all today (different hero, 0 `[data-st]` nodes), so their counts files are shipped but unused; said out loud rather than implied.
 - Gate on the tree: "37 js parsed, 136 json parsed, 0 failures".
+
+## Hotfix — gold token (cut against live 34368e2; base.css only)
+
+- The publisher found the CTA dark and the tab bar's active svg stroke missing on the live build. Cause: my design pass left `--gold:var(--gold);` in `assets/css/base.css` line 13 — the token pointed at itself, so every `var(--gold)` (110 uses) computed empty. My tree's file was byte-identical to live, so the bug shipped from the design pass, not from the handover.
+- Fix: `--gold:#C99B2E;`, the value live computed before the push (rgb(201,155,46)) and the literal already used by `--gold-soft` and `--sh-gold` in the same file. `--gold` is defined once for both themes; dark does not override it.
+- Verified on the live site itself, before and after injecting the corrected token: CTA and second CTA bg rgba(0,0,0,0) -> rgb(201,155,46); tab active svg stroke none -> rgb(201,155,46); .kicker::before bg transparent -> rgb(201,155,46) at 26px. Local tree with the file fixed, light and dark: same. `.tabbar a.on{color:var(--ink)}` keeps the active label ink by design; the gold is the svg stroke plus the 2px ::before bar.
+- Delta: /downloads/almaniti-hotfix-gold.zip sha256 16e2d521eec7…2ddf, 4,019 bytes, 1 file, 0 deletions, base 34368e2, gate "0 js parsed, 0 json parsed, 0 failures". Phase 9's delta does not contain base.css, so the two do not overlap.
+
+## Level picker rebuilt (unshipped; waiting on the user's five images)
+
+- His spec (Telegram 314444797): A1..C1 as big cards, each card's background is that level's image, blurred, and choosing a level reveals Hören/Lesen/Schreiben/Sprechen as smaller cards.
+- Built: `levelCards()` in assets/js/ui.js renders the picker on both `#/` and `#/learn` (the old ladder and lv-cells are gone); `skillCards()` puts the four sections on `#/learn/<level>` (2x2, 136x168 at 320, 171x168 at 390). Level card 353x186 at 390, 283x188 at 320. No overflow, no page errors, 3 sites x 4 routes at 320.
+- The picture is a real `<img>` (decorative, alt=""), inset -9% and scaled 1.18, object-fit cover, `filter:blur(16px) saturate(1.06)`; scrim .70 / .38@36% / .74@72% / .91. Path comes from assets/js/levelart.js keyed by level NAME (de uses a1..c1, en en-a1, fr fr-a1; the same five files serve all three). Missing file = navy card, no broken image.
+- Contrast measured, not assumed: five stand-in fields (white, gold, grey, navy, red), text hidden, pixel bands sampled at 390. Worst case (pure white) top band 6.03:1, bottom 11.64:1; gold 6.90/12.94; grey 10.30/15.24; navy 17.47/10.24. Top stop was raised .62 -> .70 because .62 measured 4.77:1.
+- Files wanted: assets/img/level/{a1,a2,b1,b2,c1}.webp, 800x500, WebP q70, <45KB, navy ground + gold light, no text, no faces, one centred subject. Lazy-loaded, out of precache, out of splash/hero. Test fields deleted; the folder does not exist yet.
+- `#/learn` no longer lists every module under every level (the level page owns them). Flagged to main in case he wants them back.
+- Gate: "38 js parsed, 136 json parsed, 0 failures". Not shipped.
+
+### Level images arrived and installed (unshipped, delta cut against live 34368e2 + gold hotfix)
+
+- Files: assets/img/level/{a1,a2,b1,b2,c1}.webp, all 800x500 WebP, 14,480 / 24,926 / 26,314 / 37,910 / 41,562 bytes. sha256 a51498432977 / 18245a12fcad / 2986b6d209d0 / 455b8c171c90 / 6bae7c8d2022 (first 12).
+- Treatment tuned against the real art: blur 16px was too much (subjects vanished into colour fields) -> 12px. The first scrim (.70 / .38 / .74 / .91) failed on A1: its doorway light sits exactly under the level code and the band average fell to 1.41:1, so the top stop went to .80 with a .55 shoulder at 22% and the picture shows from 22% to 74%.
+- Measured with the real images, worst single pixel in the text bands (corners excluded), text hidden: 390 code row A1 6.87, A2 7.57, B1 7.87, B2 9.89, C1 14.52; meta row 14.39 / 13.93 / 14.95 / 13.15 / 15.63. 320: A2 7.46, B1 8.03, B2 9.74, C1 14.65; the 320 A1 sample caught the card before its image decoded (18.19, i.e. pure navy), so the 390 figure is the one that counts for A1. Worst overall 6.87:1 where small text needs 4.5:1.
+- Muddy check, edge energy of the raw files: a1 8.0, a2 11.8, b1 3.6, b2 14.7, c1 8.9. B1 is the flattest (two speech bubbles on a sky) and reads as one gold blob at card size; B2 and C1 keep structure through the blur. Nothing unreadable, B1 is the weakest as a picture.
+- Screenshots: /downloads/lv/final-{320,390}-{light,dark}.png (viewport crops of the picker, fixed bar hidden during capture).
