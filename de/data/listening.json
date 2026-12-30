@@ -960,7 +960,7 @@
 ],
 [
 "Endlich Feierabend!",
-"أخيرا سالا الخدمة!",
+"أخيراً انتهى العمل!",
 "a1",
 "a1-m05-l1",
 "vex"
@@ -1121,7 +1121,7 @@
 ],
 [
 "Kein Problem. Können Sie am Montag um vierzehn Uhr?",
-"لا مشكل. هل ممكن يوم الاثنين في الرابعة عشرة؟",
+"لا مشكلة. هل ممكن يوم الاثنين في الرابعة عشرة؟",
 "a1",
 "a1-m05-l2",
 "dlg"
@@ -1352,7 +1352,7 @@
 ],
 [
 "Kein Problem, ich bringe eine Nummer kleiner.",
-"لا مشكل، سأحضر مقاساً أصغر.",
+"لا مشكلة، سأحضر مقاساً أصغر.",
 "a1",
 "a1-m06-l2",
 "dlg"
@@ -2353,7 +2353,7 @@
 ],
 [
 "Ich habe einen Film gesehen.",
-"شفت فيلم.",
+"رأيت فيلم.",
 "a1",
 "a1-m11-l2",
 "vex"
@@ -3641,7 +3641,7 @@
 ],
 [
 "Kein Problem. Die Rückerstattung dauert drei bis fünf Tage.",
-"لا مشكل. إرجاع المال يأخذ من ثلاثة حتى خمسة أيام.",
+"لا مشكلة. إرجاع المال يأخذ من ثلاثة حتى خمسة أيام.",
 "a2",
 "a2-m05-l1",
 "dlg"
@@ -3781,7 +3781,7 @@
 ],
 [
 "Sie hat Geburtstag gefeiert.",
-"دارت حفلة عيد الميلاد.",
+"أقامت حفلة عيد الميلاد.",
 "a2",
 "a2-m06-l1",
 "vex"
@@ -4201,7 +4201,7 @@
 ],
 [
 "Kein Problem. Das wäre dann vierundzwanzig Euro.",
-"لا مشكل. إذن ستكون أربعة وعشرين يورو.",
+"لا مشكلة. إذن ستكون أربعة وعشرين يورو.",
 "a2",
 "a2-m07-l2",
 "dlg"
@@ -5069,7 +5069,7 @@
 ],
 [
 "Und wann fängst du mit der Arbeit an?",
-"ومتى تبدأ الخدمة؟",
+"ومتى يبدأ العمل؟",
 "a2",
 "a2-m11-l2",
 "dlg"
@@ -5727,7 +5727,7 @@
 ],
 [
 "Kein Problem. Ich wollte Sie nicht ärgern. Könnten Sie abends etwas leiser machen?",
-"لا مشكل. لم أرد أن أغضبك. هل يمكنك أن تخفض الصوت في الليل قليلاً؟",
+"لا مشكلة. لم أرد أن أغضبك. هل يمكنك أن تخفض الصوت في الليل قليلاً؟",
 "b1",
 "b1-m02-l2",
 "dlg"
@@ -8541,7 +8541,7 @@
 ],
 [
 "Du bist jeden Abend noch online. Wie schaffst du das?",
-"أنت كل مساء لا تزال متصلاً. كيف تقدر؟",
+"أنت كل مساء لا تزال متصلاً. كيف تستطيع؟",
 "b2",
 "b2-m02-l3",
 "dlg"
@@ -9934,7 +9934,7 @@
 ],
 [
 "Das ist allerdings ein Problem.",
-"لكن هذا مشكل فعلاً.",
+"لكن هذه مشكلة فعلاً.",
 "b2",
 "b2-m07-l1",
 "vex"
@@ -10781,7 +10781,7 @@
 ],
 [
 "Wenn die Frist berücksichtigt wird, kann das Verfahren fortgesetzt werden.",
-"إلا تراعات المدة، المسطرة تقدر تكمل.",
+"إذا روعيت المدة، يمكن للقاعدة أن تكمل.",
 "c1",
 "c1-m01-l2",
 "gra"
@@ -11593,7 +11593,7 @@
 ],
 [
 "Hinzu kommt, dass die Frist bereits abgelaufen ist.",
-"ويضاف إلى ذلك أن الأجل سالا.",
+"ويضاف إلى ذلك أن المدة انتهت.",
 "c1",
 "c1-m05-l1",
 "vex"
@@ -12041,7 +12041,7 @@
 ],
 [
 "Die Frist ist abgelaufen, folglich ist der Antrag ungültig.",
-"الأجل سالا، وبالتالي الطلب باطل.",
+"انتهت المدة، وبالتالي الطلب باطل.",
 "c1",
 "c1-m07-l1",
 "vex"
@@ -15712,7 +15712,7 @@
 ],
 [
 "die Reklamation",
-"الشكوى (على خدمة)",
+"الشكوى (من خدمة)",
 "b1",
 ""
 ],

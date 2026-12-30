@@ -279,7 +279,7 @@
      "ar": "يرى",
      "pl": "",
      "ex": "Ich habe einen Film gesehen.",
-     "exAr": "شفت فيلم."
+     "exAr": "رأيت فيلم."
     },
     {
      "de": "essen",
@@ -404,7 +404,7 @@
     },
     {
      "type": "mcq",
-     "q": "„Ich habe einen Film ___ .“ (شفت)",
+     "q": "„Ich habe einen Film ___ .“ (رأيت)",
      "opts": [
       "sehen",
       "gesehen",

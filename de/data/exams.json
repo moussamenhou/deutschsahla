@@ -381,8 +381,8 @@
        "teil": 3,
        "q": "ماذا يريد؟",
        "opts": [
-        "موعد نهار الثلاثاء",
-        "موعد نهار الاثنين",
+        "موعد يوم الثلاثاء",
+        "موعد يوم الاثنين",
         "تذكرة"
        ],
        "a": 0,
@@ -727,12 +727,12 @@
        "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
        "q": "«Wegen Renovierung bleibt die Bäckerei am Montag geschlossen.» متى المخبزة مغلقة؟",
        "opts": [
-        "نهار الاثنين",
-        "نهار الأحد",
-        "كل نهار"
+        "يوم الاثنين",
+        "يوم الأحد",
+        "كل يوم"
        ],
        "a": 0,
-       "why": "am Montag geschlossen = مسدودة نهار الاثنين."
+       "why": "am Montag geschlossen = مسدودة يوم الاثنين."
       },
       {
        "teil": 1,
@@ -753,7 +753,7 @@
        "opts": [
         "من 9 حتى 12",
         "من 3 حتى 6 مساءً",
-        "نهار الخميس مسدود"
+        "يوم الخميس مسدود"
        ],
        "a": 1,
        "why": "Donnerstag 15 bis 18 = من 3 حتى 6."
@@ -775,9 +775,9 @@
        "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
        "q": "«Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen.» متى يمكنك أن تسأل عن شيء ضاع؟",
        "opts": [
-        "نهار السبت",
+        "يوم السبت",
         "من الاثنين إلى الجمعة صباحاً",
-        "نهار الأحد"
+        "يوم الأحد"
        ],
        "a": 1,
        "why": "Mo–Fr 8–13، وweekend مسدود."
@@ -976,7 +976,7 @@
        "id": "a2-s2",
        "teil": 2,
        "teilTitle": "Teil 2 — Ein Alltagsgespräch führen (6 Punkte)",
-       "title": "الجزء 2: حوار على النهار العادي",
+       "title": "الجزء 2: حوار في يوم عادي",
        "prompt": "الموضوع: Tagesablauf. اسأل صديقك عن يومه: Wann stehst du auf? Was machst du morgens? Wo isst du zu Mittag? Wann fängst du mit der Arbeit an? Was machst du abends? Und am Wochenende?",
        "model": "Ich stehe um halb sechs auf. Morgens trinke ich Kaffee und fahre mit dem Bus zur Arbeit. Zu Mittag esse ich in der Kantine. Ich fange um sieben mit der Arbeit an und höre um vier auf. Abends koche ich und lerne eine Stunde Deutsch. Am Wochenende schlafe ich länger.",
        "redemittel": [
@@ -2609,7 +2609,7 @@
        "teilTitle": "Selektives Verstehen"
       },
       {
-       "q": "Teil 3 · Selektives Verstehen — أكبر مشكل كان الفلوس.",
+       "q": "Teil 3 · Selektives Verstehen — أكبر مشكلة كانت المال.",
        "say": "Das größte Problem war nicht das Geld, sondern die Kommunikation zwischen den Abteilungen.",
        "opts": [
         "richtig — صحيح",
@@ -3396,7 +3396,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "قال: ich arbeite von zu Hause aus، وغدا هو نهار الخميس.",
+       "why": "قال: ich arbeite von zu Hause aus، وغدا هو يوم الخميس.",
        "teil": 1,
        "teilTitle": "Globalverstehen"
       },

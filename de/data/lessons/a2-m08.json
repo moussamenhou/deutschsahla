@@ -420,12 +420,12 @@
      "q": "اسمع: ما الناقص؟",
      "say": "Wir brauchen eine Kopie vom Mietvertrag.",
      "opts": [
-      "نسخة من عقد الكرا",
+      "نسخة من عقد الإيجار",
       "الفاتورة",
       "البطاقة"
      ],
      "a": 0,
-     "why": "Kopie = نسخة، Mietvertrag = عقد الكرا."
+     "why": "Kopie = نسخة، Mietvertrag = عقد الإيجار."
     }
    ],
    "quiz": [

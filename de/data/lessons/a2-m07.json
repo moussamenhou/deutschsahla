@@ -326,7 +326,7 @@
       [
        "Können Sie mir helfen?",
        "Könnten Sie mir helfen?",
-       "تقدر تعاوني؟"
+       "هل يمكنك مساعدتي؟"
       ],
       [
        "Ich will einen Kaffee.",
@@ -386,7 +386,7 @@
     {
      "who": "Frau Krüger",
      "de": "Kein Problem. Das wäre dann vierundzwanzig Euro.",
-     "ar": "لا مشكل. إذن ستكون أربعة وعشرين يورو."
+     "ar": "لا مشكلة. إذن ستكون أربعة وعشرين يورو."
     }
    ],
    "exercises": [

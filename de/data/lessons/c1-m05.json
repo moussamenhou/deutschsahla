@@ -59,7 +59,7 @@
      "ar": "ويضاف إلى ذلك أن",
      "pl": "",
      "ex": "Hinzu kommt, dass die Frist bereits abgelaufen ist.",
-     "exAr": "ويضاف إلى ذلك أن الأجل سالا."
+     "exAr": "ويضاف إلى ذلك أن المدة انتهت."
     },
     {
      "de": "davon ausgehen",
@@ -161,7 +161,7 @@
      "type": "mcq",
      "q": "اقرأ هذا النص: «Wer heute einen Studienplatz sucht, trifft auf ein System, das nach Leistung sortiert und zugleich Teilhabe verspricht. Dass beide Ziele gleichzeitig erreicht werden können, bezweifeln inzwischen auch diejenigen, die das Auswahlverfahren mitentwickelt haben. Hinzu kommt, dass die Zahl der Bewerbungen stärker wächst als die Zahl der Plätze, sodass selbst gute Noten keine Garantie mehr darstellen. Sofern die Länder ihre Kapazitäten nicht erhöhen, wird sich die Lage weiter verschärfen, wobei die Diskussion über Auswahlkriterien allein die Knappheit nicht beseitigt. Bemerkenswert ist, dass niemand die Abschaffung des Numerus clausus fordert, obwohl seine Grenzen seit Jahren bekannt sind.» — ما الذي يقوله النص عن مناقشة معايير الاختيار؟",
      "opts": [
-      "أنها وحدها لا تحل مشكل قلة المقاعد",
+      "أنها وحدها لا تحل مشكلة قلة المقاعد",
       "أنها تحل المشكل نهائياً",
       "أنها غير موجودة"
      ],

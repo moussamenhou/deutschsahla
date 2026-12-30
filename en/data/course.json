@@ -1360,10 +1360,10 @@
             },
             {
               "de": "all day",
-              "ar": "النهار كله",
+              "ar": "اليوم كله",
               "pl": "",
               "ex": "It was raining all day yesterday.",
-              "exAr": "كانت تمطر النهار كله أمس."
+              "exAr": "كانت تمطر اليوم كله أمس."
             },
             {
               "de": "at that moment",
@@ -4274,7 +4274,7 @@
             },
             {
               "de": "on Monday",
-              "ar": "نهار الاثنين",
+              "ar": "يوم الاثنين",
               "pl": "",
               "ex": "The class is on Monday.",
               "exAr": "الدرس يوم الاثنين."
@@ -6521,10 +6521,10 @@
             },
             {
               "de": "since Monday",
-              "ar": "من نهار الاثنين",
+              "ar": "من يوم الاثنين",
               "pl": "",
               "ex": "He has been ill since Monday.",
-              "exAr": "مريض من نهار الاثنين."
+              "exAr": "مريض من يوم الاثنين."
             }
           ],
           "grammar": {
@@ -6978,7 +6978,7 @@
               "ar": "لأن",
               "pl": "",
               "ex": "I was tired because I had worked all day.",
-              "exAr": "كنت متعبا لأنني عملت النهار كله."
+              "exAr": "كنت متعبا لأنني عملت اليوم كله."
             },
             {
               "de": "so",
@@ -10633,7 +10633,7 @@
       "n": 10,
       "title": "الشكوى والتفاوض",
       "titleDe": "Complaining and negotiating",
-      "desc": "تشتكي على خدمة سيئة دون أن تغضب، وتتفاوض على الثمن والوقت.",
+      "desc": "تشتكي من خدمة سيئة دون أن تغضب، وتتفاوض على الثمن والوقت.",
       "status": "ready",
       "lessons": [
         {
@@ -10642,7 +10642,7 @@
           "de": "I'm afraid this is not acceptable.",
           "minutes": 18,
           "goals": [
-            "تشتكي على مشكلة في العمل أو في الفندق",
+            "تشتكي من مشكلة في العمل أو في الفندق",
             "تستعمل I'm afraid و I'd like to",
             "تطلب حلا واضحا دون أن تكون قاسيا"
           ],
@@ -11366,7 +11366,7 @@
         },
         {
           "id": "en-b1-m11-l2",
-          "title": "مقابلة الخدمة",
+          "title": "مقابلة العمل",
           "de": "Tell me about yourself.",
           "minutes": 18,
           "goals": [
@@ -11380,7 +11380,7 @@
               "ar": "مقابلة",
               "pl": "interviews",
               "ex": "I have an interview on Monday.",
-              "exAr": "عندي مقابلة نهار الاثنين."
+              "exAr": "عندي مقابلة يوم الاثنين."
             },
             {
               "de": "experience",

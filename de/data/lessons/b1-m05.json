@@ -245,7 +245,7 @@
    "de": "Probleme unterwegs",
    "minutes": 17,
    "goals": [
-    "تتحدث عن مشكل وقع لك في السفر",
+    "تتحدث عن مشكلة وقعت لك في السفر",
     "تشكي وتحل المشكل بأدب",
     "تستعمل nachdem مع Plusquamperfekt"
    ],
@@ -266,7 +266,7 @@
     },
     {
      "de": "die Reklamation",
-     "ar": "الشكوى (على خدمة)",
+     "ar": "الشكوى (من خدمة)",
      "pl": "die Reklamationen",
      "ex": "Ich habe eine Reklamation wegen des Hotels.",
      "exAr": "عندي شكاية على الأوتيل."

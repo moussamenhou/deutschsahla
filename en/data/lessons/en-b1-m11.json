@@ -243,7 +243,7 @@
     },
     {
       "id": "en-b1-m11-l2",
-      "title": "مقابلة الخدمة",
+      "title": "مقابلة العمل",
       "de": "Tell me about yourself.",
       "minutes": 18,
       "goals": [
@@ -257,7 +257,7 @@
           "ar": "مقابلة",
           "pl": "interviews",
           "ex": "I have an interview on Monday.",
-          "exAr": "عندي مقابلة نهار الاثنين."
+          "exAr": "عندي مقابلة يوم الاثنين."
         },
         {
           "de": "experience",

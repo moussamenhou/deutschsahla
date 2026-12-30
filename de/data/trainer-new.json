@@ -92,7 +92,7 @@
       "غلط"
      ],
      "a": 0,
-     "why": "الإعلان يقول am Dienstag = يوم الثلاثاء، والجملة كتبت النهار نفسه.",
+     "why": "الإعلان يقول am Dienstag = يوم الثلاثاء، والجملة كتبت اليوم نفسه.",
      "text": "Liebe Nachbarn, am Dienstag kommt der Schornsteinfeger zwischen acht und zehn Uhr. Bitte lassen Sie die Wohnungstür offen.\n(الجملة: Der Schornsteinfeger kommt am Dienstag.)"
     },
     {
@@ -114,7 +114,7 @@
      "opts": [
       "الاثنين والأربعاء مساءً",
       "الثلاثاء والخميس صباحاً",
-      "كل نهار"
+      "كل يوم"
      ],
      "a": 0,
      "why": "Montag und Mittwoch von 18 bis 19:30 = الاثنين والأربعاء من 18:00 حتى 19:30.",
@@ -359,7 +359,7 @@
      "points": 10,
      "checklist": [
       "بدأت بالتحية الرسمية (Sehr geehrte …)",
-      "ذكرت النهار والسبب",
+      "ذكرت اليوم والسبب",
       "سألت عن الواجب",
       "اختم بتحية رسمية"
      ]
@@ -537,7 +537,7 @@
      "teilTitle": "Ansagen",
      "q": "ماذا تبحث في المكتبة؟",
      "opts": [
-      "متطوعين للقراءة نهار السبت",
+      "متطوعين للقراءة يوم السبت",
       "مال للكتب",
       "كتب جديدة"
      ],
@@ -697,7 +697,7 @@
       "auf"
      ],
      "a": 0,
-     "why": "المواصلات كتجي مع mit + Dativ: mit dem Bus."
+     "why": "المواصلات تأتي مع mit + Dativ: mit dem Bus."
     },
     {
      "teil": 1,
@@ -871,7 +871,7 @@
      "points": 10,
      "checklist": [
       "دعوت صديقك بوضوح",
-      "ذكرت النهار والوقت",
+      "ذكرت اليوم والوقت",
       "ذكرت ما سيكون في العشاء",
       "سألت هل يجيب شيئاً",
       "اختم بتحية"
@@ -892,7 +892,7 @@
      "points": 10,
      "checklist": [
       "طلبت العطلة بالتحية الرسمية",
-      "ذكرت النهار بالضبط",
+      "ذكرت اليوم بالضبط",
       "شرحت السبب",
       "اقترحت من يعوضك",
       "اختم بتحية رسمية"
@@ -1142,7 +1142,7 @@
       "c) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
      ],
      "a": 0,
-     "why": "Bewerbungstraining am Samstag = تدريب على الترشح نهار السبت.",
+     "why": "Bewerbungstraining am Samstag = تدريب على الترشح يوم السبت.",
      "text": "a) Deutsch für den Beruf — Abendkurs, zweimal pro Woche, Niveau B2, online\nb) Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Vorstellungsgespräch\nc) Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos\nd) Präsentieren auf Deutsch — Wochenendseminar für Fortgeschrittene, 90 Euro"
     }
    ],
@@ -1799,7 +1799,7 @@
       "شرحت ما هو التكوين",
       "ربطت الفائدة بالشركة",
       "ذكرت الوقت والمال",
-      "قدّمتي مقترح عملي للتقسيم",
+      "قدّمتِ مقترح عملي للتقسيم",
       "ختمت بطلب حوار",
       "بلغت 150 كلمة"
      ]
@@ -1829,7 +1829,7 @@
     },
     {
      "teil": 1,
-     "title": "إيميل: رد على عرض خدمة",
+     "title": "إيميل: رد على عرض عمل",
      "prompt": "شركة اتصلت بك بخصوص منصب، وتريد أن ترد: (1) شكر على العرض، (2) تأكيد الاهتمام، (3) سؤال على التفاصيل (الوقت، الفريق، التكوين)، (4) اقتراح موعد للمقابلة. 150 كلمة.",
      "model": "Betreff: Ihre Nachricht vom 4. Juli — Stelle als Lagermitarbeiter\n\nSehr geehrte Frau Kaya,\n\nvielen Dank für Ihre Nachricht und für das Interesse an meiner Bewerbung. Ich freue mich sehr über das Angebot, in Ihrem Unternehmen als Lagermitarbeiter zu arbeiten.\n\nIhre Beschreibung der Stelle passt gut zu meiner Erfahrung: Ich arbeite seit zwei Jahren in der Warenannahme eines Supermarkts und kenne die Abläufe mit Scanner und Lieferscheinen. Besonders interessiert mich die Möglichkeit, den Staplerschein bei Ihnen zu machen.\n\nBevor ich zusage, hätte ich noch zwei Fragen: Wie sieht die Schichtplanung in den ersten Monaten aus, und in welchem Team würde ich arbeiten? Außerdem würde mich interessieren, ob eine Einarbeitung durch einen Kollegen vorgesehen ist.\n\nFür ein Gespräch stehe ich Ihnen gern zur Verfügung, am besten am Montag oder Dienstag ab 16 Uhr. Sie erreichen mich unter 0176 2211 445.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
      "redemittel": [
