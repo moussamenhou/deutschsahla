@@ -14,7 +14,7 @@
    "id": "a2",
    "name": "A2",
    "title": "الاستقلال",
-   "desc": "الحياة اليومية كاملة: الخدمة، الإدارة، الصحة، والسفر.",
+   "desc": "الحياة اليومية كاملة: العمل، الإدارة، الصحة، والسفر.",
    "status": "ready",
    "modules": 12,
    "lessons": 24,
@@ -58,7 +58,7 @@
    "n": 1,
    "title": "التحيات والتعريف بالنفس",
    "titleDe": "Begrüßung und sich vorstellen",
-   "desc": "أول كلمات كتحتاجها فكل حوار: السلام، الاسم، منين نتا، وفين كتسكن.",
+   "desc": "أول كلمات تحتاجها في كل حوار: السلام، الاسم، من أين أنت، وأين تسكن.",
    "status": "ready",
    "lessons": [
     {
@@ -69,7 +69,7 @@
     },
     {
      "id": "a1-m01-l2",
-     "title": "منين نتا وفين كتسكن",
+     "title": "من أين أنت وأين تسكن",
      "de": "Woher kommen Sie?",
      "minutes": 15
     }
@@ -81,7 +81,7 @@
    "n": 2,
    "title": "الأرقام والوقت",
    "titleDe": "Zahlen, Uhrzeit und Datum",
-   "desc": "من 0 حتى 100، والوقت، وأيام الأسبوع: باش تحجز موعد وما تتأخرش.",
+   "desc": "من 0 إلى 100، والوقت، وأيام الأسبوع: لتحجز موعداً ولا تتأخر.",
    "status": "ready",
    "lessons": [
     {
@@ -104,7 +104,7 @@
    "n": 3,
    "title": "العائلة والناس",
    "titleDe": "Familie und Menschen",
-   "desc": "تحكي على عائلتك، على حالتك الاجتماعية، وكتوصف الناس بالصفات.",
+   "desc": "تتحدث عن عائلتك، وعن حالتك الاجتماعية، وتصف الناس بالصفات.",
    "status": "ready",
    "lessons": [
     {
@@ -115,7 +115,7 @@
     },
     {
      "id": "a1-m03-l2",
-     "title": "كيفاش كتشوف الناس",
+     "title": "كيف ترى الناس",
      "de": "Wie sind die Menschen?",
      "minutes": 14
     }
@@ -125,14 +125,14 @@
    "id": "a1-m04",
    "level": "a1",
    "n": 4,
-   "title": "السكن والبيت",
+   "title": "السكن والمنزل",
    "titleDe": "Wohnen",
-   "desc": "تقلّب على شقة، تفهم الأنونس، وتهدر مع الجيران والمالك.",
+   "desc": "تبحث عن شقة، وتفهم الإعلانات، وتتحدث مع الجيران والمالك.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m04-l1",
-     "title": "الشقة والأنونس",
+     "title": "الشقة والإعلان",
      "de": "Die Wohnung",
      "minutes": 15
     },
@@ -150,12 +150,12 @@
    "n": 5,
    "title": "اليوم والمواعيد",
    "titleDe": "Alltag und Termine",
-   "desc": "نهارك من الصباح حتى الليل، والمواعيد اللي كتنقلب عليك فالإدارة والخدمة.",
+   "desc": "يومك من الصباح إلى الليل، والمواعيد التي تنتظرك في الإدارة والعمل.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m05-l1",
-     "title": "نهاري",
+     "title": "يومي",
      "de": "Mein Tag",
      "minutes": 15
     },
@@ -173,18 +173,18 @@
    "n": 6,
    "title": "التسوق",
    "titleDe": "Einkaufen",
-   "desc": "السوبيرماركي، اللبسة، المقاسات، والتفاوض على الثمن بلغة بسيطة.",
+   "desc": "السوبرماركت، الملابس، المقاسات، والتفاوض على الثمن بلغة بسيطة.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m06-l1",
-     "title": "فالسوبيرماركي",
+     "title": "في السوبرماركت",
      "de": "Im Supermarkt",
      "minutes": 15
     },
     {
      "id": "a1-m06-l2",
-     "title": "اللبسة والمقاس",
+     "title": "الملابس والمقاس",
      "de": "Kleidung und Größen",
      "minutes": 15
     }
@@ -194,9 +194,9 @@
    "id": "a1-m07",
    "level": "a1",
    "n": 7,
-   "title": "الأكل والمطعم",
+   "title": "الطعام والمطعم",
    "titleDe": "Essen und Restaurant",
-   "desc": "تفطر، تطلب فالمطعم، وتخلص الحساب بلا حشمة.",
+   "desc": "تتناول الفطور، وتطلب في المطعم، وتدفع الفاتورة بدون حرج.",
    "status": "ready",
    "lessons": [
     {
@@ -207,7 +207,7 @@
     },
     {
      "id": "a1-m07-l2",
-     "title": "فالمطعم",
+     "title": "في المطعم",
      "de": "Im Restaurant",
      "minutes": 15
     }
@@ -219,12 +219,12 @@
    "n": 8,
    "title": "التنقل والمواصلات",
    "titleDe": "Unterwegs",
-   "desc": "الباص، الطرين، التذكرة، والطريق من غير ما تضيع.",
+   "desc": "الحافلة، القطار، التذكرة، والطريق دون أن تضيع.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m08-l1",
-     "title": "التذكرة والطرين",
+     "title": "التذكرة والقطار",
      "de": "Bus, Bahn, Fahrkarte",
      "minutes": 15
     },
@@ -240,20 +240,20 @@
    "id": "a1-m09",
    "level": "a1",
    "n": 9,
-   "title": "الخدمة والمهنة",
+   "title": "العمل والمهنة",
    "titleDe": "Arbeit und Beruf",
-   "desc": "تعرف على المهنة ديالك، تفهم عقد الخدمة، وتهدر فالتليفون مع الشركة.",
+   "desc": "تعرّف على مهنتك، وتفهم عقد العمل، وتتحدث في الهاتف مع الشركة.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m09-l1",
-     "title": "المهنة والخدمة",
+     "title": "المهنة والعمل",
      "de": "Berufe und Arbeitsplatz",
      "minutes": 15
     },
     {
      "id": "a1-m09-l2",
-     "title": "التليفون والبريفي",
+     "title": "الهاتف والبريد الإلكتروني",
      "de": "Telefon und Bewerbung",
      "minutes": 15
     }
@@ -265,7 +265,7 @@
    "n": 10,
    "title": "الصحة والطبيب",
    "titleDe": "Gesundheit und Arzt",
-   "desc": "عند الطبيب: تقول فين كتحس بالوجع، تفهم الوصفة، وتحجز موعد.",
+   "desc": "عند الطبيب: تقول أين تشعر بالألم، وتفهم الوصفة، وتحجز موعداً.",
    "status": "ready",
    "lessons": [
     {
@@ -288,18 +288,18 @@
    "n": 11,
    "title": "الماضي",
    "titleDe": "Vergangenheit (Perfekt)",
-   "desc": "تحكي على البارح والأسبوع اللي فات: شنو درت، فين مشيت.",
+   "desc": "تتحدث عن أمس والأسبوع الماضي: ماذا فعلت، وأين ذهبت.",
    "status": "ready",
    "lessons": [
     {
      "id": "a1-m11-l1",
-     "title": "شنو درت البارح",
+     "title": "ماذا فعلت أمس",
      "de": "Was hast du gemacht?",
      "minutes": 15
     },
     {
      "id": "a1-m11-l2",
-     "title": "مشيت وجيت",
+     "title": "ذهبت وجئت",
      "de": "Ich bin gefahren",
      "minutes": 15
     }
@@ -311,7 +311,7 @@
    "n": 12,
    "title": "تدريب على امتحان A1",
    "titleDe": "Prüfungstraining A1",
-   "desc": "مراجعة شاملة + نموذج صغير بشكل امتحان، مع نصائح ديال يوم الامتحان.",
+   "desc": "مراجعة شاملة ونموذج صغير على شكل امتحان، مع نصائح ليوم الامتحان.",
    "status": "ready",
    "lessons": [
     {
@@ -332,20 +332,20 @@
    "id": "a2-m01",
    "level": "a2",
    "n": 1,
-   "title": "الخدمة والبريفي",
+   "title": "العمل والبريد الإلكتروني",
    "titleDe": "Arbeit und Bewerbung",
-   "desc": "من الأنونس حتى المقابلة، بالألمانية الرسمية.",
+   "desc": "من الإعلان إلى المقابلة، بالألمانية الرسمية.",
    "status": "ready",
    "lessons": [
     {
      "id": "a2-m01-l1",
-     "title": "إعلان الخدمة: شنو كيطلبو منك",
+     "title": "إعلان العمل: ماذا يطلبون منك",
      "de": "Stellenanzeigen lesen",
      "minutes": 16
     },
     {
      "id": "a2-m01-l2",
-     "title": "المقابلة: كيفاش تحكي على راسك",
+     "title": "المقابلة: كيف تتحدث عن نفسك",
      "de": "Das Bewerbungsgespräch",
      "minutes": 17
     }
@@ -362,13 +362,13 @@
    "lessons": [
     {
      "id": "a2-m02-l1",
-     "title": "تقلّب على شقة: تقرا الإعلان",
+     "title": "تبحث عن شقة: تقرأ الإعلان",
      "de": "Eine Wohnung suchen",
      "minutes": 17
     },
     {
      "id": "a2-m02-l2",
-     "title": "العقد والجار: منين كيكون مشكل",
+     "title": "العقد والجار: متى يكون هناك مشكل",
      "de": "Mietvertrag und Nachbarn",
      "minutes": 17
     }
@@ -385,7 +385,7 @@
    "lessons": [
     {
      "id": "a2-m03-l1",
-     "title": "عند الطبيب: كيفاش تشرح اللي كتحس",
+     "title": "عند الطبيب: كيف تشرح ما تشعر به",
      "de": "Beim Arzt",
      "minutes": 17
     },
@@ -403,7 +403,7 @@
    "n": 4,
    "title": "السفر والعطلة",
    "titleDe": "Reisen und Urlaub",
-   "desc": "تخطط لرحلة، تحجز، وكتشكي إلا كان مشكل.",
+   "desc": "تخطط لرحلة، وتحجز، وتشتكي إذا كان هناك مشكل.",
    "status": "ready",
    "lessons": [
     {
@@ -414,7 +414,7 @@
     },
     {
      "id": "a2-m04-l2",
-     "title": "فالطريق: التأخير والتبديل",
+     "title": "في الطريق: التأخير والتبديل",
      "de": "Unterwegs: Verspätung und Anschluss",
      "minutes": 17
     }
@@ -426,18 +426,18 @@
    "n": 5,
    "title": "الشراء والاستهلاك",
    "titleDe": "Einkaufen und Konsum",
-   "desc": "ترجع سلعة، تشري أونلاين، وتقارن الأثمنة.",
+   "desc": "ترجع سلعة، وتشتري عبر الإنترنت، وتقارن الأثمان.",
    "status": "ready",
    "lessons": [
     {
      "id": "a2-m05-l1",
-     "title": "إرجاع السلعة: كيفاش تشكي بلا ما تتعصّب",
+     "title": "إرجاع السلعة: كيف تشتكي بدون غضب",
      "de": "Reklamation und Umtausch",
      "minutes": 17
     },
     {
      "id": "a2-m05-l2",
-     "title": "الشراء أونلاين والتوصيل",
+     "title": "الشراء عبر الإنترنت والتوصيل",
      "de": "Online kaufen und Lieferung",
      "minutes": 16
     }
@@ -454,7 +454,7 @@
    "lessons": [
     {
      "id": "a2-m06-l1",
-     "title": "شنو درت فآخر الأسبوع: Perfekt",
+     "title": "ماذا فعلت في نهاية الأسبوع: Perfekt",
      "de": "Das Perfekt: haben oder sein?",
      "minutes": 17
     },
@@ -472,18 +472,18 @@
    "n": 7,
    "title": "المستقبل والخطط",
    "titleDe": "Pläne und Zukunft",
-   "desc": "شنو غادي تدير، وشنو كنتتمنى.",
+   "desc": "ماذا ستفعل، وماذا تتمنى.",
    "status": "ready",
    "lessons": [
     {
      "id": "a2-m07-l1",
-     "title": "الخطط ديال المستقبل: werden وvorhaben",
+     "title": "خطط المستقبل: werden وvorhaben",
      "de": "Pläne und Zukunft",
      "minutes": 16
     },
     {
      "id": "a2-m07-l2",
-     "title": "الأدب فالحكي: würde, hätte, könnte",
+     "title": "الأدب في الحكي: würde, hätte, könnte",
      "de": "Wünsche und höfliche Bitten",
      "minutes": 17
     }
@@ -495,18 +495,18 @@
    "n": 8,
    "title": "الإدارة والاستمارات",
    "titleDe": "Behörden und Formulare",
-   "desc": "تفهم الرسائل الرسمية وتعمر الاستمارات.",
+   "desc": "تفهم الرسائل الرسمية وتملأ الاستمارات.",
    "status": "ready",
    "lessons": [
     {
      "id": "a2-m08-l1",
-     "title": "الاستمارات والتسجيل فالبلدية",
+     "title": "الاستمارات والتسجيل في البلدية",
      "de": "Formulare und Anmeldung",
      "minutes": 17
     },
     {
      "id": "a2-m08-l2",
-     "title": "الوراقي: تفهم الخطاب وتجاوب",
+     "title": "الأعمال الورقية: تفهم الخطاب وتجيب",
      "de": "Behördenbriefe verstehen",
      "minutes": 17
     }
@@ -529,7 +529,7 @@
     },
     {
      "id": "a2-m09-l2",
-     "title": "قول الرأي ديالك",
+     "title": "قل رأيك",
      "de": "Die eigene Meinung sagen",
      "minutes": 17
     }
@@ -562,9 +562,9 @@
    "id": "a2-m11",
    "level": "a2",
    "n": 11,
-   "title": "البيئة والنهار",
+   "title": "البيئة واليوم",
    "titleDe": "Umwelt und Alltag",
-   "desc": "الفرز، الطاقة، وقوانين العمارة.",
+   "desc": "الفرز، الطاقة، وقواعد البناية.",
    "status": "ready",
    "lessons": [
     {
@@ -575,7 +575,7 @@
     },
     {
      "id": "a2-m11-l2",
-     "title": "النهار ديالك: أفعال انعكاسية",
+     "title": "يومك: أفعال انعكاسية",
      "de": "Der Alltag: reflexive Verben",
      "minutes": 16
     }
@@ -587,12 +587,12 @@
    "n": 12,
    "title": "تدريب A2",
    "titleDe": "Prüfungstraining A2",
-   "desc": "الأربعة ديال telc A2 بنماذج.",
+   "desc": "الأجزاء الأربعة لـtelc A2 بنماذج.",
    "status": "ready",
    "lessons": [
     {
      "id": "a2-m12-l1",
-     "title": "تدريب: القراءة والسمع بحال فالامتحان",
+     "title": "تدريب: القراءة والاستماع كما في الامتحان",
      "de": "Prüfungstraining: Lesen und Hören",
      "minutes": 18
     },
@@ -610,12 +610,12 @@
    "n": 1,
    "title": "العمل والبحث عن وظيفة",
    "titleDe": "Arbeit und Bewerbung",
-   "desc": "من الإعلان حتى المقابلة: كيفاش تقرا عرض الشغل، تكتب الملف، وتهدر على خبرتك.",
+   "desc": "من الإعلان إلى المقابلة: كيف تقرأ عرض العمل، وتكتب الملف، وتتحدث عن خبرتك.",
    "status": "ready",
    "lessons": [
     {
      "id": "b1-m01-l1",
-     "title": "قراءة إعلان الشغل",
+     "title": "قراءة إعلان العمل",
      "de": "Die Stellenanzeige",
      "minutes": 17
     },
@@ -633,12 +633,12 @@
    "n": 2,
    "title": "السكن والجيران",
    "titleDe": "Wohnen und Nachbarschaft",
-   "desc": "تقلّب على دار، تفهم الشروط، وتفاهم مع الجيران بلا مشاكل.",
+   "desc": "تبحث عن منزل، وتفهم الشروط، وتتفاهم مع الجيران بدون مشاكل.",
    "status": "ready",
    "lessons": [
     {
      "id": "b1-m02-l1",
-     "title": "تقلّب على شقة",
+     "title": "تبحث عن شقة",
      "de": "Die Wohnungssuche",
      "minutes": 17
     },
@@ -656,7 +656,7 @@
    "n": 3,
    "title": "الصحة والطبيب",
    "titleDe": "Gesundheit",
-   "desc": "من الطبيب للتأمين: تفسّر الأعراض، تفهم الوصفة، وتفهم شنو كيتغطى.",
+   "desc": "من الطبيب إلى التأمين: تفسر الأعراض، وتفهم الوصفة، وتفهم ما هو مغطى.",
    "status": "ready",
    "lessons": [
     {
@@ -679,7 +679,7 @@
    "n": 4,
    "title": "التكوين والتعلم",
    "titleDe": "Ausbildung und Lernen",
-   "desc": "التكوين المهني، الشروط، وتنظيم وقت المراجعة بلا ما تعيا.",
+   "desc": "التدريب المهني، الشروط، وتنظيم وقت المراجعة بدون تعب.",
    "status": "ready",
    "lessons": [
     {
@@ -702,7 +702,7 @@
    "n": 5,
    "title": "السفر والرحلات",
    "titleDe": "Reisen",
-   "desc": "التخطيط للسفر، شروط الحجز، وكيفاش تحل مشكل فالطريق.",
+   "desc": "التخطيط للسفر، شروط الحجز، وكيف تحل مشكلاً في الطريق.",
    "status": "ready",
    "lessons": [
     {
@@ -713,7 +713,7 @@
     },
     {
      "id": "b1-m05-l2",
-     "title": "مشاكل فالسفر",
+     "title": "مشاكل في السفر",
      "de": "Probleme unterwegs",
      "minutes": 17
     }
@@ -725,7 +725,7 @@
    "n": 6,
    "title": "الإعلام والتكنولوجيا",
    "titleDe": "Medien und Technik",
-   "desc": "الإنترنت، الهاتف، والأخبار: كلمات وكيفاش تفهم النصوص ديالها.",
+   "desc": "الإنترنت، الهاتف، والأخبار: كلمات وكيف تفهم نصوصها.",
    "status": "ready",
    "lessons": [
     {
@@ -748,7 +748,7 @@
    "n": 7,
    "title": "البيئة والاستهلاك",
    "titleDe": "Umwelt und Konsum",
-   "desc": "فرز النفايات، الطاقة، والشراء المسؤول: كلمات وكيفاش تحكي على البيئة.",
+   "desc": "فرز النفايات، الطاقة، والشراء المسؤول: كلمات وكيف تتحدث عن البيئة.",
    "status": "ready",
    "lessons": [
     {
@@ -771,7 +771,7 @@
    "n": 8,
    "title": "المجتمع والتعايش",
    "titleDe": "Gesellschaft",
-   "desc": "القواعد، الإدارات، والأعياد: كيفاش تفهم وتحترم وتشارك.",
+   "desc": "القواعد، الإدارات، والأعياد: كيف تفهم وتحترم وتشارك.",
    "status": "ready",
    "lessons": [
     {
@@ -794,18 +794,18 @@
    "n": 9,
    "title": "الرأي والنقاش",
    "titleDe": "Meinung und Diskussion",
-   "desc": "كيفاش تعبر على رأيك، توافق، تعارض، وتعطي حجج بلا ما تزعف حد.",
+   "desc": "كيف تعبر عن رأيك، وتوافق، وتعارض، وتعطي حججاً بدون إغضاب أحد.",
    "status": "ready",
    "lessons": [
     {
      "id": "b1-m09-l1",
-     "title": "نعبر على الرأي",
+     "title": "التعبير عن الرأي",
      "de": "Die eigene Meinung",
      "minutes": 17
     },
     {
      "id": "b1-m09-l2",
-     "title": "نناقش ونعارض",
+     "title": "المناقشة والمعارضة",
      "de": "Diskutieren und widersprechen",
      "minutes": 17
     }
@@ -817,7 +817,7 @@
    "n": 10,
    "title": "المال والبنك والتأمين",
    "titleDe": "Geld und Versicherung",
-   "desc": "الحساب، الفواتير، والتأمين: كلمات وكيفاش تحل مشاكل الفلوس.",
+   "desc": "الحساب، الفواتير، والتأمين: كلمات وكيف تحل مشاكل المال.",
    "status": "ready",
    "lessons": [
     {
@@ -840,7 +840,7 @@
    "n": 11,
    "title": "وقت الفراغ والعمل التطوعي",
    "titleDe": "Freizeit und Ehrenamt",
-   "desc": "الهوايات، النوادي، والعمل التطوعي: كيفاش تحكي على وقتك الحر.",
+   "desc": "الهوايات، النوادي، والعمل التطوعي: كيف تتحدث عن وقتك الحر.",
    "status": "ready",
    "lessons": [
     {
@@ -886,7 +886,7 @@
    "n": 1,
    "title": "المناقشة المتقدمة",
    "titleDe": "Argumentation",
-   "desc": "تبني حجة كاملة، ترد على اعتراض، وتلخص نصاً بلا ما تعاود كلام الكاتب.",
+   "desc": "تبني حجة كاملة، وترد على اعتراض، وتلخص نصاً بدون إعادة كلام الكاتب.",
    "status": "ready",
    "lessons": [
     {
@@ -913,14 +913,14 @@
    "id": "b2-m02",
    "level": "b2",
    "n": 2,
-   "title": "عالم الشغل",
+   "title": "عالم العمل",
    "titleDe": "Arbeitswelt B2",
-   "desc": "الرقمنة، القيادة، والتوازن بين الشغل والحياة — بلغة الشغل الحقيقية.",
+   "desc": "الرقمنة، القيادة، والتوازن بين العمل والحياة — بلغة العمل الحقيقية.",
    "status": "ready",
    "lessons": [
     {
      "id": "b2-m02-l1",
-     "title": "الرقمنة فالشغل",
+     "title": "الرقمنة في العمل",
      "de": "Digitalisierung",
      "minutes": 18
     },
@@ -932,7 +932,7 @@
     },
     {
      "id": "b2-m02-l3",
-     "title": "التوازن بين الشغل والحياة",
+     "title": "التوازن بين العمل والحياة",
      "de": "Work-Life-Balance",
      "minutes": 18
     }
@@ -944,12 +944,12 @@
    "n": 3,
    "title": "العلم والتقنية",
    "titleDe": "Wissenschaft und Technik",
-   "desc": "البحث، الذكاء الاصطناعي، والأخلاق: كيفاش تحكي على العلم بدقة.",
+   "desc": "البحث، الذكاء الاصطناعي، والأخلاق: كيف تتحدث عن العلم بدقة.",
    "status": "ready",
    "lessons": [
     {
      "id": "b2-m03-l1",
-     "title": "البحث العلمي: كيفاش كيتّعرف الشي",
+     "title": "البحث العلمي: كيف يُعرف الشيء",
      "de": "Forschung",
      "minutes": 18
     },
@@ -961,7 +961,7 @@
     },
     {
      "id": "b2-m03-l3",
-     "title": "الأخلاق فالتقنية",
+     "title": "الأخلاق في التقنية",
      "de": "Ethik",
      "minutes": 18
     }
@@ -1048,7 +1048,7 @@
     },
     {
      "id": "b2-m06-l3",
-     "title": "الاستهلاك والإشهار",
+     "title": "الاستهلاك والإعلان",
      "de": "Konsum",
      "minutes": 18
     }
@@ -1060,12 +1060,12 @@
    "n": 7,
    "title": "الأسلوب والتعابير",
    "titleDe": "Stil und Redemittel",
-   "desc": "النبرة، الأسلوب، والروابط: كيفاش كتبان كأنك كتهدر ألمانية حقيقية.",
+   "desc": "النبرة، الأسلوب، والروابط: كيف تبدو كأنك تتحدث ألمانية حقيقية.",
    "status": "ready",
    "lessons": [
     {
      "id": "b2-m07-l1",
-     "title": "التعابير: الكلمات الصغيرة اللي كتبدل النبرة",
+     "title": "التعابير: الكلمات الصغيرة التي تغيّر النبرة",
      "de": "Redemittel und Modalpartikeln",
      "minutes": 18
     },
@@ -1089,18 +1089,18 @@
    "n": 8,
    "title": "تدريب B2",
    "titleDe": "Prüfungstraining B2",
-   "desc": "استراتيجيات القراءة والسمع، وقالب الكتابة والمحادثة ديال الامتحان.",
+   "desc": "استراتيجيات القراءة والاستماع، وقالب الكتابة والمحادثة للامتحان.",
    "status": "ready",
    "lessons": [
     {
      "id": "b2-m08-l1",
-     "title": "استراتيجية القراءة فامتحان B2",
+     "title": "استراتيجية القراءة في امتحان B2",
      "de": "Lesen",
      "minutes": 18
     },
     {
      "id": "b2-m08-l2",
-     "title": "استراتيجية السمع فامتحان B2",
+     "title": "استراتيجية الاستماع في امتحان B2",
      "de": "Hören",
      "minutes": 18
     },
@@ -1118,18 +1118,18 @@
    "n": 1,
    "title": "الأسلوب الاسمي والكتابة الرسمية",
    "titleDe": "Nominalstil und Schriftsprache",
-   "desc": "علاش الألمانية الرسمية كتحب الأسماء، وكيفاش ترجع الجملة فعلية بلا ما تخسر الدقة.",
+   "desc": "لماذا تحب الألمانية الرسمية الأسماء، وكيف تعيد الجملة فعلية بدون فقدان الدقة.",
    "status": "ready",
    "lessons": [
     {
      "id": "c1-m01-l1",
-     "title": "Nominalisierung: الفعل اللي كيولي اسم",
+     "title": "Nominalisierung: الفعل الذي يصبح اسماً",
      "de": "Nominalisierung: vom Verb zum Nomen",
      "minutes": 22
     },
     {
      "id": "c1-m01-l2",
-     "title": "Nominalstil نرجعوه verbal",
+     "title": "Nominalstil: نحوّله إلى أسلوب verbal",
      "de": "Nominalstil in Verbalstil umschreiben",
      "minutes": 23
     }
@@ -1141,7 +1141,7 @@
    "n": 2,
    "title": "الكلام المنقول",
    "titleDe": "Indirekte Rede",
-   "desc": "تنقل كلام الآخرين بKonjunktiv I فالأخبار والمحاضر والبحث، بلا ما تتبنى مسؤولية الخبر.",
+   "desc": "تنقل كلام الآخرين بـKonjunktiv I في الأخبار والمحاضر والبحث، بدون تبنّي مسؤولية الخبر.",
    "status": "ready",
    "lessons": [
     {
@@ -1152,7 +1152,7 @@
     },
     {
      "id": "c1-m02-l2",
-     "title": "الكلام المنقول فالأخبار والعلم والمحضر",
+     "title": "الكلام المنقول في الأخبار والعلم والمحضر",
      "de": "Indirekte Rede in Nachrichten, Wissenschaft und Protokoll",
      "minutes": 23
     }
@@ -1164,7 +1164,7 @@
    "n": 3,
    "title": "الافتراض والندم والأدب",
    "titleDe": "Konjunktiv II",
-   "desc": "hätte, wäre, könnte, müsste: الشرط اللي ما تحققش، الندم، والطلب المهني المؤدب.",
+   "desc": "hätte, wäre, könnte, müsste: الشرط الذي لم يتحقق، والندم، والطلب المهني المؤدب.",
    "status": "ready",
    "lessons": [
     {
@@ -1185,14 +1185,14 @@
    "id": "c1-m04",
    "level": "c1",
    "n": 4,
-   "title": "المبني للمجهول وبدايلو",
+   "title": "المبني للمجهول وبدائله",
    "titleDe": "Passiv und Passiversatz",
-   "desc": "«خاصو يتدار» بكل صيغها، والبدائل اللي كتخفف النص الإداري: ist zu prüfen، lässt sich، -bar.",
+   "desc": "«يجب أن يُنجز» بكل صيغه، والبدائل التي تخفف النص الإداري: ist zu prüfen، lässt sich، -bar.",
    "status": "ready",
    "lessons": [
     {
      "id": "c1-m04-l1",
-     "title": "Passiv مع Modalverben: «خاصو يتدار»",
+     "title": "Passiv مع Modalverben: «يجب أن يُنجز»",
      "de": "Passiv mit Modalverben",
      "minutes": 22
     },
@@ -1210,18 +1210,18 @@
    "n": 5,
    "title": "الجمل المتداخلة وترتيب الكلام",
    "titleDe": "Satzbau und Wortstellung",
-   "desc": "جمل فرعية متداخلة، Korrelat، وترتيب الوسط: من كيجي قبل من، وعلاش الترتيب كيبدل المعنى.",
+   "desc": "جمل فرعية متداخلة، Korrelat، وترتيب الوسط: من يأتي قبل من، ولماذا يغيّر الترتيب المعنى.",
    "status": "ready",
    "lessons": [
     {
      "id": "c1-m05-l1",
-     "title": "الجمل المتداخلة: شنو كيدخل فشنو",
+     "title": "الجمل المتداخلة: ما يدخل في ماذا",
      "de": "Komplexe Satzgefüge und Wortstellung",
      "minutes": 23
     },
     {
      "id": "c1-m05-l2",
-     "title": "ترتيب وسط الجملة: من كيجي قبل من",
+     "title": "ترتيب وسط الجملة: من يأتي قبل من",
      "de": "Wortstellung im Mittelfeld",
      "minutes": 22
     }
@@ -1233,7 +1233,7 @@
    "n": 6,
    "title": "Partizip كصفة",
    "titleDe": "Partizipialkonstruktionen",
-   "desc": "«القرار المتخذ» و«الطلب اللي خاصو يتفحص»: الأوصاف الموسعة وكيفاش تفككها.",
+   "desc": "«القرار المتخذ» و«الطلب الذي يجب أن يُفحص»: الأوصاف الموسعة وكيف تفككها.",
    "status": "ready",
    "lessons": [
     {
@@ -1244,7 +1244,7 @@
     },
     {
      "id": "c1-m06-l2",
-     "title": "Partizipialkonstruktionen: نبدلو بين الأسلوبين",
+     "title": "Partizipialkonstruktionen: التبديل بين الأسلوبين",
      "de": "Partizipialkonstruktionen umformen",
      "minutes": 22
     }
@@ -1256,7 +1256,7 @@
    "n": 7,
    "title": "روابط الحجة",
    "titleDe": "Argumentationskonnektoren",
-   "desc": "dennoch، folglich، insofern، zumal: كل رابط ووظيفتو، وبناء حجة من الأطروحة للاستنتاج.",
+   "desc": "dennoch، folglich، insofern، zumal: كل رابط ووظيفته، وبناء حجة من الأطروحة إلى الاستنتاج.",
    "status": "ready",
    "lessons": [
     {
@@ -1279,7 +1279,7 @@
    "n": 8,
    "title": "مستوى اللغة: كتابي وكلام",
    "titleDe": "Register",
-   "desc": "الفرق بين لغة التقرير ولغة الهدرة، والمخاطبة فالإيميل المهني من الأول للختام.",
+   "desc": "الفرق بين لغة التقرير ولغة الحديث، والمخاطبة في البريد المهني من البداية إلى الختام.",
    "status": "ready",
    "lessons": [
     {
@@ -1290,7 +1290,7 @@
     },
     {
      "id": "c1-m08-l2",
-     "title": "الإيميل الرسمي: من المخاطبة للختام",
+     "title": "البريد الرسمي: من المخاطبة إلى الختام",
      "de": "Anrede, Distanz und Höflichkeit in E-Mails",
      "minutes": 23
     }
@@ -1302,7 +1302,7 @@
    "n": 9,
    "title": "Erörterung وZusammenfassung",
    "titleDe": "Erörterung und Zusammenfassung",
-   "desc": "المقالة الحجاجية بخطواتها، والتلخيص اللي كيحيد كلشي غير الجوهر.",
+   "desc": "المقالة الحجاجية بخطواتها، والتلخيص الذي يحذف كل شيء غير الجوهر.",
    "status": "ready",
    "lessons": [
     {
@@ -1313,7 +1313,7 @@
     },
     {
      "id": "c1-m09-l2",
-     "title": "Zusammenfassung: تلخيص بلا نسخ",
+     "title": "Zusammenfassung: تلخيص بدون نسخ",
      "de": "Zusammenfassung und Inhaltsangabe",
      "minutes": 23
     }
@@ -1325,7 +1325,7 @@
    "n": 10,
    "title": "Bericht، Protokoll، Leserbrief",
    "titleDe": "Textsorten der Verwaltung",
-   "desc": "تقرير ومحضر ورسالة قارئ: كتابة الوقائع، وكتابة الموقف، والفرق بيناتهم.",
+   "desc": "تقرير ومحضر ورسالة قارئ: كتابة الوقائع، وكتابة الموقف، والفرق بينها.",
    "status": "ready",
    "lessons": [
     {
@@ -1346,9 +1346,9 @@
    "id": "c1-m11",
    "level": "c1",
    "n": 11,
-   "title": "لغة العلم والشغل",
+   "title": "لغة العلم والعمل",
    "titleDe": "Wissenschafts- und Berufssprache",
-   "desc": "التعريف والدليل والمرجع فالبحث، والعرض والتفاوض فالاجتماع.",
+   "desc": "التعريف والدليل والمرجع في البحث، والعرض والتفاوض في الاجتماع.",
    "status": "ready",
    "lessons": [
     {
@@ -1359,7 +1359,7 @@
     },
     {
      "id": "c1-m11-l2",
-     "title": "فالشغل: العرض والتفاوض والاجتماع",
+     "title": "في العمل: العرض والتفاوض والاجتماع",
      "de": "Berufssprache: Präsentieren und Verhandeln",
      "minutes": 23
     }

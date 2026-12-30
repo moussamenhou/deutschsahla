@@ -1,7 +1,7 @@
 [
  {
   "de": "der Tag",
-  "ar": "النهار",
+  "ar": "اليوم",
   "pl": "die Tage",
   "theme": "greet",
   "pos": "n"
@@ -43,7 +43,7 @@
  },
  {
   "de": "der Mann",
-  "ar": "الرجل",
+  "ar": "الساق",
   "pl": "die Männer",
   "theme": "greet",
   "pos": "n"
@@ -57,14 +57,14 @@
  },
  {
   "de": "der Freund",
-  "ar": "الصاحب",
+  "ar": "الصديق",
   "pl": "die Freunde",
   "theme": "people",
   "pos": "n"
  },
  {
   "de": "die Freundin",
-  "ar": "الصاحبة",
+  "ar": "الصديقة",
   "pl": "die Freundinnen",
   "theme": "people",
   "pos": "n"
@@ -106,7 +106,7 @@
  },
  {
   "de": "die Eltern",
-  "ar": "الوالدين",
+  "ar": "الوالدان",
   "pl": "",
   "theme": "family",
   "pos": "n"
@@ -134,7 +134,7 @@
  },
  {
   "de": "die Tochter",
-  "ar": "البنت",
+  "ar": "الابنة",
   "pl": "die Töchter",
   "theme": "family",
   "pos": "n"
@@ -183,21 +183,21 @@
  },
  {
   "de": "das Mädchen",
-  "ar": "البنت",
+  "ar": "الفتاة",
   "pl": "die Mädchen",
   "theme": "people",
   "pos": "n"
  },
  {
   "de": "die Zahl",
-  "ar": "الرقم",
+  "ar": "العدد",
   "pl": "die Zahlen",
   "theme": "numbers",
   "pos": "n"
  },
  {
   "de": "die Nummer",
-  "ar": "النمرة",
+  "ar": "الرقم",
   "pl": "die Nummern",
   "theme": "numbers",
   "pos": "n"
@@ -239,7 +239,7 @@
  },
  {
   "de": "das Jahr",
-  "ar": "السنة",
+  "ar": "السن",
   "pl": "die Jahre",
   "theme": "time",
   "pos": "n"
@@ -253,7 +253,7 @@
  },
  {
   "de": "der Kalender",
-  "ar": "الأجندة",
+  "ar": "التقويم",
   "pl": "die Kalender",
   "theme": "time",
   "pos": "n"
@@ -281,14 +281,14 @@
  },
  {
   "de": "das Mittagessen",
-  "ar": "الغدا",
+  "ar": "الغداء",
   "pl": "",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "das Abendessen",
-  "ar": "العشا",
+  "ar": "العشاء",
   "pl": "",
   "theme": "food",
   "pos": "n"
@@ -309,7 +309,7 @@
  },
  {
   "de": "der Käse",
-  "ar": "الفروماج",
+  "ar": "الجبن",
   "pl": "die Käse",
   "theme": "food",
   "pos": "n"
@@ -330,21 +330,21 @@
  },
  {
   "de": "der Fisch",
-  "ar": "الحوت",
+  "ar": "السمك",
   "pl": "die Fische",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "das Obst",
-  "ar": "الفواكه",
+  "ar": "الفاكهة",
   "pl": "",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "das Gemüse",
-  "ar": "الخضرة",
+  "ar": "الخضروات",
   "pl": "",
   "theme": "food",
   "pos": "n"
@@ -358,21 +358,21 @@
  },
  {
   "de": "die Kartoffel",
-  "ar": "البطاطا",
+  "ar": "البطاطس",
   "pl": "die Kartoffeln",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "der Reis",
-  "ar": "الروز",
+  "ar": "الأرز",
   "pl": "",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "die Suppe",
-  "ar": "الشوربة",
+  "ar": "الحساء",
   "pl": "die Suppen",
   "theme": "food",
   "pos": "n"
@@ -407,7 +407,7 @@
  },
  {
   "de": "der Tee",
-  "ar": "الأتاي",
+  "ar": "الشاي",
   "pl": "die Tees",
   "theme": "food",
   "pos": "n"
@@ -442,28 +442,28 @@
  },
  {
   "de": "die Speisekarte",
-  "ar": "قائمة الأكل",
+  "ar": "قائمة الطعام",
   "pl": "die Speisekarten",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "die Rechnung",
-  "ar": "الحساب",
+  "ar": "الفاتورة",
   "pl": "die Rechnungen",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "das Trinkgeld",
-  "ar": "البقشيش",
+  "ar": "الإكرامية",
   "pl": "",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "der Supermarkt",
-  "ar": "السوبيرماركي",
+  "ar": "السوبرماركت",
   "pl": "die Supermärkte",
   "theme": "shop",
   "pos": "n"
@@ -477,7 +477,7 @@
  },
  {
   "de": "das Geschäft",
-  "ar": "المحل",
+  "ar": "المتجر",
   "pl": "die Geschäfte",
   "theme": "shop",
   "pos": "n"
@@ -491,7 +491,7 @@
  },
  {
   "de": "das Geld",
-  "ar": "الفلوس",
+  "ar": "المال",
   "pl": "",
   "theme": "shop",
   "pos": "n"
@@ -505,7 +505,7 @@
  },
  {
   "de": "die Kasse",
-  "ar": "الكاشير",
+  "ar": "الصندوق",
   "pl": "die Kassen",
   "theme": "shop",
   "pos": "n"
@@ -519,7 +519,7 @@
  },
  {
   "de": "die Quittung",
-  "ar": "الوصل",
+  "ar": "الإيصال",
   "pl": "die Quittungen",
   "theme": "shop",
   "pos": "n"
@@ -547,63 +547,63 @@
  },
  {
   "de": "die Hose",
-  "ar": "السروال",
+  "ar": "البنطال",
   "pl": "die Hosen",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "das Kleid",
-  "ar": "الروب",
+  "ar": "الفستان",
   "pl": "die Kleider",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "die Jacke",
-  "ar": "الجاكيط",
+  "ar": "السترة",
   "pl": "die Jacken",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "der Schuh",
-  "ar": "الصباط",
+  "ar": "الحذاء",
   "pl": "die Schuhe",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "die Schuhe",
-  "ar": "الصبابط",
+  "ar": "الأحذية",
   "pl": "",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "der Mantel",
-  "ar": "المانطو",
+  "ar": "المعطف",
   "pl": "die Mäntel",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "der Pullover",
-  "ar": "البولوفير",
+  "ar": "الكنزة",
   "pl": "die Pullover",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "die Mütze",
-  "ar": "البونية",
+  "ar": "القبعة",
   "pl": "die Mützen",
   "theme": "clothes",
   "pos": "n"
  },
  {
   "de": "das T-Shirt",
-  "ar": "التيشيرت",
+  "ar": "التي شيرت",
   "pl": "die T-Shirts",
   "theme": "clothes",
   "pos": "n"
@@ -624,21 +624,21 @@
  },
  {
   "de": "das Haus",
-  "ar": "الدار",
+  "ar": "المنزل",
   "pl": "die Häuser",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "das Zimmer",
-  "ar": "البيت/الغرفة",
+  "ar": "الغرفة",
   "pl": "die Zimmer",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "die Küche",
-  "ar": "الكوزينة",
+  "ar": "المطبخ",
   "pl": "die Küchen",
   "theme": "home",
   "pos": "n"
@@ -652,21 +652,21 @@
  },
  {
   "de": "das Schlafzimmer",
-  "ar": "بيت النعاس",
+  "ar": "غرفة النوم",
   "pl": "die Schlafzimmer",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "der Balkon",
-  "ar": "البالكون",
+  "ar": "الشرفة",
   "pl": "die Balkone",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "die Miete",
-  "ar": "الكراء",
+  "ar": "الإيجار",
   "pl": "die Mieten",
   "theme": "home",
   "pos": "n"
@@ -701,14 +701,14 @@
  },
  {
   "de": "der Stuhl",
-  "ar": "الكاروسة",
+  "ar": "الكرسي",
   "pl": "die Stühle",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "das Bett",
-  "ar": "النمارق",
+  "ar": "السرير",
   "pl": "die Betten",
   "theme": "home",
   "pos": "n"
@@ -722,7 +722,7 @@
  },
  {
   "de": "das Fenster",
-  "ar": "التاقة",
+  "ar": "النافذة",
   "pl": "die Fenster",
   "theme": "home",
   "pos": "n"
@@ -736,28 +736,28 @@
  },
  {
   "de": "der Aufzug",
-  "ar": "الأسنسير",
+  "ar": "المصعد",
   "pl": "die Aufzüge",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "die Heizung",
-  "ar": "الشوفاج",
+  "ar": "التدفئة",
   "pl": "die Heizungen",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "der Schlüssel",
-  "ar": "الساروت",
+  "ar": "المفتاح",
   "pl": "die Schlüssel",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "die Arbeit",
-  "ar": "الخدمة",
+  "ar": "العمل",
   "pl": "die Arbeiten",
   "theme": "work",
   "pos": "n"
@@ -785,7 +785,7 @@
  },
  {
   "de": "der Chef",
-  "ar": "الشيف/المدير",
+  "ar": "المدير",
   "pl": "die Chefs",
   "theme": "work",
   "pos": "n"
@@ -806,21 +806,21 @@
  },
  {
   "de": "die Ausbildung",
-  "ar": "التكوين",
+  "ar": "التدريب المهني",
   "pl": "die Ausbildungen",
   "theme": "work",
   "pos": "n"
  },
  {
   "de": "die Erfahrung",
-  "ar": "التجربة",
+  "ar": "الخبرة",
   "pl": "die Erfahrungen",
   "theme": "work",
   "pos": "n"
  },
  {
   "de": "die Bewerbung",
-  "ar": "طلب الخدمة",
+  "ar": "طلب التوظيف",
   "pl": "die Bewerbungen",
   "theme": "work",
   "pos": "n"
@@ -848,21 +848,21 @@
  },
  {
   "de": "der Urlaub",
-  "ar": "العطلة",
+  "ar": "الإجازة",
   "pl": "die Urlaube",
   "theme": "work",
   "pos": "n"
  },
  {
   "de": "die Pause",
-  "ar": "الراحة",
+  "ar": "الاستراحة",
   "pl": "die Pausen",
   "theme": "work",
   "pos": "n"
  },
  {
   "de": "der Feierabend",
-  "ar": "آخر النهار",
+  "ar": "نهاية يوم العمل",
   "pl": "die Feierabende",
   "theme": "work",
   "pos": "n"
@@ -883,35 +883,35 @@
  },
  {
   "de": "der Bus",
-  "ar": "الباص",
+  "ar": "الحافلة",
   "pl": "die Busse",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "die Straßenbahn",
-  "ar": "الطرامواي",
+  "ar": "الترام",
   "pl": "die Straßenbahnen",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "das Flugzeug",
-  "ar": "الطيارة",
+  "ar": "الطائرة",
   "pl": "die Flugzeuge",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "das Auto",
-  "ar": "الطوموبيل",
+  "ar": "السيارة",
   "pl": "die Autos",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "das Fahrrad",
-  "ar": "البشكليت",
+  "ar": "الدراجة",
   "pl": "die Fahrräder",
   "theme": "travel",
   "pos": "n"
@@ -925,7 +925,7 @@
  },
  {
   "de": "die Haltestelle",
-  "ar": "محطة الباص",
+  "ar": "محطة الحافلات",
   "pl": "die Haltestellen",
   "theme": "travel",
   "pos": "n"
@@ -946,7 +946,7 @@
  },
  {
   "de": "das Hotel",
-  "ar": "الأوطيل",
+  "ar": "الفندق",
   "pl": "die Hotels",
   "theme": "travel",
   "pos": "n"
@@ -960,7 +960,7 @@
  },
  {
   "de": "die Straße",
-  "ar": "الزنقة",
+  "ar": "الشارع",
   "pl": "die Straßen",
   "theme": "travel",
   "pos": "n"
@@ -974,14 +974,14 @@
  },
  {
   "de": "die Karte",
-  "ar": "الخريطة/الكارت",
+  "ar": "الخريطة/البطاقة",
   "pl": "die Karten",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "der Pass",
-  "ar": "الباسبور",
+  "ar": "جواز السفر",
   "pl": "die Pässe",
   "theme": "travel",
   "pos": "n"
@@ -1051,14 +1051,14 @@
  },
  {
   "de": "die Schmerzen",
-  "ar": "الوجع",
+  "ar": "الألم",
   "pl": "",
   "theme": "health",
   "pos": "n"
  },
  {
   "de": "das Fieber",
-  "ar": "السخانة",
+  "ar": "الحمى",
   "pl": "",
   "theme": "health",
   "pos": "n"
@@ -1072,7 +1072,7 @@
  },
  {
   "de": "die Krankenkasse",
-  "ar": "صندوق المرض",
+  "ar": "صندوق التأمين الصحي",
   "pl": "die Krankenkassen",
   "theme": "health",
   "pos": "n"
@@ -1086,14 +1086,14 @@
  },
  {
   "de": "der Kopf",
-  "ar": "الراس",
+  "ar": "الرأس",
   "pl": "die Köpfe",
   "theme": "body",
   "pos": "n"
  },
  {
   "de": "der Bauch",
-  "ar": "الكرش",
+  "ar": "البطن",
   "pl": "die Bäuche",
   "theme": "body",
   "pos": "n"
@@ -1107,14 +1107,14 @@
  },
  {
   "de": "der Arm",
-  "ar": "الدراع",
+  "ar": "الذراع",
   "pl": "die Arme",
   "theme": "body",
   "pos": "n"
  },
  {
   "de": "das Bein",
-  "ar": "الرجل",
+  "ar": "الساق",
   "pl": "die Beine",
   "theme": "body",
   "pos": "n"
@@ -1142,7 +1142,7 @@
  },
  {
   "de": "der Zahn",
-  "ar": "السنة",
+  "ar": "السن",
   "pl": "die Zähne",
   "theme": "body",
   "pos": "n"
@@ -1205,14 +1205,14 @@
  },
  {
   "de": "das Heft",
-  "ar": "الكناش",
+  "ar": "الدفتر",
   "pl": "die Hefte",
   "theme": "study",
   "pos": "n"
  },
  {
   "de": "der Stift",
-  "ar": "الستيلو",
+  "ar": "القلم",
   "pl": "die Stifte",
   "theme": "study",
   "pos": "n"
@@ -1275,7 +1275,7 @@
  },
  {
   "de": "die Note",
-  "ar": "النقطة",
+  "ar": "الدرجة",
   "pl": "die Noten",
   "theme": "study",
   "pos": "n"
@@ -1296,7 +1296,7 @@
  },
  {
   "de": "das Dorf",
-  "ar": "الدوار",
+  "ar": "القرية",
   "pl": "die Dörfer",
   "theme": "city",
   "pos": "n"
@@ -1310,35 +1310,35 @@
  },
  {
   "de": "das Amt",
-  "ar": "الإدارة",
+  "ar": "الدائرة الحكومية",
   "pl": "die Ämter",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "die Post",
-  "ar": "البوسطا",
+  "ar": "البريد",
   "pl": "",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "die Bank",
-  "ar": "البنك؛ البنكة (الكرسي الطويل)",
+  "ar": "البنك؛ المقعد الطويل",
   "pl": "die Banken / die Bänke",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "die Kirche",
-  "ar": "الجامع/الكنيسة",
+  "ar": "الكنيسة",
   "pl": "die Kirchen",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "der Park",
-  "ar": "الحديقة",
+  "ar": "الحديقة العامة",
   "pl": "die Parks",
   "theme": "city",
   "pos": "n"
@@ -1373,14 +1373,14 @@
  },
  {
   "de": "die Feuerwehr",
-  "ar": "الوقاية المدنية",
+  "ar": "الدفاع المدني",
   "pl": "",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "die Polizei",
-  "ar": "البوليس",
+  "ar": "الشرطة",
   "pl": "",
   "theme": "city",
   "pos": "n"
@@ -1408,14 +1408,14 @@
  },
  {
   "de": "der Regen",
-  "ar": "الشتا",
+  "ar": "المطر",
   "pl": "",
   "theme": "weather",
   "pos": "n"
  },
  {
   "de": "der Schnee",
-  "ar": "التلج",
+  "ar": "الثلج",
   "pl": "",
   "theme": "weather",
   "pos": "n"
@@ -1436,7 +1436,7 @@
  },
  {
   "de": "warm",
-  "ar": "دافي",
+  "ar": "دافئ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1450,7 +1450,7 @@
  },
  {
   "de": "heiß",
-  "ar": "سخون",
+  "ar": "ساخن",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1492,56 +1492,56 @@
  },
  {
   "de": "alt",
-  "ar": "قديم/كبير فالسن",
+  "ar": "قديم/كبير في السن",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "gut",
-  "ar": "مزيان",
+  "ar": "جيد",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "schlecht",
-  "ar": "خايب",
+  "ar": "سيئ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "schön",
-  "ar": "زوين",
+  "ar": "جميل",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "hässlich",
-  "ar": "خايب فالمنظر",
+  "ar": "قبيح",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "schnell",
-  "ar": "دغيا",
+  "ar": "سريع",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "langsam",
-  "ar": "بالشوية",
+  "ar": "بطيء",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "teuer",
-  "ar": "غالي",
+  "ar": "غالٍ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1555,14 +1555,14 @@
  },
  {
   "de": "leicht",
-  "ar": "ساهل/خفيف",
+  "ar": "سهل/خفيف",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "schwer",
-  "ar": "صعيب/تقيل",
+  "ar": "صعب/ثقيل",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1576,28 +1576,28 @@
  },
  {
   "de": "falsch",
-  "ar": "غلط",
+  "ar": "خطأ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "müde",
-  "ar": "عيّان",
+  "ar": "متعب",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "hungrig",
-  "ar": "جيعان",
+  "ar": "جائع",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "durstig",
-  "ar": "عطشان",
+  "ar": "ظمآن",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1618,7 +1618,7 @@
  },
  {
   "de": "glücklich",
-  "ar": "فرحان",
+  "ar": "سعيد",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1653,7 +1653,7 @@
  },
  {
   "de": "laut",
-  "ar": "عالي (الصوت)",
+  "ar": "مرتفع (الصوت)",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1667,28 +1667,28 @@
  },
  {
   "de": "frei",
-  "ar": "خاوي/متاح",
+  "ar": "فارغ/متاح",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "voll",
-  "ar": "عامر",
+  "ar": "ممتلئ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "sauber",
-  "ar": "نقي",
+  "ar": "نظيف",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
  },
  {
   "de": "schmutzig",
-  "ar": "موسخ",
+  "ar": "متسخ",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -1709,35 +1709,35 @@
  },
  {
   "de": "haben",
-  "ar": "عندو",
+  "ar": "يملك",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "werden",
-  "ar": "يولي",
+  "ar": "يصبح",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "gehen",
-  "ar": "يمشي",
+  "ar": "يذهب",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "kommen",
-  "ar": "يجي",
+  "ar": "يأتي",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "fahren",
-  "ar": "يمشي بمركبة",
+  "ar": "يقود",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1758,14 +1758,14 @@
  },
  {
   "de": "heißen",
-  "ar": "يتسمى",
+  "ar": "يُدعى",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "sprechen",
-  "ar": "يهدر",
+  "ar": "يتحدث",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1779,14 +1779,14 @@
  },
  {
   "de": "fragen",
-  "ar": "يسول",
+  "ar": "يسأل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "antworten",
-  "ar": "يجاوب",
+  "ar": "يجيب",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1800,21 +1800,21 @@
  },
  {
   "de": "arbeiten",
-  "ar": "يخدم",
+  "ar": "يعمل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "machen",
-  "ar": "يدير",
+  "ar": "يفعل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "kaufen",
-  "ar": "يشري",
+  "ar": "يشتري",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1828,7 +1828,7 @@
  },
  {
   "de": "essen",
-  "ar": "ياكل",
+  "ar": "يأكل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1842,35 +1842,35 @@
  },
  {
   "de": "schlafen",
-  "ar": "ينعس",
+  "ar": "ينام",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "aufstehen",
-  "ar": "ينوض",
+  "ar": "يستيقظ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "einkaufen",
-  "ar": "يشري",
+  "ar": "يتسوق",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "kochen",
-  "ar": "يطيب",
+  "ar": "يطبخ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "bezahlen",
-  "ar": "يخلص",
+  "ar": "يدفع",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1884,14 +1884,14 @@
  },
  {
   "de": "suchen",
-  "ar": "يقلب",
+  "ar": "يبحث",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "finden",
-  "ar": "يلقى",
+  "ar": "يجد",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1905,14 +1905,14 @@
  },
  {
   "de": "helfen",
-  "ar": "يعاون",
+  "ar": "يساعد",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "warten",
-  "ar": "يتسنى",
+  "ar": "ينتظر",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1933,14 +1933,14 @@
  },
  {
   "de": "sehen",
-  "ar": "يشوف",
+  "ar": "يرى",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "lesen",
-  "ar": "يقرا",
+  "ar": "يقرأ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1954,35 +1954,35 @@
  },
  {
   "de": "öffnen",
-  "ar": "يحل",
+  "ar": "يفتح",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "schließen",
-  "ar": "يسد",
+  "ar": "يغلق",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "anfangen",
-  "ar": "يبدا",
+  "ar": "يبدأ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "aufhören",
-  "ar": "يحبس",
+  "ar": "يتوقف",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "nehmen",
-  "ar": "ياخد",
+  "ar": "يأخذ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -1996,7 +1996,7 @@
  },
  {
   "de": "zeigen",
-  "ar": "يوري",
+  "ar": "يُظهر",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2010,14 +2010,14 @@
  },
  {
   "de": "wiederholen",
-  "ar": "يعاود",
+  "ar": "يعيد",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "üben",
-  "ar": "يتمرن",
+  "ar": "يتدرب",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2052,49 +2052,49 @@
  },
  {
   "de": "kennen",
-  "ar": "يعرف (شخص/بلاصة)",
+  "ar": "يعرف (شخصاً/مكاناً)",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "mögen",
-  "ar": "يعجبو",
+  "ar": "يحب",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "können",
-  "ar": "يقدر",
+  "ar": "يستطيع",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "müssen",
-  "ar": "خاصو",
+  "ar": "يجب عليه",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "wollen",
-  "ar": "يبغي",
+  "ar": "يريد",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "sollen",
-  "ar": "خاصو (نصيحة)",
+  "ar": "ينبغي عليه (نصيحة)",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "dürfen",
-  "ar": "مسموح ليه",
+  "ar": "يُسمح له",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2108,14 +2108,14 @@
  },
  {
   "de": "umziehen",
-  "ar": "ينقل سكناه",
+  "ar": "ينتقل إلى سكن آخر",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "anrufen",
-  "ar": "يعيط",
+  "ar": "يتصل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2129,7 +2129,7 @@
  },
  {
   "de": "verschieben",
-  "ar": "يأجل",
+  "ar": "يؤجل",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2143,28 +2143,28 @@
  },
  {
   "de": "schmecken",
-  "ar": "يكون بنين",
+  "ar": "يكون لذيذاً",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "passen",
-  "ar": "يجي على القياس",
+  "ar": "يناسب المقاس",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "anprobieren",
-  "ar": "يجرب حاجة",
+  "ar": "يقيس (الملابس)",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "umtauschen",
-  "ar": "يبدل السلعة",
+  "ar": "يستبدل السلعة",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -2178,105 +2178,105 @@
  },
  {
   "de": "arbeiten als",
-  "ar": "يخدم كـ",
+  "ar": "يعمل بصفة",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "aufpassen",
-  "ar": "يراقب/يركز",
+  "ar": "ينتبه",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "anfangen mit",
-  "ar": "يبدا بـ",
+  "ar": "يبدأ بـ",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "wer",
-  "ar": "شكون",
+  "ar": "مَن",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "was",
-  "ar": "شنو",
+  "ar": "ماذا",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wo",
-  "ar": "فين",
+  "ar": "أين",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "woher",
-  "ar": "منين",
+  "ar": "من أين",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wohin",
-  "ar": "لفين",
+  "ar": "إلى أين",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wann",
-  "ar": "إيمتى",
+  "ar": "متى",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wie",
-  "ar": "كيفاش",
+  "ar": "كيف",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "warum",
-  "ar": "علاش",
+  "ar": "لماذا",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wie viel",
-  "ar": "شحال",
+  "ar": "كم",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wie viele",
-  "ar": "شحال (عدد)",
+  "ar": "كم (عدد)",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "wie lange",
-  "ar": "شحال من وقت",
+  "ar": "كم من الوقت",
   "pl": "",
   "theme": "q",
   "pos": "x"
  },
  {
   "de": "welcher",
-  "ar": "أناي",
+  "ar": "أي",
   "pl": "",
   "theme": "q",
   "pos": "x"
@@ -2297,21 +2297,21 @@
  },
  {
   "de": "oder",
-  "ar": "ولا",
+  "ar": "أو",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "denn",
-  "ar": "حيت",
+  "ar": "لأن",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "weil",
-  "ar": "على خاطر",
+  "ar": "لأن",
   "pl": "",
   "theme": "conn",
   "pos": "x"
@@ -2325,56 +2325,56 @@
  },
  {
   "de": "wenn",
-  "ar": "إلا/إيمتى",
+  "ar": "إذا/متى",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "dann",
-  "ar": "من بعد/إذن",
+  "ar": "ثم/إذن",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "zuerst",
-  "ar": "فالأول",
+  "ar": "أولاً",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "danach",
-  "ar": "من بعد",
+  "ar": "بعد ذلك",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "auch",
-  "ar": "حتى",
+  "ar": "أيضاً",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "nicht",
-  "ar": "ماشي",
+  "ar": "ليس",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "kein",
-  "ar": "حتى واحد (نفي)",
+  "ar": "لا (نفي)",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "sehr",
-  "ar": "بزاف",
+  "ar": "جداً",
   "pl": "",
   "theme": "conn",
   "pos": "x"
@@ -2388,21 +2388,21 @@
  },
  {
   "de": "oft",
-  "ar": "بزاف (مرات)",
+  "ar": "كثيراً (مرات)",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "manchmal",
-  "ar": "بعض المرات",
+  "ar": "أحياناً",
   "pl": "",
   "theme": "conn",
   "pos": "x"
  },
  {
   "de": "nie",
-  "ar": "أبدا",
+  "ar": "أبداً",
   "pl": "",
   "theme": "conn",
   "pos": "x"
@@ -2416,49 +2416,49 @@
  },
  {
   "de": "morgen",
-  "ar": "غدا",
+  "ar": "غداً",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "gestern",
-  "ar": "البارح",
+  "ar": "أمس",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "jetzt",
-  "ar": "دابا",
+  "ar": "الآن",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "bald",
-  "ar": "قريب",
+  "ar": "قريباً",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "früh",
-  "ar": "بكري",
+  "ar": "باكراً",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "spät",
-  "ar": "متأخر",
+  "ar": "متأخراً",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "pünktlich",
-  "ar": "فالوقت",
+  "ar": "في الموعد",
   "pl": "",
   "theme": "time",
   "pos": "x"
@@ -2479,7 +2479,7 @@
  },
  {
   "de": "geradeaus",
-  "ar": "نيشان",
+  "ar": "إلى الأمام",
   "pl": "",
   "theme": "dir",
   "pos": "x"
@@ -2493,7 +2493,7 @@
  },
  {
   "de": "nah",
-  "ar": "قريب",
+  "ar": "قريباً",
   "pl": "",
   "theme": "dir",
   "pos": "x"
@@ -2521,7 +2521,7 @@
  },
  {
   "de": "dort",
-  "ar": "تما",
+  "ar": "هناك",
   "pl": "",
   "theme": "dir",
   "pos": "x"
@@ -2535,7 +2535,7 @@
  },
  {
   "de": "ohne",
-  "ar": "بلا",
+  "ar": "بدون",
   "pl": "",
   "theme": "prep",
   "pos": "x"
@@ -2563,7 +2563,7 @@
  },
  {
   "de": "bis",
-  "ar": "حتى",
+  "ar": "أيضاً",
   "pl": "",
   "theme": "prep",
   "pos": "x"
@@ -2577,14 +2577,14 @@
  },
  {
   "de": "nach",
-  "ar": "من بعد/لـ",
+  "ar": "بعد/إلى",
   "pl": "",
   "theme": "prep",
   "pos": "x"
  },
  {
   "de": "seit",
-  "ar": "من (مدة)",
+  "ar": "منذ (مدة)",
   "pl": "",
   "theme": "prep",
   "pos": "x"
@@ -2612,7 +2612,7 @@
  },
  {
   "de": "vor",
-  "ar": "قبل/قدام",
+  "ar": "قبل/أمام",
   "pl": "",
   "theme": "prep",
   "pos": "x"
@@ -2633,7 +2633,7 @@
  },
  {
   "de": "die Vollzeit",
-  "ar": "دوام كامل",
+  "ar": "الدوام الكامل",
   "pl": "",
   "theme": "work",
   "pos": "n"
@@ -2654,7 +2654,7 @@
  },
  {
   "de": "der Arbeitgeber",
-  "ar": "المشغّل",
+  "ar": "صاحب العمل",
   "pl": "die Arbeitgeber",
   "theme": "work",
   "pos": "n"
@@ -2689,7 +2689,7 @@
  },
  {
   "de": "sich vorstellen",
-  "ar": "يعرّف على راسه",
+  "ar": "يعرّف عن نفسه",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -2717,14 +2717,14 @@
  },
  {
   "de": "unmöbliert",
-  "ar": "بلا أثاث",
+  "ar": "بدون أثاث",
   "pl": "",
   "theme": "adj",
   "pos": "x"
  },
  {
   "de": "der Vermieter",
-  "ar": "المالك (اللي كيكري)",
+  "ar": "المالك (الذي يؤجّر)",
   "pl": "die Vermieter",
   "theme": "home",
   "pos": "n"
@@ -2752,7 +2752,7 @@
  },
  {
   "de": "die Hausordnung",
-  "ar": "قواعد العمارة",
+  "ar": "النظام الداخلي للبناية",
   "pl": "die Hausordnungen",
   "theme": "home",
   "pos": "n"
@@ -2780,21 +2780,21 @@
  },
  {
   "de": "die Verwaltung",
-  "ar": "إدارة العمارة",
+  "ar": "إدارة البناية",
   "pl": "die Verwaltungen",
   "theme": "home",
   "pos": "n"
  },
  {
   "de": "sich einigen",
-  "ar": "يتفقو",
+  "ar": "يتفقون",
   "pl": "",
   "theme": "verb",
   "pos": "x"
  },
  {
   "de": "die Beschwerden",
-  "ar": "الأعراض (الشكاوى)",
+  "ar": "الشكاوى (الأعراض)",
   "pl": "",
   "theme": "health",
   "pos": "n"
@@ -2829,7 +2829,7 @@
  },
  {
   "de": "die Nebenwirkung",
-  "ar": "العرض الجانبي",
+  "ar": "الأثر الجانبي",
   "pl": "die Nebenwirkungen",
   "theme": "health",
   "pos": "n"
@@ -2906,7 +2906,7 @@
  },
  {
   "de": "die Bewerbungsfrist",
-  "ar": "آخر أجل للترشيح",
+  "ar": "آخر موعد للتقديم",
   "pl": "die Bewerbungsfristen",
   "theme": "study",
   "pos": "n"
@@ -3046,7 +3046,7 @@
  },
  {
   "de": "die Reklamation",
-  "ar": "الشكاية (على خدمة)",
+  "ar": "الشكوى (على خدمة)",
   "pl": "die Reklamationen",
   "theme": "travel",
   "pos": "n"
@@ -3116,28 +3116,28 @@
  },
  {
   "de": "herunterladen",
-  "ar": "يحمل (ينزل)",
+  "ar": "ينزّل (تحميل)",
   "pl": "",
   "theme": "verb",
   "pos": "x"
  },
  {
   "de": "die Störung",
-  "ar": "العطب",
+  "ar": "العطل",
   "pl": "die Störungen",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "erreichbar",
-  "ar": "يمكن الوصول ليه",
+  "ar": "يمكن الوصول إليه",
   "pl": "",
   "theme": "adj",
   "pos": "x"
  },
  {
   "de": "die Nachricht",
-  "ar": "الخبر",
+  "ar": "الرسالة",
   "pl": "die Nachrichten",
   "theme": "city",
   "pos": "n"
@@ -3151,7 +3151,7 @@
  },
  {
   "de": "die Werbung",
-  "ar": "الإشهار",
+  "ar": "الإعلان",
   "pl": "die Werbungen",
   "theme": "city",
   "pos": "n"
@@ -3172,14 +3172,14 @@
  },
  {
   "de": "das Profil",
-  "ar": "الحساب (البروفايل)",
+  "ar": "الملف الشخصي",
   "pl": "die Profile",
   "theme": "city",
   "pos": "n"
  },
  {
   "de": "löschen",
-  "ar": "يمسح",
+  "ar": "يحذف",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3249,7 +3249,7 @@
  },
  {
   "de": "das Produkt",
-  "ar": "المنتوج",
+  "ar": "المنتج",
   "pl": "die Produkte",
   "theme": "city",
   "pos": "n"
@@ -3291,7 +3291,7 @@
  },
  {
   "de": "verzichten auf",
-  "ar": "يتخلى على",
+  "ar": "يتخلى عن",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3375,7 +3375,7 @@
  },
  {
   "de": "einladen",
-  "ar": "يعيّط / يدعو",
+  "ar": "يدعو",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3389,14 +3389,14 @@
  },
  {
   "de": "der Feiertag",
-  "ar": "يوم العيد (العطلة)",
+  "ar": "العطلة الرسمية",
   "pl": "die Feiertage",
   "theme": "people",
   "pos": "n"
  },
  {
   "de": "teilnehmen an",
-  "ar": "يشارك ف",
+  "ar": "يشارك في",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3543,7 +3543,7 @@
  },
  {
   "de": "abheben",
-  "ar": "يسحب فلوس",
+  "ar": "يسحب نقوداً",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3557,7 +3557,7 @@
  },
  {
   "de": "sich informieren über",
-  "ar": "يستفسر على",
+  "ar": "يستفسر عن",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3613,7 +3613,7 @@
  },
  {
   "de": "sich wenden an",
-  "ar": "يتوجه لـ",
+  "ar": "يتوجه إلى",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3648,7 +3648,7 @@
  },
  {
   "de": "sich treffen",
-  "ar": "يتلاقاو",
+  "ar": "يلتقون",
   "pl": "",
   "theme": "verb",
   "pos": "x"
@@ -3711,7 +3711,7 @@
  },
  {
   "de": "die Gemeinschaft",
-  "ar": "الجماعة",
+  "ar": "المجتمع",
   "pl": "die Gemeinschaften",
   "theme": "people",
   "pos": "n"
@@ -3725,7 +3725,7 @@
  },
  {
   "de": "sinnvoll",
-  "ar": "مفيد / فيه معنى",
+  "ar": "مفيد / ذو معنى",
   "pl": "",
   "theme": "adj",
   "pos": "x"
@@ -3774,7 +3774,7 @@
  },
  {
   "de": "hoffentlich",
-  "ar": "إن شاء الله / أتمنى",
+  "ar": "آمل أن",
   "pl": "",
   "theme": "conn",
   "pos": "x"
@@ -3802,7 +3802,7 @@
  },
  {
   "de": "der Lösungsschlüssel",
-  "ar": "مفتاح الأجوبة",
+  "ar": "مفتاح الإجابات",
   "pl": "die Lösungsschlüssel",
   "theme": "study",
   "pos": "n"
@@ -3823,7 +3823,7 @@
  },
  {
   "de": "die These",
-  "ar": "الأطروحة، الفكرة اللي كتدافع عليها",
+  "ar": "الأطروحة، الفكرة التي تدافع عنها",
   "pl": "die Thesen",
   "theme": "argue",
   "pos": "n"
@@ -3970,21 +3970,21 @@
  },
  {
   "de": "papierlos",
-  "ar": "بلا ورق",
+  "ar": "بدون ورق",
   "pl": "",
   "theme": "work",
   "pos": "x"
  },
  {
   "de": "die Effizienz",
-  "ar": "النجاعة، الفعالية",
+  "ar": "الفعالية، الكفاءة",
   "pl": "",
   "theme": "work",
   "pos": "n"
  },
  {
   "de": "umstellen auf",
-  "ar": "يحوّل لـ",
+  "ar": "يحوّل إلى",
   "pl": "",
   "theme": "work",
   "pos": "x"
@@ -4201,7 +4201,7 @@
  },
  {
   "de": "die Ethik",
-  "ar": "الأخلاق، الإتيقا",
+  "ar": "الأخلاق، الأخلاقيات",
   "pl": "",
   "theme": "science",
   "pos": "n"
@@ -4649,7 +4649,7 @@
  },
  {
   "de": "das Einkommen",
-  "ar": "المدخول",
+  "ar": "الدخل",
   "pl": "die Einkommen",
   "theme": "economy",
   "pos": "n"
@@ -4719,7 +4719,7 @@
  },
  {
   "de": "gelten als",
-  "ar": "كيتعبر",
+  "ar": "يُعتبر",
   "pl": "",
   "theme": "style",
   "pos": "x"
@@ -4733,7 +4733,7 @@
  },
  {
   "de": "unterstreichen",
-  "ar": "يشدد، يسطر",
+  "ar": "يشدد، يؤكد",
   "pl": "",
   "theme": "style",
   "pos": "x"
@@ -4796,7 +4796,7 @@
  },
  {
   "de": "die Nominalisierung",
-  "ar": "الاسمية",
+  "ar": "التحويل إلى اسم",
   "pl": "die Nominalisierungen",
   "theme": "style",
   "pos": "n"
@@ -4824,7 +4824,7 @@
  },
  {
   "de": "sowohl … als auch",
-  "ar": "سواء… أو كذلك",
+  "ar": "سواء… أو أيضاً",
   "pl": "",
   "theme": "style",
   "pos": "x"
@@ -4859,7 +4859,7 @@
  },
  {
   "de": "je nachdem",
-  "ar": "حسب، على حسب",
+  "ar": "حسب، وفقاً لـ",
   "pl": "",
   "theme": "style",
   "pos": "x"
@@ -4908,7 +4908,7 @@
  },
  {
   "de": "eindeutig",
-  "ar": "واضح، بلا لبس",
+  "ar": "واضح، بدون لبس",
   "pl": "",
   "theme": "exam",
   "pos": "x"
@@ -4929,7 +4929,7 @@
  },
  {
   "de": "die Durchsage",
-  "ar": "إعلان عبر الميكرو",
+  "ar": "إعلان عبر المكبر",
   "pl": "die Durchsagen",
   "theme": "exam",
   "pos": "n"
@@ -4971,7 +4971,7 @@
  },
  {
   "de": "die Anrede",
-  "ar": "التحية فبداية الرسالة",
+  "ar": "التحية في بداية الرسالة",
   "pl": "die Anreden",
   "theme": "exam",
   "pos": "n"
@@ -4999,7 +4999,7 @@
  },
  {
   "de": "Stellung nehmen",
-  "ar": "ياخد موقف",
+  "ar": "يتخذ موقفاً",
   "pl": "",
   "theme": "exam",
   "pos": "x"
@@ -5041,7 +5041,7 @@
  },
  {
   "de": "kaputt",
-  "ar": "خايب / مهرّس",
+  "ar": "معطوب / مكسور",
   "pl": "",
   "theme": "home",
   "pos": "x"
@@ -5055,7 +5055,7 @@
  },
  {
   "de": "der Husten",
-  "ar": "الكحة",
+  "ar": "السعال",
   "pl": "",
   "theme": "health",
   "pos": "n"
@@ -5076,14 +5076,14 @@
  },
  {
   "de": "der Hustensaft",
-  "ar": "شراب الكحة",
+  "ar": "شراب السعال",
   "pl": "die Hustensäfte",
   "theme": "health",
   "pos": "n"
  },
  {
   "de": "das Gleis",
-  "ar": "الرصيف (ديال القطار)",
+  "ar": "السكة الحديدية",
   "pl": "die Gleise",
   "theme": "travel",
   "pos": "n"
@@ -5097,14 +5097,14 @@
  },
  {
   "de": "die Übernachtung",
-  "ar": "المبيت (ليلة فالفندق)",
+  "ar": "المبيت (ليلة في الفندق)",
   "pl": "die Übernachtungen",
   "theme": "travel",
   "pos": "n"
  },
  {
   "de": "der Koffer",
-  "ar": "الفاليزة",
+  "ar": "الحقيبة",
   "pl": "die Koffer",
   "theme": "travel",
   "pos": "n"
@@ -5125,7 +5125,7 @@
  },
  {
   "de": "der Schaffner",
-  "ar": "المراقب (ديال القطار)",
+  "ar": "المراقب (في القطار)",
   "pl": "die Schaffner",
   "theme": "travel",
   "pos": "n"
@@ -5153,7 +5153,7 @@
  },
  {
   "de": "der Kassenbon",
-  "ar": "وصل الكاشير",
+  "ar": "إيصال الصندوق",
   "pl": "die Kassenbons",
   "theme": "shop",
   "pos": "n"
@@ -5167,7 +5167,7 @@
  },
  {
   "de": "zurückgeben",
-  "ar": "يرجّع",
+  "ar": "يُرجع",
   "pl": "",
   "theme": "shop",
   "pos": "x"
@@ -5181,7 +5181,7 @@
  },
  {
   "de": "die Rückerstattung",
-  "ar": "إرجاع الفلوس",
+  "ar": "إعادة المال",
   "pl": "die Rückerstattungen",
   "theme": "shop",
   "pos": "n"
@@ -5209,7 +5209,7 @@
  },
  {
   "de": "das Paket",
-  "ar": "الكولية",
+  "ar": "الطرد",
   "pl": "die Pakete",
   "theme": "shop",
   "pos": "n"
@@ -5237,14 +5237,14 @@
  },
  {
   "de": "das Wochenende",
-  "ar": "آخر الأسبوع",
+  "ar": "نهاية الأسبوع",
   "pl": "die Wochenenden",
   "theme": "time",
   "pos": "n"
  },
  {
   "de": "der Ausflug",
-  "ar": "الخرجة / الرحلة القصيرة",
+  "ar": "النزهة / الرحلة القصيرة",
   "pl": "die Ausflüge",
   "theme": "time",
   "pos": "n"
@@ -5265,14 +5265,14 @@
  },
  {
   "de": "früher",
-  "ar": "قديماً / بكري",
+  "ar": "قديماً / سابقاً",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "der Ort",
-  "ar": "البلاصة / المكان",
+  "ar": "المكان",
   "pl": "die Orte",
   "theme": "time",
   "pos": "n"
@@ -5286,14 +5286,14 @@
  },
  {
   "de": "damals",
-  "ar": "ديك الساعة / فداك الوقت",
+  "ar": "آنذاك / في ذلك الوقت",
   "pl": "",
   "theme": "time",
   "pos": "x"
  },
  {
   "de": "der Spielplatz",
-  "ar": "الملعب (ديال الدراري)",
+  "ar": "ملعب الأطفال",
   "pl": "die Spielplätze",
   "theme": "time",
   "pos": "n"
@@ -5307,7 +5307,7 @@
  },
  {
   "de": "vorhaben",
-  "ar": "ناوي يدير",
+  "ar": "ينوي أن يفعل",
   "pl": "",
   "theme": "work",
   "pos": "x"
@@ -5335,7 +5335,7 @@
  },
  {
   "de": "gern",
-  "ar": "بكل سرور / كنحب",
+  "ar": "بكل سرور / أحب",
   "pl": "",
   "theme": "work",
   "pos": "x"
@@ -5349,7 +5349,7 @@
  },
  {
   "de": "am liebsten",
-  "ar": "أكثر شي",
+  "ar": "أكثر شيء",
   "pl": "",
   "theme": "work",
   "pos": "x"
@@ -5377,7 +5377,7 @@
  },
  {
   "de": "ausfüllen",
-  "ar": "يعمّر",
+  "ar": "يملأ",
   "pl": "",
   "theme": "city",
   "pos": "x"
@@ -5468,14 +5468,14 @@
  },
  {
   "de": "die Sendung",
-  "ar": "البرنامج (فالتلفزة/الراديو)",
+  "ar": "البرنامج (في التلفزة/الراديو)",
   "pl": "die Sendungen",
   "theme": "people",
   "pos": "n"
  },
  {
   "de": "aktuell",
-  "ar": "حالي / ديال دابا",
+  "ar": "حالي / راهن",
   "pl": "",
   "theme": "people",
   "pos": "x"
@@ -5510,21 +5510,21 @@
  },
  {
   "de": "eigentlich",
-  "ar": "فالحقيقة / أصلاً",
+  "ar": "في الحقيقة / أصلاً",
   "pl": "",
   "theme": "people",
   "pos": "x"
  },
  {
   "de": "gratulieren",
-  "ar": "يهنّي",
+  "ar": "يهنّئ",
   "pl": "",
   "theme": "family",
   "pos": "x"
  },
  {
   "de": "gehören",
-  "ar": "يكون ملك لـ",
+  "ar": "يكون ملكاً لـ",
   "pl": "",
   "theme": "family",
   "pos": "x"
@@ -5580,7 +5580,7 @@
  },
  {
   "de": "mitbringen",
-  "ar": "يجيب معاه",
+  "ar": "يجلب معه",
   "pl": "",
   "theme": "family",
   "pos": "x"
@@ -5594,7 +5594,7 @@
  },
  {
   "de": "die Flasche",
-  "ar": "القنينة",
+  "ar": "القارورة",
   "pl": "die Flaschen",
   "theme": "weather",
   "pos": "n"
@@ -5629,7 +5629,7 @@
  },
  {
   "de": "sich waschen",
-  "ar": "يغسل (راسه)",
+  "ar": "يغسل (نفسه)",
   "pl": "",
   "theme": "weather",
   "pos": "x"
@@ -5671,14 +5671,14 @@
  },
  {
   "de": "ankreuzen",
-  "ar": "يعلم (بـ X)",
+  "ar": "يعلّم (بـ X)",
   "pl": "",
   "theme": "study",
   "pos": "x"
  },
  {
   "de": "zuordnen",
-  "ar": "يطابق (يوصل)",
+  "ar": "يطابق (يصل)",
   "pl": "",
   "theme": "study",
   "pos": "x"
@@ -5692,7 +5692,7 @@
  },
  {
   "de": "der Gruß",
-  "ar": "التحية فالآخر",
+  "ar": "التحية في الختام",
   "pl": "die Grüße",
   "theme": "study",
   "pos": "n"
@@ -5720,7 +5720,7 @@
  },
  {
   "de": "kommen aus",
-  "ar": "يجي من",
+  "ar": "يأتي من",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -5734,14 +5734,14 @@
  },
  {
   "de": "kosten",
-  "ar": "يتكلف / الثمن",
+  "ar": "يكلّف / الثمن",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "halb",
-  "ar": "نص",
+  "ar": "نصف",
   "pl": "",
   "theme": "time",
   "pos": "x"
@@ -5769,7 +5769,7 @@
  },
  {
   "de": "jung",
-  "ar": "صغير فالسن",
+  "ar": "صغير في السن",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -5783,7 +5783,7 @@
  },
  {
   "de": "die Augen",
-  "ar": "العينين",
+  "ar": "العينان",
   "pl": "",
   "theme": "body",
   "pos": "n"
@@ -5804,7 +5804,7 @@
  },
  {
   "de": "frühstücken",
-  "ar": "يتفطر",
+  "ar": "يتناول الفطور",
   "pl": "",
   "theme": "verb",
   "pos": "v"
@@ -5825,21 +5825,21 @@
  },
  {
   "de": "möchten",
-  "ar": "يبغي (بأدب)",
+  "ar": "يريد (بأدب)",
   "pl": "",
   "theme": "verb",
   "pos": "v"
  },
  {
   "de": "der Kellner",
-  "ar": "الجرسون",
+  "ar": "النادل",
   "pl": "die Kellner",
   "theme": "food",
   "pos": "n"
  },
  {
   "de": "zu Fuß",
-  "ar": "على رجليه",
+  "ar": "على قدميه",
   "pl": "",
   "theme": "travel",
   "pos": "x"
@@ -5867,14 +5867,14 @@
  },
  {
   "de": "dreimal täglich",
-  "ar": "ثلاث مرات فالنهار",
+  "ar": "ثلاث مرات في اليوم",
   "pl": "",
   "theme": "health",
   "pos": "x"
  },
  {
   "de": "letzte Woche",
-  "ar": "الأسبوع اللي فات",
+  "ar": "الأسبوع الماضي",
   "pl": "",
   "theme": "time",
   "pos": "x"
@@ -5895,7 +5895,7 @@
  },
  {
   "de": "die Punkte",
-  "ar": "النقط",
+  "ar": "النقاط",
   "pl": "",
   "theme": "exam",
   "pos": "n"
@@ -5951,7 +5951,7 @@
  },
  {
   "de": "das Verfahren",
-  "ar": "المسطرة، الطريقة، الإجراء",
+  "ar": "الإجراء، الطريقة",
   "pl": "die Verfahren",
   "theme": "society",
   "pos": "n"
@@ -5972,7 +5972,7 @@
  },
  {
   "de": "vorsehen",
-  "ar": "ينص على، كيخطط ل",
+  "ar": "ينص على، يخطط لـ",
   "pl": "",
   "theme": "society",
   "pos": "v"
@@ -5986,14 +5986,14 @@
  },
  {
   "de": "in Frage stellen",
-  "ar": "يشكك ف، كيطرح للسؤال",
+  "ar": "يشكك في، يطرح للتساؤل",
   "pl": "",
   "theme": "argue",
   "pos": "x"
  },
  {
   "de": "zur Anwendung kommen",
-  "ar": "كيتطبق، كيتستعمل",
+  "ar": "يُطبَّق، يُستعمل",
   "pl": "",
   "theme": "society",
   "pos": "x"
@@ -6028,7 +6028,7 @@
  },
  {
   "de": "einräumen",
-  "ar": "يعترف ب، يقرّ",
+  "ar": "يعترف بـ، يقرّ",
   "pl": "",
   "theme": "argue",
   "pos": "v"
@@ -6119,7 +6119,7 @@
  },
  {
   "de": "unterlassen",
-  "ar": "يمتنع عن، يحيد",
+  "ar": "يمتنع عن، يكف",
   "pl": "",
   "theme": "society",
   "pos": "v"
@@ -6133,7 +6133,7 @@
  },
  {
   "de": "vermeidbar",
-  "ar": "قابل للتجنب",
+  "ar": "يمكن تجنبه",
   "pl": "",
   "theme": "society",
   "pos": "adj"
@@ -6189,7 +6189,7 @@
  },
  {
   "de": "andernfalls",
-  "ar": "وإلا، فالحالة الأخرى",
+  "ar": "وإلا، في الحالة الأخرى",
   "pl": "",
   "theme": "conn",
   "pos": "x"
@@ -6224,7 +6224,7 @@
  },
  {
   "de": "die Auflage",
-  "ar": "الشرط الملزم، التحميل",
+  "ar": "الشرط الملزم، التكليف",
   "pl": "die Auflagen",
   "theme": "society",
   "pos": "n"
@@ -6238,21 +6238,21 @@
  },
  {
   "de": "sich lassen",
-  "ar": "يمكن، كيتقبل",
+  "ar": "يمكن، يُقبل",
   "pl": "",
   "theme": "verb",
   "pos": "x"
  },
  {
   "de": "es gilt",
-  "ar": "يجب، كيستوجب",
+  "ar": "يجب، يستوجب",
   "pl": "",
   "theme": "society",
   "pos": "x"
  },
  {
   "de": "erstattet bekommen",
-  "ar": "يسترجع (الفلوس)",
+  "ar": "يسترجع (المال)",
   "pl": "",
   "theme": "society",
   "pos": "x"
@@ -6315,14 +6315,14 @@
  },
  {
   "de": "davon ausgehen",
-  "ar": "ينطلق من، كيعتبر",
+  "ar": "ينطلق من، يعتبر",
   "pl": "",
   "theme": "argue",
   "pos": "x"
  },
  {
   "de": "das Vorfeld",
-  "ar": "الموضع الأول فالجملة",
+  "ar": "الموضع الأول في الجملة",
   "pl": "die Vorfelder",
   "theme": "style",
   "pos": "n"
@@ -6420,7 +6420,7 @@
  },
  {
   "de": "die Vorzeitigkeit",
-  "ar": "التقدم الزمني",
+  "ar": "الأسبقية الزمنية",
   "pl": "",
   "theme": "style",
   "pos": "n"
@@ -6532,7 +6532,7 @@
  },
  {
   "de": "salopp",
-  "ar": "غير متكلف، مرخي",
+  "ar": "غير متكلف، مرتخٍ",
   "pl": "",
   "theme": "style",
   "pos": "adj"
@@ -6595,7 +6595,7 @@
  },
  {
   "de": "der Gesichtspunkt",
-  "ar": "وجه النظر، الجانب",
+  "ar": "وجهة النظر، الجانب",
   "pl": "die Gesichtspunkte",
   "theme": "argue",
   "pos": "n"
@@ -6637,7 +6637,7 @@
  },
  {
   "de": "zuspitzen",
-  "ar": "يشدد، يبالغ فالتشديد",
+  "ar": "يشدد، يبالغ في التشديد",
   "pl": "",
   "theme": "argue",
   "pos": "v"
@@ -6651,7 +6651,7 @@
  },
  {
   "de": "weglassen",
-  "ar": "يحيد، يتجاهل",
+  "ar": "يحذف، يتجاهل",
   "pl": "",
   "theme": "style",
   "pos": "v"
@@ -6819,7 +6819,7 @@
  },
  {
   "de": "auf den Punkt kommen",
-  "ar": "يدخل فالموضوع مباشرة",
+  "ar": "يدخل في الموضوع مباشرة",
   "pl": "",
   "theme": "work",
   "pos": "x"
@@ -6833,7 +6833,7 @@
  },
  {
   "de": "entgegenkommen",
-  "ar": "يتنازل، يجي فالطريق",
+  "ar": "يتنازل، يلبي",
   "pl": "",
   "theme": "work",
   "pos": "v"
@@ -6924,14 +6924,14 @@
  },
  {
   "de": "der Lösungsbogen",
-  "ar": "ورقة الأجوبة",
+  "ar": "ورقة الإجابات",
   "pl": "die Lösungsbögen",
   "theme": "exam",
   "pos": "n"
  },
  {
   "de": "die Gewichtung",
-  "ar": "التوزين، النقط",
+  "ar": "الترجيح، النقاط",
   "pl": "die Gewichtungen",
   "theme": "exam",
   "pos": "n"
@@ -6959,7 +6959,7 @@
  },
  {
   "de": "der Punkt",
-  "ar": "النقطة",
+  "ar": "الدرجة",
   "pl": "die Punkte",
   "theme": "exam",
   "pos": "n"
@@ -6971,7 +6971,7 @@
   "theme": "other",
   "pos": "art",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -6982,7 +6982,7 @@
   "theme": "other",
   "pos": "art",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -6993,7 +6993,7 @@
   "theme": "other",
   "pos": "art",
   "ex": "Herr Sahli nahm das Paket mit. Es war schwer und klapperte leise.",
-  "exAr": "السيد سحلي خداه معاه. كان تقيل وكيقرقع بشوية.",
+  "exAr": "أخذ السيد سحلي الطرد معه. كان ثقيلاً ويصدر رنيناً خفيفاً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -7004,18 +7004,18 @@
   "theme": "other",
   "pos": "art",
   "ex": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
-  "exAr": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف.",
+  "exAr": "أعطاها علي المفتاح. سكتت المرأة تماماً. كانت يدها ترتجف.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "dem",
-  "ar": "لـ / فالـ (أداة تعريف، حالة الجر)",
+  "ar": "لـ / في الـ (أداة تعريف، حالة الجر)",
   "pl": "",
   "theme": "other",
   "pos": "art",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7026,18 +7026,18 @@
   "theme": "other",
   "pos": "art",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "eine",
-  "ar": "أداة تنكير: وحدة (مؤنّث)",
+  "ar": "أداة تنكير: واحدة (مؤنث)",
   "pl": "",
   "theme": "other",
   "pos": "art",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7048,18 +7048,18 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "du",
-  "ar": "نتا / نتي",
+  "ar": "أنت / أنتِ",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Und wo willst du morgen hin, fragte sie.",
-  "exAr": "سقاتو: وفين غادي غدا؟",
+  "exAr": "وسألته: وإلى أين ستذهب غداً؟",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -7070,18 +7070,18 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "sie",
-  "ar": "هي / هوما",
+  "ar": "هي / هم",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7092,29 +7092,29 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
-  "exAr": "هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة.",
+  "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "wir",
-  "ar": "حنا",
+  "ar": "نحن",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
-  "exAr": "قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق.",
+  "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ihr",
-  "ar": "نتوما (أنتم) / ليها (مفعول غير مباشر)",
+  "ar": "أنتم / لها (مفعول غير مباشر)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
-  "exAr": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف.",
+  "exAr": "أعطاها علي المفتاح. سكتت المرأة تماماً. كانت يدها ترتجف.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7125,18 +7125,18 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden.",
-  "exAr": "فالسّبيطار قال أوتو: ماكس هو اللي لقاني. بلا منو كنت مازال فالأرض.",
+  "exAr": "في المستشفى قال أوتو: ماكس هو من وجدني. لولاه لكنت ما زلت على الأرض.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "mir",
-  "ar": "ليا (مفعول غير مباشر)",
+  "ar": "لي (مفعول غير مباشر)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -7155,139 +7155,139 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ihm",
-  "ar": "ليه (مفعول غير مباشر، مذكّر)",
+  "ar": "له (مفعول غير مباشر، مذكر)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
-  "exAr": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر.",
+  "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "uns",
-  "ar": "حنا / ـنا",
+  "ar": "نحن / ـنا",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
-  "exAr": "قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق.",
+  "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "sich",
-  "ar": "راسو / راسها (ضمير انعكاسي)",
+  "ar": "نفسه / نفسها (ضمير انعكاسي)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-  "exAr": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون.",
+  "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "mein",
-  "ar": "ديالي",
+  "ar": "ـي (ملكي)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "dein",
-  "ar": "ديالك",
+  "ar": "ـكَ (ملكك)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen.",
-  "exAr": "تيم قال بصوت واطي: بغيت ندير الحريرة ديال البطاطا. ما قدرتش نقرا الخط ديالك.",
+  "exAr": "قال تيم بصوت خفيض: أردت أن أعدّ حساء البطاطس الخاص بك. لم أستطع قراءة خطك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "seine",
-  "ar": "ديالو / ديالها",
+  "ar": "ـه / ـها (ملكه، ملكها)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ihre",
-  "ar": "ديالها / ديالهم",
+  "ar": "ـها / ـهم (ملكها، ملكهم)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
-  "exAr": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف.",
+  "exAr": "أعطاها علي المفتاح. سكتت المرأة تماماً. كانت يدها ترتجف.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ihren",
-  "ar": "ديالها / ديالهم (مفعول به)",
+  "ar": "ـها / ـهم (ملكها، ملكهم، مفعول به)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-  "exAr": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية.",
+  "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "seinem",
-  "ar": "ديالو (حالة الجر)",
+  "ar": "ـه (ملكه، حالة الجر)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max.",
-  "exAr": "الراجل سميتو أوتو. كان ساكن لهناك مع كلبو ماكس.",
+  "exAr": "كان الرجل اسمه أوتو. كان يسكن هناك مع كلبه ماكس.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ihrer",
-  "ar": "ديالها (حالة الجر)",
+  "ar": "ـها (ملكها، حالة الجر)",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
-  "exAr": "نهار الحد جلس فكتبخانتها. المرا الكبيرة قالت: نتا كتشبه لراجلي.",
+  "exAr": "يوم الأحد يجلس في مطبخها. قالت السيدة المسنة: أنت تشبه زوجي.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "dieser",
-  "ar": "هاد / هادا",
+  "ar": "هذا",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "diese",
-  "ar": "هادي / هادو",
+  "ar": "هذه / هؤلاء",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
-  "exAr": "علي بقا كيلبس المعطف بزاف. ولكن فداك الليل ما بقاش غريب.",
+  "exAr": "لبس علي المعطف مرات كثيرة بعد ذلك. لكنه في تلك الليلة لم يكن غريباً بعد.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7298,249 +7298,249 @@
   "theme": "other",
   "pos": "pron",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "alles",
-  "ar": "كلشي",
+  "ar": "كل شيء",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell.",
-  "exAr": "وراتو العجين، الفرّان والبلايص. شرحات كلشي بسرعة.",
+  "exAr": "أرته العجين والفرن والصواني. وشرحت كل شيء بسرعة.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "alle",
-  "ar": "كاملين / كل",
+  "ar": "كلهم / كل",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Für jedes Zimmer hier. Er weiß, dass ich mit allen rede.",
-  "exAr": "لكل بيط هنا. عارف بلي أنا كنهضر مع الجميع.",
+  "exAr": "لكل غرفة هنا. هو يعرف أنني أتحدث مع الجميع.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "viele",
-  "ar": "بزاف / كثير",
+  "ar": "كثير / كثيرون",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel.",
-  "exAr": "حلّت الكارطونة بشوية. لداخل كانو بزاف ديال الطيور الصغار من الخشب.",
+  "exAr": "فتحت الكرتون ببطء. كان فيه كثير من العصافير الخشبية الصغيرة.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "nichts",
-  "ar": "والو / لا شيء",
+  "ar": "لا شيء",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster.",
-  "exAr": "نينا ما قالت والو. غير تبسّمت وبقات كتشوف من الشرجم.",
+  "exAr": "لم تقل نينا شيئاً. ابتسمت فقط ونظرت من النافذة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "niemand",
-  "ar": "حتى واحد / لا أحد",
+  "ar": "لا أحد",
   "pl": "",
   "theme": "other",
   "pos": "pron",
   "ex": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
-  "exAr": "نهار الاثنين ضرب عامل التوصيل الجرس. كولّي لمدام فيبر. حتى واحد ما حلّ.",
+  "exAr": "يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. لم يفتح أحد.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "mehr",
-  "ar": "كثر / زيادة",
+  "ar": "أكثر / زيادة",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
-  "exAr": "علي بقا كيلبس المعطف بزاف. ولكن فداك الليل ما بقاش غريب.",
+  "exAr": "لبس علي المعطف مرات كثيرة بعد ذلك. لكنه في تلك الليلة لم يكن غريباً بعد.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "nur",
-  "ar": "غير / فقط",
+  "ar": "فقط",
   "pl": "",
   "theme": "conn",
   "pos": "adv",
   "ex": "Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster.",
-  "exAr": "نينا ما قالت والو. غير تبسّمت وبقات كتشوف من الشرجم.",
+  "exAr": "لم تقل نينا شيئاً. ابتسمت فقط ونظرت من النافذة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "noch",
-  "ar": "مازال",
+  "ar": "ما زال",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schon",
-  "ar": "راه / من قبل",
+  "ar": "أصلاً / من قبل",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Sie kamen zusammen am Gleis an. Die Türen waren schon zu. Karim schloss die Augen.",
-  "exAr": "وصلو بجوج للرصيف. البيبان كانو مسدودين. كريم سدّ عينيه.",
+  "exAr": "وصلا معاً إلى السكة. كانت الأبواب مغلقة. أغمض كريم عينيه.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "so",
-  "ar": "هاكا / هكذا",
+  "ar": "هكذا",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr.",
-  "exAr": "لـ نورتليخت ديزاين. عندي مقابلة. بغيت هاد الخدمة بزاف.",
+  "exAr": "إلى نورتليخت ديزاين. عندي مقابلة. أريد هذه الوظيفة كثيراً.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "als",
-  "ar": "كـ / من (فالمقارنة)",
+  "ar": "كـ / من (في المقارنة)",
   "pl": "",
   "theme": "conn",
   "pos": "conj",
   "ex": "Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise.",
-  "exAr": "علي كان خدّام فالنجارة بكري. قال بصوت واطي: نقدر نكمّلها.",
+  "exAr": "كان علي قد عمل سابقاً في النجارة. قال بصوت خفيض: أستطيع أن أنهيها.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "da",
-  "ar": "تما / هنا",
+  "ar": "هناك / هنا",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "darin",
-  "ar": "فيه / لداخلو",
+  "ar": "فيه / في داخله",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel.",
-  "exAr": "حلّت الكارطونة بشوية. لداخل كانو بزاف ديال الطيور الصغار من الخشب.",
+  "exAr": "فتحت الكرتون ببطء. كان فيه كثير من العصافير الخشبية الصغيرة.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "daran",
-  "ar": "عليه / بيه",
+  "ar": "عليه / به",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "dorthin",
-  "ar": "لهناك / لتمّا",
+  "ar": "إلى هناك",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
-  "exAr": "نهار من بعد مشى علي بالمتّرو لهناك.",
+  "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "her",
-  "ar": "ـهنا (فالاتجاه)",
+  "ar": "ـهنا (في الاتجاه)",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "hin",
-  "ar": "ـهناك (فالاتجاه)",
+  "ar": "ـهناك (في الاتجاه)",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Und wo willst du morgen hin, fragte sie.",
-  "exAr": "سقاتو: وفين غادي غدا؟",
+  "exAr": "وسألته: وإلى أين ستذهب غداً؟",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "herein",
-  "ar": "لداخل",
+  "ar": "إلى الداخل",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Am nächsten Tag saß Karim im Büro. Die Tür ging auf. Nina kam herein.",
-  "exAr": "نهار من بعد، كريم كان كالس فالمكتب. الباب تحلّ. دخلت نينا.",
+  "exAr": "في اليوم التالي كان كريم جالساً في المكتب. انفتح الباب. دخلت نينا.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "hinunter",
-  "ar": "لتحت",
+  "ar": "إلى الأسفل",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte.",
-  "exAr": "مشى لتحت فالزنقة. فالأخير لقاه. الكلب كان گالس قدام دار قديمة وكينبح.",
+  "exAr": "سار في الشارع إلى الأسفل. وأخيراً وجده. كان الكلب جالساً أمام بيت قديم وينبح.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "rein",
-  "ar": "لداخل",
+  "ar": "إلى الداخل",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Nadia ruft: Kommen Sie rein! Sie werden ganz nass!",
-  "exAr": "نادية صيّطت: دخل! غادي تفوت بالما!",
+  "exAr": "تنادي نادية: تفضلوا بالدخول! ستبتلون تماماً!",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "wieder",
-  "ar": "عاود / مرة أخرى",
+  "ar": "مرة أخرى",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
-  "exAr": "كان كيتسنى بهدوء. الفرّان كان كيعطيه قطعة خبز، والكلب كان كيمشي.",
+  "exAr": "انتظر بهدوء. أعطاه الخباز قطعة خبز، وذهب الكلب مرة أخرى.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zurück",
-  "ar": "لور / رجوع",
+  "ar": "إلى الوراء / عودة",
   "pl": "",
   "theme": "dir",
   "pos": "adv",
   "ex": "Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück.",
-  "exAr": "كل صباح كيمشي للمدرسة وكيسلّم بالإيد لفوق. وهي كترد ليه.",
+  "exAr": "كل صباح يذهب إلى المدرسة ويلوّح إلى الأعلى. وهي ترد التحية.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -7551,51 +7551,51 @@
   "theme": "other",
   "pos": "adv",
   "ex": "Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte.",
-  "exAr": "مشى لتحت فالزنقة. فالأخير لقاه. الكلب كان گالس قدام دار قديمة وكينبح.",
+  "exAr": "سار في الشارع إلى الأسفل. وأخيراً وجده. كان الكلب جالساً أمام بيت قديم وينبح.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "wirklich",
-  "ar": "بالصح / فعلاً",
+  "ar": "حقاً / فعلاً",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Oder vier große Karotten? Omas Handschrift ist wirklich schwer.",
-  "exAr": "ولا ربعة خيزّو كبار؟ خط نانتي صعيب بالحق.",
+  "exAr": "أم أربع جزرات كبيرة؟ خط الجدة صعب فعلاً.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "vielleicht",
-  "ar": "يمكن / ربما",
+  "ar": "ربما",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia.",
-  "exAr": "عمره ما قال شكراً. نادية كتفكر: واخا يكون حزين.",
+  "exAr": "لا يقول شكراً أبداً. تفكر نادية: ربما هو حزين.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "sicher",
-  "ar": "أكيد / بلا شك",
+  "ar": "مؤكد / بدون شك",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher.",
-  "exAr": "عيّط لخوتو. ميا قالت: خيزّو! بلا شك.",
+  "exAr": "اتصل بأخته. قالت ميا: جزرات! بدون شك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ganz",
-  "ar": "كامل / بزاف",
+  "ar": "كامل / كثيراً",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
-  "exAr": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف.",
+  "exAr": "أعطاها علي المفتاح. سكتت المرأة تماماً. كانت يدها ترتجف.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7606,62 +7606,62 @@
   "theme": "other",
   "pos": "adv",
   "ex": "Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal.",
-  "exAr": "المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة.",
+  "exAr": "نظرت إليه المرأة طويلاً. ثم ابتسمت للمرة الأولى.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "einmal",
-  "ar": "مرة وحدة",
+  "ar": "مرة واحدة",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal.",
-  "exAr": "من بعد شافهم واحد الراجل بالزي الرسمي وحلّ ليهم الباب مرة أخرى.",
+  "exAr": "ثم رآهما رجل بالزي الرسمي وفتح الباب مرة أخرى.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "diesmal",
-  "ar": "هاد المرة",
+  "ar": "هذه المرة",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Eine Woche später kam der Hund wieder. Aber diesmal nicht allein.",
-  "exAr": "سيمانة من بعد رجع الكلب. ولكن هاد المرة ماشي بوحدو.",
+  "exAr": "بعد أسبوع عاد الكلب. لكنه هذه المرة ليس وحده.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "irgendwo",
-  "ar": "فشي بلاصة",
+  "ar": "في مكان ما",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg.",
-  "exAr": "شدّ الفاليز اللي ماشي ديالو. الفاليز ديالو فين ما كان فهامبورغ.",
+  "exAr": "أخذ الحقيبة الخطأ. حقيبته هو في مكان ما في هامبورغ.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "je",
-  "ar": "أبداً / فالعمر",
+  "ar": "أبداً / في العمر",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe.",
-  "exAr": "فالحفلة قالت مدام شاهين: هاد التورتة أحسن واحدة كليتها فحياتي.",
+  "exAr": "في الحفل قالت السيدة شاهين: هذه الكعكة أفضل ما أكلته في حياتي.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "in",
-  "ar": "فـ / داخل",
+  "ar": "في / داخل",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7672,7 +7672,7 @@
   "theme": "prep",
   "pos": "prep",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7683,7 +7683,7 @@
   "theme": "prep",
   "pos": "prep",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7694,18 +7694,18 @@
   "theme": "prep",
   "pos": "prep",
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
-  "exAr": "فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها.",
+  "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "um",
-  "ar": "فـ (الوقت) / حوالين",
+  "ar": "في (الوقت) / حول",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
-  "exAr": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة.",
+  "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -7716,95 +7716,95 @@
   "theme": "prep",
   "pos": "prep",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "hinter",
-  "ar": "مور / وراء",
+  "ar": "خلف / وراء",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "neben",
-  "ar": "حدا / بجانب",
+  "ar": "بجانب",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Otto ging langsam, und Max ging neben ihm. Der Bäcker lachte und schnitt zwei Stück Brot.",
-  "exAr": "أوتو كان كيمشي بشوية، وماكس حدا. الفرّان ضحك وقطع جوج قطعان خبز.",
+  "exAr": "كان أوتو يمشي ببطء، وكان ماكس بجانبه. ضحك الخباز وقطع قطعتين من الخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "am",
-  "ar": "فالـ (في + الـ)",
+  "ar": "في الـ (في + الـ)",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
-  "exAr": "نهار من بعد مشى علي بالمتّرو لهناك.",
+  "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "im",
-  "ar": "فالـ (في + الـ)",
+  "ar": "في الـ (في + الـ)",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "ins",
-  "ar": "لداخل (إلى + الـ)",
+  "ar": "إلى الـ (إلى + الـ)",
   "pl": "",
   "theme": "dir",
   "pos": "prep",
   "ex": "Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-  "exAr": "الحريرة بنينة بحال دايماً. تيم كتب فالكرّاسة: من تيم. لنانتي. الصفحة واحد وأربعين.",
+  "exAr": "الحساء لذيذ كما في كل مرة. كتب تيم في الدفتر: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zum",
-  "ar": "لـ (إلى + الـ)",
+  "ar": "إلى الـ (إلى + الـ)",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal.",
-  "exAr": "المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة.",
+  "exAr": "نظرت إليه المرأة طويلاً. ثم ابتسمت للمرة الأولى.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zur",
-  "ar": "لـ (إلى + الـ، مؤنّث)",
+  "ar": "إلى الـ (إلى + الـ، مؤنث)",
   "pl": "",
   "theme": "prep",
   "pos": "prep",
   "ex": "Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück.",
-  "exAr": "كل صباح كيمشي للمدرسة وكيسلّم بالإيد لفوق. وهي كترد ليه.",
+  "exAr": "كل صباح يذهب إلى المدرسة ويلوّح إلى الأعلى. وهي ترد التحية.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "halt",
-  "ar": "حبس! / وقف!",
+  "ar": "توقف! / قف!",
   "pl": "",
   "theme": "other",
   "pos": "x",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -7815,7 +7815,7 @@
   "theme": "greet",
   "pos": "x",
   "ex": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
-  "exAr": "طاحو فالبلايص ديالهم. قال كريم: شكراً. نتيا نجّاتي حياتي.",
+  "exAr": "سقطا في مقعديهما. قال كريم: شكراً. لقد أنقذت حياتي.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -7826,51 +7826,51 @@
   "theme": "greet",
   "pos": "x",
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
-  "exAr": "قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق.",
+  "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "leid",
-  "ar": "أسف (فـ es tut mir leid)",
+  "ar": "أسف (في es tut mir leid)",
   "pl": "",
   "theme": "other",
   "pos": "adj",
   "ex": "Aber er geht zu ihr und sagt: Es tut mir leid. Ich habe den Wecker vergessen.",
-  "exAr": "ولكن مشى عندها وقال: سمح ليا. نسيت المنبّه.",
+  "exAr": "لكنه ذهب إليها وقال: أنا آسف. نسيت المنبه.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zwei",
-  "ar": "جوج / اثنان",
+  "ar": "اثنان",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-  "exAr": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية.",
+  "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "drei",
-  "ar": "تلاتة",
+  "ar": "ثلاثة",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "vier",
-  "ar": "ربعة",
+  "ar": "أربعة",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7881,7 +7881,7 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -7892,7 +7892,7 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe!",
-  "exAr": "مع الستة جات العائلة. عمّو بيتر قال: هادي ماشي حريرة بالبطاطا!",
+  "exAr": "في السادسة تصل العائلة. قال العم بيتر: هذا ليس حساء بطاطس!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -7903,18 +7903,18 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
-  "exAr": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة.",
+  "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "acht",
-  "ar": "تمنية",
+  "ar": "ثمانية",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise.",
-  "exAr": "فالثمانية سدّ المخبزة بكري. قال بشوية: فين نتا؟",
+  "exAr": "في الثامنة أغلق المخبز باكراً. سأل بصوت خفيض: أين أنت؟",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -7925,7 +7925,7 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt.",
-  "exAr": "فالدار ساكنة عائلة جديدة. أمره الصغير عندو تسع سنين.",
+  "exAr": "في البيت تسكن أسرة جديدة. عمر إمره الصغير تسع سنوات.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -7936,18 +7936,18 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Am nächsten Tag steht der Becher zehn Minuten in der Sonne.",
-  "exAr": "نهار من بعد، الكاس بقا عشر دقايق فالشمس.",
+  "exAr": "في اليوم التالي بقي الكأس عشر دقائق في الشمس.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zwölf",
-  "ar": "طناش",
+  "ar": "اثنا عشر",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -7958,18 +7958,18 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
-  "exAr": "تيم شرا عشرين خيزّة. الحريرة ولّات برتقالية وحلوة.",
+  "exAr": "اشترى تيم عشرين جزرة. صار الحساء برتقالياً وحلواً.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "vierzig",
-  "ar": "ربعين",
+  "ar": "أربعين",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
-  "exAr": "شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين!",
+  "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -7980,18 +7980,18 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz.",
-  "exAr": "عشرين دقيقة من بعد، الريحة ولّات ريحة محروق. ستين بطبوطة ولّاو كحلين.",
+  "exAr": "بعد عشرين دقيقة صارت الرائحة رائحة احتراق. ستون كعكة صارت سوداء.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "achtzig",
-  "ar": "تمانيـن",
+  "ar": "ثمانون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-  "exAr": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ.",
+  "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8002,62 +8002,62 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig.",
-  "exAr": "قالت: خديت الفاليز ديالي! مّي كتسنا فالكونفيتر. عندها تسعين عام.",
+  "exAr": "قالت: لقد أخذتم حقيبتي! أمي تنتظر المربى. عمرها تسعون.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "dreiundzwanzig",
-  "ar": "تلاتة وعشرين",
+  "ar": "ثلاثة وعشرون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "fünfunddreißig",
-  "ar": "خمسة وتلاتين",
+  "ar": "خمسة وثلاثون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "vierundzwanzig",
-  "ar": "ربعة وعشرين",
+  "ar": "أربعة وعشرون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "zweiundzwanzig",
-  "ar": "جوج وعشرين",
+  "ar": "اثنان وعشرون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
-  "exAr": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن.",
+  "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "achtunddreißig",
-  "ar": "تمنية وتلاتين",
+  "ar": "ثمانية وثلاثون",
   "pl": "",
   "theme": "numbers",
   "pos": "num",
   "ex": "Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen.",
-  "exAr": "نانتي وراتو الصفحة ثمانية وتلاتين. ومن بعد طيّبو بجوج.",
+  "exAr": "أرته الجدة الصفحة ثمانية وثلاثين. ثم طبخا معاً.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8068,7 +8068,7 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-  "exAr": "الحريرة بنينة بحال دايماً. تيم كتب فالكرّاسة: من تيم. لنانتي. الصفحة واحد وأربعين.",
+  "exAr": "الحساء لذيذ كما في كل مرة. كتب تيم في الدفتر: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8079,7 +8079,7 @@
   "theme": "numbers",
   "pos": "num",
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
-  "exAr": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة.",
+  "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -8090,7 +8090,7 @@
   "theme": "other",
   "pos": "n",
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
-  "exAr": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة.",
+  "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -8101,7 +8101,7 @@
   "theme": "work",
   "pos": "n",
   "ex": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
-  "exAr": "كان كيتسنى بهدوء. الفرّان كان كيعطيه قطعة خبز، والكلب كان كيمشي.",
+  "exAr": "انتظر بهدوء. أعطاه الخباز قطعة خبز، وذهب الكلب مرة أخرى.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -8112,18 +8112,18 @@
   "theme": "food",
   "pos": "n",
   "ex": "Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis.",
-  "exAr": "كل نهار مع الثلاثة كيجي راجل. كيقول: أتاي بارد، عافاك. بلا تلج.",
+  "exAr": "كل يوم في الثالثة يأتي رجل. يقول: شاي مثلج، من فضلك. بدون ثلج.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Tasche",
-  "ar": "الشنطة / الجيب",
+  "ar": "الحقيبة / الجيب",
   "pl": "die Taschen",
   "theme": "shop",
   "pos": "n",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8134,7 +8134,7 @@
   "theme": "family",
   "pos": "n",
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-  "exAr": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ.",
+  "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8145,29 +8145,29 @@
   "theme": "people",
   "pos": "n",
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
-  "exAr": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر.",
+  "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Ofen",
-  "ar": "الفرّان",
+  "ar": "الفرن",
   "pl": "die Öfen",
   "theme": "home",
   "pos": "n",
   "ex": "Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell.",
-  "exAr": "وراتو العجين، الفرّان والبلايص. شرحات كلشي بسرعة.",
+  "exAr": "أرته العجين والفرن والصواني. وشرحت كل شيء بسرعة.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Glas",
-  "ar": "الكاس / الزجاج",
+  "ar": "الكأس / الزجاج",
   "pl": "die Gläser",
   "theme": "food",
   "pos": "n",
   "ex": "Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade.",
-  "exAr": "لقى معطف أحمر، تلاتة ديال الكتوبة وجرّة كونفيتر.",
+  "exAr": "فيه معطف أحمر وثلاثة كتب وبرطمان مربى.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -8178,7 +8178,7 @@
   "theme": "people",
   "pos": "n",
   "ex": "Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend.",
-  "exAr": "عيّط للمطار. قالولو: كاينة مرا كتقلّب على الفاليز ديالك. غاضبة بزاف.",
+  "exAr": "اتصل بالمطار. قالوا له: سيدة تبحث عن حقيبتك. هي غاضبة جداً.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -8189,18 +8189,18 @@
   "theme": "food",
   "pos": "n",
   "ex": "Die Konditorei ist in der Nähe. Du musst nur den Karton tragen.",
-  "exAr": "الحلوة قريبة. غير خاصك تحمل الكارطونة.",
+  "exAr": "محل الحلويات قريب. عليك فقط أن تحمل الكرتون.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Bahn",
-  "ar": "الطرامواي / القطار",
+  "ar": "الترام / القطار",
   "pl": "die Bahnen",
   "theme": "travel",
   "pos": "n",
   "ex": "Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt!",
-  "exAr": "جرى جوج محطات مورا الترامواي وكيصيّط: وقف!",
+  "exAr": "ركض محطتين خلف الترام وهو يصيح: قف!",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -8211,18 +8211,18 @@
   "theme": "travel",
   "pos": "n",
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
-  "exAr": "نهار من بعد مشى علي بالمتّرو لهناك.",
+  "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Flohmarkt",
-  "ar": "السوق المستعمل",
+  "ar": "سوق المستعمل",
   "pl": "die Flohmärkte",
   "theme": "shop",
   "pos": "n",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8233,18 +8233,18 @@
   "theme": "other",
   "pos": "n",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Hobel",
-  "ar": "المسحاج",
+  "ar": "المسحجة (أداة النجارة)",
   "pl": "die Hobel",
   "theme": "work",
   "pos": "n",
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
-  "exAr": "فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم.",
+  "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8255,18 +8255,18 @@
   "theme": "study",
   "pos": "n",
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
-  "exAr": "فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم.",
+  "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Wohnzimmer",
-  "ar": "صالون الدار",
+  "ar": "غرفة المعيشة",
   "pl": "die Wohnzimmer",
   "theme": "home",
   "pos": "n",
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-  "exAr": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية.",
+  "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8277,51 +8277,51 @@
   "theme": "city",
   "pos": "n",
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
-  "exAr": "فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها.",
+  "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Uniform",
-  "ar": "اليونيفورم",
+  "ar": "الزي الرسمي",
   "pl": "die Uniformen",
   "theme": "work",
   "pos": "n",
   "ex": "Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal.",
-  "exAr": "من بعد شافهم واحد الراجل بالزي الرسمي وحلّ ليهم الباب مرة أخرى.",
+  "exAr": "ثم رآهما رجل بالزي الرسمي وفتح الباب مرة أخرى.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Automat",
-  "ar": "الماكينة (الأوتومات)",
+  "ar": "الآلة (الأوتوماتيكية)",
   "pl": "die Automaten",
   "theme": "city",
   "pos": "n",
   "ex": "Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten.",
-  "exAr": "المرا ضحكات. سميتها نينا، وشربو قهوة من الماكينة.",
+  "exAr": "ضحكت المرأة. كان اسمها نينا، وشربا قهوة من الآلة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Licht",
-  "ar": "الضو",
+  "ar": "الضوء",
   "pl": "die Lichter",
   "theme": "home",
   "pos": "n",
   "ex": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
-  "exAr": "فالعشية ما كانش ضو فدار مدام فيبر. حتى نهار الثلاثاء.",
+  "exAr": "في المساء لم يكن في شقة السيدة فيبر أي ضوء. ولا يوم الثلاثاء أيضاً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Geräusch",
-  "ar": "الصوت (حس)",
+  "ar": "الصوت (حركة مسموعة)",
   "pl": "die Geräusche",
   "theme": "other",
   "pos": "n",
   "ex": "Die Tür war verschlossen. Der Bäcker klingelte. Nichts. Aber im Haus hörte er ein leises Geräusch.",
-  "exAr": "الباب كان مسدود. الفرّان ضرب الجرس. والو. ولكن سمع صوت خفيف لداخل.",
+  "exAr": "كان الباب مغلقاً. قرع الخباز الجرس. لا شيء. لكنه سمع في البيت صوتاً خفيفاً.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -8332,7 +8332,7 @@
   "theme": "city",
   "pos": "n",
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
-  "exAr": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير.",
+  "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -8343,7 +8343,7 @@
   "theme": "home",
   "pos": "n",
   "ex": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-  "exAr": "فغشت جاب ليها نبتة صغيرة للكشك. دابا كتعرف سميتو. وهو كيعرف سميتها.",
+  "exAr": "في أغسطس جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -8354,18 +8354,18 @@
   "theme": "other",
   "pos": "n",
   "ex": "Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis.",
-  "exAr": "نانتي دايماً كتطيب الحريرة المشهورة ديالها بالبطاطا. ولكن الوصفة سر.",
+  "exAr": "تطبخ الجدة دائماً حساء البطاطس الشهير. لكن الوصفة سر.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Kuchen",
-  "ar": "الكيك",
+  "ar": "الكعك",
   "pl": "die Kuchen",
   "theme": "food",
   "pos": "n",
   "ex": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
-  "exAr": "نهار السبت، تيم لقى كرّاسة فالكتبخانة: روزا. حريرة وحلوة.",
+  "exAr": "يوم السبت وجد تيم دفتراً في المطبخ: روزا. حساء وكعك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8376,7 +8376,7 @@
   "theme": "body",
   "pos": "n",
   "ex": "Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa.",
-  "exAr": "كلشي ضحك. تيم ولّى وجهو حمر. تما جات نانتي روزا.",
+  "exAr": "الجميع يضحكون. وجه تيم أحمر. عندها تصل الجدة روزا.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8387,18 +8387,18 @@
   "theme": "home",
   "pos": "n",
   "ex": "Um sieben stehen die neuen Brötchen warm im Regal. Die erste Kundin ist eine alte Frau.",
-  "exAr": "مع السبعة، البطبوط الجديد سخون فالرف. أول كليانة مرا كبيرة.",
+  "exAr": "في السابعة تكون الكعكات الجديدة ساخنة على الرف. أول زبونة امرأة مسنة.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Flug",
-  "ar": "الرحلة (بالطيارة)",
+  "ar": "الرحلة (بالطائرة)",
   "pl": "die Flüge",
   "theme": "travel",
   "pos": "n",
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-  "exAr": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون.",
+  "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -8409,18 +8409,18 @@
   "theme": "health",
   "pos": "n",
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-  "exAr": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون.",
+  "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Schüssel",
-  "ar": "الزلافة",
+  "ar": "السلطانية (الوعاء)",
   "pl": "die Schüsseln",
   "theme": "food",
   "pos": "n",
   "ex": "Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe.",
-  "exAr": "النهار الرابع، طقّ الباب. أمره واقف تما بسلطانية ديال الحريرة.",
+  "exAr": "في اليوم الرابع يُقرع الجرس. يقف إمره هناك ومعه سلطانية حساء.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -8431,7 +8431,7 @@
   "theme": "work",
   "pos": "n",
   "ex": "Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es.",
-  "exAr": "نهار السبت جا بّات أمره بصندوق ديال الأدوات. خدم جوج سوايع. من بعد قال: جرّبي.",
+  "exAr": "يوم السبت يأتي والد إمره بصندوق أدوات. يعمل ساعتين. ثم يقول: جرّبوه.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -8442,7 +8442,7 @@
   "theme": "food",
   "pos": "n",
   "ex": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
-  "exAr": "عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة.",
+  "exAr": "عنده الدقيق والبيض والزبدة والفراولة. لكن ليس عنده وقت ولا فكرة.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -8453,18 +8453,18 @@
   "theme": "food",
   "pos": "n",
   "ex": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
-  "exAr": "عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة.",
+  "exAr": "عنده الدقيق والبيض والزبدة والفراولة. لكن ليس عنده وقت ولا فكرة.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Erdbeere",
-  "ar": "الفريز",
+  "ar": "الفراولة",
   "pl": "die Erdbeeren",
   "theme": "food",
   "pos": "n",
   "ex": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
-  "exAr": "عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة.",
+  "exAr": "عنده الدقيق والبيض والزبدة والفراولة. لكن ليس عنده وقت ولا فكرة.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -8475,29 +8475,29 @@
   "theme": "weather",
   "pos": "n",
   "ex": "Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel.",
-  "exAr": "مدام ألبرخت حلّات الشرجم. الهوا النقي دخل. سمعات الطوموبيلات والطيور.",
+  "exAr": "فتحت السيدة ألبرخت النافذة. دخل الهواء النقي الغرفة. سمعت السيارات والطيور.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Ahnung",
-  "ar": "الفكرة (keine Ahnung = ما عنديش فكرة)",
+  "ar": "الفكرة (keine Ahnung = ليس عندي فكرة)",
   "pl": "die Ahnungen",
   "theme": "other",
   "pos": "n",
   "ex": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
-  "exAr": "عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة.",
+  "exAr": "عنده الدقيق والبيض والزبدة والفراولة. لكن ليس عنده وقت ولا فكرة.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Vogel",
-  "ar": "الطير",
+  "ar": "الطائر",
   "pl": "die Vögel",
   "theme": "other",
   "pos": "n",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -8508,57 +8508,57 @@
   "theme": "work",
   "pos": "n",
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
-  "exAr": "هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة.",
+  "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Staub",
-  "ar": "الغبرة",
+  "ar": "الغبار",
   "pl": "",
   "theme": "home",
   "pos": "n",
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
-  "exAr": "هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة.",
+  "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Hof",
-  "ar": "الحوش",
+  "ar": "الفناء",
   "pl": "die Höfe",
   "theme": "home",
   "pos": "n",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Brötchen",
-  "ar": "الخبزة الصغيرة",
+  "ar": "الكعكة الصغيرة",
   "pl": "die Brötchen",
   "theme": "food",
   "pos": "n",
   "ex": "Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker.",
-  "exAr": "مع الربعة والنص كان خاصو يدخل البطبوط للفرّان. دار منبّه.",
+  "exAr": "في الرابعة والنصف يجب عليه أن يدخل الكعكات إلى الفرن. أعدّ منبهاً.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Kartoffelsuppe",
-  "ar": "شوربة البطاطا",
+  "ar": "حساء البطاطس",
   "pl": "die Kartoffelsuppen",
   "theme": "food",
   "pos": "n",
   "ex": "Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis.",
-  "exAr": "نانتي دايماً كتطيب الحريرة المشهورة ديالها بالبطاطا. ولكن الوصفة سر.",
+  "exAr": "تطبخ الجدة دائماً حساء البطاطس الشهير. لكن الوصفة سر.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Karottensuppe",
-  "ar": "شوربة الخيزو",
+  "ar": "حساء الجزر",
   "pl": "die Karottensuppen",
   "theme": "food",
   "pos": "n",
@@ -8566,12 +8566,12 @@
  },
  {
   "de": "die Kundin",
-  "ar": "الزبونة",
+  "ar": "العميلة",
   "pl": "die Kundinnen",
   "theme": "shop",
   "pos": "n",
   "ex": "Dann klingelt eine Kundin an der Tür und er vergisst den Wecker.",
-  "exAr": "من بعد طقّات واحد الكليانة الباب ونسى المنبّه.",
+  "exAr": "ثم قرعت عميلة الباب فنسي المنبه.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -8582,7 +8582,7 @@
   "theme": "culture",
   "pos": "n",
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-  "exAr": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ.",
+  "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -8593,62 +8593,62 @@
   "theme": "work",
   "pos": "n",
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
-  "exAr": "قالت: أنا قلت ليك غادي نتلاقاو غدا. مرحبا بيك فالفريق.",
+  "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Job",
-  "ar": "الخدمة (البوست)",
+  "ar": "العمل (الوظيفة)",
   "pl": "die Jobs",
   "theme": "work",
   "pos": "n",
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
-  "exAr": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن.",
+  "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Design",
-  "ar": "الديزاين",
+  "ar": "التصميم",
   "pl": "",
   "theme": "work",
   "pos": "n",
   "ex": "Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr.",
-  "exAr": "لـ نورتليخت ديزاين. عندي مقابلة. بغيت هاد الخدمة بزاف.",
+  "exAr": "إلى نورتليخت ديزاين. عندي مقابلة. أريد هذه الوظيفة كثيراً.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Foto",
-  "ar": "التصويرة",
+  "ar": "الصورة",
   "pl": "die Fotos",
   "theme": "other",
   "pos": "n",
   "ex": "In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie.",
-  "exAr": "فالدار معلّقة تصويرة قديمة. قالت: هادا راجلي.",
+  "exAr": "في الشقة صورة قديمة معلقة. قالت: هذا زوجي.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Bäckermeisterin",
-  "ar": "الشيفة فالمخبزة",
+  "ar": "رئيسة المخبز",
   "pl": "die Bäckermeisterinnen",
   "theme": "work",
   "pos": "n",
   "ex": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
-  "exAr": "مولات المخبزة سميتها مدام أوت. غير قالت: غسل يديك. ومن بعد بدا.",
+  "exAr": "رئيسة المخبز اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "die Konditorin",
-  "ar": "الحلوانية",
+  "ar": "صانعة الحلويات",
   "pl": "die Konditorinnen",
   "theme": "work",
   "pos": "n",
   "ex": "Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin.",
-  "exAr": "تما طقّات الجارة. مدام كوفالسكي عندها تسعين عام وخدمت أربعين عام فالحلويات.",
+  "exAr": "عندها قرعت الجارة. السيدة كوفالسكي عمرها تسعون سنة وعملت أربعين سنة في صناعة الحلويات.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -8659,7 +8659,7 @@
   "theme": "other",
   "pos": "n",
   "ex": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
-  "exAr": "كان كيتسنى بهدوء. الفرّان كان كيعطيه قطعة خبز، والكلب كان كيمشي.",
+  "exAr": "انتظر بهدوء. أعطاه الخباز قطعة خبز، وذهب الكلب مرة أخرى.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -8670,62 +8670,62 @@
   "theme": "weather",
   "pos": "n",
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
-  "exAr": "فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها.",
+  "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "stehen",
-  "ar": "يوقف",
+  "ar": "يقف",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-  "exAr": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية.",
+  "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schauen",
-  "ar": "يشوف / يتفرج",
+  "ar": "ينظر / يشاهد",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Ich habe den Mantel gespendet, ohne in die Taschen zu schauen. Die Werkstatt ist noch da, im Hof.",
-  "exAr": "وزّعت المعطف بلا ما نشوف الجيوب. الورشة مازال كاينة، لتحت فالحوش.",
+  "exAr": "تبرعت بالمعطف من دون أن أنظر في الجيوب. الورشة ما زالت هناك، في الفناء.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "rufen",
-  "ar": "يعيّط",
+  "ar": "ينادي",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "sitzen",
-  "ar": "يلس",
+  "ar": "يجلس",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
-  "exAr": "طاحو فالبلايص ديالهم. قال كريم: شكراً. نتيا نجّاتي حياتي.",
+  "exAr": "سقطا في مقعديهما. قال كريم: شكراً. لقد أنقذت حياتي.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "liegen",
-  "ar": "كاين (مستلقي)",
+  "ar": "مستلقٍ / موضوع",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
-  "exAr": "فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم.",
+  "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8736,18 +8736,18 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten.",
-  "exAr": "المرا ضحكات. سميتها نينا، وشربو قهوة من الماكينة.",
+  "exAr": "ضحكت المرأة. كان اسمها نينا، وشربا قهوة من الآلة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "lächeln",
-  "ar": "يتبسم",
+  "ar": "يبتسم",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal.",
-  "exAr": "المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة.",
+  "exAr": "نظرت إليه المرأة طويلاً. ثم ابتسمت للمرة الأولى.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8758,51 +8758,51 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
-  "exAr": "نهار الاثنين ضرب عامل التوصيل الجرس. كولّي لمدام فيبر. حتى واحد ما حلّ.",
+  "exAr": "يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. لم يفتح أحد.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "halten",
-  "ar": "يحبس / يشد",
+  "ar": "يوقف / يمسك",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Am nächsten Morgen steht eine kleine Frau am Band drei. Sie hält seinen Koffer.",
-  "exAr": "الصباح من بعد، مرا صغيرة واقفة فالحزام تلاتة. شادة الفاليز ديالو.",
+  "exAr": "في الصباح التالي تقف امرأة قصيرة عند الحزام الثالث. تمسك حقيبته.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "stellen",
-  "ar": "يحط",
+  "ar": "يضع",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker.",
-  "exAr": "مع الربعة والنص كان خاصو يدخل البطبوط للفرّان. دار منبّه.",
+  "exAr": "في الرابعة والنصف يجب عليه أن يدخل الكعكات إلى الفرن. أعدّ منبهاً.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "bringen",
-  "ar": "يجيب",
+  "ar": "يجلب",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-  "exAr": "فغشت جاب ليها نبتة صغيرة للكشك. دابا كتعرف سميتو. وهو كيعرف سميتها.",
+  "exAr": "في أغسطس جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "tragen",
-  "ar": "يلبس / يرفع",
+  "ar": "يحمل / يلبس",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Ali trug den Mantel noch oft. Aber an diesem Abend war er nicht mehr fremd.",
-  "exAr": "علي بقا كيلبس المعطف بزاف. ولكن فداك الليل ما بقاش غريب.",
+  "exAr": "لبس علي المعطف مرات كثيرة بعد ذلك. لكنه في تلك الليلة لم يكن غريباً بعد.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -8813,18 +8813,18 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
-  "exAr": "مولات المخبزة سميتها مدام أوت. غير قالت: غسل يديك. ومن بعد بدا.",
+  "exAr": "رئيسة المخبز اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schieben",
-  "ar": "يدخل / يدفع",
+  "ar": "يدفع / يُدخل",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker.",
-  "exAr": "مع الربعة والنص كان خاصو يدخل البطبوط للفرّان. دار منبّه.",
+  "exAr": "في الرابعة والنصف يجب عليه أن يدخل الكعكات إلى الفرن. أعدّ منبهاً.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -8835,13 +8835,13 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Er könnte sie in den Müll werfen. Frau Ott würde es vielleicht nicht merken.",
-  "exAr": "يقدر يرميهم فالزبل. يمكن مدام أوت ما تلاحظش.",
+  "exAr": "يستطيع أن يرميها في النفايات. ربما لن تلاحظ السيدة أوت ذلك.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "tun",
-  "ar": "يدير / يفعل",
+  "ar": "يفعل",
   "pl": "",
   "theme": "verb",
   "pos": "v",
@@ -8849,12 +8849,12 @@
  },
  {
   "de": "backen",
-  "ar": "يطيب (يخبز)",
+  "ar": "يخبز",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken.",
-  "exAr": "مدام أوت شافتو مدة: اللي ما كيحرقش والو، عمره ما طيّب.",
+  "exAr": "نظرت إليه السيدة أوت طويلاً: من لا يحرق شيئاً لم يخبز قط.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -8865,29 +8865,29 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es.",
-  "exAr": "نهار السبت جا بّات أمره بصندوق ديال الأدوات. خدم جوج سوايع. من بعد قال: جرّبي.",
+  "exAr": "يوم السبت يأتي والد إمره بصندوق أدوات. يعمل ساعتين. ثم يقول: جرّبوه.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "abholen",
-  "ar": "يمشي يجيب حاجة",
+  "ar": "يذهب لإحضار شيء",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Lea muss am Samstag arbeiten. Kannst du die Torte abholen?",
-  "exAr": "لييا خاصها تخدم نهار السبت. قالت: واش تقدر تجيب التورتة؟",
+  "exAr": "على ليا أن تعمل يوم السبت. هل تستطيع أن تحضر الكعكة؟",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "steigen",
-  "ar": "يطلع / ينزل",
+  "ar": "يصعد / ينزل",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "An der Haltestelle steigt er aus. Der Karton bleibt in der Straßenbahn.",
-  "exAr": "فالمحطة هبط. الكارطونة بقات فالترامواي.",
+  "exAr": "نزل في المحطة. بقي الكرتون في الترام.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -8898,84 +8898,84 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
-  "exAr": "طاحو فالبلايص ديالهم. قال كريم: شكراً. نتيا نجّاتي حياتي.",
+  "exAr": "سقطا في مقعديهما. قال كريم: شكراً. لقد أنقذت حياتي.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "regnen",
-  "ar": "تشتي",
+  "ar": "تمطر",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Eines Tages regnet es. Der Mann steht im Regen und wartet.",
-  "exAr": "نهار من الأيام بدا الشتي. الراجل واقف فالشتي وكيتسنا.",
+  "exAr": "في أحد الأيام أمطرت. الرجل واقف في المطر ينتظر.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "riechen",
-  "ar": "يشم / ريحتو",
+  "ar": "يشم / رائحته",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
-  "exAr": "هبطو بجوج لتحت. مدام بيرغر حلّت الباب. الريحة كانت ريحة الخشب والغبرة.",
+  "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "beginnen",
-  "ar": "يبدا",
+  "ar": "يبدأ",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Die Arbeit beginnt um vier. Am ersten Tag ist er zehn Minuten zu früh.",
-  "exAr": "الخدمة كتبدا مع الربعة. أول نهار جا عشر دقايق قبل الوقت.",
+  "exAr": "يبدأ العمل في الرابعة. في اليوم الأول جاء قبل الوقت بعشر دقائق.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schicken",
-  "ar": "يصيفط",
+  "ar": "يرسل",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "packen",
-  "ar": "يحط / يشد",
+  "ar": "يضع / يحزم",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Herr Sahli packte das Paket in eine Tasche und fuhr mit dem Bus.",
-  "exAr": "السيد سحلي حط الكولّي فساك وطلع فالطوبيس.",
+  "exAr": "وضع السيد سحلي الطرد في حقيبة وركب الحافلة.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "fallen",
-  "ar": "يطيح",
+  "ar": "يسقط",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
-  "exAr": "فالباب طاحت ليه البيلّي من الجيب. ريحة ديال الريح خداتها.",
+  "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "fangen",
-  "ar": "يلقف / يشد",
+  "ar": "يلتقط / يمسك",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -8986,24 +8986,24 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt!",
-  "exAr": "جرى جوج محطات مورا الترامواي وكيصيّط: وقف!",
+  "exAr": "ركض محطتين خلف الترام وهو يصيح: قف!",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "laufen",
-  "ar": "يجري / يمشي",
+  "ar": "يجري / يسير",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
-  "exAr": "قالت مرا: وقف! جرات مورا البيلّي وشدّاتها.",
+  "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "brennen",
-  "ar": "يشعل",
+  "ar": "يشتعل",
   "pl": "",
   "theme": "verb",
   "pos": "v",
@@ -9016,13 +9016,13 @@
   "theme": "verb",
   "pos": "v",
   "ex": "In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie.",
-  "exAr": "فالدار معلّقة تصويرة قديمة. قالت: هادا راجلي.",
+  "exAr": "في الشقة صورة قديمة معلقة. قالت: هذا زوجي.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "frieren",
-  "ar": "يبرد (كيبرّد)",
+  "ar": "يبرد (يشعر بالبرد)",
   "pl": "",
   "theme": "verb",
   "pos": "v",
@@ -9043,7 +9043,7 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken.",
-  "exAr": "مدام أوت شافتو مدة: اللي ما كيحرقش والو، عمره ما طيّب.",
+  "exAr": "نظرت إليه السيدة أوت طويلاً: من لا يحرق شيئاً لم يخبز قط.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -9054,7 +9054,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Das Paket war nie für ihn. Aber dieser Tag war der beste seit langem.",
-  "exAr": "الكولّي عمره ما كان ليه. ولكن هاد النهار كان أحسن نهار من مدة.",
+  "exAr": "الطرد لم يكن له قط. لكن ذلك اليوم كان أفضل يوم منذ مدة طويلة.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9065,29 +9065,29 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Die Frau sah ihn lange an. Dann lächelte sie zum ersten Mal.",
-  "exAr": "المرا بقات كتشوفو مدة. ومن بعد تبسّمت أول مرة.",
+  "exAr": "نظرت إليه المرأة طويلاً. ثم ابتسمت للمرة الأولى.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "letzte",
-  "ar": "الآخر",
+  "ar": "الأخير",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "nächste",
-  "ar": "الجاي / اللي من بعد",
+  "ar": "التالي / الذي يليه",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
-  "exAr": "نهار من بعد مشى علي بالمتّرو لهناك.",
+  "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9098,7 +9098,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
-  "exAr": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر.",
+  "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9109,7 +9109,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe.",
-  "exAr": "النهار الرابع، طقّ الباب. أمره واقف تما بسلطانية ديال الحريرة.",
+  "exAr": "في اليوم الرابع يُقرع الجرس. يقف إمره هناك ومعه سلطانية حساء.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9120,18 +9120,18 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht.",
-  "exAr": "نادية كتضحك فسرها. أتاي بارد بلا تلج؟ علاش؟ ما كتسولوش.",
+  "exAr": "تجد نادية ذلك مضحكاً. شاي مثلج بدون ثلج؟ لماذا؟ لا تسأل.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "kühl",
-  "ar": "بارد شوية",
+  "ar": "بارد قليلاً",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber.",
-  "exAr": "الأتاي بارد، ولكن ماشي مثلج. قال سيد فيبر: هاد أحسن أتاي فكولونيا.",
+  "exAr": "الشاي بارد قليلاً، لكنه ليس مثلجاً. قال السيد فيبر: هذا أفضل شاي مثلج في كولونيا.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -9142,7 +9142,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
-  "exAr": "تيم شرا عشرين خيزّة. الحريرة ولّات برتقالية وحلوة.",
+  "exAr": "اشترى تيم عشرين جزرة. صار الحساء برتقالياً وحلواً.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9153,51 +9153,51 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa.",
-  "exAr": "كلشي ضحك. تيم ولّى وجهو حمر. تما جات نانتي روزا.",
+  "exAr": "الجميع يضحكون. وجه تيم أحمر. عندها تصل الجدة روزا.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schwarz",
-  "ar": "كحل",
+  "ar": "أسود",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz.",
-  "exAr": "عشرين دقيقة من بعد، الريحة ولّات ريحة محروق. ستين بطبوطة ولّاو كحلين.",
+  "exAr": "بعد عشرين دقيقة صارت الرائحة رائحة احتراق. ستون كعكة صارت سوداء.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "hell",
-  "ar": "مضوي / فاتح",
+  "ar": "مضيء / فاتح",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Sie arbeiten zusammen, bis es hell wird. Mert stellt drei Wecker.",
-  "exAr": "خدمو بجوج حتى طلعات الشمس. ميرت دار تلاتة ديال المنبّهات.",
+  "exAr": "يعملان معاً حتى يطلع الضوء. أعدّ ميرت ثلاثة منبهات.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "leer",
-  "ar": "خاوي",
+  "ar": "فارغ",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer.",
-  "exAr": "فالشتا، مدام ألبرخت مرّضات. تلاتة ديال الأيام والشرجم خاوي.",
+  "exAr": "في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة فارغة.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "nass",
-  "ar": "مبلول",
+  "ar": "مبلل",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Nadia ruft: Kommen Sie rein! Sie werden ganz nass!",
-  "exAr": "نادية صيّطت: دخل! غادي تفوت بالما!",
+  "exAr": "تنادي نادية: تفضلوا بالدخول! ستبتلون تماماً!",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -9208,7 +9208,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis.",
-  "exAr": "نانتي دايماً كتطيب الحريرة المشهورة ديالها بالبطاطا. ولكن الوصفة سر.",
+  "exAr": "تطبخ الجدة دائماً حساء البطاطس الشهير. لكن الوصفة سر.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9219,7 +9219,7 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel.",
-  "exAr": "مدام ألبرخت حلّات الشرجم. الهوا النقي دخل. سمعات الطوموبيلات والطيور.",
+  "exAr": "فتحت السيدة ألبرخت النافذة. دخل الهواء النقي الغرفة. سمعت السيارات والطيور.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9230,51 +9230,51 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Er ruft die Konditorei an. Um sechs? Unmöglich, sagt die Frau.",
-  "exAr": "عيّط للحلوة. المرا قالت: مع الستة؟ مستحيل.",
+  "exAr": "اتصل بمحل الحلويات. قالت المرأة: في السادسة؟ مستحيل.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "gleich",
-  "ar": "نفس / بحال",
+  "ar": "نفس / مثل",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-  "exAr": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون.",
+  "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "eigen",
-  "ar": "ديالو (خاص)",
+  "ar": "خاص به (ملكه)",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg.",
-  "exAr": "شدّ الفاليز اللي ماشي ديالو. الفاليز ديالو فين ما كان فهامبورغ.",
+  "exAr": "أخذ الحقيبة الخطأ. حقيبته هو في مكان ما في هامبورغ.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "fertig",
-  "ar": "واجد / كامل",
+  "ar": "جاهز / كامل",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Ali hatte früher als Schreiner gearbeitet. Ich kann sie fertig machen, sagte er leise.",
-  "exAr": "علي كان خدّام فالنجارة بكري. قال بصوت واطي: نقدر نكمّلها.",
+  "exAr": "كان علي قد عمل سابقاً في النجارة. قال بصوت خفيض: أستطيع أن أنهيها.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "still",
-  "ar": "ساكت",
+  "ar": "ساكن / صامت",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Ali gab ihr den Schlüssel. Die Frau wurde ganz still. Ihre Hand zitterte.",
-  "exAr": "علي عطاها المفتاح. المرا سكتت تماماً. يدها بدات كترجف.",
+  "exAr": "أعطاها علي المفتاح. سكتت المرأة تماماً. كانت يدها ترتجف.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9285,18 +9285,18 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz.",
-  "exAr": "عشرين دقيقة من بعد، الريحة ولّات ريحة محروق. ستين بطبوطة ولّاو كحلين.",
+  "exAr": "بعد عشرين دقيقة صارت الرائحة رائحة احتراق. ستون كعكة صارت سوداء.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "verschlossen",
-  "ar": "مقفول",
+  "ar": "مغلق",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Die Tür war verschlossen. Der Bäcker klingelte. Nichts. Aber im Haus hörte er ein leises Geräusch.",
-  "exAr": "الباب كان مسدود. الفرّان ضرب الجرس. والو. ولكن سمع صوت خفيف لداخل.",
+  "exAr": "كان الباب مغلقاً. قرع الخباز الجرس. لا شيء. لكنه سمع في البيت صوتاً خفيفاً.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -9307,7 +9307,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9318,7 +9318,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
-  "exAr": "نهار السبت، تيم لقى كرّاسة فالكتبخانة: روزا. حريرة وحلوة.",
+  "exAr": "يوم السبت وجد تيم دفتراً في المطبخ: روزا. حساء وكعك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9329,7 +9329,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -9340,7 +9340,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
-  "exAr": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير.",
+  "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -9351,7 +9351,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten.",
-  "exAr": "المرا ضحكات. سميتها نينا، وشربو قهوة من الماكينة.",
+  "exAr": "ضحكت المرأة. كان اسمها نينا، وشربا قهوة من الآلة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -9362,7 +9362,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max.",
-  "exAr": "الراجل سميتو أوتو. كان ساكن لهناك مع كلبو ماكس.",
+  "exAr": "كان الرجل اسمه أوتو. كان يسكن هناك مع كلبه ماكس.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -9373,7 +9373,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Der Mann hieß Otto. Er wohnte dort mit seinem Hund Max.",
-  "exAr": "الراجل سميتو أوتو. كان ساكن لهناك مع كلبو ماكس.",
+  "exAr": "كان الرجل اسمه أوتو. كان يسكن هناك مع كلبه ماكس.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -9384,7 +9384,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher.",
-  "exAr": "عيّط لخوتو. ميا قالت: خيزّو! بلا شك.",
+  "exAr": "اتصل بأخته. قالت ميا: جزرات! بدون شك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9395,7 +9395,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig.",
-  "exAr": "يوناس ساكن ففيينا. مّو ديال لييا عندها عيد ميلاد وغادي تولّي ستين.",
+  "exAr": "يسكن يوناس في فيينا. عيد ميلاد أم ليا، وستبلغ الستين.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -9406,7 +9406,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe!",
-  "exAr": "مع الستة جات العائلة. عمّو بيتر قال: هادي ماشي حريرة بالبطاطا!",
+  "exAr": "في السادسة تصل العائلة. قال العم بيتر: هذا ليس حساء بطاطس!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9417,7 +9417,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
-  "exAr": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن.",
+  "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -9428,7 +9428,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt.",
-  "exAr": "فالدار ساكنة عائلة جديدة. أمره الصغير عندو تسع سنين.",
+  "exAr": "في البيت تسكن أسرة جديدة. عمر إمره الصغير تسع سنوات.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9439,7 +9439,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig.",
-  "exAr": "يوناس ساكن ففيينا. مّو ديال لييا عندها عيد ميلاد وغادي تولّي ستين.",
+  "exAr": "يسكن يوناس في فيينا. عيد ميلاد أم ليا، وستبلغ الستين.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -9450,7 +9450,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-  "exAr": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ.",
+  "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9461,7 +9461,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
-  "exAr": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر.",
+  "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9472,7 +9472,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
-  "exAr": "السيد سحلي كان ساكن فالطابق التالت. فوق منو كانت ساكنة مدام فيبر.",
+  "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9483,7 +9483,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Eine alte Frau öffnete die Tür. Sie hieß Frau Berger und sah ihn müde an.",
-  "exAr": "مرا كبيرة حلّت الباب. سميتها مدام بيرغر، وشافتو بعينين تعبانين.",
+  "exAr": "فتحت امرأة مسنة الباب. كان اسمها السيدة بيرغر، ونظرت إليه نظرة متعبة.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9494,7 +9494,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
-  "exAr": "مولات المخبزة سميتها مدام أوت. غير قالت: غسل يديك. ومن بعد بدا.",
+  "exAr": "رئيسة المخبز اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -9505,7 +9505,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock.",
-  "exAr": "مدام ألبرخت عندها ثمانين عام وساكنة ففرانكفورت فالطابق التالت.",
+  "exAr": "السيدة ألبرخت عمرها ثمانون سنة وتسكن في فرانكفورت في الطابق الثالث.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9516,7 +9516,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde.",
-  "exAr": "سيد بيتروف طار من إستنبول لهامبورغ. كان تعيان بزاف.",
+  "exAr": "يطير السيد بيتروف من إسطنبول إلى هامبورغ. هو متعب جداً.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -9527,7 +9527,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin.",
-  "exAr": "تما طقّات الجارة. مدام كوفالسكي عندها تسعين عام وخدمت أربعين عام فالحلويات.",
+  "exAr": "عندها قرعت الجارة. السيدة كوفالسكي عمرها تسعون سنة وعملت أربعين سنة في صناعة الحلويات.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -9538,7 +9538,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe.",
-  "exAr": "فالحفلة قالت مدام شاهين: هاد التورتة أحسن واحدة كليتها فحياتي.",
+  "exAr": "في الحفل قالت السيدة شاهين: هذه الكعكة أفضل ما أكلته في حياتي.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -9549,7 +9549,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9560,7 +9560,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -9571,7 +9571,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
-  "exAr": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير.",
+  "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
@@ -9582,7 +9582,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig.",
-  "exAr": "يوناس ساكن ففيينا. مّو ديال لييا عندها عيد ميلاد وغادي تولّي ستين.",
+  "exAr": "يسكن يوناس في فيينا. عيد ميلاد أم ليا، وستبلغ الستين.",
   "film": "die-torte",
   "src": "almaniti-films-2026-12"
  },
@@ -9593,7 +9593,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
-  "exAr": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ.",
+  "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9604,7 +9604,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
-  "exAr": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن.",
+  "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
@@ -9615,7 +9615,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock.",
-  "exAr": "مدام ألبرخت عندها ثمانين عام وساكنة ففرانكفورت فالطابق التالت.",
+  "exAr": "السيدة ألبرخت عمرها ثمانون سنة وتسكن في فرانكفورت في الطابق الثالث.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9626,7 +9626,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde.",
-  "exAr": "سيد بيتروف طار من إستنبول لهامبورغ. كان تعيان بزاف.",
+  "exAr": "يطير السيد بيتروف من إسطنبول إلى هامبورغ. هو متعب جداً.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -9637,7 +9637,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9648,7 +9648,7 @@
   "theme": "other",
   "pos": "name",
   "ex": "Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr.",
-  "exAr": "لـ نورتليخت ديزاين. عندي مقابلة. بغيت هاد الخدمة بزاف.",
+  "exAr": "إلى نورتليخت ديزاين. عندي مقابلة. أريد هذه الوظيفة كثيراً.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
@@ -9659,7 +9659,7 @@
   "theme": "study",
   "pos": "n",
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
-  "exAr": "شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين!",
+  "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9670,7 +9670,7 @@
   "theme": "time",
   "pos": "n",
   "ex": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
-  "exAr": "نهار الاثنين ضرب عامل التوصيل الجرس. كولّي لمدام فيبر. حتى واحد ما حلّ.",
+  "exAr": "يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. لم يفتح أحد.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9681,7 +9681,7 @@
   "theme": "time",
   "pos": "n",
   "ex": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
-  "exAr": "فالعشية ما كانش ضو فدار مدام فيبر. حتى نهار الثلاثاء.",
+  "exAr": "في المساء لم يكن في شقة السيدة فيبر أي ضوء. ولا يوم الثلاثاء أيضاً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9692,7 +9692,7 @@
   "theme": "time",
   "pos": "n",
   "ex": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
-  "exAr": "نهار السبت، تيم لقى كرّاسة فالكتبخانة: روزا. حريرة وحلوة.",
+  "exAr": "يوم السبت وجد تيم دفتراً في المطبخ: روزا. حساء وكعك.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -9703,62 +9703,62 @@
   "theme": "time",
   "pos": "n",
   "ex": "Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
-  "exAr": "نهار الحد جلس فكتبخانتها. المرا الكبيرة قالت: نتا كتشبه لراجلي.",
+  "exAr": "يوم الأحد يجلس في مطبخها. قالت السيدة المسنة: أنت تشبه زوجي.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Dezember",
-  "ar": "دجنبر",
+  "ar": "ديسمبر",
   "pl": "die Dezember",
   "theme": "time",
   "pos": "n",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Juli",
-  "ar": "يوليوز",
+  "ar": "يوليو",
   "pl": "die Juli",
   "theme": "time",
   "pos": "n",
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
-  "exAr": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير.",
+  "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der August",
-  "ar": "غشت",
+  "ar": "أغسطس",
   "pl": "die August",
   "theme": "time",
   "pos": "n",
   "ex": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-  "exAr": "فغشت جاب ليها نبتة صغيرة للكشك. دابا كتعرف سميتو. وهو كيعرف سميتها.",
+  "exAr": "في أغسطس جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Nachmittag",
-  "ar": "العشية",
+  "ar": "بعد الظهر",
   "pl": "die Nachmittage",
   "theme": "time",
   "pos": "n",
   "ex": "Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen.",
-  "exAr": "فالعشية وزّع السيد سحلي الطيور. كل بيط خدا واحد.",
+  "exAr": "بعد الظهر وزّع السيد سحلي الطيور. كل غرفة أخذت واحداً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Winter",
-  "ar": "الشتا",
+  "ar": "الشتاء",
   "pl": "die Winter",
   "theme": "weather",
   "pos": "n",
   "ex": "Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer.",
-  "exAr": "فالشتا، مدام ألبرخت مرّضات. تلاتة ديال الأيام والشرجم خاوي.",
+  "exAr": "في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة فارغة.",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9769,7 +9769,7 @@
   "theme": "weather",
   "pos": "n",
   "ex": "Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
-  "exAr": "فالصيف قالت بصوت عالي: صباح الخير، أمره! وهو صيّط: صباح الخير، مدام ألبرخت!",
+  "exAr": "في الصيف قالت بصوت عالٍ: صباح الخير، إمره! وهو نادى: صباح الخير، السيدة ألبرخت!",
   "film": "das-fenster",
   "src": "almaniti-films-2026-12"
  },
@@ -9780,18 +9780,18 @@
   "theme": "other",
   "pos": "n",
   "ex": "Am nächsten Morgen steht eine kleine Frau am Band drei. Sie hält seinen Koffer.",
-  "exAr": "الصباح من بعد، مرا صغيرة واقفة فالحزام تلاتة. شادة الفاليز ديالو.",
+  "exAr": "في الصباح التالي تقف امرأة قصيرة عند الحزام الثالث. تمسك حقيبته.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "reden",
-  "ar": "يهدر / يتكلم",
+  "ar": "يتحدث / يتكلم",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
-  "exAr": "جوج سيمانات من بعد، البنكة ولّات فصالونها. مدام بيرغر دارت أتاي، وهدرو حتى للعشية.",
+  "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9802,18 +9802,18 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack.",
-  "exAr": "تما قال: شكراً. سناني حسّاسة. ولكن كنموت على الطعم.",
+  "exAr": "عندها قال: شكراً. أسناني حساسة. لكني أحب الطعم.",
   "film": "der-eistee",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "bekommen",
-  "ar": "يتوصل / ياخد",
+  "ar": "يتلقى / يأخذ",
   "pl": "",
   "theme": "verb",
   "pos": "v",
   "ex": "Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen.",
-  "exAr": "فالعشية وزّع السيد سحلي الطيور. كل بيط خدا واحد.",
+  "exAr": "بعد الظهر وزّع السيد سحلي الطيور. كل غرفة أخذت واحداً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
@@ -9824,18 +9824,18 @@
   "theme": "verb",
   "pos": "v",
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
-  "exAr": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون.",
+  "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "braun",
-  "ar": "قهوي",
+  "ar": "بني",
   "pl": "",
   "theme": "adj",
   "pos": "adj",
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
-  "exAr": "كل صباح فالسبعة والربع كان كلب قهوي كيگلس قدام المخبزة.",
+  "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
@@ -9846,18 +9846,18 @@
   "theme": "adj",
   "pos": "adj",
   "ex": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
-  "exAr": "تيم شرا عشرين خيزّة. الحريرة ولّات برتقالية وحلوة.",
+  "exAr": "اشترى تيم عشرين جزرة. صار الحساء برتقالياً وحلواً.",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "daneben",
-  "ar": "حداها / بجانبها",
+  "ar": "بجانبها",
   "pl": "",
   "theme": "other",
   "pos": "adv",
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
-  "exAr": "فالطابلة كانت بنكة صغيرة، نص مصنوعة. حداها مسحاج وقلم رصاص قديم.",
+  "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9869,103 +9869,103 @@
   "pos": "form",
   "form": "sein",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "sind",
-  "ar": "هوما (من sein: يكون)",
+  "ar": "هم (من sein: يكون)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "sein",
   "ex": "Mein Sohn ist Tischler, sagte sie. Jedes Jahr schickt er mir einen Vogel. Dieses Jahr sind es vierundzwanzig.",
-  "exAr": "قالت: ولدي نجّار. كل عام كيصيفط ليا طير. هاد العام وصلو أربعة وعشرين.",
+  "exAr": "قالت: ابني نجار. كل سنة يرسل لي عصفوراً. هذه السنة وصل العدد إلى أربعة وعشرين.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "bist",
-  "ar": "نتا (من sein: يكون)",
+  "ar": "أنت (من sein: يكون)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "sein",
   "ex": "Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise.",
-  "exAr": "فالثمانية سدّ المخبزة بكري. قال بشوية: فين نتا؟",
+  "exAr": "في الثامنة أغلق المخبز باكراً. سأل بصوت خفيض: أين أنت؟",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "wäre",
-  "ar": "كان يكون (شرط، من sein)",
+  "ar": "يكون (صيغة الشرط، من sein)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "sein",
   "ex": "Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden.",
-  "exAr": "فالسّبيطار قال أوتو: ماكس هو اللي لقاني. بلا منو كنت مازال فالأرض.",
+  "exAr": "في المستشفى قال أوتو: ماكس هو من وجدني. لولاه لكنت ما زلت على الأرض.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "hat",
-  "ar": "عندو (من haben)",
+  "ar": "عنده (من haben)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "haben",
   "ex": "Im Krankenhaus sagte Otto: Max hat mich gefunden. Ohne ihn wäre ich noch auf dem Boden.",
-  "exAr": "فالسّبيطار قال أوتو: ماكس هو اللي لقاني. بلا منو كنت مازال فالأرض.",
+  "exAr": "في المستشفى قال أوتو: ماكس هو من وجدني. لولاه لكنت ما زلت على الأرض.",
   "film": "der-hund",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "tut",
-  "ar": "يدير (من tun)",
+  "ar": "يفعل (من tun)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "tun",
   "ex": "Aber er geht zu ihr und sagt: Es tut mir leid. Ich habe den Wecker vergessen.",
-  "exAr": "ولكن مشى عندها وقال: سمح ليا. نسيت المنبّه.",
+  "exAr": "لكنه ذهب إليها وقال: أنا آسف. نسيت المنبه.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schaut",
-  "ar": "يشوف (من schauen)",
+  "ar": "ينظر (من schauen)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "schauen",
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
-  "exAr": "شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين!",
+  "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "schaute",
-  "ar": "شاف (ماضي schauen)",
+  "ar": "نظر (ماضي schauen)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "schauen",
   "ex": "Nina sagte nichts. Sie lächelte nur und schaute aus dem Fenster.",
-  "exAr": "نينا ما قالت والو. غير تبسّمت وبقات كتشوف من الشرجم.",
+  "exAr": "لم تقل نينا شيئاً. ابتسمت فقط ونظرت من النافذة.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "geschaut",
-  "ar": "شاف (التصريف الثالث ديال schauen)",
+  "ar": "نظر (التصريف الثالث من schauen)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "schauen",
   "ex": "Die Frau sagt: Mein Koffer war auch schwarz. Ich habe auch nicht geschaut.",
-  "exAr": "المرا قالت: حتى الفاليز ديالي كان كحل. حتى أنا ما شفتش.",
+  "exAr": "قالت المرأة: حقيبتي كانت سوداء أيضاً. وأنا لم أنظر أيضاً.",
   "film": "der-falsche-koffer",
   "src": "almaniti-films-2026-12"
  },
@@ -9977,7 +9977,7 @@
   "pos": "form",
   "form": "frieren",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -9989,19 +9989,19 @@
   "pos": "form",
   "form": "hängen",
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
-  "exAr": "فالدار لقى فالجيب مفتاح صغير. معلّق معاه ورقة: ليندِنشتراسه 12، الدار 4B.",
+  "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "gestorben",
-  "ar": "مات (التصريف الثالث ديال sterben)",
+  "ar": "مات (التصريف الثالث من sterben)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "sterben",
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
-  "exAr": "قالت: هاد المفتاح ديال راجلي. مات قبل تلات سنين. هاد المعطف كان ديالو.",
+  "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
@@ -10013,41 +10013,41 @@
   "pos": "form",
   "form": "rennen",
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
-  "exAr": "كانت الساعة 23:35. كريم جرى للگار. التران الأخير لهامبروغ كان غادي يمشي فخمس دقايق.",
+  "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "brannte",
-  "ar": "شعل (ماضي brennen)",
+  "ar": "اشتعل (ماضي brennen)",
   "pl": "",
   "theme": "verb",
   "pos": "form",
   "form": "brennen",
   "ex": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
-  "exAr": "فالعشية ما كانش ضو فدار مدام فيبر. حتى نهار الثلاثاء.",
+  "exAr": "في المساء لم يكن في شقة السيدة فيبر أي ضوء. ولا يوم الثلاثاء أيضاً.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "der Holzvogel",
-  "ar": "طير خشبي",
+  "ar": "عصفور خشبي",
   "pl": "die Holzvögel",
   "theme": "work",
   "pos": "n",
   "ex": "Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel.",
-  "exAr": "حلّت الكارطونة بشوية. لداخل كانو بزاف ديال الطيور الصغار من الخشب.",
+  "exAr": "فتحت الكرتون ببطء. كان فيه كثير من العصافير الخشبية الصغيرة.",
   "film": "das-paket",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "das Karottensuppen-Rezept",
-  "ar": "وصفة شوربة الخيزو",
+  "ar": "وصفة حساء الجزر",
   "pl": "die Karottensuppen-Rezepte",
   "theme": "food",
   "pos": "n",
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
-  "exAr": "شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين!",
+  "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
   "src": "almaniti-films-2026-12"
  },
@@ -10059,19 +10059,19 @@
   "pos": "form",
   "form": "ein",
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
-  "exAr": "كان ديسمبر فبرلين، وعلي كان كيبرّد. فالسوق المستعمل شرا معطف قديم بطناشر يورو.",
+  "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
   "src": "almaniti-films-2026-12"
  },
  {
   "de": "einer",
-  "ar": "أداة تنكير: وحدة (حالة الجر)",
+  "ar": "أداة تنكير: واحدة (حالة الجر)",
   "pl": "",
   "theme": "other",
   "pos": "form",
   "form": "ein",
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
-  "exAr": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن.",
+  "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
   "src": "almaniti-films-2026-12"
  },
