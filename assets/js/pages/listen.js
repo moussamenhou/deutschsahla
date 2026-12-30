@@ -512,7 +512,7 @@ export async function listenResult(){
     <div class="result-hero ls-result-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${MODE[res.mode]?MODE[res.mode].title:''} · ${lvLabel(res.level)}</div>
       <div class="big">${res.pct}<small>%</small></div>
-      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">أصبت ${res.caught} من ${res.total} · ${res.mode==='d'?'إملاء':'اختيار المعنى'}</p>
+      <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">أصبت ${res.caught} من ${res.total} · ${res.mode==='d'?'إملاء':'اختيار المعنى'}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
         <span class="chip">استمعت إليه مرة واحدة: ${oneListen}</span>
         <span class="chip">بعد إعادة واحدة: ${afterReplay}</span>

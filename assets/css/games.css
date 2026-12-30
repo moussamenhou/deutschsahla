@@ -177,5 +177,5 @@ html[data-theme="dark"] .gx-chip.in{color:#F0DCA6}
 @media(min-width:560px){.gx-actions .btn{flex:0 0 auto}}
 
 /* six tabs on the phone bar, now that games are in it */
-.tabbar{grid-template-columns:repeat(6,1fr)}
+.tabbar{grid-template-columns:repeat(5,minmax(0,1fr))}
 .tabbar a{font-size:.6rem;letter-spacing:0}

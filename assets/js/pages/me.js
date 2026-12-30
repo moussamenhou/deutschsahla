@@ -396,7 +396,7 @@ export async function placementPage(){
       stage.innerHTML=`<div class="result-hero">
         <div class="ar-kicker" style="color:rgba(245,241,230,.6)">المستوى المقترح</div>
         <div class="big" style="font-family:var(--f-disp)">${rec.toUpperCase()}</div>
-        <p style="color:rgba(245,241,230,.75);margin:.3rem 0 0">${label[rec]} · ${totalOk} من ${ans.length} صحيح</p>
+        <p style="color:rgba(247,244,236,.94);margin:.3rem 0 0">${label[rec]} · ${totalOk} من ${ans.length} صحيح</p>
       </div>
       <div class="card card-pad" style="margin-top:1rem">
         <div class="h4">التفصيل</div>

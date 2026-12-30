@@ -306,7 +306,7 @@ export async function examResult(id){
     <div class="result-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${titleHtml(ex.title)}</div>
       <div class="big">${rec.points!=null?rec.points:rec.pct}<small>${rec.points!=null?'/'+(rec.pointsMax||0):'%'}</small></div>
-      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} نقطة`:''}</p>
+      <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} نقطة`:''}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
         ${rec.passed!=null?`<span class="chip ${rec.passed?'chip-ok':''}">${rec.passed?'ناجح في الأجزاء الموضوعية':'لم تصل بعد إلى معدل النجاح'}</span>`:''}
         ${rec.telcTotal?`<span class="chip">مقياس النموذج كله (بالكتابة والمحادثة): ${rec.telcTotal} نقطة · العتبة ${rec.telcPass} — وليس حكماً على محاولتك</span>`:''}

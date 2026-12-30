@@ -646,7 +646,7 @@ export async function trainerResult(lid, pt) {
     <div class="result-hero tr-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${LEVEL_AR[lid]} · ${esc(part.nameDe || part.name)} · ${esc(part.nameAr)}</div>
       <div class="big">${rec.pct}<small>%</small></div>
-      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">
+      <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">
         ${rec.selfAssessed ? `تصحيح ذاتي · ${rec.n} ${rec.n >= 3 ? 'مهام' : 'مهمة'}` : `${rec.right} من ${rec.max} جواب صحيح`}
         · ${dateStr}
       </p>

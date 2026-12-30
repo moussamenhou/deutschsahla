@@ -16,13 +16,15 @@ const NAV=[
 const TABS=[
   {href:'#/',label:'الرئيسية',icon:'home',id:'home'},
   {href:'#/learn',label:'المسار',icon:'book',id:'learn'},
-  {href:'#/exam',label:'الامتحان',icon:'exam',id:'exam'},
   {href:'#/cards',label:'البطاقات',icon:'cards',id:'cards'},
-  {href:'#/stories',label:'قصص',icon:'book',id:'stories'},
-  {href:'#/play',label:'الألعاب',icon:'target',id:'play'},
-  {href:'#/listen',label:'السمع',icon:'ear',id:'listen'},
-  {href:'#/me',label:'لوحة التحكم',icon:'chart',id:'me'}
+  {href:'#/exam',label:'الامتحان',icon:'exam',id:'exam'},
+  {href:'#/more',label:'المزيد',icon:'more',id:'more'}
 ];
+/* the bottom bar carries five thumb-sized targets; everything else lives under
+   «المزيد». Any route that is not one of the five lights that tab, so the bar
+   never loses its place while the learner is inside a section. */
+const MORE_IDS=['dict','stories','play','listen','speak','me','plan','placement','premium','sources','read','write','translate','mistakes','match','trainer','cert'];
+const tabFor=active=>TABS.some(t=>t.id===active)?active:(MORE_IDS.includes(active)?'more':'');
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
 /* the exam tab follows the language: English has its A1 check, French has the placement
@@ -84,7 +86,8 @@ export function topbar(active){
   </div></header>`;
 }
 export function tabbar(active){
-  return `<nav class="tabbar" aria-label="التنقل">${tabs().map(t=>`<a href="${t.href}" class="${t.id===active?'on':''}"${t.id===active?' aria-current="page"':''}>${ICON[t.icon]}<span>${t.label}</span></a>`).join('')}</nav>`;
+  const on=tabFor(active);
+  return `<nav class="tabbar" aria-label="التنقل">${tabs().map(t=>`<a href="${t.href}" class="${t.id===on?'on':''}"${t.id===on?' aria-current="page"':''}>${ICON[t.icon]||ICON.more}<span>${t.label}</span></a>`).join('')}</nav>`;
 }
 export function shell(html,{active='',bare=false}={}){
   if(bare)return `<main id="main">${html}</main>`;

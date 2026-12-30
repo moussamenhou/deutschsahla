@@ -24,11 +24,12 @@
 @media(min-width:920px){.nav{display:flex}}
 
 /* ---------- tab bar (phone) ---------- */
-.tabbar{position:fixed;bottom:0;inset-inline:0;z-index:130;display:grid;grid-template-columns:repeat(5,1fr);
+.tabbar{position:fixed;bottom:0;inset-inline:0;z-index:130;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
   background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(18px);border-top:1px solid var(--line);
   padding-bottom:env(safe-area-inset-bottom)}
 .tabbar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:.5rem 0 .55rem;font-size:.65rem;font-weight:600;color:var(--muted-2);min-height:var(--tab);transition:color .16s}
-.tabbar a svg{width:21px;height:21px;stroke-width:1.6}
+.tabbar a svg{width:21px;height:21px;stroke-width:1.6;flex:0 0 auto}
+.tabbar a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.2}
 .tabbar a.on{color:var(--ink)}
 .tabbar a.on::before{content:"";position:absolute;top:0;inset-inline:30%;height:2px;background:var(--gold);border-radius:0 0 2px 2px}
 .tabbar a.on svg{stroke:var(--gold)}
@@ -731,3 +732,32 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 
 /* a token that must not break: dates, and a model name with its level */
 .nb{white-space:nowrap}
+
+/* ---------- result hero: readable secondary lines ---------- */
+.result-hero .ar-kicker{color:rgba(247,244,236,.82)}
+.result-hero p{color:rgba(247,244,236,.92)}
+.result-hero .chip{background:rgba(247,244,236,.14);border-color:rgba(247,244,236,.3);color:#F4F6FA;
+  font-size:.8rem;font-weight:600;line-height:1.5;padding:.32rem .6rem;white-space:normal;text-align:center}
+.result-hero .chip-ok{background:rgba(79,191,139,.22);border-color:rgba(79,191,139,.5);color:#BEEBD4}
+.result-hero .chip-gold{background:rgba(235,203,116,.22);border-color:rgba(235,203,116,.5);color:#F6E3AE}
+.result-hero .chip-err{background:rgba(228,121,106,.22);border-color:rgba(228,121,106,.5);color:#F3C3BB}
+.result-hero .big small{color:rgba(247,244,236,.72)}
+
+/* ---------- «المزيد» ---------- */
+.more-group{margin-top:1.2rem}
+.more-title{font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--muted);margin-bottom:.5rem}
+.more-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
+@media(min-width:620px){.more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.more-item{display:flex;align-items:center;gap:.7rem;min-width:0;padding:.8rem .85rem;border:1px solid var(--line);
+  border-radius:14px;background:var(--card);text-decoration:none;color:inherit;box-shadow:var(--sh-1);transition:border-color .16s,transform .16s}
+.more-item:hover,.more-item:focus-visible{border-color:var(--navy-700);transform:translateY(-1px)}
+.more-ic{flex:0 0 auto;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--gold-soft);color:var(--gold-ink)}
+.more-ic svg{width:19px;height:19px}
+.more-tx{display:flex;flex-direction:column;min-width:0;gap:.1rem}
+.more-tx b{font-size:.95rem;line-height:1.35}
+.more-tx span{font-size:.76rem;color:var(--muted);line-height:1.45}
+.more-go{flex:0 0 auto;color:var(--muted-2);margin-inline-start:auto}
+.more-go svg{width:16px;height:16px}
+
+/* the landing page carries the bottom bar too: keep the footer clear of it */
+@media(max-width:919px){.foot{padding-bottom:calc(var(--tab) + 1.4rem)}}

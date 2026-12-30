@@ -1,5 +1,5 @@
 import {ICON,esc,mix,loadAudioManifest} from '../core.js';
-import {skillStrip} from '../ui.js';
+import {skillStrip,tabbar} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
 
@@ -237,7 +237,9 @@ export default async function home(){
   <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب في ألمانيا</span></div>
 </div></footer>`;
 
-  return {html:`<main id="main">${html}</main>`,mount:(el)=>{
+  /* the landing page is the screen he opens first, so it carries the same bar:
+     without it the entry screen has no navigation at all */
+  return {html:`<main id="main">${html}</main>${tabbar('home')}`,mount:(el)=>{
     /* the hero exercise answers itself — the product, working */
     const q=el.querySelector('#dpq');
     if(!q)return;

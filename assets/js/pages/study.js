@@ -16,6 +16,10 @@ const LEVELS=['all','A1','A2','B1','B2','C1'];
 export const isFav=de=>!!store.s.favs[de];
 export function toggleFav(de){ if(store.s.favs[de])delete store.s.favs[de]; else store.s.favs[de]=1; store.save(); return isFav(de); }
 
+/* rows per chunk: enough to fill a phone screen twice, few enough to build in a frame */
+const CHUNK=80;
+const MAX_ROWS=400;
+
 export async function dictPage(){
   const d=await D.dict();
   const lvCount=l=>d.filter(w=>w.level===l).length;
@@ -69,14 +73,19 @@ export async function dictPage(){
       const v=b.dataset[attr]; if(attr==='lv')lv=v; else if(attr==='pos')pos=v; else theme=v; draw();
     }));
     chipRow('flv','lv');chipRow('fpos','pos');chipRow('fth','t');
-    const draw=()=>{
+    let shown=0;
+    const draw=(upto)=>{
       const term=norm(q.value);
       const inList=w=>openList?!!((store.s.lists[openList]||{}).words||{})[w.de]:true;
       const listFilter=w=>!openList||!onlyList||inList(w);
       const items=d.filter(w=>(lv==='all'||(lv==='none'?!w.level:w.level===lv))&&(pos==='all'||w.pos===pos)&&(theme==='all'||w.theme===theme)
         &&(!favOnly||isFav(w.de))&&listFilter(w)&&(!term||norm(w.de).includes(term)||String(w.ar).includes(q.value.trim())));
       cnt.textContent=`${items.length} كلمة`;
-      list.innerHTML=items.length?items.slice(0,400).map(w=>{
+      /* rows are built in chunks and their buttons are handled by one delegated
+         listener: 400 rows with three listeners each was the slowest thing on the
+         site (over 12s to the first row on a throttled phone) */
+      shown=Math.max(upto||0,Math.min(CHUNK,items.length));
+      const rows=items.slice(0,Math.min(shown,MAX_ROWS)).map(w=>{
         const art=/^(der|die|das)\s/.exec(w.de);
         return `<div class="dict-row">
           <button class="fav-btn ${isFav(w.de)?'on':''}" data-fav="${esc(w.de)}" aria-label="المفضلة">${isFav(w.de)?'★':'☆'}</button>
@@ -89,21 +98,34 @@ export async function dictPage(){
             <button class="audio-btn" data-say="${esc(w.de)}" aria-label="اسمع">${ICON.speaker}</button>
             <button class="add-card ${hasCard(w.de)?'on':''}" data-card="${esc(w.de)}" data-ar="${esc(w.ar)}" data-pl="${esc(w.pl||'')}" aria-label="أضف إلى البطاقات">${hasCard(w.de)?ICON.check:ICON.plus}</button>
           </div>
-        </div>`}).join('')+(items.length>400?`<div class="tiny" style="padding:.7rem 0">تظهر أول 400 كلمة من ${items.length}. ضيّق البحث بالمستوى أو النوع.</div>`:''):`<div class="dict-empty">${onlyList&&openList?'لا شيء في هذه القائمة بعد. أطفئ «القائمة فقط»، ثم اختر مستوى أو ابحث، ثم اضغط «أضف الكلمات الظاهرة».':'لم نجد أي كلمة في هذا البحث. جرّب كلمة أخرى.'}</div>`;
-      list.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{
+        </div>`}).join('');
+      const more=items.length>shown?`<button class="btn btn-ghost btn-block" id="moreRows" style="margin-top:.7rem">اعرض ${Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown)} كلمة أخرى (${Math.min(shown,MAX_ROWS)}/${Math.min(items.length,MAX_ROWS)})</button>`:'';
+      const cap=items.length>MAX_ROWS?`<div class="tiny" style="padding:.7rem 0">تظهر أول ${MAX_ROWS} كلمة من ${items.length}. ضيّق البحث بالمستوى أو النوع.</div>`:'';
+      list.innerHTML=items.length?(rows+more+cap):`<div class="dict-empty">${onlyList&&openList?'لا شيء في هذه القائمة بعد. أطفئ «القائمة فقط»، ثم اختر مستوى أو ابحث، ثم اضغط «أضف الكلمات الظاهرة».':'لم نجد أي كلمة في هذا البحث. جرّب كلمة أخرى.'}</div>`;
+      const mb=list.querySelector('#moreRows');
+      if(mb)mb.addEventListener('click',()=>draw(shown+CHUNK));
+    };
+
+    /* one delegated listener for every row button */
+    list.addEventListener('click',e=>{
+      const b=e.target.closest('button');
+      if(!b)return;
+      if(b.dataset.card!==undefined){
         if(hasCard(b.dataset.card)){removeCard(keyOf(b.dataset.card));b.classList.remove('on');b.innerHTML=ICON.plus;}
         else{addCard({de:b.dataset.card,ar:b.dataset.ar,pl:b.dataset.pl});b.classList.add('on');b.innerHTML=ICON.check;toast('أُضيفت إلى البطاقات');}
-      }));
-      list.querySelectorAll('[data-unlist]').forEach(b=>b.addEventListener('click',()=>{
+        return;
+      }
+      if(b.dataset.unlist!==undefined){
         const L=store.s.lists[openList];if(!L)return;
         delete L.words[b.dataset.unlist];store.save();toast('أُزيلت من القائمة');draw();refreshListChips();
-      }));
-      list.querySelectorAll('[data-fav]').forEach(b=>b.addEventListener('click',()=>{
+        return;
+      }
+      if(b.dataset.fav!==undefined){
         const on=toggleFav(b.dataset.fav);b.classList.toggle('on',on);b.textContent=on?'★':'☆';
         el.querySelector('#favOnly').innerHTML=`${ICON.star||''} المفضلة فقط (${Object.keys(store.s.favs).length})`;
         if(favOnly)draw();
-      }));
-    };
+      }
+    });
     const refreshListChips=()=>{
       el.querySelectorAll('#lists [data-list]').forEach(b=>{
         b.classList.toggle('chip-gold',(b.dataset.list||'')===openList);

@@ -72,7 +72,7 @@ function mount(el,c,rec){
     stage.innerHTML=`<div class="result-hero">
         <div class="ar-kicker" style="color:rgba(245,241,230,.6)">النتيجة في الأجزاء الموضوعية</div>
         <div class="big">${s.pct}<small>%</small></div>
-        <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${s.right} من ${s.max} جواب صحيح · ${esc(band.label)}</p>
+        <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">${s.right} من ${s.max} جواب صحيح · ${esc(band.label)}</p>
       </div>
       <div class="card card-pad" style="margin-top:1rem">
         <div class="h4">التفصيل</div>

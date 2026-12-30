@@ -17,6 +17,7 @@ import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 import {readShelf,readText} from './pages/read.js';
 import {writeShelf} from './pages/write.js';
+import {morePage} from './pages/more.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
 import {watchPage,watchShelf} from './pages/watch.js';
 import translatePage,{mistakesPage} from './pages/translate.js';
@@ -85,6 +86,7 @@ const routes=[
   [/^\/read\/?$/,readShelf],
   [/^\/read\/([a-z0-9-]+)\/?$/,readText],
   [/^\/write\/?$/,writeShelf],
+  [/^\/more\/?$/,morePage],
   [/^\/stories\/?$/,storiesShelf],
   [/^\/stories\/([a-z0-9-]+)\/?$/,storyPage],
   [/^\/watch\/?$/,watchShelf],
