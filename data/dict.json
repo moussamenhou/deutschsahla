@@ -6956,5 +6956,12 @@
   "pl": "",
   "theme": "exam",
   "pos": "n"
+ },
+ {
+  "de": "der Punkt",
+  "ar": "النقطة",
+  "pl": "die Punkte",
+  "theme": "exam",
+  "pos": "n"
  }
 ]
