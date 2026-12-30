@@ -2,7 +2,7 @@
  "version": 1,
  "updated": "2026-12-30",
  "level": "A2–B1",
- "count": 10,
+ "count": 20,
  "aspect_ratio": "9:16",
  "resolution": "720x1280",
  "films": [
@@ -1566,6 +1566,1596 @@
     "illustrations": "AI-generated for Almaniti",
     "narration": "Microsoft neural voice de-DE-KatjaNeural",
     "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "der-morgenkaffee",
+   "title_de": "Der Morgenkaffee",
+   "title_ar": "قهوة الصباح",
+   "kicker_ar": "قصة قصيرة · A1",
+   "level": "A1",
+   "duration_s": 53.84,
+   "video": "assets/film/der-morgenkaffee.mp4",
+   "cover": "assets/img/stories/der-morgenkaffee.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Es ist sechs Uhr am Morgen. Die Stadt ist noch still. Leila steht auf und geht in die Küche. Die Küche ist klein und warm. Das Fenster ist offen. Sie hört die Vögel im Hof. Sie macht Kaffee. Das Wasser wird heiß, und es riecht gut. Sie nimmt eine Tasse aus dem Schrank. Die Tasse ist alt, aber schön. Leila sitzt am Tisch und trinkt langsam. Draußen fährt ein Bus. Ein Hund bellt. Sie denkt an den Tag. Sie hat viel zu tun. Aber jetzt ist noch Zeit. Nur sie und der Kaffee. Nach zehn Minuten steht sie auf. Sie ist zufrieden.",
+   "translation_ar": "الساعة السادسة صباحاً. المدينة ما زالت صامتة. تستيقظ ليلى وتذهب إلى المطبخ. المطبخ صغير ودافئ. النافذة مفتوحة. تسمع العصافير في الفناء. تُعِدّ القهوة. يصبح الماء ساخناً، والرائحة طيبة. تأخذ فنجاناً من الخزانة. الفنجان قديم لكنه جميل. تجلس ليلى عند الطاولة وتشرب ببطء. في الخارج يمرّ حافلة. ينبح كلب. تفكّر في اليوم. لديها عمل كثير. لكن الآن ما زال هناك وقت. هي فقط والقهوة. بعد عشر دقائق تقف. هي راضية.",
+   "vocab": [
+    {
+     "de": "die Küche",
+     "ar": "المطبخ",
+     "pl": "die Küchen",
+     "ex": "Die Küche ist klein und warm.",
+     "exAr": "المطبخ صغير ودافئ."
+    },
+    {
+     "de": "die Tasse",
+     "ar": "الفنجان",
+     "pl": "die Tassen",
+     "ex": "Die Tasse steht auf dem Tisch.",
+     "exAr": "الفنجان على الطاولة."
+    },
+    {
+     "de": "früh",
+     "ar": "مبكراً",
+     "pl": "—",
+     "ex": "Ich stehe früh auf.",
+     "exAr": "أستيقظ مبكراً."
+    },
+    {
+     "de": "langsam",
+     "ar": "ببطء",
+     "pl": "—",
+     "ex": "Sie trinkt langsam.",
+     "exAr": "تشرب ببطء."
+    },
+    {
+     "de": "das Fenster",
+     "ar": "النافذة",
+     "pl": "die Fenster",
+     "ex": "Das Fenster ist offen.",
+     "exAr": "النافذة مفتوحة."
+    },
+    {
+     "de": "hören",
+     "ar": "يسمع",
+     "pl": "hört, hörte, hat gehört",
+     "ex": "Ich höre die Vögel.",
+     "exAr": "أسمع العصافير."
+    },
+    {
+     "de": "zufrieden",
+     "ar": "راضٍ",
+     "pl": "—",
+     "ex": "Sie ist zufrieden.",
+     "exAr": "هي راضية."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.43,
+     "de": "Es ist sechs Uhr am Morgen. Die Stadt ist noch still.",
+     "ar": "الساعة السادسة صباحاً. المدينة ما زالت صامتة."
+    },
+    {
+     "start": 6.88,
+     "end": 10.12,
+     "de": "Leila steht auf und geht in die Küche.",
+     "ar": "تستيقظ ليلى وتذهب إلى المطبخ."
+    },
+    {
+     "start": 10.57,
+     "end": 15.53,
+     "de": "Die Küche ist klein und warm. Das Fenster ist offen.",
+     "ar": "المطبخ صغير ودافئ. النافذة مفتوحة."
+    },
+    {
+     "start": 15.98,
+     "end": 18.16,
+     "de": "Sie hört die Vögel im Hof.",
+     "ar": "تسمع العصافير في الفناء."
+    },
+    {
+     "start": 18.86,
+     "end": 23.33,
+     "de": "Sie macht Kaffee. Das Wasser wird heiß, und es riecht gut.",
+     "ar": "تُعِدّ القهوة. يصبح الماء ساخناً، والرائحة طيبة."
+    },
+    {
+     "start": 23.78,
+     "end": 26.14,
+     "de": "Sie nimmt eine Tasse aus dem Schrank.",
+     "ar": "تأخذ فنجاناً من الخزانة."
+    },
+    {
+     "start": 26.59,
+     "end": 29.25,
+     "de": "Die Tasse ist alt, aber schön.",
+     "ar": "الفنجان قديم لكنه جميل."
+    },
+    {
+     "start": 29.7,
+     "end": 33.51,
+     "de": "Leila sitzt am Tisch und trinkt langsam.",
+     "ar": "تجلس ليلى عند الطاولة وتشرب ببطء."
+    },
+    {
+     "start": 34.21,
+     "end": 37.58,
+     "de": "Draußen fährt ein Bus. Ein Hund bellt.",
+     "ar": "في الخارج يمرّ حافلة. ينبح كلب."
+    },
+    {
+     "start": 38.03,
+     "end": 41.68,
+     "de": "Sie denkt an den Tag. Sie hat viel zu tun.",
+     "ar": "تفكّر في اليوم. لديها عمل كثير."
+    },
+    {
+     "start": 42.13,
+     "end": 46.25,
+     "de": "Aber jetzt ist noch Zeit. Nur sie und der Kaffee.",
+     "ar": "لكن الآن ما زال هناك وقت. هي فقط والقهوة."
+    },
+    {
+     "start": 46.7,
+     "end": 51.14,
+     "de": "Nach zehn Minuten steht sie auf. Sie ist zufrieden.",
+     "ar": "بعد عشر دقائق تقف. هي راضية."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "im-bus",
+   "title_de": "Im Bus",
+   "title_ar": "في الحافلة",
+   "kicker_ar": "قصة قصيرة · A1",
+   "level": "A1",
+   "duration_s": 55.28,
+   "video": "assets/film/im-bus.mp4",
+   "cover": "assets/img/stories/im-bus.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Amir steht an der Haltestelle. Es ist kalt und es regnet. Er wartet auf den Bus Nummer sieben. Die Haltestelle ist voll. Viele Menschen wollen zur Arbeit. Endlich kommt der Bus. Er ist alt und laut. Amir steigt ein und sucht einen Platz. Hinten ist ein Platz frei. Er sitzt am Fenster. Neben ihm sitzt eine Frau. Sie hat eine große Tasche. Die Tasche ist offen. Ein Apfel fällt auf den Boden. Amir nimmt den Apfel und gibt ihn der Frau. Die Frau lächelt. Danke, sagt sie. Der Bus fährt weiter. Amir sieht aus dem Fenster. Um acht Uhr ist er da. Die Schule beginnt.",
+   "translation_ar": "يقف أمير في الموقف. الجو بارد وتنزل الأمطار. ينتظر الحافلة رقم سبعة. الموقف ممتلئ. أناس كثيرون يريدون الذهاب إلى العمل. أخيراً تأتي الحافلة. هي قديمة وصاخبة. يصعد أمير ويبحث عن مقعد. في الخلف مقعد فارغ. يجلس عند النافذة. بجانبه تجلس امرأة. لديها حقيبة كبيرة. الحقيبة مفتوحة. تسقط تفاحة على الأرض. يأخذ أمير التفاحة ويعطيها للمرأة. تبتسم المرأة. تقول: شكراً. تمضي الحافلة. ينظر أمير من النافذة. في الثامنة يصل. تبدأ المدرسة.",
+   "vocab": [
+    {
+     "de": "der Bus",
+     "ar": "الحافلة",
+     "pl": "die Busse",
+     "ex": "Der Bus kommt in fünf Minuten.",
+     "exAr": "تأتي الحافلة بعد خمس دقائق."
+    },
+    {
+     "de": "die Haltestelle",
+     "ar": "موقف الحافلة",
+     "pl": "die Haltestellen",
+     "ex": "Ich warte an der Haltestelle.",
+     "exAr": "أنتظر في الموقف."
+    },
+    {
+     "de": "der Platz",
+     "ar": "المقعد",
+     "pl": "die Plätze",
+     "ex": "Der Platz ist frei.",
+     "exAr": "المقعد فارغ."
+    },
+    {
+     "de": "die Tasche",
+     "ar": "الحقيبة",
+     "pl": "die Taschen",
+     "ex": "Meine Tasche ist schwer.",
+     "exAr": "حقيبتي ثقيلة."
+    },
+    {
+     "de": "einsteigen",
+     "ar": "يصعد",
+     "pl": "steigt ein, stieg ein, ist eingestiegen",
+     "ex": "Wir steigen jetzt ein.",
+     "exAr": "نصعد الآن."
+    },
+    {
+     "de": "warten",
+     "ar": "ينتظر",
+     "pl": "wartet, wartete, hat gewartet",
+     "ex": "Er wartet auf den Bus.",
+     "exAr": "هو ينتظر الحافلة."
+    },
+    {
+     "de": "die Schule",
+     "ar": "المدرسة",
+     "pl": "die Schulen",
+     "ex": "Die Schule ist nicht weit.",
+     "exAr": "المدرسة ليست بعيدة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.81,
+     "de": "Amir steht an der Haltestelle. Es ist kalt und es regnet.",
+     "ar": "يقف أمير في الموقف. الجو بارد وتنزل الأمطار."
+    },
+    {
+     "start": 7.26,
+     "end": 9.51,
+     "de": "Er wartet auf den Bus Nummer sieben.",
+     "ar": "ينتظر الحافلة رقم سبعة."
+    },
+    {
+     "start": 9.96,
+     "end": 13.96,
+     "de": "Die Haltestelle ist voll. Viele Menschen wollen zur Arbeit.",
+     "ar": "الموقف ممتلئ. أناس كثيرون يريدون الذهاب إلى العمل."
+    },
+    {
+     "start": 14.41,
+     "end": 18.58,
+     "de": "Endlich kommt der Bus. Er ist alt und laut.",
+     "ar": "أخيراً تأتي الحافلة. هي قديمة وصاخبة."
+    },
+    {
+     "start": 19.28,
+     "end": 22.57,
+     "de": "Amir steigt ein und sucht einen Platz.",
+     "ar": "يصعد أمير ويبحث عن مقعد."
+    },
+    {
+     "start": 23.02,
+     "end": 27.15,
+     "de": "Hinten ist ein Platz frei. Er sitzt am Fenster.",
+     "ar": "في الخلف مقعد فارغ. يجلس عند النافذة."
+    },
+    {
+     "start": 27.6,
+     "end": 31.55,
+     "de": "Neben ihm sitzt eine Frau. Sie hat eine große Tasche.",
+     "ar": "بجانبه تجلس امرأة. لديها حقيبة كبيرة."
+    },
+    {
+     "start": 32.0,
+     "end": 36.43,
+     "de": "Die Tasche ist offen. Ein Apfel fällt auf den Boden.",
+     "ar": "الحقيبة مفتوحة. تسقط تفاحة على الأرض."
+    },
+    {
+     "start": 37.13,
+     "end": 40.14,
+     "de": "Amir nimmt den Apfel und gibt ihn der Frau.",
+     "ar": "يأخذ أمير التفاحة ويعطيها للمرأة."
+    },
+    {
+     "start": 40.59,
+     "end": 44.07,
+     "de": "Die Frau lächelt. Danke, sagt sie.",
+     "ar": "تبتسم المرأة. تقول: شكراً."
+    },
+    {
+     "start": 44.52,
+     "end": 48.6,
+     "de": "Der Bus fährt weiter. Amir sieht aus dem Fenster.",
+     "ar": "تمضي الحافلة. ينظر أمير من النافذة."
+    },
+    {
+     "start": 49.05,
+     "end": 52.59,
+     "de": "Um acht Uhr ist er da. Die Schule beginnt.",
+     "ar": "في الثامنة يصل. تبدأ المدرسة."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-regenschirm",
+   "title_de": "Der Regenschirm",
+   "title_ar": "المظلة",
+   "kicker_ar": "قصة قصيرة · A1",
+   "level": "A1",
+   "duration_s": 59.861,
+   "video": "assets/film/der-regenschirm.mp4",
+   "cover": "assets/img/stories/der-regenschirm.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Es ist Montag. Um fünf Uhr regnet es stark. Tom steht am Eingang der Bibliothek. Er hat keinen Regenschirm. Er wartet zehn Minuten. Der Regen wird stärker. Eine Frau kommt aus dem Gebäude. Sie hat einen blauen Schirm. Sie sieht Tom und bleibt stehen. Sie fragt: Brauchen Sie einen Schirm? Tom sagt: Ja, aber ich bin bald wieder da. Die Frau gibt ihm den Schirm. Ich wohne hier, sagt sie. Bringen Sie ihn morgen zurück. Tom geht nach Hause. Seine Jacke ist trocken. Am Dienstag bringt er den Schirm zurück. Die Frau wartet am Eingang. Sie trinken zusammen einen Kaffee. Zwanzig Minuten. Am Freitag gehen sie zusammen ins Kino. Es regnet nicht.",
+   "translation_ar": "إنه يوم الاثنين. في الخامسة تمطر بغزارة. يقف توم عند مدخل المكتبة. ليس عنده مظلة. ينتظر عشر دقائق. تشتد الأمطار. تخرج امرأة من المبنى. عندها مظلة زرقاء. ترى توم وتتوقف. تسأل: هل تحتاج مظلة؟ يقول توم: نعم، لكنني سأعود قريباً. تعطيه المرأة المظلة. تقول: أسكن هنا. أعِدها غداً. يذهب توم إلى البيت. معطفه جاف. يوم الثلاثاء يعيد المظلة. تنتظر المرأة عند المدخل. يشربان القهوة معاً. عشرين دقيقة. يوم الجمعة يذهبان معاً إلى السينما. لا تمطر.",
+   "vocab": [
+    {
+     "de": "der Regenschirm",
+     "ar": "المظلة",
+     "pl": "die Regenschirme",
+     "ex": "Ich habe keinen Regenschirm.",
+     "exAr": "ليس عندي مظلة."
+    },
+    {
+     "de": "regnen",
+     "ar": "تمطر",
+     "pl": "es regnet, es regnete, es hat geregnet",
+     "ex": "Es regnet stark.",
+     "exAr": "تمطر بغزارة."
+    },
+    {
+     "de": "nass",
+     "ar": "مبتل",
+     "pl": "—",
+     "ex": "Meine Jacke ist nass.",
+     "exAr": "معطفي مبتل."
+    },
+    {
+     "de": "leihen",
+     "ar": "يعير",
+     "pl": "leiht, lieh, hat geliehen",
+     "ex": "Kannst du mir deinen Schirm leihen?",
+     "exAr": "هل تعيرني مظلتك؟"
+    },
+    {
+     "de": "warten",
+     "ar": "ينتظر",
+     "pl": "wartet, wartete, hat gewartet",
+     "ex": "Wir warten hier.",
+     "exAr": "ننتظر هنا."
+    },
+    {
+     "de": "der Eingang",
+     "ar": "المدخل",
+     "pl": "die Eingänge",
+     "ex": "Er steht am Eingang.",
+     "exAr": "يقف عند المدخل."
+    },
+    {
+     "de": "zurückbringen",
+     "ar": "يعيد",
+     "pl": "bringt zurück, brachte zurück, hat zurückgebracht",
+     "ex": "Ich bringe ihn morgen zurück.",
+     "exAr": "أعيدها غداً."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 7.12,
+     "de": "Es ist Montag. Um fünf Uhr regnet es stark.",
+     "ar": "إنه يوم الاثنين. في الخامسة تمطر بغزارة."
+    },
+    {
+     "start": 7.57,
+     "end": 13.05,
+     "de": "Tom steht am Eingang der Bibliothek. Er hat keinen Regenschirm.",
+     "ar": "يقف توم عند مدخل المكتبة. ليس عنده مظلة."
+    },
+    {
+     "start": 13.5,
+     "end": 17.11,
+     "de": "Er wartet zehn Minuten. Der Regen wird stärker.",
+     "ar": "ينتظر عشر دقائق. تشتد الأمطار."
+    },
+    {
+     "start": 17.56,
+     "end": 21.94,
+     "de": "Eine Frau kommt aus dem Gebäude. Sie hat einen blauen Schirm.",
+     "ar": "تخرج امرأة من المبنى. عندها مظلة زرقاء."
+    },
+    {
+     "start": 22.64,
+     "end": 24.97,
+     "de": "Sie sieht Tom und bleibt stehen.",
+     "ar": "ترى توم وتتوقف."
+    },
+    {
+     "start": 25.42,
+     "end": 27.84,
+     "de": "Sie fragt: Brauchen Sie einen Schirm?",
+     "ar": "تسأل: هل تحتاج مظلة؟"
+    },
+    {
+     "start": 28.29,
+     "end": 31.76,
+     "de": "Tom sagt: Ja, aber ich bin bald wieder da.",
+     "ar": "يقول توم: نعم، لكنني سأعود قريباً."
+    },
+    {
+     "start": 32.21,
+     "end": 37.94,
+     "de": "Die Frau gibt ihm den Schirm. Ich wohne hier, sagt sie. Bringen Sie ihn morgen zurück.",
+     "ar": "تعطيه المرأة المظلة. تقول: أسكن هنا. أعِدها غداً."
+    },
+    {
+     "start": 38.64,
+     "end": 42.19,
+     "de": "Tom geht nach Hause. Seine Jacke ist trocken.",
+     "ar": "يذهب توم إلى البيت. معطفه جاف."
+    },
+    {
+     "start": 42.64,
+     "end": 47.05,
+     "de": "Am Dienstag bringt er den Schirm zurück. Die Frau wartet am Eingang.",
+     "ar": "يوم الثلاثاء يعيد المظلة. تنتظر المرأة عند المدخل."
+    },
+    {
+     "start": 47.5,
+     "end": 51.97,
+     "de": "Sie trinken zusammen einen Kaffee. Zwanzig Minuten.",
+     "ar": "يشربان القهوة معاً. عشرين دقيقة."
+    },
+    {
+     "start": 52.42,
+     "end": 57.16,
+     "de": "Am Freitag gehen sie zusammen ins Kino. Es regnet nicht.",
+     "ar": "يوم الجمعة يذهبان معاً إلى السينما. لا تمطر."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-handschuh-im-schnee",
+   "title_de": "Der Handschuh im Schnee",
+   "title_ar": "القفاز في الثلج",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 66.28,
+   "video": "assets/film/der-handschuh-im-schnee.mp4",
+   "cover": "assets/img/stories/der-handschuh-im-schnee.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Am Dienstag schneite es den ganzen Tag. Marta ging um vier Uhr nach Hause. Sie hatte es eilig. Auf der Straße war viel Schnee. Die Kinder spielten. Zu Hause zog Marta die Jacke aus und sah ihre Hände an. Ein Handschuh war weg. Sie suchte in den Taschen, unter dem Tisch, im Flur. Nichts. Der Handschuh war ein Geschenk von ihrer Mutter. Es war kalt, aber Marta ging zurück auf die Straße. Sie ging langsam und sah auf den Boden. Vor der Bäckerei sah sie etwas Kleines und Blaues im Schnee. Ein Junge hielt den Handschuh in der Hand. Ich habe ihn gefunden, sagte er. Ich habe gewartet. Marta lächelte und gab ihm ein Brot aus der Tüte. Sie ging nach Hause. Der Handschuh war warm.",
+   "translation_ar": "يوم الثلاثاء ثلج طوال النهار. عادت مارتا إلى البيت في الرابعة. كانت مستعجلة. كان الثلج كثيراً في الشارع. كان الأطفال يلعبون. في البيت خلعت مارتا معطفها ونظرت إلى يديها. كان أحد القفازين قد ضاع. بحثت في الجيوب، تحت الطاولة، في المدخل. لا شيء. كان القفاز هدية من أمها. كان الجو بارداً، لكن مارتا عادت إلى الشارع. كانت تسير ببطء وتنظر إلى الأرض. أمام المخبزة رأت شيئاً صغيراً أزرق في الثلج. كان صبيّ يمسك القفاز في يده. قال: أنا وجدته. كنت أنتظر. ابتسمت مارتا وأعطته رغيفاً من الكيس. عادت إلى البيت. كان القفاز دافئاً.",
+   "vocab": [
+    {
+     "de": "der Handschuh",
+     "ar": "القفاز",
+     "pl": "die Handschuhe",
+     "ex": "Ich habe meinen Handschuh verloren.",
+     "exAr": "أضعت قفازي."
+    },
+    {
+     "de": "verlieren",
+     "ar": "يفقد",
+     "pl": "verliert, verlor, hat verloren",
+     "ex": "Sie verliert oft ihre Sachen.",
+     "exAr": "هي تفقد أشياءها كثيراً."
+    },
+    {
+     "de": "suchen",
+     "ar": "يبحث",
+     "pl": "sucht, suchte, hat gesucht",
+     "ex": "Wir suchen den Weg.",
+     "exAr": "نبحث عن الطريق."
+    },
+    {
+     "de": "finden",
+     "ar": "يجد",
+     "pl": "findet, fand, hat gefunden",
+     "ex": "Ich finde meine Schlüssel nicht.",
+     "exAr": "لا أجد مفاتيحي."
+    },
+    {
+     "de": "die Kälte",
+     "ar": "البرد",
+     "pl": "—",
+     "ex": "Die Kälte ist stark.",
+     "exAr": "البرد شديد."
+    },
+    {
+     "de": "zurückgehen",
+     "ar": "يعود",
+     "pl": "geht zurück, ging zurück, ist zurückgegangen",
+     "ex": "Er geht langsam zurück.",
+     "exAr": "يعود ببطء."
+    },
+    {
+     "de": "glücklich",
+     "ar": "سعيد",
+     "pl": "—",
+     "ex": "Sie war sehr glücklich.",
+     "exAr": "كانت سعيدة جداً."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.07,
+     "de": "Am Dienstag schneite es den ganzen Tag.",
+     "ar": "يوم الثلاثاء ثلج طوال النهار."
+    },
+    {
+     "start": 6.52,
+     "end": 11.18,
+     "de": "Marta ging um vier Uhr nach Hause. Sie hatte es eilig.",
+     "ar": "عادت مارتا إلى البيت في الرابعة. كانت مستعجلة."
+    },
+    {
+     "start": 11.63,
+     "end": 16.37,
+     "de": "Auf der Straße war viel Schnee. Die Kinder spielten.",
+     "ar": "كان الثلج كثيراً في الشارع. كان الأطفال يلعبون."
+    },
+    {
+     "start": 16.82,
+     "end": 21.44,
+     "de": "Zu Hause zog Marta die Jacke aus und sah ihre Hände an.",
+     "ar": "في البيت خلعت مارتا معطفها ونظرت إلى يديها."
+    },
+    {
+     "start": 22.14,
+     "end": 23.65,
+     "de": "Ein Handschuh war weg.",
+     "ar": "كان أحد القفازين قد ضاع."
+    },
+    {
+     "start": 24.1,
+     "end": 30.31,
+     "de": "Sie suchte in den Taschen, unter dem Tisch, im Flur. Nichts.",
+     "ar": "بحثت في الجيوب، تحت الطاولة، في المدخل. لا شيء."
+    },
+    {
+     "start": 30.76,
+     "end": 33.94,
+     "de": "Der Handschuh war ein Geschenk von ihrer Mutter.",
+     "ar": "كان القفاز هدية من أمها."
+    },
+    {
+     "start": 34.39,
+     "end": 38.13,
+     "de": "Es war kalt, aber Marta ging zurück auf die Straße.",
+     "ar": "كان الجو بارداً، لكن مارتا عادت إلى الشارع."
+    },
+    {
+     "start": 38.83,
+     "end": 41.98,
+     "de": "Sie ging langsam und sah auf den Boden.",
+     "ar": "كانت تسير ببطء وتنظر إلى الأرض."
+    },
+    {
+     "start": 42.43,
+     "end": 47.81,
+     "de": "Vor der Bäckerei sah sie etwas Kleines und Blaues im Schnee.",
+     "ar": "أمام المخبزة رأت شيئاً صغيراً أزرق في الثلج."
+    },
+    {
+     "start": 48.26,
+     "end": 50.75,
+     "de": "Ein Junge hielt den Handschuh in der Hand.",
+     "ar": "كان صبيّ يمسك القفاز في يده."
+    },
+    {
+     "start": 51.2,
+     "end": 55.56,
+     "de": "Ich habe ihn gefunden, sagte er. Ich habe gewartet.",
+     "ar": "قال: أنا وجدته. كنت أنتظر."
+    },
+    {
+     "start": 56.26,
+     "end": 59.6,
+     "de": "Marta lächelte und gab ihm ein Brot aus der Tüte.",
+     "ar": "ابتسمت مارتا وأعطته رغيفاً من الكيس."
+    },
+    {
+     "start": 60.05,
+     "end": 63.85,
+     "de": "Sie ging nach Hause. Der Handschuh war warm.",
+     "ar": "عادت إلى البيت. كان القفاز دافئاً."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-markt-am-samstag",
+   "title_de": "Der Markt am Samstag",
+   "title_ar": "السوق يوم السبت",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 60.4,
+   "video": "assets/film/der-markt-am-samstag.mp4",
+   "cover": "assets/img/stories/der-markt-am-samstag.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Jeden Samstag geht Herr Ostrowski auf den Markt. Er geht früh, wenn es noch ruhig ist. Auf dem Platz stehen viele kleine Stände. Ein alter Mann verkauft Äpfel aus seinem Garten. Die Äpfel sind nicht schön, aber sie riechen gut. Der Mann sagt: Probieren Sie einen. Herr Ostrowski probiert und nickt. Er kauft zwei Kilo. Der Preis ist kleiner als im Supermarkt. Danach geht er zum Stand mit dem Brot. Die Frau dort kennt ihn seit zehn Jahren. Sie sprechen über das Wetter, über die Kinder, über die Stadt. Ein Gespräch von drei Minuten, aber es ist wichtig. Zu Hause macht Herr Ostrowski einen Apfelkuchen. Das Rezept ist von seiner Mutter. Er kann es ohne Papier.",
+   "translation_ar": "كل يوم سبت يذهب السيد أوستروفسكي إلى السوق. يذهب مبكراً، حين يكون المكان ما زال هادئاً. في الساحة تقف أكشاك صغيرة كثيرة. رجل مسنّ يبيع تفاحاً من حديقته. التفاح ليس جميل الشكل، لكن رائحته طيبة. يقول الرجل: تذوّق واحداً. يتذوق السيد أوستروفسكي ويومئ برأسه. يشتري كيلوغرامين. السعر أقل من السوق الكبير. بعد ذلك يذهب إلى كشك الخبز. المرأة هناك تعرفه منذ عشر سنوات. يتحدثان عن الطقس، عن الأولاد، عن المدينة. حديث من ثلاث دقائق، لكنه مهم. في البيت يعدّ السيد أوستروفسكي كعكة التفاح. الوصفة من أمه. يستطيع إعدادها من دون ورقة.",
+   "vocab": [
+    {
+     "de": "der Markt",
+     "ar": "السوق",
+     "pl": "die Märkte",
+     "ex": "Der Markt ist am Samstag.",
+     "exAr": "السوق يوم السبت."
+    },
+    {
+     "de": "der Verkäufer",
+     "ar": "البائع",
+     "pl": "die Verkäufer",
+     "ex": "Der Verkäufer ist freundlich.",
+     "exAr": "البائع ودود."
+    },
+    {
+     "de": "probieren",
+     "ar": "يتذوق",
+     "pl": "probiert, probierte, hat probiert",
+     "ex": "Möchten Sie probieren?",
+     "exAr": "هل تريد أن تتذوق؟"
+    },
+    {
+     "de": "der Preis",
+     "ar": "السعر",
+     "pl": "die Preise",
+     "ex": "Der Preis ist gut.",
+     "exAr": "السعر مناسب."
+    },
+    {
+     "de": "frisch",
+     "ar": "طازج",
+     "pl": "—",
+     "ex": "Das Obst ist frisch.",
+     "exAr": "الفاكهة طازجة."
+    },
+    {
+     "de": "kaufen",
+     "ar": "يشتري",
+     "pl": "kauft, kaufte, hat gekauft",
+     "ex": "Ich kaufe nur ein Kilo.",
+     "exAr": "أشتري كيلوغراماً واحداً فقط."
+    },
+    {
+     "de": "das Gespräch",
+     "ar": "الحديث",
+     "pl": "die Gespräche",
+     "ex": "Wir hatten ein gutes Gespräch.",
+     "exAr": "كان بيننا حديث جيد."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.13,
+     "de": "Jeden Samstag geht Herr Ostrowski auf den Markt.",
+     "ar": "كل يوم سبت يذهب السيد أوستروفسكي إلى السوق."
+    },
+    {
+     "start": 6.58,
+     "end": 9.34,
+     "de": "Er geht früh, wenn es noch ruhig ist.",
+     "ar": "يذهب مبكراً، حين يكون المكان ما زال هادئاً."
+    },
+    {
+     "start": 9.79,
+     "end": 12.61,
+     "de": "Auf dem Platz stehen viele kleine Stände.",
+     "ar": "في الساحة تقف أكشاك صغيرة كثيرة."
+    },
+    {
+     "start": 13.06,
+     "end": 16.42,
+     "de": "Ein alter Mann verkauft Äpfel aus seinem Garten.",
+     "ar": "رجل مسنّ يبيع تفاحاً من حديقته."
+    },
+    {
+     "start": 17.12,
+     "end": 21.28,
+     "de": "Die Äpfel sind nicht schön, aber sie riechen gut.",
+     "ar": "التفاح ليس جميل الشكل، لكن رائحته طيبة."
+    },
+    {
+     "start": 21.73,
+     "end": 24.38,
+     "de": "Der Mann sagt: Probieren Sie einen.",
+     "ar": "يقول الرجل: تذوّق واحداً."
+    },
+    {
+     "start": 24.83,
+     "end": 29.61,
+     "de": "Herr Ostrowski probiert und nickt. Er kauft zwei Kilo.",
+     "ar": "يتذوق السيد أوستروفسكي ويومئ برأسه. يشتري كيلوغرامين."
+    },
+    {
+     "start": 30.06,
+     "end": 32.82,
+     "de": "Der Preis ist kleiner als im Supermarkt.",
+     "ar": "السعر أقل من السوق الكبير."
+    },
+    {
+     "start": 33.52,
+     "end": 36.31,
+     "de": "Danach geht er zum Stand mit dem Brot.",
+     "ar": "بعد ذلك يذهب إلى كشك الخبز."
+    },
+    {
+     "start": 36.76,
+     "end": 39.55,
+     "de": "Die Frau dort kennt ihn seit zehn Jahren.",
+     "ar": "المرأة هناك تعرفه منذ عشر سنوات."
+    },
+    {
+     "start": 40.01,
+     "end": 44.66,
+     "de": "Sie sprechen über das Wetter, über die Kinder, über die Stadt.",
+     "ar": "يتحدثان عن الطقس، عن الأولاد، عن المدينة."
+    },
+    {
+     "start": 45.11,
+     "end": 49.11,
+     "de": "Ein Gespräch von drei Minuten, aber es ist wichtig.",
+     "ar": "حديث من ثلاث دقائق، لكنه مهم."
+    },
+    {
+     "start": 49.81,
+     "end": 53.37,
+     "de": "Zu Hause macht Herr Ostrowski einen Apfelkuchen.",
+     "ar": "في البيت يعدّ السيد أوستروفسكي كعكة التفاح."
+    },
+    {
+     "start": 53.81,
+     "end": 57.97,
+     "de": "Das Rezept ist von seiner Mutter. Er kann es ohne Papier.",
+     "ar": "الوصفة من أمه. يستطيع إعدادها من دون ورقة."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-umzug",
+   "title_de": "Der Umzug",
+   "title_ar": "الانتقال إلى بيت جديد",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 70.48,
+   "video": "assets/film/der-umzug.mp4",
+   "cover": "assets/img/stories/der-umzug.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Am ersten Mai zogen Nina und Paul in eine neue Wohnung. Die alte Wohnung war klein, aber sie lag im Zentrum. Die neue ist größer und hat einen Balkon. Am Morgen kamen zwei Freunde mit einem Auto. Sie trugen die Kisten die Treppe hinunter. Es waren zweiundzwanzig. Eine Kiste war besonders schwer. Sie gehörte Nina. Darin waren die Bücher aus ihrer Kindheit. Paul sagte: Diese Kiste tragen wir zuletzt. Am Nachmittag war die Wohnung voll mit Kisten. Sie aßen Brot und Käse auf dem Boden, weil die Stühle noch im Auto waren. Um acht Uhr klopfte jemand. Die Nachbarin von unten brachte Suppe. Sie sagte: Willkommen im Haus. Und dann ging sie wieder. Am Abend waren Nina und Paul sehr müde, aber sie waren nicht allein. In der Nacht hörten sie die Stadt, und sie schliefen gut.",
+   "translation_ar": "في الأول من مايو انتقلت نينا وبول إلى شقة جديدة. كانت الشقة القديمة صغيرة، لكنها في المركز. الجديدة أكبر وفيها شرفة. في الصباح جاء صديقان بسيارة. حملا الصناديق ونزلا بها السلالم. كانت اثنين وعشرين صندوقاً. كان أحد الصناديق ثقيلاً جداً. كان لها. فيه كتب من طفولتها. قال بول: هذا الصندوق نحمله في النهاية. بعد الظهر كانت الشقة مليئة بالصناديق. أكلا الخبز والجبن على الأرض، لأن الكراسي كانت ما زالت في السيارة. في الثامنة طرق أحدهم الباب. جاءت الجارة من الطابق الأسفل بالحساء. قالت: أهلاً بكما في البناية. ثم عادت إلى شقتها. في المساء كانت نينا وبول متعبين جداً، لكنهما لم يكونا وحدهما. في الليل سمعا صوت المدينة، وناما جيداً.",
+   "vocab": [
+    {
+     "de": "der Umzug",
+     "ar": "الانتقال",
+     "pl": "die Umzüge",
+     "ex": "Der Umzug war anstrengend.",
+     "exAr": "كان الانتقال متعباً."
+    },
+    {
+     "de": "die Kiste",
+     "ar": "الصندوق",
+     "pl": "die Kisten",
+     "ex": "Die Kisten sind schwer.",
+     "exAr": "الصناديق ثقيلة."
+    },
+    {
+     "de": "tragen",
+     "ar": "يحمل",
+     "pl": "trägt, trug, hat getragen",
+     "ex": "Wir tragen alles nach oben.",
+     "exAr": "نحمل كل شيء إلى الأعلى."
+    },
+    {
+     "de": "einpacken",
+     "ar": "يحزم",
+     "pl": "packt ein, packte ein, hat eingepackt",
+     "ex": "Ich habe die Bücher eingepackt.",
+     "exAr": "حزمت الكتب."
+    },
+    {
+     "de": "die Nachbarn",
+     "ar": "الجيران",
+     "pl": "—",
+     "ex": "Die Nachbarn sind freundlich.",
+     "exAr": "الجيران ودودون."
+    },
+    {
+     "de": "müde",
+     "ar": "متعب",
+     "pl": "—",
+     "ex": "Am Abend waren wir müde.",
+     "exAr": "في المساء كنا متعبين."
+    },
+    {
+     "de": "gehören",
+     "ar": "يعود إلى",
+     "pl": "gehört, gehörte, hat gehört",
+     "ex": "Diese Kiste gehört mir.",
+     "exAr": "هذا الصندوق لي."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 7.27,
+     "de": "Am ersten Mai zogen Nina und Paul in eine neue Wohnung.",
+     "ar": "في الأول من مايو انتقلت نينا وبول إلى شقة جديدة."
+    },
+    {
+     "start": 7.72,
+     "end": 12.05,
+     "de": "Die alte Wohnung war klein, aber sie lag im Zentrum.",
+     "ar": "كانت الشقة القديمة صغيرة، لكنها في المركز."
+    },
+    {
+     "start": 12.5,
+     "end": 15.9,
+     "de": "Die neue ist größer und hat einen Balkon.",
+     "ar": "الجديدة أكبر وفيها شرفة."
+    },
+    {
+     "start": 16.36,
+     "end": 19.47,
+     "de": "Am Morgen kamen zwei Freunde mit einem Auto.",
+     "ar": "في الصباح جاء صديقان بسيارة."
+    },
+    {
+     "start": 20.17,
+     "end": 25.17,
+     "de": "Sie trugen die Kisten die Treppe hinunter. Es waren zweiundzwanzig.",
+     "ar": "حملا الصناديق ونزلا بها السلالم. كانت اثنين وعشرين صندوقاً."
+    },
+    {
+     "start": 25.62,
+     "end": 30.01,
+     "de": "Eine Kiste war besonders schwer. Sie gehörte Nina.",
+     "ar": "كان أحد الصناديق ثقيلاً جداً. كان لها."
+    },
+    {
+     "start": 30.46,
+     "end": 32.93,
+     "de": "Darin waren die Bücher aus ihrer Kindheit.",
+     "ar": "فيه كتب من طفولتها."
+    },
+    {
+     "start": 33.38,
+     "end": 37.5,
+     "de": "Paul sagte: Diese Kiste tragen wir zuletzt.",
+     "ar": "قال بول: هذا الصندوق نحمله في النهاية."
+    },
+    {
+     "start": 38.2,
+     "end": 41.51,
+     "de": "Am Nachmittag war die Wohnung voll mit Kisten.",
+     "ar": "بعد الظهر كانت الشقة مليئة بالصناديق."
+    },
+    {
+     "start": 41.95,
+     "end": 47.22,
+     "de": "Sie aßen Brot und Käse auf dem Boden, weil die Stühle noch im Auto waren.",
+     "ar": "أكلا الخبز والجبن على الأرض، لأن الكراسي كانت ما زالت في السيارة."
+    },
+    {
+     "start": 47.67,
+     "end": 52.62,
+     "de": "Um acht Uhr klopfte jemand. Die Nachbarin von unten brachte Suppe.",
+     "ar": "في الثامنة طرق أحدهم الباب. جاءت الجارة من الطابق الأسفل بالحساء."
+    },
+    {
+     "start": 53.07,
+     "end": 57.68,
+     "de": "Sie sagte: Willkommen im Haus. Und dann ging sie wieder.",
+     "ar": "قالت: أهلاً بكما في البناية. ثم عادت إلى شقتها."
+    },
+    {
+     "start": 58.38,
+     "end": 63.74,
+     "de": "Am Abend waren Nina und Paul sehr müde, aber sie waren nicht allein.",
+     "ar": "في المساء كانت نينا وبول متعبين جداً، لكنهما لم يكونا وحدهما."
+    },
+    {
+     "start": 64.19,
+     "end": 68.04,
+     "de": "In der Nacht hörten sie die Stadt, und sie schliefen gut.",
+     "ar": "في الليل سمعا صوت المدينة، وناما جيداً."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "die-fahrkarte",
+   "title_de": "Die Fahrkarte",
+   "title_ar": "تذكرة السفر",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 73.28,
+   "video": "assets/film/die-fahrkarte.mp4",
+   "cover": "assets/img/stories/die-fahrkarte.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Sofia fuhr am Freitag mit dem Zug nach Hamburg. Sie hatte die Fahrkarte am Morgen im Internet gekauft. Auf dem Handy hatte sie eine Nummer und einen Code. Nach einer Stunde kam der Schaffner. Sofia suchte die Fahrkarte auf dem Handy. Das Handy war leer. Sie sagte: Ich habe die Karte, aber mein Handy ist kaputt. Der Schaffner sah sie an und sagte nichts. Er glaubte ihr nicht. Das passierte oft. Sofia suchte in ihrer Tasche. Sie fand das Papier von der Buchhandlung. Auf dem Papier war der Code nicht, aber die Zeit und der Preis. Ein Mann im nächsten Platz sagte: Ich habe sie gesehen. Sie hat die Karte gezeigt. Der Schaffner sah den Mann an, dann Sofia. Er sagte: In Ordnung. Aber laden Sie das Handy. In Hamburg ging Sofia in ein Café und lud das Handy auf. Die Fahrkarte war da.",
+   "translation_ar": "سافرت صوفيا يوم الجمعة بالقطار إلى هامبورغ. كانت قد اشترت التذكرة صباحاً على الإنترنت. على هاتفها كان رقم ورمز. بعد ساعة جاء المراقب. بحثت صوفيا عن التذكرة على هاتفها. كان الهاتف فارغ البطارية. قالت: عندي التذكرة، لكن هاتفي تعطّل. نظر إليها المراقب ولم يقل شيئاً. لم يصدقها. كان ذلك يحدث كثيراً. بحثت صوفيا في حقيبتها. وجدت ورقة من المكتبة. لم يكن على الورقة الرمز، بل الوقت والسعر. قال رجل في المقعد المجاور: أنا رأيتها. لقد أرت التذكرة. نظر المراقب إلى الرجل، ثم إلى صوفيا. قال: حسناً. لكن اشحني هاتفك. في هامبورغ دخلت صوفيا مقهى وشحنت هاتفها. كانت التذكرة هناك.",
+   "vocab": [
+    {
+     "de": "die Fahrkarte",
+     "ar": "تذكرة السفر",
+     "pl": "die Fahrkarten",
+     "ex": "Ich habe meine Fahrkarte verloren.",
+     "exAr": "أضعت تذكرة سفري."
+    },
+    {
+     "de": "der Schaffner",
+     "ar": "المراقب في القطار",
+     "pl": "die Schaffner",
+     "ex": "Der Schaffner kam durch den Wagen.",
+     "exAr": "مرّ المراقب في العربة."
+    },
+    {
+     "de": "kontrollieren",
+     "ar": "يتحقق",
+     "pl": "kontrolliert, kontrollierte, hat kontrolliert",
+     "ex": "Er kontrolliert die Karten.",
+     "exAr": "يتحقق من التذاكر."
+    },
+    {
+     "de": "erklären",
+     "ar": "يشرح",
+     "pl": "erklärt, erklärte, hat erklärt",
+     "ex": "Sie erklärte ihm alles.",
+     "exAr": "شرحت له كل شيء."
+    },
+    {
+     "de": "glauben",
+     "ar": "يصدق",
+     "pl": "glaubt, glaubte, hat geglaubt",
+     "ex": "Er glaubte ihr nicht.",
+     "exAr": "لم يصدقها."
+    },
+    {
+     "de": "die Nummer",
+     "ar": "الرقم",
+     "pl": "die Nummern",
+     "ex": "Hast du die Nummer?",
+     "exAr": "هل عندك الرقم؟"
+    },
+    {
+     "de": "der Beweis",
+     "ar": "الدليل",
+     "pl": "die Beweise",
+     "ex": "Ein Foto ist ein Beweis.",
+     "exAr": "الصورة دليل."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.35,
+     "de": "Sofia fuhr am Freitag mit dem Zug nach Hamburg.",
+     "ar": "سافرت صوفيا يوم الجمعة بالقطار إلى هامبورغ."
+    },
+    {
+     "start": 6.8,
+     "end": 10.24,
+     "de": "Sie hatte die Fahrkarte am Morgen im Internet gekauft.",
+     "ar": "كانت قد اشترت التذكرة صباحاً على الإنترنت."
+    },
+    {
+     "start": 10.69,
+     "end": 14.66,
+     "de": "Auf dem Handy hatte sie eine Nummer und einen Code.",
+     "ar": "على هاتفها كان رقم ورمز."
+    },
+    {
+     "start": 15.11,
+     "end": 17.1,
+     "de": "Nach einer Stunde kam der Schaffner.",
+     "ar": "بعد ساعة جاء المراقب."
+    },
+    {
+     "start": 17.8,
+     "end": 23.45,
+     "de": "Sofia suchte die Fahrkarte auf dem Handy. Das Handy war leer.",
+     "ar": "بحثت صوفيا عن التذكرة على هاتفها. كان الهاتف فارغ البطارية."
+    },
+    {
+     "start": 23.9,
+     "end": 28.73,
+     "de": "Sie sagte: Ich habe die Karte, aber mein Handy ist kaputt.",
+     "ar": "قالت: عندي التذكرة، لكن هاتفي تعطّل."
+    },
+    {
+     "start": 29.18,
+     "end": 32.55,
+     "de": "Der Schaffner sah sie an und sagte nichts.",
+     "ar": "نظر إليها المراقب ولم يقل شيئاً."
+    },
+    {
+     "start": 33.0,
+     "end": 36.59,
+     "de": "Er glaubte ihr nicht. Das passierte oft.",
+     "ar": "لم يصدقها. كان ذلك يحدث كثيراً."
+    },
+    {
+     "start": 37.29,
+     "end": 43.47,
+     "de": "Sofia suchte in ihrer Tasche. Sie fand das Papier von der Buchhandlung.",
+     "ar": "بحثت صوفيا في حقيبتها. وجدت ورقة من المكتبة."
+    },
+    {
+     "start": 43.92,
+     "end": 48.68,
+     "de": "Auf dem Papier war der Code nicht, aber die Zeit und der Preis.",
+     "ar": "لم يكن على الورقة الرمز، بل الوقت والسعر."
+    },
+    {
+     "start": 49.13,
+     "end": 54.39,
+     "de": "Ein Mann im nächsten Platz sagte: Ich habe sie gesehen. Sie hat die Karte gezeigt.",
+     "ar": "قال رجل في المقعد المجاور: أنا رأيتها. لقد أرت التذكرة."
+    },
+    {
+     "start": 54.84,
+     "end": 58.38,
+     "de": "Der Schaffner sah den Mann an, dann Sofia.",
+     "ar": "نظر المراقب إلى الرجل، ثم إلى صوفيا."
+    },
+    {
+     "start": 59.08,
+     "end": 62.87,
+     "de": "Er sagte: In Ordnung. Aber laden Sie das Handy.",
+     "ar": "قال: حسناً. لكن اشحني هاتفك."
+    },
+    {
+     "start": 63.32,
+     "end": 70.83,
+     "de": "In Hamburg ging Sofia in ein Café und lud das Handy auf. Die Fahrkarte war da.",
+     "ar": "في هامبورغ دخلت صوفيا مقهى وشحنت هاتفها. كانت التذكرة هناك."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "die-frau-im-dritten-stock",
+   "title_de": "Die Frau im dritten Stock",
+   "title_ar": "المرأة في الطابق الثالث",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 90.52,
+   "video": "assets/film/die-frau-im-dritten-stock.mp4",
+   "cover": "assets/img/stories/die-frau-im-dritten-stock.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Frau Keller wohnte seit vierzig Jahren im dritten Stock. Jeden Morgen um sieben ging sie zum Fenster und sah auf die Straße. Lange hielt ich das für eine Gewohnheit alter Menschen. Bis ich eines Tages bemerkte, dass sie nicht auf die Straße sah, sondern auf einen bestimmten Punkt. Dort stand jeden Morgen ein Mann mit einem grauen Mantel und wartete auf den Bus. Sie sah ihn an, und wenn der Bus kam, ging sie in die Küche. Im Winter wurde der Mann krank und kam zwei Wochen nicht. In diesen zwei Wochen blieb Frau Keller am Fenster stehen, bis es dunkel war. Ich fragte sie eines Abends, ob ich etwas für sie tun könne. Sie sagte lange nichts. Dann sagte sie: Er ist mein Bruder. Sie hatten sich vor dreißig Jahren gestritten, wegen eines Hauses, wegen eines Wortes. Und keiner hatte den ersten Schritt gemacht. Ich fragte sie, ob sie seine Adresse habe. Sie hatte sie, in einer Schachtel. Am nächsten Tag schrieb sie einen Brief. Es waren nur drei Sätze. Eine Woche später stand er im Hausflur. Mit dem grauen Mantel. Jetzt sehe ich sie morgens zu zweit am Fenster stehen.",
+   "translation_ar": "كانت السيدة كيلر تسكن منذ أربعين سنة في الطابق الثالث. كل صباح في السابعة كانت تذهب إلى النافذة وتنظر إلى الشارع. طويلاً اعتبرت ذلك عادة من عادات المسنّين. إلى أن لاحظت يوماً أنها لم تكن تنظر إلى الشارع، بل إلى نقطة محددة. هناك كان يقف كل صباح رجل بمعطف رمادي ينتظر الحافلة. كانت تنظر إليه، وحين تصل الحافلة تدخل إلى المطبخ. في الشتاء مرض الرجل ولم يأتِ أسبوعين. في هذين الأسبوعين بقيت السيدة كيلر عند النافذة حتى يظلم الجو. سألتها ذات مساء إن كان في إمكاني أن أفعل شيئاً لها. لم تقل شيئاً طويلاً. ثم قالت: هو أخي. تخاصما قبل ثلاثين سنة، بسبب بيت، وبسبب كلمة. ولم تخطُ أي منهما الخطوة الأولى. سألتها إن كانت تعرف عنوانه. كانت تعرفه، في صندوق. في اليوم التالي كتبت رسالة. لم تكن سوى ثلاث جمل. بعد أسبوع كان واقفاً في مدخل البناية. بمعطفه الرمادي. الآن أراهما في الصباح واقفين عند النافذة معاً.",
+   "vocab": [
+    {
+     "de": "der Stock",
+     "ar": "الطابق",
+     "pl": "die Stockwerke",
+     "ex": "Sie wohnt im dritten Stock.",
+     "exAr": "تسكن في الطابق الثالث."
+    },
+    {
+     "de": "auffallen",
+     "ar": "يلفت الانتباه",
+     "pl": "fällt auf, fiel auf, ist aufgefallen",
+     "ex": "Es fiel mir sofort auf.",
+     "exAr": "لفت انتباهي فوراً."
+    },
+    {
+     "de": "die Sorge",
+     "ar": "القلق",
+     "pl": "die Sorgen",
+     "ex": "Sie hatte Sorgen.",
+     "exAr": "كانت لديها مخاوف."
+    },
+    {
+     "de": "sich kümmern",
+     "ar": "يهتم",
+     "pl": "kümmert sich, kümmerte sich, hat sich gekümmert",
+     "ex": "Niemand kümmerte sich um ihn.",
+     "exAr": "لم يهتم به أحد."
+    },
+    {
+     "de": "die Gewohnheit",
+     "ar": "العادة",
+     "pl": "die Gewohnheiten",
+     "ex": "Es war eine Gewohnheit.",
+     "exAr": "كانت عادة."
+    },
+    {
+     "de": "merken",
+     "ar": "يلاحظ",
+     "pl": "merkt, merkte, hat gemerkt",
+     "ex": "Ich habe es nicht gemerkt.",
+     "exAr": "لم ألاحظ ذلك."
+    },
+    {
+     "de": "die Nachbarin",
+     "ar": "الجارة",
+     "pl": "die Nachbarinnen",
+     "ex": "Meine Nachbarin ist alt.",
+     "exAr": "جارتي مسنّة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.1,
+     "de": "Frau Keller wohnte seit vierzig Jahren im dritten Stock.",
+     "ar": "كانت السيدة كيلر تسكن منذ أربعين سنة في الطابق الثالث."
+    },
+    {
+     "start": 6.55,
+     "end": 11.44,
+     "de": "Jeden Morgen um sieben ging sie zum Fenster und sah auf die Straße.",
+     "ar": "كل صباح في السابعة كانت تذهب إلى النافذة وتنظر إلى الشارع."
+    },
+    {
+     "start": 11.89,
+     "end": 15.55,
+     "de": "Lange hielt ich das für eine Gewohnheit alter Menschen.",
+     "ar": "طويلاً اعتبرت ذلك عادة من عادات المسنّين."
+    },
+    {
+     "start": 16.0,
+     "end": 23.46,
+     "de": "Bis ich eines Tages bemerkte, dass sie nicht auf die Straße sah, sondern auf einen bestimmten Punkt.",
+     "ar": "إلى أن لاحظت يوماً أنها لم تكن تنظر إلى الشارع، بل إلى نقطة محددة."
+    },
+    {
+     "start": 24.16,
+     "end": 29.88,
+     "de": "Dort stand jeden Morgen ein Mann mit einem grauen Mantel und wartete auf den Bus.",
+     "ar": "هناك كان يقف كل صباح رجل بمعطف رمادي ينتظر الحافلة."
+    },
+    {
+     "start": 30.33,
+     "end": 35.62,
+     "de": "Sie sah ihn an, und wenn der Bus kam, ging sie in die Küche.",
+     "ar": "كانت تنظر إليه، وحين تصل الحافلة تدخل إلى المطبخ."
+    },
+    {
+     "start": 36.07,
+     "end": 40.34,
+     "de": "Im Winter wurde der Mann krank und kam zwei Wochen nicht.",
+     "ar": "في الشتاء مرض الرجل ولم يأتِ أسبوعين."
+    },
+    {
+     "start": 40.79,
+     "end": 45.56,
+     "de": "In diesen zwei Wochen blieb Frau Keller am Fenster stehen, bis es dunkel war.",
+     "ar": "في هذين الأسبوعين بقيت السيدة كيلر عند النافذة حتى يظلم الجو."
+    },
+    {
+     "start": 46.26,
+     "end": 49.78,
+     "de": "Ich fragte sie eines Abends, ob ich etwas für sie tun könne.",
+     "ar": "سألتها ذات مساء إن كان في إمكاني أن أفعل شيئاً لها."
+    },
+    {
+     "start": 50.23,
+     "end": 55.79,
+     "de": "Sie sagte lange nichts. Dann sagte sie: Er ist mein Bruder.",
+     "ar": "لم تقل شيئاً طويلاً. ثم قالت: هو أخي."
+    },
+    {
+     "start": 56.24,
+     "end": 63.0,
+     "de": "Sie hatten sich vor dreißig Jahren gestritten, wegen eines Hauses, wegen eines Wortes.",
+     "ar": "تخاصما قبل ثلاثين سنة، بسبب بيت، وبسبب كلمة."
+    },
+    {
+     "start": 63.45,
+     "end": 66.6,
+     "de": "Und keiner hatte den ersten Schritt gemacht.",
+     "ar": "ولم تخطُ أي منهما الخطوة الأولى."
+    },
+    {
+     "start": 67.3,
+     "end": 73.12,
+     "de": "Ich fragte sie, ob sie seine Adresse habe. Sie hatte sie, in einer Schachtel.",
+     "ar": "سألتها إن كانت تعرف عنوانه. كانت تعرفه، في صندوق."
+    },
+    {
+     "start": 73.57,
+     "end": 78.31,
+     "de": "Am nächsten Tag schrieb sie einen Brief. Es waren nur drei Sätze.",
+     "ar": "في اليوم التالي كتبت رسالة. لم تكن سوى ثلاث جمل."
+    },
+    {
+     "start": 78.75,
+     "end": 83.26,
+     "de": "Eine Woche später stand er im Hausflur. Mit dem grauen Mantel.",
+     "ar": "بعد أسبوع كان واقفاً في مدخل البناية. بمعطفه الرمادي."
+    },
+    {
+     "start": 83.71,
+     "end": 87.83,
+     "de": "Jetzt sehe ich sie morgens zu zweit am Fenster stehen.",
+     "ar": "الآن أراهما في الصباح واقفين عند النافذة معاً."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-brief-der-nie-ankam",
+   "title_de": "Der Brief, der nie ankam",
+   "title_ar": "الرسالة التي لم تصل",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 91.12,
+   "video": "assets/film/der-brief-der-nie-ankam.mp4",
+   "cover": "assets/img/stories/der-brief-der-nie-ankam.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Im Jahr 1998 schrieb Ilse einen Brief an ihren Vater. Sie schrieb ihn an einem Sonntag, drei Seiten, mit der Hand. Dann ging sie zur Post und schickte ihn ab. Er kam nie an. Oder er kam an, und ihr Vater antwortete nicht. Ilse wusste es nicht, und sie fragte nie. Vierzig Jahre später starb ihr Vater. In seiner Wohnung fand sie eine Schachtel mit ihren Schulzeugnissen, mit Fotos, mit einem kleinen Schlüssel. Der Schlüssel gehörte zu einer alten Kiste, die sie zuerst nicht öffnen konnte. In der Kiste lagen Briefe. Alle waren an sie gerichtet. Vierzig Jahre lang hatte er ihr geschrieben. Jede Woche. Und vierzig Jahre lang hatte er keinen einzigen abgeschickt. Der erste war vom neunten November 1998, drei Wochen nach ihrem Brief. Er begann mit dem Satz: Ich habe deinen Brief bekommen. Ilse saß die ganze Nacht auf dem Boden und las. Am Morgen war sie nicht traurig. Sie war erstaunt. Sie hatte geglaubt, das Schweigen habe vierzig Jahre gedauert. Es hatte nur einer nicht gewusst, was er sagen soll.",
+   "translation_ar": "في سنة 1998 كتبت إلزه رسالة إلى أبيها. كتبتها يوم أحد، ثلاث صفحات، بخط يدها. ثم ذهبت إلى مكتب البريد وأرسلتها. لم تصل قط. أو وصلت، ولم يجب أبوها. لم تكن إلزه تعرف، ولم تسأل قط. بعد أربعين سنة توفي أبوها. في شقته وجدت صندوقاً فيه شهاداتها المدرسية، وصور، ومفتاح صغير. كان المفتاح لصندوق قديم لم تستطع فتحه في البداية. في الصندوق كانت رسائل. كلها كانت موجهة إليها. أربعين سنة كتب إليها. كل أسبوع. وأربعين سنة لم يرسل رسالة واحدة. الأولى كانت في التاسع من نوفمبر 1998، بعد رسالتها بثلاثة أسابيع. بدأت بجملة: وصلتني رسالتك. جلست إلزه الليل كله على الأرض تقرأ. في الصباح لم تكن حزينة. كانت مدهوشة. كانت تظن أن الصمت دام أربعين سنة. غير أن أحدهما لم يكن يعرف ماذا يقول.",
+   "vocab": [
+    {
+     "de": "der Brief",
+     "ar": "الرسالة",
+     "pl": "die Briefe",
+     "ex": "Der Brief kam nie an.",
+     "exAr": "لم تصل الرسالة قط."
+    },
+    {
+     "de": "abschicken",
+     "ar": "يرسل",
+     "pl": "schickt ab, schickte ab, hat abgeschickt",
+     "ex": "Ich habe sie abgeschickt.",
+     "exAr": "أرسلتها."
+    },
+    {
+     "de": "vermissen",
+     "ar": "يفتقد",
+     "pl": "vermisst, vermisste, hat vermisst",
+     "ex": "Sie vermisste ihren Vater.",
+     "exAr": "كانت تفتقد أباها."
+    },
+    {
+     "de": "die Erinnerung",
+     "ar": "الذكرى",
+     "pl": "die Erinnerungen",
+     "ex": "Eine Erinnerung ist wie ein Bild.",
+     "exAr": "الذكرى مثل صورة."
+    },
+    {
+     "de": "erreichen",
+     "ar": "يبلغ",
+     "pl": "erreicht, erreichte, hat erreicht",
+     "ex": "Der Brief erreichte ihn nicht.",
+     "exAr": "لم تبلغه الرسالة."
+    },
+    {
+     "de": "zurückkehren",
+     "ar": "يعود",
+     "pl": "kehrt zurück, kehrte zurück, ist zurückgekehrt",
+     "ex": "Er ist nie zurückgekehrt.",
+     "exAr": "لم يعد قط."
+    },
+    {
+     "de": "das Schweigen",
+     "ar": "الصمت",
+     "pl": "—",
+     "ex": "Das Schweigen war lang.",
+     "exAr": "كان الصمت طويلاً."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 7.56,
+     "de": "Im Jahr 1998 schrieb Ilse einen Brief an ihren Vater.",
+     "ar": "في سنة 1998 كتبت إلزه رسالة إلى أبيها."
+    },
+    {
+     "start": 8.01,
+     "end": 12.62,
+     "de": "Sie schrieb ihn an einem Sonntag, drei Seiten, mit der Hand.",
+     "ar": "كتبتها يوم أحد، ثلاث صفحات، بخط يدها."
+    },
+    {
+     "start": 13.06,
+     "end": 16.29,
+     "de": "Dann ging sie zur Post und schickte ihn ab.",
+     "ar": "ثم ذهبت إلى مكتب البريد وأرسلتها."
+    },
+    {
+     "start": 16.74,
+     "end": 22.94,
+     "de": "Er kam nie an. Oder er kam an, und ihr Vater antwortete nicht.",
+     "ar": "لم تصل قط. أو وصلت، ولم يجب أبوها."
+    },
+    {
+     "start": 23.64,
+     "end": 26.76,
+     "de": "Ilse wusste es nicht, und sie fragte nie.",
+     "ar": "لم تكن إلزه تعرف، ولم تسأل قط."
+    },
+    {
+     "start": 27.21,
+     "end": 30.02,
+     "de": "Vierzig Jahre später starb ihr Vater.",
+     "ar": "بعد أربعين سنة توفي أبوها."
+    },
+    {
+     "start": 30.47,
+     "end": 38.53,
+     "de": "In seiner Wohnung fand sie eine Schachtel mit ihren Schulzeugnissen, mit Fotos, mit einem kleinen Schlüssel.",
+     "ar": "في شقته وجدت صندوقاً فيه شهاداتها المدرسية، وصور، ومفتاح صغير."
+    },
+    {
+     "start": 38.98,
+     "end": 44.29,
+     "de": "Der Schlüssel gehörte zu einer alten Kiste, die sie zuerst nicht öffnen konnte.",
+     "ar": "كان المفتاح لصندوق قديم لم تستطع فتحه في البداية."
+    },
+    {
+     "start": 44.99,
+     "end": 49.61,
+     "de": "In der Kiste lagen Briefe. Alle waren an sie gerichtet.",
+     "ar": "في الصندوق كانت رسائل. كلها كانت موجهة إليها."
+    },
+    {
+     "start": 50.06,
+     "end": 53.93,
+     "de": "Vierzig Jahre lang hatte er ihr geschrieben. Jede Woche.",
+     "ar": "أربعين سنة كتب إليها. كل أسبوع."
+    },
+    {
+     "start": 54.38,
+     "end": 59.3,
+     "de": "Und vierzig Jahre lang hatte er keinen einzigen abgeschickt.",
+     "ar": "وأربعين سنة لم يرسل رسالة واحدة."
+    },
+    {
+     "start": 59.75,
+     "end": 66.71,
+     "de": "Der erste war vom neunten November 1998, drei Wochen nach ihrem Brief.",
+     "ar": "الأولى كانت في التاسع من نوفمبر 1998، بعد رسالتها بثلاثة أسابيع."
+    },
+    {
+     "start": 67.41,
+     "end": 70.96,
+     "de": "Er begann mit dem Satz: Ich habe deinen Brief bekommen.",
+     "ar": "بدأت بجملة: وصلتني رسالتك."
+    },
+    {
+     "start": 71.41,
+     "end": 75.67,
+     "de": "Ilse saß die ganze Nacht auf dem Boden und las.",
+     "ar": "جلست إلزه الليل كله على الأرض تقرأ."
+    },
+    {
+     "start": 76.12,
+     "end": 80.17,
+     "de": "Am Morgen war sie nicht traurig. Sie war erstaunt.",
+     "ar": "في الصباح لم تكن حزينة. كانت مدهوشة."
+    },
+    {
+     "start": 80.62,
+     "end": 88.43,
+     "de": "Sie hatte geglaubt, das Schweigen habe vierzig Jahre gedauert. Es hatte nur einer nicht gewusst, was er sagen soll.",
+     "ar": "كانت تظن أن الصمت دام أربعين سنة. غير أن أحدهما لم يكن يعرف ماذا يقول."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
+   }
+  },
+  {
+   "id": "der-mann-der-die-uhren-reparierte",
+   "title_de": "Der Mann, der die Uhren reparierte",
+   "title_ar": "الرجل الذي كان يصلح الساعات",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 86.68,
+   "video": "assets/film/der-mann-der-die-uhren-reparierte.mp4",
+   "cover": "assets/img/stories/der-mann-der-die-uhren-reparierte.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "Charon, same pipeline as the pilot film",
+   "transcript_de": "Herr Bender hatte eine kleine Werkstatt in der Gartenstraße. Dort reparierte er Uhren. Nur Uhren, und nur alte. Ein Mann mit einem neuen Gerät schickte er immer weg. Er sagte dann: Das ist keine Uhr, das ist ein Telefon mit Zeigern. Ich ging zu ihm, als die Uhr meiner Großmutter stehen blieb. Sie war aus dem Jahr 1954 und ging seit drei Jahren nicht mehr. Er öffnete sie und sah lange hinein, ohne etwas zu sagen. Dann sagte er: Diese Uhr war nicht kaputt. Sie war müde. Ich fragte, was das bedeute. Er erklärte es mir mit den Händen. Das Öl war alt, und die Feder hatte sich an eine falsche Stelle gewöhnt. Er brauchte zwei Wochen für die Arbeit. Als ich sie abholte, ging sie wieder, und sie ging leise. Ich fragte nach dem Preis. Er nannte eine Zahl, die zu klein war. Ich wollte mehr geben. Er lehnte es ab. Er sagte: Ich habe nichts gemacht. Ich habe nur zugehört. Die Uhr steht heute in meinem Zimmer. Sie geht noch immer.",
+   "translation_ar": "كان للسيد بندر ورشة صغيرة في شارع الحديقة. كان يصلح فيها الساعات. الساعات فقط، والقديمة فقط. كان يصرف دائماً من يأتيه بجهاز جديد. كان يقول حينها: هذه ليست ساعة، هذا هاتف بعقارب. ذهبت إليه حين توقفت ساعة جدتي. كانت من سنة 1954 ولم تكن تعمل منذ ثلاث سنوات. فتحها ونظر داخلها طويلاً من دون أن يقول شيئاً. ثم قال: هذه الساعة لم تكن معطّلة. كانت متعبة. سألته ما معنى ذلك. شرحه لي بيديه. كان الزيت قديماً، والنابض اعتاد على موضع غير صحيح. احتاج أسبوعين للعمل. حين جئت لآخذها، كانت تعمل من جديد، وكان صوتها هادئاً. سألته عن السعر. ذكر رقماً أصغر مما ينبغي. أردت أن أدفع أكثر. رفض. قال: لم أفعل شيئاً. أنا استمعت فقط. الساعة اليوم في غرفتي. ما زالت تعمل.",
+   "vocab": [
+    {
+     "de": "die Uhr",
+     "ar": "الساعة",
+     "pl": "die Uhren",
+     "ex": "Die Uhr steht seit Jahren.",
+     "exAr": "الساعة متوقفة منذ سنوات."
+    },
+    {
+     "de": "reparieren",
+     "ar": "يصلح",
+     "pl": "repariert, reparierte, hat repariert",
+     "ex": "Er repariert alles, was tickt.",
+     "exAr": "يصلح كل ما يدقّ."
+    },
+    {
+     "de": "der Werkzeug",
+     "ar": "الأداة",
+     "pl": "die Werkzeuge",
+     "ex": "Das Werkzeug ist alt.",
+     "exAr": "الأداة قديمة."
+    },
+    {
+     "de": "geduldig",
+     "ar": "صابر",
+     "pl": "—",
+     "ex": "Er war ein geduldiger Mann.",
+     "exAr": "كان رجلاً صبوراً."
+    },
+    {
+     "de": "der Auftrag",
+     "ar": "الطلب",
+     "pl": "die Aufträge",
+     "ex": "Er nahm keinen Auftrag an.",
+     "exAr": "لم يقبل أي طلب."
+    },
+    {
+     "de": "ablehnen",
+     "ar": "يرفض",
+     "pl": "lehnt ab, lehnte ab, hat abgelehnt",
+     "ex": "Er lehnte das Geld ab.",
+     "exAr": "رفض المال."
+    },
+    {
+     "de": "das Versprechen",
+     "ar": "الوعد",
+     "pl": "die Versprechen",
+     "ex": "Er hielt sein Versprechen.",
+     "exAr": "أوفى بوعده."
+    }
+   ],
+   "beats": [
+    {
+     "start": 2.5,
+     "end": 6.46,
+     "de": "Herr Bender hatte eine kleine Werkstatt in der Gartenstraße.",
+     "ar": "كان للسيد بندر ورشة صغيرة في شارع الحديقة."
+    },
+    {
+     "start": 6.91,
+     "end": 11.96,
+     "de": "Dort reparierte er Uhren. Nur Uhren, und nur alte.",
+     "ar": "كان يصلح فيها الساعات. الساعات فقط، والقديمة فقط."
+    },
+    {
+     "start": 12.41,
+     "end": 16.32,
+     "de": "Ein Mann mit einem neuen Gerät schickte er immer weg.",
+     "ar": "كان يصرف دائماً من يأتيه بجهاز جديد."
+    },
+    {
+     "start": 16.77,
+     "end": 22.17,
+     "de": "Er sagte dann: Das ist keine Uhr, das ist ein Telefon mit Zeigern.",
+     "ar": "كان يقول حينها: هذه ليست ساعة، هذا هاتف بعقارب."
+    },
+    {
+     "start": 22.87,
+     "end": 27.12,
+     "de": "Ich ging zu ihm, als die Uhr meiner Großmutter stehen blieb.",
+     "ar": "ذهبت إليه حين توقفت ساعة جدتي."
+    },
+    {
+     "start": 27.57,
+     "end": 33.29,
+     "de": "Sie war aus dem Jahr 1954 und ging seit drei Jahren nicht mehr.",
+     "ar": "كانت من سنة 1954 ولم تكن تعمل منذ ثلاث سنوات."
+    },
+    {
+     "start": 33.74,
+     "end": 39.59,
+     "de": "Er öffnete sie und sah lange hinein, ohne etwas zu sagen.",
+     "ar": "فتحها ونظر داخلها طويلاً من دون أن يقول شيئاً."
+    },
+    {
+     "start": 40.04,
+     "end": 45.62,
+     "de": "Dann sagte er: Diese Uhr war nicht kaputt. Sie war müde.",
+     "ar": "ثم قال: هذه الساعة لم تكن معطّلة. كانت متعبة."
+    },
+    {
+     "start": 46.32,
+     "end": 50.97,
+     "de": "Ich fragte, was das bedeute. Er erklärte es mir mit den Händen.",
+     "ar": "سألته ما معنى ذلك. شرحه لي بيديه."
+    },
+    {
+     "start": 51.42,
+     "end": 56.91,
+     "de": "Das Öl war alt, und die Feder hatte sich an eine falsche Stelle gewöhnt.",
+     "ar": "كان الزيت قديماً، والنابض اعتاد على موضع غير صحيح."
+    },
+    {
+     "start": 57.37,
+     "end": 60.12,
+     "de": "Er brauchte zwei Wochen für die Arbeit.",
+     "ar": "احتاج أسبوعين للعمل."
+    },
+    {
+     "start": 60.57,
+     "end": 64.78,
+     "de": "Als ich sie abholte, ging sie wieder, und sie ging leise.",
+     "ar": "حين جئت لآخذها، كانت تعمل من جديد، وكان صوتها هادئاً."
+    },
+    {
+     "start": 65.48,
+     "end": 70.92,
+     "de": "Ich fragte nach dem Preis. Er nannte eine Zahl, die zu klein war.",
+     "ar": "سألته عن السعر. ذكر رقماً أصغر مما ينبغي."
+    },
+    {
+     "start": 71.38,
+     "end": 74.66,
+     "de": "Ich wollte mehr geben. Er lehnte es ab.",
+     "ar": "أردت أن أدفع أكثر. رفض."
+    },
+    {
+     "start": 75.11,
+     "end": 79.3,
+     "de": "Er sagte: Ich habe nichts gemacht. Ich habe nur zugehört.",
+     "ar": "قال: لم أفعل شيئاً. أنا استمعت فقط."
+    },
+    {
+     "start": 79.75,
+     "end": 83.99,
+     "de": "Die Uhr steht heute in meinem Zimmer. Sie geht noch immer.",
+     "ar": "الساعة اليوم في غرفتي. ما زالت تعمل."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti"
    }
   }
  ]
