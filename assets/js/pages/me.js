@@ -47,16 +47,16 @@ export async function progressPage(){
     <div class="stat-grid">
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
-      <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أحسن نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
+      <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أفضل نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
       <div class="stat"><div class="k">الهدف</div><b style="font-size:1.1rem;font-family:var(--f-disp)">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
     </div>
 
     <div class="card card-pad" style="margin-top:1rem">
-      <div class="row-between"><div class="h4">هذا الأسبوع</div><span class="tiny">${store.s.streak.best} أحسن سلسلة</span></div>
+      <div class="row-between"><div class="h4">هذا الأسبوع</div><span class="tiny">${store.s.streak.best} أفضل سلسلة</span></div>
       <div class="week">${week.map(d=>{const act=store.s.days[d];const on=act&&act.xp>0;
         return `<i><b class="${on?'done':''} ${d===todayStr()?'today':''}">${new Date(d+'T12:00').getDate()}</b>${DAYS_SHORT[new Date(d+'T12:00').getDay()]}</i>`}).join('')}</div>
       <hr class="divider">
-      <div class="h4">النقط فـ 14 يوم</div>
+      <div class="h4">النقاط في آخر 14 يوماً</div>
       ${last14.some(d=>((store.s.days[d]||{}).xp||0)>0)?`<div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-top:.6rem">
         ${last14.map(d=>{const x=(store.s.days[d]||{}).xp||0;const h=Math.max(3,Math.round(x/maxXp*84));
           return `<div title="${d}: ${x} نقطة" style="flex:1;height:${h}px;background:${x?'var(--gold)':'var(--line)'};border-radius:4px 4px 2px 2px"></div>`}).join('')}
@@ -83,7 +83,7 @@ export async function progressPage(){
       ${sp.attempts?`<div class="stat-grid" style="grid-template-columns:repeat(3,1fr);margin-top:.6rem">
         <div class="stat"><div class="k">جمل جرّبتيها</div><b>${sp.sentences}</b></div>
         <div class="stat"><div class="k">متوسط النتيجة</div><b>${sp.avg===null?'—':sp.avg+'%'}</b><div class="sub">${sp.scored} محاولة مصححة</div></div>
-        <div class="stat"><div class="k">أحسن نتيجة</div><b>${sp.scored?sp.best+'%':'—'}</b></div>
+        <div class="stat"><div class="k">أفضل نتيجة</div><b>${sp.scored?sp.best+'%':'—'}</b></div>
       </div>
       ${sp.weak.length?`<div class="row" style="gap:.3rem;flex-wrap:wrap;margin-top:.7rem"><span class="tiny">كلمات كتغلط فيها:</span>${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}</span>`).join('')}</div>`
         :`<p class="tiny" style="margin:.5rem 0 0">${sp.scored?'لا توجد كلمة واحدة تخطئ فيها كثيراً.':'تظهر النتيجة عندما يدعم المتصفح التعرّف على الكلام.'}</p>`}`

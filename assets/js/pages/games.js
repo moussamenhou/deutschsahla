@@ -44,7 +44,7 @@ export async function gamesIndex(){
       <p class="lead" style="margin:0">الكلمات نفسها والجمل نفسها الموجودة في الدروس والقاموس، لكن في شكل لعبة قصيرة. كل جولة بين 60 و90 ثانية، والنقطة تبقى محفوظة في هذا الجهاز.</p>
       ${plays?`<div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.2rem">
         <span class="chip">${plays} جولة</span>
-        <span class="chip chip-gold">مجموع أحسن النقط <b class="num">${fmt(bestTotal)}</b></span>
+        <span class="chip chip-gold">مجموع أفضل النقاط <b class="num">${fmt(bestTotal)}</b></span>
       </div>`:''}
     </div>
     <div class="gx-grid">${list.map(card).join('')}</div>

@@ -80,7 +80,7 @@ export async function listenIndex(){
         <div class="hero-stat"><b class="num" data-cnt-sent>${cnt.sent}</b><span>جملة في هذا المستوى</span></div>
         <div class="hero-stat"><b class="num" data-cnt-words>${cnt.words}</b><span>كلمة في هذا المستوى</span></div>
         <div class="hero-stat"><b class="num">${sessions}</b><span>جلسة مسجلة</span></div>
-        <div class="hero-stat"><b class="num">${best}%</b><span>أحسن نتيجة</span></div>
+        <div class="hero-stat"><b class="num">${best}%</b><span>أفضل نتيجة</span></div>
       </div>
     </div>
 

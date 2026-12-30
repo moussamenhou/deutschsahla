@@ -208,7 +208,7 @@ export async function trainerLevel(lid) {
           <span class="chip">${poolOf(p).length} ${p.type === 'write' || p.type === 'speak' ? 'مهمة' : 'سؤال'} في البنك</span>
           <span class="chip">${paceLabel(p)}</span>
           ${p.examItems ? `<span class="chip">في الامتحان ${p.examItems} سؤال</span>` : ''}
-          ${st ? `<span class="chip">${st.runs} تدريب</span><span class="chip">أحسن ${Math.round(st.best)}%</span>` : ''}
+          ${st ? `<span class="chip">${st.runs} تدريب</span><span class="chip">أفضل ${Math.round(st.best)}%</span>` : ''}
         </div>
         ${p.extra ? '<p class="tiny" style="margin:.45rem 0 0">A1 و A2 ليس فيهما Sprachbausteine في بنية telc الرسمية. وهذه التمارين إضافة لتقوية القواعد، وليست جزءاً من الامتحان.</p>' : ''}
         <div class="row" style="gap:.5rem;margin-top:.6rem;justify-content:flex-start;flex-wrap:wrap">

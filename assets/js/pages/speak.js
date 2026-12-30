@@ -261,7 +261,7 @@ export async function speakIndex(){
         <div class="hero-stat"><b class="num">${c.sent}</b><span>جملة في هذا المستوى</span></div>
         <div class="hero-stat"><b class="num">${sp.sentences}</b><span>جملة جرّبتيها</span></div>
         <div class="hero-stat"><b class="num">${sp.avg===null?'—':sp.avg+'%'}</b><span>متوسط النتيجة</span></div>
-        <div class="hero-stat"><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أحسن نتيجة</span></div>
+        <div class="hero-stat"><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أفضل نتيجة</span></div>
       </div>
     </div>
 
@@ -739,7 +739,7 @@ function mountSession(el,items){
       <div class="sp-stats">
         <div><b class="num">${st.out.length}</b><span>جمل في الجلسة</span></div>
         <div><b class="num">${sp.avg===null?'—':sp.avg+'%'}</b><span>متوسطك كامل</span></div>
-        <div><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أحسن نتيجة</span></div>
+        <div><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أفضل نتيجة</span></div>
       </div>
       ${sp.weak.length?`<div class="sp-block"><div class="sp-lbl">كلمات كتغلط فيها</div>
         <div class="sp-words">${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}<b class="sp-num">×${w.miss}</b></span>`).join('')}</div></div>`:''}
