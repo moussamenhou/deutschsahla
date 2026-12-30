@@ -4,7 +4,7 @@
   "lessons": [
     {
       "id": "en-a2-m10-l1",
-      "title": "بغيت نجرب هاد",
+      "title": "أريد أن أجرب هذا",
       "de": "Can I try it on?",
       "minutes": 15,
       "goals": [
@@ -18,61 +18,61 @@
           "ar": "المقاس",
           "pl": "sizes",
           "ex": "What size are you?",
-          "exAr": "شنو المقاس ديالك؟"
+          "exAr": "ما مقاسك؟"
         },
         {
           "de": "try on",
           "ar": "يجرب (لبسة)",
           "pl": "",
           "ex": "Can I try this jacket on?",
-          "exAr": "واش نقدر نجرب هاد الجاكيط؟"
+          "exAr": "هل يمكنني أن أجرب هذه السترة؟"
         },
         {
           "de": "fitting room",
-          "ar": "بيت القياس",
+          "ar": "غرفة القياس",
           "pl": "fitting rooms",
           "ex": "The fitting rooms are at the back.",
-          "exAr": "بيوت القياس للور."
+          "exAr": "غرف القياس في الخلف."
         },
         {
           "de": "receipt",
-          "ar": "الوصل",
+          "ar": "الإيصال",
           "pl": "receipts",
           "ex": "Keep the receipt, please.",
-          "exAr": "خلي الوصل عافاك."
+          "exAr": "احتفظ بالإيصال من فضلك."
         },
         {
           "de": "cash",
-          "ar": "كاش",
+          "ar": "نقدا",
           "pl": "",
           "ex": "Do you take cash?",
-          "exAr": "واش كتاخدو كاش؟"
+          "exAr": "هل تقبلون الدفع نقدا؟"
         },
         {
           "de": "discount",
           "ar": "تخفيض",
           "pl": "discounts",
           "ex": "Is there a discount on this?",
-          "exAr": "واش كاين تخفيض على هادا؟"
+          "exAr": "هل يوجد تخفيض على هذا؟"
         },
         {
           "de": "change",
-          "ar": "الصرف",
+          "ar": "الباقي",
           "pl": "",
           "ex": "Here is your change.",
-          "exAr": "هاك الصرف ديالك."
+          "exAr": "هذا باقي نقودك."
         },
         {
           "de": "medium",
           "ar": "وسط",
           "pl": "",
           "ex": "I need a medium, not a large.",
-          "exAr": "خاصني وسط، ماشي كبير."
+          "exAr": "أحتاج مقاسا وسطا، وليس كبيرا."
         }
       ],
       "grammar": {
         "title": "الطلب بأدب: Can I ...? / I'd like ...",
-        "body": "فالحانوت كتستعمل Can I ...? و I'd like ... باش تطلب بلا ما تكون فظ. و«I want» كتبان قاسحة، حسن تقول I'd like. ومع الأفعال المركبة بحال try on، الضمير كيدخل فالوسط: try it on، ماشي try on it. ونفس الشي: pick it up, put it on.",
+        "body": "في المتجر تستعمل Can I ...? و I'd like ... لتطلب دون أن تكون فظا. و«I want» تبدو قاسية، فالأفضل أن تقول I'd like. ومع الأفعال المركبة مثل try on، يدخل الضمير في الوسط: try it on، وليس try on it. وكذلك: pick it up, put it on.",
         "table": {
           "cols": [
             "الطلب",
@@ -96,26 +96,26 @@
               "الثمن"
             ],
             [
-              "الضمير فالوسط",
+              "الضمير في الوسط",
               "try it on",
-              "ماشي try on it"
+              "وليس try on it"
             ],
             [
               "Do you have ...?",
               "Do you have it in blue?",
-              "سؤال على لون"
+              "سؤال عن لون"
             ]
           ]
         },
-        "tip": "I'd like = I would like، وكتجي مع اسم ولا مع to + فعل: I'd like a bag / I'd like to pay by card.",
+        "tip": "I'd like = I would like، وتأتي مع اسم أو مع to + فعل: I'd like a bag / I'd like to pay by card.",
         "examples": [
           {
             "de": "Can I try these shoes on, please?",
-            "ar": "واش نقدر نجرب هاد الصبابط عافاك؟"
+            "ar": "هل يمكنني أن أجرب هذه الأحذية من فضلك؟"
           },
           {
             "de": "I'd like to pay by card, if that is possible.",
-            "ar": "بغيت نخلص بالكارط، إلا كان ممكن."
+            "ar": "أريد أن أدفع بالبطاقة، إن كان ممكنا."
           }
         ]
       },
@@ -123,32 +123,32 @@
         {
           "who": "Assistant",
           "de": "Good morning. Can I help you?",
-          "ar": "صباح الخير. نقدر نعاونك؟"
+          "ar": "صباح الخير. هل يمكنني أن أساعدك؟"
         },
         {
           "who": "Sara",
           "de": "Yes, please. I'd like that grey jacket, in a medium.",
-          "ar": "إيه عافاك. بغيت داك الجاكيط الرمادي، مقاس وسط."
+          "ar": "نعم من فضلك. أريد تلك السترة الرمادية، مقاس وسط."
         },
         {
           "who": "Assistant",
           "de": "Here you are. The fitting room is on the left.",
-          "ar": "ها هو. بيت القياس على اليسار."
+          "ar": "تفضل. غرفة القياس على اليسار."
         },
         {
           "who": "Sara",
           "de": "Thank you. It is a bit tight. Do you have a large?",
-          "ar": "شكرا. ضيّق شوية. واش عندكم كبير؟"
+          "ar": "شكرا. إنه ضيق قليلا. هل لديكم مقاس كبير؟"
         },
         {
           "who": "Assistant",
           "de": "Yes, we do. And there is a twenty per cent discount today.",
-          "ar": "إيه، عندنا. وكاين تخفيض عشرين فالمية اليوم."
+          "ar": "نعم، لدينا. ويوجد تخفيض عشرين في المئة اليوم."
         },
         {
           "who": "Sara",
           "de": "Perfect. Can I try the large on?",
-          "ar": "زوين. واش نقدر نجرب الكبير؟"
+          "ar": "ممتاز. هل يمكنني أن أجرب المقاس الكبير؟"
         }
       ],
       "exercises": [
@@ -161,13 +161,13 @@
             "⁦them on it⁩"
           ],
           "a": 1,
-          "why": "الضمير كيدخل فالوسط: try it on."
+          "why": "الضمير يدخل في الوسط: try it on."
         },
         {
           "type": "fill",
-          "q": "⁦I'd like a ___ room, please. (بيت القياس)⁩",
+          "q": "⁦⁦I'd like a ___ room, please. (غرفة القياس)⁩⁩",
           "a": "fitting",
-          "why": "fitting room = بيت القياس."
+          "why": "fitting room = غرفة القياس."
         },
         {
           "type": "mcq",
@@ -188,18 +188,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: واش نقدر نجرب هاد الصبابط؟",
+          "q": "رتّب: هل يمكنني أن أجرب هذه الأحذية؟",
           "a": "Can I try these shoes on?",
           "why": "try + الضمير/الاسم + on."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو بغات",
+          "q": "اسمع واختر ماذا أرادت",
           "say": "I'd like that grey jacket in a medium.",
           "opts": [
-            "بغات الجاكيط الرمادي مقاس وسط",
-            "بغات الجاكيط الكحل مقاس كبير",
-            "بغات السروال الرمادي مقاس وسط"
+            "أرادت السترة الرمادية مقاس وسط",
+            "أرادت السترة السوداء مقاس كبير",
+            "أرادت البنطال الرمادي مقاس وسط"
           ],
           "a": 0,
           "why": "grey = رمادي، و medium = مقاس وسط."
@@ -215,7 +215,7 @@
             "⁦Can⁩"
           ],
           "a": 0,
-          "why": "Do you have ...? للسؤال على اللون."
+          "why": "Do you have ...? للسؤال عن اللون."
         },
         {
           "type": "mcq",
@@ -230,7 +230,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة مؤدبة؟",
+          "q": "أي جملة مؤدبة؟",
           "opts": [
             "⁦Give me that bag.⁩",
             "⁦I'd like that bag, please.⁩",
@@ -243,13 +243,13 @@
     },
     {
       "id": "en-a2-m10-l2",
-      "title": "بغيت نرد هاد",
+      "title": "أريد أن أعيد هذا",
       "de": "I'd like to return this, please.",
       "minutes": 16,
       "goals": [
-        "ترجع حاجة مهرّسة بهدرة مؤدبة",
+        "ترجع شيئا مكسورا بكلام مؤدب",
         "تطلب الإرجاع ولا التبديل: refund / exchange",
-        "تشكي بلا ما تكون قاسح: I'm afraid ..."
+        "تشتكي دون أن تكون قاسيا: I'm afraid ..."
       ],
       "vocab": [
         {
@@ -257,61 +257,61 @@
           "ar": "يرجع",
           "pl": "",
           "ex": "I'd like to return this shirt.",
-          "exAr": "بغيت نرجع هاد القميص."
+          "exAr": "أريد أن أعيد هذا القميص."
         },
         {
           "de": "refund",
-          "ar": "يرجع الفلوس",
+          "ar": "يرجع النقود",
           "pl": "refunds",
           "ex": "Can I get a refund?",
-          "exAr": "واش نقدر ناخد الفلوس ديالي؟"
+          "exAr": "هل يمكنني أن أستعيد نقودي؟"
         },
         {
           "de": "exchange",
           "ar": "يبدل",
           "pl": "",
           "ex": "I would like to exchange it for a bigger size.",
-          "exAr": "بغيت نبدلو بمقاس كبر."
+          "exAr": "أريد أن أبدله بمقاس أكبر."
         },
         {
           "de": "broken",
-          "ar": "مهرّس",
+          "ar": "مكسور",
           "pl": "",
           "ex": "The zip is broken.",
-          "exAr": "السفارة مهرّسة."
+          "exAr": "السفارة مكسورة."
         },
         {
           "de": "faulty",
           "ar": "فيه عيب",
           "pl": "",
           "ex": "This phone is faulty.",
-          "exAr": "هاد التيليفون فيه عيب."
+          "exAr": "هذا الهاتف فيه عيب."
         },
         {
           "de": "complain",
           "ar": "يشكي",
           "pl": "",
           "ex": "I want to complain to the manager.",
-          "exAr": "بغيت نشكي للمدير."
+          "exAr": "أريد أن أشتكي إلى المدير."
         },
         {
           "de": "manager",
           "ar": "المدير",
           "pl": "managers",
           "ex": "The manager is not here today.",
-          "exAr": "المدير ماشي هنا اليوم."
+          "exAr": "المدير ليس هنا اليوم."
         },
         {
           "de": "guarantee",
-          "ar": "الضمانة",
+          "ar": "الضمان",
           "pl": "guarantees",
           "ex": "It is still under guarantee.",
-          "exAr": "مازال فالضمانة."
+          "exAr": "مازال في الضمان."
         }
       ],
       "grammar": {
         "title": "الشكوى المؤدبة: I'm afraid ... / Could you ...?",
-        "body": "منين كتشكي، البداية بـ I'm afraid ولا Sorry، ومن بعد المشكل، ومن بعد الطلب: I'm afraid this shirt is faulty. Could you change it, please? و I'd like to ... كتخدم مع الطلبات الرسمية: I'd like to speak to the manager. ما كتفوتش على «This is bad» حيت كتبان قاسحة.",
+        "body": "عندما تشتكي، البداية بـ I'm afraid أو Sorry، ثم المشكلة، ثم الطلب: I'm afraid this shirt is faulty. Could you change it, please? و I'd like to ... تصلح للطلبات الرسمية: I'd like to speak to the manager. لا تقل «This is bad» لأنها تبدو قاسية.",
         "table": {
           "cols": [
             "المرحلة",
@@ -325,7 +325,7 @@
               "تلطيف"
             ],
             [
-              "المشكل",
+              "المشكلة",
               "The zip is broken.",
               "وصف"
             ],
@@ -342,19 +342,19 @@
             [
               "النتيجة",
               "I'd like a refund.",
-              "طلب الفلوس"
+              "طلب النقود"
             ]
           ]
         },
-        "tip": "الفرق: refund = ترجع الفلوس، exchange = تبدل بالحاجة. وإلا كان الجهاز فيه عيب، كتقول It doesn't work، ماشي It is not working good.",
+        "tip": "الفرق: refund = تستعيد النقود، exchange = تبدل السلعة. وإذا كان الجهاز فيه عيب، تقول It doesn't work، وليس It is not working good.",
         "examples": [
           {
             "de": "I'm afraid this kettle doesn't work. Could you give me a refund?",
-            "ar": "سمح ليا، هاد البويلور ما كيخدمش. واش تقدر ترجع ليا الفلوس؟"
+            "ar": "عذرا، هذه الغلاية لا تعمل. هل يمكنك أن تعيد لي نقودي؟"
           },
           {
             "de": "I bought it last week and it is still under guarantee.",
-            "ar": "شريتها الأسبوع اللي فات ومازال فالضمانة."
+            "ar": "اشتريتها الأسبوع الماضي ومازالت في الضمان."
           }
         ]
       },
@@ -362,32 +362,32 @@
         {
           "who": "Customer",
           "de": "Good afternoon. I'm afraid this kettle doesn't work.",
-          "ar": "مسا الخير. سمح ليا، هاد البويلور ما كيخدمش."
+          "ar": "مساء الخير. عذرا، هذه الغلاية لا تعمل."
         },
         {
           "who": "Assistant",
           "de": "I am sorry about that. Do you have the receipt?",
-          "ar": "سمح ليا على هادشي. واش عندك الوصل؟"
+          "ar": "أنا آسف على ذلك. هل لديك الإيصال؟"
         },
         {
           "who": "Customer",
           "de": "Yes, here it is. I bought it on Saturday.",
-          "ar": "إيه، ها هو. شريتها نهار السبت."
+          "ar": "نعم، تفضل. اشتريتها يوم السبت."
         },
         {
           "who": "Assistant",
           "de": "Thank you. Would you like to exchange it or get a refund?",
-          "ar": "شكرا. بغيتي تبدلو ولا ترجع الفلوس؟"
+          "ar": "شكرا. هل تريد أن تبدله أم تستعيد النقود؟"
         },
         {
           "who": "Customer",
           "de": "I'd like a refund, please. Could you also tell the manager?",
-          "ar": "بغيت الفلوس عافاك. واش تقدر تخبر المدير حتى هو؟"
+          "ar": "أريد نقودي من فضلك. هل يمكنك أن تخبر المدير أيضا؟"
         },
         {
           "who": "Assistant",
           "de": "Of course. I am sorry for the problem.",
-          "ar": "بكل تأكيد. سمح لينا على المشكل."
+          "ar": "بكل تأكيد. نأسف على المشكلة."
         }
       ],
       "exercises": [
@@ -404,9 +404,9 @@
         },
         {
           "type": "fill",
-          "q": "⁦The zip is ___ , so I can't close it. (مهرّس)⁩",
+          "q": "⁦⁦The zip is ___ , so I can't close it. (مكسور)⁩⁩",
           "a": "broken",
-          "why": "broken = مهرّس."
+          "why": "broken = مكسور."
         },
         {
           "type": "mcq",
@@ -421,27 +421,27 @@
         },
         {
           "type": "fill",
-          "q": "⁦I would like a ___ because the phone is faulty. (يرجع الفلوس)⁩",
+          "q": "⁦⁦I would like a ___ because the phone is faulty. (إرجاع النقود)⁩⁩",
           "a": "refund",
-          "why": "refund = إرجاع الفلوس."
+          "why": "refund = إرجاع النقود."
         },
         {
           "type": "order",
-          "q": "رتّب: بغيت نهدر مع المدير.",
+          "q": "رتّب: أريد أن أتحدث مع المدير.",
           "a": "I'd like to speak to the manager.",
           "why": "I'd like to + فعل."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو بغا",
+          "q": "اسمع واختر ماذا أراد",
           "say": "I'd like to exchange it for a bigger size.",
           "opts": [
-            "بغا يبدلها بمقاس كبر",
-            "بغا يرجع الفلوس",
-            "بغا يشكي للمدير"
+            "يريد أن يبدلها بمقاس أكبر",
+            "يريد أن يستعيد النقود",
+            "يريد أن يشتكي إلى المدير"
           ],
           "a": 0,
-          "why": "exchange for a bigger size = يبدل بمقاس كبر."
+          "why": "exchange for a bigger size = يبدل بمقاس أكبر."
         }
       ],
       "quiz": [
@@ -454,7 +454,7 @@
             "⁦angry⁩"
           ],
           "a": 0,
-          "why": "I'm afraid ... كتلطف الشكوى."
+          "why": "I'm afraid ... تلطف الشكوى."
         },
         {
           "type": "mcq",
@@ -465,15 +465,15 @@
             "⁦on⁩"
           ],
           "a": 1,
-          "why": "under guarantee = فالضمانة."
+          "why": "under guarantee = ضمن الضمان."
         },
         {
           "type": "mcq",
-          "q": "شنو كتعني exchange؟",
+          "q": "ما معنى exchange؟",
           "opts": [
-            "⁦يرجع الفلوس⁩",
+            "⁦⁦يرجع النقود⁩⁩",
             "⁦يبدل⁩",
-            "⁦يشكي⁩"
+            "⁦⁦يشتكي⁩⁩"
           ],
           "a": 1,
           "why": "exchange = يبدل."

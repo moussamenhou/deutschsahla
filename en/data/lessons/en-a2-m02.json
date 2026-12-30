@@ -8,59 +8,59 @@
       "de": "I went to the market.",
       "minutes": 15,
       "goals": [
-        "تعرف 8 أفعال غير منتظمة كتستعمل كل نهار",
+        "تعرف 8 أفعال غير منتظمة تستعملها كل يوم",
         "تفرّق بين الفعل المنتظم وغير المنتظم",
-        "تحكي على نهارك اللي فات بأفعال صحيحة"
+        "تتحدث عن يومك الماضي بأفعال صحيحة"
       ],
       "vocab": [
         {
           "de": "went",
-          "ar": "مشيت",
+          "ar": "ذهبت",
           "pl": "",
           "ex": "I went to the market this morning.",
-          "exAr": "مشيت للسوق هاد الصباح."
+          "exAr": "ذهبت إلى السوق هذا الصباح."
         },
         {
           "de": "saw",
-          "ar": "شفت",
+          "ar": "رأيت",
           "pl": "",
           "ex": "I saw Ahmed at the station.",
-          "exAr": "شفت أحمد فالمحطة."
+          "exAr": "رأيت أحمد في المحطة."
         },
         {
           "de": "ate",
-          "ar": "كلت",
+          "ar": "أكلت",
           "pl": "",
           "ex": "We ate fish for lunch.",
-          "exAr": "كلينا الحوت فالفطور."
+          "exAr": "أكلنا السمك في الفطور."
         },
         {
           "de": "bought",
-          "ar": "شريت",
+          "ar": "اشتريت",
           "pl": "",
           "ex": "She bought a new dress.",
-          "exAr": "شرات فستان جديد."
+          "exAr": "اشترت فستانا جديدا."
         },
         {
           "de": "came",
-          "ar": "جيت",
+          "ar": "جئت",
           "pl": "",
           "ex": "He came late again.",
-          "exAr": "جا متأخر عاوتاني."
+          "exAr": "جاء متأخرا مرة أخرى."
         },
         {
           "de": "told",
           "ar": "قلت / حكيت",
           "pl": "",
           "ex": "My father told me a story.",
-          "exAr": "بابا حكا ليا حكاية."
+          "exAr": "أبي حكى لي حكاية."
         },
         {
           "de": "took",
-          "ar": "خديت",
+          "ar": "أخذت",
           "pl": "",
           "ex": "I took the bus to work.",
-          "exAr": "خديت الطوبيس للخدمة."
+          "exAr": "أخذت الحافلة إلى العمل."
         },
         {
           "de": "met",
@@ -72,7 +72,7 @@
       ],
       "grammar": {
         "title": "أفعال الماضي غير المنتظمة",
-        "body": "بعض الأفعال ما كتاخدش -ed، كيتبدل شكلها بالكامل: go → went، see → saw، eat → ate. ما كاينش قاعدة، ولكن كاينين مجموعات كتسالي بنفس الحرف: buy → bought، think → thought، bring → brought. تعلمهم فجوج فجوج، وحاول تحفظهم فجملة كاملة ماشي كلمة بوحدها.",
+        "body": "بعض الأفعال لا تأخذ -ed، بل يتغير شكلها بالكامل: go → went، see → saw، eat → ate. لا توجد قاعدة، ولكن هناك مجموعات تنتهي بالحرف نفسه: buy → bought، think → thought، bring → brought. تعلمها اثنين اثنين، وحاول حفظها في جملة كاملة لا كلمة وحدها.",
         "table": {
           "cols": [
             "الفعل",
@@ -112,15 +112,15 @@
             ]
           ]
         },
-        "tip": "كاينين أفعال ما كتبدلش أبدًا: put, cut, cost, read (فالكتابة). وكاينين اللي كيبقاو نفس الشكل: come → came ماشي comen.",
+        "tip": "هناك أفعال لا تتغير أبدا: put, cut, cost, read (في الكتابة). وهناك التي تبقى بالشكل نفسه: come → came وليس comen.",
         "examples": [
           {
             "de": "I went to the market and bought some bread.",
-            "ar": "مشيت للسوق وشريت شي خبز."
+            "ar": "ذهبت إلى السوق واشتريت بعض الخبز."
           },
           {
             "de": "She saw her friend and told him the news.",
-            "ar": "شافت صاحبها وحكات ليه الخبر."
+            "ar": "رأت صاحبها وأخبرته الخبر."
           }
         ]
       },
@@ -128,32 +128,32 @@
         {
           "who": "Hicham",
           "de": "How was your day off?",
-          "ar": "كيفاش كان نهار الراحة ديالك؟"
+          "ar": "كيف كان يوم راحتك؟"
         },
         {
           "who": "Fatima",
           "de": "Busy! I went to the market in the morning and bought a lot of things.",
-          "ar": "مشغول! مشيت للسوق فالصباح وشريت بزاف ديال الحوايج."
+          "ar": "مشغول! ذهبت إلى السوق في الصباح واشتريت أشياء كثيرة."
         },
         {
           "who": "Hicham",
           "de": "Did you see the new shop there?",
-          "ar": "واش شفتي الحانوت الجديد تما؟"
+          "ar": "هل رأيت المتجر الجديد هناك؟"
         },
         {
           "who": "Fatima",
           "de": "Yes, I did. I met Leila there and we had a coffee.",
-          "ar": "إيه، شفتو. تلاقيت مع ليلى تما وشربنا قهوة."
+          "ar": "نعم، رأيته. التقيت بليلى هناك وشربنا قهوة."
         },
         {
           "who": "Hicham",
           "de": "Nice. I stayed at home and told my son a story.",
-          "ar": "زوين. أنا بقيت فالدار وحكيت لولدي حكاية."
+          "ar": "جميل. أنا بقيت في المنزل وحكيت لولدي حكاية."
         },
         {
           "who": "Fatima",
           "de": "That sounds better than my morning!",
-          "ar": "هادا حسن من الصباح ديالي!"
+          "ar": "هذا أفضل من صباحي!"
         }
       ],
       "exercises": [
@@ -166,7 +166,7 @@
             "⁦gone⁩"
           ],
           "a": 1,
-          "why": "go عندو went، ماشي goed."
+          "why": "go لها went، وليس goed."
         },
         {
           "type": "fill",
@@ -183,31 +183,31 @@
             "⁦tell⁩"
           ],
           "a": 1,
-          "why": "tell كتولي told، بلا -ed."
+          "why": "tell تصبح told، بلا -ed."
         },
         {
           "type": "fill",
           "q": "⁦We ___ our friends at the café. (meet)⁩",
           "a": "met",
-          "why": "meet كتولي met."
+          "why": "meet تصبح met."
         },
         {
           "type": "order",
-          "q": "رتّب: مشيت للسوق وشريت الحوت.",
+          "q": "رتّب: ذهبت إلى السوق واشتريت السمك.",
           "a": "I went to the market and bought the fish.",
           "why": "went ثم and ثم bought."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فين تلاقاو",
+          "q": "اسمع واختر أين التقيا",
           "say": "We met in front of the cinema.",
           "opts": [
             "تلاقينا قدام السينما",
-            "تلاقينا فالسوق",
-            "تلاقينا فالمحطة"
+            "التقينا في السوق",
+            "التقينا في المحطة"
           ],
           "a": 0,
-          "why": "met = تلاقينا، و in front of the cinema = قدام السينما."
+          "why": "met = التقينا، و in front of the cinema = أمام السينما."
         }
       ],
       "quiz": [
@@ -231,18 +231,18 @@
             "⁦boughted⁩"
           ],
           "a": 1,
-          "why": "buy كتولي bought."
+          "why": "buy تصبح bought."
         },
         {
           "type": "mcq",
-          "q": "شنو ماضي «see»؟",
+          "q": "ما ماضي «see»؟",
           "opts": [
             "⁦seed⁩",
             "⁦saw⁩",
             "⁦seen⁩"
           ],
           "a": 1,
-          "why": "see → saw، و seen كتستعمل مع have."
+          "why": "see → saw، و seen تستعمل مع have."
         }
       ]
     },
@@ -254,7 +254,7 @@
       "goals": [
         "تربط الجمل بـ first / then / after that / finally",
         "تستعمل suddenly و luckily و in the end",
-        "تحكي حكاية كاملة من البداية حتى النهاية"
+        "تحكي حكاية كاملة من البداية إلى النهاية"
       ],
       "vocab": [
         {
@@ -262,66 +262,66 @@
           "ar": "أولاً",
           "pl": "",
           "ex": "First, we met at the café.",
-          "exAr": "أولاً، تلاقينا فالقهاوي."
+          "exAr": "أولا، التقينا في المقاهي."
         },
         {
           "de": "then",
-          "ar": "من بعد",
+          "ar": "بعد ذلك",
           "pl": "",
           "ex": "Then we walked to the park.",
-          "exAr": "من بعد تمشينا للحديقة."
+          "exAr": "بعد ذلك تمشينا إلى الحديقة."
         },
         {
           "de": "after that",
-          "ar": "من بعد هادشي",
+          "ar": "بعد ذلك",
           "pl": "",
           "ex": "After that, it started to rain.",
-          "exAr": "من بعد هادشي، بدا الشتا."
+          "exAr": "بعد ذلك، بدأ المطر."
         },
         {
           "de": "finally",
-          "ar": "فالأخير",
+          "ar": "أخيرا",
           "pl": "",
           "ex": "Finally, we found a taxi.",
-          "exAr": "فالأخير لقينا طاكسي."
+          "exAr": "أخيرا وجدنا سيارة أجرة."
         },
         {
           "de": "suddenly",
-          "ar": "بغتة",
+          "ar": "فجأة",
           "pl": "",
           "ex": "Suddenly, the lights went off.",
-          "exAr": "بغتة، طفاو الضو."
+          "exAr": "فجأة، أطفأوا النور."
         },
         {
           "de": "luckily",
-          "ar": "الحمد لله / بالزهر",
+          "ar": "لحسن الحظ / بالحظ",
           "pl": "",
           "ex": "Luckily, I had my umbrella.",
-          "exAr": "بالحمد لله، كان عندي الفرشية."
+          "exAr": "لحسن الحظ، كانت عندي الفاتورة."
         },
         {
           "de": "in the end",
-          "ar": "فالآخر",
+          "ar": "في الآخر",
           "pl": "",
           "ex": "In the end, we laughed about it.",
-          "exAr": "فالآخر، ضحكنا عليها."
+          "exAr": "في الآخر، ضحكنا عليها."
         },
         {
           "de": "happen",
           "ar": "وقع",
           "pl": "",
           "ex": "What happened next?",
-          "exAr": "شنو وقع من بعد؟"
+          "exAr": "ماذا حدث بعد ذلك؟"
         }
       ],
       "grammar": {
-        "title": "كلمات الترتيب فالحكاية",
-        "body": "الحكاية كتبان واضحة منين كتربط الجمل بكلمات الترتيب. غالبًا كتبدا بـ First, ولا In the morning, ومن بعد Then, After that, ومن بعد Finally ولا In the end. الكلمة كتجي فبداية الجملة وبعدها فاصلة، وهي اللي كتعطي للسماع ترتيب الأحداث.",
+        "title": "كلمات الترتيب في الحكاية",
+        "body": "تبدو الحكاية واضحة عندما تربط الجمل بكلمات الترتيب. غالبا تبدأ بـ First, أو In the morning, ثم Then, After that, ثم Finally أو In the end. تأتي الكلمة في بداية الجملة وبعدها فاصلة، وهي التي تعطي للسامع ترتيب الأحداث.",
         "table": {
           "cols": [
             "الكلمة",
             "المعنى",
-            "فين كتجي"
+            "أين تأتي"
           ],
           "rows": [
             [
@@ -331,40 +331,40 @@
             ],
             [
               "Then",
-              "من بعد",
-              "الحدث الجاي"
+              "بعد ذلك",
+              "الحدث القادم"
             ],
             [
               "After that",
-              "من بعد هادشي",
+              "بعد ذلك",
               "وسط الحكاية"
             ],
             [
               "Suddenly",
-              "بغتة",
-              "حدث ما كانش متوقع"
+              "فجأة",
+              "حدث غير متوقع"
             ],
             [
               "Finally",
-              "فالأخير",
-              "آخر حاجة"
+              "أخيرا",
+              "آخر شيء"
             ],
             [
               "In the end",
-              "فالآخر",
+              "في الآخر",
               "النتيجة"
             ]
           ]
         },
-        "tip": "الكلمات هادي كتجي فبداية الجملة. «Then we went» صحيحة، و«We then went» صحيحة حتى هي ولكن أقل استعمالاً فالهدرة.",
+        "tip": "هذه الكلمات تأتي في بداية الجملة. «Then we went» صحيحة، و«We then went» صحيحة هي أيضا ولكنها أقل استعمالا في الكلام.",
         "examples": [
           {
             "de": "First we took a taxi, then we waited outside, and finally we got in.",
-            "ar": "أولاً خدينا طاكسي، من بعد تسناو برا، وفالأخير دخلنا."
+            "ar": "أولا أخذنا سيارة أجرة، ثم انتظرنا في الخارج، وأخيرا دخلنا."
           },
           {
             "de": "Suddenly it started to rain, so we went home.",
-            "ar": "بغتة بدا الشتا، فمشينا للدار."
+            "ar": "فجأة بدأ المطر، فذهبنا إلى المنزل."
           }
         ]
       },
@@ -372,32 +372,32 @@
         {
           "who": "Rachid",
           "de": "So what happened yesterday?",
-          "ar": "إذن شنو وقع البارح؟"
+          "ar": "إذن ماذا حدث أمس؟"
         },
         {
           "who": "Salma",
           "de": "First, I missed the bus, so I walked to the station.",
-          "ar": "أولاً، فوتني الطوبيس، فتمشيت للمحطة."
+          "ar": "أولا، فاتتني الحافلة، فتمشيت إلى المحطة."
         },
         {
           "who": "Rachid",
           "de": "And then?",
-          "ar": "ومن بعد؟"
+          "ar": "وبعد ذلك؟"
         },
         {
           "who": "Salma",
           "de": "Then it started to rain and I had no umbrella.",
-          "ar": "من بعد بدا الشتا وما كانش عندي فرشية."
+          "ar": "بعد ذلك بدأ المطر ولم تكن عندي فاتورة."
         },
         {
           "who": "Rachid",
           "de": "Oh no. What did you do in the end?",
-          "ar": "أو لا. شنو درتي فالآخر؟"
+          "ar": "أوه لا. ماذا فعلت في النهاية؟"
         },
         {
           "who": "Salma",
           "de": "Luckily, a neighbour saw me and gave me a lift.",
-          "ar": "بالحمد لله، واحد الجار شافني ووصلني بالطوموبيل."
+          "ar": "لحسن الحظ، رآني أحد الجيران وأوصلني بالسيارة."
         }
       ],
       "exercises": [
@@ -410,13 +410,13 @@
             "⁦Suddenly⁩"
           ],
           "a": 1,
-          "why": "البداية ديال الحكاية بـ First."
+          "why": "بداية الحكاية بـ First."
         },
         {
           "type": "fill",
-          "q": "⁦We walked for an hour and ___ we found the hotel. (فالأخير)⁩",
+          "q": "⁦⁦We walked for an hour and ___ we found the hotel. (أخيرا)⁩⁩",
           "a": "finally",
-          "why": "finally = فالأخير."
+          "why": "finally = أخيرا."
         },
         {
           "type": "mcq",
@@ -427,31 +427,31 @@
             "⁦First⁩"
           ],
           "a": 0,
-          "why": "حدث ما كانش متوقع → Suddenly."
+          "why": "حدث غير متوقع → Suddenly."
         },
         {
           "type": "fill",
           "q": "⁦What ___ next? (وقع)⁩",
           "a": "happened",
-          "why": "happen فالماضي = happened."
+          "why": "happen في الماضي = happened."
         },
         {
           "type": "order",
-          "q": "رتّب: من بعد مشينا للحديقة.",
+          "q": "رتّب: بعد ذلك ذهبنا إلى الحديقة.",
           "a": "After that we walked to the park.",
-          "why": "After that فبداية الجملة."
+          "why": "After that في بداية الجملة."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو وقع",
+          "q": "اسمع واختر ماذا حدث",
           "say": "Suddenly, the lights went off.",
           "opts": [
-            "بغتة طفاو الضو",
-            "بغتة بدا الشتا",
-            "بغتة سدّو الباب"
+            "فجأة أطفأوا النور",
+            "فجأة بدأ المطر",
+            "فجأة أغلقوا الباب"
           ],
           "a": 0,
-          "why": "the lights went off = طفاو الضو."
+          "why": "the lights went off = انطفأ النور."
         }
       ],
       "quiz": [
@@ -464,7 +464,7 @@
             "⁦Luckily⁩"
           ],
           "a": 1,
-          "why": "أول خطوة فالحكاية."
+          "why": "أول خطوة في الحكاية."
         },
         {
           "type": "mcq",
@@ -475,18 +475,18 @@
             "⁦first⁩"
           ],
           "a": 1,
-          "why": "حظ زوين → luckily."
+          "why": "حظ جيد → luckily."
         },
         {
           "type": "mcq",
-          "q": "شنو الكلمة اللي كتعني «من بعد»؟",
+          "q": "ما الكلمة التي تعني «بعد ذلك»؟",
           "opts": [
             "⁦First⁩",
             "⁦Then⁩",
             "⁦Finally⁩"
           ],
           "a": 1,
-          "why": "Then = من بعد."
+          "why": "Then = بعد ذلك."
         }
       ]
     }

@@ -4,7 +4,7 @@
   "lessons": [
     {
       "id": "en-b1-m05-l1",
-      "title": "قال ليا بلي ...",
+      "title": "قال لي إن ...",
       "de": "She said she was tired.",
       "minutes": 18,
       "goals": [
@@ -18,61 +18,61 @@
           "ar": "قال",
           "pl": "",
           "ex": "She said she was tired.",
-          "exAr": "قالت بلي كانت عيانة."
+          "exAr": "قالت إنها كانت متعبة."
         },
         {
           "de": "told",
-          "ar": "قال لـ (لواحد)",
+          "ar": "قال لـ (لشخص)",
           "pl": "",
           "ex": "He told me he would come.",
-          "exAr": "قال ليا بلي غادي يجي."
+          "exAr": "قال لي إنه سيأتي."
         },
         {
           "de": "that",
-          "ar": "بلي",
+          "ar": "أنّ",
           "pl": "",
           "ex": "She said that she was busy.",
-          "exAr": "قالت بلي كانت مشغولة."
+          "exAr": "قالت إنها كانت مشغولة."
         },
         {
           "de": "the day before",
-          "ar": "النهار اللي قبل",
+          "ar": "اليوم السابق",
           "pl": "",
           "ex": "He said he had arrived the day before.",
-          "exAr": "قال بلي وصل النهار اللي قبل."
+          "exAr": "قال إنه وصل في اليوم السابق."
         },
         {
           "de": "the next day",
-          "ar": "النهار اللي من بعد",
+          "ar": "اليوم التالي",
           "pl": "",
           "ex": "She said she would call the next day.",
-          "exAr": "قالت بلي غادي تعيط النهار اللي من بعد."
+          "exAr": "قالت إنها ستتصل في اليوم التالي."
         },
         {
           "de": "explain",
           "ar": "يشرح",
           "pl": "",
           "ex": "He explained that the shop was closed.",
-          "exAr": "شرح بلي الحانوت كان مسدود."
+          "exAr": "شرح أن المتجر كان مغلقا."
         },
         {
           "de": "promise",
           "ar": "يوعد",
           "pl": "",
           "ex": "She promised she would help.",
-          "exAr": "وعدات بلي غادي تعاون."
+          "exAr": "وعدت بأنها ستساعد."
         },
         {
           "de": "warn",
           "ar": "يحذر",
           "pl": "",
           "ex": "He warned me that the road was dangerous.",
-          "exAr": "حذرني بلي الطريق كان خطير."
+          "exAr": "حذرني أن الطريق كان خطيرا."
         }
       ],
       "grammar": {
-        "title": "الكلام المنقول: say / tell والزمن كيرجع للور",
-        "body": "منين كتنقل كلام شي واحد، الزمن كيرجع خطوة للور: present → past، will → would، can → could، past simple → past perfect. و tell كتحتاج مفعول (told me)، و say بلا مفعول (said that ...). والضمائر كتبدل: I → he/she.",
+        "title": "الكلام المنقول: say / tell والزمن يعود إلى الوراء",
+        "body": "عندما تنقل كلام شخص، يرجع الزمن خطوة إلى الوراء: present → past، will → would، can → could، past simple → past perfect. و tell تحتاج مفعولا (told me)، و say بلا مفعول (said that ...). والضمائر تتغير: I → he/she.",
         "table": {
           "cols": [
             "الأصل",
@@ -107,15 +107,15 @@
             ]
           ]
         },
-        "tip": "said to me = told me. ما كتقولش «He said me». وإلا كان الكلام مازال صحيح دابا، تقدر ما تبدلش الزمن: She said she is tired (ومازالت عيانة).",
+        "tip": "said to me = told me. ولا تقل «He said me». وإذا كان الكلام مازال صحيحا الآن، يمكنك ألا تغير الزمن: She said she is tired (ومازالت متعبة).",
         "examples": [
           {
             "de": "He said he had finished the report the day before.",
-            "ar": "قال بلي كان كمل الروبوغ النهار اللي قبل."
+            "ar": "قال إنه كان قد أنهى الحجز في اليوم السابق."
           },
           {
             "de": "She told me she could not come because she was working.",
-            "ar": "قالت ليا بلي ما قدرتش تجي حيت كانت كتخدم."
+            "ar": "قالت لي إنها لم تستطع أن تأتي لأنها كانت تعمل."
           }
         ]
       },
@@ -123,22 +123,22 @@
         {
           "who": "Karim",
           "de": "What did the manager say?",
-          "ar": "شنو قال المدير؟"
+          "ar": "ماذا قال المدير؟"
         },
         {
           "who": "Nadia",
           "de": "He said he was happy with our work.",
-          "ar": "قال بلي كان راضي على الخدمة ديالنا."
+          "ar": "قال إنه كان راضيا عن عملنا."
         },
         {
           "who": "Karim",
           "de": "Did he say anything about the deadline?",
-          "ar": "واش قال شي حاجة على الديلاي؟"
+          "ar": "هل قال شيئا عن الموعد النهائي؟"
         },
         {
           "who": "Nadia",
           "de": "Yes, he told me that the report had to be ready by Friday.",
-          "ar": "إيه، قال ليا بلي الروبوغ خاصو يكون واجد قبل الجمعة."
+          "ar": "نعم، قال لي إن الحجز يجب أن يكون جاهزا قبل الجمعة."
         },
         {
           "who": "Karim",
@@ -148,7 +148,7 @@
         {
           "who": "Nadia",
           "de": "He explained that he would send the invitation the next day.",
-          "ar": "شرح بلي غادي يصيفط الدعوة النهار اللي من بعد."
+          "ar": "شرح أنه سيرسل الدعوة في اليوم التالي."
         }
       ],
       "exercises": [
@@ -161,7 +161,7 @@
             "⁦be⁩"
           ],
           "a": 1,
-          "why": "الزمن كيرجع للور: is كتولي was."
+          "why": "الزمن يعود إلى الوراء: is تصبح was."
         },
         {
           "type": "fill",
@@ -178,31 +178,31 @@
             "⁦has⁩"
           ],
           "a": 1,
-          "why": "الماضي البسيط كيولي ماضي تام: had + V3."
+          "why": "الماضي البسيط يصبح ماضيا تاما: had + V3."
         },
         {
           "type": "fill",
           "q": "⁦She said she ___ help us. (can)⁩",
           "a": "could",
-          "why": "can كتولي could."
+          "why": "can تصبح could."
         },
         {
           "type": "order",
-          "q": "رتّب: قال بلي غادي يجي غدا.",
+          "q": "رتّب: قال إنه سيأتي غدا.",
           "a": "He said he would come the next day.",
           "why": "said + would + الوقت."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو قال",
+          "q": "اسمع واختر ماذا قال",
           "say": "He told me the report had to be ready by Friday.",
           "opts": [
-            "قال ليا الروبوغ خاصو يكون واجد قبل الجمعة",
-            "قال ليا الاجتماع غادي يكون الجمعة",
-            "قال ليا الروبوغ مازال ما بداش"
+            "قال لي إن الحجز يجب أن يكون جاهزا قبل الجمعة",
+            "قال لي إن الاجتماع سيكون يوم الجمعة",
+            "قال لي إن الحجز لم يبدأ بعد"
           ],
           "a": 0,
-          "why": "had to be ready = خاصو يكون واجد."
+          "why": "had to be ready = كان عليه أن يكون مستعدا."
         }
       ],
       "quiz": [
@@ -230,7 +230,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦He said me he was busy.⁩",
             "⁦He told me he was busy.⁩",
@@ -243,63 +243,63 @@
     },
     {
       "id": "en-b1-m05-l2",
-      "title": "سولني واش ...",
+      "title": "سألني هل ...",
       "de": "She asked me if I was ready.",
       "minutes": 18,
       "goals": [
         "تنقل السؤال بـ asked if / whether",
-        "تحافظ على ترتيب الجملة العادية فالسؤال المنقول",
+        "تحافظ على ترتيب الجملة العادية في السؤال المنقول",
         "تنقل الطلب بـ told me to / asked me to"
       ],
       "vocab": [
         {
           "de": "asked",
-          "ar": "سول",
+          "ar": "اسأل",
           "pl": "",
           "ex": "She asked me if I was ready.",
-          "exAr": "سولاتني واش كنت واجد."
+          "exAr": "سألتني هل كنت مستعدا."
         },
         {
           "de": "wanted to know",
-          "ar": "بغا يعرف",
+          "ar": "يريد أن يعرف",
           "pl": "",
           "ex": "He wanted to know where I lived.",
-          "exAr": "بغا يعرف فين كنسكن."
+          "exAr": "أراد أن يعرف أين أسكن."
         },
         {
           "de": "whether",
-          "ar": "واش (بديل if)",
+          "ar": "هل (بديل if)",
           "pl": "",
           "ex": "They asked whether the shop was open.",
-          "exAr": "سولاو واش الحانوت محلول."
+          "exAr": "سألوا هل المتجر مفتوح."
         },
         {
           "de": "asked me to",
-          "ar": "طلب مني ندير",
+          "ar": "طلب مني أن أفعل",
           "pl": "",
           "ex": "She asked me to wait.",
-          "exAr": "طلبات مني نتسنى."
+          "exAr": "طلبت مني أن أنتظر."
         },
         {
           "de": "told me to",
-          "ar": "قال ليا ندير",
+          "ar": "قال لي أن أفعل",
           "pl": "",
           "ex": "He told me to sit down.",
-          "exAr": "قال ليا نقعد."
+          "exAr": "قال لي أن أجلس."
         },
         {
           "de": "refused",
           "ar": "رفض",
           "pl": "",
           "ex": "She refused to answer.",
-          "exAr": "رفضات تجاوب."
+          "exAr": "رفضات تجيب."
         },
         {
           "de": "remind",
           "ar": "يفكر",
           "pl": "",
           "ex": "He reminded me to call the doctor.",
-          "exAr": "فكرني نعيط للطبيب."
+          "exAr": "ذكرني أن أتصل بالطبيب."
         },
         {
           "de": "apologise",
@@ -311,7 +311,7 @@
       ],
       "grammar": {
         "title": "السؤال والطلب المنقول",
-        "body": "فالسؤال المنقول ما كاينش did ولا ترتيب السؤال: كتستعمل asked + if/whether + جملة عادية. مثال: \"Are you ready?\" → She asked me if I was ready. والطلب كيتنقل بـ told/asked + مفعول + to + فعل: \"Wait, please\" → She asked me to wait.",
+        "body": "في السؤال المنقول لا يوجد did ولا ترتيب السؤال: تستعمل asked + if/whether + جملة عادية. مثال: \"Are you ready?\" → She asked me if I was ready. والطلب ينقل بـ told/asked + مفعول + to + فعل: \"Wait, please\" → She asked me to wait.",
         "table": {
           "cols": [
             "النوع",
@@ -341,20 +341,20 @@
             ],
             [
               "بدون ترتيب سؤال",
-              "ماشي did",
+              "وليس did",
               "He asked what time it was."
             ]
           ]
         },
-        "tip": "فالسؤال المنقول الفعل كيرجع لبلاصتو: He asked where I lived، ماشي where did I live. وطلب بلا to كيولي to + فعل.",
+        "tip": "في السؤال المنقول يعود الفعل إلى موضعه: He asked where I lived، وليس where did I live. والطلب بلا to يصبح to + فعل.",
         "examples": [
           {
             "de": "\"Can you help me?\" → He asked me if I could help him.",
-            "ar": "«واش تقدر تعاوني؟» → سولني واش نقدر نعاونو."
+            "ar": "«هل يمكنك أن تساعدني؟» → سألني هل يمكنني أن أساعده."
           },
           {
             "de": "\"Don't be late.\" → She told me not to be late.",
-            "ar": "«ما تتأخرش.» → قالت ليا ما نتأخرش."
+            "ar": "«لا تتأخر.» → قالت لي ألا أتأخر."
           }
         ]
       },
@@ -362,32 +362,32 @@
         {
           "who": "Sara",
           "de": "Did you speak to the receptionist?",
-          "ar": "واش هضرتي مع الريسبسيونيست؟"
+          "ar": "هل تحدثت مع موظف الاستقبال؟"
         },
         {
           "who": "Omar",
           "de": "Yes. She asked me if I had an appointment.",
-          "ar": "إيه. سولاتني واش عندي موعد."
+          "ar": "نعم. سألتني هل عندي موعد."
         },
         {
           "who": "Sara",
           "de": "What did you say?",
-          "ar": "شنو قلتي؟"
+          "ar": "ماذا قلت؟"
         },
         {
           "who": "Omar",
           "de": "I told her I was there for the interview, and she asked me to wait.",
-          "ar": "قلت ليها بلي كنت تما للمقابلة، وطلبات مني نتسنى."
+          "ar": "قلت لها إنني كنت هناك للمقابلة، وطلبت مني أن أنتظر."
         },
         {
           "who": "Sara",
           "de": "Did she tell you where to go?",
-          "ar": "واش قالت ليك فين تمشي؟"
+          "ar": "هل قالت لك أين تذهب؟"
         },
         {
           "who": "Omar",
           "de": "Yes, she told me to go to the second floor and not to use the lift.",
-          "ar": "إيه، قالت ليا نمشي للطابق الثاني وما نستعملش الأسانسير."
+          "ar": "نعم، قالت لي أن أذهب إلى الطابق الثاني وألا أستعمل المصعد."
         }
       ],
       "exercises": [
@@ -406,7 +406,7 @@
           "type": "fill",
           "q": "⁦He asked me where I ___ . (live)⁩",
           "a": "lived",
-          "why": "بلا did، والزمن كيرجع للور."
+          "why": "بلا did، والزمن يعود إلى الوراء."
         },
         {
           "type": "mcq",
@@ -427,21 +427,21 @@
         },
         {
           "type": "order",
-          "q": "رتّب: سولني واش كنت واجد.",
+          "q": "رتّب: سألني هل كنت مستعدا.",
           "a": "She asked me if I was ready.",
           "why": "asked + if + جملة عادية."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو طلب",
+          "q": "اسمع واختر ماذا طلب",
           "say": "She asked me to wait outside.",
           "opts": [
-            "طلبات مني نتسنى برا",
-            "قالت ليا ندخل برا",
-            "سولاتني واش كنت برا"
+            "طلبت مني أن أنتظر في الخارج",
+            "قالت لي أن أخرج",
+            "سألتني هل كنت في الخارج"
           ],
           "a": 0,
-          "why": "asked me to wait = طلبات مني نتسنى."
+          "why": "asked me to wait = طلبت مني أن أنتظر."
         }
       ],
       "quiz": [
@@ -454,7 +454,7 @@
             "⁦what⁩"
           ],
           "a": 1,
-          "why": "whether كتعني if."
+          "why": "whether تعني if."
         },
         {
           "type": "mcq",
@@ -469,7 +469,7 @@
         },
         {
           "type": "mcq",
-          "q": "كيفاش تنقل «Don't move»؟",
+          "q": "كيف تنقل «Don't move»؟",
           "opts": [
             "⁦He told me don't move.⁩",
             "⁦He told me not to move.⁩",

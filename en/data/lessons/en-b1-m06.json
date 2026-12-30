@@ -4,75 +4,75 @@
   "lessons": [
     {
       "id": "en-b1-m06-l1",
-      "title": "كيتصنع فين؟",
+      "title": "أين يُصنع؟",
       "de": "This carpet is made in Fez.",
       "minutes": 17,
       "goals": [
-        "تصاوب المبني للمجهول: be + الفعل الثالث",
-        "تحكي على الصناعة والبناء بلا ما تقول شكون دار",
-        "تستعمل by إلا كان الفاعل مهم"
+        "تكوّن المبني للمجهول: be + الفعل الثالث",
+        "تتحدث عن الصناعة والبناء دون أن تقول من فعل",
+        "تستعمل by إذا كان الفاعل مهما"
       ],
       "vocab": [
         {
           "de": "is made",
-          "ar": "كيتصنع",
+          "ar": "يُصنع",
           "pl": "",
           "ex": "This carpet is made in Fez.",
-          "exAr": "هاد الزرابي كيتصنع ففاس."
+          "exAr": "هذه الزرابي تُصنع في فاس."
         },
         {
           "de": "was built",
-          "ar": "تبنى",
+          "ar": "بُني",
           "pl": "",
           "ex": "The mosque was built in 1990.",
-          "exAr": "الجامع تبنى فعام 1990."
+          "exAr": "بُني المسجد في عام 1990."
         },
         {
           "de": "was written",
           "ar": "تكتب",
           "pl": "",
           "ex": "The book was written in Arabic.",
-          "exAr": "الكتاب تكتب بالعربية."
+          "exAr": "الكتاب مكتوب بالعربية."
         },
         {
           "de": "by",
           "ar": "من طرف",
           "pl": "",
           "ex": "The film was directed by a Moroccan woman.",
-          "exAr": "الفيلم دارتو مخرجة مغربية."
+          "exAr": "الفيلم أخرجته مخرجة مغربية."
         },
         {
           "de": "produce",
           "ar": "ينتج",
           "pl": "",
           "ex": "Olives are produced in this region.",
-          "exAr": "الزيتون كيتنتج فهاد المنطقة."
+          "exAr": "الزيتون يُنتج في هذه المنطقة."
         },
         {
           "de": "invent",
           "ar": "يخترع",
           "pl": "",
           "ex": "The telephone was invented in 1876.",
-          "exAr": "التيليفون تخترع فعام 1876."
+          "exAr": "اخترع الهاتف في عام 1876."
         },
         {
           "de": "grow",
           "ar": "يزرع / ينمو",
           "pl": "",
           "ex": "Mint is grown in every garden.",
-          "exAr": "النعناع كيزرع فكل جنان."
+          "exAr": "النعناع يُزرع في كل حديقة."
         },
         {
           "de": "factory",
-          "ar": "المعلمة",
+          "ar": "المحل",
           "pl": "factories",
           "ex": "The factory was closed last year.",
-          "exAr": "المعلمة تسدات العام اللي فات."
+          "exAr": "أُغلق المحل العام الماضي."
         }
       ],
       "grammar": {
         "title": "المبني للمجهول: be + الفعل الثالث",
-        "body": "فالمبني للمجهول كتحول المفعول لبلاصة الفاعل: Somebody built this house in 1950 → This house was built in 1950. الشكل: be (am/is/are/was/were) + الفعل الثالث. كتستعملو منين الفاعل ما معروفش، ولا ماشي مهم، ولا كتحب تركز على الحاجة نفسها.",
+        "body": "في المبني للمجهول تحول المفعول إلى موضع الفاعل: Somebody built this house in 1950 → This house was built in 1950. الشكل: be (am/is/are/was/were) + الفعل الثالث. وتستعمله عندما لا يكون الفاعل معروفا، أو ليس مهما، أو تريد التركيز على الشيء نفسه.",
         "table": {
           "cols": [
             "الزمن",
@@ -102,15 +102,15 @@
             ]
           ]
         },
-        "tip": "الفعل الثالث هو اللي كيتبدل، ماشي be: The letters were sent، ماشي were send. و by كتزيد غير إلا كان الفاعل مهم فعلاً.",
+        "tip": "الفعل الثالث هو الذي يتغير، وليس be: The letters were sent، وليس were send. و by تضيفها فقط إذا كان الفاعل مهما فعلا.",
         "examples": [
           {
             "de": "This olive oil is produced in the Atlas mountains.",
-            "ar": "هاد زيت الزيتون كيتنتج فجبال الأطلس."
+            "ar": "زيت الزيتون هذا يُنتج في جبال الأطلس."
           },
           {
             "de": "The old market was destroyed by a fire in 1985.",
-            "ar": "السوق القديم تخرب بالنار فعام 1985."
+            "ar": "احترق السوق القديم في عام 1985."
           }
         ]
       },
@@ -118,32 +118,32 @@
         {
           "who": "Tourist",
           "de": "This carpet is beautiful. Where is it made?",
-          "ar": "هاد الزرابية زوينة. فين كتتصنع؟"
+          "ar": "هذه الزرابية جميلة. أين تُصنع؟"
         },
         {
           "who": "Salma",
           "de": "It is made in a small village near Fez. Everything is done by hand.",
-          "ar": "كتتصنع فدوار صغير قريب من فاس. كلشي كيتدار باليد."
+          "ar": "تُصنع في دوار صغير قريب من فاس. كل شيء يُصنع باليد."
         },
         {
           "who": "Tourist",
           "de": "How long does it take?",
-          "ar": "شحال كتاخد؟"
+          "ar": "كم يستغرق؟"
         },
         {
           "who": "Salma",
           "de": "About three months. The wool is bought locally and the colours are made from plants.",
-          "ar": "شي تلاتة ديال الشهور. الصوف كيتشرى من هنا والألوان كتتصنع من العشوب."
+          "ar": "نحو ثلاثة أشهر. الصوف يُشترى من هنا والألوان تُصنع من الأعشاب."
         },
         {
           "who": "Tourist",
           "de": "Was it made by one person?",
-          "ar": "واش دارتها شي واحد بوحدو؟"
+          "ar": "هل صنعها شخص واحد وحده؟"
         },
         {
           "who": "Salma",
           "de": "Yes, it was made by my aunt, and it was sold to us by her daughter.",
-          "ar": "إيه، دارتها خالتي، وباعتها لينا بنتها."
+          "ar": "نعم، صنعتها خالتي، وباعتها لنا ابنتها."
         }
       ],
       "exercises": [
@@ -156,13 +156,13 @@
             "⁦has⁩"
           ],
           "a": 0,
-          "why": "المجهول فالحاضر: is + الفعل الثالث."
+          "why": "المجهول في الحاضر: is + الفعل الثالث."
         },
         {
           "type": "fill",
           "q": "⁦The mosque ___ built in 1990. (be)⁩",
           "a": "was",
-          "why": "المجهول فالماضي: was + الفعل الثالث."
+          "why": "المجهول في الماضي: was + الفعل الثالث."
         },
         {
           "type": "mcq",
@@ -173,7 +173,7 @@
             "⁦from⁩"
           ],
           "a": 1,
-          "why": "الفاعل فالمجهول → by."
+          "why": "الفاعل في المجهول → by."
         },
         {
           "type": "fill",
@@ -183,18 +183,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: هاد الزرابية كتتصنع ففاس.",
+          "q": "رتّب: هذه الزرابية تُصنع في فاس.",
           "a": "This carpet is made in Fez.",
-          "why": "is + V3 + البلاصة."
+          "why": "is + V3 + المكان."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فين كيتصنع",
+          "q": "اسمع واختر أين يُصنع",
           "say": "This carpet is made in a small village near Fez.",
           "opts": [
-            "كتتصنع فدوار صغير قريب من فاس",
-            "كتتصنع فالمدينة القديمة",
-            "كتتصنع فمراكش"
+            "تُصنع في دوار صغير قريب من فاس",
+            "تُصنع في المدينة القديمة",
+            "تُصنع في مراكش"
           ],
           "a": 0,
           "why": "village near Fez = دوار قريب من فاس."
@@ -210,7 +210,7 @@
             "⁦are⁩"
           ],
           "a": 1,
-          "why": "الجمع فالماضي → were + V3."
+          "why": "الجمع في الماضي → were + V3."
         },
         {
           "type": "mcq",
@@ -225,7 +225,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة فالمبني للمجهول؟",
+          "q": "أي جملة في المبني للمجهول؟",
           "opts": [
             "⁦Somebody built the school in 1999.⁩",
             "⁦The school was built in 1999.⁩",
@@ -238,75 +238,75 @@
     },
     {
       "id": "en-b1-m06-l2",
-      "title": "خاصو يتصلح",
+      "title": "يجب أن يُصلح",
       "de": "It must be repaired before Friday.",
       "minutes": 18,
       "goals": [
         "تستعمل المجهول مع modal: must be / can be / should be",
-        "تصاوب المضارع التام المجهول: has been + V3",
+        "تكوّن المضارع التام المجهول: has been + V3",
         "تفهم الإعلانات والتعليمات الرسمية"
       ],
       "vocab": [
         {
           "de": "must be",
-          "ar": "خاصو يكون",
+          "ar": "يجب أن يكون",
           "pl": "",
           "ex": "It must be repaired before Friday.",
-          "exAr": "خاصو يتصلح قبل الجمعة."
+          "exAr": "يجب أن يُصلح قبل الجمعة."
         },
         {
           "de": "can be",
-          "ar": "يمكن يكون",
+          "ar": "ربما يكون",
           "pl": "",
           "ex": "The form can be filled online.",
-          "exAr": "الفورميلير يمكن يتعمر أونلاين."
+          "exAr": "النموذج يمكن أن يُملأ عبر الإنترنت."
         },
         {
           "de": "should be",
           "ar": "من الأحسن يكون",
           "pl": "",
           "ex": "The windows should be cleaned.",
-          "exAr": "من الأحسن يتنقاو الشراجم."
+          "exAr": "من الأفضل أن تُنظف النوافذ."
         },
         {
           "de": "has been",
-          "ar": "تبنى / تعمر (حتى دابا)",
+          "ar": "بُني / عُمّر (حتى الآن)",
           "pl": "",
           "ex": "The road has been closed since Monday.",
-          "exAr": "الطريق مسدود من نهار الاثنين."
+          "exAr": "الطريق مسدود منذ يوم الاثنين."
         },
         {
           "de": "have been",
-          "ar": "تبناو",
+          "ar": "بُنوا",
           "pl": "",
           "ex": "Two new schools have been opened.",
-          "exAr": "جوج مدارس جداد تحلو."
+          "exAr": "مدرستان جديدتان تُفتحان."
         },
         {
           "de": "deliver",
           "ar": "يوصل",
           "pl": "",
           "ex": "Your parcel will be delivered tomorrow.",
-          "exAr": "الكولي ديالك غادي يوصل غدا."
+          "exAr": "طلبك سيصل غدا."
         },
         {
           "de": "repair",
           "ar": "يصلح",
           "pl": "",
           "ex": "The machine cannot be repaired.",
-          "exAr": "الماكينة ما يمكنش تصلح."
+          "exAr": "الآلة لا يمكن إصلاحها."
         },
         {
           "de": "fill in",
-          "ar": "يعمر",
+          "ar": "يملأ",
           "pl": "",
           "ex": "The form must be filled in blue ink.",
-          "exAr": "الفورميلير خاصو يتعمر بالحبر الأزرق."
+          "exAr": "النموذج يجب أن يُملأ بالحبر الأزرق."
         }
       ],
       "grammar": {
         "title": "المجهول مع modal والمضارع التام",
-        "body": "مع modal كتحط be + الفعل الثالث: must be done, can be used, should be sent. وفالمضارع التام: has/have been + الفعل الثالث: The road has been closed. هاد الصيغ كتكثر فالإعلانات والتعليمات، وفيهم الفاعل ما كيتعرفش ولا ما مهمش.",
+        "body": "مع modal تضع be + الفعل الثالث: must be done, can be used, should be sent. وفي المضارع التام: has/have been + الفعل الثالث: The road has been closed. هذه الصيغ تكثر في الإعلانات والتعليمات، وفيها الفاعل غير معروف أو غير مهم.",
         "table": {
           "cols": [
             "الشكل",
@@ -326,7 +326,7 @@
             ],
             [
               "has/have been + V3",
-              "كملات حتى دابا",
+              "انتهى حتى الآن",
               "The forms have been sent."
             ],
             [
@@ -335,21 +335,21 @@
               "You will be informed."
             ],
             [
-              "ماشي ضروري الفاعل",
-              "ما كيتقالش",
+              "الفاعل ليس ضروريا",
+              "لا يقال",
               "It is done every year."
             ]
           ]
         },
-        "tip": "ما كتقولش «must be repair» ولا «has been repair». دايمًا الفعل الثالث: must be repaired، has been repaired.",
+        "tip": "لا تقل «must be repair» ولا «has been repair». دائما الفعل الثالث: must be repaired، has been repaired.",
         "examples": [
           {
             "de": "All the documents must be sent before the end of the month.",
-            "ar": "كل الوثائق خاصها تتصيفط قبل آخر الشهر."
+            "ar": "كل الوثائق يجب أن تُرسل قبل آخر الشهر."
           },
           {
             "de": "The shop has been renovated, so it looks completely different now.",
-            "ar": "الحانوت تجدد، فيلا دابا كيبان مختلف بالمرة."
+            "ar": "المتجر جُدد، لذلك يبدو الآن مختلفا تماما."
           }
         ]
       },
@@ -357,22 +357,22 @@
         {
           "who": "Customer",
           "de": "My phone has been broken for two weeks.",
-          "ar": "التيليفون ديالي مهرّس من جوج سيمانات."
+          "ar": "هاتفي مكسور منذ أسبوعين."
         },
         {
           "who": "Assistant",
           "de": "I am sorry. It can be repaired, but it must be sent to the factory first.",
-          "ar": "سمح لينا. يمكن يتصلح، ولكن خاصو يتصيفط للمعلمة الأول."
+          "ar": "نأسف. يمكن أن يُصلح، ولكن يجب أن يُرسل إلى المحل أولا."
         },
         {
           "who": "Customer",
           "de": "How long will it take?",
-          "ar": "شحال غادي ياخد؟"
+          "ar": "كم سيستغرق؟"
         },
         {
           "who": "Assistant",
           "de": "About ten days. You will be informed by message when it is ready.",
-          "ar": "شي عشر أيام. غادي تخبر بالرسالة منين يكون واجد."
+          "ar": "نحو عشرة أيام. ستُخبر برسالة عندما يكون جاهزا."
         },
         {
           "who": "Customer",
@@ -382,7 +382,7 @@
         {
           "who": "Assistant",
           "de": "Nothing. The repair will be done under the guarantee.",
-          "ar": "والو. الإصلاح غادي يتدار فالضمانة."
+          "ar": "لا شيء. الإصلاح سيكون ضمن الضمان."
         }
       ],
       "exercises": [
@@ -422,18 +422,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: خاصو يتصلح قبل الجمعة.",
+          "q": "رتّب: يجب أن يُصلح قبل الجمعة.",
           "a": "It must be repaired before Friday.",
           "why": "must be + الفعل الثالث."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو غادي يوقع",
+          "q": "اسمع واختر ماذا سيحدث",
           "say": "You will be informed by message when it is ready.",
           "opts": [
-            "غادي تخبر بالرسالة منين يكون واجد",
-            "غادي تمشي للمعلمة منين يكون واجد",
-            "غادي تخلص منين يكون واجد"
+            "ستُخبر برسالة عندما يكون جاهزا",
+            "ستذهب إلى المحل عندما يكون جاهزا",
+            "ستدفع عندما يكون جاهزا"
           ],
           "a": 0,
           "why": "be informed = تخبر."
@@ -464,7 +464,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦The car must be repair.⁩",
             "⁦The car must be repaired.⁩",

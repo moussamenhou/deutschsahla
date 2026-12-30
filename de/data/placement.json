@@ -207,7 +207,7 @@
     "klar"
    ],
    "a": 2,
-   "why": "الصفة قبل المصدر بلا نهاية."
+   "why": "الصفة قبل المصدر بدون نهاية."
   },
   {
    "level": "b2",
@@ -229,7 +229,7 @@
     "Indem"
    ],
    "a": 2,
-   "why": "indem = بطريقة أن: الطريقة اللي كتخلي الطلب يزيد هي تخفيض الكلفة. Trotzdem وDamit ما كياخدوش جملة فرعية بالفعل فالأخير هنا."
+   "why": "indem = بطريقة أن: الطريقة التي تجعل الطلب يزيد هي تخفيض الكلفة. Trotzdem وDamit لا تأخذان هنا جملة فرعية بالفعل في الآخر."
   },
   {
    "level": "b2",
@@ -273,7 +273,7 @@
     "Die Behörde wurde durch den Antrag abgelehnt."
    ],
    "a": 0,
-   "why": "die Ablehnung + Genitiv (des Antrags) + durch = الفاعل. غير الجملة الأولى كتحافظ على الأدوار: البهيردة هي اللي رفضت، والطلب هو اللي ترفض."
+   "why": "die Ablehnung + Genitiv (des Antrags) + durch = الفاعل. فقط الجملة الأولى تحافظ على الأدوار: السلطة هي التي رفضت، والطلب هو الذي رُفض."
   },
   {
    "level": "c1",
@@ -306,7 +306,7 @@
     "Weil «kommen» keinen Konjunktiv I hat"
    ],
    "a": 0,
-   "why": "Konjunktiv I ديال sie kommen هو «kommen»، بحال الـIndikativ، فالفرق ما كيبانش. باش يبقى النقل باين كتستعمل Konjunktiv II: kämen."
+   "why": "صيغة Konjunktiv I للفعل sie kommen هي «kommen»، مثل صيغة الـIndikativ، فلا يظهر الفرق. لكي يبقى النقل واضحاً يُستعمل Konjunktiv II: kämen."
   },
   {
    "level": "c1",
@@ -317,7 +317,7 @@
     "Der Antrag ist bis Freitag geprüft."
    ],
    "a": 0,
-   "why": "sein + zu + Infinitiv = بديل الـPassiv بمعنى «خاصو يتدار». الخيار 2 غير وعد بالمستقبل، والخيار 3 كيقول أنه سالا."
+   "why": "sein + zu + Infinitiv = بديل الـPassiv بمعنى «يجب أن يُفعل». الخيار 2 مجرد وعد بالمستقبل، والخيار 3 يقول إنه انتهى."
   },
   {
    "level": "c1",
@@ -328,7 +328,7 @@
     "Die Kosten werden ihr gekürzt."
    ],
    "a": 0,
-   "why": "bekommen-Passiv: الفاعل كياخد، ماشي كيدير. «bekommt erstattet» = كيسترجع الفلوس. الخيار 2 كيقلب الأدوار."
+   "why": "bekommen-Passiv: الفاعل يتلقّى، لا يفعل. «bekommt erstattet» = يستعيد المال. الخيار 2 يقلب الأدوار."
   },
   {
    "level": "c1",
@@ -339,7 +339,7 @@
     "von der Kommission im Januar beschlossen"
    ],
    "a": 0,
-   "why": "Partizip II (beschlossen) + النهاية -e كتوصف الاسم: القرار اللي تاخد. beschließende = Partizip I (اللي كيقرر)، وبلا -e الجملة غالطة."
+   "why": "Partizip II (beschlossen) + النهاية -e تصف الاسم: القرار الذي اتُّخذ. beschließende = Partizip I (الذي يقرر)، وبدون -e الجملة خاطئة."
   },
   {
    "level": "c1",
@@ -350,7 +350,7 @@
     "Infolgedessen"
    ],
    "a": 0,
-   "why": "الجملة الثانية كتعاند الأولى: رغم الزيادة، الطلب باقي ثابت → dennoch. deshalb وinfolgedessen كيعنيو «بسبب هادشي»، وكيقلبو المعنى."
+   "why": "الجملة الثانية تعارض الأولى: رغم الزيادة، الطلب ما زال ثابتاً → dennoch. deshalb وinfolgedessen تعنيان «بسبب ذلك»، وتقلبان المعنى."
   },
   {
    "level": "c1",
@@ -361,7 +361,7 @@
     "deshalb"
    ],
    "a": 0,
-   "why": "zumal كتزيد سبب أقوى، وكتدخل جملة فرعية بالفعل فالأخير. trotzdem وdeshalb جوج حروف حال (الموضع الأول والفعل من بعدهم)، فما كيقدروش ياخدو «die Daten noch fehlen» بالفعل فالأخير."
+   "why": "zumal تضيف سبباً أقوى، وتُدخل جملة فرعية بالفعل في الآخر. trotzdem وdeshalb حرفا حال (الموضع الأول والفعل بعدهما)، فلا يمكنهما أن يأخذا «die Daten noch fehlen» بالفعل في الآخر."
   },
   {
    "level": "c1",
@@ -372,10 +372,10 @@
     "Die ham halt nichts gesagt."
    ],
    "a": 0,
-   "why": "التقرير الرسمي كيطلب فعل رسمي وNominalstil: «keine Auskunft erteilt». «nix» و«ham halt» عاميين، وحتى الاختصار ديال die/haben ماشي مقبول فالتقرير."
+   "why": "التقرير الرسمي يقتضي فعلاً رسمياً وNominalstil: «keine Auskunft erteilt». «nix» و«ham halt» عاميّتان، وحتى الاختصار في die/haben غير مقبول في التقرير."
   }
  ],
- "notice": "34 سؤال من A1 حتى C1. ما كاينش وقت محدد: جاوب بلا ما تقلب فالقاموس.",
+ "notice": "34 سؤالاً من A1 حتى C1. لا يوجد وقت محدد: أجب دون أن تبحث في القاموس.",
  "range": "من A1 حتى C1",
  "labels": {
   "a1": "A1 — البداية",

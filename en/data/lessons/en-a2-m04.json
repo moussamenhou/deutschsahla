@@ -4,7 +4,7 @@
   "lessons": [
     {
       "id": "en-a2-m04-l1",
-      "title": "هاد أرخص من داك",
+      "title": "هذا أرخص من ذلك",
       "de": "This one is cheaper.",
       "minutes": 15,
       "goals": [
@@ -18,61 +18,61 @@
           "ar": "أرخص",
           "pl": "",
           "ex": "This phone is cheaper than that one.",
-          "exAr": "هاد التيليفون أرخص من داك."
+          "exAr": "هذا الهاتف أرخص من ذلك."
         },
         {
           "de": "more expensive",
           "ar": "أغلى",
           "pl": "",
           "ex": "The red bag is more expensive.",
-          "exAr": "الجاب الأحمر أغلى."
+          "exAr": "الحقيبة الحمراء أغلى."
         },
         {
           "de": "bigger",
-          "ar": "كبر",
+          "ar": "أكبر",
           "pl": "",
           "ex": "My room is bigger than yours.",
-          "exAr": "البيت ديالي كبر من ديالك."
+          "exAr": "بيتي أكبر من بيتك."
         },
         {
           "de": "smaller",
-          "ar": "صغر",
+          "ar": "أصغر",
           "pl": "",
           "ex": "This size is smaller.",
-          "exAr": "هاد المقاس صغر."
+          "exAr": "هذا المقاس أصغر."
         },
         {
           "de": "better",
-          "ar": "حسن",
+          "ar": "أفضل",
           "pl": "",
           "ex": "The coffee here is better.",
-          "exAr": "القهوة هنا حسن."
+          "exAr": "المقهى هنا أفضل."
         },
         {
           "de": "worse",
-          "ar": "خيب / أسوأ",
+          "ar": "سيئ / أسوأ",
           "pl": "",
           "ex": "The traffic today is worse.",
-          "exAr": "السيركيلاسيون اليوم خيبة."
+          "exAr": "حركة السير اليوم سيئة."
         },
         {
           "de": "than",
-          "ar": "من (فالمقارنة)",
+          "ar": "من (في المقارنة)",
           "pl": "",
           "ex": "Fez is quieter than Casablanca.",
-          "exAr": "فاس هادية كتر من كازا."
+          "exAr": "فاس أهدأ من الدار البيضاء."
         },
         {
           "de": "comfortable",
           "ar": "مريح",
           "pl": "",
           "ex": "These shoes are more comfortable.",
-          "exAr": "هاد الصبابط مريحة كتر."
+          "exAr": "هذه الأحذية أكثر راحة."
         }
       ],
       "grammar": {
         "title": "المقارنة: -er / more + than",
-        "body": "باش تقارن بين جوج حوايج كتزيد -er على الصفة القصيرة: cheap → cheaper، ومن بعد than: This bag is cheaper than that one. الصفة الطويلة (3 مقاطع ولا كتر) كتاخد more: expensive → more expensive. وكاينين شواذ: good → better، bad → worse، far → further.",
+        "body": "للمقارنة بين شيئين تضيف -er إلى الصفة القصيرة: cheap → cheaper، ثم than: This bag is cheaper than that one. والصفة الطويلة (3 مقاطع أو أكثر) تأخذ more: expensive → more expensive. وهناك شواذ: good → better، bad → worse، far → further.",
         "table": {
           "cols": [
             "الصفة",
@@ -88,12 +88,12 @@
             [
               "big",
               "bigger",
-              "الحرف الساكن كيتضاعف"
+              "الحرف الساكن يتضاعف"
             ],
             [
               "easy",
               "easier",
-              "y كتولي ier"
+              "y تصبح ier"
             ],
             [
               "expensive",
@@ -112,15 +112,15 @@
             ]
           ]
         },
-        "tip": "دايمًا than من بعد المقارنة: cheaper than، ماشي cheaper from. و«more cheaper» غلط: يا -er يا more، ماشي بجوج.",
+        "tip": "دائما than بعد المقارنة: cheaper than، وليس cheaper from. و«more cheaper» خطأ: إما -er وإما more، وليس الاثنان.",
         "examples": [
           {
             "de": "This jacket is cheaper than the blue one.",
-            "ar": "هاد الجاكيط أرخص من داك الأزرق."
+            "ar": "هذه السترة أرخص من تلك الزرقاء."
           },
           {
             "de": "The bus is slower than the train, but it is cheaper.",
-            "ar": "الطوبيس أبطأ من الطرين، ولكن أرخص."
+            "ar": "الحافلة أبطأ من القطار، ولكنها أرخص."
           }
         ]
       },
@@ -128,32 +128,32 @@
         {
           "who": "Sara",
           "de": "Which phone do you prefer?",
-          "ar": "أشمن تيليفون كتفضل؟"
+          "ar": "أي هاتف تفضل؟"
         },
         {
           "who": "Youssef",
           "de": "This one is cheaper than that one, but the camera is worse.",
-          "ar": "هاد أرخص من داك، ولكن الكاميرا خيبة."
+          "ar": "هذا أرخص من ذلك، ولكن الكاميرا سيئة."
         },
         {
           "who": "Sara",
           "de": "And the black one?",
-          "ar": "وداك الكحل؟"
+          "ar": "وذاك الأسود؟"
         },
         {
           "who": "Youssef",
           "de": "The black one is more expensive, but the screen is bigger.",
-          "ar": "الكحل أغلى، ولكن الشاشة كبر."
+          "ar": "الأسود أغلى، ولكن الشاشة أكبر."
         },
         {
           "who": "Sara",
           "de": "Is it better for photos?",
-          "ar": "واش حسن فالتصاور؟"
+          "ar": "هل هو أفضل في الصور؟"
         },
         {
           "who": "Youssef",
           "de": "Yes, much better. And the battery is stronger too.",
-          "ar": "إيه، حسن بزاف. والبطري حتى هي أقوى."
+          "ar": "نعم، أفضل بكثير. والبطارية هي أيضا أقوى."
         }
       ],
       "exercises": [
@@ -166,13 +166,13 @@
             "⁦cheapest⁩"
           ],
           "a": 1,
-          "why": "مقارنة بين جوج → cheaper + than."
+          "why": "مقارنة بين اثنين → cheaper + than."
         },
         {
           "type": "fill",
           "q": "⁦My sister is ___ than me. (tall)⁩",
           "a": "taller",
-          "why": "tall كتاخد er: taller."
+          "why": "tall تأخذ er: taller."
         },
         {
           "type": "mcq",
@@ -189,22 +189,22 @@
           "type": "fill",
           "q": "⁦This exercise is ___ than the last one. (easy)⁩",
           "a": "easier",
-          "why": "easy → easier، الـ y كتولي ier."
+          "why": "easy → easier، الـ y تصبح ier."
         },
         {
           "type": "order",
-          "q": "رتّب: هاد التيليفون أرخص من داك.",
+          "q": "رتّب: هذا الهاتف أرخص من ذلك.",
           "a": "This phone is cheaper than that one.",
           "why": "cheaper + than + الاسم."
         },
         {
           "type": "listen",
-          "q": "سمع واختار أشمن واحد أرخص",
+          "q": "اسمع واختر أي واحد أرخص",
           "say": "The bus is slower than the train, but it is cheaper.",
           "opts": [
-            "الطوبيس أبطأ من الطرين ولكن أرخص",
-            "الطرين أسرع ولكن أغلى من الطوبيس",
-            "الطوبيس أسرع من الطرين"
+            "الحافلة أبطأ من القطار ولكنها أرخص",
+            "القطار أسرع ولكن أغلى من الحافلة",
+            "الحافلة أسرع من القطار"
           ],
           "a": 0,
           "why": "slower = أبطأ، cheaper = أرخص."
@@ -231,24 +231,24 @@
             "⁦more big⁩"
           ],
           "a": 1,
-          "why": "big كتضاعف الحرف الساكن: bigger."
+          "why": "big يتضاعف فيها الحرف الساكن: bigger."
         },
         {
           "type": "mcq",
-          "q": "شنو مقارنة «good»؟",
+          "q": "ما مقارنة «good»؟",
           "opts": [
             "⁦gooder⁩",
             "⁦better⁩",
             "⁦more good⁩"
           ],
           "a": 1,
-          "why": "good كتولي better، شاذ."
+          "why": "good تصبح better، شاذة."
         }
       ]
     },
     {
       "id": "en-a2-m04-l2",
-      "title": "أحسن واحد فيهم",
+      "title": "أفضل واحد فيهم",
       "de": "It is the best hotel in town.",
       "minutes": 16,
       "goals": [
@@ -262,61 +262,61 @@
           "ar": "الأحسن",
           "pl": "",
           "ex": "It is the best hotel in town.",
-          "exAr": "هادا هو أحسن فندق فالمدينة."
+          "exAr": "هذا هو أفضل فندق في المدينة."
         },
         {
           "de": "the worst",
-          "ar": "الأخيب",
+          "ar": "الأسوأ",
           "pl": "",
           "ex": "That was the worst film of the year.",
-          "exAr": "داك كان أخيب فيلم فالعام."
+          "exAr": "كان ذلك أسوأ فيلم في العام."
         },
         {
           "de": "the biggest",
           "ar": "الأكبر",
           "pl": "",
           "ex": "It is the biggest market in Morocco.",
-          "exAr": "هادا أكبر سوق فالمغرب."
+          "exAr": "هذا أكبر سوق في المغرب."
         },
         {
           "de": "the most popular",
           "ar": "الأكثر شعبية",
           "pl": "",
           "ex": "It is the most popular café here.",
-          "exAr": "هادي هي القهوة الأكثر شعبية هنا."
+          "exAr": "هذا هو المقهى الأكثر شعبية هنا."
         },
         {
           "de": "as ... as",
-          "ar": "بحال / قد",
+          "ar": "مثل / بقدر",
           "pl": "",
           "ex": "My bag is as heavy as yours.",
-          "exAr": "الجاب ديالي تقيل قد ديالك."
+          "exAr": "حقيبتي ثقيلة بقدر حقيبتك."
         },
         {
           "de": "not as ... as",
-          "ar": "ماشي بحال",
+          "ar": "ليس مثل",
           "pl": "",
           "ex": "This room is not as big as that one.",
-          "exAr": "هاد البيت ماشي كبير بحال داك."
+          "exAr": "هذا البيت ليس كبيرا مثل ذلك."
         },
         {
           "de": "too",
-          "ar": "بزاف (أكثر من اللازم)",
+          "ar": "كثيرا (أكثر من اللازم)",
           "pl": "",
           "ex": "This shirt is too small for me.",
-          "exAr": "هاد القميص صغير بزاف عليا."
+          "exAr": "هذا القميص صغير جدا علي."
         },
         {
           "de": "enough",
           "ar": "كفاية",
           "pl": "",
           "ex": "The room is not big enough.",
-          "exAr": "البيت ماشي كبير بالكفاية."
+          "exAr": "البيت ليس كبيرا بما يكفي."
         }
       ],
       "grammar": {
         "title": "التفضيل و as ... as",
-        "body": "التفضيل كيقارن واحد مع المجموعة كاملة: the + الصفة + est للصفات القصيرة (the cheapest)، و the most + الصفة الطويلة (the most expensive). شواذ: the best، the worst. ومنين بغيتي تقول «بحال» كتستعمل as + صفة + as، والنفي not as ... as. و too كتعني «أكثر من اللازم»، و enough كتعني «بالكفاية» وكتجي من بعد الصفة.",
+        "body": "التفضيل يقارن واحدا مع المجموعة كاملة: the + الصفة + est للصفات القصيرة (the cheapest)، و the most + الصفة الطويلة (the most expensive). شواذ: the best، the worst. وعندما تريد أن تقول «مثل» تستعمل as + صفة + as، والنفي not as ... as. و too تعني «أكثر من اللازم»، و enough تعني «بالكفاية» وتأتي بعد الصفة.",
         "table": {
           "cols": [
             "الصفة",
@@ -356,15 +356,15 @@
             ]
           ]
         },
-        "tip": "الترتيب: too + صفة (too small)، ولكن صفة + enough (big enough). ما كتقولش «enough big».",
+        "tip": "الترتيب: too + صفة (too small)، ولكن صفة + enough (big enough). ولا تقل «enough big».",
         "examples": [
           {
             "de": "This is the most popular restaurant in the area.",
-            "ar": "هادا هو المطعم الأكثر شعبية فالمنطقة."
+            "ar": "هذا هو المطعم الأكثر شعبية في المنطقة."
           },
           {
             "de": "The flat is nice, but it is not big enough for four people.",
-            "ar": "الأبارتمان زوين، ولكن ماشي كبير بالكفاية لأربعة ديال الناس."
+            "ar": "الشقة جميلة، ولكنها ليست كبيرة بما يكفي لأربعة أشخاص."
           }
         ]
       },
@@ -372,32 +372,32 @@
         {
           "who": "Nadia",
           "de": "Which hotel shall we book?",
-          "ar": "أشمن فندق غادي نحجزو؟"
+          "ar": "أي فندق سنحجز؟"
         },
         {
           "who": "Karim",
           "de": "The one near the beach is the cheapest, but it is not as nice as the other one.",
-          "ar": "داك اللي قريب من البحر هو الأرخص، ولكن ماشي زوين بحال داك الآخر."
+          "ar": "ذلك القريب من البحر هو الأرخص، ولكنه ليس جميلا مثل الآخر."
         },
         {
           "who": "Nadia",
           "de": "And the big one in the centre?",
-          "ar": "وداك الكبير اللي فالوسط؟"
+          "ar": "وذاك الكبير الذي في الوسط؟"
         },
         {
           "who": "Karim",
           "de": "That is the most expensive hotel in town. It is too expensive for us.",
-          "ar": "هاداك هو أغلى فندق فالمدينة. غالي بزاف علينا."
+          "ar": "ذلك هو أغلى فندق في المدينة. إنه غال جدا علينا."
         },
         {
           "who": "Nadia",
           "de": "What about the small hotel in the old town?",
-          "ar": "وهاديك الفنديق الصغيرة فالمدينة القديمة؟"
+          "ar": "وماذا عن ذلك الفندق الصغير في المدينة القديمة؟"
         },
         {
           "who": "Karim",
           "de": "That is the best choice. It is quiet and the rooms are big enough.",
-          "ar": "هاداك هو الاختيار الأحسن. هادية والبيوت كبار بالكفاية."
+          "ar": "ذلك هو الخيار الأفضل. إنه هادئ والغرف كبيرة بما يكفي."
         }
       ],
       "exercises": [
@@ -410,13 +410,13 @@
             "⁦best⁩"
           ],
           "a": 0,
-          "why": "التفضيل كياخد the: the best."
+          "why": "التفضيل يأخذ the: the best."
         },
         {
           "type": "fill",
           "q": "⁦This is the ___ building in town. (tall)⁩",
           "a": "tallest",
-          "why": "tall كتاخد est، فكتولي tallest."
+          "why": "tall تأخذ est، فتصبح tallest."
         },
         {
           "type": "mcq",
@@ -437,18 +437,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: هاد البيت ماشي كبير بالكفاية.",
+          "q": "رتّب: هذا البيت ليس كبيرا بما يكفي.",
           "a": "This house is not big enough.",
           "why": "not + صفة + enough."
         },
         {
           "type": "listen",
-          "q": "سمع واختار واش الفندق غالي",
+          "q": "اسمع واختر هل الفندق غال",
           "say": "It is the most expensive hotel in town.",
           "opts": [
-            "هو أغلى فندق فالمدينة",
-            "هو أرخص فندق فالمدينة",
-            "هو أحسن فندق فالمدينة"
+            "هو أغلى فندق في المدينة",
+            "هو أرخص فندق في المدينة",
+            "هو أفضل فندق في المدينة"
           ],
           "a": 0,
           "why": "the most expensive = الأغلى."
@@ -464,7 +464,7 @@
             "⁦more clever⁩"
           ],
           "a": 1,
-          "why": "clever كتاخد est: cleverest."
+          "why": "clever تأخذ est: cleverest."
         },
         {
           "type": "mcq",
@@ -475,11 +475,11 @@
             "⁦like⁩"
           ],
           "a": 1,
-          "why": "as ... as كتحتاج as فالجوج."
+          "why": "as ... as تحتاج as في الجانبين."
         },
         {
           "type": "mcq",
-          "q": "شنو الكلمة اللي كتعني «ماشي كبير بالكفاية»؟",
+          "q": "ما الكلمة التي تعني «ليس كبيرا بما يكفي»؟",
           "opts": [
             "⁦too big⁩",
             "⁦not big enough⁩",

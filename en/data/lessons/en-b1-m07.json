@@ -4,12 +4,12 @@
   "lessons": [
     {
       "id": "en-b1-m07-l1",
-      "title": "كنعشق نقرا",
+      "title": "أحب القراءة",
       "de": "I enjoy reading before bed.",
       "minutes": 18,
       "goals": [
-        "تعرف الأفعال اللي كتاخد ing",
-        "تعرف الأفعال اللي كتاخد to + فعل",
+        "تعرف الأفعال التي تأخذ ing",
+        "تعرف الأفعال التي تأخذ to + فعل",
         "تفرّق بين stop doing و stop to do"
       ],
       "vocab": [
@@ -18,61 +18,61 @@
           "ar": "يعشق / يتلذذ",
           "pl": "",
           "ex": "I enjoy reading before bed.",
-          "exAr": "كنعشق نقرا قبل ما ننعس."
+          "exAr": "أحب أن أقرأ قبل أن أنام."
         },
         {
           "de": "want",
-          "ar": "يبغي",
+          "ar": "يريد",
           "pl": "",
           "ex": "I want to learn Spanish.",
-          "exAr": "بغيت نتعلم الإسبانية."
+          "exAr": "أريد أن أتعلم الإسبانية."
         },
         {
           "de": "decide",
           "ar": "يقرر",
           "pl": "",
           "ex": "We decided to stay at home.",
-          "exAr": "قررنا نبقاو فالدار."
+          "exAr": "قررنا أن نبقى في المنزل."
         },
         {
           "de": "finish",
           "ar": "يكمل",
           "pl": "",
           "ex": "She finished writing the report.",
-          "exAr": "كملت كتابة الروبوغ."
+          "exAr": "انتهيت من كتابة الحجز."
         },
         {
           "de": "avoid",
           "ar": "يتجنب",
           "pl": "",
           "ex": "He avoids talking about it.",
-          "exAr": "كيتجنب يهدر عليه."
+          "exAr": "يتجنب الحديث عنه."
         },
         {
           "de": "hope",
           "ar": "يتمنى",
           "pl": "",
           "ex": "I hope to see you soon.",
-          "exAr": "كنتمنى نشوفك قريب."
+          "exAr": "أتمنى أن أراك قريبا."
         },
         {
           "de": "mind",
-          "ar": "يفرق / يضايقو",
+          "ar": "يزعج / يضايقه",
           "pl": "",
           "ex": "Do you mind opening the window?",
-          "exAr": "واش ماشي مشكل تحل الشرجم؟"
+          "exAr": "هل لا مانع لديك من أن تفتح النافذة؟"
         },
         {
           "de": "plan",
           "ar": "يخطط",
           "pl": "",
           "ex": "We plan to move next year.",
-          "exAr": "كنخططو نتنقلو العام الجاي."
+          "exAr": "نخطط للانتقال العام القادم."
         }
       ],
       "grammar": {
         "title": "الفعل + ing ولا الفعل + to",
-        "body": "بعض الأفعال كتاخد الفعل التاني بـ ing: enjoy, finish, avoid, mind, suggest, keep. وبعضها كتاخدو بـ to: want, decide, hope, plan, need, promise. وكاينين اللي كياخدو الجوج بلا فرق كبير: like, love, start, begin.",
+        "body": "بعض الأفعال تأخذ الفعل الثاني بـ ing: enjoy, finish, avoid, mind, suggest, keep. وبعضها تأخذه بـ to: want, decide, hope, plan, need, promise. وهناك التي تأخذ الاثنين بلا فرق كبير: like, love, start, begin.",
         "table": {
           "cols": [
             "النمط",
@@ -97,25 +97,25 @@
             ],
             [
               "بعد حرف جر",
-              "+ ing دايمًا",
+              "+ ing دائما",
               "good at cooking"
             ],
             [
               "stop",
-              "المعنى كيتبدل",
+              "المعنى يتغير",
               "stop smoking / stop to smoke"
             ]
           ]
         },
-        "tip": "stop smoking = حبس التدخين. stop to smoke = وقف باش يدخن. نفس الشي مع remember و forget: المعنى كيتبدل حسب الشكل.",
+        "tip": "stop smoking = الإقلاع عن التدخين. stop to smoke = التوقف لكي يدخن. والشيء نفسه مع remember و forget: المعنى يتغير حسب الشكل.",
         "examples": [
           {
             "de": "She decided to change jobs, but she enjoys working with her colleagues.",
-            "ar": "قررت تبدل الخدمة، ولكن كتعشق تخدم مع الزملاء ديالها."
+            "ar": "قررت أن تغير العمل، ولكنها تحب أن تعمل مع زملائها."
           },
           {
             "de": "Do you mind waiting for ten minutes?",
-            "ar": "واش ماشي مشكل تتسنى عشر دقايق؟"
+            "ar": "هل لا مانع لديك من أن تنتظر عشر دقائق؟"
           }
         ]
       },
@@ -123,32 +123,32 @@
         {
           "who": "Nadia",
           "de": "What do you do in the evening?",
-          "ar": "شنو كتدير فالعشية؟"
+          "ar": "ماذا تفعل في المساء؟"
         },
         {
           "who": "Karim",
           "de": "I enjoy watching series, but I want to start a new course.",
-          "ar": "كنعشق نتبع السيريات، ولكن بغيت نبدا كورس جديد."
+          "ar": "أحب متابعة المسلسلات، ولكنني أريد أن أبدأ دورة جديدة."
         },
         {
           "who": "Nadia",
           "de": "What kind of course?",
-          "ar": "أشمن نوع ديال الكورس؟"
+          "ar": "أي نوع من الدورة؟"
         },
         {
           "who": "Karim",
           "de": "I decided to learn graphic design. I avoid spending money on games now.",
-          "ar": "قررت نتعلم الديزاين. دابا كتجنب نصرف الفلوس على الألعاب."
+          "ar": "قررت أن أتعلم التصميم. الآن أتجنب أن أصرف النقود على الألعاب."
         },
         {
           "who": "Nadia",
           "de": "Do you mind sharing the website? I hope to join too.",
-          "ar": "واش ماشي مشكل تشارك معايا السيت؟ كنتمنى نلتحق حتى أنا."
+          "ar": "هل لا مانع لديك من أن تشاركني الموقع؟ أتمنى أن ألتحق أنا أيضا."
         },
         {
           "who": "Karim",
           "de": "Not at all. I plan to start on Monday.",
-          "ar": "ماشي مشكل بالمرة. كنخطط نبدا نهار الاثنين."
+          "ar": "لا مانع على الإطلاق. أخطط أن أبدأ يوم الاثنين."
         }
       ],
       "exercises": [
@@ -161,13 +161,13 @@
             "⁦run⁩"
           ],
           "a": 1,
-          "why": "enjoy كتاخد الفعل + ing."
+          "why": "enjoy تأخذ الفعل + ing."
         },
         {
           "type": "fill",
           "q": "⁦She decided ___ change jobs. (to / ing)⁩",
           "a": "to",
-          "why": "decide كتاخد to + فعل."
+          "why": "decide تأخذ to + فعل."
         },
         {
           "type": "mcq",
@@ -178,31 +178,31 @@
             "⁦close⁩"
           ],
           "a": 1,
-          "why": "mind كتاخد ing."
+          "why": "mind تأخذ ing."
         },
         {
           "type": "fill",
           "q": "⁦We hope ___ see you soon. (to)⁩",
           "a": "to",
-          "why": "hope كتاخد to + فعل."
+          "why": "hope تأخذ to + فعل."
         },
         {
           "type": "order",
-          "q": "رتّب: كنعشق نقرا قبل ما ننعس.",
+          "q": "رتّب: أحب أن أقرأ قبل أن أنام.",
           "a": "I enjoy reading before bed.",
-          "why": "enjoy كتاخد الفعل + ing."
+          "why": "enjoy تأخذ الفعل + ing."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو بغا يدير",
+          "q": "اسمع واختر ماذا أراد أن يفعل",
           "say": "I want to start a new course.",
           "opts": [
-            "بغا يبدا كورس جديد",
-            "بغا يسالي الكورس",
-            "بغا يبدل الكورس"
+            "يريد أن يبدأ دورة جديدة",
+            "يريد أن ينهي الدورة",
+            "يريد أن يغير الدورة"
           ],
           "a": 0,
-          "why": "want to start = بغا يبدا."
+          "why": "want to start = يريد أن يبدأ."
         }
       ],
       "quiz": [
@@ -215,7 +215,7 @@
             "⁦write⁩"
           ],
           "a": 1,
-          "why": "finish كتاخد ing."
+          "why": "finish تأخذ ing."
         },
         {
           "type": "mcq",
@@ -226,52 +226,52 @@
             "⁦for⁩"
           ],
           "a": 0,
-          "why": "plan كتاخد to + فعل."
+          "why": "plan تأخذ to + فعل."
         },
         {
           "type": "mcq",
-          "q": "شنو معنى stop smoking؟",
+          "q": "ما معنى stop smoking؟",
           "opts": [
-            "⁦وقف باش يدخن⁩",
-            "⁦حبس التدخين⁩",
-            "⁦بدا يدخن⁩"
+            "⁦⁦توقف لكي يدخن⁩⁩",
+            "⁦⁦الإقلاع عن التدخين⁩⁩",
+            "⁦⁦بدأ يدخن⁩⁩"
           ],
           "a": 1,
-          "why": "stop + ing = حبس."
+          "why": "stop + ing = التوقف."
         }
       ]
     },
     {
       "id": "en-b1-m07-l2",
-      "title": "باش نتعلم",
+      "title": "لكي أتعلم",
       "de": "I am learning English to get a better job.",
       "minutes": 18,
       "goals": [
         "تعبّر على الهدف بـ to + فعل",
-        "تستعمل ing من بعد حروف الجر: good at, interested in",
+        "تستعمل ing بعد حروف الجر: good at, interested in",
         "تفرّق بين make somebody do و let somebody do"
       ],
       "vocab": [
         {
           "de": "to get",
-          "ar": "باش يحصل",
+          "ar": "لكي يحصل",
           "pl": "",
           "ex": "I am learning English to get a better job.",
-          "exAr": "كنتعلم الإنجليزية باش نلقى خدمة حسن."
+          "exAr": "أتعلم الإنجليزية لأجد عملا أفضل."
         },
         {
           "de": "in order to",
-          "ar": "باش (رسمي)",
+          "ar": "لكي (رسمي)",
           "pl": "",
           "ex": "She left early in order to catch the bus.",
-          "exAr": "خرجت بكري باش تلحق الطوبيس."
+          "exAr": "خرجت مبكرا لتلحق بالحافلة."
         },
         {
           "de": "good at",
-          "ar": "مزيان فـ",
+          "ar": "جيد في",
           "pl": "",
           "ex": "He is good at fixing things.",
-          "exAr": "هو مزيان فإصلاح الحوايج."
+          "exAr": "هو جيد في إصلاح الأشياء."
         },
         {
           "de": "interested in",
@@ -282,36 +282,36 @@
         },
         {
           "de": "instead of",
-          "ar": "بدل ما",
+          "ar": "بدلا من أن",
           "pl": "",
           "ex": "Let's walk instead of taking the bus.",
-          "exAr": "يلاه نمشيو على الرجلين بدل ما ناخدو الطوبيس."
+          "exAr": "هيا نمشي على القدمين بدلا من أن نأخذ الحافلة."
         },
         {
           "de": "make",
-          "ar": "يخلي (بالزور)",
+          "ar": "يجبر (بالقوة)",
           "pl": "",
           "ex": "The film made me cry.",
-          "exAr": "الفيلم خلاني نبكي."
+          "exAr": "الفيلم جعلني أبكي."
         },
         {
           "de": "let",
-          "ar": "يخلي (بالإذن)",
+          "ar": "يسمح (بالإذن)",
           "pl": "",
           "ex": "My father let me use his car.",
-          "exAr": "بابا خلاني نستعمل الطوموبيل ديالو."
+          "exAr": "أبي سمح لي أن أستعمل سيارته."
         },
         {
           "de": "afraid of",
-          "ar": "خايف من",
+          "ar": "خائف من",
           "pl": "",
           "ex": "She is afraid of flying.",
-          "exAr": "هي خايفة من الطيران."
+          "exAr": "هي خائفة من الطيران."
         }
       ],
       "grammar": {
         "title": "الهدف و ing بعد حروف الجر",
-        "body": "باش تعبّر على الهدف كتستعمل to + فعل: I went out to buy bread. وبعد أي حرف جر، الفعل كياخد ing: good at cooking, interested in learning, instead of waiting, afraid of flying. و make + مفعول + فعل بلا to (make me cry)، و let + مفعول + فعل بلا to (let me go).",
+        "body": "للتعبير عن الهدف تستعمل to + فعل: I went out to buy bread. وبعد أي حرف جر يأخذ الفعل ing: good at cooking, interested in learning, instead of waiting, afraid of flying. و make + مفعول + فعل بلا to (make me cry)، و let + مفعول + فعل بلا to (let me go).",
         "table": {
           "cols": [
             "الشكل",
@@ -327,7 +327,7 @@
             [
               "حرف جر + ing",
               "good at drawing",
-              "دايمًا ing"
+              "دائما ing"
             ],
             [
               "make + sb + فعل",
@@ -342,19 +342,19 @@
             [
               "interested in + ing",
               "interested in cooking",
-              "ماشي to cook"
+              "وليس to cook"
             ]
           ]
         },
-        "tip": "make و let ما كياخدوش to: He made me wait، ماشي He made me to wait. ولكن بعد passive كترجع to: I was made to wait.",
+        "tip": "make و let لا تأخذان to: He made me wait، وليس He made me to wait. ولكن بعد passive تعود to: I was made to wait.",
         "examples": [
           {
             "de": "She is very good at explaining difficult things.",
-            "ar": "هي مزيانة بزاف فشرح الحوايج الصعبة."
+            "ar": "هي جيدة جدا في شرح الأشياء الصعبة."
           },
           {
             "de": "Let me know if you are interested in joining the course.",
-            "ar": "خبرني إلا كنتي مهتم تلتحق بالكورس."
+            "ar": "أخبرني إن كنت مهتما بالالتحاق بالدورة."
           }
         ]
       },
@@ -362,32 +362,32 @@
         {
           "who": "Hicham",
           "de": "Why are you learning English?",
-          "ar": "علاش كتقرا الإنجليزية؟"
+          "ar": "لماذا تدرس الإنجليزية؟"
         },
         {
           "who": "Salma",
           "de": "To get a better job. I am also interested in studying abroad.",
-          "ar": "باش نلقى خدمة حسن. حتى مهتمة نقرا برا."
+          "ar": "لأجد عملا أفضل. وأنا مهتمة أيضا بالدراسة في الخارج."
         },
         {
           "who": "Hicham",
           "de": "Are you good at speaking?",
-          "ar": "واش نتا مزيانة فالهدرة؟"
+          "ar": "هل أنت جيد في التحدث؟"
         },
         {
           "who": "Salma",
           "de": "Not yet. I am afraid of making mistakes, so I practise with a friend instead of going to a class.",
-          "ar": "مازال. كنخاف نغلط، فيلا كنتمرن مع صاحبتي بدل ما نمشي لقسم."
+          "ar": "مازلت. أخاف أن أخطئ، لذلك أتدرب مع صديقتي بدلا من أن أذهب إلى القسم."
         },
         {
           "who": "Hicham",
           "de": "That is a good idea. My teacher lets us record ourselves.",
-          "ar": "هادي فكرة زوينة. الأستاذة كتخلينا نسجلوا راسنا."
+          "ar": "هذه فكرة جميلة. الأستاذة تسمح لنا بأن نسجل أنفسنا."
         },
         {
           "who": "Salma",
           "de": "I will try that. My sister made me listen to podcasts too.",
-          "ar": "غادي نجرب هادشي. خوتي خلاتني نسمع البودكاست حتى هو."
+          "ar": "سأجرب ذلك. أختي جعلتني أستمع إلى البودكاست أيضا."
         }
       ],
       "exercises": [
@@ -406,7 +406,7 @@
           "type": "fill",
           "q": "⁦She is good at ___ . (cook)⁩",
           "a": "cooking",
-          "why": "من بعد حرف الجر: ing."
+          "why": "بعد حرف الجر: ing."
         },
         {
           "type": "mcq",
@@ -423,25 +423,25 @@
           "type": "fill",
           "q": "⁦He is interested in ___ history. (study)⁩",
           "a": "studying",
-          "why": "interested in كتاخد ing."
+          "why": "interested in تأخذ ing."
         },
         {
           "type": "order",
-          "q": "رتّب: كنقرا باش نلقى خدمة حسن.",
+          "q": "رتّب: أدرس لأجد عملا أفضل.",
           "a": "I study to get a better job.",
           "why": "to + فعل = الهدف."
         },
         {
           "type": "listen",
-          "q": "سمع واختار علاش كيقرا",
+          "q": "اسمع واختر لماذا يدرس",
           "say": "I am learning English to get a better job.",
           "opts": [
-            "باش يلقى خدمة حسن",
-            "باش يسافر",
-            "باش يقرا برا"
+            "ليجد عملا أفضل",
+            "لكي يسافر",
+            "لكي يدرس في الخارج"
           ],
           "a": 0,
-          "why": "to get a better job = باش يلقى خدمة حسن."
+          "why": "to get a better job = ليجد عملا أفضل."
         }
       ],
       "quiz": [
@@ -465,18 +465,18 @@
             "⁦to take⁩"
           ],
           "a": 1,
-          "why": "instead of كتاخد ing."
+          "why": "instead of تأخذ ing."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦I am afraid of to fly.⁩",
             "⁦I am afraid of flying.⁩",
             "⁦I am afraid to flying.⁩"
           ],
           "a": 1,
-          "why": "afraid of كتاخد ing."
+          "why": "afraid of تأخذ ing."
         }
       ]
     }

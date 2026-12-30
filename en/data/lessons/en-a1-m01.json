@@ -8,9 +8,9 @@
    "de": "Hello! My name is …",
    "minutes": 14,
    "goals": [
-    "تسلّم على الناس فالوقت المناسب (morning / evening)",
+    "تسلم على الناس في الوقت المناسب (morning / evening)",
     "تعرف على الاسم بالسؤال What's your name?",
-    "تعرف نتا على راسك بجملة I am … / My name is …"
+    "تعرف بنفسك بجملة I am … / My name is …"
    ],
    "vocab": [
     {
@@ -18,7 +18,7 @@
      "ar": "أهلا / السلام",
      "pl": "",
      "ex": "Hello! I am Sara.",
-     "exAr": "أهلا! أنا سارة."
+     "exAr": "مرحبا! أنا سارة."
     },
     {
      "de": "good morning",
@@ -29,31 +29,31 @@
     },
     {
      "de": "good evening",
-     "ar": "مسا الخير",
+     "ar": "مساء الخير",
      "pl": "",
      "ex": "Good evening, everyone.",
-     "exAr": "مسا الخير للجميع."
+     "exAr": "مساء الخير للجميع."
     },
     {
      "de": "my name is",
-     "ar": "سميتي هي",
+     "ar": "اسمي هو",
      "pl": "",
      "ex": "My name is Youssef.",
-     "exAr": "سميتي يوسف."
+     "exAr": "اسمي يوسف."
     },
     {
      "de": "nice to meet you",
-     "ar": "متشرفين",
+     "ar": "تشرفنا",
      "pl": "",
      "ex": "Nice to meet you, Anna.",
-     "exAr": "متشرفين آنا."
+     "exAr": "تشرفنا آنا."
     },
     {
      "de": "how are you",
      "ar": "كيف حالك",
      "pl": "",
      "ex": "Hello Sam, how are you?",
-     "exAr": "أهلا سام، كيف حالك؟"
+     "exAr": "مرحبا سام، كيف حالك؟"
     },
     {
      "de": "fine, thanks",
@@ -64,15 +64,15 @@
     },
     {
      "de": "goodbye",
-     "ar": "بالسلامة",
+     "ar": "إلى اللقاء",
      "pl": "",
      "ex": "Goodbye, see you tomorrow!",
-     "exAr": "بالسلامة، نتلاقاو غدا!"
+     "exAr": "إلى اللقاء، نلتقي غدا!"
     }
    ],
    "grammar": {
     "title": "الفعل to be (am / is / are)",
-    "body": "الفعل to be هو أول فعل خاصك فالإنجليزية. كيعني (يكون)، وكتستعملو باش تعرف على راسك وواش نتا من شي بلاد. فالعربية كتقول «أنا يوسف» بلا فعل، ولكن فالإنجليزية الفعل ضروري: I am Youssef. ما كاينش جملة بلا فعل.",
+    "body": "الفعل to be هو أول فعل تحتاجه في الإنجليزية. يعني (يكون)، وتستعمله لتعرف بنفسك وللسؤال هل أنت من بلد ما. في العربية تقول «أنا يوسف» بلا فعل، ولكن في الإنجليزية الفعل ضروري: I am Youssef. لا توجد جملة بلا فعل.",
     "table": {
      "cols": [
       "الضمير",
@@ -88,7 +88,7 @@
       [
        "you",
        "are",
-       "نتا / نتوما"
+       "أنت / أنتم"
       ],
       [
        "he",
@@ -108,7 +108,7 @@
       [
        "we",
        "are",
-       "حنا"
+       "نحن"
       ],
       [
        "they",
@@ -117,7 +117,7 @@
       ]
      ]
     },
-    "tip": "I دايمًا معاها am، و he/she/it معاهم is، وباقي الضمائر (you / we / they) معاهم are. فالهدرة العادية كتقصر: I'm, you're, he's, she's, we're, they're.",
+    "tip": "I دائما معها am، و he/she/it معها is، وباقي الضمائر (you / we / they) معها are. وفي الكلام العادي تُختصر: I'm, you're, he's, she's, we're, they're.",
     "examples": [
      {
       "de": "I am from Morocco.",
@@ -125,11 +125,11 @@
      },
      {
       "de": "She is my teacher.",
-      "ar": "هي الأستاذة ديالي."
+      "ar": "هي أستاذتي."
      },
      {
       "de": "We are students.",
-      "ar": "حنا طلبة."
+      "ar": "نحن طلبة."
      }
     ]
    },
@@ -137,32 +137,32 @@
     {
      "who": "Anna",
      "de": "Hello! I am Anna. What's your name?",
-     "ar": "أهلا! أنا آنا. شنو سميتك؟"
+     "ar": "مرحبا! أنا آنا. ما اسمك؟"
     },
     {
      "who": "Youssef",
      "de": "Hi Anna. My name is Youssef.",
-     "ar": "أهلا آنا. سميتي يوسف."
+     "ar": "مرحبا آنا. اسمي يوسف."
     },
     {
      "who": "Anna",
      "de": "Nice to meet you, Youssef.",
-     "ar": "متشرفين يوسف."
+     "ar": "تشرفنا يوسف."
     },
     {
      "who": "Youssef",
      "de": "Nice to meet you too. How are you?",
-     "ar": "متشرفين حتى أنا. كيف حالك؟"
+     "ar": "تشرفنا أنا أيضا. كيف حالك؟"
     },
     {
      "who": "Anna",
      "de": "I am fine, thanks. And you?",
-     "ar": "أنا بخير، شكرا. ونتا؟"
+     "ar": "أنا بخير، شكرا. وأنت؟"
     },
     {
      "who": "Youssef",
      "de": "I am fine. Goodbye, Anna!",
-     "ar": "أنا بخير. بالسلامة آنا!"
+     "ar": "أنا بخير. إلى اللقاء آنا!"
     }
    ],
    "exercises": [
@@ -175,7 +175,7 @@
       "⁦Me⁩"
      ],
      "a": 0,
-     "why": "الملكية كتعطى بـ my: my name = سميتي."
+     "why": "الملكية تُعطى بـ my: my name = اسمي."
     },
     {
      "type": "fill",
@@ -185,14 +185,14 @@
     },
     {
      "type": "mcq",
-     "q": "كيفاش تسلّم على واحد فالصباح؟",
+     "q": "كيف تسلم على شخص في الصباح؟",
      "opts": [
       "⁦Good evening!⁩",
       "⁦Good morning!⁩",
       "⁦Goodbye!⁩"
      ],
      "a": 1,
-     "why": "الصباح = good morning، والمسا = good evening."
+     "why": "الصباح = good morning، والمساء = good evening."
     },
     {
      "type": "fill",
@@ -202,9 +202,9 @@
     },
     {
      "type": "order",
-     "q": "رتّب: سميتي يوسف.",
+     "q": "رتّب: اسمي يوسف.",
      "a": "My name is Youssef.",
-     "why": "فالإنجليزية الفعل is ضروري فالوسط."
+     "why": "في الإنجليزية الفعل is ضروري في الوسط."
     },
     {
      "type": "listen",
@@ -212,11 +212,11 @@
      "say": "Good evening, Mr Brown.",
      "opts": [
       "صباح الخير سيد براون",
-      "مسا الخير سيد براون",
-      "بالسلامة سيد براون"
+      "مساء الخير سيد براون",
+      "إلى اللقاء سيد براون"
      ],
      "a": 1,
-     "why": "Good evening = مسا الخير."
+     "why": "Good evening = مساء الخير."
     }
    ],
    "quiz": [
@@ -229,7 +229,7 @@
       "⁦are⁩"
      ],
      "a": 1,
-     "why": "I دايمًا معاها am."
+     "why": "I دائما معها am."
     },
     {
      "type": "mcq",
@@ -244,7 +244,7 @@
     },
     {
      "type": "mcq",
-     "q": "واحد قال ليك ⁦Nice to meet you.⁩ شنو كتجيب؟",
+     "q": "قال لك شخص ⁦Nice to meet you.⁩ ماذا تجيب؟",
      "opts": [
       "⁦Nice to meet you too.⁩",
       "⁦Good morning.⁩",
@@ -257,13 +257,13 @@
   },
   {
    "id": "en-a1-m01-l2",
-   "title": "منين نتا وفين كتسكن",
+   "title": "من أين أنت وأين تسكن",
    "de": "Where are you from?",
    "minutes": 15,
    "goals": [
-    "تسأل وتجاوب على البلاد والمدينة (Where are you from?)",
+    "تسأل وتجيب عن البلد والمدينة (Where are you from?)",
     "تستعمل a / an قبل الأسماء",
-    "تفرّق بين السؤال والجواب فالفعل to be"
+    "تفرق بين السؤال والجواب في الفعل to be"
    ],
    "vocab": [
     {
@@ -271,14 +271,14 @@
      "ar": "البلاد",
      "pl": "countries",
      "ex": "Morocco is a beautiful country.",
-     "exAr": "المغرب بلاد زوينة."
+     "exAr": "المغرب بلد جميل."
     },
     {
      "de": "city",
      "ar": "المدينة",
      "pl": "cities",
      "ex": "I live in a big city.",
-     "exAr": "كنسكن فمدينة كبيرة."
+     "exAr": "أسكن في مدينة كبيرة."
     },
     {
      "de": "from",
@@ -292,14 +292,14 @@
      "ar": "يسكن / يعيش",
      "pl": "",
      "ex": "We live in Rabat.",
-     "exAr": "حنا كنسكنو فالرباط."
+     "exAr": "نحن نسكن في الرباط."
     },
     {
      "de": "speak",
-     "ar": "يهدر / كيهدر",
+     "ar": "يتحدث / يتحدث",
      "pl": "",
      "ex": "I speak Arabic and French.",
-     "exAr": "كنهدر العربية والفرنسية."
+     "exAr": "أتحدث العربية والفرنسية."
     },
     {
      "de": "language",
@@ -320,12 +320,12 @@
      "ar": "أستاذ",
      "pl": "teachers",
      "ex": "My teacher is from England.",
-     "exAr": "الأستاذ ديالي من إنجلترا."
+     "exAr": "أستاذي من إنجلترا."
     }
    ],
    "grammar": {
     "title": "السؤال بـ to be و a / an",
-    "body": "باش تسأل، كتقدّم الفعل على الضمير: You are from Morocco → Are you from Morocco? و Where are you from? كتعني «منين نتا؟». و a / an كتحطها قبل الاسم المفرد اللي ما معروفش: a student, a city, a teacher.",
+    "body": "لتسأل، تقدم الفعل على الضمير: You are from Morocco → Are you from Morocco? و Where are you from? تعني «من أين أنت؟». و a / an تضعهما قبل الاسم المفرد غير المعروف: a student, a city, a teacher.",
     "table": {
      "cols": [
       "الجملة",
@@ -336,34 +336,34 @@
       [
        "You are from Spain.",
        "Are you from Spain?",
-       "واش نتا من إسبانيا؟"
+       "هل أنت من إسبانيا؟"
       ],
       [
        "She is a teacher.",
        "Is she a teacher?",
-       "واش هي أستاذة؟"
+       "هل هي أستاذة؟"
       ],
       [
        "—",
        "Where are you from?",
-       "منين نتا؟"
+       "من أين أنت؟"
       ],
       [
        "—",
        "Where do you live?",
-       "فين كتسكن؟"
+       "أين تسكن؟"
       ]
      ]
     },
-    "tip": "a قبل الحرف الساكن (a city, a student)، و an قبل الصوت ديال حرف علّة (an apple, an English teacher). فالسؤال ما كاينش a فبلاصتها كتجي أي حاجة؟ لا: Are you a student? كتبقى a.",
+    "tip": "a قبل الحرف الساكن (a city, a student)، و an قبل صوت حرف علة (an apple, an English teacher). وفي السؤال لا تختفي a: Are you a student? تبقى a.",
     "examples": [
      {
       "de": "Where are you from? — I am from Morocco.",
-      "ar": "منين نتا؟ — أنا من المغرب."
+      "ar": "من أين أنت؟ — أنا من المغرب."
      },
      {
       "de": "Is she a teacher? — Yes, she is.",
-      "ar": "واش هي أستاذة؟ — إيه، هي أستاذة."
+      "ar": "هل هي أستاذة؟ — نعم، هي أستاذة."
      }
     ]
    },
@@ -371,32 +371,32 @@
     {
      "who": "Anna",
      "de": "Where are you from, Youssef?",
-     "ar": "منين نتا يا يوسف؟"
+     "ar": "من أين أنت يا يوسف؟"
     },
     {
      "who": "Youssef",
      "de": "I am from Morocco. I live in Meknes.",
-     "ar": "أنا من المغرب. كنسكن فمكناس."
+     "ar": "أنا من المغرب. أسكن في مكناس."
     },
     {
      "who": "Anna",
      "de": "Is Meknes a big city?",
-     "ar": "واش مكناس مدينة كبيرة؟"
+     "ar": "هل مكناس مدينة كبيرة؟"
     },
     {
      "who": "Youssef",
      "de": "No, it is not very big. It is a nice city.",
-     "ar": "لا، ماشي كبيرة بزاف. هي مدينة زوينة."
+     "ar": "لا، ليست كبيرة جدا. إنها مدينة جميلة."
     },
     {
      "who": "Anna",
      "de": "Do you speak English?",
-     "ar": "واش كتهدر الإنجليزية؟"
+     "ar": "هل تتحدث الإنجليزية؟"
     },
     {
      "who": "Youssef",
      "de": "A little. I speak Arabic and French, and now I learn English.",
-     "ar": "شوية. كنهدر العربية والفرنسية، ودابا كنتعلم الإنجليزية."
+     "ar": "قليلا. أتحدث العربية والفرنسية، والآن أتعلم الإنجليزية."
     }
    ],
    "exercises": [
@@ -409,7 +409,7 @@
       "⁦Who⁩"
      ],
      "a": 1,
-     "why": "Where = فين/منين، وWhat = شنو."
+     "why": "Where = أين/من أين، وWhat = ماذا."
     },
     {
      "type": "fill",
@@ -426,7 +426,7 @@
       "⁦She a is teacher.⁩"
      ],
      "a": 0,
-     "why": "خاصك a قبل الاسم المفرد اللي ما معروفش."
+     "why": "تحتاج a قبل الاسم المفرد غير المعروف."
     },
     {
      "type": "fill",
@@ -436,21 +436,21 @@
     },
     {
      "type": "order",
-     "q": "رتّب: أنا كنسكن فمكناس.",
+     "q": "رتّب: أنا أسكن في مكناس.",
      "a": "I live in Meknes.",
-     "why": "الترتيب: الضمير + الفعل + in + البلاصة."
+     "why": "الترتيب: الضمير + الفعل + in + المكان."
     },
     {
      "type": "listen",
      "q": "سمع السؤال واختار المعنى",
      "say": "Where do you live?",
      "opts": [
-      "منين نتا؟",
-      "فين كتسكن؟",
-      "شنو سميتك؟"
+      "من أين أنت؟",
+      "أين تسكن؟",
+      "ما اسمك؟"
      ],
      "a": 1,
-     "why": "Where do you live? = فين كتسكن؟"
+     "why": "Where do you live? = أين تسكن؟"
     }
    ],
    "quiz": [
@@ -463,7 +463,7 @@
       "⁦Am⁩"
      ],
      "a": 1,
-     "why": "she + is، وفالسؤال كتقدّم is."
+     "why": "she + is، وفي السؤال تقدم is."
     },
     {
      "type": "mcq",
@@ -474,7 +474,7 @@
       "— (بلا حاجة)"
      ],
      "a": 2,
-     "why": "أسماء اللغات ما كياخدوش a/an."
+     "why": "أسماء اللغات لا تأخذ a/an."
     },
     {
      "type": "mcq",

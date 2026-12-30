@@ -10,7 +10,7 @@
    "goals": [
     "تسلّم على الناس فالوقت المناسب (bonjour / bonsoir)",
     "تقول سميتك وتسول على سميت الآخرين",
-    "تفرّق بين tu و vous ومنين كتستعمل كل واحدة"
+    "تفرّق بين tu و vous ومتى تستعمل كل واحدة"
    ],
    "vocab": [
     {
@@ -18,7 +18,7 @@
      "ar": "أهلا / صباح الخير",
      "pl": "",
      "ex": "Bonjour, madame !",
-     "exAr": "أهلا مدام!"
+     "exAr": "أهلاً سيدتي!"
     },
     {
      "de": "bonsoir",
@@ -50,29 +50,29 @@
     },
     {
      "de": "comment vous appelez-vous ?",
-     "ar": "شنو سميتكم؟",
+     "ar": "ما اسمكم؟",
      "pl": "",
      "ex": "Comment vous appelez-vous, monsieur ?",
-     "exAr": "شنو سميتكم سيد؟"
+     "exAr": "ما اسمكم، سيدي؟"
     },
     {
      "de": "enchanté",
      "ar": "متشرف",
      "pl": "",
      "ex": "Enchanté, madame.",
-     "exAr": "متشرف مدام."
+     "exAr": "تشرفت سيدتي."
     },
     {
      "de": "merci",
      "ar": "شكرا",
      "pl": "",
      "ex": "Merci beaucoup !",
-     "exAr": "شكرا بزاف!"
+     "exAr": "شكراً جزيلاً!"
     }
    ],
    "grammar": {
     "title": "الفعل s'appeler والضمائر je / tu / il / elle",
-    "body": "باش تعرّف على راسك بالفرنسية كتستعمل الفعل s'appeler (يتسمى). كل ضمير عندو شكل ديالو، والفعل كيتبدل معاه. هو من الأفعال اللي كتسمى «ضمائرية»، يعني كيجي معاه الضمير اللاصق me / te / se.",
+    "body": "لتعرّف عن نفسك بالفرنسية تستعمل الفعل s'appeler (يُسمّى). كل ضمير له شكله، والفعل يتغيّر معه. هو من الأفعال التي تُسمى «ضمائرية»، أي يأتي معه الضمير الملتصق me / te / se.",
     "table": {
      "cols": [
       "الضمير",
@@ -88,31 +88,31 @@
       [
        "tu",
        "t'appelles",
-       "نتا سميتك"
+       "أنت اسمك"
       ],
       [
        "il / elle",
        "s'appelle",
-       "هو / هي سميتو"
+       "هو / هي اسمه"
       ],
       [
        "nous",
        "nous appelons",
-       "حنا سميتنا"
+       "نحن اسمنا"
       ],
       [
        "vous",
        "vous appelez",
-       "نتوما / نتا (رسمي) سميتكم"
+       "أنتم / أنت (رسمي) اسمكم"
       ],
       [
        "ils / elles",
        "s'appellent",
-       "هوما سميتهم"
+       "هم اسمهم"
       ]
      ]
     },
-    "tip": "vous ماشي غير للجمع: كتستعملو حتى مع واحد ما كتعرفوش، ولا مع الأستاذ، ولا مع شي واحد كبير فالعمر. مع الأصحاب والدراري كتستعمل tu.",
+    "tip": "vous ليست للجمع فقط: تُستعمل أيضاً مع شخص لا تعرفه، أو مع الأستاذ، أو مع شخص كبير في السن. مع الأصدقاء والأطفال تستعمل tu.",
     "examples": [
      {
       "de": "Je m'appelle Sara.",
@@ -120,11 +120,11 @@
      },
      {
       "de": "Comment tu t'appelles ?",
-      "ar": "شنو سميتك؟"
+      "ar": "ما اسمك؟"
      },
      {
       "de": "Elle s'appelle Nadia.",
-      "ar": "هي سميتها نادية."
+      "ar": "هي اسمها نادية."
      }
     ]
    },
@@ -163,7 +163,7 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "الساعة ثمنية فالليل، كيفاش تسلّم على واحد؟",
+     "q": "الساعة الثامنة مساءً، كيف تُسلّم على أحد؟",
      "opts": [
       "Bonjour !",
       "Bonsoir !",
@@ -176,18 +176,18 @@
      "type": "fill",
      "q": "Je ___ Amine. (s'appeler)",
      "a": "m'appelle",
-     "why": "مع je الفعل كيولي m'appelle."
+     "why": "مع je يصبح الفعل m'appelle."
     },
     {
      "type": "mcq",
-     "q": "كيفاش تسول واحد ما كتعرفوش على سميتو؟",
+     "q": "كيف تسأل شخصاً لا تعرفه عن اسمه؟",
      "opts": [
       "Comment tu t'appelles ?",
       "Comment vous appelez-vous ?",
       "Salut, ça va ?"
      ],
      "a": 1,
-     "why": "مع الناس اللي ما كتعرفهمش كتستعمل vous، يعني comment vous appelez-vous ?"
+     "why": "مع الناس الذين لا تعرفهم تستعمل vous، أي comment vous appelez-vous ?"
     },
     {
      "type": "order",
@@ -197,7 +197,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار اللي سمعتي",
+     "q": "استمع واختر ما سمعته",
      "say": "Bonjour, je m'appelle Sara.",
      "opts": [
       "Bonjour, je m'appelle Sara.",
@@ -211,18 +211,18 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Enchanté» كتعني:",
+     "q": "«Enchanté» تعني:",
      "opts": [
       "متشرف",
       "بالسلامة",
       "شكرا"
      ],
      "a": 0,
-     "why": "enchanté = متشرف، كتقال منين كتلاقى شي واحد أول مرة."
+     "why": "enchanté = تشرفت، تُقال عند لقاء شخص لأول مرة."
     },
     {
      "type": "mcq",
-     "q": "مع الأستاذ فالجامعة كتستعمل:",
+     "q": "مع الأستاذ في الجامعة تستعمل:",
      "opts": [
       "tu",
       "vous",
@@ -233,34 +233,34 @@
     },
     {
      "type": "mcq",
-     "q": "«Au revoir» كتعني:",
+     "q": "«Au revoir» تعني:",
      "opts": [
       "أهلا",
       "مسا الخير",
       "بالسلامة"
      ],
      "a": 2,
-     "why": "au revoir = بالسلامة، كتقال منين كتمشي."
+     "why": "au revoir = إلى اللقاء، تُقال عند المغادرة."
     }
    ]
   },
   {
    "id": "fr-a1-m01-l2",
-   "title": "كيفاش راك؟ ومنين نتا؟",
+   "title": "كيف حالك؟ ومن أين أنت؟",
    "de": "Comment ça va ? Tu viens d'où ?",
    "minutes": 15,
    "goals": [
     "تسول على الحال وتجاوب (ça va bien / ça va mal)",
-    "تقول الجنسية ديالك بالفرنسية (marocain / marocaine)",
-    "تقول منين نتا بـ je viens de"
+    "تقول جنسيتك بالفرنسية (marocain / marocaine)",
+    "تقول من أين أنت بـ je viens de"
    ],
    "vocab": [
     {
      "de": "comment ça va ?",
-     "ar": "كيفاش راك؟",
+     "ar": "كيف حالك؟",
      "pl": "",
      "ex": "Bonjour, comment ça va ?",
-     "exAr": "أهلا، كيفاش راك؟"
+     "exAr": "أهلاً، كيف حالك؟"
     },
     {
      "de": "ça va bien",
@@ -271,10 +271,10 @@
     },
     {
      "de": "ça va mal",
-     "ar": "ماشي مزيان",
+     "ar": "ليس جيداً",
      "pl": "",
      "ex": "Non, ça va mal aujourd'hui.",
-     "exAr": "لا، ماشي مزيان اليوم."
+     "exAr": "لا، ليس جيداً اليوم."
     },
     {
      "de": "comme ci comme ça",
@@ -314,7 +314,7 @@
    ],
    "grammar": {
     "title": "الفعل être والجنسية",
-    "body": "être (يكون) هو أول فعل خاصك فكل حوار: كتعرف بيه على راسك، وكتقول منين نتا. فالعربية كتقول «أنا مغربي» بلا فعل، ولكن فالفرنسية الفعل ضروري: Je suis marocain.",
+    "body": "être (يكون) هو أول فعل تحتاجه في كل حوار: تعرّف به نفسك، وتقول من أين أنت. في العربية تقول «أنا مغربي» بدون فعل، ولكن في الفرنسية الفعل ضروري: Je suis marocain.",
     "table": {
      "cols": [
       "الضمير",
@@ -330,7 +330,7 @@
       [
        "tu",
        "es",
-       "نتا / نتوما (مع الأصحاب)"
+       "أنت / أنتم (مع الأصدقاء)"
       ],
       [
        "il / elle",
@@ -340,21 +340,21 @@
       [
        "nous",
        "sommes",
-       "حنا"
+       "نحن"
       ],
       [
        "vous",
        "êtes",
-       "نتوما / نتا (رسمي)"
+       "أنتم / أنت (رسمي)"
       ],
       [
        "ils / elles",
        "sont",
-       "هوما"
+       "هم"
       ]
      ]
     },
-    "tip": "الجنسية كتتبع جنس الشخص: marocain للمذكر و marocaine للمؤنث (كنزيدو e). نفس الشي: français / française، allemand / allemande، espagnol / espagnole.",
+    "tip": "الجنسية تتبع جنس الشخص: marocain للمذكر و marocaine للمؤنث (نضيف e). الشيء نفسه: français / française، allemand / allemande، espagnol / espagnole.",
     "examples": [
      {
       "de": "Je suis marocaine.",
@@ -362,11 +362,11 @@
      },
      {
       "de": "Tu es d'où ?",
-      "ar": "منين نتا؟"
+      "ar": "من أين أنت؟"
      },
      {
       "de": "Nous sommes étudiants.",
-      "ar": "حنا طلبة."
+      "ar": "نحن طلاب."
      }
     ]
    },
@@ -374,7 +374,7 @@
     {
      "who": "Nadia",
      "de": "Salut Youssef ! Comment ça va ?",
-     "ar": "سلام يوسف! كيفاش راك؟"
+     "ar": "مرحباً يوسف! كيف حالك؟"
     },
     {
      "who": "Youssef",
@@ -384,7 +384,7 @@
     {
      "who": "Nadia",
      "de": "Comme ci comme ça. Tu viens d'où ?",
-     "ar": "لا باس لا خاس. منين نتا؟"
+     "ar": "لا بأس ولا سوء. من أين أنت؟"
     },
     {
      "who": "Youssef",
@@ -405,14 +405,14 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "واحد جاوبك «ça va bien»، كيفاش تجاوب؟",
+     "q": "أجابك أحد «ça va bien»، كيف تجيب؟",
      "opts": [
       "Merci beaucoup.",
       "Et toi ?",
       "Au revoir."
      ],
      "a": 1,
-     "why": "منين كيقول ليك ça va bien، كتسولو et toi ? يعني ونتا؟"
+     "why": "عندما يقول لك ça va bien، تسأله et toi ? أي وأنت؟"
     },
     {
      "type": "fill",
@@ -422,14 +422,14 @@
     },
     {
      "type": "mcq",
-     "q": "بنت مغربية كتقول:",
+     "q": "فتاة مغربية تقول:",
      "opts": [
       "Je suis marocain.",
       "Je suis marocaine.",
       "Je suis marocaines."
      ],
      "a": 1,
-     "why": "المؤنث كيزيد e: marocaine."
+     "why": "المؤنث يضيف e: marocaine."
     },
     {
      "type": "order",
@@ -439,7 +439,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: كيفاش راك؟",
+     "q": "استمع واختر: كيف حالك؟",
      "say": "Comment ça va ?",
      "opts": [
       "Comment ça va ?",
@@ -447,39 +447,39 @@
       "Tu viens d'où ?"
      ],
      "a": 0,
-     "why": "comment ça va = كيفاش راك."
+     "why": "comment ça va = كيف حالك."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Comme ci comme ça» كتعني:",
+     "q": "«Comme ci comme ça» تعني:",
      "opts": [
-      "بخير بزاف",
+      "بخير جداً",
       "لا باس لا خاس",
-      "ماشي مزيان"
+      "ليس جيداً"
      ],
      "a": 1,
-     "why": "لا مزيانة لا خايبة، فالنص."
+     "why": "لا جيدة ولا سيئة، في الوسط."
     },
     {
      "type": "mcq",
-     "q": "مع صاحبك كتسول:",
+     "q": "مع شريكك تسأل:",
      "opts": [
       "Comment vous appelez-vous ?",
       "Comment tu t'appelles ?",
       "Vous êtes marocain ?"
      ],
      "a": 1,
-     "why": "مع الصاحب كتستعمل tu."
+     "why": "مع الصديق تستعمل tu."
     },
     {
      "type": "mcq",
-     "q": "«Je viens de Rabat» كتعني:",
+     "q": "«Je viens de Rabat» تعني:",
      "opts": [
       "أنا من الرباط",
       "أنا ساكن فالرباط",
-      "أنا ماشي من الرباط"
+      "أنا لست من الرباط"
      ],
      "a": 0,
      "why": "venir de = يجي من."

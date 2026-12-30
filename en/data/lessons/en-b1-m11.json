@@ -4,49 +4,49 @@
   "lessons": [
     {
       "id": "en-b1-m11-l1",
-      "title": "إيميل رسمي",
+      "title": "بريد رسمي",
       "de": "I am writing to ask about the course.",
       "minutes": 18,
       "goals": [
-        "تكتب إيميل رسمي: البداية، الطلب، الخاتمة",
+        "تكتب بريدا رسميا: البداية، الطلب، الخاتمة",
         "تفرّق بين الرسمي وغير الرسمي",
         "تستعمل I am writing to ... و I look forward to ..."
       ],
       "vocab": [
         {
           "de": "Dear Sir or Madam",
-          "ar": "إلى السيد أو السيدة (بلا اسم)",
+          "ar": "إلى السيد أو السيدة (بدون اسم)",
           "pl": "",
           "ex": "Dear Sir or Madam, I am writing to apply for the job.",
-          "exAr": "إلى السيد أو السيدة، كنكتب باش نترشح للخدمة."
+          "exAr": "إلى السيد أو السيدة، أكتب لأتقدم للوظيفة."
         },
         {
           "de": "I am writing to",
-          "ar": "كنكتب باش",
+          "ar": "أكتب لكي",
           "pl": "",
           "ex": "I am writing to ask about the course.",
-          "exAr": "كنكتب باش نسول على الكورس."
+          "exAr": "أكتب لأستفسر عن الدورة."
         },
         {
           "de": "enquiry",
           "ar": "استفسار",
           "pl": "enquiries",
           "ex": "Thank you for your enquiry.",
-          "exAr": "شكرا على الاستفسار ديالك."
+          "exAr": "شكرا على استفسارك."
         },
         {
           "de": "attach",
           "ar": "يلحق",
           "pl": "",
           "ex": "I have attached my CV.",
-          "exAr": "لحقت السيرة الذاتية ديالي."
+          "exAr": "أرفقت سيرتي الذاتية."
         },
         {
           "de": "look forward to",
-          "ar": "نتشوق لـ",
+          "ar": "نتطلع إلى",
           "pl": "",
           "ex": "I look forward to hearing from you.",
-          "exAr": "كنتشوق نسمع منك."
+          "exAr": "أتطلع إلى أن أسمع منك."
         },
         {
           "de": "regards",
@@ -60,19 +60,19 @@
           "ar": "يجاوب",
           "pl": "",
           "ex": "Please reply before Friday.",
-          "exAr": "جاوب قبل الجمعة عافاك."
+          "exAr": "أجب قبل الجمعة من فضلك."
         },
         {
           "de": "formal",
           "ar": "رسمي",
           "pl": "",
           "ex": "This is a formal email.",
-          "exAr": "هاد الإيميل رسمي."
+          "exAr": "هذا البريد الإلكتروني رسمي."
         }
       ],
       "grammar": {
-        "title": "بنية الإيميل الرسمي",
-        "body": "الإيميل الرسمي فيه: تحية (Dear Mr Brown / Dear Sir or Madam)، سبب الكتابة (I am writing to ...)، التفاصيل فمقطع قصير، الطلب (Could you ...?)، وخاتمة (I look forward to hearing from you. Kind regards). ما كتستعملش Hi ولا Thanks فالإيميل الرسمي.",
+        "title": "بنية البريد الرسمي",
+        "body": "البريد الرسمي فيه: تحية (Dear Mr Brown / Dear Sir or Madam)، سبب الكتابة (I am writing to ...)، التفاصيل في مقطع قصير، الطلب (Could you ...?)، وخاتمة (I look forward to hearing from you. Kind regards). ولا تستعمل Hi أو Thanks في البريد الرسمي.",
         "table": {
           "cols": [
             "الجزء",
@@ -107,15 +107,15 @@
             ]
           ]
         },
-        "tip": "فالإيميل الرسمي ما كتختاصرش: I am writing، ماشي I'm writing. ولكن I'd و I'll مقبولين فالإيميل المهني العادي.",
+        "tip": "في البريد الرسمي لا تختصر: I am writing، وليس I'm writing. ولكن I'd و I'll مقبولان في البريد المهني العادي.",
         "examples": [
           {
             "de": "I am writing to confirm my appointment on Tuesday at ten.",
-            "ar": "كنكتب باش نأكد الموعد ديالي الثلاثاء فالعشرة."
+            "ar": "أكتب لأؤكد موعدي الثلاثاء في العاشرة."
           },
           {
             "de": "Please find attached the report you asked for.",
-            "ar": "هاك فالملحق الروبوغ اللي طلبتي."
+            "ar": "ها هو في المرفق الحجز الذي طلبت."
           }
         ]
       },
@@ -123,7 +123,7 @@
         {
           "who": "Sara",
           "de": "Can you check this email before I send it?",
-          "ar": "واش تقدر تشوف هاد الإيميل قبل ما نصيفطو؟"
+          "ar": "هل يمكنك أن تراجع هذا البريد قبل أن أرسله؟"
         },
         {
           "who": "Omar",
@@ -133,22 +133,22 @@
         {
           "who": "Sara",
           "de": "The manager of a language school. I am writing to ask about their evening courses.",
-          "ar": "لمدير مدرسة ديال اللغات. كنكتب باش نسول على الكورسات ديال العشية."
+          "ar": "إلى مدير مدرسة لغات. أكتب لأستفسر عن دورات المساء."
         },
         {
           "who": "Omar",
           "de": "Good. Start with Dear Sir or Madam if you don't know the name, and finish with I look forward to hearing from you.",
-          "ar": "زوين. بدا بـ Dear Sir or Madam إلا ما كنتيش عارفة الاسم، وسالي بـ I look forward to hearing from you."
+          "ar": "جيد. ابدأ بـ Dear Sir or Madam إذا لم تكن تعرف الاسم، وأنهِ بـ I look forward to hearing from you."
         },
         {
           "who": "Sara",
           "de": "And should I attach my CV?",
-          "ar": "وواش نلحق السيرة الذاتية ديالي؟"
+          "ar": "وهل أرفق سيرتي الذاتية؟"
         },
         {
           "who": "Omar",
           "de": "Yes, and don't forget Kind regards at the end. No emojis!",
-          "ar": "إيه، وما تنسايش Kind regards فالأخير. بلا إيموجي!"
+          "ar": "نعم، ولا تنس Kind regards في الآخر. بلا إيموجي!"
         }
       ],
       "exercises": [
@@ -161,11 +161,11 @@
             "⁦Hello⁩"
           ],
           "a": 0,
-          "why": "التحية الرسمية بلا اسم: Dear Sir or Madam."
+          "why": "التحية الرسمية بدون اسم: Dear Sir or Madam."
         },
         {
           "type": "fill",
-          "q": "⁦I am writing to ___ about the price. (نسول)⁩",
+          "q": "⁦⁦I am writing to ___ about the price. (أسأل)⁩⁩",
           "a": "ask",
           "why": "الصيغة: I am writing to ask about ..."
         },
@@ -178,7 +178,7 @@
             "⁦heard⁩"
           ],
           "a": 1,
-          "why": "look forward to كتاخد ing."
+          "why": "look forward to تأخذ ing."
         },
         {
           "type": "fill",
@@ -188,21 +188,21 @@
         },
         {
           "type": "order",
-          "q": "رتّب: كنتشوق نسمع منك.",
+          "q": "رتّب: أتطلع إلى أن أسمع منك.",
           "a": "I look forward to hearing from you.",
-          "why": "look forward to كتاخد ing."
+          "why": "look forward to تأخذ ing."
         },
         {
           "type": "listen",
-          "q": "سمع واختار علاش كتب",
+          "q": "اسمع واختر لماذا كتب",
           "say": "I am writing to ask about their evening courses.",
           "opts": [
-            "باش تسول على الكورسات ديال العشية",
-            "باش تسول على الثمن",
-            "باش تشكي على الكورس"
+            "للاستفسار عن دورات المساء",
+            "لتسأل عن الثمن",
+            "لتشتكي على الدورة"
           ],
           "a": 0,
-          "why": "to ask about = باش تسول على."
+          "why": "to ask about = للسؤال عن."
         }
       ],
       "quiz": [
@@ -226,11 +226,11 @@
             "⁦attaching⁩"
           ],
           "a": 0,
-          "why": "have attached = لحقت."
+          "why": "have attached = أرفقت."
         },
         {
           "type": "mcq",
-          "q": "أشمن تحية رسمية؟",
+          "q": "أي تحية رسمية؟",
           "opts": [
             "⁦Hi Tom,⁩",
             "⁦Dear Mr Brown,⁩",
@@ -249,7 +249,7 @@
       "goals": [
         "تجاوب على أسئلة المقابلة الشائعة",
         "تحكي على تجربتك بالمضارع التام والماضي",
-        "تسأل أسئلة ذكية فالآخر"
+        "تسأل أسئلة ذكية في الآخر"
       ],
       "vocab": [
         {
@@ -264,58 +264,58 @@
           "ar": "خبرة",
           "pl": "",
           "ex": "I have five years of experience in sales.",
-          "exAr": "عندي خمسة ديال العوام ديال الخبرة فالبيع."
+          "exAr": "لدي خمس سنوات من الخبرة في البيع."
         },
         {
           "de": "strength",
           "ar": "نقطة قوة",
           "pl": "strengths",
           "ex": "My main strength is communication.",
-          "exAr": "نقطة القوة الرئيسية ديالي هي التواصل."
+          "exAr": "نقطة قوتي الرئيسية هي التواصل."
         },
         {
           "de": "weakness",
           "ar": "نقطة ضعف",
           "pl": "weaknesses",
           "ex": "My weakness is that I work too much.",
-          "exAr": "نقطة الضعف ديالي هي أني كنخدم بزاف."
+          "exAr": "نقطة ضعفي هي أنني أعمل كثيرا."
         },
         {
           "de": "teamwork",
-          "ar": "العمل فالجماعة",
+          "ar": "العمل الجماعي",
           "pl": "",
           "ex": "I am good at teamwork.",
-          "exAr": "أنا مزيان فالعمل فالجماعة."
+          "exAr": "أنا جيد في العمل الجماعي."
         },
         {
           "de": "challenge",
           "ar": "تحدي",
           "pl": "challenges",
           "ex": "The biggest challenge was the deadline.",
-          "exAr": "أكبر تحدي كان آخر الأجل."
+          "exAr": "أكبر تحد كان الموعد النهائي."
         },
         {
           "de": "salary",
           "ar": "الراتب",
           "pl": "",
           "ex": "What is the salary for this position?",
-          "exAr": "شنو هو الراتب لهاد المنصب؟"
+          "exAr": "ما راتب هذا المنصب؟"
         },
         {
           "de": "position",
           "ar": "المنصب",
           "pl": "positions",
           "ex": "I am interested in this position.",
-          "exAr": "أنا مهتم بهاد المنصب."
+          "exAr": "أنا مهتم بهذا المنصب."
         }
       ],
       "grammar": {
         "title": "الرد على أسئلة المقابلة",
-        "body": "فالمقابلة كتستعمل المضارع التام للتجربة (I have worked in sales for four years)، والماضي البسيط لحادثة محددة (I managed a team of six in my last job). وكتستعمل صيغ مهنية: I would say my main strength is ...، I am interested in ...، Could you tell me more about ...?",
+        "body": "في المقابلة تستعمل المضارع التام للتجربة (I have worked in sales for four years)، والماضي البسيط لحادثة محددة (I managed a team of six in my last job). وتستعمل صيغا مهنية: I would say my main strength is ...، I am interested in ...، Could you tell me more about ...?",
         "table": {
           "cols": [
             "السؤال",
-            "كيفاش تجاوب",
+            "كيف تجيب",
             "مثال"
           ],
           "rows": [
@@ -340,21 +340,21 @@
               "I am learning to delegate more."
             ],
             [
-              "أسئلة ديالك",
+              "أسئلتك",
               "سؤال مهني",
               "Could you tell me about the team?"
             ]
           ]
         },
-        "tip": "ما كتقولش «I have no weaknesses»؛ كتقول نقطة ضعف حقيقية وكيفاش كتخدم عليها.",
+        "tip": "لا تقل «I have no weaknesses»؛ بل قل نقطة ضعف حقيقية وكيف تعمل عليها.",
         "examples": [
           {
             "de": "I have worked in customer service for three years, and I have managed a small team since last year.",
-            "ar": "خدمت فخدمة الكليان تلاتة ديال العوام، وكنسير فريق صغير من العام اللي فات."
+            "ar": "عملت في خدمة العملاء ثلاث سنوات، وأدير فريقا صغيرا منذ العام الماضي."
           },
           {
             "de": "Could you tell me more about the training you offer?",
-            "ar": "واش تقدر تقول ليا كتر على التكوين اللي كتوفرو؟"
+            "ar": "هل يمكنك أن تخبرني أكثر عن التكوين الذي تقدمونه؟"
           }
         ]
       },
@@ -362,22 +362,22 @@
         {
           "who": "Interviewer",
           "de": "Good morning. Tell me about yourself.",
-          "ar": "صباح الخير. حكي ليا على راسك."
+          "ar": "صباح الخير. حدثني عن نفسك."
         },
         {
           "who": "Youssef",
           "de": "I have worked in sales for four years, and I have managed a small team since last year.",
-          "ar": "خدمت فالبيع أربعة ديال العوام، وكنسير فريق صغير من العام اللي فات."
+          "ar": "عملت في البيع أربع سنوات، وأدير فريقا صغيرا منذ العام الماضي."
         },
         {
           "who": "Interviewer",
           "de": "What is your main strength?",
-          "ar": "شنو هي نقطة القوة الرئيسية ديالك؟"
+          "ar": "ما نقطة قوتك الرئيسية؟"
         },
         {
           "who": "Youssef",
           "de": "I would say communication. In my last job, I dealt with difficult customers every day.",
-          "ar": "كنقول التواصل. فخدمتي اللي فاتت، كنت كنتعامل مع كليان صعاب كل نهار."
+          "ar": "أقول التواصل. في عملي السابق، كنت أتعامل مع عملاء صعبين كل يوم."
         },
         {
           "who": "Interviewer",
@@ -387,17 +387,17 @@
         {
           "who": "Youssef",
           "de": "I used to take too much work, but I have learned to plan better.",
-          "ar": "كنت كناخد خدمة بزاف، ولكن تعلمت نخطط مزيان."
+          "ar": "كنت آخذ عملا كثيرا، ولكنني تعلمت أن أخطط جيدا."
         },
         {
           "who": "Interviewer",
           "de": "Do you have any questions for us?",
-          "ar": "واش عندك شي أسئلة لينا؟"
+          "ar": "هل لديك أي أسئلة لنا؟"
         },
         {
           "who": "Youssef",
           "de": "Yes. Could you tell me more about the training you offer?",
-          "ar": "إيه. واش تقدر تقول ليا كتر على التكوين اللي كتوفرو؟"
+          "ar": "نعم. هل يمكنك أن تخبرني أكثر عن التكوين الذي تقدمونه؟"
         }
       ],
       "exercises": [
@@ -437,18 +437,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: عندي خمسة ديال العوام ديال الخبرة.",
+          "q": "رتّب: لدي خمس سنوات من الخبرة.",
           "a": "I have five years of experience.",
           "why": "التعبير: have + experience."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو نقطة القوة",
+          "q": "اسمع واختر ما نقطة القوة",
           "say": "I would say communication is my main strength.",
           "opts": [
-            "التواصل هو نقطة القوة ديالو",
-            "الخدمة بزاف هي نقطة القوة ديالو",
-            "التخطيط هو نقطة القوة ديالو"
+            "التواصل هو نقطة قوته",
+            "العمل الكثير هو نقطة قوته",
+            "التخطيط هو نقطة قوته"
           ],
           "a": 0,
           "why": "communication = التواصل."
@@ -464,7 +464,7 @@
             "⁦manage⁩"
           ],
           "a": 1,
-          "why": "خدمة محددة فالماضي → ماضي بسيط."
+          "why": "حدث محدد في الماضي → ماضي بسيط."
         },
         {
           "type": "mcq",
@@ -479,7 +479,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن سؤال حسن تسولو فالآخر؟",
+          "q": "أي سؤال أفضل أن تسأله في الآخر؟",
           "opts": [
             "⁦When do I get a holiday?⁩",
             "⁦Could you tell me more about the team?⁩",

@@ -4,75 +4,75 @@
   "lessons": [
     {
       "id": "en-b1-m09-l1",
-      "title": "فنظري",
+      "title": "في نظري",
       "de": "In my opinion, it is a good idea.",
       "minutes": 18,
       "goals": [
         "تعطي رأيك بعبارات مختلفة",
         "تخفف الحكم بـ maybe / probably / I think",
-        "تدافع على رأيك بسباب واضح"
+        "تدافع عن رأيك بأسباب واضحة"
       ],
       "vocab": [
         {
           "de": "in my opinion",
-          "ar": "فنظري",
+          "ar": "في نظري",
           "pl": "",
           "ex": "In my opinion, it is a good idea.",
-          "exAr": "فنظري، هادي فكرة زوينة."
+          "exAr": "في نظري، هذه فكرة جميلة."
         },
         {
           "de": "I think",
-          "ar": "كنظن",
+          "ar": "أظن",
           "pl": "",
           "ex": "I think we should wait.",
-          "exAr": "كنظن خاصنا نتسناو."
+          "exAr": "أظن أننا نحتاج أن ننتظر."
         },
         {
           "de": "it seems to me",
-          "ar": "كيبان ليا",
+          "ar": "يبدو لي",
           "pl": "",
           "ex": "It seems to me that he is right.",
-          "exAr": "كيبان ليا بلي هو عندو الحق."
+          "exAr": "يبدو لي أنه على حق."
         },
         {
           "de": "as far as I know",
-          "ar": "على حساب ما نعرف",
+          "ar": "على حد ما أعرف",
           "pl": "",
           "ex": "As far as I know, the shop is closed.",
-          "exAr": "على حساب ما نعرف، الحانوت مسدود."
+          "exAr": "على حد ما أعرف، المتجر مغلق."
         },
         {
           "de": "I would say",
-          "ar": "كنقول",
+          "ar": "أقول",
           "pl": "",
           "ex": "I would say it is too expensive.",
-          "exAr": "كنقول غالي بزاف."
+          "exAr": "أقول إنه غال جدا."
         },
         {
           "de": "probably",
           "ar": "غالبًا",
           "pl": "",
           "ex": "It is probably the best option.",
-          "exAr": "غالبًا هي الاختيار الأحسن."
+          "exAr": "غالبا هي الخيار الأفضل."
         },
         {
           "de": "point",
           "ar": "نقطة / فكرة",
           "pl": "points",
           "ex": "That is a good point.",
-          "exAr": "هادي فكرة مزيانة."
+          "exAr": "هذه فكرة جيدة."
         },
         {
           "de": "reason",
           "ar": "سبب",
           "pl": "reasons",
           "ex": "What is the reason for that?",
-          "exAr": "شنو السبب فهادشي؟"
+          "exAr": "ما السبب في هذا؟"
         }
       ],
       "grammar": {
         "title": "عبارات الرأي والتحفّظ",
-        "body": "باش تعطي رأيك، ما كتحتاجش غير I think. كاينين In my opinion، It seems to me، As far as I know، I would say. وكتخفف الحكم بـ probably / maybe / I suppose، حيت الرأي المطلق كيبان قاسح: It is too expensive → It is probably too expensive.",
+        "body": "لتقول رأيك، لا تحتاج إلى I think فقط. هناك In my opinion، It seems to me، As far as I know، I would say. وتخفف الحكم بـ probably / maybe / I suppose، لأن الرأي المطلق يبدو قاسيا: It is too expensive → It is probably too expensive.",
         "table": {
           "cols": [
             "العبارة",
@@ -82,27 +82,27 @@
           "rows": [
             [
               "In my opinion, ...",
-              "فنظري",
+              "في نظري",
               "بداية الجملة"
             ],
             [
               "I think (that) ...",
-              "كنظن",
+              "أظن",
               "الأكثر استعمالاً"
             ],
             [
               "It seems to me that ...",
-              "كيبان ليا",
-              "رأي هادي"
+              "يبدو لي",
+              "هذا رأي"
             ],
             [
               "As far as I know, ...",
-              "على حساب ما نعرف",
+              "على حد ما أعرف",
               "معلومة ناقصة"
             ],
             [
               "I would say ...",
-              "كنقول",
+              "أقول",
               "رأي مؤدب"
             ],
             [
@@ -112,15 +112,15 @@
             ]
           ]
         },
-        "tip": "من بعد I think ما كتحتاجش that، ولكن كتقدر تحطها: I think (that) it is a good idea. والفعل كيبقى فالحاضر، ماشي future: I think he is right.",
+        "tip": "بعد I think لا تحتاج that، ولكن يمكنك أن تضعها: I think (that) it is a good idea. والفعل يبقى في الحاضر، وليس future: I think he is right.",
         "examples": [
           {
             "de": "In my opinion, working from home saves time and money.",
-            "ar": "فنظري، الخدمة من الدار كتوفر الوقت والفلوس."
+            "ar": "في نظري، العمل من المنزل يوفر الوقت والنقود."
           },
           {
             "de": "It seems to me that the second plan is more realistic.",
-            "ar": "كيبان ليا بلي الخطة الثانية أكثر واقعية."
+            "ar": "يبدو لي أن الخطة الثانية أكثر واقعية."
           }
         ]
       },
@@ -128,32 +128,32 @@
         {
           "who": "Moderator",
           "de": "So, what do you think about the new timetable?",
-          "ar": "إذن، شنو كتشوفو فالجدول الجديد؟"
+          "ar": "إذن، ما رأيك في الجدول الجديد؟"
         },
         {
           "who": "Sara",
           "de": "In my opinion, it is a good idea. It gives us more time in the morning.",
-          "ar": "فنظري، فكرة زوينة. كتعطينا وقت كتر فالصباح."
+          "ar": "في نظري، فكرة جميلة. تعطينا وقتا أكثر في الصباح."
         },
         {
           "who": "Omar",
           "de": "It seems to me that it is too early. I start at seven now.",
-          "ar": "كيبان ليا بلي بكري بزاف. دابا كنبدا فالسبعة."
+          "ar": "يبدو لي أنه مبكر جدا. الآن أبدأ في السابعة."
         },
         {
           "who": "Sara",
           "de": "That is a fair point, but as far as I know, the shop opens at eight.",
-          "ar": "هادي فكرة معقولة، ولكن على حساب ما نعرف، الحانوت كيحل فالتمنية."
+          "ar": "هذه فكرة معقولة، ولكن على حد ما أعرف، المتجر يفتح في الثامنة."
         },
         {
           "who": "Omar",
           "de": "Probably. I would say we need one more week to try it.",
-          "ar": "غالبًا. كنقول خاصنا سيمانة زيادة باش نجربوه."
+          "ar": "غالبا. أقول إننا نحتاج أسبوعا إضافيا لتجربته."
         },
         {
           "who": "Moderator",
           "de": "Good. Let's try it for two weeks and meet again.",
-          "ar": "زوين. يلاه نجربوه جوج سيمانات ونلتاقاو عاوتاني."
+          "ar": "جيد. هيا نجربه أسبوعين ونلتقي مرة أخرى."
         }
       ],
       "exercises": [
@@ -183,7 +183,7 @@
             "⁦How⁩"
           ],
           "a": 0,
-          "why": "as far as I know = على حساب ما نعرف."
+          "why": "as far as I know = على حد ما أعرف."
         },
         {
           "type": "fill",
@@ -193,18 +193,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: فنظري هادي فكرة زوينة.",
+          "q": "رتّب: في نظري هذه فكرة جميلة.",
           "a": "In my opinion, it is a good idea.",
-          "why": "In my opinion فبداية الجملة."
+          "why": "In my opinion في بداية الجملة."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو رأيو",
+          "q": "اسمع واختر ما رأيه",
           "say": "It seems to me that the second plan is more realistic.",
           "opts": [
-            "كيبان ليه الخطة الثانية أكثر واقعية",
-            "كيبان ليه الخطة الأولى أحسن",
-            "كيبان ليه ما كاينش خطة"
+            "يبدو له أن الخطة الثانية أكثر واقعية",
+            "يبدو له أن الخطة الأولى أفضل",
+            "يبدو له أنه لا توجد خطة"
           ],
           "a": 0,
           "why": "more realistic = أكثر واقعية."
@@ -235,14 +235,14 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن عبارة كتخفف الرأي؟",
+          "q": "أي عبارة تخفف الرأي؟",
           "opts": [
             "⁦It is wrong.⁩",
             "⁦It is probably wrong.⁩",
             "⁦It is completely wrong.⁩"
           ],
           "a": 1,
-          "why": "probably كتخفف الحكم."
+          "why": "probably تخفف الحكم."
         }
       ]
     },
@@ -262,35 +262,35 @@
           "ar": "موافق",
           "pl": "",
           "ex": "I agree with you on that point.",
-          "exAr": "موافق معاك فهاد النقطة."
+          "exAr": "أوافقك في هذه النقطة."
         },
         {
           "de": "I see your point",
-          "ar": "كنفهم الفكرة ديالك",
+          "ar": "أفهم فكرتك",
           "pl": "",
           "ex": "I see your point, but I don't agree.",
-          "exAr": "كنفهم الفكرة ديالك، ولكن ما موافقش."
+          "exAr": "أفهم فكرتك، ولكنني لا أوافق."
         },
         {
           "de": "I'm not sure I agree",
-          "ar": "ماشي متأكد بلي موافق",
+          "ar": "لست متأكدا أنني أوافق",
           "pl": "",
           "ex": "I'm not sure I agree with that.",
-          "exAr": "ماشي متأكد بلي موافق على هادشي."
+          "exAr": "لست متأكدا أنني أوافق على هذا."
         },
         {
           "de": "exactly",
           "ar": "بالضبط",
           "pl": "",
           "ex": "Exactly! That is what I mean.",
-          "exAr": "بالضبط! هادشي اللي بغيت نقول."
+          "exAr": "بالضبط! هذا ما أريد قوله."
         },
         {
           "de": "that's true",
-          "ar": "هادا صحيح",
+          "ar": "هذا صحيح",
           "pl": "",
           "ex": "That's true, but it is not the whole story.",
-          "exAr": "هادا صحيح، ولكن ماشي القصة كاملة."
+          "exAr": "هذا صحيح، ولكنها ليست القصة كاملة."
         },
         {
           "de": "however",
@@ -304,19 +304,19 @@
           "ar": "من جهة أخرى",
           "pl": "",
           "ex": "On the other hand, it saves time.",
-          "exAr": "من جهة أخرى، كيوفر الوقت."
+          "exAr": "من جهة أخرى، يوفر الوقت."
         },
         {
           "de": "disagree",
           "ar": "يختلف",
           "pl": "",
           "ex": "We disagree about the price.",
-          "exAr": "كنختلفو على الثمن."
+          "exAr": "نختلف على الثمن."
         }
       ],
       "grammar": {
         "title": "الاتفاق والاختلاف بأدب",
-        "body": "منين كتتفق: I agree, Exactly, That's true, You're right. ومنين كتختلف، ما كتقولش «You are wrong»؛ كتستعمل: I'm not sure I agree, I see your point, but ..., I'm afraid I disagree. و however و on the other hand كيربطو الجوج جوانب.",
+        "body": "عندما تتفق: I agree, Exactly, That's true, You're right. وعندما تختلف، لا تقل «You are wrong»؛ تستعمل: I'm not sure I agree, I see your point, but ..., I'm afraid I disagree. و however و on the other hand تربطان الجانبين.",
         "table": {
           "cols": [
             "الموقف",
@@ -332,34 +332,34 @@
             [
               "اتفاق قوي",
               "Exactly! / Absolutely.",
-              "هدرة عادية"
+              "كلام عادي"
             ],
             [
               "اختلاف مؤدب",
               "التعبير المؤدب: I'm not sure I agree.",
-              "ماشي قاسح"
+              "ليس قاسيا"
             ],
             [
               "اختلاف مع تقدير",
               "I see your point, but ...",
-              "كتعترف"
+              "تعترف"
             ],
             [
               "ربط",
               "however / on the other hand",
-              "فوسط الجملة"
+              "في وسط الجملة"
             ]
           ]
         },
-        "tip": "agree كتاخد with مع الشخص و on مع الموضوع: I agree with Sara on this point. و disagree ما كتاخدش with دايمًا: I disagree with you.",
+        "tip": "agree تأخذ with مع الشخص و on مع الموضوع: I agree with Sara on this point. و disagree لا تأخذ with دائما: I disagree with you.",
         "examples": [
           {
             "de": "I agree with you about the budget, however I think we need more time.",
-            "ar": "موافق معاك على الميزانية، ولكن كنظن خاصنا وقت كتر."
+            "ar": "أوافقك على الميزانية، ولكنني أظن أننا نحتاج وقتا أكثر."
           },
           {
             "de": "I see your point, but on the other hand the cheaper option is safer.",
-            "ar": "كنفهم الفكرة ديالك، ولكن من جهة أخرى الاختيار الأرخص أأمن."
+            "ar": "أفهم فكرتك، ولكن من جهة أخرى الخيار الأرخص أكثر أمانا."
           }
         ]
       },
@@ -367,32 +367,32 @@
         {
           "who": "Hicham",
           "de": "I think we should buy the cheaper laptop.",
-          "ar": "كنظن خاصنا نشريو اللابتوب الأرخص."
+          "ar": "أظن أننا نحتاج أن نشتري الحاسوب المحمول الأرخص."
         },
         {
           "who": "Nadia",
           "de": "I see your point, but I'm not sure I agree. The battery is very weak.",
-          "ar": "كنفهم الفكرة ديالك، ولكن ماشي متأكد بلي موافق. البطري ضعيفة بزاف."
+          "ar": "أفهم فكرتك، ولكنني لست متأكدا أنني أوافق. البطارية ضعيفة جدا."
         },
         {
           "who": "Hicham",
           "de": "That's true. However, it is two thousand dirhams cheaper.",
-          "ar": "هادا صحيح. ولكن رخيص بألفين درهم."
+          "ar": "هذا صحيح. ولكن أرخص بألفي درهم."
         },
         {
           "who": "Nadia",
           "de": "Exactly. On the other hand, we will need a new one in a year.",
-          "ar": "بالضبط. من جهة أخرى، غادي نحتاجو واحد جديد من بعد عام."
+          "ar": "بالضبط. من جهة أخرى، سنحتاج إلى واحد جديد بعد عام."
         },
         {
           "who": "Hicham",
           "de": "So what do you suggest?",
-          "ar": "إذن شنو كتقترحي؟"
+          "ar": "إذن ماذا تقترحين؟"
         },
         {
           "who": "Nadia",
           "de": "I would say we wait for the sales next month.",
-          "ar": "كنقول نتسناو التخفيضات الشهر الجاي."
+          "ar": "أقول إننا ننتظر التخفيضات الشهر القادم."
         }
       ],
       "exercises": [
@@ -432,18 +432,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: كنفهم الفكرة ديالك ولكن ما موافقش.",
+          "q": "رتّب: أفهم فكرتك ولكنني لا أوافق.",
           "a": "I see your point, but I don't agree.",
-          "why": "but كتربط الاعتراف والاختلاف."
+          "why": "but تربط الاعتراف والاختلاف."
         },
         {
           "type": "listen",
-          "q": "سمع واختار واش موافق",
+          "q": "اسمع واختر هل هو موافق",
           "say": "I'm not sure I agree with that.",
           "opts": [
-            "ماشي متأكد بلي موافق",
-            "موافق بزاف",
-            "ما فهمش"
+            "لست متأكدا أنني أوافق",
+            "موافق جدا",
+            "لم يفهم"
           ],
           "a": 0,
           "why": "I'm not sure I agree = اختلاف مؤدب."
@@ -474,7 +474,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة كتختلف بأدب؟",
+          "q": "أي جملة تختلف بأدب؟",
           "opts": [
             "⁦You are wrong.⁩",
             "⁦التعبير المؤدب: I'm not sure I agree.⁩",

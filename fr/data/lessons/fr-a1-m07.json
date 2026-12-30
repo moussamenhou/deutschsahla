@@ -18,7 +18,7 @@
      "ar": "الاثنين",
      "pl": "",
      "ex": "Je travaille lundi.",
-     "exAr": "كنخدم نهار الاثنين."
+     "exAr": "أعمل يوم الاثنين."
     },
     {
      "de": "mardi",
@@ -46,21 +46,21 @@
      "ar": "الأحد",
      "pl": "",
      "ex": "Dimanche, je me repose.",
-     "exAr": "الأحد كنرتاح."
+     "exAr": "يوم الأحد أرتاح."
     },
     {
      "de": "janvier",
      "ar": "يناير",
      "pl": "",
      "ex": "En janvier, il fait froid.",
-     "exAr": "فيناير كيبرد."
+     "exAr": "في يناير يبرد الجو."
     },
     {
      "de": "juillet",
      "ar": "يوليوز",
      "pl": "",
      "ex": "En juillet, il fait chaud.",
-     "exAr": "في يوليوز كيسخن."
+     "exAr": "في يوليوز يشتد الحر."
     },
     {
      "de": "décembre",
@@ -75,7 +75,7 @@
     "body": "أيام الأسبوع: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. الشهور: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre. كلهم مذكرين، وكتكتبو بحرف صغير.",
     "table": {
      "cols": [
-      "كيفاش تقول",
+      "كيف تقول",
       "مثال"
      ],
      "rows": [
@@ -101,7 +101,7 @@
       ]
      ]
     },
-    "tip": "الأيام والشهور ما كياخدوش أداة منين كتعطي تاريخ: le 5 mai (ماشي «le 5 du mai»). و«فشهر» كتقال بـ en: en décembre. و 1 كتكتب 1er.",
+    "tip": "الأيام والشهور لا تأخذ أداة عندما تعطي تاريخاً: le 5 mai (وليس «le 5 du mai»). و«في شهر» تُقال بـ en: en décembre. و 1 تُكتب 1er.",
     "examples": [
      {
       "de": "Aujourd'hui, c'est lundi 5 mai.",
@@ -109,11 +109,11 @@
      },
      {
       "de": "En août, je vais à Tanger.",
-      "ar": "فغشت كنمشي لطنجة."
+      "ar": "في غشت أذهب إلى طنجة."
      },
      {
       "de": "Le vendredi, je suis libre.",
-      "ar": "كل جمعة كنكون فاضي."
+      "ar": "كل جمعة أكون متفرغاً."
      }
     ]
    },
@@ -121,7 +121,7 @@
     {
      "who": "Sara",
      "de": "Quel jour est-ce aujourd'hui ?",
-     "ar": "أشمن نهار اليوم؟"
+     "ar": "أي يوم اليوم؟"
     },
     {
      "who": "Amine",
@@ -131,7 +131,7 @@
     {
      "who": "Sara",
      "de": "Et ton examen, c'est quand ?",
-     "ar": "والامتحان ديالك إيمتا؟"
+     "ar": "وامتحانك متى؟"
     },
     {
      "who": "Amine",
@@ -141,7 +141,7 @@
     {
      "who": "Sara",
      "de": "Tu étudies en décembre, alors ?",
-     "ar": "إذن كتقرا فدجنبر؟"
+     "ar": "إذن تقرأ في ديسمبر؟"
     },
     {
      "who": "Amine",
@@ -169,14 +169,14 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن تاريخ صحيح؟",
+     "q": "أي تاريخ صحيح؟",
      "opts": [
       "le 5 du mai",
       "le 5 mai",
       "le cinq du mai"
      ],
      "a": 1,
-     "why": "التاريخ: le + رقم + شهر، بلا du."
+     "why": "التاريخ: le + رقم + شهر، بدون du."
     },
     {
      "type": "order",
@@ -186,7 +186,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: أشمن نهار؟",
+     "q": "سمع واختار: أي نهار؟",
      "say": "Le cours est mardi.",
      "opts": [
       "الاثنين",
@@ -211,7 +211,7 @@
     },
     {
      "type": "mcq",
-     "q": "«En décembre» كتعني:",
+     "q": "«En décembre» تعني:",
      "opts": [
       "فدجنبر",
       "من دجنبر",
@@ -222,7 +222,7 @@
     },
     {
      "type": "mcq",
-     "q": "1 ماي كتكتب:",
+     "q": "1 ماي تُكتب:",
      "opts": [
       "le 1 mai",
       "le 1er mai",
@@ -249,7 +249,7 @@
      "ar": "الأب",
      "pl": "les pères",
      "ex": "Mon père travaille à Fès.",
-     "exAr": "بابا كيخدم ففاس."
+     "exAr": "أبي يعمل في فاس."
     },
     {
      "de": "la mère",
@@ -263,21 +263,21 @@
      "ar": "الخو",
      "pl": "les frères",
      "ex": "Mon frère a dix ans.",
-     "exAr": "خويا عندو عشر سنين."
+     "exAr": "أخي عمره عشر سنوات."
     },
     {
      "de": "la sœur",
      "ar": "الخوت",
      "pl": "les sœurs",
      "ex": "Ma sœur étudie à Rabat.",
-     "exAr": "خوتي كتقرا فالرباط."
+     "exAr": "أختي تدرس في الرباط."
     },
     {
      "de": "les parents",
      "ar": "الوالدين",
      "pl": "",
      "ex": "Mes parents habitent à Meknès.",
-     "exAr": "والديا كيسكنو فمكناس."
+     "exAr": "والداي يسكنان في مكناس."
     },
     {
      "de": "le fils",
@@ -298,12 +298,12 @@
      "ar": "الدراري",
      "pl": "",
      "ex": "Les enfants jouent au jardin.",
-     "exAr": "الدراري كيلعبو فالجنينة."
+     "exAr": "الأطفال يلعبون في الحديقة."
     }
    ],
    "grammar": {
     "title": "mon, ma, mes: الملكية",
-    "body": "باش تقول «ديالي»، كتختار حسب جنس الكلمة وعددها: mon مع المذكر، ma مع المؤنث، mes مع الجمع. ونفس الشي مع ton / ta / tes و son / sa / ses.",
+    "body": "لتقول «ملكي»، تختار حسب جنس الكلمة وعددها: mon مع المذكر، ma مع المؤنث، mes مع الجمع. والشيء نفسه مع ton / ta / tes و son / sa / ses.",
     "table": {
      "cols": [
       "الملكية",
@@ -313,26 +313,26 @@
      ],
      "rows": [
       [
-       "ديالي",
+       "ملكي",
        "mon père",
        "ma mère",
        "mes parents"
       ],
       [
-       "ديالك",
+       "ملكك",
        "ton frère",
        "ta sœur",
        "tes enfants"
       ],
       [
-       "ديالو / ديالها",
+       "ملكه / ملكها",
        "son père",
        "sa mère",
        "ses enfants"
       ]
      ]
     },
-    "tip": "مع الكلمة اللي كتبدا بحرف صوتي كتستعمل mon حتى مع المؤنث: mon école (ماشي «ma école»). هادي قاعدة سهلة ولكن ضرورية.",
+    "tip": "مع الكلمة التي تبدأ بحرف صوتي تستعمل mon حتى مع المؤنث: mon école (لا «ma école»). هذه قاعدة سهلة ولكن ضرورية.",
     "examples": [
      {
       "de": "Ma mère est à la maison.",
@@ -352,32 +352,32 @@
     {
      "who": "Amine",
      "de": "Tu as une grande famille, Sara ?",
-     "ar": "واش عندك عائلة كبيرة سارة؟"
+     "ar": "هل لديك عائلة كبيرة يا سارة؟"
     },
     {
      "who": "Sara",
      "de": "Oui. Mon père, ma mère, deux frères et une sœur.",
-     "ar": "إيه. بابا، ماما، جوج خوتي وخوت."
+     "ar": "نعم. أبي، أمي، أخواي وأختي."
     },
     {
      "who": "Amine",
      "de": "Et ta sœur, elle travaille ?",
-     "ar": "وخوتك، كتخدم؟"
+     "ar": "وأخوك، هل يعمل؟"
     },
     {
      "who": "Sara",
      "de": "Non, elle étudie à Rabat. Mon frère travaille avec mon père.",
-     "ar": "لا، كتقرا فالرباط. خويا كيخدم مع بابا."
+     "ar": "لا، تدرس في الرباط. أخي يعمل مع أبي."
     },
     {
      "who": "Amine",
      "de": "Mes parents aussi habitent à Meknès.",
-     "ar": "والديا حتى هوما كيسكنو فمكناس."
+     "ar": "والداي أيضاً يسكنان في مكناس."
     },
     {
      "who": "Sara",
      "de": "Alors, on est presque voisins !",
-     "ar": "إذن حنا تقريبا جيران!"
+     "ar": "إذن نحن تقريباً جيران!"
     }
    ],
    "exercises": [
@@ -394,13 +394,13 @@
     },
     {
      "type": "fill",
-     "q": "«ديالي» مع الجمع: ___ parents.",
+     "q": "«ملكي» مع الجمع: ___ parents.",
      "a": "mes",
      "why": "الجمع: mes."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة صحيحة؟",
+     "q": "أي جملة صحيحة؟",
      "opts": [
       "ma école",
       "mon école",
@@ -411,13 +411,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: خوتي كتقرا فالرباط.",
+     "q": "رتّب: أختي تدرس في الرباط.",
      "a": "Ma sœur étudie à Rabat.",
      "why": "ma sœur + étudie + à Rabat."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شكون كيخدم ففاس؟",
+     "q": "استمع واختر: من يعمل في فاس؟",
      "say": "Mon père travaille à Fès.",
      "opts": [
       "بابا",
@@ -431,7 +431,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«la fille» كتعني:",
+     "q": "«la fille» تعني:",
      "opts": [
       "البنت",
       "الخو",
@@ -442,25 +442,25 @@
     },
     {
      "type": "mcq",
-     "q": "«tes enfants» كتعني:",
+     "q": "«tes enfants» تعني:",
      "opts": [
-      "دراري ديالو",
-      "دراري ديالك",
-      "دراري ديالي"
+      "أطفاله",
+      "أطفالك",
+      "أطفالي"
      ],
      "a": 1,
-     "why": "tes = ديالك."
+     "why": "tes = ملكك."
     },
     {
      "type": "mcq",
-     "q": "«Mes parents habitent à Meknès.» كتعني:",
+     "q": "«Mes parents habitent à Meknès.» تعني:",
      "opts": [
-      "والديا كيسكنو فمكناس",
-      "والديه كيسكنو فمكناس",
-      "دراري كيسكنو فمكناس"
+      "والداي يسكنان في مكناس",
+      "والداه يسكنان في مكناس",
+      "الأطفال يسكنون في مكناس"
      ],
      "a": 0,
-     "why": "mes = ديالي."
+     "why": "mes = ملكي."
     }
    ]
   }

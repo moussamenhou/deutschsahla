@@ -4,11 +4,11 @@
  "lessons": [
   {
    "id": "en-a1-m06-l1",
-   "title": "فالسوبيرماركي",
+   "title": "في المتجر الكبير",
    "de": "How much is it?",
    "minutes": 15,
    "goals": [
-    "تشري من السوبيرماركي بلغة بسيطة",
+    "تشتري من المتجر الكبير بلغة بسيطة",
     "تفرّق بين How much و How many",
     "تستعمل some / any / a lot of"
    ],
@@ -18,66 +18,66 @@
      "ar": "الخبز",
      "pl": "",
      "ex": "I need some bread, please.",
-     "exAr": "بغيت شي خبز عافاك."
+     "exAr": "أريد بعض الخبز من فضلك."
     },
     {
      "de": "milk",
      "ar": "الحليب",
      "pl": "",
      "ex": "There is no milk in the fridge.",
-     "exAr": "ما كاينش الحليب فالفرّيجيدير."
+     "exAr": "لا يوجد حليب في الثلاجة."
     },
     {
      "de": "water",
      "ar": "الماء",
      "pl": "",
      "ex": "A bottle of water, please.",
-     "exAr": "قنينة ماء عافاك."
+     "exAr": "قنينة ماء من فضلك."
     },
     {
      "de": "money",
-     "ar": "الفلوس",
+     "ar": "النقود",
      "pl": "",
      "ex": "I don't have much money.",
-     "exAr": "ما عنديش فلوس بزاف."
+     "exAr": "ليس عندي مال كثير."
     },
     {
      "de": "cheap",
      "ar": "رخيص",
      "pl": "",
      "ex": "The vegetables are cheap today.",
-     "exAr": "الخضرة رخيصة اليوم."
+     "exAr": "الخضار رخيصة اليوم."
     },
     {
      "de": "expensive",
      "ar": "غالي",
      "pl": "",
      "ex": "This cheese is expensive.",
-     "exAr": "هاد الجبن غالي."
+     "exAr": "هذا الجبن غال."
     },
     {
      "de": "kilo",
      "ar": "كيلو",
      "pl": "kilos",
      "ex": "One kilo of tomatoes, please.",
-     "exAr": "كيلو طماطم عافاك."
+     "exAr": "كيلو طماطم من فضلك."
     },
     {
      "de": "pay",
      "ar": "يخلص",
      "pl": "",
      "ex": "Can I pay by card?",
-     "exAr": "واش نقدر نخلص بالكارت؟"
+     "exAr": "هل يمكنني أن أدفع بالبطاقة؟"
     }
    ],
    "grammar": {
     "title": "How much / How many و some / any",
-    "body": "How much للسؤال على الثمن وللأشياء اللي ما كتعدش (water, bread, money): How much is this? / How much water? و How many للأشياء اللي كتعد (eggs, kilos, bottles): How many eggs? و some فالإثبات، any فالنفي والسؤال.",
+    "body": "How much للسؤال عن الثمن وللأشياء التي لا تُعد (water, bread, money): How much is this? / How much water? و How many للأشياء التي تُعد (eggs, kilos, bottles): How many eggs? و some في الإثبات، any في النفي والسؤال.",
     "table": {
      "cols": [
       "الحالة",
-      "ما كيتعدش",
-      "كيتعد"
+      "لا يُعد",
+      "يُعد"
      ],
      "rows": [
       [
@@ -102,15 +102,15 @@
       ]
      ]
     },
-    "tip": "«شحال هادا؟» = How much is this? ماشي How many. و money دايمًا مفرد: How much money?",
+    "tip": "«كم هذا؟» = How much is this? وليس How many. و money دائما مفرد: How much money?",
     "examples": [
      {
       "de": "How much is a kilo of tomatoes?",
-      "ar": "شحال الكيلو ديال الطماطم؟"
+      "ar": "كم كيلو الطماطم؟"
      },
      {
       "de": "How many bottles of water do you need?",
-      "ar": "شحال من قنينة ماء خاصك؟"
+      "ar": "كم قنينة ماء تحتاج؟"
      }
     ]
    },
@@ -118,32 +118,32 @@
     {
      "who": "Youssef",
      "de": "Excuse me, how much is a kilo of tomatoes?",
-     "ar": "سمح ليا، شحال الكيلو ديال الطماطم؟"
+     "ar": "عذرا، كم كيلو الطماطم؟"
     },
     {
      "who": "Seller",
      "de": "Twelve dirhams a kilo.",
-     "ar": "طناشر درهم الكيلو."
+     "ar": "اثنا عشر درهما الكيلو."
     },
     {
      "who": "Youssef",
      "de": "OK, one kilo, please. And is there any fresh bread?",
-     "ar": "واخا، كيلو عافاك. وواش كاين شي خبز طري؟"
+     "ar": "حسنا، كيلو من فضلك. وهل يوجد خبز طري؟"
     },
     {
      "who": "Seller",
      "de": "Yes, there is. How many do you want?",
-     "ar": "إيه، كاين. شحال بغيت؟"
+     "ar": "نعم، يوجد. كم تريد؟"
     },
     {
      "who": "Youssef",
      "de": "Two, please. How much is everything?",
-     "ar": "جوج عافاك. شحال المجموع؟"
+     "ar": "اثنان من فضلك. كم المجموع؟"
     },
     {
      "who": "Seller",
      "de": "That is twenty dirhams. Do you want a bag?",
-     "ar": "هوما عشرين درهم. واش بغيت ساشي؟"
+     "ar": "المجموع عشرون درهما. هل تريد كيسا؟"
     }
    ],
    "exercises": [
@@ -156,7 +156,7 @@
       "⁦How old⁩"
      ],
      "a": 1,
-     "why": "الثمن دايمًا How much."
+     "why": "الثمن دائما How much."
     },
     {
      "type": "fill",
@@ -173,28 +173,28 @@
       "⁦old⁩"
      ],
      "a": 1,
-     "why": "eggs كيتعدو → many."
+     "why": "eggs تُعد → many."
     },
     {
      "type": "fill",
-     "q": "⁦Can I ___ by card? (⁩يخلص)",
+     "q": "⁦⁦Can I ___ by card? (⁩يدفع)",
      "a": "pay",
-     "why": "pay = يخلص."
+     "why": "pay = يدفع."
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت شي خبز عافاك.",
+     "q": "رتّب: أريد بعض الخبز من فضلك.",
      "a": "I need some bread, please.",
-     "why": "some فالإثبات."
+     "why": "some في الإثبات."
     },
     {
      "type": "listen",
      "q": "سمع واختار الثمن",
      "say": "The tomatoes are twelve dirhams a kilo.",
      "opts": [
-      "الطماطم طناشر درهم الكيلو",
-      "الطماطم عشرين درهم الكيلو",
-      "الطماطم جوج دراهم"
+      "الطماطم اثنا عشر درهما الكيلو",
+      "الطماطم عشرون درهما الكيلو",
+      "الطماطم درهمان"
      ],
      "a": 0,
      "why": "twelve = 12."
@@ -210,7 +210,7 @@
       "⁦How much of⁩"
      ],
      "a": 1,
-     "why": "water ما كيتعدش → much."
+     "why": "water لا يُعد → much."
     },
     {
      "type": "mcq",
@@ -232,7 +232,7 @@
       "⁦expense⁩"
      ],
      "a": 0,
-     "why": "الصفة ما كتاخدش s."
+     "why": "الصفة لا تأخذ s."
     }
    ]
   },
@@ -242,9 +242,9 @@
    "de": "Can I try it on?",
    "minutes": 15,
    "goals": [
-    "تشري حوايج وتقول المقاس واللون",
-    "تطلب باش تجرب شي حاجة",
-    "تستعمل this / that / these / those مع اللبسة"
+    "تشتري أشياء وتقول المقاس واللون",
+    "تطلب أن تجرب شيئا",
+    "تستعمل this / that / these / those مع الملابس"
    ],
    "vocab": [
     {
@@ -252,61 +252,61 @@
      "ar": "قميص",
      "pl": "shirts",
      "ex": "I like this white shirt.",
-     "exAr": "كيعجبني هاد القميص البيض."
+     "exAr": "يعجبني هذا القميص الأبيض."
     },
     {
      "de": "trousers",
-     "ar": "سروال",
+     "ar": "بنطال",
      "pl": "trousers",
      "ex": "These trousers are too long.",
-     "exAr": "هاد السروال طويل بزاف."
+     "exAr": "هذا البنطال طويل جدا."
     },
     {
      "de": "shoes",
-     "ar": "صبابط",
+     "ar": "أحذية",
      "pl": "shoes",
      "ex": "How much are these shoes?",
-     "exAr": "شحال هاد الصبابط؟"
+     "exAr": "كم ثمن هذه الأحذية؟"
     },
     {
      "de": "size",
      "ar": "المقاس",
      "pl": "sizes",
      "ex": "What size are you?",
-     "exAr": "شنو المقاس ديالك؟"
+     "exAr": "ما مقاسك؟"
     },
     {
      "de": "try on",
      "ar": "يجرب (لبسة)",
      "pl": "",
      "ex": "Can I try it on, please?",
-     "exAr": "واش نقدر نجربو عافاك؟"
+     "exAr": "هل يمكنني أن أجربه من فضلك؟"
     },
     {
      "de": "colour",
      "ar": "اللون",
      "pl": "colours",
      "ex": "Do you have it in another colour?",
-     "exAr": "واش عندكم بلون آخر؟"
+     "exAr": "هل لديكم بلون آخر؟"
     },
     {
      "de": "black",
-     "ar": "كحل",
+     "ar": "أسود",
      "pl": "",
      "ex": "I want a black jacket.",
-     "exAr": "بغيت جاكيط كحل."
+     "exAr": "أريد سترة سوداء."
     },
     {
      "de": "small",
      "ar": "صغير",
      "pl": "",
      "ex": "This size is too small for me.",
-     "exAr": "هاد المقاس صغير بزاف عليا."
+     "exAr": "هذا المقاس صغير جدا علي."
     }
    ],
    "grammar": {
-    "title": "this / these مع اللبسة و too + صفة",
-    "body": "اللبسة اللي كتلبس فجوج (trousers, shoes, jeans) كتاخد الفعل فالجمع: These trousers are long. والباقي مفرد: This shirt is nice. و too + صفة كتعني «بزاف على قياسي»: too big, too small, too expensive.",
+    "title": "this / these مع الملابس و too + صفة",
+    "body": "الملابس التي تُلبس في جزأين (trousers, shoes, jeans) تأخذ الفعل في الجمع: These trousers are long. والباقي مفرد: This shirt is nice. و too + صفة تعني «أكثر من اللازم»: too big, too small, too expensive.",
     "table": {
      "cols": [
       "الاسم",
@@ -321,7 +321,7 @@
       ],
       [
        "trousers, shoes, jeans",
-       "جمع دايمًا",
+       "جمع دائما",
        "These shoes are new."
       ],
       [
@@ -336,15 +336,15 @@
       ]
      ]
     },
-    "tip": "trousers و shoes دايمًا بالجمع، حتى إلا كانو واحد: My trousers are black. ما تقولش My trouser is black.",
+    "tip": "trousers و shoes دائما بالجمع، حتى إن كانت واحدة: My trousers are black. لا تقل My trouser is black.",
     "examples": [
      {
       "de": "Can I try these shoes on? Size 42, please.",
-      "ar": "واش نقدر نجرب هاد الصبابط؟ مقاس 42 عافاك."
+      "ar": "هل يمكنني أن أجرب هذه الأحذية؟ مقاس 42 من فضلك."
      },
      {
       "de": "This jacket is too expensive.",
-      "ar": "هاد الجاكيط غالي بزاف."
+      "ar": "هذه السترة غالية جدا."
      }
     ]
    },
@@ -352,32 +352,32 @@
     {
      "who": "Shop assistant",
      "de": "Hello! Can I help you?",
-     "ar": "أهلا! نقدر نعاونك؟"
+     "ar": "مرحبا! هل يمكنني أن أساعدك؟"
     },
     {
      "who": "Youssef",
      "de": "Yes, I like this blue shirt. What size is it?",
-     "ar": "إيه، كيعجبني هاد القميص الأزرق. شنو المقاس ديالو؟"
+     "ar": "نعم، يعجبني هذا القميص الأزرق. ما مقاسه؟"
     },
     {
      "who": "Shop assistant",
      "de": "It is a medium. Do you want to try it on?",
-     "ar": "هو medium. واش بغيت تجربو؟"
+     "ar": "إنه medium. هل تريد أن تجربه؟"
     },
     {
      "who": "Youssef",
      "de": "Yes, please. And do you have these trousers in black?",
-     "ar": "إيه عافاك. وواش عندكم هاد السروال بالكحل؟"
+     "ar": "نعم من فضلك. وهل لديكم هذا البنطال بالأسود؟"
     },
     {
      "who": "Shop assistant",
      "de": "Yes, we do. Here you are. The changing room is there.",
-     "ar": "إيه، عندنا. ها هو. بيت القياس لهيه."
+     "ar": "نعم، عندنا. تفضل. غرفة القياس هناك."
     },
     {
      "who": "Youssef",
      "de": "Thank you. The shirt is too small. Can I have a large?",
-     "ar": "شكرا. القميص صغير بزاف. واش نقدر ناخد large؟"
+     "ar": "شكرا. القميص صغير جدا. هل يمكنني أن آخذ large؟"
     }
    ],
    "exercises": [
@@ -396,18 +396,18 @@
      "type": "fill",
      "q": "⁦Can I ___ it on? (⁩يجرب)",
      "a": "try",
-     "why": "try on = يجرب لبسة."
+     "why": "try on = يجرب ملابس."
     },
     {
      "type": "mcq",
-     "q": "⁦„This jacket is ___ expensive.“ (⁩بزاف)",
+     "q": "⁦⁦„This jacket is ___ expensive.“ (⁩كثيرا)",
      "opts": [
       "⁦too⁩",
       "⁦much⁩",
       "⁦very much⁩"
      ],
      "a": 0,
-     "why": "too + صفة = بزاف على القياس."
+     "why": "too + صفة = أكثر من اللازم."
     },
     {
      "type": "fill",
@@ -417,21 +417,21 @@
     },
     {
      "type": "order",
-     "q": "رتّب: واش عندكم بلون آخر؟",
+     "q": "رتّب: هل لديكم بلون آخر؟",
      "a": "Do you have it in another colour?",
      "why": "Do you have + it + in + another colour."
     },
     {
      "type": "listen",
-     "q": "سمع واختار شنو بغا",
+     "q": "اسمع واختر ماذا أراد",
      "say": "I like this blue shirt, but it is too small.",
      "opts": [
-      "كيعجبو القميص الأزرق ولكن صغير بزاف",
-      "كيعجبو السروال الكحل ولكن غالي",
-      "كيعجبو القميص الأبيض ولكن كبير"
+      "يعجبه القميص الأزرق ولكنه صغير جدا",
+      "يعجبه البنطال الأسود ولكنه غال",
+      "يعجبه القميص الأبيض ولكنه كبير"
      ],
      "a": 0,
-     "why": "too small = صغير بزاف."
+     "why": "too small = صغير جدا."
     }
    ],
    "quiz": [
@@ -466,7 +466,7 @@
       "—"
      ],
      "a": 0,
-     "why": "shirt كيبدا بحرف ساكن → a."
+     "why": "shirt يبدأ بحرف ساكن → a."
     }
    ]
   }

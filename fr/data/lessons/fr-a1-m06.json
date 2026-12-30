@@ -9,44 +9,44 @@
    "minutes": 15,
    "goals": [
     "تنفي الجملة بـ ne … pas",
-    "تعرف وين كيتحط الـ ne ووين الـ pas",
-    "تفهم de اللي كتبدل un / des من بعد النفي"
+    "تعرف أين يُوضع الـ ne وأين الـ pas",
+    "تفهم de التي تستبدل un / des بعد النفي"
    ],
    "vocab": [
     {
      "de": "ne … pas",
-     "ar": "ماشي / لا",
+     "ar": "لا / كلا",
      "pl": "",
      "ex": "Je ne suis pas fatigué.",
-     "exAr": "أنا ماشي عيان."
+     "exAr": "أنا لست متعباً."
     },
     {
      "de": "je n'aime pas",
-     "ar": "ما كنحبش",
+     "ar": "لا أحب",
      "pl": "",
      "ex": "Je n'aime pas le café.",
-     "exAr": "ما كنحبش القهوة."
+     "exAr": "لا أحب القهوة."
     },
     {
      "de": "je ne sais pas",
-     "ar": "ما عرفتش",
+     "ar": "لم أعرف",
      "pl": "",
      "ex": "Je ne sais pas où il est.",
-     "exAr": "ما عرفتش فين هو."
+     "exAr": "لم أعرف أين هو."
     },
     {
      "de": "il n'y a pas de",
-     "ar": "ما كاينش",
+     "ar": "لا يوجد",
      "pl": "",
      "ex": "Il n'y a pas de pain.",
-     "exAr": "ما كاينش الخبز."
+     "exAr": "لا يوجد خبز."
     },
     {
      "de": "ne … jamais",
      "ar": "عمرك ما",
      "pl": "",
      "ex": "Je ne mange jamais le soir.",
-     "exAr": "عمري ما كنأكل فالليل."
+     "exAr": "لا آكل في الليل أبداً."
     },
     {
      "de": "non merci",
@@ -60,19 +60,19 @@
      "ar": "مازال",
      "pl": "",
      "ex": "Il n'est pas encore arrivé.",
-     "exAr": "مازال ما وصلش."
+     "exAr": "لم يصل بعد."
     },
     {
      "de": "du tout",
      "ar": "أبدا",
      "pl": "",
      "ex": "Je ne comprends pas du tout.",
-     "exAr": "ما كنفهمش أبدا."
+     "exAr": "لا أفهم أبداً."
     }
    ],
    "grammar": {
-    "title": "كيفاش كتنفي الجملة",
-    "body": "باش تنفي، كتحط ne قبل الفعل و pas من بعدو: Je parle → Je ne parle pas. منين الفعل كيبدا بحرف صوتي، ne كتولي n': Je n'aime pas.",
+    "title": "كيف تنفي الجملة",
+    "body": "للنفي، تضع ne قبل الفعل و pas بعده: Je parle → Je ne parle pas. عندما يبدأ الفعل بحرف صوتي، تصبح ne هي n': Je n'aime pas.",
     "table": {
      "cols": [
       "الجملة",
@@ -101,19 +101,19 @@
       ]
      ]
     },
-    "tip": "من بعد النفي، un / une / du / des كيوليو de: J'ai un frère → Je n'ai pas de frère. ولكن مع être كيبقى: Il n'est pas un professeur.",
+    "tip": "بعد النفي، un / une / du / des تصبح de: J'ai un frère → Je n'ai pas de frère. ولكن مع être تبقى: Il n'est pas un professeur.",
     "examples": [
      {
       "de": "Je ne travaille pas aujourd'hui.",
-      "ar": "ما كنخدمش اليوم."
+      "ar": "لا أعمل اليوم."
      },
      {
       "de": "Elle n'a pas de voiture.",
-      "ar": "ما عندها طوموبيل."
+      "ar": "ليس لديها سيارة."
      },
      {
       "de": "Nous ne sommes pas d'accord.",
-      "ar": "حنا ما متفقينش."
+      "ar": "نحن غير متفقين."
      }
     ]
    },
@@ -121,32 +121,32 @@
     {
      "who": "Sara",
      "de": "Tu es fatigué, Amine ?",
-     "ar": "واش عييت أمين؟"
+     "ar": "هل أنت متعب يا أمين؟"
     },
     {
      "who": "Amine",
      "de": "Oui. Je ne dors pas beaucoup.",
-     "ar": "إيه. ما كنعسش بزاف."
+     "ar": "نعم. لا أنام كثيراً."
     },
     {
      "who": "Sara",
      "de": "Tu ne manges pas le matin ?",
-     "ar": "واش ما كتأكلش فالصباح؟"
+     "ar": "هل لا تأكل في الصباح؟"
     },
     {
      "who": "Amine",
      "de": "Non, je n'aime pas le petit-déjeuner.",
-     "ar": "لا، ما كنحبش الفطور."
+     "ar": "لا، لا أحب الفطور."
     },
     {
      "who": "Sara",
      "de": "Ce n'est pas bon pour la santé !",
-     "ar": "ماشي مزيانة للصحة!"
+     "ar": "ليست جيدة للصحة!"
     },
     {
      "who": "Amine",
      "de": "Je sais, mais je n'ai pas le temps.",
-     "ar": "كنعرف، ولكن ما عنديش الوقت."
+     "ar": "أعرف، ولكن ليس لديّ الوقت."
     }
    ],
    "exercises": [
@@ -163,13 +163,13 @@
     },
     {
      "type": "fill",
-     "q": "Je ___ aime pas le café. (ne — كتب بصيغة اللي كتجي قبل حرف صوتي)",
+     "q": "Je ___ aime pas le café. (ne — اكتب الصيغة التي تأتي قبل حرف صوتي)",
      "a": "n'",
-     "why": "قبل حرف صوتي (aime) الـ ne كتولي n'."
+     "why": "قبل حرف صوتي (aime) تصبح ne هي n'."
     },
     {
      "type": "mcq",
-     "q": "من بعد النفي، «un» كيولي:",
+     "q": "بعد النفي، «un» يصبح:",
      "opts": [
       "un",
       "de",
@@ -180,13 +180,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب الجملة: ما كنخدمش اليوم.",
+     "q": "رتّب الجملة: لا أعمل اليوم.",
      "a": "Je ne travaille pas aujourd'hui.",
      "why": "je + ne + travaille + pas."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو ما كيحبش؟",
+     "q": "استمع واختر: ما الذي لا يحبه؟",
      "say": "Je n'aime pas le café.",
      "opts": [
       "القهوة",
@@ -200,7 +200,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«ne … jamais» كتعني:",
+     "q": "«ne … jamais» تعني:",
      "opts": [
       "عمرك ما",
       "دائما",
@@ -211,18 +211,18 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة صحيحة؟",
+     "q": "أي جملة صحيحة؟",
      "opts": [
       "Il n'est pas arrivé.",
       "Il ne est pas arrivé.",
       "Il n'est pas arrivé pas."
      ],
      "a": 0,
-     "why": "ne كتولي n' قبل حرف صوتي."
+     "why": "ne تصبح n' قبل حرف صوتي."
     },
     {
      "type": "mcq",
-     "q": "«pas encore» كتعني:",
+     "q": "«pas encore» تعني:",
      "opts": [
       "أبدا",
       "مازال",
@@ -240,70 +240,70 @@
    "minutes": 16,
    "goals": [
     "تسول على الوقت وتفهم الجواب",
-    "تقول الساعة بالدقايق والربع والنص",
+    "تقول الساعة بالدقائق والربع والنصف",
     "تفرّق بين le matin / l'après-midi / le soir"
    ],
    "vocab": [
     {
      "de": "quelle heure est-il ?",
-     "ar": "شحال فالساعة؟",
+     "ar": "كم الساعة؟",
      "pl": "",
      "ex": "Quelle heure est-il, s'il vous plaît ?",
-     "exAr": "شحال فالساعة عافاك؟"
+     "exAr": "كم الساعة، من فضلك؟"
     },
     {
      "de": "il est une heure",
      "ar": "الساعة واحدة",
      "pl": "",
      "ex": "Il est une heure de l'après-midi.",
-     "exAr": "الساعة واحدة فالزوال."
+     "exAr": "الساعة الواحدة بعد الزوال."
     },
     {
      "de": "midi",
-     "ar": "النص النهار",
+     "ar": "منتصف النهار",
      "pl": "",
      "ex": "Il est midi, on mange ?",
-     "exAr": "وصل النص النهار، ناكلو؟"
+     "exAr": "وصل منتصف النهار، ناكلو؟"
     },
     {
      "de": "minuit",
-     "ar": "النص الليل",
+     "ar": "منتصف الليل",
      "pl": "",
      "ex": "Le train part à minuit.",
-     "exAr": "التران كيمشي فالنص الليل."
+     "exAr": "القطار يمشي في منتصف الليل."
     },
     {
      "de": "et quart",
      "ar": "والربع",
      "pl": "",
      "ex": "Il est huit heures et quart.",
-     "exAr": "الساعة تمنية والربع."
+     "exAr": "الساعة الثامنة والربع."
     },
     {
      "de": "et demie",
      "ar": "والنص",
      "pl": "",
      "ex": "Il est neuf heures et demie.",
-     "exAr": "الساعة تسعة والنص."
+     "exAr": "الساعة التاسعة والنصف."
     },
     {
      "de": "moins le quart",
-     "ar": "الا ربع",
+     "ar": "إلا ربعاً",
      "pl": "",
      "ex": "Il est dix heures moins le quart.",
-     "exAr": "الساعة عشرة الا ربع."
+     "exAr": "الساعة العاشرة إلا ربعاً."
     },
     {
      "de": "le matin",
      "ar": "فالصباح",
      "pl": "",
      "ex": "Je travaille le matin.",
-     "exAr": "كنخدم فالصباح."
+     "exAr": "أعمل في الصباح."
     }
    ],
    "grammar": {
-    "title": "كيفاش تقول الساعة",
-    "body": "السؤال: Quelle heure est-il ? والجواب كيبدا بـ Il est: Il est huit heures. كتزيد et quart (والربع)، et demie (والنص)، moins le quart (الا ربع). و 12 فالنهار = midi، و 12 فالليل = minuit.",
+    "title": "كيف تقول الساعة",
+    "body": "السؤال: Quelle heure est-il ? والجواب يبدأ بـ Il est: Il est huit heures. تضيف et quart (والربع)، et demie (والنصف)، moins le quart (إلا ربعاً). و 12 في النهار = midi، و 12 في الليل = minuit.",
     "table": {
      "cols": [
       "الوقت",
@@ -340,19 +340,19 @@
       ]
      ]
     },
-    "tip": "من بعد الساعة كتزيد le matin، l'après-midi، ولا le soir باش توضح: Il est sept heures du soir. و 24 ساعة كتستعمل فالمحطات والمطارات: le train part à dix-huit heures trente.",
+    "tip": "بعد الساعة تضيف le matin، l'après-midi، أو le soir للتوضيح: Il est sept heures du soir. و 24 ساعة تُستعمل في المحطات والمطارات: le train part à dix-huit heures trente.",
     "examples": [
      {
       "de": "Il est quelle heure ?",
-      "ar": "شحال فالساعة؟"
+      "ar": "كم الساعة؟"
      },
      {
       "de": "Le cours commence à neuf heures.",
-      "ar": "الدرس كيبدا فالتسعة."
+      "ar": "الدرس يبدأ في التاسعة."
      },
      {
       "de": "Il est midi et demie.",
-      "ar": "الساعة النص النهار والنص."
+      "ar": "الساعة الثانية عشرة والنصف."
      }
     ]
    },
@@ -360,7 +360,7 @@
     {
      "who": "Amine",
      "de": "Excusez-moi, quelle heure est-il ?",
-     "ar": "سمح ليا، شحال فالساعة؟"
+     "ar": "عفواً، كم الساعة؟"
     },
     {
      "who": "Passante",
@@ -370,28 +370,28 @@
     {
      "who": "Amine",
      "de": "Merci. Le train pour Fès part à quelle heure ?",
-     "ar": "شكرا. التران ديال فاس كيمشي فشحال؟"
+     "ar": "شكراً. قطار فاس يمشي في كم؟"
     },
     {
      "who": "Passante",
      "de": "À dix heures moins le quart.",
-     "ar": "فالعشرة الا ربع."
+     "ar": "في العاشرة إلا ربعاً."
     },
     {
      "who": "Amine",
      "de": "Alors, j'ai trente minutes.",
-     "ar": "إذن عندي تلاتين دقيقة."
+     "ar": "إذن لديّ ثلاثون دقيقة."
     },
     {
      "who": "Passante",
      "de": "Dépêchez-vous, la gare est loin !",
-     "ar": "دير فيك، المحطة بعيدة!"
+     "ar": "احترس، المحطة بعيدة!"
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "الساعة 8:30 كتقال:",
+     "q": "الساعة 8:30 تُقال:",
      "opts": [
       "Il est huit heures et quart.",
       "Il est huit heures et demie.",
@@ -404,28 +404,28 @@
      "type": "fill",
      "q": "12:00 فالنهار = Il est ___ .",
      "a": "midi",
-     "why": "midi = النص النهار."
+     "why": "midi = منتصف النهار."
     },
     {
      "type": "mcq",
-     "q": "كيفاش تسول على الوقت؟",
+     "q": "كيف تسأل عن الوقت؟",
      "opts": [
       "Quel jour est-il ?",
       "Quelle heure est-il ?",
       "Quel temps fait-il ?"
      ],
      "a": 1,
-     "why": "quelle heure = شحال فالساعة."
+     "why": "quelle heure = كم الساعة."
     },
     {
      "type": "order",
-     "q": "رتّب: الساعة عشرة الا ربع.",
+     "q": "رتّب: الساعة العاشرة إلا ربعاً.",
      "a": "Il est dix heures moins le quart.",
      "why": "il est + dix heures + moins le quart."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شحال فالساعة؟",
+     "q": "استمع واختر: كم الساعة؟",
      "say": "Il est sept heures et demie.",
      "opts": [
       "7:15",
@@ -446,22 +446,22 @@
       "1:00 ليل"
      ],
      "a": 1,
-     "why": "minuit = النص الليل."
+     "why": "minuit = منتصف الليل."
     },
     {
      "type": "mcq",
-     "q": "«moins le quart» كتعني:",
+     "q": "«moins le quart» تعني:",
      "opts": [
       "والربع",
       "والنص",
-      "الا ربع"
+      "إلا ربعاً"
      ],
      "a": 2,
      "why": "moins = ناقص."
     },
     {
      "type": "mcq",
-     "q": "الساعة 13:00 كتقال:",
+     "q": "الساعة 13:00 تُقال:",
      "opts": [
       "Il est une heure de l'après-midi.",
       "Il est une heure du matin.",

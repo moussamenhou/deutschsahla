@@ -4,49 +4,49 @@
   "lessons": [
     {
       "id": "en-a2-m06-l1",
-      "title": "عمرك مشيت لطنجة؟",
+      "title": "هل ذهبت إلى طنجة يوما؟",
       "de": "Have you ever been to Tangier?",
       "minutes": 16,
       "goals": [
-        "تصاوب المضارع التام: have / has + الفعل الثالث",
+        "تكوّن المضارع التام: have / has + الفعل الثالث",
         "تسأل على التجربة بـ Have you ever ...?",
         "تفرّق بين been و gone"
       ],
       "vocab": [
         {
           "de": "have been",
-          "ar": "زرت / كنت فـ (فعمري)",
+          "ar": "زرت / كنت في (في حياتي)",
           "pl": "",
           "ex": "I have been to Tangier twice.",
-          "exAr": "زرت طنجة جوج مرات."
+          "exAr": "زرت طنجة مرتين."
         },
         {
           "de": "ever",
-          "ar": "عمرك (فالسؤال)",
+          "ar": "في حياتك (في السؤال)",
           "pl": "",
           "ex": "Have you ever eaten sushi?",
-          "exAr": "عمرك كليتي السوشي؟"
+          "exAr": "هل أكلت السوشي يوما؟"
         },
         {
           "de": "never",
-          "ar": "عمري ما",
+          "ar": "لم ... في حياتي",
           "pl": "",
           "ex": "I have never seen snow.",
-          "exAr": "عمري ما شفت الثلج."
+          "exAr": "لم أر الثلج في حياتي."
         },
         {
           "de": "before",
           "ar": "من قبل",
           "pl": "",
           "ex": "I have seen this film before.",
-          "exAr": "شفت هاد الفيلم من قبل."
+          "exAr": "شاهدت هذا الفيلم من قبل."
         },
         {
           "de": "twice",
-          "ar": "جوج مرات",
+          "ar": "مرتان",
           "pl": "",
           "ex": "She has called twice today.",
-          "exAr": "عيطت جوج مرات اليوم."
+          "exAr": "اتصلت مرتين اليوم."
         },
         {
           "de": "visited",
@@ -57,22 +57,22 @@
         },
         {
           "de": "been to",
-          "ar": "كنت فـ",
+          "ar": "كنت في",
           "pl": "",
           "ex": "Have you been to Rabat?",
-          "exAr": "واش كنتي فالرباط؟"
+          "exAr": "هل زرت الرباط؟"
         },
         {
           "de": "lately",
-          "ar": "هاد الأيام",
+          "ar": "هذه الأيام",
           "pl": "",
           "ex": "I haven't seen him lately.",
-          "exAr": "ما شفتوش هاد الأيام."
+          "exAr": "لم أره هذه الأيام."
         }
       ],
       "grammar": {
         "title": "المضارع التام: have / has + الفعل الثالث",
-        "body": "المضارع التام كيربط الماضي بالدابا: كتحكي على تجربة فحياتك بلا ما تقول فوقتاش وقعات بالضبط. كتصاوبو بـ have ولا has + الفعل الثالث (visited, eaten, seen): I have visited Fez. Have you ever eaten tagine? فالسؤال على التجربة كتزيد ever، وفالجواب كتستعمل never إلا ما درتيش داكشي عمرك.",
+        "body": "المضارع التام يربط الماضي بالآن: تتحدث عن تجربة في حياتك دون أن تقول في أي وقت وقعت بالضبط. وتكوّنه بـ have أو has + الفعل الثالث (visited, eaten, seen): I have visited Fez. Have you ever eaten tagine? وفي السؤال عن التجربة تضيف ever، وفي الجواب تستعمل never إذا لم تفعل ذلك في حياتك.",
         "table": {
           "cols": [
             "الضمير",
@@ -107,20 +107,20 @@
             ],
             [
               "gone",
-              "مشى ومازال برا",
+              "ذهب ومازال في الخارج",
               "She has gone to Paris."
             ]
           ]
         },
-        "tip": "been = كان ومشى ورجع، gone = مشى ومازال تما. و«I have visited Fez last year» غلط: إلا قلت last year، استعمل الماضي البسيط I visited Fez last year.",
+        "tip": "been = ذهب وعاد، gone = ذهب ومازال هناك. و«I have visited Fez last year» خطأ: إذا قلت last year، استعمل الماضي البسيط I visited Fez last year.",
         "examples": [
           {
             "de": "Have you ever been to the desert? — Yes, I have.",
-            "ar": "عمرك مشيت للصحرا؟ — إيه، مشيت."
+            "ar": "هل ذهبت إلى الصحراء يوما؟ — نعم، ذهبت."
           },
           {
             "de": "I have never eaten Indian food, but I would like to try it.",
-            "ar": "عمري ما كليت الماكلا الهندية، ولكن بغيت نجربها."
+            "ar": "لم آكل الطعام الهندي في حياتي، ولكنني أريد أن أجربه."
           }
         ]
       },
@@ -128,32 +128,32 @@
         {
           "who": "Nadia",
           "de": "Have you ever been to Tangier?",
-          "ar": "عمرك مشيتي لطنجة؟"
+          "ar": "هل ذهبت إلى طنجة يوما؟"
         },
         {
           "who": "Karim",
           "de": "Yes, I have. I went there two years ago.",
-          "ar": "إيه، مشيت. مشيت تما عامين هادي."
+          "ar": "نعم، زرت. زرت هناك قبل عامين."
         },
         {
           "who": "Nadia",
           "de": "Have you visited the old town?",
-          "ar": "واش زرتي المدينة القديمة؟"
+          "ar": "هل زرت المدينة القديمة؟"
         },
         {
           "who": "Karim",
           "de": "Yes, twice. I have never seen a place like it.",
-          "ar": "إيه، جوج مرات. عمري ما شفت بلاصة بحالها."
+          "ar": "نعم، مرتين. لم أر في حياتي مكانا مثلها."
         },
         {
           "who": "Nadia",
           "de": "Lucky you. I have never been to the north.",
-          "ar": "مبروك عليك. عمري ما مشيت للشمال."
+          "ar": "مبروك عليك. لم أذهب إلى الشمال في حياتي."
         },
         {
           "who": "Karim",
           "de": "You should go. I have some photos on my phone.",
-          "ar": "خاصك تمشي. عندي شي تصاور فالتيليفون."
+          "ar": "عليك أن تذهب. عندي بعض الصور في الهاتف."
         }
       ],
       "exercises": [
@@ -166,13 +166,13 @@
             "⁦am⁩"
           ],
           "a": 0,
-          "why": "I كتاخد have + الفعل الثالث."
+          "why": "I تأخذ have + الفعل الثالث."
         },
         {
           "type": "fill",
           "q": "⁦She ___ finished her work. (have)⁩",
           "a": "has",
-          "why": "she كتاخد has."
+          "why": "she تأخذ has."
         },
         {
           "type": "mcq",
@@ -183,31 +183,31 @@
             "⁦Are⁩"
           ],
           "a": 1,
-          "why": "التجربة فالسؤال: Have you ever ...?"
+          "why": "التجربة في السؤال: Have you ever ...?"
         },
         {
           "type": "fill",
           "q": "⁦We have ___ to Marrakech three times. (be)⁩",
           "a": "been",
-          "why": "been = كان ورجع."
+          "why": "been = ذهب وعاد."
         },
         {
           "type": "order",
-          "q": "رتّب: عمري ما شفت الثلج.",
+          "q": "رتّب: لم أر الثلج في حياتي.",
           "a": "I have never seen snow.",
-          "why": "have + never + الفعل الثالث: never كتجي بيناتهم."
+          "why": "have + never + الفعل الثالث: never تأتي بينهما."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو قال",
+          "q": "اسمع واختر ماذا قال",
           "say": "I have never seen a place like it.",
           "opts": [
-            "عمري ما شفت بلاصة بحالها",
-            "شفت بلاصة بحالها من قبل",
-            "غادي نشوف بلاصة بحالها"
+            "لم أر في حياتي مكانا مثلها",
+            "رأيت مكانا مثلها من قبل",
+            "سأرى مكانا مثلها"
           ],
           "a": 0,
-          "why": "never = عمري ما."
+          "why": "never = لم ... في حياتي."
         }
       ],
       "quiz": [
@@ -220,7 +220,7 @@
             "⁦is⁩"
           ],
           "a": 1,
-          "why": "they كتاخد have + الفعل الثالث."
+          "why": "they تأخذ have + الفعل الثالث."
         },
         {
           "type": "mcq",
@@ -231,63 +231,63 @@
             "⁦went⁩"
           ],
           "a": 1,
-          "why": "gone = مشى ومازال تما."
+          "why": "gone = ذهب ومازال هناك."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦I have visited Fez last year.⁩",
             "⁦I visited Fez last year.⁩",
             "⁦I have visit Fez last year.⁩"
           ],
           "a": 1,
-          "why": "مع last year كتستعمل الماضي البسيط."
+          "why": "مع last year تستعمل الماضي البسيط."
         }
       ]
     },
     {
       "id": "en-a2-m06-l2",
-      "title": "دابا غير كملت",
+      "title": "انتهيت للتو",
       "de": "I have just finished.",
       "minutes": 15,
       "goals": [
-        "تستعمل just و already و yet فبلاصتهم",
-        "تفرّق بين already (كملات) و yet (مازال)",
-        "تحكي على حاجة كملات قريبة بزاف"
+        "تستعمل just و already و yet في موضعها",
+        "تفرق بين already (انتهى) و yet (حتى الآن)",
+        "تتحدث عن أمر انتهى قبل قليل جدا"
       ],
       "vocab": [
         {
           "de": "just",
-          "ar": "غير دابا / دابا غير",
+          "ar": "للتو / الآن فقط",
           "pl": "",
           "ex": "I have just finished my homework.",
-          "exAr": "دابا غير كملت الواجب."
+          "exAr": "انتهيت من الواجب للتو."
         },
         {
           "de": "already",
-          "ar": "ديجا",
+          "ar": "بالفعل",
           "pl": "",
           "ex": "She has already left.",
-          "exAr": "هي ديجا مشات."
+          "exAr": "هي ذهبت بالفعل."
         },
         {
           "de": "yet",
-          "ar": "مازال (فالسؤال والنفي)",
+          "ar": "بعد (في السؤال والنفي)",
           "pl": "",
           "ex": "Have you eaten yet?",
-          "exAr": "واش كليتي شي حاجة حتى دابا؟"
+          "exAr": "هل أكلت شيئا حتى الآن؟"
         },
         {
           "de": "not ... yet",
-          "ar": "مازال ما",
+          "ar": "لم ... بعد",
           "pl": "",
           "ex": "I haven't eaten yet.",
-          "exAr": "مازال ما كليت."
+          "exAr": "لم آكل بعد."
         },
         {
           "de": "finished",
-          "ar": "كمل",
+          "ar": "انتهى",
           "pl": "",
           "ex": "We have finished the project.",
           "exAr": "كملنا المشروع."
@@ -297,30 +297,30 @@
           "ar": "وصل",
           "pl": "",
           "ex": "The train has just arrived.",
-          "exAr": "الطرين غير دابا وصل."
+          "exAr": "وصل القطار للتو."
         },
         {
           "de": "homework",
           "ar": "واجب",
           "pl": "",
           "ex": "The children have done their homework.",
-          "exAr": "الدراري دارو الواجب."
+          "exAr": "الأطفال أدوا الواجب."
         },
         {
           "de": "ready",
-          "ar": "واجد",
+          "ar": "مستعد",
           "pl": "",
           "ex": "Are you ready yet?",
-          "exAr": "واش واجد حتى دابا؟"
+          "exAr": "هل أنت مستعد حتى الآن؟"
         }
       ],
       "grammar": {
-        "title": "just / already / yet: بلاصة كل كلمة",
-        "body": "هاد التلاتة كيتبدلو بلاصتهم. just و already كيجيو بين have و الفعل الثالث: I have just arrived. She has already paid. yet كتجي فآخر الجملة، وكتبان فالسؤال والنفي: Have you finished yet? I haven't finished yet. وكتعني «مازال».",
+        "title": "just / already / yet: موضع كل كلمة",
+        "body": "هذه الثلاثة يتغير موقعها. just و already تأتيان بين have والفعل الثالث: I have just arrived. She has already paid. و yet تأتي في آخر الجملة، وتظهر في السؤال والنفي: Have you finished yet? I haven't finished yet. وتعني «حتى الآن».",
         "table": {
           "cols": [
             "الكلمة",
-            "بلاصتها",
+            "موضعها",
             "مثال"
           ],
           "rows": [
@@ -346,20 +346,20 @@
             ],
             [
               "not yet",
-              "فالجواب",
+              "في الجواب",
               "Not yet, sorry."
             ]
           ]
         },
-        "tip": "already كتستعمل فالمثبت، و yet فالسؤال والنفي. ما كتقولش «I have already not finished».",
+        "tip": "already تستعمل في الإثبات، و yet في السؤال والنفي. ولا تقل «I have already not finished».",
         "examples": [
           {
             "de": "The taxi has just arrived, we must go.",
-            "ar": "الطاكسي غير دابا وصل، خاصنا نمشيو."
+            "ar": "وصلت سيارة الأجرة للتو، علينا أن نذهب."
           },
           {
             "de": "I have already seen this film, so I will wait for you outside.",
-            "ar": "شفت هاد الفيلم ديجا، فغادي نتسناك برا."
+            "ar": "شاهدت هذا الفيلم من قبل، لذلك سأنتظرك في الخارج."
           }
         ]
       },
@@ -367,32 +367,32 @@
         {
           "who": "Sara",
           "de": "Are you ready? The taxi is outside.",
-          "ar": "واش واجد؟ الطاكسي برا."
+          "ar": "هل أنت مستعد؟ سيارة الأجرة في الخارج."
         },
         {
           "who": "Youssef",
           "de": "I have just finished packing, but I haven't found my passport yet.",
-          "ar": "دابا غير كملت الشكارة، ولكن مازال ما لقيت الباسبور."
+          "ar": "انتهيت من حزم الحقيبة للتو، ولكنني لم أجد جواز السفر بعد."
         },
         {
           "who": "Sara",
           "de": "Check the small bag. I have already put the tickets in it.",
-          "ar": "شوف فالشيكارة الصغيرة. أنا ديجا درت التيليكات فيها."
+          "ar": "انظر في الحقيبة الصغيرة. أنا وضعت التذاكر فيها بالفعل."
         },
         {
           "who": "Youssef",
           "de": "Found it! Have you called the hotel yet?",
-          "ar": "لقيته! واش عيطتي للفندق حتى دابا؟"
+          "ar": "وجدته! هل اتصلت بالفندق حتى الآن؟"
         },
         {
           "who": "Sara",
           "de": "Yes, I have. They have already sent the confirmation.",
-          "ar": "إيه، عيطت. ديجا صيفطو الكونفيرماسيون."
+          "ar": "نعم، اتصلت. لقد أرسلوا التأكيد بالفعل."
         },
         {
           "who": "Youssef",
           "de": "Perfect. I have never packed so fast in my life!",
-          "ar": "زوين. عمري ما شديت الشكارة بهاد السرعة فحياتي!"
+          "ar": "ممتاز. لم أحزم حقيبة بهذه السرعة في حياتي!"
         }
       ],
       "exercises": [
@@ -405,13 +405,13 @@
             "⁦already⁩"
           ],
           "a": 1,
-          "why": "وصل دابا → just."
+          "why": "وصل الآن → just."
         },
         {
           "type": "fill",
-          "q": "⁦She has ___ finished, so she can help you. (ديجا)⁩",
+          "q": "⁦⁦She has ___ finished, so she can help you. (بالفعل)⁩⁩",
           "a": "already",
-          "why": "already = ديجا."
+          "why": "already = بالفعل."
         },
         {
           "type": "mcq",
@@ -422,31 +422,31 @@
             "⁦just⁩"
           ],
           "a": 0,
-          "why": "فالسؤال كتجي yet فالأخير."
+          "why": "في السؤال تأتي yet في الآخر."
         },
         {
           "type": "fill",
           "q": "⁦I haven't had lunch ___. (مازال)⁩",
           "a": "yet",
-          "why": "النفي + yet فالأخير."
+          "why": "النفي + yet في الآخر."
         },
         {
           "type": "order",
-          "q": "رتّب: الطرين غير دابا وصل.",
+          "q": "رتّب: وصل القطار للتو.",
           "a": "The train has just arrived.",
           "why": "has + just + الفعل الثالث."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو قال",
+          "q": "اسمع واختر ماذا قال",
           "say": "I haven't eaten yet.",
           "opts": [
-            "مازال ما كليت",
-            "ديجا كليت",
-            "غادي ناكل دابا"
+            "لم آكل بعد",
+            "أكلت بالفعل",
+            "سآكل الآن"
           ],
           "a": 0,
-          "why": "haven't ... yet = مازال ما."
+          "why": "haven't ... yet = لم ... بعد."
         }
       ],
       "quiz": [
@@ -459,7 +459,7 @@
             "⁦just⁩"
           ],
           "a": 1,
-          "why": "كملات قبل → already."
+          "why": "انتهى قبل → already."
         },
         {
           "type": "mcq",
@@ -474,14 +474,14 @@
         },
         {
           "type": "mcq",
-          "q": "فين كتجي yet؟",
+          "q": "أين تأتي yet؟",
           "opts": [
             "⁦Have you yet eaten?⁩",
             "⁦Have you eaten yet?⁩",
             "⁦Have yet you eaten?⁩"
           ],
           "a": 1,
-          "why": "yet كتجي فآخر السؤال."
+          "why": "yet تأتي في آخر السؤال."
         }
       ]
     }

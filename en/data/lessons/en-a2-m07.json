@@ -4,75 +4,75 @@
   "lessons": [
     {
       "id": "en-a2-m07-l1",
-      "title": "خاصني نخدم نهار السبت",
+      "title": "عليّ أن أعمل يوم السبت",
       "de": "I have to work on Saturday.",
       "minutes": 15,
       "goals": [
-        "تستعمل have to / has to على شي حاجة مفروضة عليك",
+        "تستعمل have to / has to على أمر مفروض عليك",
         "تستعمل must للقاعدة القوية",
-        "تعرف mustn't: ممنوع، ماشي «ما خاصكش»"
+        "تعرّف mustn't: ممنوع، وليس «لا يلزمك»"
       ],
       "vocab": [
         {
           "de": "have to",
-          "ar": "خاصني / لازم",
+          "ar": "يلزمني / يجب",
           "pl": "",
           "ex": "I have to work on Saturday.",
-          "exAr": "خاصني نخدم نهار السبت."
+          "exAr": "عليّ أن أعمل يوم السبت."
         },
         {
           "de": "has to",
-          "ar": "خاصو / لازم عليه",
+          "ar": "يلزمه / يجب عليه",
           "pl": "",
           "ex": "She has to wear a uniform.",
-          "exAr": "خاصها تلبس النيفورم."
+          "exAr": "عليها أن تلبس الزي."
         },
         {
           "de": "must",
-          "ar": "لازم (قاعدة قوية)",
+          "ar": "يجب (قاعدة قوية)",
           "pl": "",
           "ex": "You must show your ID.",
-          "exAr": "لازم توري الكارط ديالك."
+          "exAr": "عليك أن تظهر بطاقتك."
         },
         {
           "de": "mustn't",
           "ar": "ممنوع",
           "pl": "",
           "ex": "You mustn't smoke here.",
-          "exAr": "ممنوع تدخن هنا."
+          "exAr": "ممنوع أن تدخن هنا."
         },
         {
           "de": "rules",
           "ar": "قوانين",
           "pl": "",
           "ex": "The rules are simple.",
-          "exAr": "القوانين ساهلة."
+          "exAr": "القوانين سهلة."
         },
         {
           "de": "uniform",
-          "ar": "لباس موحد",
+          "ar": "زي موحد",
           "pl": "uniforms",
           "ex": "We wear a uniform at work.",
-          "exAr": "كنلبسو نيفورم فالخدمة."
+          "exAr": "نلبس الزي في العمل."
         },
         {
           "de": "early",
-          "ar": "بكري",
+          "ar": "مبكرا",
           "pl": "",
           "ex": "I have to get up early.",
-          "exAr": "خاصني نفيق بكري."
+          "exAr": "عليّ أن أستيقظ مبكرا."
         },
         {
           "de": "permission",
           "ar": "إذن",
           "pl": "",
           "ex": "You need permission to leave.",
-          "exAr": "خاصك إذن باش تخرج."
+          "exAr": "تحتاج إذنا لتخرج."
         }
       ],
       "grammar": {
         "title": "must / have to / mustn't: الإلزام والمنع",
-        "body": "have to كتعني «خاصني» من شي حاجة برانية: القانون، الخدمة، الوالدين: I have to wear a uniform. must كتعني «لازم» بقوة، وغالبًا كتجي فالقوانين والنصايح القوية: You must stop at the red light. و mustn't كتعني «ممنوع» بالمرة، ماشي «ما خاصكش»: You mustn't smoke here.",
+        "body": "have to تعني «عليّ» من أمر خارجي: القانون، العمل، الوالدان: I have to wear a uniform. و must تعني «لازم» بقوة، وغالبا تأتي في القوانين والنصائح القوية: You must stop at the red light. و mustn't تعني «ممنوع» تماما، وليس «لا يلزمك»: You mustn't smoke here.",
         "table": {
           "cols": [
             "الشكل",
@@ -82,12 +82,12 @@
           "rows": [
             [
               "have to / has to",
-              "خاصني (حاجة برانية)",
+              "يلزمني (أمر خارجي)",
               "I have to work today."
             ],
             [
               "must",
-              "لازم (قاعدة قوية)",
+              "يجب (قاعدة قوية)",
               "You must wear a helmet."
             ],
             [
@@ -107,15 +107,15 @@
             ]
           ]
         },
-        "tip": "must ما عندها no: ما كتقولش «don't must». إلا بغيتي النفي استعمل don't have to (ما خاصكش) ولا mustn't (ممنوع)، وحسب المعنى.",
+        "tip": "must ليس لها no: لا تقل «don't must». وإذا أردت النفي استعمل don't have to (لا يلزمك) أو mustn't (ممنوع)، حسب المعنى.",
         "examples": [
           {
             "de": "I have to be at the office at eight every morning.",
-            "ar": "خاصني نكون فالمكتب فالثمنية كل صباح."
+            "ar": "عليّ أن أكون في المكتب في الثامنة كل صباح."
           },
           {
             "de": "Passengers mustn't smoke on the train.",
-            "ar": "المسافرين ممنوع يدخنو فالطرين."
+            "ar": "المسافرون ممنوع أن يدخنوا في القطار."
           }
         ]
       },
@@ -123,32 +123,32 @@
         {
           "who": "Hicham",
           "de": "Do you have to work this weekend?",
-          "ar": "واش خاصك تخدم هاد الويكاند؟"
+          "ar": "هل عليك أن تعمل في عطلة نهاية الأسبوع؟"
         },
         {
           "who": "Salma",
           "de": "Yes, I do. We have a big order and everybody has to stay.",
-          "ar": "إيه، خاصني. عندنا كوموند كبيرة وكل واحد خاصو يبقى."
+          "ar": "نعم، يلزمني. عندنا طلب كبير وعلى كل واحد أن يبقى."
         },
         {
           "who": "Hicham",
           "de": "That is hard. Do you get extra money?",
-          "ar": "هادي صعيبة. واش كتاخدو فلوس زايدة؟"
+          "ar": "هذا صعب. هل تأخذون نقودا إضافية؟"
         },
         {
           "who": "Salma",
           "de": "Yes, and we must wear the new uniform. It is not very nice.",
-          "ar": "إيه، وخاصنا نلبسو النيفورم الجديد. ماشي زوين بزاف."
+          "ar": "نعم، وعليّ أن ألبس الزي الجديد. إنه ليس جميلا جدا."
         },
         {
           "who": "Hicham",
           "de": "Can you take a break at least?",
-          "ar": "واش تقدر تاخد راحة على الأقل؟"
+          "ar": "هل يمكنك أن تأخذ راحة على الأقل؟"
         },
         {
           "who": "Salma",
           "de": "We have to take one hour, but we mustn't leave the building.",
-          "ar": "خاصنا ناخدو ساعة، ولكن ممنوع نخرجو من البناية."
+          "ar": "علينا أن نأخذ ساعة، ولكن ممنوع أن نخرج من المبنى."
         }
       ],
       "exercises": [
@@ -161,13 +161,13 @@
             "⁦don't have to⁩"
           ],
           "a": 0,
-          "why": "قاعدة برانية → have to."
+          "why": "قاعدة خارجية → have to."
         },
         {
           "type": "fill",
           "q": "⁦She ___ to start at seven tomorrow. (have)⁩",
           "a": "has",
-          "why": "she كتاخد has to."
+          "why": "she تأخذ has to."
         },
         {
           "type": "mcq",
@@ -188,18 +188,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: خاصني نفيق بكري غدا.",
+          "q": "رتّب: عليّ أن أستيقظ مبكرا غدا.",
           "a": "I have to get up early tomorrow.",
           "why": "have to + فعل + الوقت."
         },
         {
           "type": "listen",
-          "q": "سمع واختار واش ممنوع",
+          "q": "اسمع واختر هل هو ممنوع",
           "say": "You mustn't park your car here.",
           "opts": [
-            "ممنوع توقف الطوموبيل هنا",
-            "خاصك توقف الطوموبيل هنا",
-            "ما خاصكش توقف الطوموبيل هنا"
+            "ممنوع أن توقف السيارة هنا",
+            "عليك أن توقف السيارة هنا",
+            "لا يلزمك أن توقف السيارة هنا"
           ],
           "a": 0,
           "why": "mustn't = ممنوع."
@@ -215,7 +215,7 @@
             "⁦must⁩"
           ],
           "a": 1,
-          "why": "he كتاخد has to."
+          "why": "he تأخذ has to."
         },
         {
           "type": "mcq",
@@ -226,13 +226,13 @@
             "⁦have to⁩"
           ],
           "a": 1,
-          "why": "ما خاصكش → don't have to."
+          "why": "لا يلزمك → don't have to."
         },
         {
           "type": "mcq",
-          "q": "شنو معنى mustn't؟",
+          "q": "ما معنى mustn't؟",
           "opts": [
-            "⁦ما خاصكش⁩",
+            "⁦⁦لا يلزمك⁩⁩",
             "⁦ممنوع⁩",
             "⁦مستحيل⁩"
           ],
@@ -243,7 +243,7 @@
     },
     {
       "id": "en-a2-m07-l2",
-      "title": "خليك تنصح",
+      "title": "خذ بنصيحتي",
       "de": "You should see a doctor.",
       "minutes": 15,
       "goals": [
@@ -254,64 +254,64 @@
       "vocab": [
         {
           "de": "should",
-          "ar": "خاصك / من الأحسن",
+          "ar": "يلزمك / من الأفضل",
           "pl": "",
           "ex": "You should see a doctor.",
-          "exAr": "خاصك تمشي عند الطبيب."
+          "exAr": "عليك أن تذهب إلى الطبيب."
         },
         {
           "de": "shouldn't",
-          "ar": "ما خاصكش / من الأحسن لا",
+          "ar": "لا يلزمك / من الأفضل ألا",
           "pl": "",
           "ex": "You shouldn't work so much.",
-          "exAr": "ما خاصكش تخدم بهاد الكثرة."
+          "exAr": "لا ينبغي أن تعمل بهذه الكثرة."
         },
         {
           "de": "don't have to",
-          "ar": "ما خاصكش (ماشي ضروري)",
+          "ar": "لا يلزمك (ليس ضروريا)",
           "pl": "",
           "ex": "You don't have to come early.",
-          "exAr": "ما خاصكش تجي بكري."
+          "exAr": "لا يلزمك أن تأتي مبكرا."
         },
         {
           "de": "advice",
           "ar": "نصيحة",
           "pl": "",
           "ex": "That is good advice.",
-          "exAr": "هادي نصيحة زوينة."
+          "exAr": "هذه نصيحة جيدة."
         },
         {
           "de": "rest",
           "ar": "يرتاح",
           "pl": "",
           "ex": "You should rest for two days.",
-          "exAr": "خاصك ترتاح جوج أيام."
+          "exAr": "عليك أن ترتاح يومين."
         },
         {
           "de": "medicine",
-          "ar": "دوا",
+          "ar": "دواء",
           "pl": "",
           "ex": "Take this medicine twice a day.",
-          "exAr": "خد هاد الدوا جوج مرات فالنهار."
+          "exAr": "خذ هذا الدواء مرتين في اليوم."
         },
         {
           "de": "tired",
-          "ar": "عيان",
+          "ar": "متعب",
           "pl": "",
           "ex": "I am always tired in the morning.",
-          "exAr": "كنكون دايمًا عيان فالصباح."
+          "exAr": "أكون دائما متعبا في الصباح."
         },
         {
           "de": "better",
-          "ar": "حسن (فالصحة)",
+          "ar": "بخير (في الصحة)",
           "pl": "",
           "ex": "I feel better today.",
-          "exAr": "كنحس براسي حسن اليوم."
+          "exAr": "أشعر أنني في حال جيدة اليوم."
         }
       ],
       "grammar": {
-        "title": "should: النصيحة، ماشي الإلزام",
-        "body": "should كتعطي نصيحة: You should sleep more. ماشي إلزام، إلا ما درتيهاش ما كاينش عقاب. shouldn't كتعني «من الأحسن لا». وخاصك تفرّق: mustn't = ممنوع، don't have to = ما خاصكش، حر. مثال: You mustn't smoke (ممنوع) / You don't have to come (ما خاصكش تجي، حر).",
+        "title": "should: النصيحة، وليس الإلزام",
+        "body": "should تعطي نصيحة: You should sleep more. وليست إلزاما، فإن لم تفعلها لا يوجد عقاب. و shouldn't تعني «من الأفضل ألا». وعليك أن تفرّق: mustn't = ممنوع، don't have to = لا يلزمك، أنت حر. مثال: You mustn't smoke (ممنوع) / You don't have to come (لا يلزمك أن تأتي، أنت حر).",
         "table": {
           "cols": [
             "الشكل",
@@ -331,7 +331,7 @@
             ],
             [
               "don't have to",
-              "ما ضروريش",
+              "لا يلزمني",
               "You don't have to wait."
             ],
             [
@@ -346,15 +346,15 @@
             ]
           ]
         },
-        "tip": "من بعد should الفعل فالأصل بلا to: You should go، ماشي You should to go.",
+        "tip": "بعد should يأتي الفعل في أصله بدون to: You should go، وليس You should to go.",
         "examples": [
           {
             "de": "You look tired. You should go home and rest.",
-            "ar": "كتبان عيان. خاصك تمشي للدار وترتاح."
+            "ar": "تبدو متعبا. عليك أن تذهب إلى المنزل وترتاح."
           },
           {
             "de": "You don't have to bring anything; we have everything.",
-            "ar": "ما خاصكش تجيب والو؛ عندنا كلشي."
+            "ar": "لا يلزمك أن تحضر شيئا؛ عندنا كل شيء."
           }
         ]
       },
@@ -362,32 +362,32 @@
         {
           "who": "Omar",
           "de": "I am always tired and I have a headache.",
-          "ar": "كنكون دايمًا عيان وعندي صداع."
+          "ar": "أكون دائما متعبا وعندي صداع."
         },
         {
           "who": "Fatima",
           "de": "You should sleep more and you shouldn't drink so much coffee.",
-          "ar": "خاصك تنعس كتر وما خاصكش تشرب هاد الكمية ديال القهوة."
+          "ar": "عليك أن تنام أكثر ولا ينبغي أن تشرب هذه الكمية من القهوة."
         },
         {
           "who": "Omar",
           "de": "Should I see a doctor?",
-          "ar": "واش خاصني نمشي عند الطبيب؟"
+          "ar": "هل عليّ أن أذهب إلى الطبيب؟"
         },
         {
           "who": "Fatima",
           "de": "Yes, you should. And you don't have to wait for an appointment; you can go today.",
-          "ar": "إيه، خاصك. وما خاصكش تتسنى موعد؛ تقدر تمشي اليوم."
+          "ar": "نعم، يلزمك. ولا يلزمك أن تنتظر موعدا؛ يمكنك أن تذهب اليوم."
         },
         {
           "who": "Omar",
           "de": "OK. Must I stop working for a week?",
-          "ar": "واش لازم نوقف الخدمة سيمانة؟"
+          "ar": "هل يجب أن أتوقف عن العمل أسبوعا؟"
         },
         {
           "who": "Fatima",
           "de": "No, you don't have to stop, but you shouldn't work at night.",
-          "ar": "لا، ما خاصكش توقف، ولكن ما خاصكش تخدم فالليل."
+          "ar": "لا، لا يلزمك أن تتوقف، ولكن لا يلزمك أن تعمل في الليل."
         }
       ],
       "exercises": [
@@ -406,7 +406,7 @@
           "type": "fill",
           "q": "⁦You don't ___ to bring anything; we have everything. (have)⁩",
           "a": "have",
-          "why": "don't have to = ما خاصكش."
+          "why": "don't have to = لا يلزمك."
         },
         {
           "type": "mcq",
@@ -417,7 +417,7 @@
             "⁦should⁩"
           ],
           "a": 1,
-          "why": "ما ضروريش → don't have to."
+          "why": "لا يلزمني → don't have to."
         },
         {
           "type": "fill",
@@ -427,21 +427,21 @@
         },
         {
           "type": "order",
-          "q": "رتّب: خاصك ترتاح شوية.",
+          "q": "رتّب: عليك أن ترتاح قليلا.",
           "a": "You should rest a little.",
-          "why": "should + فعل فالأصل."
+          "why": "should + فعل في أصله."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو قال",
+          "q": "اسمع واختر ماذا قال",
           "say": "You shouldn't work at night.",
           "opts": [
-            "ما خاصكش تخدم فالليل",
-            "خاصك تخدم فالليل",
-            "ممنوع تخدم فالليل"
+            "لا يلزمك أن تعمل في الليل",
+            "عليك أن تعمل في الليل",
+            "ممنوع أن تعمل في الليل"
           ],
           "a": 0,
-          "why": "shouldn't = ما خاصكش / من الأحسن لا."
+          "why": "shouldn't = لا يلزمك / من الأفضل ألا."
         }
       ],
       "quiz": [
@@ -465,11 +465,11 @@
             "⁦shouldn't⁩"
           ],
           "a": 1,
-          "why": "ماشي ضروري → don't have to."
+          "why": "ليس ضروريا → don't have to."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة فيها نصيحة؟",
+          "q": "أي جملة فيها نصيحة؟",
           "opts": [
             "⁦You should drink more water.⁩",
             "⁦You must drink more water.⁩",

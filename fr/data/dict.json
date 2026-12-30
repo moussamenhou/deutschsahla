@@ -57,42 +57,42 @@
 },
 {
 "de": "merci beaucoup",
-"ar": "شكرا بزاف",
+"ar": "شكراً جزيلاً",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
 },
 {
 "de": "de rien",
-"ar": "بلا جميل",
+"ar": "على الرحب والسعة",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
 },
 {
 "de": "s'il vous plaît",
-"ar": "عافاك (رسمي)",
+"ar": "من فضلك (رسمي)",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
 },
 {
 "de": "s'il te plaît",
-"ar": "عافاك (مع صاحبك)",
+"ar": "من فضلك (مع صديقك)",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
 },
 {
 "de": "pardon",
-"ar": "سمح ليا",
+"ar": "اعذرني",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
 },
 {
 "de": "excusez-moi",
-"ar": "سمح ليا (رسمي)",
+"ar": "اعذرني (رسمي)",
 "pl": "",
 "theme": "greet",
 "pos": "interj"
@@ -127,7 +127,7 @@
 },
 {
 "de": "d'accord",
-"ar": "واخا / متفق",
+"ar": "موافق / متفق",
 "pl": "",
 "theme": "greet",
 "pos": "adv"
@@ -141,7 +141,7 @@
 },
 {
 "de": "madame",
-"ar": "مدام",
+"ar": "السيدة",
 "pl": "mesdames",
 "theme": "greet",
 "pos": "interj"
@@ -169,21 +169,21 @@
 },
 {
 "de": "comment vous appelez-vous ?",
-"ar": "شنو سميتكم؟",
+"ar": "ما اسمكم؟",
 "pl": "",
 "theme": "greet",
 "pos": "q"
 },
 {
 "de": "comment tu t'appelles ?",
-"ar": "شنو سميتك؟",
+"ar": "ما اسمك؟",
 "pl": "",
 "theme": "greet",
 "pos": "q"
 },
 {
 "de": "comment ça va ?",
-"ar": "كيفاش راك؟",
+"ar": "كيف حالك؟",
 "pl": "",
 "theme": "greet",
 "pos": "q"
@@ -197,7 +197,7 @@
 },
 {
 "de": "ça va mal",
-"ar": "ماشي مزيان",
+"ar": "ليس جيداً",
 "pl": "",
 "theme": "greet",
 "pos": "adv"
@@ -239,14 +239,14 @@
 },
 {
 "de": "deux",
-"ar": "جوج",
+"ar": "اثنان",
 "pl": "",
 "theme": "numbers",
 "pos": "num"
 },
 {
 "de": "trois",
-"ar": "تلاتة",
+"ar": "ثلاثة",
 "pl": "",
 "theme": "numbers",
 "pos": "num"
@@ -281,7 +281,7 @@
 },
 {
 "de": "huit",
-"ar": "تمنية",
+"ar": "ثمانية",
 "pl": "",
 "theme": "numbers",
 "pos": "num"
@@ -309,7 +309,7 @@
 },
 {
 "de": "douze",
-"ar": "طناش",
+"ar": "اثنا عشر",
 "pl": "",
 "theme": "numbers",
 "pos": "num"
@@ -379,7 +379,7 @@
 },
 {
 "de": "cent",
-"ar": "مية",
+"ar": "مئة",
 "pl": "",
 "theme": "numbers",
 "pos": "num"
@@ -407,14 +407,14 @@
 },
 {
 "de": "un homme",
-"ar": "راجل",
+"ar": "رجل",
 "pl": "des hommes",
 "theme": "people",
 "pos": "n"
 },
 {
 "de": "une femme",
-"ar": "مرا",
+"ar": "امرأة",
 "pl": "des femmes",
 "theme": "people",
 "pos": "n"
@@ -610,7 +610,7 @@
 },
 {
 "de": "le mari",
-"ar": "الراجل (الزوج)",
+"ar": "الرجل (الزوج)",
 "pl": "les maris",
 "theme": "family",
 "pos": "n"
@@ -666,7 +666,7 @@
 },
 {
 "de": "le soir",
-"ar": "الليل (المسا)",
+"ar": "الليل (المساء)",
 "pl": "les soirs",
 "theme": "time",
 "pos": "n"
@@ -680,14 +680,14 @@
 },
 {
 "de": "midi",
-"ar": "النص النهار",
+"ar": "منتصف النهار",
 "pl": "",
 "theme": "time",
 "pos": "phrase"
 },
 {
 "de": "minuit",
-"ar": "النص الليل",
+"ar": "منتصف الليل",
 "pl": "",
 "theme": "time",
 "pos": "phrase"
@@ -715,14 +715,14 @@
 },
 {
 "de": "maintenant",
-"ar": "دابا",
+"ar": "الآن",
 "pl": "",
 "theme": "time",
 "pos": "adv"
 },
 {
 "de": "tôt",
-"ar": "بكري",
+"ar": "مبكراً",
 "pl": "",
 "theme": "time",
 "pos": "adv"
@@ -736,7 +736,7 @@
 },
 {
 "de": "une semaine",
-"ar": "سيمانة",
+"ar": "أسبوع",
 "pl": "des semaines",
 "theme": "time",
 "pos": "n"
@@ -757,21 +757,21 @@
 },
 {
 "de": "le week-end",
-"ar": "نهاية السيمانة",
+"ar": "نهاية الأسبوع",
 "pl": "les week-ends",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "la semaine prochaine",
-"ar": "السيمانة الجاية",
+"ar": "الأسبوع القادم",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "quelle heure est-il ?",
-"ar": "شحال فالساعة؟",
+"ar": "كم الساعة؟",
 "pl": "",
 "theme": "time",
 "pos": "q"
@@ -799,7 +799,7 @@
 },
 {
 "de": "moins le quart",
-"ar": "الا ربع",
+"ar": "إلا ربعاً",
 "pl": "",
 "theme": "time",
 "pos": "adv"
@@ -1107,7 +1107,7 @@
 },
 {
 "de": "le dîner",
-"ar": "العشا",
+"ar": "العشاء",
 "pl": "les dîners",
 "theme": "food",
 "pos": "n"
@@ -1149,14 +1149,14 @@
 },
 {
 "de": "une table",
-"ar": "طابلة",
+"ar": "طاولة",
 "pl": "des tables",
 "theme": "food",
 "pos": "n"
 },
 {
 "de": "une table pour deux",
-"ar": "طابلة لجوج",
+"ar": "طاولة لشخصين",
 "pl": "",
 "theme": "food",
 "pos": "n"
@@ -1191,21 +1191,21 @@
 },
 {
 "de": "je voudrais",
-"ar": "بغيت (بأدب)",
+"ar": "أريد (بصيغة مؤدبة)",
 "pl": "",
 "theme": "food",
 "pos": "verb"
 },
 {
 "de": "c'est combien",
-"ar": "بشحال",
+"ar": "بكم",
 "pl": "",
 "theme": "shop",
 "pos": "q"
 },
 {
 "de": "sans",
-"ar": "بلا",
+"ar": "بدون",
 "pl": "",
 "theme": "prep",
 "pos": "prep"
@@ -1296,7 +1296,7 @@
 },
 {
 "de": "pas cher",
-"ar": "ماشي غالي",
+"ar": "ليس غالياً",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -1345,7 +1345,7 @@
 },
 {
 "de": "combien ça coûte ?",
-"ar": "بشحال هادا؟",
+"ar": "بكم هذا؟",
 "pl": "",
 "theme": "shop",
 "pos": "q"
@@ -1359,7 +1359,7 @@
 },
 {
 "de": "un vêtement",
-"ar": "حاجة ديال اللبس",
+"ar": "قطعة ملابس",
 "pl": "des vêtements",
 "theme": "clothes",
 "pos": "n"
@@ -1408,7 +1408,7 @@
 },
 {
 "de": "une casquette",
-"ar": "كاسكيطة",
+"ar": "قبعة",
 "pl": "des casquettes",
 "theme": "clothes",
 "pos": "n"
@@ -1520,7 +1520,7 @@
 },
 {
 "de": "le travail",
-"ar": "الخدمة",
+"ar": "العمل",
 "pl": "les travaux",
 "theme": "work",
 "pos": "n"
@@ -1541,7 +1541,7 @@
 },
 {
 "de": "un patron",
-"ar": "شيخ الخدمة",
+"ar": "رئيس العمل",
 "pl": "des patrons",
 "theme": "work",
 "pos": "n"
@@ -1604,7 +1604,7 @@
 },
 {
 "de": "un cahier",
-"ar": "كتاب ديال الكتابة",
+"ar": "كتاب الكتابة",
 "pl": "des cahiers",
 "theme": "study",
 "pos": "n"
@@ -1695,7 +1695,7 @@
 },
 {
 "de": "une banque",
-"ar": "بنكة",
+"ar": "مقعد",
 "pl": "des banques",
 "theme": "city",
 "pos": "n"
@@ -1730,7 +1730,7 @@
 },
 {
 "de": "une voiture",
-"ar": "طوموبيل",
+"ar": "سيارة",
 "pl": "des voitures",
 "theme": "city",
 "pos": "n"
@@ -1758,7 +1758,7 @@
 },
 {
 "de": "un hôpital",
-"ar": "سبيطار",
+"ar": "مستشفى",
 "pl": "des hôpitaux",
 "theme": "health",
 "pos": "n"
@@ -1849,42 +1849,42 @@
 },
 {
 "de": "tout près",
-"ar": "قريب بزاف",
+"ar": "قريب جداً",
 "pl": "",
 "theme": "dir",
 "pos": "adv"
 },
 {
 "de": "il fait beau",
-"ar": "الطقس زوين",
+"ar": "الطقس جميل",
 "pl": "",
 "theme": "weather",
 "pos": "verb"
 },
 {
 "de": "il fait froid",
-"ar": "كاين البرد",
+"ar": "الجو بارد",
 "pl": "",
 "theme": "weather",
 "pos": "verb"
 },
 {
 "de": "il fait chaud",
-"ar": "كاين السخانة",
+"ar": "الجو حار",
 "pl": "",
 "theme": "weather",
 "pos": "verb"
 },
 {
 "de": "il pleut",
-"ar": "كتشتي",
+"ar": "تمطر",
 "pl": "",
 "theme": "weather",
 "pos": "verb"
 },
 {
 "de": "il neige",
-"ar": "كتثلج",
+"ar": "تتساقط الثلوج",
 "pl": "",
 "theme": "weather",
 "pos": "verb"
@@ -1961,7 +1961,7 @@
 },
 {
 "de": "beau",
-"ar": "زوين",
+"ar": "جميل",
 "pl": "belle",
 "theme": "adj",
 "pos": "adj"
@@ -1989,21 +1989,21 @@
 },
 {
 "de": "bon",
-"ar": "مزيان",
+"ar": "جيد",
 "pl": "bonne",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "mauvais",
-"ar": "خايب",
+"ar": "سيئ",
 "pl": "mauvaise",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "chaud",
-"ar": "سخون",
+"ar": "ساخن",
 "pl": "chaude",
 "theme": "adj",
 "pos": "adj"
@@ -2024,7 +2024,7 @@
 },
 {
 "de": "difficile",
-"ar": "صعيب",
+"ar": "صعب",
 "pl": "difficile",
 "theme": "adj",
 "pos": "adj"
@@ -2066,7 +2066,7 @@
 },
 {
 "de": "plein",
-"ar": "عامر",
+"ar": "ممتلئ",
 "pl": "pleine",
 "theme": "adj",
 "pos": "adj"
@@ -2164,7 +2164,7 @@
 },
 {
 "de": "pouvoir",
-"ar": "يقدر",
+"ar": "يستطيع",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2178,7 +2178,7 @@
 },
 {
 "de": "connaître",
-"ar": "يعرف (شي حد)",
+"ar": "يعرف (شخصاً)",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2241,7 +2241,7 @@
 },
 {
 "de": "aider",
-"ar": "يعاون",
+"ar": "يساعد",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2325,91 +2325,91 @@
 },
 {
 "de": "je vais",
-"ar": "غادي / كنمشي",
+"ar": "سأذهب / أذهب",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "tu vas",
-"ar": "غادي / كتمشي",
+"ar": "ستذهب / تذهب",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "il va",
-"ar": "غادي / كيمشي",
+"ar": "سيذهب / يذهب",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "j'ai",
-"ar": "عندي",
+"ar": "لديّ",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "tu as",
-"ar": "عندك",
+"ar": "لديك",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "il a",
-"ar": "عندو",
+"ar": "لديه",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "nous avons",
-"ar": "عندنا",
+"ar": "لدينا",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "vous avez",
-"ar": "عندكم",
+"ar": "لديكم",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "ils ont",
-"ar": "عندهم",
+"ar": "لديهم",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "il y a",
-"ar": "كاين",
+"ar": "يوجد",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "voici",
-"ar": "هادا هو",
+"ar": "هذا هو",
 "pl": "",
 "theme": "verb",
 "pos": "adv"
 },
 {
 "de": "voilà",
-"ar": "هاداك",
+"ar": "ذاك",
 "pl": "",
 "theme": "verb",
 "pos": "adv"
 },
 {
 "de": "c'est",
-"ar": "هادا / هادي",
+"ar": "هذا / هذه",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2423,7 +2423,7 @@
 },
 {
 "de": "avoir",
-"ar": "عندو / يملك",
+"ar": "لديه / يملك",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2451,14 +2451,14 @@
 },
 {
 "de": "avoir vingt ans",
-"ar": "عندو عشرين عام",
+"ar": "عمره عشرون عاماً",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "où",
-"ar": "فين",
+"ar": "أين",
 "pl": "",
 "theme": "q",
 "pos": "q"
@@ -2472,63 +2472,63 @@
 },
 {
 "de": "comment",
-"ar": "كيفاش",
+"ar": "كيف",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "pourquoi",
-"ar": "علاش",
+"ar": "لماذا",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "qui",
-"ar": "شكون",
+"ar": "مَن",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "combien",
-"ar": "شحال",
+"ar": "كم",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "qu'est-ce que",
-"ar": "شنو",
+"ar": "ماذا",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "est-ce que",
-"ar": "واش",
+"ar": "هل",
 "pl": "",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "quel",
-"ar": "أشمن (مذكر)",
+"ar": "أي (مذكر)",
 "pl": "quelle",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "quelle",
-"ar": "أشمن (مؤنث)",
+"ar": "أي (مؤنث)",
 "pl": "quel",
 "theme": "q",
 "pos": "q"
 },
 {
 "de": "combien de",
-"ar": "شحال من",
+"ar": "كم من",
 "pl": "",
 "theme": "q",
 "pos": "q"
@@ -2556,7 +2556,7 @@
 },
 {
 "de": "parce que",
-"ar": "حيت",
+"ar": "لأن",
 "pl": "",
 "theme": "conn",
 "pos": "phrase"
@@ -2605,7 +2605,7 @@
 },
 {
 "de": "de",
-"ar": "من / ديال",
+"ar": "من / لـ",
 "pl": "",
 "theme": "prep",
 "pos": "prep"
@@ -2633,7 +2633,7 @@
 },
 {
 "de": "pour",
-"ar": "باش / على",
+"ar": "لـ / من أجل",
 "pl": "",
 "theme": "prep",
 "pos": "prep"
@@ -2668,28 +2668,28 @@
 },
 {
 "de": "ne … pas",
-"ar": "ماشي",
+"ar": "ليس",
 "pl": "",
 "theme": "verb",
 "pos": "adv"
 },
 {
 "de": "je n'aime pas",
-"ar": "ما كنحبش",
+"ar": "لا أحب",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "je ne sais pas",
-"ar": "ما عرفتش",
+"ar": "لم أعرف",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
 },
 {
 "de": "il n'y a pas de",
-"ar": "ما كاينش",
+"ar": "لا يوجد",
 "pl": "",
 "theme": "verb",
 "pos": "verb"
@@ -2731,7 +2731,7 @@
 },
 {
 "de": "ce soir",
-"ar": "هاد الليل",
+"ar": "هذه الليلة",
 "pl": "",
 "theme": "time",
 "pos": "adv"
@@ -2801,7 +2801,7 @@
 },
 {
 "de": "une ordonnance",
-"ar": "ورقة ديال الدوا",
+"ar": "وصفة طبية",
 "pl": "des ordonnances",
 "theme": "health",
 "pos": "n"
@@ -2927,7 +2927,7 @@
 },
 {
 "de": "tu",
-"ar": "نتا",
+"ar": "أنت",
 "pl": "",
 "theme": "greet",
 "pos": "pron"
@@ -2962,7 +2962,7 @@
 },
 {
 "de": "nous",
-"ar": "حنا",
+"ar": "نحن",
 "pl": "",
 "theme": "greet",
 "pos": "pron"
@@ -2976,7 +2976,7 @@
 },
 {
 "de": "ils",
-"ar": "هوما",
+"ar": "هم",
 "pl": "",
 "theme": "greet",
 "pos": "pron"

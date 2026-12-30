@@ -4,13 +4,13 @@
   "lessons": [
     {
       "id": "en-a2-m11-l1",
-      "title": "تيكي ديال السفر",
+      "title": "تذكرة السفر",
       "de": "I am flying to Istanbul on Friday.",
       "minutes": 16,
       "goals": [
         "تحكي على ترتيبات مؤكدة بـ am/is/are + ing",
         "تفهم وتستعمل كلمات المحطة والمطار",
-        "تحجز غرفة وتسأل على الرحلات"
+        "تحجز غرفة وتسأل عن الرحلات"
       ],
       "vocab": [
         {
@@ -18,61 +18,61 @@
           "ar": "الرصيف",
           "pl": "platforms",
           "ex": "The train leaves from platform three.",
-          "exAr": "الطرين كيخرج من الرصيف تلاتة."
+          "exAr": "القطار يخرج من الرصيف ثلاثة."
         },
         {
           "de": "single",
           "ar": "ذهاب فقط",
           "pl": "",
           "ex": "A single ticket to Fez, please.",
-          "exAr": "تيكي ذهاب فقط لفاس عافاك."
+          "exAr": "تذكرة ذهاب فقط إلى فاس من فضلك."
         },
         {
           "de": "return ticket",
-          "ar": "تيكي ذهاب وإياب",
+          "ar": "تذكرة ذهاب وإياب",
           "pl": "return tickets",
           "ex": "A return ticket is cheaper.",
-          "exAr": "تيكي الذهاب والإياب أرخص."
+          "exAr": "تذكرة الذهاب والإياب أرخص."
         },
         {
           "de": "delayed",
           "ar": "متأخر",
           "pl": "",
           "ex": "The flight is delayed by one hour.",
-          "exAr": "الطيارة متأخرة بساعة."
+          "exAr": "الطائرة متأخرة بساعة."
         },
         {
           "de": "luggage",
           "ar": "الأمتعة",
           "pl": "",
           "ex": "Where can I leave my luggage?",
-          "exAr": "فين نقدر نخلي الأمتعة ديالي؟"
+          "exAr": "أين يمكنني أن أترك أمتعتي؟"
         },
         {
           "de": "check-in",
           "ar": "التسجيل",
           "pl": "",
           "ex": "Check-in closes at six.",
-          "exAr": "التسجيل كيتسد فالستة."
+          "exAr": "التسجيل يُغلق في السادسة."
         },
         {
           "de": "boarding pass",
           "ar": "بطاقة الصعود",
           "pl": "boarding passes",
           "ex": "Show your boarding pass, please.",
-          "exAr": "وري بطاقة الصعود عافاك."
+          "exAr": "أظهر بطاقة الصعود من فضلك."
         },
         {
           "de": "book",
           "ar": "يحجز",
           "pl": "",
           "ex": "I have booked a room for two nights.",
-          "exAr": "حجزت بيت لجوج ليالي."
+          "exAr": "حجزت غرفة لليلتين."
         }
       ],
       "grammar": {
         "title": "المستقبل بالترتيبات: am/is/are + ing",
-        "body": "منين تكون الحاجة مؤكدة ومرتبة (تيكي شريتو، موعد ثابت)، كتستعمل المضارع المستمر مع كلمة زمنية: I am flying to Istanbul on Friday. We are meeting at nine. هادي ماشي خطة غير فبالك بحال going to، هادي حاجة مرتبة فعلاً.",
+        "body": "عندما يكون الأمر مؤكدا ومرتبا (تذكرة اشتريتها، موعد ثابت)، تستعمل المضارع المستمر مع كلمة زمنية: I am flying to Istanbul on Friday. We are meeting at nine. هذا ليس خطة في بالك مثل going to، بل أمر مرتب فعلا.",
         "table": {
           "cols": [
             "الشكل",
@@ -102,15 +102,15 @@
             ]
           ]
         },
-        "tip": "الفرق: I am seeing the doctor tomorrow (موعد مثبت) / I am going to see the doctor (نية). والجداول الرسمية بحال الطرين كتاخد المضارع البسيط: The train leaves at 7:15.",
+        "tip": "الفرق: I am seeing the doctor tomorrow (موعد مثبت) / I am going to see the doctor (نية). والجداول الرسمية مثل القطار تأخذ المضارع البسيط: The train leaves at 7:15.",
         "examples": [
           {
             "de": "We are staying in a small hotel near the station.",
-            "ar": "غادي نبقاو ففندق صغير قريب من المحطة."
+            "ar": "سنقيم في فندق صغير قريب من المحطة."
           },
           {
             "de": "My flight is leaving at six, so I am getting up at four.",
-            "ar": "الطيارة ديالي كتقلع فالستة، فيلا غادي نفيق فالربعة."
+            "ar": "طائرتي تقلع في السادسة، لذلك سأستيقظ في الرابعة."
           }
         ]
       },
@@ -118,32 +118,32 @@
         {
           "who": "Omar",
           "de": "Are you flying to Istanbul on Friday?",
-          "ar": "واش غادي تطير لإسطنبول نهار الجمعة؟"
+          "ar": "هل ستطير إلى إسطنبول يوم الجمعة؟"
         },
         {
           "who": "Nadia",
           "de": "Yes, at six in the morning. I am staying there for four days.",
-          "ar": "إيه، فالستة فالصباح. غادي نبقى تما ربعة أيام."
+          "ar": "نعم، في السادسة صباحا. سأبقى هناك أربعة أيام."
         },
         {
           "who": "Omar",
           "de": "Have you booked the hotel?",
-          "ar": "واش حجزتي الفندق؟"
+          "ar": "هل حجزت الفندق؟"
         },
         {
           "who": "Nadia",
           "de": "Yes, near the station. But the flight is delayed by one hour.",
-          "ar": "إيه، قريب من المحطة. ولكن الطيارة متأخرة بساعة."
+          "ar": "نعم، قريب من المحطة. ولكن الطائرة متأخرة بساعة."
         },
         {
           "who": "Omar",
           "de": "So what time are you leaving home?",
-          "ar": "فوقتاش غادي تخرج من الدار؟"
+          "ar": "في أي وقت ستخرج من المنزل؟"
         },
         {
           "who": "Nadia",
           "de": "At four. I am taking one small bag, so I don't need to check in luggage.",
-          "ar": "فالربعة. غادي ناخد غير شيكارة صغيرة، فيلا ما خاصنيش نسجل الأمتعة."
+          "ar": "في الرابعة. سآخذ حقيبة صغيرة فقط، لذلك لا يلزمني تسجيل الأمتعة."
         }
       ],
       "exercises": [
@@ -177,24 +177,24 @@
         },
         {
           "type": "fill",
-          "q": "⁦I have ___ a room for two nights. (حجز)⁩",
+          "q": "⁦⁦I have ___ a room for two nights. (حجزت)⁩⁩",
           "a": "booked",
-          "why": "book كتولي booked فالماضي."
+          "why": "book تصبح booked في الماضي."
         },
         {
           "type": "order",
-          "q": "رتّب: غادي نطير نهار الجمعة.",
+          "q": "رتّب: سأطير يوم الجمعة.",
           "a": "I am flying on Friday.",
           "why": "am + ing + الوقت."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فوقتاش الطيارة",
+          "q": "اسمع واختر في أي وقت الطائرة",
           "say": "The flight is delayed by one hour.",
           "opts": [
-            "الطيارة متأخرة بساعة",
-            "الطيارة غادي تقلع فساعة",
-            "الطيارة لغات"
+            "الطائرة متأخرة بساعة",
+            "الطائرة ستقلع في الساعة",
+            "الطائرة أُلغيت"
           ],
           "a": 0,
           "why": "delayed by one hour = متأخرة بساعة."
@@ -210,7 +210,7 @@
             "⁦am⁩"
           ],
           "a": 1,
-          "why": "we كتاخد are + الفعل + ing."
+          "why": "we تأخذ are + الفعل + ing."
         },
         {
           "type": "mcq",
@@ -225,7 +225,7 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة كتحكي على ترتيب مؤكد؟",
+          "q": "أي جملة تتحدث عن ترتيب مؤكد؟",
           "opts": [
             "⁦I am seeing the dentist on Monday.⁩",
             "⁦I see the dentist every Monday.⁩",
@@ -238,7 +238,7 @@
     },
     {
       "id": "en-a2-m11-l2",
-      "title": "شكون يعرف الطريق؟",
+      "title": "من يعرف الطريق؟",
       "de": "Could you tell me how to get there?",
       "minutes": 16,
       "goals": [
@@ -249,64 +249,64 @@
       "vocab": [
         {
           "de": "turn left",
-          "ar": "دور على اليسار",
+          "ar": "انعطف إلى اليسار",
           "pl": "",
           "ex": "Turn left at the mosque.",
-          "exAr": "دور على اليسار عند الجامع."
+          "exAr": "انعطف إلى اليسار عند المسجد."
         },
         {
           "de": "go straight on",
-          "ar": "مشي نيشان",
+          "ar": "امش مستقيما",
           "pl": "",
           "ex": "Go straight on for two hundred metres.",
-          "exAr": "مشي نيشان مية متر."
+          "exAr": "امش مستقيما مئة متر."
         },
         {
           "de": "corner",
           "ar": "الركن",
           "pl": "corners",
           "ex": "It is on the corner.",
-          "exAr": "هي فالركن."
+          "exAr": "هي في الركن."
         },
         {
           "de": "crossroads",
           "ar": "ملتقى الطرق",
           "pl": "",
           "ex": "Turn right at the crossroads.",
-          "exAr": "دور على اليمين فالملتقى."
+          "exAr": "انعطف إلى اليمين عند الملتقى."
         },
         {
           "de": "roundabout",
           "ar": "الدوار",
           "pl": "roundabouts",
           "ex": "Take the second exit at the roundabout.",
-          "exAr": "خد المخرج الثاني فالدوار."
+          "exAr": "خذ المخرج الثاني في الدوار."
         },
         {
           "de": "traffic lights",
-          "ar": "ضو المرور",
+          "ar": "إشارة المرور",
           "pl": "",
           "ex": "Stop at the traffic lights.",
-          "exAr": "وقف عند ضو المرور."
+          "exAr": "توقف عند إشارة المرور."
         },
         {
           "de": "near",
           "ar": "قريب",
           "pl": "",
           "ex": "Is there a bank near here?",
-          "exAr": "واش كاينة شي بنكة قريبة هنا؟"
+          "exAr": "هل يوجد بنك قريب هنا؟"
         },
         {
           "de": "landmark",
           "ar": "معلم",
           "pl": "landmarks",
           "ex": "The tower is a good landmark.",
-          "exAr": "البرج معلم مزيان."
+          "exAr": "البرج معلم جيد."
         }
       ],
       "grammar": {
         "title": "الاتجاهات: الأمر والسؤال المؤدب",
-        "body": "منين كتعطي طريق، كتستعمل الأمر: Turn left. Go straight on. Take the second exit. ومنين كتسأل بأدب، كتستعمل Could you tell me ...? ولا Do you know ...? وبعدها الجملة كتبدل ترتيبها: Could you tell me where the bank is? (ماشي where is the bank).",
+        "body": "عندما تعطي طريقا، تستعمل الأمر: Turn left. Go straight on. Take the second exit. وعندما تسأل بأدب، تستعمل Could you tell me ...? أو Do you know ...? وبعدها تتغير رتبة الجملة: Could you tell me where the bank is? (وليس where is the bank).",
         "table": {
           "cols": [
             "الشكل",
@@ -327,29 +327,29 @@
             [
               "سؤال غير مباشر",
               "Do you know where the station is?",
-              "الترتيب كيتبدل"
+              "الترتيب يتغير"
             ],
             [
               "مسافة",
               "It is five minutes on foot.",
-              "قرب"
+              "اقترب"
             ],
             [
               "تأكيد",
               "You can't miss it.",
-              "ما تغلطش"
+              "لا تخطئ"
             ]
           ]
         },
-        "tip": "من بعد Could you tell me ...? الفعل كيرجع لآخر الجملة: where the station is، ماشي where is the station.",
+        "tip": "بعد Could you tell me ...? يعود الفعل إلى آخر الجملة: where the station is، وليس where is the station.",
         "examples": [
           {
             "de": "Go straight on, take the second turning on the right, and the pharmacy is opposite the school.",
-            "ar": "مشي نيشان، خد المنعطف الثاني على اليمين، والصيدلية قبالة المدرسة."
+            "ar": "امش مستقيما، خذ المنعطف الثاني على اليمين، والصيدلية مقابل المدرسة."
           },
           {
             "de": "Do you know where the nearest bus stop is?",
-            "ar": "واش تعرف فين أقرب محطة ديال الطوبيس؟"
+            "ar": "هل تعرف أين أقرب محطة للحافلة؟"
           }
         ]
       },
@@ -357,32 +357,32 @@
         {
           "who": "Tourist",
           "de": "Excuse me, could you tell me how to get to the old market?",
-          "ar": "سمح ليا، واش تقدر تقول ليا كيفاش نوصل للسوق القديم؟"
+          "ar": "عذرا، هل يمكنك أن تقول لي كيف أصل إلى السوق القديم؟"
         },
         {
           "who": "Salma",
           "de": "Of course. Go straight on until the traffic lights, then turn right.",
-          "ar": "بكل تأكيد. مشي نيشان حتى ضو المرور، ومن بعد دور على اليمين."
+          "ar": "بكل تأكيد. امش مستقيما إلى إشارة المرور، ثم انعطف إلى اليمين."
         },
         {
           "who": "Tourist",
           "de": "And after that?",
-          "ar": "ومن بعد؟"
+          "ar": "وبعد ذلك؟"
         },
         {
           "who": "Salma",
           "de": "Take the second exit at the roundabout and go along the river.",
-          "ar": "خد المخرج الثاني فالدوار ومشي على طول الواد."
+          "ar": "خذ المخرج الثاني في الدوار وامش على طول الوادي."
         },
         {
           "who": "Tourist",
           "de": "Is it far from here?",
-          "ar": "واش بعيد من هنا؟"
+          "ar": "هل هو بعيد من هنا؟"
         },
         {
           "who": "Salma",
           "de": "No, about ten minutes on foot. The big mosque is a good landmark; the market is behind it.",
-          "ar": "لا، شي عشر دقايق على الرجلين. الجامع الكبير معلم مزيان؛ السوق من وراه."
+          "ar": "لا، نحو عشر دقائق على القدمين. المسجد الكبير معلم جيد؛ والسوق خلفه."
         }
       ],
       "exercises": [
@@ -395,13 +395,13 @@
             "⁦Go⁩"
           ],
           "a": 0,
-          "why": "Turn left = دور على اليسار."
+          "why": "Turn left = انعطف إلى اليسار."
         },
         {
           "type": "fill",
-          "q": "⁦Go ___ on for two hundred metres. (نيشان)⁩",
+          "q": "⁦⁦Go ___ on for two hundred metres. (مستقيما)⁩⁩",
           "a": "straight",
-          "why": "go straight on = مشي نيشان."
+          "why": "go straight on = امش مستقيما."
         },
         {
           "type": "mcq",
@@ -412,7 +412,7 @@
             "⁦it is⁩"
           ],
           "a": 0,
-          "why": "من بعد tell me الفعل كيرجع لآخر الجملة: where the station is."
+          "why": "بعد tell me يعود الفعل إلى آخر الجملة: where the station is."
         },
         {
           "type": "fill",
@@ -422,21 +422,21 @@
         },
         {
           "type": "order",
-          "q": "رتّب: دور على اليمين عند الجامع.",
+          "q": "رتّب: انعطف إلى اليمين عند المسجد.",
           "a": "Turn right at the mosque.",
-          "why": "Turn right + at + البلاصة."
+          "why": "Turn right + at + المكان."
         },
         {
           "type": "listen",
-          "q": "سمع واختار أشمن اتجاه",
+          "q": "اسمع واختر أي اتجاه",
           "say": "Turn left at the lights and go straight on.",
           "opts": [
-            "دور على اليسار عند الضو ومشي نيشان",
-            "دور على اليمين عند الضو ومشي نيشان",
-            "دور على اليسار ووقف"
+            "انعطف إلى اليسار عند الإشارة وامش مستقيما",
+            "انعطف إلى اليمين عند الإشارة وامش مستقيما",
+            "انعطف إلى اليسار وتوقف"
           ],
           "a": 0,
-          "why": "turn left = دور على اليسار."
+          "why": "turn left = انعطف إلى اليسار."
         }
       ],
       "quiz": [
@@ -460,18 +460,18 @@
             "⁦in⁩"
           ],
           "a": 0,
-          "why": "on foot = على الرجلين."
+          "why": "on foot = على القدمين."
         },
         {
           "type": "mcq",
-          "q": "شنو كتعني go straight on؟",
+          "q": "ما معنى go straight on؟",
           "opts": [
-            "⁦دور⁩",
-            "⁦مشي نيشان⁩",
+            "⁦⁦انعطف⁩⁩",
+            "⁦⁦امش مستقيما⁩⁩",
             "⁦وقف⁩"
           ],
           "a": 1,
-          "why": "go straight on = مشي نيشان."
+          "why": "go straight on = امش مستقيما."
         }
       ]
     }

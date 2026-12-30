@@ -91,7 +91,9 @@ let index=null,indexLang=null;
 export async function loadIndex(){
   const want=lang();
   if(index&&indexLang===want)return index;
-  const src=want==='fr'?'data/fr/listening.json':'data/listening.json';
+  /* inside a site the file sits next to the page; on the legacy root build it followed the language */
+  const site=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
+  const src=site?'data/listening.json':(want==='fr'?'data/fr/listening.json':'data/listening.json');
   const r=await fetch(src);
   if(!r.ok)throw new Error(src+' '+r.status);
   index=await r.json();indexLang=want;

@@ -4,75 +4,75 @@
   "lessons": [
     {
       "id": "en-a2-m05-l1",
-      "title": "غادي نمشي عند خالتي",
+      "title": "سأزور خالتي",
       "de": "I am going to visit my aunt.",
       "minutes": 15,
       "goals": [
         "تحكي على خطة قريبة بـ am/is/are going to",
         "تسأل Are you going to ...?",
-        "تتكهن بحاجة كتبان من الدلائل: It is going to rain"
+        "تتكهن بأمر يظهر من الأدلة: It is going to rain"
       ],
       "vocab": [
         {
           "de": "going to",
-          "ar": "غادي (لخطة)",
+          "ar": "سوف (للخطة)",
           "pl": "",
           "ex": "I am going to visit my aunt.",
-          "exAr": "غادي نمشي عند خالتي."
+          "exAr": "سأزور خالتي."
         },
         {
           "de": "plan",
           "ar": "خطة",
           "pl": "plans",
           "ex": "What is your plan for Sunday?",
-          "exAr": "شنو هي الخطة ديالك للحد؟"
+          "exAr": "ما هي خطتك ليوم الأحد؟"
         },
         {
           "de": "tomorrow morning",
-          "ar": "غدا فالصباح",
+          "ar": "غدا في الصباح",
           "pl": "",
           "ex": "We are going to leave tomorrow morning.",
-          "exAr": "غادي نمشيو غدا فالصباح."
+          "exAr": "سنذهب غدا في الصباح."
         },
         {
           "de": "next week",
-          "ar": "الأسبوع الجاي",
+          "ar": "الأسبوع القادم",
           "pl": "",
           "ex": "She is going to start a new job next week.",
-          "exAr": "غادي تبدا خدمة جديدة الأسبوع الجاي."
+          "exAr": "سيبدأ عمل جديد الأسبوع القادم."
         },
         {
           "de": "visit",
           "ar": "يزور",
           "pl": "",
           "ex": "We are going to visit the museum.",
-          "exAr": "غادي نزورو المتحف."
+          "exAr": "سنزور المتحف."
         },
         {
           "de": "invite",
           "ar": "يعرض / يدعو",
           "pl": "",
           "ex": "They are going to invite all the family.",
-          "exAr": "غادي يعرضو العائلة كاملة."
+          "exAr": "سيدعون العائلة كاملة."
         },
         {
           "de": "travel",
           "ar": "يسافر",
           "pl": "",
           "ex": "I am going to travel by train.",
-          "exAr": "غادي نسافر بالطرين."
+          "exAr": "سنسافر بالقطار."
         },
         {
           "de": "cloudy",
-          "ar": "غيم / مغيم",
+          "ar": "غيوم / غائم",
           "pl": "",
           "ex": "It is cloudy. It is going to rain.",
-          "exAr": "الجو مغيم. غادي تشتي."
+          "exAr": "الجو غائم. ستمطر."
         }
       ],
       "grammar": {
-        "title": "going to: الخطة اللي متفق عليها",
-        "body": "منين تكون عندك خطة ولا نية درتها قبل ما تهدر، كتستعمل am/is/are going to + الفعل: I am going to visit my aunt. فالسؤال: Are you going to travel? والنفي: I am not going to stay. وكتستعمل حتى للتكهن اللي عندو دليل قدامك: Look at those clouds! It is going to rain.",
+        "title": "going to: الخطة المتفق عليها",
+        "body": "عندما تكون لديك خطة أو نية اتخذتها قبل أن تتحدث، تستعمل am/is/are going to + الفعل: I am going to visit my aunt. وفي السؤال: Are you going to travel? والنفي: I am not going to stay. وتستعملها أيضا للتكهن الذي له دليل أمامك: Look at those clouds! It is going to rain.",
         "table": {
           "cols": [
             "الضمير",
@@ -107,15 +107,15 @@
             ]
           ]
         },
-        "tip": "going to دايمًا معاها الفعل فالأصل: going to visit، ماشي going to visiting. وفالهدرة كتقصر: I'm gonna (غير فالدار).",
+        "tip": "going to دائما معها الفعل في أصله: going to visit، وليس going to visiting. وفي الكلام تختصر: I'm gonna (في المنزل فقط).",
         "examples": [
           {
             "de": "We are going to spend the weekend in Chefchaouen.",
-            "ar": "غادي ندوزو الويكاند فشفشاون."
+            "ar": "سنقضي عطلة نهاية الأسبوع في شفشاون."
           },
           {
             "de": "Look at the sky. It is going to rain.",
-            "ar": "شوف السما. غادي تشتي."
+            "ar": "انظر إلى السماء. ستمطر."
           }
         ]
       },
@@ -123,32 +123,32 @@
         {
           "who": "Salma",
           "de": "What are you going to do this weekend?",
-          "ar": "شنو غادي تدير هاد الويكاند؟"
+          "ar": "ماذا ستفعل في عطلة نهاية الأسبوع؟"
         },
         {
           "who": "Omar",
           "de": "I am going to visit my aunt in Ifrane. And you?",
-          "ar": "غادي نمشي عند خالتي فإفران. ونتا؟"
+          "ar": "سأزور خالتي في إفران. وأنت؟"
         },
         {
           "who": "Salma",
           "de": "I am not going to travel. I am going to study for my exam.",
-          "ar": "أنا ما غادي نسافرش. غادي نقرا للامتحان."
+          "ar": "أنا لن أسافر. سأدرس للامتحان."
         },
         {
           "who": "Omar",
           "de": "Are you going to study all weekend?",
-          "ar": "واش غادي تقرا الويكاند كامل؟"
+          "ar": "هل ستدرس عطلة نهاية الأسبوع كاملة؟"
         },
         {
           "who": "Salma",
           "de": "No, on Sunday evening I am going to watch a film with my sister.",
-          "ar": "لا، نهار الحد فالليل غادي نتبع فيلم مع خوتي."
+          "ar": "لا، مساء يوم الأحد سأشاهد فيلما مع أختي."
         },
         {
           "who": "Omar",
           "de": "Good plan. The weather is going to be cold in Ifrane, I think.",
-          "ar": "خطة زوينة. الجو غادي يكون بارد فإفران، على حساب ما كنشوف."
+          "ar": "خطة جميلة. الجو سيكون باردا في إفران، على حد ما أرى."
         }
       ],
       "exercises": [
@@ -167,7 +167,7 @@
           "type": "fill",
           "q": "⁦They ___ going to move to a new flat. (be)⁩",
           "a": "are",
-          "why": "they كتاخد are: are going to."
+          "why": "they تأخذ are: are going to."
         },
         {
           "type": "mcq",
@@ -178,31 +178,31 @@
             "⁦are going to⁩"
           ],
           "a": 0,
-          "why": "دليل قدامنا → is going to."
+          "why": "دليل أمامنا → is going to."
         },
         {
           "type": "fill",
           "q": "⁦What are you going to ___ this evening? (do)⁩",
           "a": "do",
-          "why": "من بعد going to الفعل فالأصل: do."
+          "why": "بعد going to الفعل في أصله: do."
         },
         {
           "type": "order",
-          "q": "رتّب: غادي ندرس الإنجليزية هاد العام.",
+          "q": "رتّب: سأدرس الإنجليزية هذا العام.",
           "a": "I am going to study English this year.",
           "why": "am going to + فعل."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو غادي يدير",
+          "q": "اسمع واختر ماذا سيفعل",
           "say": "I am going to travel by train.",
           "opts": [
-            "غادي نسافر بالطرين",
-            "غادي نسافر بالطوموبيل",
-            "غادي نبقى فالدار"
+            "سنسافر بالقطار",
+            "سنسافر بالسيارة",
+            "سأبقى في المنزل"
           ],
           "a": 0,
-          "why": "by train = بالطرين."
+          "why": "by train = بالقطار."
         }
       ],
       "quiz": [
@@ -215,7 +215,7 @@
             "⁦are⁩"
           ],
           "a": 1,
-          "why": "she كتاخد is: is going to."
+          "why": "she تأخذ is: is going to."
         },
         {
           "type": "mcq",
@@ -226,11 +226,11 @@
             "⁦going⁩"
           ],
           "a": 1,
-          "why": "من بعد going to الفعل فالأصل."
+          "why": "بعد going to الفعل في أصله."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة كتحكي على خطة؟",
+          "q": "أي جملة تتحدث عن خطة؟",
           "opts": [
             "⁦I am going to buy a car next month.⁩",
             "⁦I buy a car next month.⁩",
@@ -243,75 +243,75 @@
     },
     {
       "id": "en-a2-m05-l2",
-      "title": "غانعاونك",
+      "title": "سأساعدك",
       "de": "I will help you with that.",
       "minutes": 16,
       "goals": [
-        "تقرر دابا فالحين بـ will",
-        "تعرض العون وتدير وعود: I'll carry it",
+        "تقرر الآن فورا بـ will",
+        "تعرض المساعدة وتقطع وعودا: I'll carry it",
         "تتكهن بلا دليل: I think it will be fine"
       ],
       "vocab": [
         {
           "de": "will",
-          "ar": "غادي (قرار دابا / تكهن)",
+          "ar": "سوف (قرار الآن / تكهن)",
           "pl": "",
           "ex": "I will call you tonight.",
-          "exAr": "غادي نعيط ليك الليلة."
+          "exAr": "سأتصل بك الليلة."
         },
         {
           "de": "I'll help",
-          "ar": "غانعاون",
+          "ar": "سأساعد",
           "pl": "",
           "ex": "I'll help you with those bags.",
-          "exAr": "غانعاونك فديك الشكاير."
+          "exAr": "سأساعدك في تلك الحقائب."
         },
         {
           "de": "promise",
-          "ar": "نواعد / وعد",
+          "ar": "أعد / وعد",
           "pl": "",
           "ex": "I promise I will be there.",
-          "exAr": "كنواعدك غادي نكون تما."
+          "exAr": "أعدك أنني سأكون هناك."
         },
         {
           "de": "I think",
-          "ar": "كنظن",
+          "ar": "أظن",
           "pl": "",
           "ex": "I think it will be hot tomorrow.",
-          "exAr": "كنظن غادي يسخن غدا."
+          "exAr": "أظن أن الجو سيكون حارا غدا."
         },
         {
           "de": "probably",
           "ar": "غالبًا",
           "pl": "",
           "ex": "She will probably arrive late.",
-          "exAr": "غالبًا غادي توصل متأخرة."
+          "exAr": "غالبا ستصل متأخرا."
         },
         {
           "de": "sure",
           "ar": "متأكد",
           "pl": "",
           "ex": "Are you sure you will come?",
-          "exAr": "واش متأكد غادي تجي؟"
+          "exAr": "هل أنت متأكد أنك ستأتي؟"
         },
         {
           "de": "Shall I ...?",
-          "ar": "نعاونك؟ / نبدا؟",
+          "ar": "أساعدك؟ / أبدأ؟",
           "pl": "",
           "ex": "Shall I open the window?",
-          "exAr": "نحل الشرجم؟"
+          "exAr": "أفتح النافذة؟"
         },
         {
           "de": "tonight",
           "ar": "الليلة",
           "pl": "",
           "ex": "We will finish it tonight.",
-          "exAr": "غادي نكملوه الليلة."
+          "exAr": "سنكمله الليلة."
         }
       ],
       "grammar": {
-        "title": "will: القرار فالحين والعرض والتكهن",
-        "body": "will كتستعمل منين كتقرر دابا، ماشي منين الخطة درتيها قبل: The phone is ringing. — I will answer it. وكتستعملها فالعرض (I'll help you)، فالوعد (I promise I will call)، وفالتكهن (I think he will win). النفي won't، والسؤال Shall I ...? للعرض.",
+        "title": "will: القرار في الحين والعرض والتكهن",
+        "body": "will تستعمل عندما تقرر الآن، وليس عندما تكون الخطة قد اتخذتها قبل: The phone is ringing. — I will answer it. وتستعملها في العرض (I'll help you)، وفي الوعد (I promise I will call)، وفي التكهن (I think he will win). النفي won't، والسؤال Shall I ...? للعرض.",
         "table": {
           "cols": [
             "الاستعمال",
@@ -320,46 +320,46 @@
           ],
           "rows": [
             [
-              "قرار دابا",
+              "قرار الآن",
               "I will answer it.",
-              "غادي نجاوب دابا"
+              "سأجيب الآن"
             ],
             [
               "عرض",
               "I'll help you.",
-              "غانعاونك"
+              "سأساعدك"
             ],
             [
               "وعد",
               "I will call you tonight.",
-              "غادي نعيط ليك"
+              "سأتصل بك"
             ],
             [
               "تكهن",
               "I think it will rain.",
-              "كنظن غادي تشتي"
+              "أظن أنها ستمطر"
             ],
             [
               "نفي",
               "I won't be late.",
-              "ما غاديش نتأخر"
+              "لن أتأخر"
             ],
             [
               "عرض بسؤال",
               "Shall I carry it?",
-              "نحمله ليك؟"
+              "أحمله لك؟"
             ]
           ]
         },
-        "tip": "going to للخطة اللي درتيها قبل، و will للقرار اللي كتاخدو فالحين. إلا قلت «I am going to answer it» راك خدام بخطة، وإلا قلت «I'll answer it» راك غير قررت دابا.",
+        "tip": "going to للخطة التي اتخذتها قبل، و will للقرار الذي تتخذه الآن. إذا قلت «I am going to answer it» فأنت تعمل بخطة، وإذا قلت «I'll answer it» فأنت قررت الآن فقط.",
         "examples": [
           {
             "de": "The phone is ringing. — Don't worry, I'll get it.",
-            "ar": "التليفون كيضرب. — ما تقلقش، غادي نجاوب."
+            "ar": "الهاتف يرن. — لا تقلق، سأجيب."
           },
           {
             "de": "I think the exam will be easy.",
-            "ar": "كنظن الامتحان غادي يكون ساهل."
+            "ar": "أظن أن الامتحان سيكون سهلا."
           }
         ]
       },
@@ -367,32 +367,32 @@
         {
           "who": "Leila",
           "de": "This box is really heavy.",
-          "ar": "هاد الصندوق تقيل بصح."
+          "ar": "هذا الصندوق ثقيل حقا."
         },
         {
           "who": "Hicham",
           "de": "Don't worry, I'll carry it for you.",
-          "ar": "ما تقلقش، غانحمله ليك."
+          "ar": "لا تقلق، سأحمله لك."
         },
         {
           "who": "Leila",
           "de": "Thank you! And what about the tickets?",
-          "ar": "شكرا! والتيليكات؟"
+          "ar": "شكرا! والتذاكر؟"
         },
         {
           "who": "Hicham",
           "de": "I'll book them tonight. I promise.",
-          "ar": "غادي نحجزهم الليلة. كنواعدك."
+          "ar": "سأحجزها الليلة. أعدك."
         },
         {
           "who": "Leila",
           "de": "Shall I pay for the taxi?",
-          "ar": "نخلص الطاكسي أنا؟"
+          "ar": "أدفع ثمن سيارة الأجرة أنا؟"
         },
         {
           "who": "Hicham",
           "de": "No, it's fine. I'll pay. You can pay for the coffee.",
-          "ar": "لا، مزيان. أنا غادي نخلص. نتا خلص القهوة."
+          "ar": "لا، لا بأس. أنا سأدفع. أنت ادفع ثمن القهوة."
         }
       ],
       "exercises": [
@@ -405,7 +405,7 @@
             "⁦going to⁩"
           ],
           "a": 1,
-          "why": "قرار دابا فالحين → will."
+          "why": "قرار الآن فورا → will."
         },
         {
           "type": "fill",
@@ -432,18 +432,18 @@
         },
         {
           "type": "order",
-          "q": "رتّب: غادي نعيط ليك الليلة.",
+          "q": "رتّب: سأتصل بك الليلة.",
           "a": "I will call you tonight.",
           "why": "will + فعل + الوقت."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو غادي يدير",
+          "q": "اسمع واختر ماذا سيفعل",
           "say": "I'll book the tickets tonight.",
           "opts": [
-            "غادي يحجز التيليكات الليلة",
-            "غادي يخلص التيليكات الليلة",
-            "غادي يلغي التيليكات الليلة"
+            "سيحجز التذاكر الليلة",
+            "سيدفع ثمن التذاكر الليلة",
+            "سيلغي التذاكر الليلة"
           ],
           "a": 0,
           "why": "book = يحجز."
@@ -474,14 +474,14 @@
         },
         {
           "type": "mcq",
-          "q": "شنو الفرق بين «I'll help you» و «I'm going to help you»؟",
+          "q": "ما الفرق بين «I'll help you» و«I'm going to help you»؟",
           "opts": [
             "⁦I'll help you⁩",
             "⁦I'm going to help you⁩",
             "⁦I helped you⁩"
           ],
           "a": 0,
-          "why": "will = عرض وقرار دابا، ماشي خطة قديمة."
+          "why": "will = عرض وقرار الآن، وليس خطة قديمة."
         }
       ]
     }

@@ -4,42 +4,42 @@
  "lessons": [
   {
    "id": "en-a1-m04-l1",
-   "title": "الدار والبيوت",
+   "title": "المنزل والغرف",
    "de": "There is a kitchen",
    "minutes": 15,
    "goals": [
-    "تسمّي بيوت الدار والأثاث",
+    "تسمي غرف المنزل والأثاث",
     "تستعمل there is / there are",
-    "تفهم أنونس ديال السكن بجمل بسيطة"
+    "تفهم إعلان السكن بجمل بسيطة"
    ],
    "vocab": [
     {
      "de": "house",
-     "ar": "دار",
+     "ar": "منزل",
      "pl": "houses",
      "ex": "We live in a small house.",
-     "exAr": "كنسكنو فدار صغيرة."
+     "exAr": "نسكن في منزل صغير."
     },
     {
      "de": "flat",
-     "ar": "أبارتمان",
+     "ar": "شقة",
      "pl": "flats",
      "ex": "The flat has two rooms.",
-     "exAr": "الأبارتمان فيه جوج بيوت."
+     "exAr": "الشقة فيها غرفتان."
     },
     {
      "de": "kitchen",
-     "ar": "الكوزينة",
+     "ar": "المطبخ",
      "pl": "kitchens",
      "ex": "There is a kitchen and a bathroom.",
-     "exAr": "كاينة كوزينة وحمام."
+     "exAr": "يوجد مطبخ وحمام."
     },
     {
      "de": "bedroom",
-     "ar": "بيت النعاس",
+     "ar": "غرفة النوم",
      "pl": "bedrooms",
      "ex": "The flat has two bedrooms.",
-     "exAr": "الأبارتمان فيه جوج بيوت نعاس."
+     "exAr": "الشقة فيها غرفتا نوم."
     },
     {
      "de": "bathroom",
@@ -53,26 +53,26 @@
      "ar": "الأثاث",
      "pl": "",
      "ex": "The flat has no furniture.",
-     "exAr": "الأبارتمان بلا أثاث."
+     "exAr": "الشقة بدون أثاث."
     },
     {
      "de": "rent",
-     "ar": "الكراء / كيكري",
+     "ar": "الإيجار / يستأجر",
      "pl": "",
      "ex": "The rent is 2500 dirhams a month.",
-     "exAr": "الكراء 2500 درهم فالشهر."
+     "exAr": "الإيجار 2500 درهم في الشهر."
     },
     {
      "de": "address",
      "ar": "العنوان",
      "pl": "addresses",
      "ex": "What is your address?",
-     "exAr": "شنو العنوان ديالك؟"
+     "exAr": "ما عنوانك؟"
     }
    ],
    "grammar": {
     "title": "there is / there are",
-    "body": "باش تقول «كاين» كتستعمل there is مع المفرد، و there are مع الجمع: There is a kitchen. There are two bedrooms. النفي: There isn't a lift / There aren't any chairs. والسؤال: Is there a lift? / Are there any chairs?",
+    "body": "لتقول «يوجد» تستعمل there is مع المفرد، و there are مع الجمع: There is a kitchen. There are two bedrooms. النفي: There isn't a lift / There aren't any chairs. والسؤال: Is there a lift? / Are there any chairs?",
     "table": {
      "cols": [
       "الحالة",
@@ -81,36 +81,36 @@
      ],
      "rows": [
       [
-       "كاين",
+       "يوجد",
        "There is a kitchen.",
        "There are two bedrooms."
       ],
       [
-       "ما كاينش",
+       "لا يوجد",
        "There isn't a lift.",
        "There aren't any chairs."
       ],
       [
-       "واش كاين؟",
+       "هل يوجد؟",
        "Is there a lift?",
        "Are there any chairs?"
       ],
       [
-       "كاين بزاف/شوية",
+       "يوجد كثير/قليل",
        "There is some furniture.",
        "There are some chairs."
       ]
      ]
     },
-    "tip": "any فالنفي والسؤال، و some فالإثبات. و «كاين» هنا ماشي عندو علاقة بـ have: الدار عندها بيوت = The flat has two bedrooms، ولكن فالجملة اللي كتبدا بـ there كتحكي على الوجود ماشي على الملكية.",
+    "tip": "any في النفي والسؤال، و some في الإثبات. و«يوجد» هنا لا علاقة لها بـ have: الشقة لها غرفتان = The flat has two bedrooms، ولكن الجملة التي تبدأ بـ there تتحدث عن الوجود لا عن الملكية.",
     "examples": [
      {
       "de": "There is a small kitchen in the flat.",
-      "ar": "كاينة كوزينة صغيرة فالأبارتمان."
+      "ar": "يوجد مطبخ صغير في الشقة."
      },
      {
       "de": "Are there any shops near the house?",
-      "ar": "واش كاينين شي حوانت قريب من الدار؟"
+      "ar": "هل توجد محلات قريبة من المنزل؟"
      }
     ]
    },
@@ -118,32 +118,32 @@
     {
      "who": "Agent",
      "de": "Good morning. This is the flat.",
-     "ar": "صباح الخير. هادا هو الأبارتمان."
+     "ar": "صباح الخير. هذه هي الشقة."
     },
     {
      "who": "Youssef",
      "de": "Is there a kitchen?",
-     "ar": "واش كاينة كوزينة؟"
+     "ar": "هل يوجد مطبخ؟"
     },
     {
      "who": "Agent",
      "de": "Yes, there is. And there are two bedrooms.",
-     "ar": "إيه، كاينة. وكاينين جوج بيوت نعاس."
+     "ar": "نعم، يوجد. وتوجد غرفتا نوم."
     },
     {
      "who": "Youssef",
      "de": "Are there any chairs in the kitchen?",
-     "ar": "واش كاينين شي كراسي فالكوزينة؟"
+     "ar": "هل توجد كراسي في المطبخ؟"
     },
     {
      "who": "Agent",
      "de": "No, there aren't. There is no furniture.",
-     "ar": "لا، ما كايناش. ما كاينش أثاث."
+     "ar": "لا، لا توجد. لا يوجد أثاث."
     },
     {
      "who": "Youssef",
      "de": "OK. And how much is the rent?",
-     "ar": "واخا. وشحال الكراء؟"
+     "ar": "حسنا. وكم الإيجار؟"
     }
    ],
    "exercises": [
@@ -173,31 +173,31 @@
       "⁦a⁩"
      ],
      "a": 1,
-     "why": "فالسؤال كنستعملو any."
+     "why": "في السؤال نستعمل any."
     },
     {
      "type": "fill",
-     "q": "⁦The ___ is 2500 dirhams a month. (⁩الكراء)",
+     "q": "⁦⁦The ___ is 2500 dirhams a month. (⁩الإيجار)",
      "a": "rent",
-     "why": "rent = الكراء."
+     "why": "rent = الإيجار."
     },
     {
      "type": "order",
-     "q": "رتّب: كاينة كوزينة صغيرة.",
+     "q": "رتّب: يوجد مطبخ صغير.",
      "a": "There is a small kitchen.",
      "why": "there is + a + صفة + اسم."
     },
     {
      "type": "listen",
-     "q": "سمع واختار شنو كاين",
+     "q": "اسمع واختر ما يوجد",
      "say": "There are two bedrooms and a small kitchen.",
      "opts": [
-      "جوج بيوت نعاس وكوزينة صغيرة",
-      "بيت نعاس وحمام كبير",
-      "كوزينة كبيرة وجوج حمامات"
+      "غرفتا نوم ومطبخ صغير",
+      "غرفة نوم وحمام كبير",
+      "مطبخ كبير وحمامان"
      ],
      "a": 0,
-     "why": "two bedrooms = جوج بيوت نعاس."
+     "why": "two bedrooms = غرفتا نوم."
     }
    ],
    "quiz": [
@@ -242,24 +242,24 @@
    "de": "Next to the window",
    "minutes": 15,
    "goals": [
-    "تحط الأشياء فبلاصتها بـ in, on, under, next to",
+    "تضع الأشياء في موضعها بـ in, on, under, next to",
     "تستعمل this / that / these / those",
     "تسأل على الجيران والحي"
    ],
    "vocab": [
     {
      "de": "next to",
-     "ar": "حدا / قدام",
+     "ar": "بجانب / أمام",
      "pl": "",
      "ex": "The shop is next to the bank.",
-     "exAr": "الحانوت حدا البنكة."
+     "exAr": "المتجر بجانب البنك."
     },
     {
      "de": "between",
      "ar": "بين",
      "pl": "",
      "ex": "The bank is between the shop and the cafe.",
-     "exAr": "البنكة بين الحانوت والقهوة."
+     "exAr": "البنك بين المتجر والمقهى."
     },
     {
      "de": "under",
@@ -273,40 +273,40 @@
      "ar": "قريب من",
      "pl": "",
      "ex": "Is there a bus stop near here?",
-     "exAr": "واش كاين شي محطة طوبيس قريب من هنا؟"
+     "exAr": "هل توجد محطة حافلات قريبة من هنا؟"
     },
     {
      "de": "neighbour",
      "ar": "الجار",
      "pl": "neighbours",
      "ex": "My neighbour is very kind.",
-     "exAr": "جاري طيب بزاف."
+     "exAr": "جاري طيب جدا."
     },
     {
      "de": "building",
      "ar": "العمارة",
      "pl": "buildings",
      "ex": "We live in a new building.",
-     "exAr": "كنسكنو فعمارة جديدة."
+     "exAr": "نسكن في عمارة جديدة."
     },
     {
      "de": "floor",
      "ar": "الطابق",
      "pl": "floors",
      "ex": "My flat is on the third floor.",
-     "exAr": "الأبارتمان ديالي فالطابق الثالث."
+     "exAr": "شقتي في الطابق الثالث."
     },
     {
      "de": "street",
-     "ar": "الزنقة",
+     "ar": "الشارع",
      "pl": "streets",
      "ex": "The street is very quiet.",
-     "exAr": "الزنقة هادية بزاف."
+     "exAr": "الشارع هادئ جدا."
     }
    ],
    "grammar": {
-    "title": "this / that / these / those و حروف البلاصة",
-    "body": "this = هادا (قريب، مفرد)، these = هادو (قريب، جمع)، that = هداك (بعيد، مفرد)، those = هدوك (بعيد، جمع). وحروف البلاصة: in = فالداخل، on = فوق، under = تحت، next to = حدا، between = بين، near = قريب.",
+    "title": "this / that / these / those وحروف المكان",
+    "body": "this = هذا (قريب، مفرد)، these = هؤلاء (قريب، جمع)، that = ذاك (بعيد، مفرد)، those = أولئك (بعيد، جمع). وحروف المكان: in = في الداخل، on = فوق، under = تحت، next to = بجانب، between = بين، near = قريب.",
     "table": {
      "cols": [
       "قريب",
@@ -317,17 +317,17 @@
       [
        "this chair",
        "that chair",
-       "هاد الكرسي / داك الكرسي"
+       "هذا الكرسي / ذاك الكرسي"
       ],
       [
        "these chairs",
        "those chairs",
-       "هاد الكراسي / دوك الكراسي"
+       "هذه الكراسي / تلك الكراسي"
       ],
       [
        "in the box",
        "—",
-       "فالصندوق"
+       "في الصندوق"
       ],
       [
        "on the table",
@@ -336,15 +336,15 @@
       ]
      ]
     },
-    "tip": "this و these للحوايج اللي قريبين منك، و that / those للبعيدين. وفالعربية كتقول «هاد الكرسي» بنفس الطريقة، الفرق هو المسافة.",
+    "tip": "this و these للأشياء القريبة منك، و that / those للبعيدة. وفي العربية تقول «هذا الكرسي» بالطريقة نفسها، والفرق هو المسافة.",
     "examples": [
      {
       "de": "This is my room. Those are my books.",
-      "ar": "هادا هو البيت ديالي. هدوك هوما الكتب ديالي."
+      "ar": "هذه غرفتي. تلك كتبي."
      },
      {
       "de": "The keys are on the table, next to the phone.",
-      "ar": "الساروتات فوق الطاولة، حدا التيليفون."
+      "ar": "الجوارب فوق الطاولة، بجانب الهاتف."
      }
     ]
    },
@@ -352,38 +352,38 @@
     {
      "who": "Youssef",
      "de": "Is this your flat?",
-     "ar": "واش هادا هو الأبارتمان ديالك؟"
+     "ar": "هل هذه شقتك؟"
     },
     {
      "who": "Karim",
      "de": "Yes. My flat is on the second floor.",
-     "ar": "إيه. الأبارتمان ديالي فالطابق الثاني."
+     "ar": "نعم. شقتي في الطابق الثاني."
     },
     {
      "who": "Youssef",
      "de": "And those windows? Are they your neighbours'?",
-     "ar": "ودوك الشراجم؟ ديال الجيران؟"
+     "ar": "وتلك النوافذ؟ هل هي للجيران؟"
     },
     {
      "who": "Karim",
      "de": "Yes. The neighbour next to me is very quiet.",
-     "ar": "إيه. الجار اللي حدايا هادي بزاف."
+     "ar": "نعم. الجار الذي بجانبي هادئ جدا."
     },
     {
      "who": "Youssef",
      "de": "Is there a shop near the building?",
-     "ar": "واش كاين شي حانوت قريب من العمارة؟"
+     "ar": "هل يوجد متجر قريب من العمارة؟"
     },
     {
      "who": "Karim",
      "de": "There is a small shop between the cafe and the bank.",
-     "ar": "كاين حانوت صغير بين القهوة والبنكة."
+     "ar": "يوجد متجر صغير بين المقهى والبنك."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "⁦„___ books here are mine.“ (⁩هادو قريبين)",
+     "q": "⁦⁦„___ books here are mine.“ (⁩هذه قريبة)",
      "opts": [
       "⁦This⁩",
       "⁦These⁩",
@@ -417,18 +417,18 @@
     },
     {
      "type": "order",
-     "q": "رتّب: الجار ديالي هادي بزاف.",
+     "q": "رتّب: جاري هادئ جدا.",
      "a": "My neighbour is very quiet.",
      "why": "My + neighbour + is + very + quiet."
     },
     {
      "type": "listen",
-     "q": "سمع واختار البلاصة",
+     "q": "اسمع واختر المكان",
      "say": "The keys are on the table, next to the phone.",
      "opts": [
-      "الساروتات تحت الطاولة",
-      "الساروتات فوق الطاولة حدا التيليفون",
-      "التيليفون فوق الكرسي"
+      "الجوارب تحت الطاولة",
+      "الجوارب فوق الطاولة بجانب الهاتف",
+      "الهاتف فوق الكرسي"
      ],
      "a": 1,
      "why": "on the table = فوق الطاولة."
@@ -437,7 +437,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "⁦„___ is my room.“ (⁩هادا قريب)",
+     "q": "⁦⁦„___ is my room.“ (⁩هذا قريب)",
      "opts": [
       "⁦These⁩",
       "⁦This⁩",

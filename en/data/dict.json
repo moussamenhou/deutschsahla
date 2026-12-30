@@ -15,21 +15,21 @@
 },
 {
 "de": "good evening",
-"ar": "مسا الخير",
+"ar": "مساء الخير",
 "pl": "",
 "theme": "greet",
 "pos": "n"
 },
 {
 "de": "my name is",
-"ar": "سميتي هي",
+"ar": "اسمي هو",
 "pl": "",
 "theme": "greet",
 "pos": "n"
 },
 {
 "de": "nice to meet you",
-"ar": "متشرفين",
+"ar": "تشرفنا",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -50,7 +50,7 @@
 },
 {
 "de": "goodbye",
-"ar": "بالسلامة",
+"ar": "إلى اللقاء",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -85,7 +85,7 @@
 },
 {
 "de": "speak",
-"ar": "يهدر / كيهدر",
+"ar": "يتحدث / يتحدث",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -134,21 +134,21 @@
 },
 {
 "de": "hundred",
-"ar": "مية",
+"ar": "مئة",
 "pl": "hundreds",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "phone number",
-"ar": "رقم التيليفون",
+"ar": "رقم الهاتف",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "how old",
-"ar": "شحال فالعمر",
+"ar": "كم العمر",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -169,7 +169,7 @@
 },
 {
 "de": "o'clock",
-"ar": "بالضبط (فالساعة)",
+"ar": "بالضبط (في الساعة)",
 "pl": "",
 "theme": "time",
 "pos": "n"
@@ -295,14 +295,14 @@
 },
 {
 "de": "young",
-"ar": "صغير فالعمر",
+"ar": "صغير السن",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "old",
-"ar": "كبير فالعمر / قديم",
+"ar": "كبير السن / قديم",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -330,35 +330,35 @@
 },
 {
 "de": "quiet",
-"ar": "هادي / ساكت",
+"ar": "هادئ / ساكت",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "house",
-"ar": "دار",
+"ar": "منزل",
 "pl": "houses",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "flat",
-"ar": "أبارتمان",
+"ar": "شقة",
 "pl": "flats",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "kitchen",
-"ar": "الكوزينة",
+"ar": "المطبخ",
 "pl": "kitchens",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "bedroom",
-"ar": "بيت النعاس",
+"ar": "غرفة النوم",
 "pl": "bedrooms",
 "theme": "home",
 "pos": "n"
@@ -379,7 +379,7 @@
 },
 {
 "de": "rent",
-"ar": "الكراء / كيكري",
+"ar": "الإيجار / يستأجر",
 "pl": "",
 "theme": "home",
 "pos": "n"
@@ -393,7 +393,7 @@
 },
 {
 "de": "next to",
-"ar": "حدا / قدام",
+"ar": "بجانب / أمام",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -442,14 +442,14 @@
 },
 {
 "de": "street",
-"ar": "الزنقة",
+"ar": "الشارع",
 "pl": "streets",
 "theme": "city",
 "pos": "n"
 },
 {
 "de": "get up",
-"ar": "ينوض من النعاس",
+"ar": "يستيقظ من النوم",
 "pl": "",
 "theme": "time",
 "pos": "v"
@@ -477,28 +477,28 @@
 },
 {
 "de": "finish",
-"ar": "يسالي",
+"ar": "ينتهي",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "always",
-"ar": "دايمًا",
+"ar": "دائما",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "sometimes",
-"ar": "شي مرات",
+"ar": "أحيانا",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "never",
-"ar": "أبدا / عمرو",
+"ar": "أبدا / في حياته",
 "pl": "",
 "theme": "time",
 "pos": "n"
@@ -512,7 +512,7 @@
 },
 {
 "de": "free",
-"ar": "فارغ / عندو الوقت",
+"ar": "متفرغ / عنده الوقت",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -540,14 +540,14 @@
 },
 {
 "de": "next week",
-"ar": "الأسبوع الجاي",
+"ar": "الأسبوع القادم",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "this afternoon",
-"ar": "هاد العشية",
+"ar": "هذا المساء",
 "pl": "",
 "theme": "time",
 "pos": "n"
@@ -582,7 +582,7 @@
 },
 {
 "de": "money",
-"ar": "الفلوس",
+"ar": "النقود",
 "pl": "",
 "theme": "shop",
 "pos": "n"
@@ -624,14 +624,14 @@
 },
 {
 "de": "trousers",
-"ar": "سروال",
+"ar": "بنطال",
 "pl": "trousers",
 "theme": "clothes",
 "pos": "n"
 },
 {
 "de": "shoes",
-"ar": "صبابط",
+"ar": "أحذية",
 "pl": "shoes",
 "theme": "clothes",
 "pos": "n"
@@ -659,7 +659,7 @@
 },
 {
 "de": "black",
-"ar": "كحل",
+"ar": "أسود",
 "pl": "",
 "theme": "clothes",
 "pos": "n"
@@ -680,14 +680,14 @@
 },
 {
 "de": "lunch",
-"ar": "الغدا",
+"ar": "الغداء",
 "pl": "lunches",
 "theme": "food",
 "pos": "n"
 },
 {
 "de": "dinner",
-"ar": "العشا",
+"ar": "العشاء",
 "pl": "dinners",
 "theme": "food",
 "pos": "n"
@@ -701,7 +701,7 @@
 },
 {
 "de": "rice",
-"ar": "الرز",
+"ar": "الأرز",
 "pl": "",
 "theme": "food",
 "pos": "n"
@@ -715,7 +715,7 @@
 },
 {
 "de": "hungry",
-"ar": "جيعان",
+"ar": "جائع",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -729,7 +729,7 @@
 },
 {
 "de": "menu",
-"ar": "المنيو / القائمة",
+"ar": "قائمة الطعام / القائمة",
 "pl": "menus",
 "theme": "food",
 "pos": "n"
@@ -743,14 +743,14 @@
 },
 {
 "de": "bill",
-"ar": "الحساب",
+"ar": "الفاتورة",
 "pl": "bills",
 "theme": "food",
 "pos": "n"
 },
 {
 "de": "waiter",
-"ar": "الويتر / الخدّام",
+"ar": "النادل / الخادم",
 "pl": "waiters",
 "theme": "food",
 "pos": "n"
@@ -778,7 +778,7 @@
 },
 {
 "de": "delicious",
-"ar": "بنين",
+"ar": "لذيذ",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -792,14 +792,14 @@
 },
 {
 "de": "train",
-"ar": "الطرين",
+"ar": "القطار",
 "pl": "trains",
 "theme": "travel",
 "pos": "n"
 },
 {
 "de": "bus",
-"ar": "الطوبيس",
+"ar": "الحافلة",
 "pl": "buses",
 "theme": "travel",
 "pos": "n"
@@ -827,7 +827,7 @@
 },
 {
 "de": "on foot",
-"ar": "مشي على رجليا",
+"ar": "المشي على قدمي",
 "pl": "",
 "theme": "travel",
 "pos": "n"
@@ -841,42 +841,42 @@
 },
 {
 "de": "turn left",
-"ar": "دور على اليسار",
+"ar": "انعطف إلى اليسار",
 "pl": "",
 "theme": "dir",
 "pos": "v"
 },
 {
 "de": "turn right",
-"ar": "دور على اليمين",
+"ar": "انعطف إلى اليمين",
 "pl": "",
 "theme": "dir",
 "pos": "v"
 },
 {
 "de": "go straight",
-"ar": "دوز ديركت / كمّل نيشان",
+"ar": "امض مباشرة / تابع مستقيما",
 "pl": "",
 "theme": "dir",
 "pos": "v"
 },
 {
 "de": "corner",
-"ar": "الركن / الكورني",
+"ar": "الركن / الزاوية",
 "pl": "corners",
 "theme": "dir",
 "pos": "n"
 },
 {
 "de": "traffic lights",
-"ar": "ضو الضو / السينيال",
+"ar": "النور / إشارة المرور",
 "pl": "",
 "theme": "dir",
 "pos": "n"
 },
 {
 "de": "opposite",
-"ar": "قبالة",
+"ar": "مقابل",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -925,14 +925,14 @@
 },
 {
 "de": "shop assistant",
-"ar": "البياع فالحانوت",
+"ar": "البائع في المتجر",
 "pl": "",
 "theme": "work",
 "pos": "n"
 },
 {
 "de": "driver",
-"ar": "السواق",
+"ar": "السائق",
 "pl": "drivers",
 "theme": "work",
 "pos": "n"
@@ -953,21 +953,21 @@
 },
 {
 "de": "speak to",
-"ar": "يهدر مع",
+"ar": "يتحدث مع",
 "pl": "",
 "theme": "work",
 "pos": "v"
 },
 {
 "de": "call",
-"ar": "يعيط / اتصال",
+"ar": "يتصل / اتصال",
 "pl": "calls",
 "theme": "work",
 "pos": "n"
 },
 {
 "de": "hold on",
-"ar": "تسنى شوية",
+"ar": "انتظر قليلا",
 "pl": "",
 "theme": "work",
 "pos": "v"
@@ -988,7 +988,7 @@
 },
 {
 "de": "email",
-"ar": "البريفي الإلكتروني",
+"ar": "البريد الإلكتروني",
 "pl": "emails",
 "theme": "work",
 "pos": "n"
@@ -1002,28 +1002,28 @@
 },
 {
 "de": "sorry",
-"ar": "سوري / سمح ليا",
+"ar": "عذرا / آسف",
 "pl": "",
 "theme": "greet",
 "pos": "n"
 },
 {
 "de": "headache",
-"ar": "وجع الراس",
+"ar": "ألم الرأس",
 "pl": "headaches",
 "theme": "body",
 "pos": "n"
 },
 {
 "de": "stomach",
-"ar": "المعدة / الكرش",
+"ar": "المعدة / البطن",
 "pl": "stomachs",
 "theme": "body",
 "pos": "n"
 },
 {
 "de": "tooth",
-"ar": "السنّة",
+"ar": "السن",
 "pl": "teeth",
 "theme": "body",
 "pos": "n"
@@ -1044,7 +1044,7 @@
 },
 {
 "de": "hurt",
-"ar": "يوجع",
+"ar": "يؤلم",
 "pl": "",
 "theme": "health",
 "pos": "n"
@@ -1079,14 +1079,14 @@
 },
 {
 "de": "twice a day",
-"ar": "جوج مرات فالنهار",
+"ar": "مرتين في اليوم",
 "pl": "",
 "theme": "health",
 "pos": "n"
 },
 {
 "de": "after food",
-"ar": "من بعد الماكلة",
+"ar": "بعد الطعام",
 "pl": "",
 "theme": "health",
 "pos": "n"
@@ -1107,28 +1107,28 @@
 },
 {
 "de": "open",
-"ar": "محلول / يفتح",
+"ar": "مفتوح / يفتح",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "yesterday",
-"ar": "البارح",
+"ar": "أمس",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "last week",
-"ar": "الأسبوع اللي فات",
+"ar": "الأسبوع الماضي",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "worked",
-"ar": "خدمت",
+"ar": "عملت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -1156,7 +1156,7 @@
 },
 {
 "de": "were",
-"ar": "كنتو / كانو",
+"ar": "كنتم / كانوا",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -1170,49 +1170,49 @@
 },
 {
 "de": "went",
-"ar": "مشيت",
+"ar": "ذهبت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "had",
-"ar": "كان عندي / درت",
+"ar": "كان عندي / فعلت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "saw",
-"ar": "شفت",
+"ar": "رأيت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "ate",
-"ar": "كلت",
+"ar": "أكلت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "bought",
-"ar": "شريت",
+"ar": "اشتريت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "came",
-"ar": "جيت",
+"ar": "جئت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "told",
-"ar": "قلت / خبارت",
+"ar": "قلت / أخبرت",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -1226,7 +1226,7 @@
 },
 {
 "de": "because",
-"ar": "حيت / لأن",
+"ar": "لأن / بسبب",
 "pl": "",
 "theme": "conn",
 "pos": "n"
@@ -1240,21 +1240,21 @@
 },
 {
 "de": "also",
-"ar": "حتى / زيد",
+"ar": "حتى / أضف",
 "pl": "",
 "theme": "conn",
 "pos": "n"
 },
 {
 "de": "very",
-"ar": "بزاف",
+"ar": "جدا",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "a lot of",
-"ar": "بزاف من",
+"ar": "الكثير من",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -1268,7 +1268,7 @@
 },
 {
 "de": "mistake",
-"ar": "الغلط",
+"ar": "الخطأ",
 "pl": "mistakes",
 "theme": "study",
 "pos": "n"
@@ -1296,7 +1296,7 @@
 },
 {
 "de": "read",
-"ar": "يقرا",
+"ar": "يقرأ",
 "pl": "",
 "theme": "study",
 "pos": "n"
@@ -1324,21 +1324,21 @@
 },
 {
 "de": "ready",
-"ar": "واجد",
+"ar": "مستعد",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "slowly",
-"ar": "بشوية",
+"ar": "ببطء",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "yes",
-"ar": "إيه",
+"ar": "نعم",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -1352,7 +1352,7 @@
 },
 {
 "de": "please",
-"ar": "عافاك",
+"ar": "من فضلك",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -1366,7 +1366,7 @@
 },
 {
 "de": "excuse me",
-"ar": "سمح ليا",
+"ar": "عذرا",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -1380,7 +1380,7 @@
 },
 {
 "de": "see you",
-"ar": "نتلاقاو",
+"ar": "نلتقي",
 "pl": "",
 "theme": "greet",
 "pos": "n"
@@ -1401,28 +1401,28 @@
 },
 {
 "de": "man",
-"ar": "راجل",
+"ar": "رجل",
 "pl": "men",
 "theme": "people",
 "pos": "n"
 },
 {
 "de": "woman",
-"ar": "مرا",
+"ar": "مرة",
 "pl": "women",
 "theme": "people",
 "pos": "n"
 },
 {
 "de": "child",
-"ar": "درّي",
+"ar": "طفل",
 "pl": "children",
 "theme": "people",
 "pos": "n"
 },
 {
 "de": "children",
-"ar": "دراري",
+"ar": "أطفال",
 "pl": "children",
 "theme": "people",
 "pos": "n"
@@ -1513,28 +1513,28 @@
 },
 {
 "de": "wife",
-"ar": "المرا",
+"ar": "المرأة",
 "pl": "wives",
 "theme": "family",
 "pos": "n"
 },
 {
 "de": "husband",
-"ar": "الراجل",
+"ar": "الرجل",
 "pl": "husbands",
 "theme": "family",
 "pos": "n"
 },
 {
 "de": "baby",
-"ar": "البيبي",
+"ar": "الطفل",
 "pl": "babies",
 "theme": "family",
 "pos": "n"
 },
 {
 "de": "two",
-"ar": "جوج",
+"ar": "اثنان",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -1590,21 +1590,21 @@
 },
 {
 "de": "eleven",
-"ar": "حداش",
+"ar": "أحد عشر",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "twelve",
-"ar": "طناشر",
+"ar": "اثنا عشر",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "thirteen",
-"ar": "ثلاثطاش",
+"ar": "ثلاثة عشر",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -1625,7 +1625,7 @@
 },
 {
 "de": "forty",
-"ar": "ربعين",
+"ar": "أربعين",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -1772,14 +1772,14 @@
 },
 {
 "de": "afternoon",
-"ar": "العشية",
+"ar": "المساء",
 "pl": "afternoons",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "evening",
-"ar": "المسا",
+"ar": "المساء",
 "pl": "evenings",
 "theme": "time",
 "pos": "n"
@@ -1807,7 +1807,7 @@
 },
 {
 "de": "early",
-"ar": "بكري",
+"ar": "مبكرا",
 "pl": "",
 "theme": "time",
 "pos": "adj"
@@ -1821,7 +1821,7 @@
 },
 {
 "de": "now",
-"ar": "دابا",
+"ar": "الآن",
 "pl": "",
 "theme": "time",
 "pos": "n"
@@ -1835,14 +1835,14 @@
 },
 {
 "de": "often",
-"ar": "بالزاف / غالبا",
+"ar": "كثيرا / غالبا",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "room",
-"ar": "بيت",
+"ar": "غرفة",
 "pl": "rooms",
 "theme": "home",
 "pos": "n"
@@ -1856,7 +1856,7 @@
 },
 {
 "de": "window",
-"ar": "الشرجم",
+"ar": "النافذة",
 "pl": "windows",
 "theme": "home",
 "pos": "n"
@@ -1877,56 +1877,56 @@
 },
 {
 "de": "fridge",
-"ar": "الفرّيجيدير",
+"ar": "الثلاجة",
 "pl": "fridges",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "key",
-"ar": "الساروت",
+"ar": "الجوارب",
 "pl": "keys",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "garden",
-"ar": "الجنينة",
+"ar": "الحديقة",
 "pl": "gardens",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "lift",
-"ar": "الأسونسير",
+"ar": "المصعد",
 "pl": "lifts",
 "theme": "home",
 "pos": "n"
 },
 {
 "de": "car",
-"ar": "الطوموبيل",
+"ar": "السيارة",
 "pl": "cars",
 "theme": "travel",
 "pos": "n"
 },
 {
 "de": "plane",
-"ar": "الطيارة",
+"ar": "الطائرة",
 "pl": "planes",
 "theme": "travel",
 "pos": "n"
 },
 {
 "de": "taxi",
-"ar": "الطاكسي",
+"ar": "سيارة الأجرة",
 "pl": "taxis",
 "theme": "travel",
 "pos": "n"
 },
 {
 "de": "bike",
-"ar": "البيسكليت",
+"ar": "الدراجة",
 "pl": "bikes",
 "theme": "travel",
 "pos": "n"
@@ -1954,21 +1954,21 @@
 },
 {
 "de": "shop",
-"ar": "الحانوت",
+"ar": "المتجر",
 "pl": "shops",
 "theme": "shop",
 "pos": "n"
 },
 {
 "de": "supermarket",
-"ar": "السوبيرماركي",
+"ar": "المتجر الكبير",
 "pl": "supermarkets",
 "theme": "shop",
 "pos": "n"
 },
 {
 "de": "bank",
-"ar": "البنكة",
+"ar": "البنك",
 "pl": "banks",
 "theme": "city",
 "pos": "n"
@@ -1989,7 +1989,7 @@
 },
 {
 "de": "hotel",
-"ar": "اللوطيل",
+"ar": "الفندق",
 "pl": "hotels",
 "theme": "travel",
 "pos": "n"
@@ -2024,7 +2024,7 @@
 },
 {
 "de": "pen",
-"ar": "الستيلو",
+"ar": "القلم",
 "pl": "pens",
 "theme": "study",
 "pos": "n"
@@ -2066,7 +2066,7 @@
 },
 {
 "de": "football",
-"ar": "الكورة",
+"ar": "الكرة",
 "pl": "football",
 "theme": "people",
 "pos": "n"
@@ -2080,7 +2080,7 @@
 },
 {
 "de": "tea",
-"ar": "الأتاي",
+"ar": "الشاي",
 "pl": "teas",
 "theme": "food",
 "pos": "n"
@@ -2129,7 +2129,7 @@
 },
 {
 "de": "vegetables",
-"ar": "الخضرة",
+"ar": "الخضار",
 "pl": "vegetables",
 "theme": "food",
 "pos": "n"
@@ -2150,7 +2150,7 @@
 },
 {
 "de": "sandwich",
-"ar": "الساندويتش",
+"ar": "الشطيرة",
 "pl": "sandwiches",
 "theme": "food",
 "pos": "n"
@@ -2164,7 +2164,7 @@
 },
 {
 "de": "glass",
-"ar": "كاس",
+"ar": "كأس",
 "pl": "glasses",
 "theme": "food",
 "pos": "n"
@@ -2192,21 +2192,21 @@
 },
 {
 "de": "dress",
-"ar": "الروبة",
+"ar": "الملابس",
 "pl": "dresses",
 "theme": "clothes",
 "pos": "n"
 },
 {
 "de": "hat",
-"ar": "الشاربو",
+"ar": "القبعة",
 "pl": "hats",
 "theme": "clothes",
 "pos": "n"
 },
 {
 "de": "bag",
-"ar": "الساشي",
+"ar": "الكيس",
 "pl": "bags",
 "theme": "clothes",
 "pos": "n"
@@ -2227,7 +2227,7 @@
 },
 {
 "de": "red",
-"ar": "حمر",
+"ar": "أحمر",
 "pl": "",
 "theme": "clothes",
 "pos": "adj"
@@ -2262,7 +2262,7 @@
 },
 {
 "de": "head",
-"ar": "الراس",
+"ar": "الرأس",
 "pl": "heads",
 "theme": "body",
 "pos": "n"
@@ -2290,14 +2290,14 @@
 },
 {
 "de": "ear",
-"ar": "الودن",
+"ar": "الأذن",
 "pl": "ears",
 "theme": "body",
 "pos": "n"
 },
 {
 "de": "nose",
-"ar": "النيف",
+"ar": "الأنف",
 "pl": "noses",
 "theme": "body",
 "pos": "n"
@@ -2332,14 +2332,14 @@
 },
 {
 "de": "rain",
-"ar": "الشتا",
+"ar": "المطر",
 "pl": "",
 "theme": "weather",
 "pos": "n"
 },
 {
 "de": "hot",
-"ar": "سخون",
+"ar": "ساخن",
 "pl": "",
 "theme": "weather",
 "pos": "adj"
@@ -2360,7 +2360,7 @@
 },
 {
 "de": "do",
-"ar": "يدير",
+"ar": "يفعل",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -2381,7 +2381,7 @@
 },
 {
 "de": "want",
-"ar": "يبغي",
+"ar": "يريد",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -2402,7 +2402,7 @@
 },
 {
 "de": "love",
-"ar": "يحب / كيموت على",
+"ar": "يحب / يحب كثيرا",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -2423,7 +2423,7 @@
 },
 {
 "de": "sleep",
-"ar": "ينعس",
+"ar": "ينام",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -2437,28 +2437,28 @@
 },
 {
 "de": "drive",
-"ar": "يسوق",
+"ar": "يقود",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "help",
-"ar": "يعاون",
+"ar": "يساعد",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "wait",
-"ar": "يتسنى",
+"ar": "ينتظر",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "think",
-"ar": "يفكر / كيظن",
+"ar": "يفكر / يظن",
 "pl": "",
 "theme": "verb",
 "pos": "n"
@@ -2479,77 +2479,77 @@
 },
 {
 "de": "look",
-"ar": "يشوف",
+"ar": "يرى",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "open the door",
-"ar": "حل الباب",
+"ar": "افتح الباب",
 "pl": "",
 "theme": "verb",
 "pos": "n"
 },
 {
 "de": "what",
-"ar": "شنو",
+"ar": "ماذا",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "who",
-"ar": "شكون",
+"ar": "من",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "when",
-"ar": "إمتى",
+"ar": "متى",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "why",
-"ar": "علاش",
+"ar": "لماذا",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "how",
-"ar": "كيفاش",
+"ar": "كيف",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "how much",
-"ar": "شحال",
+"ar": "كم",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "how many",
-"ar": "شحال (للمعدود)",
+"ar": "كم (للمعدود)",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "which",
-"ar": "أشمن",
+"ar": "أي",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "in",
-"ar": "فـ",
+"ar": "في",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -2563,21 +2563,21 @@
 },
 {
 "de": "at",
-"ar": "فـ (الساعة)",
+"ar": "في (الساعة)",
 "pl": "",
 "theme": "prep",
 "pos": "n"
 },
 {
 "de": "to",
-"ar": "لـ",
+"ar": "إلى",
 "pl": "",
 "theme": "prep",
 "pos": "n"
 },
 {
 "de": "for",
-"ar": "لـ / على",
+"ar": "إلى / على",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -2591,7 +2591,7 @@
 },
 {
 "de": "of",
-"ar": "ديال",
+"ar": "الخاص بـ",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -2633,7 +2633,7 @@
 },
 {
 "de": "then",
-"ar": "من بعد",
+"ar": "بعد ذلك",
 "pl": "",
 "theme": "conn",
 "pos": "n"
@@ -2647,7 +2647,7 @@
 },
 {
 "de": "after",
-"ar": "من بعد",
+"ar": "بعد ذلك",
 "pl": "",
 "theme": "prep",
 "pos": "n"
@@ -2675,7 +2675,7 @@
 },
 {
 "de": "straight",
-"ar": "نيشان",
+"ar": "مستقيما",
 "pl": "",
 "theme": "dir",
 "pos": "n"
@@ -2689,35 +2689,35 @@
 },
 {
 "de": "there",
-"ar": "تماك",
+"ar": "هناك",
 "pl": "",
 "theme": "dir",
 "pos": "n"
 },
 {
 "de": "this",
-"ar": "هادا",
+"ar": "هذا",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "that",
-"ar": "هداك",
+"ar": "ذاك",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "these",
-"ar": "هادو",
+"ar": "هذه",
 "pl": "",
 "theme": "q",
 "pos": "n"
 },
 {
 "de": "those",
-"ar": "هدوك",
+"ar": "أولئك",
 "pl": "",
 "theme": "q",
 "pos": "n"
@@ -2731,21 +2731,21 @@
 },
 {
 "de": "walked",
-"ar": "تمشيت على رجليا",
+"ar": "تمشيت على قدمي",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "cooked",
-"ar": "طيبت",
+"ar": "طبخت",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "studied",
-"ar": "قريت / درست",
+"ar": "قرأت / درست",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -2759,49 +2759,49 @@
 },
 {
 "de": "watched",
-"ar": "تبعت / شفت",
+"ar": "شاهدت / رأيت",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "did",
-"ar": "واش (أداة السؤال فالماضي)",
+"ar": "هل (أداة السؤال في الماضي)",
 "pl": "",
 "theme": "q",
 "pos": "x"
 },
 {
 "de": "didn't",
-"ar": "ما ... ش (نفي الماضي)",
+"ar": "لم ... (نفي الماضي)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "last night",
-"ar": "البارح فالليل",
+"ar": "أمس في الليل",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "two days ago",
-"ar": "جوج أيام هادي",
+"ar": "قبل يومين",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "weekend",
-"ar": "الويكاند",
+"ar": "عطلة نهاية الأسبوع",
 "pl": "",
 "theme": "time",
 "pos": "n"
 },
 {
 "de": "took",
-"ar": "خديت",
+"ar": "أخذت",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -2815,35 +2815,35 @@
 },
 {
 "de": "after that",
-"ar": "من بعد هادشي",
+"ar": "بعد ذلك",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "finally",
-"ar": "فالأخير",
+"ar": "أخيرا",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "suddenly",
-"ar": "بغتة",
+"ar": "فجأة",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "luckily",
-"ar": "الحمد لله / بالزهر",
+"ar": "لحسن الحظ / بالحظ",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "in the end",
-"ar": "فالآخر",
+"ar": "في الآخر",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -2857,35 +2857,35 @@
 },
 {
 "de": "was watching",
-"ar": "كنت كنتفرج",
+"ar": "كنت أشاهد",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "were playing",
-"ar": "كانو كيلعبو",
+"ar": "كانوا يلعبون",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "was raining",
-"ar": "كانت كتشتي",
+"ar": "كانت تمطر",
 "pl": "",
 "theme": "weather",
 "pos": "v"
 },
 {
 "de": "was working",
-"ar": "كنت كنخدم",
+"ar": "كنت أعمل",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "was sleeping",
-"ar": "كنت كنعس",
+"ar": "كنت نائما",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -2899,35 +2899,35 @@
 },
 {
 "de": "all day",
-"ar": "النهار كامل",
+"ar": "النهار كله",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "at that moment",
-"ar": "فداك الوقت",
+"ar": "في ذلك الوقت",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "rang",
-"ar": "ضرب (التليفون)",
+"ar": "رن (الهاتف)",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "fell",
-"ar": "طاح",
+"ar": "سقط",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "broke",
-"ar": "تحل / خسر",
+"ar": "يحل / يخسر",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -2976,35 +2976,35 @@
 },
 {
 "de": "bigger",
-"ar": "كبر",
+"ar": "أكبر",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "smaller",
-"ar": "صغر",
+"ar": "أصغر",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "better",
-"ar": "حسن",
+"ar": "أفضل",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "worse",
-"ar": "خيب / أسوأ",
+"ar": "سيئ / أسوأ",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "than",
-"ar": "من (فالمقارنة)",
+"ar": "من (في المقارنة)",
 "pl": "",
 "theme": "prep",
 "pos": "x"
@@ -3025,7 +3025,7 @@
 },
 {
 "de": "the worst",
-"ar": "الأخيب",
+"ar": "الأسوأ",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -3046,21 +3046,21 @@
 },
 {
 "de": "as ... as",
-"ar": "بحال / قد",
+"ar": "مثل / بقدر",
 "pl": "",
 "theme": "prep",
 "pos": "x"
 },
 {
 "de": "not as ... as",
-"ar": "ماشي بحال",
+"ar": "ليس مثل",
 "pl": "",
 "theme": "prep",
 "pos": "x"
 },
 {
 "de": "too",
-"ar": "بزاف (أكثر من اللازم)",
+"ar": "كثيرا (أكثر من اللازم)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
@@ -3074,7 +3074,7 @@
 },
 {
 "de": "going to",
-"ar": "غادي (لخطة)",
+"ar": "سوف (للخطة)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3088,7 +3088,7 @@
 },
 {
 "de": "tomorrow morning",
-"ar": "غدا فالصباح",
+"ar": "غدا في الصباح",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -3116,35 +3116,35 @@
 },
 {
 "de": "cloudy",
-"ar": "غيم / مغيم",
+"ar": "غيوم / غائم",
 "pl": "",
 "theme": "weather",
 "pos": "adj"
 },
 {
 "de": "will",
-"ar": "غادي (قرار دابا / تكهن)",
+"ar": "سوف (قرار الآن / تكهن)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "I'll help",
-"ar": "غانعاون",
+"ar": "سأساعد",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "promise",
-"ar": "نواعد / وعد",
+"ar": "أعد / وعد",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "I think",
-"ar": "كنظن",
+"ar": "أظن",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3165,7 +3165,7 @@
 },
 {
 "de": "Shall I ...?",
-"ar": "نعاونك؟ / نبدا؟",
+"ar": "أساعدك؟ / أبدأ؟",
 "pl": "",
 "theme": "q",
 "pos": "x"
@@ -3179,70 +3179,70 @@
 },
 {
 "de": "have been",
-"ar": "زرت / كنت فـ (فعمري)",
+"ar": "زرت / كنت في (في حياتي)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "ever",
-"ar": "عمرك (فالسؤال)",
+"ar": "في حياتك (في السؤال)",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "twice",
-"ar": "جوج مرات",
+"ar": "مرتان",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "been to",
-"ar": "كنت فـ",
+"ar": "كنت في",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "lately",
-"ar": "هاد الأيام",
+"ar": "هذه الأيام",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "just",
-"ar": "غير دابا / دابا غير",
+"ar": "للتو / الآن فقط",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "already",
-"ar": "ديجا",
+"ar": "بالفعل",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "yet",
-"ar": "مازال (فالسؤال والنفي)",
+"ar": "بعد (في السؤال والنفي)",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "not ... yet",
-"ar": "مازال ما",
+"ar": "لم ... بعد",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "finished",
-"ar": "كمل",
+"ar": "انتهى",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -3263,21 +3263,21 @@
 },
 {
 "de": "have to",
-"ar": "خاصني / لازم",
+"ar": "يلزمني / يجب",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "has to",
-"ar": "خاصو / لازم عليه",
+"ar": "يلزمه / يجب عليه",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "must",
-"ar": "لازم (قاعدة قوية)",
+"ar": "يجب (قاعدة قوية)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3298,7 +3298,7 @@
 },
 {
 "de": "uniform",
-"ar": "لباس موحد",
+"ar": "زي موحد",
 "pl": "uniforms",
 "theme": "clothes",
 "pos": "n"
@@ -3312,21 +3312,21 @@
 },
 {
 "de": "should",
-"ar": "خاصك / من الأحسن",
+"ar": "يلزمك / من الأفضل",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "shouldn't",
-"ar": "ما خاصكش / من الأحسن لا",
+"ar": "لا يلزمك / من الأفضل ألا",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "don't have to",
-"ar": "ما خاصكش (ماشي ضروري)",
+"ar": "لا يلزمك (ليس ضروريا)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3347,84 +3347,84 @@
 },
 {
 "de": "tired",
-"ar": "عيان",
+"ar": "متعب",
 "pl": "",
 "theme": "health",
 "pos": "adj"
 },
 {
 "de": "much",
-"ar": "بزاف (مع غير المعدود)",
+"ar": "كثيرا (مع غير المعدود)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "many",
-"ar": "بزاف (مع المعدود)",
+"ar": "كثيرا (مع المعدود)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "some",
-"ar": "شي (فالمثبت)",
+"ar": "بعض (في الإثبات)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "any",
-"ar": "حتى شي (فالسؤال والنفي)",
+"ar": "أي (في السؤال والنفي)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "a few",
-"ar": "شوية (معدود)",
+"ar": "قليل (معدود)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "a little",
-"ar": "شوية (غير معدود)",
+"ar": "قليل (غير معدود)",
 "pl": "",
 "theme": "adj",
 "pos": "x"
 },
 {
 "de": "a bottle of",
-"ar": "قارورة ديال",
+"ar": "قارورة من",
 "pl": "",
 "theme": "shop",
 "pos": "x"
 },
 {
 "de": "a packet of",
-"ar": "باكية ديال",
+"ar": "علبة من",
 "pl": "",
 "theme": "shop",
 "pos": "x"
 },
 {
 "de": "a kilo of",
-"ar": "كيلو ديال",
+"ar": "كيلو من",
 "pl": "",
 "theme": "shop",
 "pos": "x"
 },
 {
 "de": "a cup of",
-"ar": "كاس ديال",
+"ar": "كأس من",
 "pl": "",
 "theme": "shop",
 "pos": "x"
 },
 {
 "de": "in the morning",
-"ar": "فالصباح",
+"ar": "في الصباح",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -3438,28 +3438,28 @@
 },
 {
 "de": "at night",
-"ar": "فالليل",
+"ar": "في الليل",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "at the weekend",
-"ar": "فالويكاند",
+"ar": "في عطلة نهاية الأسبوع",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "in 2026",
-"ar": "فعام 2026",
+"ar": "في عام 2026",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "on Friday morning",
-"ar": "الجمعة فالصباح",
+"ar": "الجمعة في الصباح",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -3480,7 +3480,7 @@
 },
 {
 "de": "in front of",
-"ar": "قدّام",
+"ar": "أمام",
 "pl": "",
 "theme": "prep",
 "pos": "x"
@@ -3508,21 +3508,21 @@
 },
 {
 "de": "fitting room",
-"ar": "بيت القياس",
+"ar": "غرفة القياس",
 "pl": "fitting rooms",
 "theme": "clothes",
 "pos": "n"
 },
 {
 "de": "receipt",
-"ar": "الوصل",
+"ar": "الإيصال",
 "pl": "receipts",
 "theme": "shop",
 "pos": "n"
 },
 {
 "de": "cash",
-"ar": "كاش",
+"ar": "نقدا",
 "pl": "",
 "theme": "shop",
 "pos": "n"
@@ -3536,7 +3536,7 @@
 },
 {
 "de": "refund",
-"ar": "يرجع الفلوس",
+"ar": "يرجع النقود",
 "pl": "refunds",
 "theme": "shop",
 "pos": "v"
@@ -3550,7 +3550,7 @@
 },
 {
 "de": "broken",
-"ar": "مهرّس",
+"ar": "مكسور",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
@@ -3571,7 +3571,7 @@
 },
 {
 "de": "guarantee",
-"ar": "الضمانة",
+"ar": "الضمان",
 "pl": "guarantees",
 "theme": "shop",
 "pos": "n"
@@ -3592,7 +3592,7 @@
 },
 {
 "de": "return ticket",
-"ar": "تيكي ذهاب وإياب",
+"ar": "تذكرة ذهاب وإياب",
 "pl": "return tickets",
 "theme": "travel",
 "pos": "n"
@@ -3627,7 +3627,7 @@
 },
 {
 "de": "go straight on",
-"ar": "مشي نيشان",
+"ar": "امش مستقيما",
 "pl": "",
 "theme": "dir",
 "pos": "x"
@@ -3655,14 +3655,14 @@
 },
 {
 "de": "sore throat",
-"ar": "حلق موجع",
+"ar": "حلق مؤلم",
 "pl": "",
 "theme": "health",
 "pos": "n"
 },
 {
 "de": "temperature",
-"ar": "سخانة",
+"ar": "حمى",
 "pl": "",
 "theme": "health",
 "pos": "n"
@@ -3676,21 +3676,21 @@
 },
 {
 "de": "painkiller",
-"ar": "دوا ضد الألم",
+"ar": "دواء ضد الألم",
 "pl": "painkillers",
 "theme": "health",
 "pos": "n"
 },
 {
 "de": "take a message",
-"ar": "ياخد رسالة",
+"ar": "يأخذ رسالة",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "call back",
-"ar": "يعاود يعيّط",
+"ar": "يعاود الاتصال",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3732,7 +3732,7 @@
 },
 {
 "de": "how long",
-"ar": "شحال هادي",
+"ar": "منذ متى",
 "pl": "",
 "theme": "q",
 "pos": "x"
@@ -3746,7 +3746,7 @@
 },
 {
 "de": "so far",
-"ar": "حتى دابا",
+"ar": "حتى الآن",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -3760,14 +3760,14 @@
 },
 {
 "de": "have been waiting",
-"ar": "كنت كنتسنى (ومازال)",
+"ar": "كنت أنتظر (ومازال)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "all morning",
-"ar": "الصباح كامل",
+"ar": "الصباح كله",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -3788,77 +3788,77 @@
 },
 {
 "de": "had left",
-"ar": "كان مشى / خرج",
+"ar": "كان قد ذهب / خرج",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "had finished",
-"ar": "كان كمل",
+"ar": "كان قد انتهى",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "by the time",
-"ar": "حتى منين",
+"ar": "بحلول الوقت الذي",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "realise",
-"ar": "يفطن / يدرك",
+"ar": "يدرك / ينتبه",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "had never seen",
-"ar": "عمري ما شفت (قبل ديك اللحظة)",
+"ar": "لم أر (قبل تلك اللحظة)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "had been waiting",
-"ar": "كان كيتسنى",
+"ar": "كان ينتظر",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "nobody",
-"ar": "حتى واحد",
+"ar": "لا أحد",
 "pl": "",
 "theme": "people",
 "pos": "x"
 },
 {
 "de": "as soon as",
-"ar": "غير منين",
+"ar": "بمجرد أن",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "if",
-"ar": "إلا / واش",
+"ar": "إذا / إن",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "unless",
-"ar": "إلا ما",
+"ar": "إن لم",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "hurry",
-"ar": "يعجل",
+"ar": "يسرع",
 "pl": "",
 "theme": "verb",
 "pos": "v"
@@ -3879,7 +3879,7 @@
 },
 {
 "de": "would",
-"ar": "كنت غادي (شرط غير حقيقي)",
+"ar": "كنت سوف (شرط غير حقيقي)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3893,7 +3893,7 @@
 },
 {
 "de": "could",
-"ar": "كنت نقدر",
+"ar": "كنت أستطيع",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -3928,21 +3928,21 @@
 },
 {
 "de": "where",
-"ar": "فين (للبلاصة)",
+"ar": "أين (للمكان)",
 "pl": "",
 "theme": "q",
 "pos": "x"
 },
 {
 "de": "somebody",
-"ar": "شي واحد",
+"ar": "شخص ما",
 "pl": "",
 "theme": "people",
 "pos": "x"
 },
 {
 "de": "something",
-"ar": "شي حاجة",
+"ar": "شيء ما",
 "pl": "",
 "theme": "people",
 "pos": "x"
@@ -3956,21 +3956,21 @@
 },
 {
 "de": "whose",
-"ar": "اللي ديالو / ديالها",
+"ar": "الذي له / التي لها",
 "pl": "",
 "theme": "q",
 "pos": "x"
 },
 {
 "de": "my brother, who ...",
-"ar": "خويا، اللي ...",
+"ar": "أخي، الذي ...",
 "pl": "",
 "theme": "q",
 "pos": "x"
 },
 {
 "de": "which",
-"ar": "اللي (لجملة كاملة)",
+"ar": "الذي (لجملة كاملة)",
 "pl": "",
 "theme": "q",
 "pos": "x"
@@ -3984,7 +3984,7 @@
 },
 {
 "de": "extra information",
-"ar": "معلومة زايدة",
+"ar": "معلومة زائدة",
 "pl": "",
 "theme": "study",
 "pos": "n"
@@ -4019,14 +4019,14 @@
 },
 {
 "de": "the day before",
-"ar": "النهار اللي قبل",
+"ar": "اليوم السابق",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "the next day",
-"ar": "النهار اللي من بعد",
+"ar": "اليوم التالي",
 "pl": "",
 "theme": "time",
 "pos": "x"
@@ -4047,35 +4047,35 @@
 },
 {
 "de": "asked",
-"ar": "سول",
+"ar": "اسأل",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "wanted to know",
-"ar": "بغا يعرف",
+"ar": "يريد أن يعرف",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "whether",
-"ar": "واش (بديل if)",
+"ar": "هل (بديل if)",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "asked me to",
-"ar": "طلب مني ندير",
+"ar": "طلب مني أن أفعل",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "told me to",
-"ar": "قال ليا ندير",
+"ar": "قال لي أن أفعل",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4103,14 +4103,14 @@
 },
 {
 "de": "is made",
-"ar": "كيتصنع",
+"ar": "يُصنع",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "was built",
-"ar": "تبنى",
+"ar": "بُني",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4145,21 +4145,21 @@
 },
 {
 "de": "factory",
-"ar": "المعلمة",
+"ar": "المحل",
 "pl": "factories",
 "theme": "work",
 "pos": "n"
 },
 {
 "de": "must be",
-"ar": "خاصو يكون",
+"ar": "يجب أن يكون",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "can be",
-"ar": "يمكن يكون",
+"ar": "ربما يكون",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4173,7 +4173,7 @@
 },
 {
 "de": "has been",
-"ar": "تبنى / تعمر (حتى دابا)",
+"ar": "بُني / عُمّر (حتى الآن)",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4194,7 +4194,7 @@
 },
 {
 "de": "fill in",
-"ar": "يعمر",
+"ar": "يملأ",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4229,28 +4229,28 @@
 },
 {
 "de": "mind",
-"ar": "يفرق / يضايقو",
+"ar": "يزعج / يضايقه",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "to get",
-"ar": "باش يحصل",
+"ar": "لكي يحصل",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "in order to",
-"ar": "باش (رسمي)",
+"ar": "لكي (رسمي)",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "good at",
-"ar": "مزيان فـ",
+"ar": "جيد في",
 "pl": "",
 "theme": "adj",
 "pos": "x"
@@ -4264,28 +4264,28 @@
 },
 {
 "de": "instead of",
-"ar": "بدل ما",
+"ar": "بدلا من أن",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "make",
-"ar": "يخلي (بالزور)",
+"ar": "يجبر (بالقوة)",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "let",
-"ar": "يخلي (بالإذن)",
+"ar": "يسمح (بالإذن)",
 "pl": "",
 "theme": "verb",
 "pos": "v"
 },
 {
 "de": "afraid of",
-"ar": "خايف من",
+"ar": "خائف من",
 "pl": "",
 "theme": "adj",
 "pos": "x"
@@ -4306,14 +4306,14 @@
 },
 {
 "de": "pick up",
-"ar": "يدير / يجيب",
+"ar": "يفعل / يحضر",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "give up",
-"ar": "يحبس / يستسلم",
+"ar": "يتوقف / يستسلم",
 "pl": "",
 "theme": "verb",
 "pos": "x"
@@ -4348,7 +4348,7 @@
 },
 {
 "de": "check in",
-"ar": "يسجل (فالمطار / الفندق)",
+"ar": "يسجل (في المطار / الفندق)",
 "pl": "",
 "theme": "travel",
 "pos": "x"
@@ -4390,35 +4390,35 @@
 },
 {
 "de": "look forward to",
-"ar": "كتشوق لـ",
+"ar": "تتطلع إلى",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "in my opinion",
-"ar": "فنظري",
+"ar": "في نظري",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "it seems to me",
-"ar": "كيبان ليا",
+"ar": "يبدو لي",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "as far as I know",
-"ar": "على حساب ما نعرف",
+"ar": "على حد ما أعرف",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "I would say",
-"ar": "كنقول",
+"ar": "أقول",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4446,14 +4446,14 @@
 },
 {
 "de": "I see your point",
-"ar": "كنفهم الفكرة ديالك",
+"ar": "أفهم فكرتك",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "I'm not sure I agree",
-"ar": "ماشي متأكد بلي موافق",
+"ar": "لست متأكدا أنني أوافق",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4467,7 +4467,7 @@
 },
 {
 "de": "that's true",
-"ar": "هادا صحيح",
+"ar": "هذا صحيح",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4495,14 +4495,14 @@
 },
 {
 "de": "I'm afraid",
-"ar": "سمح ليا (تلطيف)",
+"ar": "عذرا (تلطيف)",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "not acceptable",
-"ar": "ما مقبولش",
+"ar": "غير مقبول",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4516,28 +4516,28 @@
 },
 {
 "de": "disappointed",
-"ar": "متحسر",
+"ar": "خائب",
 "pl": "",
 "theme": "adj",
 "pos": "adj"
 },
 {
 "de": "immediately",
-"ar": "دغيا",
+"ar": "فورا",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "would you consider",
-"ar": "واش كنتي غادي تفكر فـ",
+"ar": "هل تفكر في",
 "pl": "",
 "theme": "conn",
 "pos": "x"
 },
 {
 "de": "if you ... , we could ...",
-"ar": "إلا درت ... ، نقدرو ...",
+"ar": "إذا فعلت ... ، يمكننا ...",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4558,7 +4558,7 @@
 },
 {
 "de": "deadline",
-"ar": "آخر أجل",
+"ar": "الموعد النهائي",
 "pl": "deadlines",
 "theme": "work",
 "pos": "n"
@@ -4572,21 +4572,21 @@
 },
 {
 "de": "meet halfway",
-"ar": "نتلاقاو فنص الطريق",
+"ar": "نلتقي في منتصف الطريق",
 "pl": "",
 "theme": "verb",
 "pos": "x"
 },
 {
 "de": "Dear Sir or Madam",
-"ar": "إلى السيد أو السيدة (بلا اسم)",
+"ar": "إلى السيد أو السيدة (بدون اسم)",
 "pl": "",
 "theme": "work",
 "pos": "x"
 },
 {
 "de": "I am writing to",
-"ar": "كنكتب باش",
+"ar": "أكتب لكي",
 "pl": "",
 "theme": "work",
 "pos": "x"
@@ -4649,7 +4649,7 @@
 },
 {
 "de": "teamwork",
-"ar": "العمل فالجماعة",
+"ar": "العمل الجماعي",
 "pl": "",
 "theme": "work",
 "pos": "n"
@@ -4670,14 +4670,14 @@
 },
 {
 "de": "next",
-"ar": "من بعد",
+"ar": "بعد ذلك",
 "pl": "",
 "theme": "time",
 "pos": "x"
 },
 {
 "de": "once",
-"ar": "غير منين",
+"ar": "بمجرد أن",
 "pl": "",
 "theme": "conn",
 "pos": "x"
@@ -4698,14 +4698,14 @@
 },
 {
 "de": "machine",
-"ar": "ماكينة",
+"ar": "آلة",
 "pl": "machines",
 "theme": "work",
 "pos": "n"
 },
 {
 "de": "you won't believe",
-"ar": "ما غاديش تصدق",
+"ar": "لن تصدق",
 "pl": "",
 "theme": "conn",
 "pos": "x"

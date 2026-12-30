@@ -4,12 +4,12 @@
  "lessons": [
   {
    "id": "fr-a1-m08-l1",
-   "title": "على الطابلة: الماكلة",
+   "title": "على الطاولة: الطعام",
    "de": "À table",
    "minutes": 15,
    "goals": [
-    "تسمي الماكلة والمشروبات الأساسية",
-    "تستعمل du / de la / des للكمية بلا عدد",
+    "تسمي الطعام والمشروبات الأساسية",
+    "تستعمل du / de la / des للكمية غير المعدودة",
     "تنفي بالكمية: pas de"
    ],
    "vocab": [
@@ -18,28 +18,28 @@
      "ar": "الخبز",
      "pl": "les pains",
      "ex": "Je mange du pain le matin.",
-     "exAr": "كنأكل الخبز فالصباح."
+     "exAr": "آكل الخبز في الصباح."
     },
     {
      "de": "le lait",
      "ar": "الحليب",
      "pl": "les laits",
      "ex": "Un café au lait, s'il vous plaît.",
-     "exAr": "قهوة بالحليب عافاك."
+     "exAr": "قهوة بالحليب، من فضلك."
     },
     {
      "de": "l'eau",
      "ar": "الماء",
      "pl": "les eaux",
      "ex": "Je bois de l'eau.",
-     "exAr": "كنشرب الماء."
+     "exAr": "أشرب الماء."
     },
     {
      "de": "le thé",
      "ar": "أتاي",
      "pl": "les thés",
      "ex": "Le thé est chaud.",
-     "exAr": "أتاي سخون."
+     "exAr": "الشاي ساخن."
     },
     {
      "de": "le poisson",
@@ -53,7 +53,7 @@
      "ar": "اللحم",
      "pl": "les viandes",
      "ex": "Je ne mange pas de viande.",
-     "exAr": "ما كناكلش اللحم."
+     "exAr": "لا آكل اللحم."
     },
     {
      "de": "les légumes",
@@ -67,12 +67,12 @@
      "ar": "السكر",
      "pl": "les sucres",
      "ex": "Sans sucre, merci.",
-     "exAr": "بلا سكر، شكرا."
+     "exAr": "بدون سكر، شكراً."
     }
    ],
    "grammar": {
-    "title": "du, de la, des: الكمية بلا عدد",
-    "body": "منين كتهدر على ماكلة بلا عدد (شي حاجة من شي حاجة)، كتستعمل du مع المذكر، de la مع المؤنث، de l' قبل حرف صوتي، و des مع الجمع.",
+    "title": "du, de la, des: الكمية غير المعدودة",
+    "body": "عندما تتحدث عن طعام غير معدود (شيء من شيء)، تستعمل du مع المذكر، de la مع المؤنث، de l' قبل حرف صوتي، و des مع الجمع.",
     "table": {
      "cols": [
       "النوع",
@@ -107,19 +107,19 @@
       ]
      ]
     },
-    "tip": "من بعد النفي، du / de la / des كلهم كيوليو de: Je bois du thé → Je ne bois pas de thé. هادي قاعدة ثابتة، وكتستعمل بزاف فالماكلة.",
+    "tip": "بعد النفي، du / de la / des كلها تصبح de: Je bois du thé → Je ne bois pas de thé. هذه قاعدة ثابتة، وتُستعمل كثيراً في الطعام.",
     "examples": [
      {
       "de": "Je mange du pain et du fromage.",
-      "ar": "كنأكل الخبز والفرماج."
+      "ar": "آكل الخبز والجبن."
      },
      {
       "de": "Elle boit de l'eau.",
-      "ar": "هي كتشرب الماء."
+      "ar": "هي تشرب الماء."
      },
      {
       "de": "Nous ne mangeons pas de viande.",
-      "ar": "حنا ما كناكلوش اللحم."
+      "ar": "نحن لا نأكل اللحم."
      }
     ]
    },
@@ -127,7 +127,7 @@
     {
      "who": "Sara",
      "de": "Tu prends quoi pour le petit-déjeuner ?",
-     "ar": "شنو كتاخد فالفطور؟"
+     "ar": "ماذا تأخذ في الفطور؟"
     },
     {
      "who": "Amine",
@@ -142,17 +142,17 @@
     {
      "who": "Amine",
      "de": "Non, sans sucre. Et toi ?",
-     "ar": "لا، بلا سكر. ونتي؟"
+     "ar": "لا، بدون سكر. وأنتِ؟"
     },
     {
      "who": "Sara",
      "de": "Moi, je mange des fruits et je bois de l'eau.",
-     "ar": "أنا كناكل الفواكه وكنشرب الماء."
+     "ar": "أنا آكل الفواكه وأشرب الماء."
     },
     {
      "who": "Amine",
      "de": "C'est bon pour la santé !",
-     "ar": "هادا مزيان للصحة!"
+     "ar": "هذا جيد للصحة!"
     }
    ],
    "exercises": [
@@ -175,7 +175,7 @@
     },
     {
      "type": "mcq",
-     "q": "من بعد النفي «du» كيولي:",
+     "q": "بعد النفي «du» يصبح:",
      "opts": [
       "du",
       "de",
@@ -186,13 +186,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: ما كناكلش اللحم.",
+     "q": "رتّب: لا آكل اللحم.",
      "a": "Je ne mange pas de viande.",
      "why": "ne + mange + pas de + viande."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو كيشرب؟",
+     "q": "استمع واختر: ماذا يشرب؟",
      "say": "Je bois de l'eau.",
      "opts": [
       "أتاي",
@@ -206,7 +206,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«les légumes» كتعني:",
+     "q": "«les légumes» تعني:",
      "opts": [
       "الفواكه",
       "الخضرة",
@@ -228,14 +228,14 @@
     },
     {
      "type": "mcq",
-     "q": "«Sans sucre» كتعني:",
+     "q": "«Sans sucre» تعني:",
      "opts": [
       "بالسكر",
-      "بلا سكر",
-      "شوية سكر"
+      "بدون سكر",
+      "قليل من السكر"
      ],
      "a": 1,
-     "why": "sans = بلا."
+     "why": "sans = بدون."
     }
    ]
   },
@@ -245,8 +245,8 @@
    "de": "Au restaurant",
    "minutes": 16,
    "goals": [
-    "تطلب ماكلة بأدب بـ je voudrais",
-    "تطلب الطابلة والفاتورة",
+    "تطلب طعام بأدب بـ je voudrais",
+    "تطلب الطاولة والفاتورة",
     "تسول على الثمن وتخلص"
    ],
    "vocab": [
@@ -255,61 +255,61 @@
      "ar": "المنيو",
      "pl": "les menus",
      "ex": "Le menu, s'il vous plaît.",
-     "exAr": "المنيو عافاك."
+     "exAr": "المنيو، من فضلك."
     },
     {
      "de": "une table pour deux",
-     "ar": "طابلة لجوج",
+     "ar": "طاولة لشخصين",
      "pl": "",
      "ex": "Une table pour deux, s'il vous plaît.",
-     "exAr": "طابلة لجوج عافاك."
+     "exAr": "طاولة لشخصين، من فضلك."
     },
     {
      "de": "je voudrais",
-     "ar": "بغيت (بأدب)",
+     "ar": "أريد (بصيغة مؤدبة)",
      "pl": "",
      "ex": "Je voudrais un poisson.",
-     "exAr": "بغيت حوتة."
+     "exAr": "أريد سمكة."
     },
     {
      "de": "un plat",
      "ar": "طبق",
      "pl": "des plats",
      "ex": "Quel est le plat du jour ?",
-     "exAr": "شنو هو طبق اليوم؟"
+     "exAr": "ما طبق اليوم؟"
     },
     {
      "de": "une boisson",
      "ar": "مشروب",
      "pl": "des boissons",
      "ex": "Une boisson fraîche, s'il vous plaît.",
-     "exAr": "مشروب بارد عافاك."
+     "exAr": "مشروب بارد، من فضلك."
     },
     {
      "de": "l'addition",
      "ar": "الفاتورة",
      "pl": "les additions",
      "ex": "L'addition, s'il vous plaît.",
-     "exAr": "الفاتورة عافاك."
+     "exAr": "الفاتورة، من فضلك."
     },
     {
      "de": "c'est combien",
-     "ar": "بشحال",
+     "ar": "بكم",
      "pl": "",
      "ex": "C'est combien, le menu ?",
-     "exAr": "بشحال المنيو؟"
+     "exAr": "بكم المنيو؟"
     },
     {
      "de": "sans",
-     "ar": "بلا",
+     "ar": "بدون",
      "pl": "",
      "ex": "Un thé sans sucre.",
-     "exAr": "أتاي بلا سكر."
+     "exAr": "شاي بدون سكر."
     }
    ],
    "grammar": {
-    "title": "كيفاش تطلب فالريستو",
-    "body": "فالريستو كتستعمل je voudrais (بغيت) — هي أكثر أدب من je veux. وكتزيد s'il vous plaît. باش تسول على الطبق ديال اليوم: Quel est le plat du jour ? وفالأخير: L'addition, s'il vous plaît.",
+    "title": "كيف تطلب في المطعم",
+    "body": "في المطعم تستعمل je voudrais (أريد) — وهي أكثر أدباً من je veux. وتضيف s'il vous plaît. لتسأل عن طبق اليوم: Quel est le plat du jour ? وفي الآخر: L'addition, s'il vous plaît.",
     "table": {
      "cols": [
       "الحاجة",
@@ -317,7 +317,7 @@
      ],
      "rows": [
       [
-       "طابلة",
+       "طاولة",
        "Une table pour deux, s'il vous plaît."
       ],
       [
@@ -329,7 +329,7 @@
        "Une boisson fraîche, s'il vous plaît."
       ],
       [
-       "بلا حاجة",
+       "بدون",
        "Sans sucre / sans glace"
       ],
       [
@@ -338,19 +338,19 @@
       ]
      ]
     },
-    "tip": "je voudrais كتجي مع اسم ولا مع فعل فالمصدر: Je voudrais un café / Je voudrais payer. ما تقولش «je veux» مع الويتر — كتسمع قاسحة شوية.",
+    "tip": "je voudrais تأتي مع اسم أو مع فعل في المصدر: Je voudrais un café / Je voudrais payer. لا تقل «je veux» مع النادل — تُسمع قاسية قليلاً.",
     "examples": [
      {
       "de": "Je voudrais une table pour deux.",
-      "ar": "بغيت طابلة لجوج."
+      "ar": "أريد طاولة لشخصين."
      },
      {
       "de": "L'addition, s'il vous plaît.",
-      "ar": "الفاتورة عافاك."
+      "ar": "الفاتورة، من فضلك."
      },
      {
       "de": "C'est combien ?",
-      "ar": "بشحال؟"
+      "ar": "بكم؟"
      }
     ]
    },
@@ -358,38 +358,38 @@
     {
      "who": "Serveur",
      "de": "Bonsoir, une table pour combien de personnes ?",
-     "ar": "مسا الخير، طابلة لشحال من واحد؟"
+     "ar": "مساء الخير، طاولة لكم شخصاً؟"
     },
     {
      "who": "Amine",
      "de": "Une table pour deux, s'il vous plaît.",
-     "ar": "طابلة لجوج عافاك."
+     "ar": "طاولة لشخصين، من فضلك."
     },
     {
      "who": "Serveur",
      "de": "Voilà le menu. Vous désirez ?",
-     "ar": "هاك المنيو. شنو بغيتو؟"
+     "ar": "ها هو المنيو. ماذا تريدون؟"
     },
     {
      "who": "Amine",
      "de": "Je voudrais le poisson et une boisson fraîche.",
-     "ar": "بغيت الحوتة ومشروب بارد."
+     "ar": "أريد السمكة ومشروباً بارداً."
     },
     {
      "who": "Serveur",
      "de": "Très bien. Et pour finir ?",
-     "ar": "مزيان. وللنهاية؟"
+     "ar": "جيد. وفي الختام؟"
     },
     {
      "who": "Amine",
      "de": "L'addition, s'il vous plaît. C'est combien ?",
-     "ar": "الفاتورة عافاك. بشحال؟"
+     "ar": "الفاتورة، من فضلك. بكم؟"
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "باش تطلب بأدب كتستعمل:",
+     "q": "لتطلب بأدب تستعمل:",
      "opts": [
       "je veux",
       "je voudrais",
@@ -406,27 +406,27 @@
     },
     {
      "type": "mcq",
-     "q": "«une table pour deux» كتعني:",
+     "q": "«une table pour deux» تعني:",
      "opts": [
-      "طابلة لكبيرة",
-      "طابلة لجوج",
-      "طابلة فارغة"
+      "الطاولة الكبيرة",
+      "طاولة لشخصين",
+      "طاولة فارغة"
      ],
      "a": 1,
      "why": "pour deux = لجوج."
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت الحوتة.",
+     "q": "رتّب: أريد السمكة.",
      "a": "Je voudrais le poisson.",
      "why": "je voudrais + le poisson."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو طلب؟",
+     "q": "استمع واختر: ماذا طلب؟",
      "say": "Je voudrais une boisson fraîche.",
      "opts": [
-      "ماكلة",
+      "طعام",
       "مشروب",
       "فاتورة"
      ],
@@ -437,7 +437,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«le plat du jour» كتعني:",
+     "q": "«le plat du jour» تعني:",
      "opts": [
       "المنيو",
       "طبق اليوم",
@@ -448,18 +448,18 @@
     },
     {
      "type": "mcq",
-     "q": "«sans glace» كتعني:",
+     "q": "«sans glace» تعني:",
      "opts": [
       "بالثلج",
-      "بلا ثلج",
+      "بدون ثلج",
       "بالسكر"
      ],
      "a": 1,
-     "why": "sans = بلا."
+     "why": "sans = بدون."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة مؤدبة أكثر؟",
+     "q": "أي جملة مؤدبة أكثر؟",
      "opts": [
       "Je veux un café.",
       "Je voudrais un café, s'il vous plaît.",

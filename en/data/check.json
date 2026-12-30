@@ -2,30 +2,30 @@
  "id": "en-a1-check",
  "title": "تقييم A1 · الإنجليزية",
  "sub": "A1 · CHECK",
- "desc": "تقييم قصير كيقيس السمع والقراءة والقواعد والكتابة. ماشي امتحان رسمي، وما كاينش نجاح ورسوب.",
- "intro": "هادا تقييم داخلي ديال ألمانيتي على محتوى الإنجليزية A1. كل جواب كيتصحح ديركت مع الشرح، والكتابة والمحادثة كتقارنهم بنموذج جواب.",
+ "desc": "تقييم قصير يقيس السمع والقراءة والقواعد والكتابة. ليس امتحانا رسميا، ولا يوجد نجاح ورسوب.",
+ "intro": "هذا تقييم داخلي من ألمانيتي لمحتوى الإنجليزية A1. كل جواب يُصحح مباشرة مع الشرح، والكتابة والمحادثة تقارنهما بنموذج جواب.",
  "duration": 25,
- "notice": "التقييم ماشي امتحان معتمد. ما كاينش شهادة، وما كاينش نجاح ورسوب: النتيجة كتوريك فين نتا واجد وفين خاصك تمرين.",
+ "notice": "التقييم ليس امتحانا معتمدا. لا توجد شهادة، ولا يوجد نجاح ورسوب: النتيجة تريك أين أنت مستعد وأين تحتاج إلى تمرين.",
  "bands": [
   {
    "min": 85,
-   "label": "واجد بزاف",
-   "text": "السمع والقراءة والقواعد كلهم مزيانين. دوز لـ A2 منين تتفتح، ودابا راجع البطاقات باش ما تنساش."
+   "label": "مستعد جدا",
+   "text": "السمع والقراءة والقواعد كلها جيدة. انتقل إلى A2 عندما تُفتح، والآن راجع البطاقات حتى لا تنسى."
   },
   {
    "min": 65,
-   "label": "واجد",
-   "text": "الأساسيات واقفين. بقا ليك تمرين فالجزء اللي جبت فيه أقل نقطة، ودير الدرس ديالو مرة أخرى."
+   "label": "مستعد",
+   "text": "الأساسيات راسخة. بقي لك تمرين في الجزء الذي حصلت فيه على أقل نقطة، وأعد درسه مرة أخرى."
   },
   {
    "min": 45,
-   "label": "فالطريق",
-   "text": "فاهم الأساسيات ولكن كاين ثغرات. عاود الوحدات اللي فيها القواعد اللي غلطتي فيها، وراجع 10 كلمات كل نهار."
+   "label": "في الطريق",
+   "text": "تفهم الأساسيات ولكن توجد ثغرات. أعد الوحدات التي فيها القواعد التي أخطأت فيها، وراجع 10 كلمات كل يوم."
   },
   {
    "min": 0,
-   "label": "خاصك تعاود",
-   "text": "ما كفاش بعد. رجع للوحدات 1 حتى 5، ودير درس كل نهار، ومن بعد عاود هاد التقييم."
+   "label": "عليك أن تعاود",
+   "text": "لم يكف بعد. عد إلى الوحدات 1 حتى 5، وادرس كل يوم، ثم أعد هذا التقييم."
   }
  ],
  "parts": [
@@ -33,73 +33,73 @@
    "id": "listen",
    "name": "Listening",
    "type": "listen",
-   "intro": "غادي تسمع جملة وتختار المعنى. قرا الاختيارات قبل ما تسمع.",
+   "intro": "ستسمع جملة وتختار المعنى. اقرأ الاختيارات قبل أن تسمع.",
    "questions": [
     {
      "say": "Good morning, my name is Sara.",
-     "q": "شنو قالت فالبداية؟",
+     "q": "ماذا قالت في البداية؟",
      "opts": [
-      "مسا الخير",
+      "مساء الخير",
       "صباح الخير",
-      "بالسلامة"
+      "إلى اللقاء"
      ],
      "a": 1,
      "why": "Good morning = صباح الخير."
     },
     {
      "say": "I live in a small flat near the station.",
-     "q": "فين كتسكن؟",
+     "q": "أين تسكن؟",
      "opts": [
-      "فدار كبيرة قريب من السوق",
-      "فأبارتمان صغير قريب من المحطة",
-      "فلوطيل حدا البنكة"
+      "في منزل كبير قريب من السوق",
+      "في شقة صغيرة قريبة من المحطة",
+      "في فندق بجانب البنك"
      ],
      "a": 1,
-     "why": "small flat = أبارتمان صغير، near the station = قريب من المحطة."
+     "why": "small flat = شقة صغيرة، near the station = قريب من المحطة."
     },
     {
      "say": "Can I have the bill, please?",
-     "q": "شنو بغا؟",
+     "q": "ماذا أراد؟",
      "opts": [
-      "المنيو",
-      "الحساب",
+      "قائمة الطعام",
+      "الفاتورة",
       "الطاولة"
      ],
      "a": 1,
-     "why": "the bill = الحساب."
+     "why": "the bill = الفاتورة."
     },
     {
      "say": "The train leaves at half past eight.",
-     "q": "فوقتاش كيخرج الطرين؟",
+     "q": "في أي وقت يخرج القطار؟",
      "opts": [
       "8:00",
       "8:30",
       "9:30"
      ],
      "a": 1,
-     "why": "half past eight = الثمانية والنص = 8:30."
+     "why": "half past eight = الثامنة والنصف = 8:30."
     },
     {
      "say": "I have a headache and I feel sick.",
-     "q": "شنو كيوجعو؟",
+     "q": "ماذا يؤلمه؟",
      "opts": [
-      "كرشو",
-      "راسو",
-      "سنّو"
+      "بطنه",
+      "رأسه",
+      "سنه"
      ],
      "a": 1,
-     "why": "headache = وجع الراس."
+     "why": "headache = ألم الرأس."
     },
     {
      "say": "I'd like to make an appointment for Monday.",
-     "q": "شنو بغا يدير؟",
+     "q": "ماذا أراد أن يفعل؟",
      "opts": [
       "موعد نهار الاثنين",
-      "تذكرة للطرين",
-      "طلب فالمطعم"
+      "تذكرة للقطار",
+      "طلب في المطعم"
      ],
      "a": 0,
-     "why": "make an appointment = ياخد موعد."
+     "why": "make an appointment = يأخذ موعدا."
     }
    ]
   },
@@ -107,24 +107,24 @@
    "id": "read",
    "name": "Reading",
    "type": "mcq",
-   "intro": "قرا النص القصير وجاوب على الأسئلة.",
+   "intro": "اقرأ النص القصير وأجب عن الأسئلة.",
    "questions": [
     {
      "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. The hotel is cheap and very clean. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
-     "q": "فين كاين يوسف؟",
+     "q": "أين يوسف؟",
      "opts": [
-      "فمكناس",
-      "ففاس",
-      "فالرباط"
+      "في مكناس",
+      "في فاس",
+      "في الرباط"
      ],
      "a": 1,
-     "why": "I am in Fez = أنا ففاس."
+     "why": "I am in Fez = أنا في فاس."
     },
     {
      "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. The hotel is cheap and very clean. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
-     "q": "كيفاش هو اللوطيل؟",
+     "q": "كيف هو الفندق؟",
      "opts": [
-      "غالي ومزيان",
+      "غال وجيد",
       "رخيص ونقي",
       "كبير وبعيد"
      ],
@@ -133,43 +133,43 @@
     },
     {
      "text": "Hi Karim,\nI am in Fez with my brother. We are in a small hotel next to the old city. Yesterday we visited the market and I bought a gift for my mother. We come back on Sunday evening.\nSee you,\nYoussef",
-     "q": "شنو شرا يوسف؟",
+     "q": "ماذا اشترى يوسف؟",
      "opts": [
       "تذكرة",
       "هدية لأمه",
-      "تيليفون"
+      "هاتف"
      ],
      "a": 1,
      "why": "a gift for my mother = هدية لأمه."
     },
     {
      "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
-     "q": "شنو الخدمة اللي كيقلبو عليها؟",
+     "q": "ما العمل الذي يبحثون عنه؟",
      "opts": [
-      "بياع فحانوت",
-      "سواق طاكسي",
+      "بائع في متجر",
+      "سائق سيارة أجرة",
       "مهندس"
      ],
      "a": 0,
-     "why": "shop assistant = بياع فحانوت."
+     "why": "shop assistant = بائع في متجر."
     },
     {
      "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
-     "q": "فوقتاش كتبدا الخدمة؟",
+     "q": "في أي وقت يبدأ العمل؟",
      "opts": [
-      "فالثمانية",
-      "فالتسعة",
-      "فالستة"
+      "في الثامنة",
+      "في التاسعة",
+      "في السادسة"
      ],
      "a": 1,
-     "why": "starts at nine = كتبدا فالتسعة."
+     "why": "starts at nine = تبدأ في التاسعة."
     },
     {
      "text": "WORK WITH US\nWe need a shop assistant for a small shop in the centre. The work starts at nine and finishes at six. The salary is good. You speak Arabic and a little English. Call 06 12 34 56 78.",
-     "q": "شنو خاصك تهدر؟",
+     "q": "ما الذي عليك أن تقوله؟",
      "opts": [
-      "غير العربية",
-      "العربية وشوية إنجليزية",
+      "بالعربية فقط",
+      "العربية وقليل من الإنجليزية",
       "الإنجليزية والفرنسية"
      ],
      "a": 1,
@@ -181,7 +181,7 @@
    "id": "use",
    "name": "Grammar and vocabulary",
    "type": "mcq",
-   "intro": "اختار الكلمة الصحيحة. شوف الفعل والوقت قبل ما تجاوب.",
+   "intro": "اختر الكلمة الصحيحة. انظر إلى الفعل والوقت قبل أن تجيب.",
    "questions": [
     {
      "q": "⁦„She ___ in a bank.“⁩",
@@ -241,7 +241,7 @@
       "—"
      ],
      "a": 0,
-     "why": "a coffee = كاس قهوة."
+     "why": "a coffee = كأس قهوة."
     },
     {
      "q": "⁦„My brother ___ got two children.“⁩",
@@ -261,7 +261,7 @@
       "⁦twice times⁩"
      ],
      "a": 0,
-     "why": "twice a day = جوج مرات فالنهار."
+     "why": "twice a day = مرتين في اليوم."
     }
    ]
   },
@@ -269,18 +269,18 @@
    "id": "write",
    "name": "Writing",
    "type": "write",
-   "intro": "كتب جمل قصيرة وصحيحة. من بعد قارن مع النموذج، وما تحاولش تكتب جمل طويلة بزاف.",
+   "intro": "اكتب جملا قصيرة وصحيحة. ثم قارن مع النموذج، ولا تحاول كتابة جمل طويلة جدا.",
    "tasks": [
     {
      "id": "w1",
-     "title": "عرف على راسك",
-     "prompt": "كتب 5 جمل: سميتك، منين نتا، فين كتسكن، شنو كتخدم، وشنو كيعجبك.",
+     "title": "عرف بنفسك",
+     "prompt": "اكتب 5 جمل: اسمك، من أين أنت، أين تسكن، ماذا تعمل، وما يعجبك.",
      "model": "My name is Youssef. I am from Morocco. I live in Meknes. I work in a small shop. I like football and I study English."
     },
     {
      "id": "w2",
      "title": "موعد",
-     "prompt": "كتب رسالة قصيرة (3 ولا 4 جمل) لواحد: بغيت تبدل الموعد ديالك من الاثنين للجمعة.",
+     "prompt": "اكتب رسالة قصيرة (3 أو 4 جمل) لشخص: أريد أن أغير موعدك من الاثنين إلى الجمعة.",
      "model": "Hello Anna, I am sorry. I am busy on Monday. Can we meet on Friday at ten o'clock? Thank you. Youssef."
     }
    ]
@@ -289,18 +289,18 @@
    "id": "speak",
    "name": "Speaking",
    "type": "speak",
-   "intro": "سمع النموذج، ومن بعد عاود بصوتك. سجل راسك فالتيليفون وقارن.",
+   "intro": "اسمع النموذج، ثم أعد بصوتك. سجل نفسك في الهاتف وقارن.",
    "tasks": [
     {
      "id": "s1",
      "title": "حوار قصير",
-     "prompt": "عرف على راسك فالحوار: سلام، الاسم، منين نتا، وشنو كتخدم.",
+     "prompt": "عرف بنفسك في الحوار: السلام، الاسم، من أين أنت، وماذا تعمل.",
      "model": "Hello! My name is Youssef. I am from Morocco and I live in Meknes. I work in a shop."
     },
     {
      "id": "s2",
-     "title": "طلب فالمطعم",
-     "prompt": "طلب ماكلة ومشروب فالمطعم، ومن بعد طلب الحساب.",
+     "title": "طلب في المطعم",
+     "prompt": "تطلب طعاما وشرابا في المطعم، ثم تطلب الفاتورة.",
      "model": "Good evening. A table for one, please. I'd like the chicken salad and a glass of water. Can I have the bill, please?"
     }
    ]

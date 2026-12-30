@@ -9,7 +9,7 @@
    "minutes": 15,
    "goals": [
     "تسمّي الوجبات والأكلات اليومية",
-    "تقول شنو كيعجبك وشنو ما كيعجبكش",
+    "تقول ما يعجبك وما لا يعجبك",
     "تطلب بـ I would like … بشكل مؤدب"
    ],
    "vocab": [
@@ -18,61 +18,61 @@
      "ar": "الفطور",
      "pl": "breakfasts",
      "ex": "I have breakfast at seven.",
-     "exAr": "كنفطر فسبعة."
+     "exAr": "أتناول الفطور في السابعة."
     },
     {
      "de": "lunch",
-     "ar": "الغدا",
+     "ar": "الغداء",
      "pl": "lunches",
      "ex": "We have lunch at one o'clock.",
-     "exAr": "كنتغدا فواحدة."
+     "exAr": "أتغدى في الواحدة."
     },
     {
      "de": "dinner",
-     "ar": "العشا",
+     "ar": "العشاء",
      "pl": "dinners",
      "ex": "Dinner is at eight in the evening.",
-     "exAr": "العشا فالثمانية ديال الليل."
+     "exAr": "العشاء في الثامنة مساء."
     },
     {
      "de": "chicken",
      "ar": "الدجاج",
      "pl": "",
      "ex": "I would like chicken and rice.",
-     "exAr": "بغيت دجاج ورز."
+     "exAr": "أريد دجاجا وأرزا."
     },
     {
      "de": "rice",
-     "ar": "الرز",
+     "ar": "الأرز",
      "pl": "",
      "ex": "Do you have rice?",
-     "exAr": "واش عندكم الرز؟"
+     "exAr": "هل لديكم الأرز؟"
     },
     {
      "de": "salad",
      "ar": "السلطة",
      "pl": "salads",
      "ex": "A small salad, please.",
-     "exAr": "سلطة صغيرة عافاك."
+     "exAr": "سلطة صغيرة من فضلك."
     },
     {
      "de": "hungry",
-     "ar": "جيعان",
+     "ar": "جائع",
      "pl": "",
      "ex": "I am very hungry.",
-     "exAr": "أنا جيعان بزاف."
+     "exAr": "أنا جائع جدا."
     },
     {
      "de": "thirsty",
      "ar": "عطشان",
      "pl": "",
      "ex": "Are you thirsty? Drink some water.",
-     "exAr": "واش نتا عطشان؟ شرب شي ماء."
+     "exAr": "هل أنت عطشان؟ اشرب بعض الماء."
     }
    ],
    "grammar": {
     "title": "like / love / hate و I would like",
-    "body": "باش تقول شنو كيعجبك: I like tea. I love fish. I don't like coffee. و I hate … = كنكره. ولكن منين كتطلب فقهوة ولا فمطعم، ما تقولش I want، قول I would like (ولا I'd like): I would like a coffee, please. هادي أكثر أدب.",
+    "body": "لتقول ما يعجبك: I like tea. I love fish. I don't like coffee. و I hate … = أكره. ولكن عندما تطلب في مقهى أو مطعم، لا تقل I want، بل قل I would like (أو I'd like): I would like a coffee, please. هذه أكثر أدبا.",
     "table": {
      "cols": [
       "التركيب",
@@ -82,35 +82,35 @@
      "rows": [
       [
        "I like + اسم",
-       "كيعجبني",
+       "يعجبني",
        "I like tea."
       ],
       [
        "I don't like + اسم",
-       "ما كيعجبنيش",
+       "لا يعجبني",
        "I don't like coffee."
       ],
       [
        "I love / I hate",
-       "كنموت على / كنكره",
+       "أحب كثيرا / أكره",
        "I love fish. I hate onions."
       ],
       [
        "I would like (I'd like) + اسم",
-       "بغيت (بأدب)",
+       "أريد (بأدب)",
        "I'd like a coffee, please."
       ]
      ]
     },
-    "tip": "I'd like = I would like، ولكن I like = كيعجبني. جوج جمل متشابهين فالشكل، مختلفين فالمعنى: I like tea (كيعجبني الأتاي) / I'd like tea (بغيت أتاي دابا).",
+    "tip": "I'd like = I would like، ولكن I like = يعجبني. جملتان متشابهتان في الشكل، مختلفتان في المعنى: I like tea (يعجبني الشاي) / I'd like tea (أريد شايا الآن).",
     "examples": [
      {
       "de": "I am hungry. I'd like a sandwich.",
-      "ar": "أنا جيعان. بغيت ساندويتش."
+      "ar": "أنا جائع. أريد شطيرة."
      },
      {
       "de": "I don't like coffee, but I love tea.",
-      "ar": "ما كيعجبنيش القهوة، ولكن كنموت على الأتاي."
+      "ar": "لا تعجبني القهوة، ولكنني أحب الشاي كثيرا."
      }
     ]
    },
@@ -118,32 +118,32 @@
     {
      "who": "Anna",
      "de": "Are you hungry?",
-     "ar": "واش نتا جيعان؟"
+     "ar": "هل أنت جائع؟"
     },
     {
      "who": "Youssef",
      "de": "Yes, very hungry. I didn't have lunch.",
-     "ar": "إيه، جيعان بزاف. ما تغديتش."
+     "ar": "نعم، جائع جدا. لم أتغد."
     },
     {
      "who": "Anna",
      "de": "There is a good cafe near here. Do you like chicken?",
-     "ar": "كاينة قهوة زوينة قريب من هنا. واش كيعجبك الدجاج؟"
+     "ar": "يوجد مقهى جيد قريب من هنا. هل يعجبك الدجاج؟"
     },
     {
      "who": "Youssef",
      "de": "Yes, I love chicken with rice.",
-     "ar": "إيه، كنموت على الدجاج بالرز."
+     "ar": "نعم، أحب الدجاج بالأرز كثيرا."
     },
     {
      "who": "Anna",
      "de": "Perfect. And what would you like to drink?",
-     "ar": "زوين. وشنو بغيت تشرب؟"
+     "ar": "ممتاز. وماذا تريد أن تشرب؟"
     },
     {
      "who": "Youssef",
      "de": "I'd like a mint tea, please.",
-     "ar": "بغيت أتاي بالنعنع عافاك."
+     "ar": "أريد شايا بالنعناع من فضلك."
     }
    ],
    "exercises": [
@@ -156,45 +156,45 @@
       "⁦do⁩"
      ],
      "a": 0,
-     "why": "I would like = بغيت بأدب."
+     "why": "I would like = أريد بأدب."
     },
     {
      "type": "fill",
-     "q": "⁦I am very ___. I want to eat. (⁩جيعان)",
+     "q": "⁦⁦I am very ___. I want to eat. (⁩جائع)",
      "a": "hungry",
-     "why": "hungry = جيعان."
+     "why": "hungry = جائع."
     },
     {
      "type": "mcq",
-     "q": "⁦„I don't ___ coffee.“ (⁩ما كيعجبنيش)",
+     "q": "⁦⁦„I don't ___ coffee.“ (⁩لا يعجبني)",
      "opts": [
       "⁦like⁩",
       "⁦would like⁩",
       "⁦likes⁩"
      ],
      "a": 0,
-     "why": "like = كيعجبني، والنفي بـ don't."
+     "why": "like = يعجبني، والنفي بـ don't."
     },
     {
      "type": "fill",
-     "q": "⁦We have ___ at one o'clock. (⁩الغدا)",
+     "q": "⁦⁦We have ___ at one o'clock. (⁩الغداء)",
      "a": "lunch",
-     "why": "lunch = الغدا."
+     "why": "lunch = الغداء."
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت دجاج ورز عافاك.",
+     "q": "رتّب: أريد دجاجا وأرزا من فضلك.",
      "a": "I would like chicken and rice, please.",
      "why": "I would like + الأكل + please."
     },
     {
      "type": "listen",
-     "q": "سمع واختار شنو طلب",
+     "q": "اسمع واختر ماذا طلب",
      "say": "I'd like a small salad and a bottle of water.",
      "opts": [
       "سلطة صغيرة وقنينة ماء",
-      "دجاج ورز وأتاي",
-      "قهوة وساندويتش"
+      "دجاج وأرز وشاي",
+      "قهوة وشطيرة"
      ],
      "a": 0,
      "why": "salad = سلطة، bottle of water = قنينة ماء."
@@ -210,7 +210,7 @@
       "⁦don't like⁩"
      ],
      "a": 1,
-     "why": "love = كنموت على."
+     "why": "love = أحب كثيرا."
     },
     {
      "type": "mcq",
@@ -232,81 +232,81 @@
       "—"
      ],
      "a": 0,
-     "why": "a tea = كاس أتاي."
+     "why": "a tea = كأس شاي."
     }
    ]
   },
   {
    "id": "en-a1-m07-l2",
-   "title": "فالمطعم",
+   "title": "في المطعم",
    "de": "Can I have the bill, please?",
    "minutes": 15,
    "goals": [
-    "تطلب فالمطعم بـ Can I have …?",
-    "تسأل على الحساب وتخلص",
-    "تفهم أسئلة الويتر البسيطة"
+    "تطلب في المطعم بـ Can I have …?",
+    "تسأل عن الفاتورة وتدفع",
+    "تفهم أسئلة النادل البسيطة"
    ],
    "vocab": [
     {
      "de": "menu",
-     "ar": "المنيو / القائمة",
+     "ar": "قائمة الطعام / القائمة",
      "pl": "menus",
      "ex": "Can I see the menu, please?",
-     "exAr": "واش نقدر نشوف المنيو عافاك؟"
+     "exAr": "هل يمكنني أن أرى قائمة الطعام من فضلك؟"
     },
     {
      "de": "order",
      "ar": "يطلب / الطلب",
      "pl": "orders",
      "ex": "Are you ready to order?",
-     "exAr": "واش واجد باش تطلب؟"
+     "exAr": "هل أنت مستعد لتطلب؟"
     },
     {
      "de": "bill",
-     "ar": "الحساب",
+     "ar": "الفاتورة",
      "pl": "bills",
      "ex": "Can I have the bill, please?",
-     "exAr": "واش نقدر ناخد الحساب عافاك؟"
+     "exAr": "هل يمكنني أن آخذ الفاتورة من فضلك؟"
     },
     {
      "de": "waiter",
-     "ar": "الويتر / الخدّام",
+     "ar": "النادل / الخادم",
      "pl": "waiters",
      "ex": "The waiter is very friendly.",
-     "exAr": "الويتر ودود بزاف."
+     "exAr": "النادل ودود جدا."
     },
     {
      "de": "table",
      "ar": "الطاولة",
      "pl": "tables",
      "ex": "A table for two, please.",
-     "exAr": "طاولة لجوج عافاك."
+     "exAr": "طاولة لشخصين من فضلك."
     },
     {
      "de": "drink",
      "ar": "يشرب / مشروب",
      "pl": "drinks",
      "ex": "What would you like to drink?",
-     "exAr": "شنو بغيت تشرب؟"
+     "exAr": "ماذا تريد أن تشرب؟"
     },
     {
      "de": "tip",
      "ar": "البقشيش",
      "pl": "tips",
      "ex": "The tip is not in the bill.",
-     "exAr": "البقشيش ماشي فالحساب."
+     "exAr": "البقشيش ليس في الفاتورة."
     },
     {
      "de": "delicious",
-     "ar": "بنين",
+     "ar": "لذيذ",
      "pl": "",
      "ex": "The food is delicious!",
-     "exAr": "الماكلة بنينة!"
+     "exAr": "الطعام لذيذ!"
     }
    ],
    "grammar": {
-    "title": "Can I have …? و الطلب المؤدب",
-    "body": "فالمطعم كتستعمل Can I have …? باش تطلب: Can I have a table for two? / Can I have the menu? و Can I have the bill, please? هي جملة الخلاص. وما تنساش please فآخر الجملة، راه كيبدل النبرة كاملة.",
+    "title": "Can I have …? والطلب المؤدب",
+    "body": "في المطعم تستعمل Can I have …? لتطلب: Can I have a table for two? / Can I have the menu? و Can I have the bill, please? هي جملة الدفع. ولا تنس please في آخر الجملة، فهي تغير النبرة تماما.",
     "table": {
      "cols": [
       "الجملة",
@@ -316,35 +316,35 @@
      "rows": [
       [
        "Can I have the menu?",
-       "عطيني المنيو",
+       "أعطني قائمة الطعام",
        "طلب مؤدب"
       ],
       [
        "A table for two, please.",
-       "طاولة لجوج",
+       "طاولة لشخصين",
        "بلا فعل"
       ],
       [
        "I'd like the chicken, please.",
-       "بغيت الدجاج",
+       "أريد الدجاج",
        "طلب أكل"
       ],
       [
        "Can I have the bill, please?",
-       "الحساب عافاك",
-       "منين كتخلص"
+       "الفاتورة من فضلك",
+       "عندما تدفع"
       ]
      ]
     },
-    "tip": "ما تقولش Give me the bill — راه قاسح. دايمًا Can I have … , please. وإلا بغيت تسأل على حاجة فالمنيو: What is this?",
+    "tip": "لا تقل Give me the bill — فهي قاسية. دائما Can I have … , please. وإذا أردت أن تسأل عن شيء في القائمة: What is this?",
     "examples": [
      {
       "de": "Can I have a table for two, please?",
-      "ar": "طاولة لجوج عافاك."
+      "ar": "طاولة لشخصين من فضلك."
      },
      {
       "de": "The bill, please. Can I pay by card?",
-      "ar": "الحساب عافاك. واش نقدر نخلص بالكارت؟"
+      "ar": "الفاتورة من فضلك. هل يمكنني أن أدفع بالبطاقة؟"
      }
     ]
    },
@@ -352,22 +352,22 @@
     {
      "who": "Waiter",
      "de": "Good evening. A table for two?",
-     "ar": "مسا الخير. طاولة لجوج؟"
+     "ar": "مساء الخير. طاولة لشخصين؟"
     },
     {
      "who": "Youssef",
      "de": "Yes, please. Can I have the menu?",
-     "ar": "إيه عافاك. واش نقدر ناخد المنيو؟"
+     "ar": "نعم من فضلك. هل يمكنني أن آخذ قائمة الطعام؟"
     },
     {
      "who": "Waiter",
      "de": "Here you are. Are you ready to order?",
-     "ar": "ها هو. واش واجد باش تطلب؟"
+     "ar": "تفضل. هل أنت مستعد لتطلب؟"
     },
     {
      "who": "Youssef",
      "de": "Yes. I'd like the chicken salad, please.",
-     "ar": "إيه. بغيت سلطة الدجاج عافاك."
+     "ar": "نعم. أريد سلطة الدجاج من فضلك."
     },
     {
      "who": "Waiter",
@@ -377,7 +377,7 @@
     {
      "who": "Youssef",
      "de": "Water, please. And can I have the bill after?",
-     "ar": "ماء عافاك. وواش نقدر ناخد الحساب من بعد؟"
+     "ar": "ماء من فضلك. وهل يمكنني أن آخذ الفاتورة بعد ذلك؟"
     }
    ],
    "exercises": [
@@ -400,38 +400,38 @@
     },
     {
      "type": "mcq",
-     "q": "⁦„Can I have the ___, please?“ (⁩الحساب)",
+     "q": "⁦⁦„Can I have the ___, please?“ (⁩الفاتورة)",
      "opts": [
       "⁦menu⁩",
       "⁦bill⁩",
       "⁦tip⁩"
      ],
      "a": 1,
-     "why": "bill = الحساب."
+     "why": "bill = الفاتورة."
     },
     {
      "type": "fill",
-     "q": "⁦The food is ___. (⁩بنين)",
+     "q": "⁦⁦The food is ___. (⁩لذيذ)",
      "a": "delicious",
-     "why": "delicious = بنين."
+     "why": "delicious = لذيذ."
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت الدجاج عافاك.",
+     "q": "رتّب: أريد الدجاج من فضلك.",
      "a": "I'd like the chicken, please.",
      "why": "I'd like + the + الأكل."
     },
     {
      "type": "listen",
-     "q": "سمع واختار شنو طلب",
+     "q": "اسمع واختر ماذا طلب",
      "say": "I'd like the chicken salad and a glass of water.",
      "opts": [
-      "سلطة الدجاج وكاس ماء",
-      "دجاج ورز وقنينة ماء",
-      "سلطة صغيرة وأتاي"
+      "سلطة الدجاج وكأس ماء",
+      "دجاج وأرز وقنينة ماء",
+      "سلطة صغيرة وشاي"
      ],
      "a": 0,
-     "why": "chicken salad = سلطة الدجاج، a glass of water = كاس ماء."
+     "why": "chicken salad = سلطة الدجاج، a glass of water = كأس ماء."
     }
    ],
    "quiz": [
@@ -444,7 +444,7 @@
       "⁦eat⁩"
      ],
      "a": 0,
-     "why": "ready to order = واجد باش تطلب."
+     "why": "ready to order = مستعد لتطلب."
     },
     {
      "type": "mcq",

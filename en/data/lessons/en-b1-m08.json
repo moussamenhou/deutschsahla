@@ -4,13 +4,13 @@
   "lessons": [
     {
       "id": "en-b1-m08-l1",
-      "title": "حبس، قلب، لقى",
+      "title": "أوقف، بحث، وجد",
       "de": "Don't give up, keep trying.",
       "minutes": 18,
       "goals": [
-        "تعرف 8 أفعال مركبة كتستعمل كل نهار",
-        "تعرف اللي كيتفصل واللي ما كيتفصلش",
-        "تحط الضمير فبلاصتو: turn it off"
+        "تعرف 8 أفعال مركبة تستعملها كل يوم",
+        "تعرف ما ينفصل وما لا ينفصل",
+        "تضع الضمير في موضعه: turn it off"
       ],
       "vocab": [
         {
@@ -18,42 +18,42 @@
           "ar": "يشعل",
           "pl": "",
           "ex": "Turn on the light, please.",
-          "exAr": "شعل الضو عافاك."
+          "exAr": "أشعل النور من فضلك."
         },
         {
           "de": "turn off",
           "ar": "يطفى",
           "pl": "",
           "ex": "Don't forget to turn off the TV.",
-          "exAr": "ما تنساش تطفى التلفازة."
+          "exAr": "لا تنس أن تطفئ التلفاز."
         },
         {
           "de": "pick up",
-          "ar": "يدير / يجيب",
+          "ar": "يفعل / يحضر",
           "pl": "",
           "ex": "I will pick up the children at five.",
-          "exAr": "غادي نجيب الدراري فالخمسة."
+          "exAr": "سآخذ الأطفال في الخامسة."
         },
         {
           "de": "give up",
-          "ar": "يحبس / يستسلم",
+          "ar": "يتوقف / يستسلم",
           "pl": "",
           "ex": "Don't give up, keep trying.",
-          "exAr": "ما تحبسش، بقى تحاول."
+          "exAr": "لا تتوقف، استمر في المحاولة."
         },
         {
           "de": "look after",
           "ar": "يعتني بـ",
           "pl": "",
           "ex": "She looks after her grandmother.",
-          "exAr": "كتعتنى بجدتها."
+          "exAr": "تعتني بجدتها."
         },
         {
           "de": "find out",
           "ar": "يكتشف / يعرف",
           "pl": "",
           "ex": "I found out the truth later.",
-          "exAr": "عرفت الحقيقة من بعد."
+          "exAr": "عرفت الحقيقة بعد ذلك."
         },
         {
           "de": "put off",
@@ -67,12 +67,12 @@
           "ar": "يقلب على",
           "pl": "",
           "ex": "I am looking for my keys.",
-          "exAr": "كنقلب على السفاتح ديالي."
+          "exAr": "أبحث عن نظاراتي."
         }
       ],
       "grammar": {
         "title": "الأفعال المركبة: الفعل + الحرف",
-        "body": "الفعل المركب = فعل + حرف (on, off, up, after, out)، والمعنى كيتبدل بالكامل: look = شاف، look after = اعتنى. بعضهم كيتفصل: turn the light off / turn it off، وبعضهم ما كيتفصلش: look after the baby، ماشي look the baby after.",
+        "body": "الفعل المركب = فعل + حرف (on, off, up, after, out)، والمعنى يتغير بالكامل: look = ينظر، look after = يعتني. بعضها ينفصل: turn the light off / turn it off، وبعضها لا ينفصل: look after the baby، وليس look the baby after.",
         "table": {
           "cols": [
             "الفعل",
@@ -92,7 +92,7 @@
             ],
             [
               "give up",
-              "يحبس",
+              "يتوقف",
               "He gave up smoking."
             ],
             [
@@ -112,15 +112,15 @@
             ]
           ]
         },
-        "tip": "إلا كان المفعول ضمير (it / them)، كيدخل فالوسط دايمًا مع الأفعال اللي كتتفصل: turn it off، ماشي turn off it. ومع الأفعال اللي ما كتتفصلش، الضمير كيجي من بعد الحرف: look after him.",
+        "tip": "إذا كان المفعول ضميرا (it / them)، يدخل في الوسط دائما مع الأفعال التي تنفصل: turn it off، وليس turn off it. ومع الأفعال التي لا تنفصل، يأتي الضمير بعد الحرف: look after him.",
         "examples": [
           {
             "de": "I picked up the parcel and found out it was for my neighbour.",
-            "ar": "جبت الكولي وعرفت بلي كان لجاري."
+            "ar": "أحضرت الطرد وعرفت أنه كان لجاري."
           },
           {
             "de": "They put off the trip because of the weather.",
-            "ar": "أجلوا السفرة حيت الجو."
+            "ar": "أجّلوا الرحلة بسبب الجو."
           }
         ]
       },
@@ -128,32 +128,32 @@
         {
           "who": "Leila",
           "de": "Can you turn off the radio, please?",
-          "ar": "واش تقدر تطفى الراديو عافاك؟"
+          "ar": "هل يمكنك أن تطفئ الراديو من فضلك؟"
         },
         {
           "who": "Omar",
           "de": "Sure. Are you looking for something?",
-          "ar": "بكل تأكيد. واش كتقلبي على شي حاجة؟"
+          "ar": "بكل تأكيد. هل تبحثين عن شيء؟"
         },
         {
           "who": "Leila",
           "de": "Yes, my glasses. I can't find them anywhere.",
-          "ar": "إيه، النضاضر ديالي. ما لقيتهمش فحتى بلاصة."
+          "ar": "نعم، نظاراتي. لم أجدها في أي مكان."
         },
         {
           "who": "Omar",
           "de": "I found out yesterday that they were in the kitchen.",
-          "ar": "عرفت البارح بلي كانو فالكوزينة."
+          "ar": "عرفت أمس أنهم كانوا في المطبخ."
         },
         {
           "who": "Leila",
           "de": "Really? Can you pick them up for me?",
-          "ar": "بصح؟ واش تقدر تجيبهم ليا؟"
+          "ar": "حقا؟ هل يمكنك أن تأتيني بها؟"
         },
         {
           "who": "Omar",
           "de": "Of course. And don't give up; they are there somewhere.",
-          "ar": "بكل تأكيد. وما تحبسيش؛ كاينين تما فشي بلاصة."
+          "ar": "بكل تأكيد. ولا تتوقفي؛ إنها هناك في مكان ما."
         }
       ],
       "exercises": [
@@ -166,13 +166,13 @@
             "⁦look after⁩"
           ],
           "a": 0,
-          "why": "الضو مطفى → turn on."
+          "why": "النور مطفأ → turn on."
         },
         {
           "type": "fill",
-          "q": "⁦Don't ___ up; you are almost there. (حبس)⁩",
+          "q": "⁦⁦Don't ___ up; you are almost there. (تتوقف)⁩⁩",
           "a": "give",
-          "why": "give up = يحبس."
+          "why": "give up = يتوقف."
         },
         {
           "type": "mcq",
@@ -183,7 +183,7 @@
             "⁦up they⁩"
           ],
           "a": 1,
-          "why": "الضمير كيدخل فالوسط: pick them up."
+          "why": "الضمير يدخل في الوسط: pick them up."
         },
         {
           "type": "fill",
@@ -193,21 +193,21 @@
         },
         {
           "type": "order",
-          "q": "رتّب: ما تنساش تطفى التلفازة.",
+          "q": "رتّب: لا تنس أن تطفئ التلفاز.",
           "a": "Don't forget to turn off the TV.",
           "why": "turn off + الاسم."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو قال",
+          "q": "اسمع واختر ماذا قال",
           "say": "They put off the meeting until Monday.",
           "opts": [
             "أجلوا الاجتماع حتى الاثنين",
-            "لغاو الاجتماع",
-            "بدلو الاجتماع للاثنين"
+            "ألغوا الاجتماع",
+            "أجّلوا الاجتماع إلى الاثنين"
           ],
           "a": 0,
-          "why": "put off = أجل."
+          "why": "put off = أجّل."
         }
       ],
       "quiz": [
@@ -235,88 +235,88 @@
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦Turn off it, please.⁩",
             "⁦Turn it off, please.⁩",
             "⁦Turn off them, please.⁩"
           ],
           "a": 1,
-          "why": "الضمير فالوسط مع الأفعال اللي كتتفصل."
+          "why": "الضمير في الوسط مع الأفعال التي تنفصل."
         }
       ]
     },
     {
       "id": "en-b1-m08-l2",
-      "title": "فالسفر والخدمة",
+      "title": "في السفر والعمل",
       "de": "We set off at six in the morning.",
       "minutes": 18,
       "goals": [
-        "تستعمل أفعال مركبة فالسفر والخدمة",
+        "تستعمل أفعالا مركبة في السفر والعمل",
         "تعرف check in و take off و set off",
         "تستعمل look forward to + ing"
       ],
       "vocab": [
         {
           "de": "check in",
-          "ar": "يسجل (فالمطار / الفندق)",
+          "ar": "يسجل (في المطار / الفندق)",
           "pl": "",
           "ex": "We checked in two hours before the flight.",
-          "exAr": "سجلنا جوج سوايع قبل الطيارة."
+          "exAr": "سجلنا ساعتين قبل الطائرة."
         },
         {
           "de": "set off",
           "ar": "يقلع / يبدا الطريق",
           "pl": "",
           "ex": "We set off at six in the morning.",
-          "exAr": "قلعنا فالستة فالصباح."
+          "exAr": "أقلعنا في السادسة صباحا."
         },
         {
           "de": "get on",
           "ar": "يركب",
           "pl": "",
           "ex": "Get on the bus at the station.",
-          "exAr": "اركب الطوبيس فالمحطة."
+          "exAr": "اركب الحافلة في المحطة."
         },
         {
           "de": "take off",
           "ar": "تقلع (الطيارة)",
           "pl": "",
           "ex": "The plane took off on time.",
-          "exAr": "الطيارة قلعت فوقتها."
+          "exAr": "أقلعت الطائرة في وقتها."
         },
         {
           "de": "deal with",
           "ar": "يتعامل مع",
           "pl": "",
           "ex": "I deal with customers every day.",
-          "exAr": "كنتعامل مع الكليان كل نهار."
+          "exAr": "أتعامل مع العملاء كل يوم."
         },
         {
           "de": "fill in",
-          "ar": "يعمر",
+          "ar": "يملأ",
           "pl": "",
           "ex": "Please fill in this form.",
-          "exAr": "عمر هاد الفورميلير عافاك."
+          "exAr": "املأ هذا النموذج من فضلك."
         },
         {
           "de": "get on with",
           "ar": "يتفاهم مع",
           "pl": "",
           "ex": "I get on well with my colleagues.",
-          "exAr": "كنتفاهم مزيان مع الزملاء ديالي."
+          "exAr": "أتفاهم جيدا مع زملائي."
         },
         {
           "de": "look forward to",
-          "ar": "كتشوق لـ",
+          "ar": "تتطلع إلى",
           "pl": "",
           "ex": "I look forward to meeting you.",
-          "exAr": "كنتشوق نلاقاك."
+          "exAr": "أتطلع إلى لقائك."
         }
       ],
       "grammar": {
-        "title": "أفعال مركبة فالسفر والخدمة",
-        "body": "هاد الأفعال كتكثر فالسفر والخدمة: check in (تسجيل)، set off (بداية الطريق)، get on / off (تركوب / تهبط)، take off (تقلع)، deal with (تعامل)، fill in (عمر)، get on with somebody (تفاهم). و look forward to كتاخد ing دايمًا، حيت to هنا حرف جر.",
+        "title": "أفعال مركبة في السفر والعمل",
+        "body": "هذه الأفعال تكثر في السفر والعمل: check in (تسجيل)، set off (بداية الطريق)، get on / off (تركب / تنزل)، take off (تقلع)، deal with (تعامل)، fill in (املأ)، get on with somebody (تفاهم). و look forward to تأخذ ing دائما، لأن to هنا حرف جر.",
         "table": {
           "cols": [
             "الفعل",
@@ -351,20 +351,20 @@
             ],
             [
               "look forward to + ing",
-              "تشوق",
+              "تتطلع",
               "I look forward to seeing you."
             ]
           ]
         },
-        "tip": "look forward to seeing you، ماشي look forward to see you. و to هنا حرف جر، فالفعل كياخد ing.",
+        "tip": "look forward to seeing you، وليس look forward to see you. و to هنا حرف جر، فالفعل يأخذ ing.",
         "examples": [
           {
             "de": "We set off early, checked in without problems, and the plane took off on time.",
-            "ar": "قلعنا بكري، سجلنا بلا مشاكل، والطيارة قلعت فوقتها."
+            "ar": "أقلعنا مبكرا، وسجلنا بلا مشاكل، وأقلعت الطائرة في وقتها."
           },
           {
             "de": "I look forward to working with your team.",
-            "ar": "كنتشوق نخدم مع الفريق ديالك."
+            "ar": "أتطلع إلى العمل مع فريقك."
           }
         ]
       },
@@ -372,22 +372,22 @@
         {
           "who": "Sara",
           "de": "How was the trip?",
-          "ar": "كيفاش كانت السفرة؟"
+          "ar": "كيف كانت الرحلة؟"
         },
         {
           "who": "Youssef",
           "de": "Good, but we set off at four in the morning.",
-          "ar": "زوينة، ولكن قلعنا فالربعة فالصباح."
+          "ar": "جميلة، ولكننا أقلعنا في الرابعة صباحا."
         },
         {
           "who": "Sara",
           "de": "Did you check in online?",
-          "ar": "واش سجلتو أونلاين؟"
+          "ar": "هل سجلتم عبر الإنترنت؟"
         },
         {
           "who": "Youssef",
           "de": "Yes, so we only had to fill in one form at the airport. The plane took off on time.",
-          "ar": "إيه، فيلا غير عمرنا فورميلير واحد فالمطار. والطيارة قلعت فوقتها."
+          "ar": "نعم، لذلك ملأنا نموذجا واحدا في المطار. وأقلعت الطائرة في وقتها."
         },
         {
           "who": "Sara",
@@ -397,7 +397,7 @@
         {
           "who": "Youssef",
           "de": "Very good. The staff dealt with everything, and I got on well with the manager.",
-          "ar": "زوين بزاف. الطاقم تعامل مع كلشي، وتفاهمت مزيان مع المدير."
+          "ar": "جيد جدا. تعامل الطاقم مع كل شيء، وتفاهمت جيدا مع المدير."
         }
       ],
       "exercises": [
@@ -414,9 +414,9 @@
         },
         {
           "type": "fill",
-          "q": "⁦Please ___ in this form and sign here. (عمر)⁩",
+          "q": "⁦⁦Please ___ in this form and sign here. (املأ)⁩⁩",
           "a": "fill",
-          "why": "fill in = يعمر."
+          "why": "fill in = يملأ."
         },
         {
           "type": "mcq",
@@ -427,31 +427,31 @@
             "⁦got on⁩"
           ],
           "a": 1,
-          "why": "الطيارة كتقلع → take off."
+          "why": "الطائرة تقلع → take off."
         },
         {
           "type": "fill",
           "q": "⁦I look forward to ___ from you. (hear)⁩",
           "a": "hearing",
-          "why": "look forward to كتاخد ing."
+          "why": "look forward to تأخذ ing."
         },
         {
           "type": "order",
-          "q": "رتّب: كنشوق نلاقاك.",
+          "q": "رتّب: أتطلع إلى لقائك.",
           "a": "I look forward to meeting you.",
-          "why": "look forward to كتاخد ing."
+          "why": "look forward to تأخذ ing."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فوقتاش قلعو",
+          "q": "اسمع واختر في أي وقت أقلعوا",
           "say": "We set off at six in the morning.",
           "opts": [
-            "قلعنا فالستة فالصباح",
-            "وصلنا فالستة فالصباح",
-            "سجلنا فالستة فالصباح"
+            "أقلعنا في السادسة صباحا",
+            "وصلنا في السادسة صباحا",
+            "سجلنا في السادسة صباحا"
           ],
           "a": 0,
-          "why": "set off = بدا الطريق."
+          "why": "set off = بدأ الطريق."
         }
       ],
       "quiz": [
@@ -475,11 +475,11 @@
             "⁦for⁩"
           ],
           "a": 1,
-          "why": "get on well with somebody: مع somebody كتجي with."
+          "why": "get on well with somebody: مع somebody تأتي with."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦I look forward to see you.⁩",
             "⁦I look forward to seeing you.⁩",

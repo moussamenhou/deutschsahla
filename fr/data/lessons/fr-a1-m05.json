@@ -9,7 +9,7 @@
    "minutes": 16,
    "goals": [
     "تصرف أفعال المجموعة الأولى (-er)",
-    "تعرف أن اللواحق ما كتنطقش",
+    "تعرف أن اللواحق لا تُنطق",
     "تستعمل الأفعال فجمل على حياتك اليومية"
    ],
    "vocab": [
@@ -18,42 +18,42 @@
      "ar": "يهدر",
      "pl": "",
      "ex": "Je parle français et arabe.",
-     "exAr": "كنهدر الفرنسية والعربية."
+     "exAr": "أتحدث الفرنسية والعربية."
     },
     {
      "de": "habiter",
      "ar": "يسكن",
      "pl": "",
      "ex": "J'habite à Meknès.",
-     "exAr": "كنسكن فمكناس."
+     "exAr": "أسكن في مكناس."
     },
     {
      "de": "aimer",
      "ar": "يحب",
      "pl": "",
      "ex": "J'aime le thé.",
-     "exAr": "كنحب أتاي."
+     "exAr": "أحب الشاي."
     },
     {
      "de": "travailler",
      "ar": "يخدم",
      "pl": "",
      "ex": "Il travaille à Casablanca.",
-     "exAr": "كيخدم فالدار البيضاء."
+     "exAr": "يعمل في الدار البيضاء."
     },
     {
      "de": "étudier",
      "ar": "يقرا / يدرس",
      "pl": "",
      "ex": "Nous étudions le français.",
-     "exAr": "كنقريو الفرنسية."
+     "exAr": "ندرس الفرنسية."
     },
     {
      "de": "regarder",
      "ar": "يتفرج",
      "pl": "",
      "ex": "Elle regarde un film.",
-     "exAr": "هي كتتفرج ففيلم."
+     "exAr": "هي تشاهد فيلماً."
     },
     {
      "de": "écouter",
@@ -67,12 +67,12 @@
      "ar": "يوصل",
      "pl": "",
      "ex": "Le train arrive à huit heures.",
-     "exAr": "التران كيوصل فتمنية."
+     "exAr": "القطار يصل في الثامنة."
     }
    ],
    "grammar": {
     "title": "تصريف أفعال -er فالحاضر",
-    "body": "أغلب الأفعال الفرنسية كتسالي بـ -er، وتصريفها واحد: كنحيدو -er وكنزيدو اللواحق. هاد اللواحق ما كتنطقش فالأغلب، غير فالجمع الأول (nous) وفالرسمي (vous).",
+    "body": "أغلب الأفعال الفرنسية تنتهي بـ -er، وتصريفها واحد: نحذف -er ونضيف اللواحق. هذه اللواحق لا تُنطق في الغالب، إلا في جمع المتكلم (nous) وفي الرسمي (vous).",
     "table": {
      "cols": [
       "الضمير",
@@ -98,12 +98,12 @@
       [
        "nous",
        "parlons",
-       "پارلون (الـ s كتنطق)"
+       "پارلون (الـ s تُنطق)"
       ],
       [
        "vous",
        "parlez",
-       "پارلي (الـ z كتنطق)"
+       "پارلي (الـ z تُنطق)"
       ],
       [
        "ils / elles",
@@ -112,19 +112,19 @@
       ]
      ]
     },
-    "tip": "je، tu، il، ils كلهم كيتنطقو بحال بعضهم فالفعل: parle / parles / parle / parlent كيتنطقو «پارل». غير nous و vous اللي كيتبدل فيهم النطق.",
+    "tip": "je، tu، il، ils كلها تُنطق بنفس الطريقة في الفعل: parle / parles / parle / parlent تُنطق «پارل». فقط nous و vous يتغيّر فيهما النطق.",
     "examples": [
      {
       "de": "J'habite à Fès.",
-      "ar": "كنسكن ففاس."
+      "ar": "أسكن في فاس."
      },
      {
       "de": "Nous parlons français.",
-      "ar": "كنهضرو الفرنسية."
+      "ar": "نتحدث الفرنسية."
      },
      {
       "de": "Ils étudient à l'école.",
-      "ar": "كيقريو فالمدرسة."
+      "ar": "يقرؤون في المدرسة."
      }
     ]
    },
@@ -132,32 +132,32 @@
     {
      "who": "Sara",
      "de": "Tu habites où, Amine ?",
-     "ar": "فين كتسكن أمين؟"
+     "ar": "أين تسكن يا أمين؟"
     },
     {
      "who": "Amine",
      "de": "J'habite à Meknès, près de l'école.",
-     "ar": "كنسكن فمكناس، قريب من المدرسة."
+     "ar": "أسكن في مكناس، قريباً من المدرسة."
     },
     {
      "who": "Sara",
      "de": "Tu parles français ?",
-     "ar": "كتهدر الفرنسية؟"
+     "ar": "هل تتحدث الفرنسية؟"
     },
     {
      "who": "Amine",
      "de": "Un peu. J'étudie le français le soir.",
-     "ar": "شوية. كنقرا الفرنسية فالليل."
+     "ar": "قليلاً. أدرس الفرنسية في الليل."
     },
     {
      "who": "Sara",
      "de": "Moi aussi. J'aime beaucoup cette langue.",
-     "ar": "أنا حتى أنا. كنحب هاد اللغة بزاف."
+     "ar": "أنا أيضاً. أحب هذه اللغة كثيراً."
     },
     {
      "who": "Amine",
      "de": "Alors, nous étudions ensemble !",
-     "ar": "إذن كنقراوها مع بعضنا!"
+     "ar": "إذن نقرؤها معاً!"
     }
    ],
    "exercises": [
@@ -180,24 +180,24 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن صيغة كتنطق فيها الـ s فآخر الفعل؟",
+     "q": "أي صيغة تُنطق فيها الـ s في آخر الفعل؟",
      "opts": [
       "tu parles",
       "nous parlons",
       "ils parlent"
      ],
      "a": 1,
-     "why": "فـ nous parlons الـ s كتنطق."
+     "why": "في nous parlons الـ s تُنطق."
     },
     {
      "type": "order",
-     "q": "رتّب الجملة: كنحب أتاي.",
+     "q": "رتّب الجملة: أحب الشاي.",
      "a": "J'aime le thé.",
      "why": "j'aime + le thé."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: فين كيسكن؟",
+     "q": "استمع واختر: أين يسكن؟",
      "say": "J'habite à Fès.",
      "opts": [
       "ففاس",
@@ -211,18 +211,18 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«ils parlent» كتنطق:",
+     "q": "«ils parlent» تُنطق:",
      "opts": [
       "پارلون",
       "پارل",
       "پارلي"
      ],
      "a": 1,
-     "why": "اللواحق -ent ما كتنطقش."
+     "why": "اللواحق -ent لا تُنطق."
     },
     {
      "type": "mcq",
-     "q": "«travailler» كتعني:",
+     "q": "«travailler» تعني:",
      "opts": [
       "يقرا",
       "يخدم",
@@ -233,14 +233,14 @@
     },
     {
      "type": "mcq",
-     "q": "«Vous étudiez» كتعني:",
+     "q": "«Vous étudiez» تعني:",
      "opts": [
-      "كنقريو",
-      "كتقريو",
-      "كيقراو"
+      "نقرأ",
+      "تقرؤون",
+      "يقرؤون"
      ],
      "a": 1,
-     "why": "vous = نتوما / نتا رسمي."
+     "why": "vous = أنتم / أنت رسمي."
     }
    ]
   },
@@ -257,64 +257,64 @@
    "vocab": [
     {
      "de": "qu'est-ce que",
-     "ar": "شنو",
+     "ar": "ماذا",
      "pl": "",
      "ex": "Qu'est-ce que tu fais ?",
-     "exAr": "شنو كتدير؟"
+     "exAr": "ماذا تفعل؟"
     },
     {
      "de": "où",
-     "ar": "فين",
+     "ar": "أين",
      "pl": "",
      "ex": "Où habites-tu ?",
-     "exAr": "فين كتسكن؟"
+     "exAr": "أين تسكن؟"
     },
     {
      "de": "quand",
      "ar": "إيمتا",
      "pl": "",
      "ex": "Quand arrives-tu ?",
-     "exAr": "إيمتا كتوصل؟"
+     "exAr": "متى تصل؟"
     },
     {
      "de": "comment",
-     "ar": "كيفاش",
+     "ar": "كيف",
      "pl": "",
      "ex": "Comment ça marche ?",
-     "exAr": "كيفاش كيخدم؟"
+     "exAr": "كيف يعمل؟"
     },
     {
      "de": "pourquoi",
-     "ar": "علاش",
+     "ar": "لماذا",
      "pl": "",
      "ex": "Pourquoi tu étudies le français ?",
-     "exAr": "علاش كتقرا الفرنسية؟"
+     "exAr": "لماذا تدرس الفرنسية؟"
     },
     {
      "de": "qui",
-     "ar": "شكون",
+     "ar": "مَن",
      "pl": "",
      "ex": "Qui est-ce ?",
-     "exAr": "شكون هادا؟"
+     "exAr": "من هذا؟"
     },
     {
      "de": "combien",
-     "ar": "شحال",
+     "ar": "كم",
      "pl": "",
      "ex": "Combien ça coûte ?",
-     "exAr": "بشحال هادا؟"
+     "exAr": "بكم هذا؟"
     },
     {
      "de": "est-ce que",
-     "ar": "واش (أداة سؤال)",
+     "ar": "هل (أداة استفهام)",
      "pl": "",
      "ex": "Est-ce que tu es étudiant ?",
-     "exAr": "واش نتا طالب؟"
+     "exAr": "هل أنت طالب؟"
     }
    ],
    "grammar": {
-    "title": "ثلاث طرق باش تسول",
-    "body": "باش تسول بالفرنسية عندك ثلاث طرق: 1) غير بدّل النغمة: Tu es étudiant ? 2) زيد est-ce que فالأول: Est-ce que tu es étudiant ? 3) قلب الفعل والضمير (رسمي أكثر): Es-tu étudiant ?",
+    "title": "ثلاث طرق للسؤال",
+    "body": "لتسأل بالفرنسية لديك ثلاث طرق: 1) فقط غيّر النغمة: Tu es étudiant ? 2) أضف est-ce que في الأول: Est-ce que tu es étudiant ? 3) اقلب الفعل والضمير (أكثر رسمية): Es-tu étudiant ?",
     "table": {
      "cols": [
       "الطريقة",
@@ -340,23 +340,23 @@
       [
        "كلمة سؤال + est-ce que",
        "Où est-ce que tu habites ?",
-       "كتزيد كلمة السؤال فالأول"
+       "تضيف كلمة السؤال في الأول"
       ]
      ]
     },
-    "tip": "منين كتسول بكلمة (où, quand, comment)، هي كتجي فأول الجملة: Où habites-tu ? ولا Où est-ce que tu habites ? و«qu'est-ce que» كتعني «شنو» ولكن كتبقى مجردة: Qu'est-ce que tu fais ?",
+    "tip": "عندما تسأل بكلمة (où, quand, comment)، تأتي في أول الجملة: Où habites-tu ? أو Où est-ce que tu habites ? و«qu'est-ce que» تعني «ماذا» ولكن تبقى مجردة: Qu'est-ce que tu fais ?",
     "examples": [
      {
       "de": "Où est la gare ?",
-      "ar": "فين محطة القطار؟"
+      "ar": "أين محطة القطار؟"
      },
      {
       "de": "Qu'est-ce que tu veux ?",
-      "ar": "شنو بغيتي؟"
+      "ar": "ماذا تريد؟"
      },
      {
       "de": "Pourquoi tu apprends le français ?",
-      "ar": "علاش كتعلم الفرنسية؟"
+      "ar": "لماذا تتعلم الفرنسية؟"
      }
     ]
    },
@@ -364,22 +364,22 @@
     {
      "who": "Prof",
      "de": "Amine, est-ce que tu as des questions ?",
-     "ar": "أمين، واش عندك أسئلة؟"
+     "ar": "أمين، هل لديك أسئلة؟"
     },
     {
      "who": "Amine",
      "de": "Oui. Où est-ce que je peux étudier le soir ?",
-     "ar": "إيه. فين نقدر نقرا فالليل؟"
+     "ar": "نعم. أين يمكنني أن أدرس في الليل؟"
     },
     {
      "who": "Prof",
      "de": "À la bibliothèque. Qu'est-ce que tu cherches ?",
-     "ar": "فالمكتبة. شنو كتقلب؟"
+     "ar": "في المكتبة. ماذا تبحث؟"
     },
     {
      "who": "Amine",
      "de": "Un livre de grammaire. Combien ça coûte ?",
-     "ar": "كتاب ديال القواعد. بشحال؟"
+     "ar": "كتاب القواعد. بكم؟"
     },
     {
      "who": "Prof",
@@ -389,13 +389,13 @@
     {
      "who": "Amine",
      "de": "Pourquoi ? C'est une bonne école !",
-     "ar": "علاش؟ هاد مدرسة مزيانة!"
+     "ar": "لماذا؟ هذه مدرسة جيدة!"
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "أشمن جملة سؤال صحيحة؟",
+     "q": "أي جملة سؤال صحيحة؟",
      "opts": [
       "Où tu habites est-ce que ?",
       "Où est-ce que tu habites ?",
@@ -406,30 +406,30 @@
     },
     {
      "type": "fill",
-     "q": "___ ça coûte ? (بشحال)",
+     "q": "___ ça coûte ? (بكم)",
      "a": "Combien",
-     "why": "combien = بشحال."
+     "why": "combien = بكم."
     },
     {
      "type": "mcq",
-     "q": "«Qui est-ce ?» كتعني:",
+     "q": "«Qui est-ce ?» تعني:",
      "opts": [
-      "شنو هادا؟",
-      "شكون هادا؟",
-      "فين هادا؟"
+      "ما هذا؟",
+      "من هذا؟",
+      "أين هذا؟"
      ],
      "a": 1,
-     "why": "qui = شكون."
+     "why": "qui = مَن."
     },
     {
      "type": "order",
-     "q": "رتّب السؤال: علاش كتقرا الفرنسية؟",
+     "q": "رتّب السؤال: لماذا تدرس الفرنسية؟",
      "a": "Pourquoi tu étudies le français ?",
      "why": "pourquoi + جملة."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: أشمن سؤال سمعتي؟",
+     "q": "سمع واختار: أي سؤال سمعتي؟",
      "say": "Est-ce que tu es étudiant ?",
      "opts": [
       "Est-ce que tu es étudiant ?",
@@ -437,31 +437,31 @@
       "Quand est-ce que tu arrives ?"
      ],
      "a": 0,
-     "why": "بدا بـ est-ce que."
+     "why": "يبدأ بـ est-ce que."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "«quand» كتعني:",
+     "q": "«quand» تعني:",
      "opts": [
-      "فين",
+      "أين",
       "إيمتا",
-      "علاش"
+      "لماذا"
      ],
      "a": 1,
      "why": "quand = إيمتا."
     },
     {
      "type": "mcq",
-     "q": "«Qu'est-ce que tu fais ?» كتعني:",
+     "q": "«Qu'est-ce que tu fais ?» تعني:",
      "opts": [
-      "شنو كتدير؟",
-      "فين كتمشي؟",
-      "علاش كتدير؟"
+      "ماذا تفعل؟",
+      "أين تذهب؟",
+      "لماذا تفعل؟"
      ],
      "a": 0,
-     "why": "qu'est-ce que = شنو."
+     "why": "qu'est-ce que = ماذا."
     },
     {
      "type": "mcq",

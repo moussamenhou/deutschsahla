@@ -4,75 +4,75 @@
   "lessons": [
     {
       "id": "en-b1-m10-l1",
-      "title": "هادشي ما مقبولش",
+      "title": "هذا غير مقبول",
       "de": "I'm afraid this is not acceptable.",
       "minutes": 18,
       "goals": [
-        "تشكي على مشكل فالخدمة ولا فالفندق",
+        "تشتكي على مشكلة في العمل أو في الفندق",
         "تستعمل I'm afraid و I'd like to",
-        "تطلب حل واضح بلا ما تكون قاسح"
+        "تطلب حلا واضحا دون أن تكون قاسيا"
       ],
       "vocab": [
         {
           "de": "I'm afraid",
-          "ar": "سمح ليا (تلطيف)",
+          "ar": "عذرا (تلطيف)",
           "pl": "",
           "ex": "I'm afraid this is not acceptable.",
-          "exAr": "سمح ليا، هادشي ما مقبولش."
+          "exAr": "أخشى أن هذا غير مقبول."
         },
         {
           "de": "not acceptable",
-          "ar": "ما مقبولش",
+          "ar": "غير مقبول",
           "pl": "",
           "ex": "The noise is not acceptable at night.",
-          "exAr": "الضجة ما مقبولةش فالليل."
+          "exAr": "الضجة غير مقبولة في الليل."
         },
         {
           "de": "sort out",
           "ar": "يحل / يرتب",
           "pl": "",
           "ex": "Could you sort this out today?",
-          "exAr": "واش تقدر تحل هادشي اليوم؟"
+          "exAr": "هل يمكنك أن تحل هذا اليوم؟"
         },
         {
           "de": "complain",
           "ar": "يشكي",
           "pl": "",
           "ex": "I would like to complain about the room.",
-          "exAr": "بغيت نشكي على البيت."
+          "exAr": "أريد أن أشتكي على الغرفة."
         },
         {
           "de": "refund",
-          "ar": "إرجاع الفلوس",
+          "ar": "إرجاع النقود",
           "pl": "refunds",
           "ex": "I would like a full refund.",
-          "exAr": "بغيت ترجعو ليا الفلوس كاملة."
+          "exAr": "أريد أن تعيد لي النقود كاملة."
         },
         {
           "de": "disappointed",
-          "ar": "متحسر",
+          "ar": "خائب",
           "pl": "",
           "ex": "We are very disappointed with the service.",
-          "exAr": "حنا متحسرين بزاف على الخدمة."
+          "exAr": "نحن خائبون جدا من الخدمة."
         },
         {
           "de": "immediately",
-          "ar": "دغيا",
+          "ar": "فورا",
           "pl": "",
           "ex": "Please change the room immediately.",
-          "exAr": "بدلو ليا البيت دغيا عافاك."
+          "exAr": "غيروا لي الغرفة فورا من فضلك."
         },
         {
           "de": "manager",
           "ar": "المدير",
           "pl": "managers",
           "ex": "I would like to speak to the manager.",
-          "exAr": "بغيت نهدر مع المدير."
+          "exAr": "أريد أن أتحدث مع المدير."
         }
       ],
       "grammar": {
         "title": "الشكوى: من الوصف للحل",
-        "body": "الشكوى الزوينة فيها تلاتة: المشكل (The room is very noisy)، التأثير (We could not sleep)، والطلب (Could you change our room?). وكتستعمل I'm afraid و I'd like to باش تلطف، و not acceptable باش تكون واضح بلا ما تعصب.",
+        "body": "الشكوى الجيدة فيها ثلاثة: المشكلة (The room is very noisy)، التأثير (We could not sleep)، والطلب (Could you change our room?). وتستعمل I'm afraid و I'd like to لتلطف، و not acceptable لتكون واضحا دون أن تغضب.",
         "table": {
           "cols": [
             "المرحلة",
@@ -86,14 +86,14 @@
               "بداية مؤدبة"
             ],
             [
-              "المشكل",
+              "المشكلة",
               "The room is very noisy.",
               "واقع"
             ],
             [
               "التأثير",
               "We could not sleep.",
-              "علاش مهم"
+              "لماذا هذا مهم"
             ],
             [
               "الطلب",
@@ -101,21 +101,21 @@
               "حل واضح"
             ],
             [
-              "الحد",
+              "الأحد",
               "This is not acceptable.",
-              "إلا بقى الحال"
+              "إذا بقي الأمر"
             ]
           ]
         },
-        "tip": "ما كتقولش «You are a bad hotel». كتحكي على المشكل ماشي على الناس: The service was slow، ماشي You are slow.",
+        "tip": "لا تقل «You are a bad hotel». تتحدث عن المشكلة وليس عن الأشخاص: The service was slow، وليس You are slow.",
         "examples": [
           {
             "de": "I'm afraid the room is not clean. Could you send someone to sort it out?",
-            "ar": "سمح ليا، البيت ماشي نقي. واش تقدر تصيفط شي واحد يحل هادشي؟"
+            "ar": "أخشى أن الغرفة ليست نظيفة. هل يمكنك أن ترسل شخصا يحل هذا؟"
           },
           {
             "de": "We are disappointed because the transfer did not arrive.",
-            "ar": "حنا متحسرين حيت النقل ما جاش."
+            "ar": "نحن خائبون لأن النقل لم يأت."
           }
         ]
       },
@@ -123,32 +123,32 @@
         {
           "who": "Guest",
           "de": "Good evening. I'm afraid there is a problem with our room.",
-          "ar": "مسا الخير. سمح ليا، كاين مشكل فالبيت ديالنا."
+          "ar": "مساء الخير. أخشى أن هناك مشكلة في غرفتنا."
         },
         {
           "who": "Receptionist",
           "de": "I am sorry to hear that. What is the problem?",
-          "ar": "سمح لينا. شنو المشكل؟"
+          "ar": "نأسف لسماع ذلك. ما المشكلة؟"
         },
         {
           "who": "Guest",
           "de": "The air conditioning does not work and the room is very hot.",
-          "ar": "المكيّف ما كتخدمش والبيت سخون بزاف."
+          "ar": "المكيف لا يعمل والغرفة حارة جدا."
         },
         {
           "who": "Receptionist",
           "de": "I will send a technician immediately.",
-          "ar": "غادي نصيفط تقني دغيا."
+          "ar": "سأرسل تقنيا فورا."
         },
         {
           "who": "Guest",
           "de": "I'm afraid we have already waited two hours. Could you change our room?",
-          "ar": "سمح ليا، تسنينا ديجا جوج سوايع. واش تقدر تبدل لينا البيت؟"
+          "ar": "أخشى أننا انتظرنا ساعتين بالفعل. هل يمكنك أن تغير لنا الغرفة؟"
         },
         {
           "who": "Receptionist",
           "de": "Of course. I apologise for the problem. I will give you a better room on the same floor.",
-          "ar": "بكل تأكيد. كنعتذر على المشكل. غادي نعطيكم بيت حسن فنفس الطابق."
+          "ar": "بكل تأكيد. أعتذر عن المشكلة. سأعطيكم غرفة أفضل في الطابق نفسه."
         }
       ],
       "exercises": [
@@ -178,28 +178,28 @@
             "⁦accepted⁩"
           ],
           "a": 1,
-          "why": "not acceptable = ما مقبولش."
+          "why": "not acceptable = غير مقبول."
         },
         {
           "type": "fill",
-          "q": "⁦I would like to ___ about the service. (نشكي)⁩",
+          "q": "⁦⁦I would like to ___ about the service. (أشتكي)⁩⁩",
           "a": "complain",
           "why": "complain about = يشكي على."
         },
         {
           "type": "order",
-          "q": "رتّب: بغيت نهدر مع المدير.",
+          "q": "رتّب: أريد أن أتحدث مع المدير.",
           "a": "I would like to speak to the manager.",
           "why": "I would like to + فعل."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو المشكل",
+          "q": "اسمع واختر ما المشكلة",
           "say": "The air conditioning does not work and the room is very hot.",
           "opts": [
-            "المكيّف ما كتخدمش والبيت سخون",
-            "الضو ما كيخدمش والبيت مظلم",
-            "الما سخون فالبيت"
+            "المكيف لا يعمل والغرفة حارة",
+            "النور لا يعمل والغرفة مظلمة",
+            "الماء ساخن في البيت"
           ],
           "a": 0,
           "why": "air conditioning = المكيّف."
@@ -215,7 +215,7 @@
             "⁦disappointing⁩"
           ],
           "a": 1,
-          "why": "حنا متحسرين → disappointed."
+          "why": "نحن خائبون → disappointed."
         },
         {
           "type": "mcq",
@@ -226,73 +226,73 @@
             "⁦repair⁩"
           ],
           "a": 0,
-          "why": "refund = إرجاع الفلوس."
+          "why": "refund = إرجاع النقود."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة كتحكي على المشكل ماشي على الناس؟",
+          "q": "أي جملة تتحدث عن المشكلة وليس عن الأشخاص؟",
           "opts": [
             "⁦You are a terrible manager.⁩",
             "⁦The service was very slow.⁩",
             "⁦Your hotel is a disaster.⁩"
           ],
           "a": 1,
-          "why": "نوصف المشكل، ماشي الشخص."
+          "why": "نصف المشكلة، لا الشخص."
         }
       ]
     },
     {
       "id": "en-b1-m10-l2",
-      "title": "نتفاوضو",
+      "title": "نتفاوض",
       "de": "Would you consider a lower price?",
       "minutes": 18,
       "goals": [
         "تتفاوض على الثمن والوقت",
         "تقترح حلول: If you ..., we could ...",
-        "تسالي الاتفاق بكلمة واضحة"
+        "تنهي الاتفاق بكلمة واضحة"
       ],
       "vocab": [
         {
           "de": "would you consider",
-          "ar": "واش كنتي غادي تفكر فـ",
+          "ar": "هل تفكر في",
           "pl": "",
           "ex": "Would you consider a lower price?",
-          "exAr": "واش كنتي غادي تفكر فثمن أقل؟"
+          "exAr": "هل تفكر في ثمن أقل؟"
         },
         {
           "de": "if you ... , we could ...",
-          "ar": "إلا درت ... ، نقدرو ...",
+          "ar": "إذا فعلت ... ، يمكننا ...",
           "pl": "",
           "ex": "If you pay today, we could give a discount.",
-          "exAr": "إلا خلصتي اليوم، نقدرو نعطيو تخفيض."
+          "exAr": "إذا دفعت اليوم، يمكننا أن نعطي تخفيضا."
         },
         {
           "de": "deal",
           "ar": "اتفاق",
           "pl": "deals",
           "ex": "That sounds like a good deal.",
-          "exAr": "هادشي كيبان اتفاق زوين."
+          "exAr": "هذا يبدو اتفاقا جيدا."
         },
         {
           "de": "compromise",
           "ar": "حل وسط",
           "pl": "compromises",
           "ex": "Let's find a compromise.",
-          "exAr": "يلاه نلقاو حل وسط."
+          "exAr": "هيا نجد حلا وسطا."
         },
         {
           "de": "deadline",
-          "ar": "آخر أجل",
+          "ar": "الموعد النهائي",
           "pl": "deadlines",
           "ex": "The deadline is Friday.",
-          "exAr": "آخر أجل هو الجمعة."
+          "exAr": "الموعد النهائي هو الجمعة."
         },
         {
           "de": "discount",
           "ar": "تخفيض",
           "pl": "discounts",
           "ex": "Can you offer a discount?",
-          "exAr": "واش تقدر تعطي تخفيض؟"
+          "exAr": "هل يمكنك أن تعطي تخفيضا؟"
         },
         {
           "de": "agree on",
@@ -303,15 +303,15 @@
         },
         {
           "de": "meet halfway",
-          "ar": "نتلاقاو فنص الطريق",
+          "ar": "نلتقي في منتصف الطريق",
           "pl": "",
           "ex": "Can we meet halfway?",
-          "exAr": "واش نقدرو نتلاقاو فنص الطريق؟"
+          "exAr": "هل يمكننا أن نلتقي في منتصف الطريق؟"
         }
       ],
       "grammar": {
         "title": "التفاوض: الاقتراح الشرطي واللين",
-        "body": "فالتفاوض كتستعمل صيغ مؤدبة: Would you consider ...? Could you ...? If you ..., we could ... . وهاد الصيغة الشرطية كتعرض حل بلا ما تكون قاسح، وكتخلي الطرف الآخر يختار: If you order twenty, we could deliver for free.",
+        "body": "في التفاوض تستعمل صيغا مؤدبة: Would you consider ...? Could you ...? If you ..., we could ... . وهذه الصيغة الشرطية تعرض حلا دون أن تكون قاسيا، وتترك للطرف الآخر أن يختار: If you order twenty, we could deliver for free.",
         "table": {
           "cols": [
             "الهدف",
@@ -322,7 +322,7 @@
             [
               "اقتراح",
               "Would you consider ...?",
-              "مؤدب بزاف"
+              "مؤدب جدا"
             ],
             [
               "شرط",
@@ -332,7 +332,7 @@
             [
               "حل وسط",
               "Let's meet halfway.",
-              "تنازل من الجوج"
+              "تنازل من الطرفين"
             ],
             [
               "موافقة",
@@ -346,15 +346,15 @@
             ]
           ]
         },
-        "tip": "فالتفاوض ما كتقولش «No» بوحدها؛ كتقول I'm afraid that is too low، ومن بعد كتقترح بديل.",
+        "tip": "في التفاوض لا تقل «No» وحدها؛ بل قل I'm afraid that is too low، ثم اقترح بديلا.",
         "examples": [
           {
             "de": "If you can deliver before Friday, we could pay the full price.",
-            "ar": "إلا قدرت توصل قبل الجمعة، نقدرو نخلصو الثمن كامل."
+            "ar": "إذا قدرت أن تصل قبل الجمعة، يمكننا أن ندفع الثمن كاملا."
           },
           {
             "de": "Would you consider ten per cent? That would help us a lot.",
-            "ar": "واش كنتي غادي تفكر فالعشرة فالمية؟ غادي تعاونا بزاف."
+            "ar": "هل تفكر في العشرة في المئة؟ سيساعدنا ذلك كثيرا."
           }
         ]
       },
@@ -362,32 +362,32 @@
         {
           "who": "Supplier",
           "de": "The price is three hundred dirhams per unit.",
-          "ar": "الثمن تلاتمية درهم للوحدة."
+          "ar": "الثمن ثلاث مئة درهم للوحدة."
         },
         {
           "who": "Buyer",
           "de": "That is above our budget. Would you consider two hundred and fifty?",
-          "ar": "هادا فوق الميزانية ديالنا. واش كنتي غادي تفكر فميتين وخمسين؟"
+          "ar": "هذا فوق ميزانيتنا. هل تفكر في مئتين وخمسين؟"
         },
         {
           "who": "Supplier",
           "de": "I'm afraid that is too low for this quantity.",
-          "ar": "سمح ليا، هادشي قليل بزاف على هاد الكمية."
+          "ar": "أخشى أن هذا قليل جدا على هذه الكمية."
         },
         {
           "who": "Buyer",
           "de": "If we order fifty units, we could pay two hundred and seventy.",
-          "ar": "إلا طلبنا خمسين وحدة، نقدرو نخلصو ميتين وسبعين."
+          "ar": "إذا طلبنا خمسين وحدة، يمكننا أن ندفع مئتين وسبعين."
         },
         {
           "who": "Supplier",
           "de": "That works for me, but the deadline is the fifteenth.",
-          "ar": "هادا كيمشي معايا، ولكن آخر أجل هو الخمستاش."
+          "ar": "هذا يناسبني، ولكن آخر موعد هو الخامس عشر."
         },
         {
           "who": "Buyer",
           "de": "Agreed. Let's meet halfway on delivery: the tenth.",
-          "ar": "متفقين. يلاه نتلاقاو فنص الطريق فالتوصيل: العاشر."
+          "ar": "متفقان. هيا نلتقي في منتصف الطريق للتسليم: العاشرة."
         }
       ],
       "exercises": [
@@ -406,7 +406,7 @@
           "type": "fill",
           "q": "⁦If you pay today, we ___ give a discount. (can)⁩",
           "a": "could",
-          "why": "we could = نقدرو"
+          "why": "we could = يمكننا"
         },
         {
           "type": "mcq",
@@ -421,27 +421,27 @@
         },
         {
           "type": "fill",
-          "q": "⁦The ___ is Friday, so we must decide today. (آخر أجل)⁩",
+          "q": "⁦⁦The ___ is Friday, so we must decide today. (الموعد النهائي)⁩⁩",
           "a": "deadline",
-          "why": "deadline = آخر أجل."
+          "why": "deadline = الموعد النهائي."
         },
         {
           "type": "order",
-          "q": "رتّب: واش كنتي غادي تفكر فثمن أقل؟",
+          "q": "رتّب: هل تفكر في ثمن أقل؟",
           "a": "Would you consider a lower price?",
           "why": "Would you consider + اسم."
         },
         {
           "type": "listen",
-          "q": "سمع واختار شنو الاقتراح",
+          "q": "اسمع واختر ما الاقتراح",
           "say": "If you order fifty units, we could pay two hundred and seventy.",
           "opts": [
-            "إلا طلبو خمسين وحدة يقدرو يخلصو ميتين وسبعين",
-            "إلا طلبو خمسين وحدة يقدرو يخلصو تلاتمية",
-            "إلا خلصو دابا ياخدو تخفيض"
+            "إذا طلبوا خمسين وحدة يمكنهم أن يدفعوا مئتين وسبعين",
+            "إذا طلبوا خمسين وحدة يمكنهم أن يدفعوا ثلاث مئة",
+            "إذا دفعوا الآن يأخذون تخفيضا"
           ],
           "a": 0,
-          "why": "two hundred and seventy = ميتين وسبعين."
+          "why": "two hundred and seventy = مئتين وسبعين."
         }
       ],
       "quiz": [
@@ -469,14 +469,14 @@
         },
         {
           "type": "mcq",
-          "q": "شنو كتعني meet halfway؟",
+          "q": "ما معنى meet halfway؟",
           "opts": [
-            "⁦نتلاقاو فنص الطريق⁩",
-            "⁦نلتاقاو فالمحطة⁩",
-            "⁦نمشيو بجوج⁩"
+            "⁦⁦نلتقي في منتصف الطريق⁩⁩",
+            "⁦⁦نلتقي في المحطة⁩⁩",
+            "⁦⁦نمشي معا⁩⁩"
           ],
           "a": 0,
-          "why": "meet halfway = تنازل من الجوج."
+          "why": "meet halfway = تنازل من الطرفين."
         }
       ]
     }

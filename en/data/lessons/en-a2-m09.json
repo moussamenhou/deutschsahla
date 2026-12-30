@@ -4,7 +4,7 @@
   "lessons": [
     {
       "id": "en-a2-m09-l1",
-      "title": "فوقتاش؟",
+      "title": "في أي وقت؟",
       "de": "The meeting is on Monday at nine.",
       "minutes": 15,
       "goals": [
@@ -15,68 +15,68 @@
       "vocab": [
         {
           "de": "in the morning",
-          "ar": "فالصباح",
+          "ar": "في الصباح",
           "pl": "",
           "ex": "I study in the morning.",
-          "exAr": "كنقرا فالصباح."
+          "exAr": "أقرأ في الصباح."
         },
         {
           "de": "on Monday",
           "ar": "نهار الاثنين",
           "pl": "",
           "ex": "The class is on Monday.",
-          "exAr": "الدرس نهار الاثنين."
+          "exAr": "الدرس يوم الاثنين."
         },
         {
           "de": "at night",
-          "ar": "فالليل",
+          "ar": "في الليل",
           "pl": "",
           "ex": "He works at night.",
-          "exAr": "كيخدم فالليل."
+          "exAr": "يعمل في الليل."
         },
         {
           "de": "at the weekend",
-          "ar": "فالويكاند",
+          "ar": "في عطلة نهاية الأسبوع",
           "pl": "",
           "ex": "We rest at the weekend.",
-          "exAr": "كنرتاحو فالويكاند."
+          "exAr": "نرتاح في عطلة نهاية الأسبوع."
         },
         {
           "de": "in 2026",
-          "ar": "فعام 2026",
+          "ar": "في عام 2026",
           "pl": "",
           "ex": "She was born in 2002.",
-          "exAr": "هي تولدات فعام 2002."
+          "exAr": "هي ولدت في عام 2002."
         },
         {
           "de": "on Friday morning",
-          "ar": "الجمعة فالصباح",
+          "ar": "الجمعة في الصباح",
           "pl": "",
           "ex": "I have an appointment on Friday morning.",
-          "exAr": "عندي موعد الجمعة فالصباح."
+          "exAr": "عندي موعد الجمعة في الصباح."
         },
         {
           "de": "during",
           "ar": "خلال",
           "pl": "",
           "ex": "Don't talk during the film.",
-          "exAr": "ما تهدرش خلال الفيلم."
+          "exAr": "لا تتحدث خلال الفيلم."
         },
         {
           "de": "until",
           "ar": "حتى",
           "pl": "",
           "ex": "I work until six.",
-          "exAr": "كنخدم حتى الستة."
+          "exAr": "أعمل حتى السادسة."
         }
       ],
       "grammar": {
         "title": "in / on / at مع الوقت",
-        "body": "القاعدة كتسالي بهاد الترتيب: at للساعة والوقت بالضبط (at six, at night, at the weekend)، on للأيام والتواريخ (on Monday, on 3 May, on Friday morning)، in للشهور والعوام والفصول وأجزاء النهار (in July, in 2026, in winter, in the morning). و at night استثناء: ماشي in the night.",
+        "body": "تنتهي القاعدة بهذا الترتيب: at للساعة والوقت بالضبط (at six, at night, at the weekend)، on للأيام والتواريخ (on Monday, on 3 May, on Friday morning)، in للشهور والسنوات والفصول وأجزاء النهار (in July, in 2026, in winter, in the morning). و at night استثناء: وليس in the night.",
         "table": {
           "cols": [
             "الحرف",
-            "مع شنو",
+            "مع ماذا",
             "أمثلة"
           ],
           "rows": [
@@ -92,7 +92,7 @@
             ],
             [
               "in",
-              "شهر / عام / فصل",
+              "شهر / سنة / فصل",
               "in July, in 2026, in winter"
             ],
             [
@@ -107,15 +107,15 @@
             ]
           ]
         },
-        "tip": "الموعد كيجي at: at nine o'clock. ولكن اليوم كيجي on: on Monday at nine. كتحط on قبل at.",
+        "tip": "الموعد يأخذ at: at nine o'clock. ولكن اليوم يأخذ on: on Monday at nine. تضع on قبل at.",
         "examples": [
           {
             "de": "My English class is on Tuesday at six in the evening.",
-            "ar": "الدرس ديال الإنجليزية نهار الثلاثاء فالستة فالعشية."
+            "ar": "درس الإنجليزية يوم الثلاثاء في السادسة مساء."
           },
           {
             "de": "We don't work during the summer.",
-            "ar": "ما كنخدموش خلال الصيف."
+            "ar": "لا نعمل خلال الصيف."
           }
         ]
       },
@@ -123,22 +123,22 @@
         {
           "who": "Leila",
           "de": "When is your exam?",
-          "ar": "فوقتاش الامتحان ديالك؟"
+          "ar": "في أي وقت امتحانك؟"
         },
         {
           "who": "Omar",
           "de": "It is on Monday at nine in the morning.",
-          "ar": "نهار الاثنين فالتمانينة فالصباح."
+          "ar": "يوم الاثنين في الثامنة صباحا."
         },
         {
           "who": "Leila",
           "de": "That is early. Do you study at night?",
-          "ar": "هادي بكري. واش كتقرا فالليل؟"
+          "ar": "هذا مبكر. هل تدرس في الليل؟"
         },
         {
           "who": "Omar",
           "de": "Yes, I study best at night, but not during the weekend.",
-          "ar": "إيه، كنقرا مزيان فالليل، ولكن ماشي فالويكاند."
+          "ar": "نعم، أدرس جيدا في الليل، ولكن ليس في عطلة نهاية الأسبوع."
         },
         {
           "who": "Leila",
@@ -148,7 +148,7 @@
         {
           "who": "Omar",
           "de": "In the morning I only revise for one hour, until eight.",
-          "ar": "فالصباح غير كنراجع ساعة، حتى الثمنية."
+          "ar": "في الصباح أراجع ساعة فقط، إلى الثامنة."
         }
       ],
       "exercises": [
@@ -161,13 +161,13 @@
             "⁦at⁩"
           ],
           "a": 1,
-          "why": "الأيام كتاخد on."
+          "why": "الأيام تأخذ on."
         },
         {
           "type": "fill",
           "q": "⁦I get up early ___ the morning. (in / on / at)⁩",
           "a": "in",
-          "why": "in + the morning، حيت هي جزء من النهار."
+          "why": "in + the morning، لأنها جزء من النهار."
         },
         {
           "type": "mcq",
@@ -184,25 +184,25 @@
           "type": "fill",
           "q": "⁦We were born ___ 2002. (in / on / at)⁩",
           "a": "in",
-          "why": "العام كياخد in."
+          "why": "السنة تأخذ in."
         },
         {
           "type": "order",
-          "q": "رتّب: عندي موعد الجمعة فالصباح.",
+          "q": "رتّب: عندي موعد الجمعة في الصباح.",
           "a": "I have an appointment on Friday morning.",
           "why": "on + اليوم + جزء النهار."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فوقتاش",
+          "q": "اسمع واختر في أي وقت",
           "say": "My English class is on Tuesday at six in the evening.",
           "opts": [
-            "الثلاثاء فالستة فالعشية",
-            "الاثنين فالستة فالصباح",
-            "الخميس فالصباح"
+            "الثلاثاء في السادسة مساء",
+            "الاثنين في السادسة صباحا",
+            "الخميس في الصباح"
           ],
           "a": 0,
-          "why": "on + اليوم، at + الساعة، in + العشية."
+          "why": "on + اليوم، at + الساعة، in + المساء."
         }
       ],
       "quiz": [
@@ -215,7 +215,7 @@
             "⁦at⁩"
           ],
           "a": 2,
-          "why": "الساعة كتاخد at."
+          "why": "الساعة تأخذ at."
         },
         {
           "type": "mcq",
@@ -226,11 +226,11 @@
             "⁦at⁩"
           ],
           "a": 0,
-          "why": "الشهر كياخد in."
+          "why": "الشهر يأخذ in."
         },
         {
           "type": "mcq",
-          "q": "أشمن جملة صحيحة؟",
+          "q": "أي جملة صحيحة؟",
           "opts": [
             "⁦I will call you in Monday.⁩",
             "⁦I will call you on Monday.⁩",
@@ -243,75 +243,75 @@
     },
     {
       "id": "en-a2-m09-l2",
-      "title": "فين كاين؟",
+      "title": "أين هو؟",
       "de": "It is opposite the bank.",
       "minutes": 16,
       "goals": [
-        "توصف البلاصة: next to, between, opposite, under",
+        "توصف المكان: next to, between, opposite, under",
         "تعطي طريق: through, across, along, into",
-        "تفهم وتوصف الطريق فالشارع"
+        "تفهم وتصف الطريق في الشارع"
       ],
       "vocab": [
         {
           "de": "in front of",
-          "ar": "قدّام",
+          "ar": "أمام",
           "pl": "",
           "ex": "Wait in front of the station.",
-          "exAr": "تسنى قدّام المحطة."
+          "exAr": "انتظر أمام المحطة."
         },
         {
           "de": "opposite",
-          "ar": "قبالة",
+          "ar": "مقابل",
           "pl": "",
           "ex": "The café is opposite the bank.",
-          "exAr": "القهوة قبالة البنكة."
+          "exAr": "المقهى مقابل البنك."
         },
         {
           "de": "between",
           "ar": "بين",
           "pl": "",
           "ex": "The shop is between the bakery and the pharmacy.",
-          "exAr": "الحانوت بين الفرّان والصيدلية."
+          "exAr": "المتجر بين المخبزة والصيدلية."
         },
         {
           "de": "next to",
-          "ar": "حدا",
+          "ar": "بجانب",
           "pl": "",
           "ex": "Park next to the school.",
-          "exAr": "وقف حدا المدرسة."
+          "exAr": "توقف بجانب المدرسة."
         },
         {
           "de": "under",
           "ar": "تحت",
           "pl": "",
           "ex": "The keys are under the table.",
-          "exAr": "السفاتح تحت الطبلة."
+          "exAr": "النظارات تحت الطاولة."
         },
         {
           "de": "through",
           "ar": "من داخل / عبر",
           "pl": "",
           "ex": "Walk through the market.",
-          "exAr": "دوز من داخل السوق."
+          "exAr": "اعبر من داخل السوق."
         },
         {
           "de": "across",
           "ar": "عبر (لجهة أخرى)",
           "pl": "",
           "ex": "Go across the bridge.",
-          "exAr": "دوز عبر القنطرة."
+          "exAr": "اعبر الجسر."
         },
         {
           "de": "along",
           "ar": "على طول",
           "pl": "",
           "ex": "Walk along the river.",
-          "exAr": "تمشى على طول الواد."
+          "exAr": "امش على طول الوادي."
         }
       ],
       "grammar": {
-        "title": "حروف البلاصة والحركة",
-        "body": "حروف البلاصة كتقول فين كاين الشي: in (داخل)، on (على السطح)، at (فبلاصة محددة)، under (تحت)، between (بين جوج)، opposite (قبالة)، next to (حدا). وحروف الحركة كتقول فين كتمشي: into (لداخل)، out of (من الداخل)، through (من وسط)، across (لجهة أخرى)، along (على طول).",
+        "title": "حروف المكان والحركة",
+        "body": "حروف المكان تقول أين يوجد الشيء: in (داخل)، on (على السطح)، at (في مكان محدد)، under (تحت)، between (بين اثنين)، opposite (مقابل)، next to (بجانب). وحروف الحركة تقول أين تذهب: into (إلى الداخل)، out of (من الداخل)، through (من الوسط)، across (إلى الجهة الأخرى)، along (على طول).",
         "table": {
           "cols": [
             "الحرف",
@@ -321,12 +321,12 @@
           "rows": [
             [
               "in front of",
-              "قدّام",
+              "أمام",
               "in front of the door"
             ],
             [
               "opposite",
-              "قبالة",
+              "مقابل",
               "opposite the mosque"
             ],
             [
@@ -351,15 +351,15 @@
             ]
           ]
         },
-        "tip": "into كتعني الحركة لداخل: She went into the shop. و in كتعني البلاصة: She is in the shop. نفس الشي مع out of و outside.",
+        "tip": "into تعني الحركة إلى الداخل: She went into the shop. و in تعني المكان: She is in the shop. والشيء نفسه مع out of و outside.",
         "examples": [
           {
             "de": "Go along this street, then across the square, and the hotel is on your left.",
-            "ar": "مشي على طول هاد الزنقة، ومن بعد دوز عبر الساحة، والفندق على يسارك."
+            "ar": "امش على طول هذا الشارع، ثم اعبر الساحة، والفندق على يسارك."
           },
           {
             "de": "The pharmacy is between the bank and the café.",
-            "ar": "الصيدلية بين البنكة والقهوة."
+            "ar": "الصيدلية بين البنك والمقهى."
           }
         ]
       },
@@ -367,32 +367,32 @@
         {
           "who": "Tourist",
           "de": "Excuse me, where is the post office?",
-          "ar": "سمح ليا، فين كاينة البوسطة؟"
+          "ar": "عذرا، أين مكتب البريد؟"
         },
         {
           "who": "Youssef",
           "de": "Go along this street and turn left at the mosque.",
-          "ar": "مشي على طول هاد الزنقة ودور على اليسار عند الجامع."
+          "ar": "امش على طول هذا الشارع وانعطف إلى اليسار عند المسجد."
         },
         {
           "who": "Tourist",
           "de": "Is it far?",
-          "ar": "واش بعيدة؟"
+          "ar": "هل هي بعيدة؟"
         },
         {
           "who": "Youssef",
           "de": "No, five minutes. It is opposite the big bank, between a café and a bakery.",
-          "ar": "لا، خمسة دقايق. هي قبالة البنكة الكبيرة، بين قهوة وفرّان."
+          "ar": "لا، خمس دقائق. هي مقابل البنك الكبير، بين مقهى ومخبزة."
         },
         {
           "who": "Tourist",
           "de": "Do I go through the market?",
-          "ar": "واش ندوز من داخل السوق؟"
+          "ar": "هل أعبر من داخل السوق؟"
         },
         {
           "who": "Youssef",
           "de": "No, don't go through the market. Go across the square and you will see it.",
-          "ar": "لا، ما تدوزش من داخل السوق. دوز عبر الساحة وغادي تشوفها."
+          "ar": "لا، لا تعبر من داخل السوق. اعبر الساحة وستراها."
         }
       ],
       "exercises": [
@@ -405,7 +405,7 @@
             "⁦across⁩"
           ],
           "a": 0,
-          "why": "بين جوج → between."
+          "why": "بين اثنين → between."
         },
         {
           "type": "fill",
@@ -426,24 +426,24 @@
         },
         {
           "type": "fill",
-          "q": "⁦The hotel is ___ the station, on the other side of the road. (قبالة)⁩",
+          "q": "⁦⁦The hotel is ___ the station, on the other side of the road. (مقابل)⁩⁩",
           "a": "opposite",
           "why": "opposite = قبالة."
         },
         {
           "type": "order",
-          "q": "رتّب: القهوة قبالة البنكة.",
+          "q": "رتّب: المقهى مقابل البنك.",
           "a": "The café is opposite the bank.",
-          "why": "opposite + البلاصة."
+          "why": "opposite + المكان."
         },
         {
           "type": "listen",
-          "q": "سمع واختار فين الفندق",
+          "q": "اسمع واختر أين الفندق",
           "say": "Go across the square and the hotel is on your left.",
           "opts": [
-            "دوز عبر الساحة والفندق على يسارك",
-            "دوز عبر الساحة والفندق على يمينك",
-            "دوز من السوق والفندق قدامك"
+            "اعبر الساحة والفندق على يسارك",
+            "اعبر الساحة والفندق على يمينك",
+            "اعبر من السوق والفندق أمامك"
           ],
           "a": 0,
           "why": "on your left = على يسارك."
@@ -474,14 +474,14 @@
         },
         {
           "type": "mcq",
-          "q": "فين كاين «next to»؟",
+          "q": "أين يوجد «next to»؟",
           "opts": [
             "⁦على طول⁩",
-            "⁦حدا⁩",
+            "⁦⁦بجانب⁩⁩",
             "⁦تحت⁩"
           ],
           "a": 1,
-          "why": "next to = حدا."
+          "why": "next to = بجانب."
         }
       ]
     }
