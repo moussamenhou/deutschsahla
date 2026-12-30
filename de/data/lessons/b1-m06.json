@@ -145,9 +145,9 @@
      "type": "mcq",
      "q": "Ihr Vertrag läuft bis zum 30. September. Eine Kündigung ist bis vier Wochen vorher möglich. — متى عليك أن تلغي العقد؟",
      "opts": [
-      "أربعة أسابيع قبل 30 شتنبر",
-      "ف30 شتنبر",
-      "من بعد 30 شتنبر"
+      "أربعة أسابيع قبل 30 سبتمبر",
+      "في 30 سبتمبر",
+      "بعد 30 سبتمبر"
      ],
      "a": 0,
      "why": "bis vier Wochen vorher = حتى أربعة أسابيع قبل."
@@ -240,7 +240,7 @@
    "de": "Nachrichten und soziale Medien",
    "minutes": 17,
    "goals": [
-    "تحكي عن مصدر أخبارك",
+    "تتحدث عن مصدر أخبارك",
     "تعبر عن رأيك على الإنترنت بجمل واضحة",
     "تستعمل Passiv Präteritum في الأخبار"
    ],

@@ -9,7 +9,7 @@
    "minutes": 16,
    "goals": [
     "تهدر على الطقس بـ il fait",
-    "تحكي على نهارك بالأفعال الضمائرية",
+    "تتحدث عن نهارك بالأفعال الضمائرية",
     "تستعمل le matin / l'après-midi / le soir"
    ],
    "vocab": [
@@ -116,7 +116,7 @@
     "examples": [
      {
       "de": "Il fait chaud à Marrakech en juillet.",
-      "ar": "يشتد الحر في مراكش في يوليوز."
+      "ar": "يشتد الحر في مراكش في يوليو."
      },
      {
       "de": "Je me lève tôt le matin.",
@@ -418,7 +418,7 @@
      "type": "fill",
      "q": "Nous allons ___ (يأكل).",
      "a": "manger",
-     "why": "من بعد aller كيجي الفعل فالمصدر."
+     "why": "بعد aller يأتي الفعل في المصدر."
     },
     {
      "type": "mcq",

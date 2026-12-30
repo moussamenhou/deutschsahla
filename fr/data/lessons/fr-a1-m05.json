@@ -429,7 +429,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: أي سؤال سمعتي؟",
+     "q": "اسمع واختر: أي سؤال سمعت؟",
      "say": "Est-ce que tu es étudiant ?",
      "opts": [
       "Est-ce que tu es étudiant ?",

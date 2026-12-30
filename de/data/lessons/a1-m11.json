@@ -66,7 +66,7 @@
      "ar": "بعد ذلك",
      "pl": "",
      "ex": "Danach bin ich einkaufen gegangen.",
-     "exAr": "من بعد مشيت نشري."
+     "exAr": "ثم ذهبت لأشتري."
     }
    ],
    "grammar": {
@@ -237,13 +237,13 @@
   },
   {
    "id": "a1-m11-l2",
-   "title": "مشيت وجيت",
+   "title": "ذهبت وعدت",
    "de": "Ich bin gefahren",
    "minutes": 15,
    "goals": [
     "تفرق بين haben و sein في الماضي",
     "تعرف Partizip الحركة",
-    "تحكي على السفر"
+    "تتحدث عن السفر"
    ],
    "vocab": [
     {
@@ -251,7 +251,7 @@
      "ar": "يذهب",
      "pl": "",
      "ex": "Ich bin zu Fuß gegangen.",
-     "exAr": "مشيت على رجليا."
+     "exAr": "ذهبت على قدميّ."
     },
     {
      "de": "fahren",
