@@ -121,6 +121,14 @@ export async function render(){
     const html=typeof out==='string'?out:out.html;
     app.innerHTML=html;
     app.classList.remove('fade-in');void app.offsetWidth;app.classList.add('fade-in');
+    /* the class is applied right here, so the cleanup belongs here too: a guard on
+       a fixed timer can fire before a slow render and never look at it again */
+    const unstick=()=>{app.classList.remove('fade-in');app.style.removeProperty('animation');};
+    app.addEventListener('animationend',unstick,{once:true});
+    setTimeout(unstick,500);
+    /* the home hero and stats strip animate for .85s and .9s+.2s; strip their
+       animation after that render, leaving the classes that carry the layout */
+    setTimeout(()=>{document.querySelectorAll('.hero-in>*,.stats-strip').forEach(el=>{el.style.setProperty('animation','none','important')});},1300);
     if(out&&out.mount)currentCleanup=await out.mount(app)||null;
     syncScroll();
     watchReveals(app);
@@ -171,9 +179,8 @@ render();
 /* an entrance animation that never starts leaves the page at opacity 0, and the
    learner sees a blank page with the right title. Nothing may stay invisible. */
 function revealStuck(){
+  /* backstop only: the real cleanup is per render, where .fade-in is applied */
   document.querySelectorAll('.fade-in,.hero-in>*,.stats-strip,.rv').forEach(el=>{
-    /* the animation origin outranks the inline style origin, so opacity:1 cannot
-       win: the animation itself has to go, and only then is the page visible */
     if(parseFloat(getComputedStyle(el).opacity)===0)el.style.setProperty('animation','none','important');
   });
 }
