@@ -3,7 +3,7 @@
  "lessons": [
   {
    "id": "b2-m08-l1",
-   "title": "استراتيجية القراءة فامتحان B2",
+   "title": "استراتيجية القراءة في امتحان B2",
    "de": "Lesen",
    "minutes": 18,
    "goals": [
@@ -252,7 +252,7 @@
   },
   {
    "id": "b2-m08-l2",
-   "title": "استراتيجية السمع فامتحان B2",
+   "title": "استراتيجية السمع في امتحان B2",
    "de": "Hören",
    "minutes": 18,
    "goals": [
@@ -294,7 +294,7 @@
      "ar": "يفوت",
      "pl": "",
      "ex": "Wegen der Verspätung habe ich den Zug verpasst.",
-     "exAr": "بسبب التأخير فوت القطار."
+     "exAr": "بسبب التأخير فوّت القطار."
     },
     {
      "de": "die Abfahrt",
@@ -623,7 +623,7 @@
      },
      {
       "de": "Meiner Meinung nach sollte die Stadt mehr Wohnungen bauen.",
-      "ar": "فرأيي، خاص المدينة تبني شقق أكثر."
+      "ar": "في رأيي، يجب أن تبني المدينة شققاً أكثر."
      }
     ]
    },

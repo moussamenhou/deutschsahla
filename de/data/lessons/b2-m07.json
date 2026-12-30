@@ -481,7 +481,7 @@
      "opts": [
       "فهم غالط",
       "فهم كامل",
-      "ما فهمش"
+      "لم يفهم"
      ],
      "a": 0,
      "why": "miss- = غالط."
@@ -613,7 +613,7 @@
     "examples": [
      {
       "de": "Das Angebot ist sowohl günstig als auch nachhaltig.",
-      "ar": "العرض رخيص ومستدام فحال فحال."
+      "ar": "العرض رخيص ومستدام على حد سواء."
      },
      {
       "de": "Weder die Firma noch die Kunden waren zufrieden.",

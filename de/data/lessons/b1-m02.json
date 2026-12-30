@@ -247,7 +247,7 @@
    "minutes": 17,
    "goals": [
     "تحكي على مشكل مع جار بأدب وبلا تصعيد",
-    "تستعمل obwohl وtrotzdem فبلاصتهم",
+    "تستعمل obwohl وtrotzdem في مكانهما",
     "تقترح حل وتوصل لاتفاق"
    ],
    "vocab": [
@@ -399,7 +399,7 @@
      "type": "fill",
      "q": "Es war sehr laut. ___ habe ich die Polizei nicht gerufen. (تناقض)",
      "a": "Trotzdem",
-     "why": "trotzdem = مع ذلك، وكتجي فبداية الجملة."
+     "why": "trotzdem = مع ذلك، وتأتي في بداية الجملة."
     },
     {
      "type": "mcq",

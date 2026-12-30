@@ -7,7 +7,7 @@
    "de": "Umwelt und Mülltrennung",
    "minutes": 17,
    "goals": [
-    "تفهم قواعد الفرز والبيئة فألمانيا",
+    "تفهم قواعد الفرز والبيئة في ألمانيا",
     "تحكي عن عاداتك في المنزل",
     "تستعمل sodass وso … dass"
    ],
@@ -24,7 +24,7 @@
      "ar": "فرز النفايات",
      "pl": "",
      "ex": "In Deutschland ist Mülltrennung wichtig.",
-     "exAr": "فألمانيا فرز النفايات مهم."
+     "exAr": "في ألمانيا، فرز النفايات مهم."
     },
     {
      "de": "die Verpackung",
@@ -219,7 +219,7 @@
       "vermeide"
      ],
      "a": 0,
-     "why": "man + sollte + Infinitiv فآخر الجملة."
+     "why": "man + sollte + Infinitiv في آخر الجملة."
     },
     {
      "type": "mcq",

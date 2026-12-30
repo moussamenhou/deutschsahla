@@ -379,11 +379,11 @@
      "q": "«Wir suchen eine Verkäuferin. Sie arbeiten im Team und sind flexibel.» ما الذي يطلبونه؟",
      "opts": [
       "العمل وحدك",
-      "العمل ففريق والمرونة",
+      "العمل في فريق والمرونة",
       "السفر كثيراً"
      ],
      "a": 1,
-     "why": "im Team = ففريق، flexibel = مرن."
+     "why": "im Team = في فريق، flexibel = مرن."
     },
     {
      "type": "fill",

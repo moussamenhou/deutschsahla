@@ -17,7 +17,7 @@
      "ar": "نهاية الأسبوع",
      "pl": "die Wochenenden",
      "ex": "Am Wochenende war ich in Bonn.",
-     "exAr": "فآخر الأسبوع كنت فبون."
+     "exAr": "في نهاية الأسبوع كنت في بون."
     },
     {
      "de": "der Ausflug",
@@ -147,7 +147,7 @@
     {
      "who": "Youssef",
      "de": "Nein, ich bin früh aufgestanden. Ich habe für die Prüfung gelernt.",
-     "ar": "لا، فيقت مبكراً. قريت للامتحان."
+     "ar": "لا، استيقظت مبكراً. قرأت للامتحان."
     }
    ],
    "exercises": [
@@ -291,7 +291,7 @@
      "ar": "القرية",
      "pl": "die Dörfer",
      "ex": "Wir wohnten in einem kleinen Dorf.",
-     "exAr": "كنا ساكنين فدوار صغير."
+     "exAr": "كنا نسكن في قرية صغيرة."
     },
     {
      "de": "die Schule",
@@ -430,8 +430,8 @@
      "q": "اسمع: أين سكنوا؟",
      "say": "Wir haben in einem kleinen Dorf gewohnt.",
      "opts": [
-      "فمدينة كبيرة",
-      "فدوار صغير",
+      "في مدينة كبيرة",
+      "في قرية صغيرة",
       "حدا البحر"
      ],
      "a": 1,

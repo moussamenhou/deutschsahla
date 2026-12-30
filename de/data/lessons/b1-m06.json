@@ -173,7 +173,7 @@
      "type": "fill",
      "q": "Ich glaube, ___ die Verbindung zu langsam ist",
      "a": "dass",
-     "why": "معلومة فجملة ثانوية → dass."
+     "why": "معلومة في جملة ثانوية → dass."
     },
     {
      "type": "listen",

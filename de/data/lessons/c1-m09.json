@@ -70,7 +70,7 @@
     }
    ],
    "grammar": {
-    "title": "هيكل الـErörterung فخمس خطوات",
+    "title": "هيكل الـErörterung في خمس خطوات",
     "body": "المقدمة: جملة واحدة تقدم الموضوع دون رأي: «Die Frage, ob ... , wird seit Jahren diskutiert.» الجزء الأول: الحجج التي تدعم جهة، كل واحدة بجملة توكيد + تعليل + مثال: «Zunächst spricht für X, dass ...». الجزء الثاني: الحجج المعاكسة، بصدق لا بإضعاف: «Allerdings wird eingewandt, dass ...». الموازنة: تقارن: «Während X vor allem kurzfristig wirkt, betrifft Y die Grundlage.» الموقف: تقول رأيك بوضوح: «Aus meiner Sicht überwiegt ...». الخاتمة: تخلص دون حجج جديدة: «Zusammenfassend lässt sich sagen, dass ...». وفي Erörterung الخطية تدافع عن جهة واحدة من الأول؛ وفي Erörterung الجدلية تعطي الوجهين وتوازن. وإذا لم تعرف المطلوب، فاختر الجدلية: أصعب، ولكنك لا تخطئ في التوازن.",
     "table": {
      "cols": [
@@ -446,7 +446,7 @@
      "type": "fill",
      "q": "Im ___ steht die Frage, wie Forschung langfristig möglich bleibt.",
      "a": "Mittelpunkt",
-     "why": "im Mittelpunkt stehen = يكون فمحور الاهتمام."
+     "why": "im Mittelpunkt stehen = يكون في محور الاهتمام."
     },
     {
      "type": "order",

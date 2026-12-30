@@ -186,7 +186,7 @@
      "type": "fill",
      "q": "Die im März ___ (beschließen) Regelung tritt im Juli in Kraft.",
      "a": "beschlossene",
-     "why": "Partizip II + e فنهاية الصفة: beschlossene."
+     "why": "Partizip II + e في نهاية الصفة: beschlossene."
     },
     {
      "type": "fill",
@@ -469,7 +469,7 @@
       "السبب فقط"
      ],
      "a": 0,
-     "why": "stehend = وهو واقف فداك الوقت."
+     "why": "stehend = وهو واقف في ذلك الوقت."
     },
     {
      "type": "mcq",

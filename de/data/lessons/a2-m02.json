@@ -24,7 +24,7 @@
      "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete ist 780 Euro warm.",
-     "exAr": "السومة 780 يورو بالصوارد."
+     "exAr": "الإيجار 780 يورو بالعربون."
     },
     {
      "de": "die Nebenkosten",
@@ -109,7 +109,7 @@
      },
      {
       "de": "Wir sitzen auf dem Balkon.",
-      "ar": "نجلس في البلكون."
+      "ar": "نجلس في الشرفة."
      }
     ]
    },
@@ -150,18 +150,18 @@
      "type": "mcq",
      "q": "«2-Zimmer-Wohnung, 780 € warm, 3. Stock, Balkon» ما الذي لم يُذكر في الإعلان؟",
      "opts": [
-      "السومة",
+      "الإيجار",
       "الطابق",
       "الضمان"
      ],
      "a": 2,
-     "why": "الإعلان فيه السومة والطابق والبلكون، ولكن ما فيهش الضمان."
+     "why": "الإعلان فيه الإيجار والطابق والشرفة، ولكن ليس فيه الضمان."
     },
     {
      "type": "fill",
      "q": "Ich wohne ___ der Stadt. (in / auf)",
      "a": "in",
-     "why": "السكن فمدينة: in + Dativ → in der Stadt."
+     "why": "السكن في مدينة: in + Dativ → in der Stadt."
     },
     {
      "type": "mcq",

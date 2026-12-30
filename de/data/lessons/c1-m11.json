@@ -241,7 +241,7 @@
      "opts": [
       "بعد الاسم",
       "أولاً",
-      "فآخر الجملة"
+      "في آخر الجملة"
      ],
      "a": 0,
      "why": "Den Autoren zufolge ..."
@@ -254,7 +254,7 @@
    "de": "Berufssprache: Präsentieren und Verhandeln",
    "minutes": 23,
    "goals": [
-    "تعرض فكرة فاجتماع بترتيب واضح وبجمل قصيرة",
+    "تعرض فكرة في اجتماع بترتيب واضح وبجمل قصيرة",
     "تتفاوض بجمل تفتح الباب ولا تسده",
     "تعرف صيغ المقاطعة المؤدبة والرجوع للنقطة"
    ],
@@ -292,7 +292,7 @@
      "ar": "يتنازل، يأتي في منتصف الطريق",
      "pl": "",
      "ex": "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen.",
-     "exAr": "نقدرو نتنازلو ليك فآجال التسليم."
+     "exAr": "يمكننا أن نتنازل لك في آجال التسليم."
     },
     {
      "de": "die Zusage",
@@ -363,7 +363,7 @@
      },
      {
       "de": "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen, wenn Sie die Menge erhöhen.",
-      "ar": "نقدرو نتنازلو ليك فآجال التسليم إلا زدتي الكمية."
+      "ar": "يمكننا أن نتنازل لك في آجال التسليم إذا زدت الكمية."
      },
      {
       "de": "Halten wir fest: Sie liefern bis Freitag, wir prüfen bis Montag.",

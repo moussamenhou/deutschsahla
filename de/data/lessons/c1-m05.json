@@ -241,7 +241,7 @@
       "في المكان الثاني"
      ],
      "a": 0,
-     "why": "القاعدة الأساسية: الفعل المصرّف فآخر الجملة الفرعية."
+     "why": "القاعدة الأساسية: الفعل المصرّف في آخر الجملة الفرعية."
     }
    ]
   },
@@ -359,7 +359,7 @@
     "examples": [
      {
       "de": "Die Behörde hat den Antrag im März wegen formaler Mängel abgelehnt.",
-      "ar": "الإدارة رفضت الطلب فمارس بسبب نقائص شكلية."
+      "ar": "رفضت الإدارة الطلب في مارس بسبب نقائص شكلية."
      },
      {
       "de": "Den Vorschlag hat die Kommission geprüft, ohne die Betroffenen zu hören.",
@@ -390,7 +390,7 @@
     {
      "who": "Youssef",
      "de": "Also: Im März lehnte die Behörde den Antrag ab. Die Begründung waren formale Mängel.",
-     "ar": "إذن: فمارس رفضت الإدارة الطلب. التعليل كان نقائص شكلية."
+     "ar": "إذن: رفضت الإدارة الطلب في مارس، وكان التعليل نقائص شكلية."
     },
     {
      "who": "Lektor",
@@ -400,7 +400,7 @@
     {
      "who": "Youssef",
      "de": "Verstanden: Die Behörde lehnte im März ab, und zwar wegen formaler Mängel.",
-     "ar": "مفهوم: الإدارة رفضت فمارس، والسبب نقائص شكلية."
+     "ar": "مفهوم: رفضت الإدارة الطلب في مارس، والسبب نقائص شكلية."
     }
    ],
    "exercises": [
@@ -410,7 +410,7 @@
      "opts": [
       "تقسيم المعطيات على جملتين ووضع الأهم أولاً",
       "حذف الأفعال",
-      "كتابة كل المعطيات فجملة وحدة"
+      "كتابة كل المعطيات في جملة واحدة"
      ],
      "a": 0,
      "why": "النص: Angaben auf zwei Sätze zu verteilen und das Wichtigste an den Anfang zu setzen."

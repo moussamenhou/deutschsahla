@@ -82,7 +82,7 @@
       [
        "خطة",
        "Ich werde im Juli nach Berlin fahren.",
-       "werden + Infinitiv فآخر الجملة"
+       "werden + Infinitiv في آخر الجملة"
       ],
       [
        "توقع",
@@ -152,7 +152,7 @@
      "opts": [
       "حتى 14 يوماً قبل الوصول",
       "حتى 14 يوماً بعد الوصول",
-      "فأي وقت"
+      "في أي وقت"
      ],
      "a": 0,
      "why": "bis 14 Tage vor der Anreise = حتى 14 يوماً قبل الوصول."
@@ -422,7 +422,7 @@
       "falsch"
      ],
      "a": 0,
-     "why": "fünfzig = 50، den Anschluss verpasst = فاتو الربط."
+     "why": "fünfzig = 50، den Anschluss verpasst = فوّت الربط."
     },
     {
      "type": "mcq",

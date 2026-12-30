@@ -3,7 +3,7 @@
  "lessons": [
   {
    "id": "a1-m08-l1",
-   "title": "التذكرة والطرين",
+   "title": "التذكرة والقطار",
    "de": "Bus, Bahn, Fahrkarte",
    "minutes": 15,
    "goals": [
@@ -104,7 +104,7 @@
      },
      {
       "de": "Der Zug hat zwanzig Minuten Verspätung.",
-      "ar": "الطرين لديه عشرين دقيقة تأخير."
+      "ar": "القطار متأخر عشرين دقيقة."
      }
     ]
    },
@@ -117,7 +117,7 @@
     {
      "who": "Beamter",
      "de": "Um neun Uhr zwanzig, Gleis fünf.",
-     "ar": "فتسعة وعشرين، الرصيف خمسة."
+     "ar": "في التاسعة والعشرين، الرصيف خمسة."
     },
     {
      "who": "Youssef",
