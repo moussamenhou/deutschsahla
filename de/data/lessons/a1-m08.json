@@ -246,21 +246,21 @@
      "ar": "على اليسار",
      "pl": "",
      "ex": "Gehen Sie links.",
-     "exAr": "مشي على اليسار."
+     "exAr": "سِر إلى اليسار."
     },
     {
      "de": "rechts",
      "ar": "على اليمين",
      "pl": "",
      "ex": "Die Apotheke ist rechts.",
-     "exAr": "الفارماسيان على اليمين."
+     "exAr": "الصيدلية على اليمين."
     },
     {
      "de": "geradeaus",
      "ar": "إلى الأمام",
      "pl": "",
      "ex": "Gehen Sie geradeaus.",
-     "exAr": "مشي نيشان."
+     "exAr": "سِر إلى الأمام مباشرة."
     },
     {
      "de": "die Kreuzung",
@@ -337,17 +337,17 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wie komme ich zum Bürgeramt?",
-     "ar": "عذراً، كيف أصل إلى دار المواطن؟"
+     "ar": "عذراً، كيف أصل إلى مكتب المواطن؟"
     },
     {
      "who": "Passantin",
      "de": "Gehen Sie hier geradeaus, dann die zweite Straße links.",
-     "ar": "مشي من هنا نيشان، ومن بعد الزنقة الثانية على اليسار."
+     "ar": "سِر من هنا إلى الأمام مباشرة، ثم الشارع الثاني على اليسار."
     },
     {
      "who": "Youssef",
      "de": "Und dann?",
-     "ar": "ومن بعد؟"
+     "ar": "ثم ماذا؟"
     },
     {
      "who": "Passantin",
@@ -368,7 +368,7 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "„Gehen Sie ___ .“ (نيشان)",
+     "q": "„Gehen Sie ___ .“ (إلى الأمام)",
      "opts": [
       "geradeaus",
       "weit",
@@ -402,7 +402,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: الإدارة حدى البوسطا.",
+     "q": "رتّب: الإدارة بجانب البريد.",
      "a": "Das Amt ist neben der Post.",
      "why": ""
     },
@@ -435,7 +435,7 @@
      "type": "mcq",
      "q": "„die Kreuzung“ =",
      "opts": [
-      "الزنقة",
+      "الشارع",
       "المحطة",
       "التقاطع"
      ],
