@@ -7,9 +7,9 @@
    "de": "Eine Reise buchen",
    "minutes": 17,
    "goals": [
-    "تحجز تذكرة قطار وغرفة فالفندق بالمعلومات الضرورية",
-    "تفرّق بين «فين؟» (Dativ) و«لوين؟» (Akkusativ)",
-    "تسأل على الثمن والوقت ديال الوصول"
+    "تحجز تذكرة قطار وغرفة في الفندق بالمعلومات الضرورية",
+    "تفرق بين «أين؟» (Dativ) و«إلى أين؟» (Akkusativ)",
+    "تسأل عن الثمن ووقت الوصول"
    ],
    "vocab": [
     {
@@ -17,39 +17,39 @@
      "ar": "السفرة / الرحلة",
      "pl": "die Reisen",
      "ex": "Die Reise nach Berlin dauert vier Stunden.",
-     "exAr": "الرحلة لبرلين كتاخد أربع سوايع."
+     "exAr": "تستغرق الرحلة إلى برلين أربع ساعات."
     },
     {
      "de": "buchen",
      "ar": "يحجز",
      "pl": "",
      "ex": "Ich buche ein Hotel für zwei Nächte.",
-     "exAr": "كنحجز أوتيل لجوج ليالي."
+     "exAr": "أحجز فندقاً لليلتين."
     },
     {
      "de": "die Fahrkarte",
      "ar": "تذكرة السفر",
      "pl": "die Fahrkarten",
      "ex": "Eine Fahrkarte nach München, bitte.",
-     "exAr": "تذكرة لميونخ عافاك."
+     "exAr": "تذكرة إلى ميونخ، من فضلك."
     },
     {
      "de": "das Gleis",
-     "ar": "الرصيف (ديال القطار)",
+     "ar": "الرصيف (الخاص بالقطار)",
      "pl": "die Gleise",
      "ex": "Der Zug fährt von Gleis fünf.",
-     "exAr": "القطار كيخرج من الرصيف خمسة."
+     "exAr": "ينطلق القطار من الرصيف خمسة."
     },
     {
      "de": "das Einzelzimmer",
      "ar": "غرفة فردية",
      "pl": "die Einzelzimmer",
      "ex": "Ich möchte ein Einzelzimmer mit Frühstück.",
-     "exAr": "بغيت غرفة فردية بالفطور."
+     "exAr": "أريد غرفة فردية مع الفطور."
     },
     {
      "de": "die Übernachtung",
-     "ar": "المبيت (ليلة فالفندق)",
+     "ar": "المبيت (ليلة في الفندق)",
      "pl": "die Übernachtungen",
      "ex": "Eine Übernachtung kostet achtzig Euro.",
      "exAr": "ليلة وحدة بتمنية وتمانين يورو."
@@ -59,19 +59,19 @@
      "ar": "الفاليزة",
      "pl": "die Koffer",
      "ex": "Mein Koffer ist zu schwer.",
-     "exAr": "الفاليزة ديالي تقيلة بزاف."
+     "exAr": "حقيبتي ثقيلة جداً."
     },
     {
      "de": "die Ankunft",
      "ar": "الوصول",
      "pl": "",
      "ex": "Die Ankunft ist um achtzehn Uhr.",
-     "exAr": "الوصول فالستة ديال العشية."
+     "exAr": "الوصول في السادسة مساءً."
     }
    ],
    "grammar": {
-    "title": "فين؟ Dativ — لوين؟ Akkusativ",
-    "body": "شي حروف (in, an, auf, über, unter, vor, hinter, neben, zwischen) كيبدلو الحالة على حسب السؤال: «فين؟» (wo?) كتاخد Dativ، و«لوين؟» (wohin?) كتاخد Akkusativ.",
+    "title": "أين؟ Dativ — إلى أين؟ Akkusativ",
+    "body": "بعض الحروف (in, an, auf, über, unter, vor, hinter, neben, zwischen) تغير الحالة حسب السؤال: «أين؟» (wo?) تأخذ Dativ، و«إلى أين؟» (wohin?) تأخذ Akkusativ.",
     "table": {
      "cols": [
       "الحرف",
@@ -101,15 +101,15 @@
       ]
      ]
     },
-    "tip": "علامة سهلة: Akkusativ كيبدل الاسم (der → den، die → die، das → das). Dativ: dem / der / dem.",
+    "tip": "علامة سهلة: Akkusativ يغير الاسم (der → den، die → die، das → das). وDativ: dem / der / dem.",
     "examples": [
      {
       "de": "Ich fahre in die Stadt und warte am Bahnhof.",
-      "ar": "كنمشي للمدينة وكنتسنى فالمحطة."
+      "ar": "أذهب إلى المدينة وأنتظر في المحطة."
      },
      {
       "de": "Wir gehen ins Hotel und bleiben im Zimmer.",
-      "ar": "كنمشيو للأوتيل وكنبقاو فالبيت."
+      "ar": "نذهب إلى الفندق ونبقى في الغرفة."
      }
     ]
    },
@@ -117,27 +117,27 @@
     {
      "who": "Samira",
      "de": "Guten Tag, ich möchte eine Reise nach München buchen.",
-     "ar": "نهار سعيد، بغيت نحجز رحلة لميونخ."
+     "ar": "يوم سعيد، أريد حجز رحلة إلى ميونخ."
     },
     {
      "who": "Herr Lang",
      "de": "Wann möchten Sie fahren?",
-     "ar": "إيمتى بغيتي تمشي؟"
+     "ar": "متى تريد أن تذهب؟"
     },
     {
      "who": "Samira",
      "de": "Am Freitag, den zwölften. Ein Zug am Morgen, wenn es geht.",
-     "ar": "نهار الجمعة، ثناش. قطار فالصباح إلا كان ممكن."
+     "ar": "يوم الجمعة، الثاني عشر. قطار في الصباح إن كان ممكناً."
     },
     {
      "who": "Herr Lang",
      "de": "Es gibt einen Zug um acht Uhr. Sie sind um zwölf in München.",
-     "ar": "كاين قطار فالثمانية. غادي تكون فميونخ فالطناش."
+     "ar": "يوجد قطار في الثامنة. ستكون في ميونخ في الثانية عشرة."
     },
     {
      "who": "Samira",
      "de": "Sehr gut. Und ich brauche ein Einzelzimmer für zwei Nächte.",
-     "ar": "زوينة. وخاصني غرفة فردية لجوج ليالي."
+     "ar": "جميل. وأحتاج غرفة فردية لليلتين."
     },
     {
      "who": "Herr Lang",
@@ -148,7 +148,7 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Eine Übernachtung kostet 80 € mit Frühstück.» شنو داخل فالثمن؟",
+     "q": "«Eine Übernachtung kostet 80 € mit Frühstück.» ما الداخل في الثمن؟",
      "opts": [
       "الفطور",
       "القهوة",
@@ -165,24 +165,24 @@
     },
     {
      "type": "mcq",
-     "q": "Ich bin in ___ Stadt. (فين؟)",
+     "q": "Ich bin in ___ Stadt. (أين؟)",
      "opts": [
       "die",
       "der",
       "den"
      ],
      "a": 1,
-     "why": "فين؟ → Dativ: in der Stadt."
+     "why": "أين؟ → Dativ: in der Stadt."
     },
     {
      "type": "fill",
      "q": "Wir treffen uns ___ Bahnhof. (am / an den)",
      "a": "am",
-     "why": "فين؟ → an + dem = am Bahnhof."
+     "why": "أين؟ → an + dem = am Bahnhof."
     },
     {
      "type": "order",
-     "q": "رتّب: كنمشي للمدينة وكنتسنى فالمحطة.",
+     "q": "رتّب: أذهب إلى المدينة وأنتظر في المحطة.",
      "a": "Ich fahre in die Stadt und warte am Bahnhof.",
      "why": "in die (Akkusativ) + am (Dativ)."
     },
@@ -191,9 +191,9 @@
      "q": "سمع: إيمتى القطار؟",
      "say": "Der Zug fährt um acht Uhr.",
      "opts": [
-      "فالثمانية",
-      "فالتاسعة",
-      "فالسبعة"
+      "في الثمانية",
+      "في التاسعة",
+      "في السابعة"
      ],
      "a": 0,
      "why": "acht = 8."
@@ -213,18 +213,18 @@
     },
     {
      "type": "mcq",
-     "q": "«Ich möchte buchen» كتعني:",
+     "q": "«Ich möchte buchen» يعني:",
      "opts": [
-      "بغيت نحجز",
-      "بغيت نلغي",
-      "بغيت نخلّص"
+      "أريد أن أحجز",
+      "أريد أن ألغي",
+      "أريد أن أدفع"
      ],
      "a": 0,
      "why": ""
     },
     {
      "type": "mcq",
-     "q": "«wohin?» كتاخد:",
+     "q": "«wohin?» تأخذ:",
      "opts": [
       "Dativ",
       "Akkusativ",
@@ -237,13 +237,13 @@
   },
   {
    "id": "a2-m04-l2",
-   "title": "فالطريق: التأخير والتبديل",
+   "title": "في الطريق: التأخير والتبديل",
    "de": "Unterwegs: Verspätung und Anschluss",
    "minutes": 17,
    "goals": [
-    "تفهم إعلان فالمحطة على التأخير والتبديل",
+    "تفهم إعلاناً في المحطة عن التأخير والتبديل",
     "تسأل الموظف وتلحق بالقطار الجاي",
-    "تحكي على حدث فالماضي بـ als"
+    "تحكي عن حدث في الماضي بـals"
    ],
    "vocab": [
     {
@@ -251,7 +251,7 @@
      "ar": "التأخير",
      "pl": "die Verspätungen",
      "ex": "Der Zug hat zwanzig Minuten Verspätung.",
-     "exAr": "القطار عندو عشرين دقيقة تأخير."
+     "exAr": "القطار لديه عشرين دقيقة تأخير."
     },
     {
      "de": "der Anschluss",
@@ -265,21 +265,21 @@
      "ar": "يبدّل القطار",
      "pl": "",
      "ex": "In Frankfurt müssen Sie umsteigen.",
-     "exAr": "ففرانكفورت خاصك تبدّل القطار."
+     "exAr": "في فرانكفورت عليك تبديل القطار."
     },
     {
      "de": "der Schaffner",
-     "ar": "المراقب (ديال القطار)",
+     "ar": "المراقب (الخاص بالقطار)",
      "pl": "die Schaffner",
      "ex": "Der Schaffner kontrolliert die Fahrkarten.",
-     "exAr": "المراقب كيشيكي التذاكر."
+     "exAr": "المراقب يفحص التذاكر."
     },
     {
      "de": "die Durchsage",
-     "ar": "الإعلان (فالمحطة/القطار)",
+     "ar": "الإعلان (في المحطة/القطار)",
      "pl": "die Durchsagen",
      "ex": "Die Durchsage war sehr laut.",
-     "exAr": "الإعلان كان عالي بزاف."
+     "exAr": "كان الإعلان عالياً جداً."
     },
     {
      "de": "verpassen",
@@ -293,19 +293,19 @@
      "ar": "الرصيف",
      "pl": "die Bahnsteige",
      "ex": "Wir warten auf Bahnsteig drei.",
-     "exAr": "كنتسنو فالرصيف تلاتة."
+     "exAr": "ننتظر في الرصيف ثلاثة."
     },
     {
      "de": "der Fahrplan",
      "ar": "جدول المواعيد",
      "pl": "die Fahrpläne",
      "ex": "Der Fahrplan hängt am Eingang.",
-     "exAr": "جدول المواعيد معلق فالباب."
+     "exAr": "جدول المواعيد معلق على الباب."
     }
    ],
    "grammar": {
-    "title": "als و wenn فالماضي",
-    "body": "إلا حكيت على حدث واحد وقع مرة وحدة فالماضي، كتستعمل als. وإلا كان الشيء كيتعاود فالماضي (كل مرة)، كتستعمل wenn. الزمن غالباً Präteritum: war, hatte, fuhr.",
+    "title": "als و wenn في الماضي",
+    "body": "إذا تحدثت عن حدث واحد وقع مرة واحدة في الماضي، تستعمل als. وإذا كان الشيء يتكرر في الماضي (كل مرة)، تستعمل wenn. والزمن غالباً Präteritum: war, hatte, fuhr.",
     "table": {
      "cols": [
       "",
@@ -315,30 +315,30 @@
      "rows": [
       [
        "als",
-       "مرة وحدة فالماضي",
+       "مرة واحدة في الماضي",
        "Als ich in Berlin war, habe ich Anna getroffen."
       ],
       [
        "wenn",
-       "كل مرة فالماضي",
+       "كل مرة في الماضي",
        "Wenn ich in Berlin war, habe ich Anna getroffen."
       ],
       [
        "wenn",
-       "فالمستقبل / الشرط",
+       "في المستقبل / الشرط",
        "Wenn ich nach Berlin fahre, besuche ich Anna."
       ]
      ]
     },
-    "tip": "als = مرة وحدة. إذا شكّيتي، سول: وقع مرة وحدة ولا كيتعاود؟ مرة وحدة → als.",
+    "tip": "als = مرة واحدة. وإذا شككت، فاسأل: وقع مرة واحدة أم يتكرر؟ مرة واحدة ← als.",
     "examples": [
      {
       "de": "Als der Zug ankam, war es schon dunkel.",
-      "ar": "منين وصل القطار، كان العشية دخلت."
+      "ar": "عندما وصل القطار، كان المساء قد دخل."
      },
      {
       "de": "Als ich klein war, wohnte ich in Meknes.",
-      "ar": "منين كنت صغير، كنت ساكن فمكناس."
+      "ar": "عندما كنت صغيراً، كنت أسكن في مكناس."
      }
     ]
    },
@@ -346,42 +346,42 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, die Durchsage war zu schnell. Hat der Zug nach Köln Verspätung?",
-     "ar": "سمح ليا، الإعلان كان سريع بزاف. واش القطار لكولونيا متأخر؟"
+     "ar": "عذراً، كان الإعلان سريعاً جداً. هل القطار إلى كولونيا متأخر؟"
     },
     {
      "who": "Frau Krüger",
      "de": "Ja, dreißig Minuten. Der Zug kommt auf Bahnsteig sieben.",
-     "ar": "إيه، تلاتين دقيقة. القطار كيجي فالرصيف سبعة."
+     "ar": "نعم، ثلاثون دقيقة. القطار يأتي في الرصيف سبعة."
     },
     {
      "who": "Youssef",
      "de": "Ich muss in Düsseldorf umsteigen. Schaffe ich den Anschluss?",
-     "ar": "خاصني نبدّل القطار فدوسلدورف. واش غادي نلحق بيه؟"
+     "ar": "عليّ تبديل القطار في دوسلدورف. هل سألحق به؟"
     },
     {
      "who": "Frau Krüger",
      "de": "Wahrscheinlich nicht. Der nächste Zug fährt in einer Stunde.",
-     "ar": "غالباً لا. القطار الجاي كيخرج فساعة."
+     "ar": "غالباً لا. القطار القادم ينطلق بعد ساعة."
     },
     {
      "who": "Youssef",
      "de": "Und was kann ich jetzt machen? Ich habe eine Fahrkarte für diesen Zug.",
-     "ar": "و شنو نقدر ندير دابا؟ عندي تذكرة لهاد القطار."
+     "ar": "وماذا يمكنني أن أفعل الآن؟ عندي تذكرة لهذا القطار."
     },
     {
      "who": "Frau Krüger",
      "de": "Ihre Fahrkarte ist gültig. Sie können auch den nächsten Zug nehmen.",
-     "ar": "التذكرة ديالك صالحة. تقدر تاخد حتى القطار الجاي."
+     "ar": "تذكرتك صالحة. يمكنك أن تأخذ القطار القادم أيضاً."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Sie können auch den nächsten Zug nehmen.» شنو معناها؟",
+     "q": "«Sie können auch den nächsten Zug nehmen.» ما معناها؟",
      "opts": [
-      "خاصك تخلّص تذكرة جديدة",
+      "عليك أن تدفع تذكرة جديدة",
       "تقدر تاخد القطار الجاي بنفس التذكرة",
-      "خاصك ترجع للدار"
+      "عليك أن ترجع إلى البيت"
      ],
      "a": 1,
      "why": "auch = حتى، nächste = الجاي."
@@ -390,7 +390,7 @@
      "type": "fill",
      "q": "___ ich in Berlin war, habe ich Anna getroffen. (Als / Wenn)",
      "a": "Als",
-     "why": "مرة وحدة فالماضي → als."
+     "why": "مرة واحدة في الماضي → als."
     },
     {
      "type": "mcq",
@@ -401,7 +401,7 @@
       "Dass"
      ],
      "a": 0,
-     "why": "حدث واحد فالماضي."
+     "why": "حدث واحد في الماضي."
     },
     {
      "type": "fill",
@@ -411,13 +411,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: القطار عندو عشرين دقيقة تأخير.",
+     "q": "رتّب: القطار لديه عشرين دقيقة تأخير.",
      "a": "Der Zug hat zwanzig Minuten Verspätung.",
-     "why": "Verspätung haben = عندو تأخير."
+     "why": "Verspätung haben = لديه تأخير."
     },
     {
      "type": "listen",
-     "q": "سمع: شحال من دقيقة تأخير؟",
+     "q": "اسمع: كم دقيقة تأخير؟",
      "say": "Der Zug hat dreißig Minuten Verspätung.",
      "opts": [
       "عشرين",
@@ -442,7 +442,7 @@
     },
     {
      "type": "mcq",
-     "q": "«verpassen» كتعني:",
+     "q": "«verpassen» يعني:",
      "opts": [
       "يفوّت",
       "يلحق",
@@ -453,7 +453,7 @@
     },
     {
      "type": "mcq",
-     "q": "«gültig» كتعني:",
+     "q": "«gültig» يعني:",
      "opts": [
       "غالي",
       "صالح",

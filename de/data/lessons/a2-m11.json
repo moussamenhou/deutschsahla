@@ -9,7 +9,7 @@
    "goals": [
     "تفهم قواعد فرز النفايات فألمانيا",
     "تعطي الهدف من فعل بـ um ... zu",
-    "تستعمل أفعال منفصلة بحال wegwerfen"
+    "تستعمل أفعالاً منفصلة مثل wegwerfen"
    ],
    "vocab": [
     {
@@ -17,49 +17,49 @@
      "ar": "الزبل",
      "pl": "",
      "ex": "Der Müll wird am Montag abgeholt.",
-     "exAr": "الزبل كيتجمع نهار الاثنين."
+     "exAr": "تُجمع النفايات يوم الاثنين."
     },
     {
      "de": "trennen",
      "ar": "يفرز / يفصل",
      "pl": "",
      "ex": "In Deutschland trennt man den Müll.",
-     "exAr": "فألمانيا كيفرزو الزبل."
+     "exAr": "في ألمانيا يُفرز الناس النفايات."
     },
     {
      "de": "die Flasche",
      "ar": "القنينة",
      "pl": "die Flaschen",
      "ex": "Die Flaschen kommen in den Glascontainer.",
-     "exAr": "القنينات كيمشيو فالحاوية ديال الزاج."
+     "exAr": "تُوضع القنينات في حاوية الزجاج."
     },
     {
      "de": "das Papier",
      "ar": "الورق",
      "pl": "",
      "ex": "Papier gehört in die blaue Tonne.",
-     "exAr": "الورق كيمشي فالحاوية الزرقا."
+     "exAr": "الورق يوضع في الحاوية الزرقاء."
     },
     {
      "de": "der Abfall",
      "ar": "النفايات",
      "pl": "die Abfälle",
      "ex": "Der Abfall muss getrennt werden.",
-     "exAr": "النفايات خاصها تتفزر."
+     "exAr": "يجب فرز النفايات."
     },
     {
      "de": "die Umwelt",
      "ar": "البيئة",
      "pl": "",
      "ex": "Wir müssen die Umwelt schützen.",
-     "exAr": "خاصنا نحميو البيئة."
+     "exAr": "علينا حماية البيئة."
     },
     {
      "de": "wegwerfen",
      "ar": "يرمي",
      "pl": "",
      "ex": "Wirf die Batterien nicht in den Müll!",
-     "exAr": "ما ترميش البطاريات فالزبل!"
+     "exAr": "لا ترمِ البطاريات في النفايات!"
     },
     {
      "de": "die Tonne",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "الهدف: um ... zu + Infinitiv",
-    "body": "باش تعطي الهدف من فعل، كتستعمل um ... zu + المصدر فالآخر. إلا كان الفاعل هو نفسه فالجوج جمل. إلا تبدل الفاعل، كتستعمل damit.",
+    "body": "لبيان الهدف من فعل، تستعمل um ... zu + المصدر في الآخر، إذا كان الفاعل هو نفسه في الجملتين. وإذا تغير الفاعل، تستعمل damit.",
     "table": {
      "cols": [
       "الجملة",
@@ -101,15 +101,15 @@
       ]
      ]
     },
-    "tip": "الفعل المنفصل كيرجع كامل قبل zu: «um den Müll wegzuwerfen» (zu كتدخل فالوسط).",
+    "tip": "الفعل المنفصل يعود كاملاً قبل zu: «um den Müll wegzuwerfen» (zu تدخل في الوسط).",
     "examples": [
      {
       "de": "Ich fahre mit dem Fahrrad, um Benzin zu sparen.",
-      "ar": "كنمشي بالبيسكليت باش نوفر البنزين."
+      "ar": "أذهب بالدراجة لتوفير البنزين."
      },
      {
       "de": "Wir trennen den Müll, um die Umwelt zu schützen.",
-      "ar": "كنفرزو الزبل باش نحميو البيئة."
+      "ar": "نفرز النفايات لنحمي البيئة."
      }
     ]
    },
@@ -117,12 +117,12 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wohin kommt das Glas? Ich bin neu im Haus.",
-     "ar": "سمح ليا، فين كيمشي الزاج؟ أنا جديد فالدار."
+     "ar": "عذراً، أين يوضع الزجاج؟ أنا جديد في المنزل."
     },
     {
      "who": "Frau Ott",
      "de": "Glas kommt in den Container auf der Straße. Papier in die blaue Tonne.",
-     "ar": "الزاج كيمشي فالحاوية فالزنقة. الورق فالحاوية الزرقا."
+     "ar": "الزجاج يوضع في الحاوية في الزقاق. الورق في الحاوية الزرقاء."
     },
     {
      "who": "Youssef",
@@ -132,27 +132,27 @@
     {
      "who": "Frau Ott",
      "de": "Der kommt in die gelbe Tonne. Wir trennen den Müll, um die Umwelt zu schützen.",
-     "ar": "كيمشي فالحاوية الصفرا. كنفرزو الزبل باش نحميو البيئة."
+     "ar": "يوضع في الحاوية الصفراء. نفرز النفايات حتى نحمي البيئة."
     },
     {
      "who": "Youssef",
      "de": "Ich verstehe. Und wann wird der Müll abgeholt?",
-     "ar": "فهمت. وإيمتى كيتجمع الزبل؟"
+     "ar": "فهمت. ومتى تُجمع النفايات؟"
     },
     {
      "who": "Frau Ott",
      "de": "Am Montag früh. Stellen Sie die Tonne am Sonntagabend raus, damit alle sie benutzen können.",
-     "ar": "الاثنين فالصباح. خرج الحاوية نهار الأحد بالعشية باش الجميع يقدر يستعملها."
+     "ar": "الاثنين في الصباح. أخرج الحاوية يوم الأحد مساءً حتى يستطيع الجميع استعمالها."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Papier gehört in die blaue Tonne.» فين كيمشي الورق؟",
+     "q": "«Papier gehört in die blaue Tonne.» أين يوضع الورق؟",
      "opts": [
-      "فالحاوية الزرقا",
-      "فالحاوية الصفرا",
-      "فالزنقة"
+      "في الحاوية الزرقاء",
+      "في الحاوية الصفراء",
+      "في الشارع"
      ],
      "a": 0,
      "why": "blau = زرق، Tonne = حاوية."
@@ -161,7 +161,7 @@
      "type": "fill",
      "q": "Ich trenne den Müll, um die Umwelt zu ___ . (schützen / schützt)",
      "a": "schützen",
-     "why": "من بعد zu كيجي المصدر: schützen."
+     "why": "بعد zu يأتي المصدر: schützen."
     },
     {
      "type": "mcq",
@@ -178,17 +178,17 @@
      "type": "fill",
      "q": "Wirf die Batterien nicht in den ___ ! (Müll / Umwelt)",
      "a": "Müll",
-     "why": "in den Müll = فالزبل."
+     "why": "in den Müll = في الزبل."
     },
     {
      "type": "order",
-     "q": "رتّب: كنفرزو الزبل باش نحميو البيئة.",
+     "q": "رتّب: نفرز النفايات لحماية البيئة.",
      "a": "Wir trennen den Müll, um die Umwelt zu schützen.",
      "why": "um + المفعول + zu + المصدر."
     },
     {
      "type": "listen",
-     "q": "سمع: إيمتى كيتجمع الزبل؟",
+     "q": "استمع: متى تُجمع النفايات؟",
      "say": "Der Müll wird am Montag abgeholt.",
      "opts": [
       "الاثنين",
@@ -202,7 +202,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«wegwerfen» كتعني:",
+     "q": "«wegwerfen» يعني:",
      "opts": [
       "يرمي",
       "يفرز",
@@ -224,11 +224,11 @@
     },
     {
      "type": "mcq",
-     "q": "«damit» كتستعمل منين:",
+     "q": "«…» تُستعمل متى:",
      "opts": [
       "الفاعل واحد",
       "الفاعل مختلف",
-      "ما كاينش فاعل"
+      "لا يوجد فاعل"
      ],
      "a": 1,
      "why": "damit مع فاعل مختلف."
@@ -237,11 +237,11 @@
   },
   {
    "id": "a2-m11-l2",
-   "title": "النهار ديالك: أفعال انعكاسية",
+   "title": "يومك: أفعال انعكاسية",
    "de": "Der Alltag: reflexive Verben",
    "minutes": 16,
    "goals": [
-    "تحكي على النهار ديالك من الصباح للليل",
+    "تحكي عن يومك من الصباح إلى الليل",
     "تستعمل sich beeilen, sich treffen, sich ausruhen",
     "ترتّب الحكاية بالوقت: zuerst, dann, danach"
    ],
@@ -251,61 +251,61 @@
      "ar": "يعجل",
      "pl": "",
      "ex": "Ich muss mich beeilen, der Bus kommt gleich.",
-     "exAr": "خاصني نعجل، الطوبيس جاي دابا."
+     "exAr": "عليّ أن أسرع، الحافلة قادمة الآن."
     },
     {
      "de": "sich treffen",
      "ar": "يتلاقى",
      "pl": "",
      "ex": "Wir treffen uns um sechs.",
-     "exAr": "كنتلاقاو فالستة."
+     "exAr": "نتقابل في السادسة."
     },
     {
      "de": "sich ausruhen",
      "ar": "يرتاح",
      "pl": "",
      "ex": "Am Sonntag ruhe ich mich aus.",
-     "exAr": "نهار الأحد كنرتاح."
+     "exAr": "يوم الأحد أرتاح."
     },
     {
      "de": "sich waschen",
      "ar": "يغسل (راسه)",
      "pl": "",
      "ex": "Ich wasche mich morgens kalt.",
-     "exAr": "كنغسل راسي بالبرد فالصباح."
+     "exAr": "أغسل نفسي بالماء البارد في الصباح."
     },
     {
      "de": "der Alltag",
      "ar": "الحياة اليومية",
      "pl": "",
      "ex": "Mein Alltag ist sehr ruhig.",
-     "exAr": "الحياة اليومية ديالي هادية بزاف."
+     "exAr": "حياتي اليومية هادئة جداً."
     },
     {
      "de": "die Pause",
-     "ar": "الراحة (فالخدمة/الدراسة)",
+     "ar": "الاستراحة (في العمل/الدراسة)",
      "pl": "die Pausen",
      "ex": "Wir machen eine Pause von zehn Minuten.",
-     "exAr": "كنديرو راحة ديال عشر دقايق."
+     "exAr": "نأخذ استراحة عشر دقائق."
     },
     {
      "de": "sich anziehen",
      "ar": "يلبس",
      "pl": "",
      "ex": "Ich ziehe mich schnell an.",
-     "exAr": "كنلبس بالزربة."
+     "exAr": "ألبس بسرعة."
     },
     {
      "de": "der Wecker",
      "ar": "المنبه",
      "pl": "die Wecker",
      "ex": "Mein Wecker klingelt um sechs.",
-     "exAr": "المنبه ديالي كيضرب فالستة."
+     "exAr": "منبهي يرن في السادسة."
     }
    ],
    "grammar": {
     "title": "الأفعال الانعكاسية: sich",
-    "body": "شي أفعال كتحتاج ضمير انعكاسي: ich wasche mich, du beeilst dich, er beeilt sich, wir beeilen uns, ihr beeilt euch, sie beeilen sich. الضمير كيتبدل مع الفاعل.",
+    "body": "بعض الأفعال تحتاج ضميراً انعكاسياً: ich wasche mich, du beeilst dich, er beeilt sich, wir beeilen uns, ihr beeilt euch, sie beeilen sich. والضمير يتغير مع الفاعل.",
     "table": {
      "cols": [
       "الضمير",
@@ -345,15 +345,15 @@
       ]
      ]
     },
-    "tip": "بعض الأفعال انعكاسية فالألمانية وماشي فالعربية: sich beeilen (يعجل)، sich treffen (يتلاقى). ماتنساش الضمير.",
+    "tip": "بعض الأفعال انعكاسية في الألمانية لا في العربية: sich beeilen (يعجل)، sich treffen (يتقابل). ولا تنسَ الضمير.",
     "examples": [
      {
       "de": "Ich stehe um sechs auf und ziehe mich schnell an.",
-      "ar": "كنفيق فالستة وكنلبس بالزربة."
+      "ar": "أستيقظ في السادسة وألبس بسرعة."
      },
      {
       "de": "Nach der Arbeit ruhen wir uns eine Stunde aus.",
-      "ar": "من بعد الخدمة كنرتاحو ساعة."
+      "ar": "بعد العمل نرتاح ساعة."
      }
     ]
    },
@@ -361,32 +361,32 @@
     {
      "who": "Samira",
      "de": "Wie sieht dein Alltag aus?",
-     "ar": "كيفاش داير النهار ديالك؟"
+     "ar": "كيف يبدو يومك؟"
     },
     {
      "who": "Youssef",
      "de": "Mein Wecker klingelt um halb sechs. Dann wasche ich mich und frühstücke.",
-     "ar": "المنبه كيضرب فالنص ديال الستة. من بعد كنغسل راسي وكنفطر."
+     "ar": "المنبه يرن في الخامسة والنصف. بعد ذلك أغسل نفسي وأتناول الفطور."
     },
     {
      "who": "Samira",
      "de": "Und wann fängst du mit der Arbeit an?",
-     "ar": "وإيمتى كتبدا الخدمة؟"
+     "ar": "ومتى تبدأ الخدمة؟"
     },
     {
      "who": "Youssef",
      "de": "Um sieben. Ich muss mich beeilen, weil der Bus nur alle zwanzig Minuten fährt.",
-     "ar": "فالسبعة. خاصني نعجل حيت الطوبيس كيدوز كل عشرين دقيقة."
+     "ar": "في السابعة. عليّ أن أسرع لأن الحافلة تمر كل عشرين دقيقة."
     },
     {
      "who": "Samira",
      "de": "Machst du eine Pause?",
-     "ar": "كتدير راحة؟"
+     "ar": "هل تأخذ استراحة؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, eine halbe Stunde. Danach treffe ich mich oft mit Kollegen, und abends ruhe ich mich aus.",
-     "ar": "إيه، نص ساعة. من بعد كنتلاقى غالباً مع الزملاء، وبالعشية كنرتاح."
+     "ar": "نعم، نصف ساعة. بعد ذلك ألتقي غالباً مع الزملاء، وفي المساء أرتاح."
     }
    ],
    "exercises": [
@@ -426,13 +426,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: نهاري كيبدا فالستة.",
+     "q": "رتّب: نهاري يبدأ في السادسة.",
      "a": "Mein Tag beginnt um sechs Uhr.",
      "why": "الترتيب العادي: فاعل + فعل + وقت."
     },
     {
      "type": "listen",
-     "q": "سمع: إيمتى كيضرب المنبه؟",
+     "q": "اسمع: متى يرن المنبه؟",
      "say": "Mein Wecker klingelt um halb sechs.",
      "opts": [
       "5:30",
@@ -446,7 +446,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«sich beeilen» كتعني:",
+     "q": "«sich beeilen» يعني:",
      "opts": [
       "يعجل",
       "يرتاح",

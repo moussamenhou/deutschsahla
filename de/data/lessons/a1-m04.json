@@ -17,7 +17,7 @@
      "ar": "الشقة",
      "pl": "die Wohnungen",
      "ex": "Die Wohnung hat zwei Zimmer.",
-     "exAr": "الشقة فيها جوج بيوت."
+     "exAr": "الشقة فيها بيتان."
     },
     {
      "de": "das Zimmer",
@@ -59,7 +59,7 @@
      "ar": "الأنونس",
      "pl": "die Anzeigen",
      "ex": "Ich lese die Anzeigen jeden Tag.",
-     "exAr": "كنقرا الأنونسات كل نهار."
+     "exAr": "أقرأ الإعلانات كل يوم."
     },
     {
      "de": "möbliert",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "es gibt + Akkusativ",
-    "body": "باش تقول „كاين“ كتستعمل es gibt + الاسم فالـ Akkusativ: Es gibt einen Balkon، Es gibt eine Küche، Es gibt ein Bad.",
+    "body": "لتقول „يوجد“ تستعمل es gibt + الاسم في الـAkkusativ: Es gibt einen Balkon، Es gibt eine Küche، Es gibt ein Bad.",
     "table": {
      "cols": [
       "الجملة",
@@ -80,27 +80,27 @@
      "rows": [
       [
        "Es gibt einen Balkon.",
-       "كاين بالكون."
+       "يوجد بالكون."
       ],
       [
        "Es gibt eine Küche.",
-       "كاينة كوزينة."
+       "توجد مطبخ."
       ],
       [
        "Es gibt ein Bad.",
-       "كاين حمام."
+       "يوجد حمام."
       ],
       [
        "Es gibt keine Garage.",
-       "ما كاينش غراج."
+       "لا يوجد مرآب."
       ]
      ]
     },
-    "tip": "الكلمات die Wohnung, die Küche, das Bad, der Balkon كتجي دايمًا فالأنونس. حفظهم مع الجنس.",
+    "tip": "الكلمات die Wohnung, die Küche, das Bad, der Balkon تأتي دائماً في الإعلان. احفظها مع الجنس.",
     "examples": [
      {
       "de": "Es gibt eine Küche und ein Bad.",
-      "ar": "كاينة كوزينة وحمام."
+      "ar": "توجد مطبخ وحمام."
      },
      {
       "de": "Die Wohnung kostet 650 Euro warm.",
@@ -112,7 +112,7 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
-     "ar": "نهار سعيد، كنتصل بخصوص الأنونس. الشقة مازال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الشقة لا تزال خاوية؟"
     },
     {
      "who": "Vermieter",
@@ -122,7 +122,7 @@
     {
      "who": "Youssef",
      "de": "Wie hoch ist die Miete?",
-     "ar": "شحال الكراء؟"
+     "ar": "كم الإيجار؟"
     },
     {
      "who": "Vermieter",
@@ -132,7 +132,7 @@
     {
      "who": "Youssef",
      "de": "Gibt es einen Balkon?",
-     "ar": "واش كاين بالكون؟"
+     "ar": "هل يوجد بالكون؟"
     },
     {
      "who": "Vermieter",
@@ -177,13 +177,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: عندنا جوج بيوت وكوزينة.",
+     "q": "رتّب: عندنا بيتان ومطبخ.",
      "a": "Wir haben zwei Zimmer und eine Küche.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شحال من متر؟",
+     "q": "اسمع واختر: كم متراً؟",
      "say": "Die Wohnung hat 45 Quadratmeter.",
      "opts": [
       "45",
@@ -260,7 +260,7 @@
      "ar": "العقد",
      "pl": "die Verträge",
      "ex": "Ich lese den Vertrag genau.",
-     "exAr": "كنقرا العقد بالتفصيل."
+     "exAr": "أقرأ العقد بالتفصيل."
     },
     {
      "de": "die Kaution",
@@ -274,7 +274,7 @@
      "ar": "قانون العمارة",
      "pl": "die Hausordnungen",
      "ex": "Die Hausordnung hängt im Flur.",
-     "exAr": "قانون العمارة معلق فالكوريدور."
+     "exAr": "قواعد العمارة معلقة في الممر."
     },
     {
      "de": "leise",
@@ -288,7 +288,7 @@
      "ar": "يعاون",
      "pl": "",
      "ex": "Kannst du mir helfen?",
-     "exAr": "واش تقدر تعاوني؟"
+     "exAr": "هل يمكنك مساعدتي؟"
     },
     {
      "de": "die Möbel",
@@ -300,7 +300,7 @@
    ],
    "grammar": {
     "title": "الأمر (Imperativ)",
-    "body": "مع du: الفعل بلا -st (Mach die Musik leiser!). مع Sie: الفعل + Sie (Machen Sie die Musik leiser!). مع ihr: الفعل بلا -t.",
+    "body": "مع du: الفعل دون -st (Mach die Musik leiser!). ومع Sie: الفعل + Sie (Machen Sie die Musik leiser!). ومع ihr: الفعل دون -t.",
     "table": {
      "cols": [
       "الحالة",
@@ -330,7 +330,7 @@
       ]
      ]
     },
-    "tip": "فالإدارة والمالك ديال الشقة كتستعمل Sie. مع الجار اللي عندك معاه الثقة تقدر du.",
+    "tip": "في الإدارة ومع مالك الشقة تستعمل Sie. ومع الجار الذي بينك وبينه ثقة يمكنك du.",
     "examples": [
      {
       "de": "Machen Sie die Musik bitte leiser.",
@@ -338,7 +338,7 @@
      },
      {
       "de": "Komm bitte rein!",
-      "ar": "دخل عافاك!"
+      "ar": "ادخل من فضلك!"
      }
     ]
    },
@@ -351,12 +351,12 @@
     {
      "who": "Nachbarin",
      "de": "Ah, willkommen! Ich wohne nebenan.",
-     "ar": "آه، مرحبا! أنا كنسكن الحداني."
+     "ar": "آه، مرحباً! أنا أسكن في الجوار."
     },
     {
      "who": "Youssef",
      "de": "Danke. Kann ich Sie etwas fragen?",
-     "ar": "شكرا. واش نقدر نسولك شي حاجة؟"
+     "ar": "شكراً. هل يمكنني أن أسألك شيئاً؟"
     },
     {
      "who": "Nachbarin",
@@ -366,12 +366,12 @@
     {
      "who": "Youssef",
      "de": "Wo sind die Mülltonnen?",
-     "ar": "فين كاينين الحاويات؟"
+     "ar": "أين توجد الحاويات؟"
     },
     {
      "who": "Nachbarin",
      "de": "Im Hof. Und bitte: die Musik nach 22 Uhr nicht so laut.",
-     "ar": "فالحوش. وعافاك: الموسيقى بعد 22 ماشي عالية."
+     "ar": "في الفناء. ومن فضلك: الموسيقى بعد 22 ليست عالية."
     }
    ],
    "exercises": [
@@ -390,7 +390,7 @@
      "type": "fill",
      "q": "Bitte ___ leise! (sein، مع du)",
      "a": "Sei",
-     "why": "sein مع du فالأمر = Sei!"
+     "why": "sein مع du في الأمر = Sei!"
     },
     {
      "type": "mcq",
@@ -407,7 +407,7 @@
      "type": "fill",
      "q": "Kannst du mir ___? (helfen)",
      "a": "helfen",
-     "why": "helfen فالمصدر."
+     "why": "helfen في المصدر."
     },
     {
      "type": "order",
@@ -417,15 +417,15 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو كيطلب الجار؟",
+     "q": "اسمع واختر: ماذا يطلب الجار؟",
      "say": "Bitte die Musik nach 22 Uhr nicht so laut.",
      "opts": [
-      "يزيد فالصوت",
+      "يزيد في الصوت",
       "ينقص من الصوت بعد 22",
       "يحبس الموسيقى نهائيا"
      ],
      "a": 1,
-     "why": "nicht so laut = ماشي عالية."
+     "why": "nicht so laut = ليست عالية."
     }
    ],
    "quiz": [
@@ -442,7 +442,7 @@
     },
     {
      "type": "mcq",
-     "q": "„umziehen“ كتعني:",
+     "q": "„umziehen“ يعني:",
      "opts": [
       "يتزوج",
       "ينقل سكناه",

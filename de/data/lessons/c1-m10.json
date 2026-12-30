@@ -7,9 +7,9 @@
    "de": "Bericht und Protokoll",
    "minutes": 23,
    "goals": [
-    "تكتب تقرير فعلي بلا رأي وبلا مشاعر",
+    "تكتب تقريراً فعلياً دون رأي ودون مشاعر",
     "تفرّق بين Verlaufsprotokoll وErgebnisprotokoll وتختار حسب الطلب",
-    "تستعمل Passiv وNominalstil فالمحضر بشكل صحيح"
+    "تستعمل Passiv وNominalstil في المحضر بشكل صحيح"
    ],
    "vocab": [
     {
@@ -17,35 +17,35 @@
      "ar": "التقرير",
      "pl": "die Berichte",
      "ex": "Der Bericht fasst die Ereignisse sachlich zusammen.",
-     "exAr": "التقرير كيجمع الوقائع بموضوعية."
+     "exAr": "يجمع التقرير الوقائع بموضوعية."
     },
     {
      "de": "das Verlaufsprotokoll",
      "ar": "محضر سير الاجتماع",
      "pl": "die Verlaufsprotokolle",
      "ex": "Das Verlaufsprotokoll hält den Ablauf fest.",
-     "exAr": "محضر السير كيثبّت مجرى النقاش."
+     "exAr": "محضر السير يثبت مجرى النقاش."
     },
     {
      "de": "das Ergebnisprotokoll",
      "ar": "محضر النتائج",
      "pl": "die Ergebnisprotokolle",
      "ex": "Im Ergebnisprotokoll stehen nur Beschlüsse.",
-     "exAr": "فمحضر النتائج كيبقاو غير القرارات."
+     "exAr": "في محضر النتائج تبقى القرارات فقط."
     },
     {
      "de": "festhalten",
      "ar": "يثبت، يسجل",
      "pl": "",
      "ex": "Wir halten fest, dass der Beschluss einstimmig war.",
-     "exAr": "كنثبتو أن القرار كان بالإجماع."
+     "exAr": "نثبت أن القرار كان بالإجماع."
     },
     {
      "de": "die Tagesordnung",
      "ar": "جدول الأعمال",
      "pl": "die Tagesordnungen",
      "ex": "Der Punkt 4 der Tagesordnung wurde vertagt.",
-     "exAr": "النقطة 4 ديال جدول الأعمال تأجلت."
+     "exAr": "أُجّلت النقطة 4 من جدول الأعمال."
     },
     {
      "de": "der Beschluss",
@@ -66,12 +66,12 @@
      "ar": "يدوّن، يلاحظ",
      "pl": "",
      "ex": "Im Protokoll wurde vermerkt, dass zwei Mitglieder fehlten.",
-     "exAr": "فالمحضر تدوّن أن جوج أعضاء كانو غايبين."
+     "exAr": "في المحضر دُوِّن أن عضوين كانا غائبين."
     }
    ],
    "grammar": {
-    "title": "التقرير: الفعل اللي كيتخبى والفاعل اللي كيبان",
-    "body": "التقرير كيحكي شنو وقع، بلا تقييم وبلا عواطف. الزمن: الماضي (Präteritum ولا Perfekt)، والمحضر كيستعمل الحاضر: «Der Vorsitzende eröffnet die Sitzung und stellt die Beschlussfähigkeit fest.» ترتيب المحضر: العنوان، التاريخ، المكان، الحاضرون، جدول الأعمال، النقاط، القرارات، الختام. الفرق بين الجوج: Verlaufsprotokoll كيحكي النقاش كامل — شكون قال شنو؛ Ergebnisprotokoll كيحكي غير القرارات والنتائج. القرار الرسمي كيتكتب فجملة وحدة: «Der Ausschuss beschließt einstimmig, den Antrag zu prüfen.» ماشي «Man war sich einig, dass man vielleicht ...». الكلمات الممنوعة فالتقرير: leider, glücklicherweise, ich finde, offensichtlich.",
+    "title": "التقرير: الفعل الذي يختفي والفاعل الذي يظهر",
+    "body": "التقرير يحكي ما وقع، دون تقييم ودون عواطف. والزمن: الماضي (Präteritum أو Perfekt)، والمحضر يستعمل الحاضر: «Der Vorsitzende eröffnet die Sitzung und stellt die Beschlussfähigkeit fest.» وترتيب المحضر: العنوان، التاريخ، المكان، الحاضرون، جدول الأعمال، النقط، القرارات، الختام. والفرق بين الاثنين: Verlaufsprotokoll يحكي النقاش كاملاً — من قال ماذا؛ وErgebnisprotokoll يحكي القرارات والنتائج فقط. والقرار الرسمي يُكتب في جملة واحدة: «Der Ausschuss beschließt einstimmig, den Antrag zu prüfen.» لا «Man war sich einig, dass man vielleicht ...». والكلمات الممنوعة في التقرير: leider, glücklicherweise, ich finde, offensichtlich.",
     "table": {
      "cols": [
       "العنصر",
@@ -108,7 +108,7 @@
       ]
      ]
     },
-    "tip": "فالتقرير، «man» عدو. «Man hat beschlossen» ما كتقولش شكون قرر. فالمحضر، الجهة لازم تكون باينة: «Der Ausschuss», «die Kommission», «die Leitung». إلا ما عرفتيش شكون، كتب «Die Entscheidung wurde vertagt» وخلاص.",
+    "tip": "في التقرير، «man» عدو. «Man hat beschlossen» لا تقول من قرر. وفي المحضر، يجب أن تكون الجهة بادية: «Der Ausschuss», «die Kommission», «die Leitung». وإذا لم تعرف من، فاكتب «Die Entscheidung wurde vertagt» وانتهِ.",
     "examples": [
      {
       "de": "Der Ausschuss beschloss einstimmig, den Antrag zu prüfen.",
@@ -120,7 +120,7 @@
      },
      {
       "de": "Es wird vermerkt, dass die Frist nicht eingehalten werden konnte.",
-      "ar": "كيتدوّن أن الأجل ما قدرش يتحافظ عليه."
+      "ar": "يُدوَّن أن الأجل لم يُحافظ عليه."
      }
     ]
    },
@@ -128,12 +128,12 @@
     {
      "who": "Protokollantin",
      "de": "Ich habe geschrieben: Leider waren viele nicht vorbereitet, und die Diskussion war chaotisch.",
-     "ar": "كتبت: للأسف بزاف ما كانوش محضرين، والنقاش كان فوضى."
+     "ar": "كتبت: للأسف كثيرون لم يكونوا محضرين، والنقاش كان فوضى."
     },
     {
      "who": "Youssef",
      "de": "Das ist kein Protokoll, das ist ein Kommentar. Schreib: Zwei Mitglieder hatten die Unterlagen nicht erhalten.",
-     "ar": "هادا ماشي محضر، هادا تعليق. كتب: جوج أعضاء ما توصلوش بالوثائق."
+     "ar": "هذا ليس محضراً، هذا تعليق. اكتب: عضوان لم يتوصلا بالوثائق."
     },
     {
      "who": "Protokollantin",
@@ -148,40 +148,40 @@
     {
      "who": "Protokollantin",
      "de": "Und was mache ich mit dem langen Exkurs über die Haushaltslage?",
-     "ar": "وشنو ندير بالخروج الطويل على وضع الميزانية؟"
+     "ar": "وماذا أفعل بالخروج الطويل على وضع الميزانية؟"
     },
     {
      "who": "Youssef",
      "de": "Zusammenfassen oder weglassen. Im Ergebnisprotokoll bleibt nur, was beschlossen wurde.",
-     "ar": "لخصو ولا حيدو. فمحضر النتائج كيبقى غير اللي تقرر."
+     "ar": "لخصها أو احذفها. في محضر النتائج يبقى فقط ما تُقرر."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد المحضر: «Protokoll der Sitzung der Studienkommission vom 12. Juni. Anwesend: Frau Prof. Adler (Vorsitz), Herr Dr. Berg, Frau Cicek, Herr Demir. Entschuldigt: Frau Ebert. Der Vorsitz eröffnet die Sitzung um 14:05 Uhr und stellt die Beschlussfähigkeit fest. Punkt 2: Herr Dr. Berg berichtet über die Ergebnisse der Umfrage; die Rücklaufquote lag bei 34 Prozent. Es wird vermerkt, dass eine zweite Erhebung nötig ist. Punkt 3: Die Kommission beschließt mit vier von vier Stimmen, die Frist für die Abgabe der Abschlussarbeiten um zwei Wochen zu verlängern. Punkt 4: Die Beratung über die neue Prüfungsordnung wird auf die nächste Sitzung vertagt. Die Sitzung wird um 15:40 Uhr geschlossen.» — شنو تقرر فالنقطة 3؟",
+     "q": "اقرأ هذا المحضر: «Protokoll der Sitzung der Studienkommission vom 12. Juni. Anwesend: Frau Prof. Adler (Vorsitz), Herr Dr. Berg, Frau Cicek, Herr Demir. Entschuldigt: Frau Ebert. Der Vorsitz eröffnet die Sitzung um 14:05 Uhr und stellt die Beschlussfähigkeit fest. Punkt 2: Herr Dr. Berg berichtet über die Ergebnisse der Umfrage; die Rücklaufquote lag bei 34 Prozent. Es wird vermerkt, dass eine zweite Erhebung nötig ist. Punkt 3: Die Kommission beschließt mit vier von vier Stimmen, die Frist für die Abgabe der Abschlussarbeiten um zwei Wochen zu verlängern. Punkt 4: Die Beratung über die neue Prüfungsordnung wird auf die nächste Sitzung vertagt. Die Sitzung wird um 15:40 Uhr geschlossen.» — ماذا تقرر في النقطة 3؟",
      "opts": [
       "تمديد أجل إيداع البحوث بجوج أسابيع",
       "إلغاء الامتحانات",
-      "تأجيل كلشي"
+      "تأجيل كل شيء"
      ],
      "a": 0,
      "why": "die Frist für die Abgabe der Abschlussarbeiten um zwei Wochen zu verlängern."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة كتليق بمحضر رسمي؟",
+     "q": "أي جملة تليق بمحضر رسمي؟",
      "opts": [
       "Die Kommission beschließt einstimmig, den Antrag zu prüfen.",
       "Wir waren uns ziemlich einig, dass wir das prüfen sollten.",
       "Leider hat niemand richtig zugehört."
      ],
      "a": 0,
-     "why": "بلا تقييم وبلا «wir» غامضة، والفاعل باين."
+     "why": "دون تقييم ودون «wir» غامضة، والفاعل واضح."
     },
     {
      "type": "fill",
-     "q": "Die Beratung wurde auf die nächste Sitzung ___ . (vertagen، فالماضي المجهول)",
+     "q": "Die Beratung wurde auf die nächste Sitzung ___ . (vertagen، في الماضي المجهول)",
      "a": "vertagt",
      "why": "wurde + Partizip II: wurde vertagt."
     },
@@ -189,7 +189,7 @@
      "type": "fill",
      "q": "Es wird ___, dass zwei Mitglieder entschuldigt fehlten.",
      "a": "vermerkt",
-     "why": "es wird vermerkt, dass ... = كيتدوّن أن."
+     "why": "… = يُدوَّن أن."
     },
     {
      "type": "order",
@@ -198,7 +198,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو تقرر؟",
+     "q": "اسمع: ماذا تقرر؟",
      "say": "Die Kommission beschließt mit vier von vier Stimmen, die Frist um zwei Wochen zu verlängern. Die Beratung über die Prüfungsordnung wird vertagt. Die nächste Sitzung findet am dritten Juli statt.",
      "opts": [
       "تمديد الأجل بجوج أسابيع وتأجيل مناقشة النظام",
@@ -212,18 +212,18 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "Ergebnisprotokoll كيثبّت:",
+     "q": "… يثبت:",
      "opts": [
       "القرارات والنتائج",
       "كل كلمة تقال",
       "رأي الكاتب"
      ],
      "a": 0,
-     "why": "محضر النتائج كيحتفظ غير بالنتائج والقرارات."
+     "why": "محضر النتائج يحتفظ بالنتائج والقرارات فقط."
     },
     {
      "type": "mcq",
-     "q": "«vertagen» كتعني:",
+     "q": "«vertagen» يعني:",
      "opts": [
       "يؤجل",
       "يلغي",
@@ -234,7 +234,7 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن كلمة ما كتمشيش فالتقرير؟",
+     "q": "أي كلمة لا تناسب التقرير؟",
      "opts": [
       "leider",
       "beschließt",
@@ -251,8 +251,8 @@
    "de": "Leserbrief und Bewerbung",
    "minutes": 23,
    "goals": [
-    "تكتب Leserbrief كيرد على مقال بالحجج ماشي بالغضب",
-    "تكتب Bewerbung كتربط خبرتك بالمتطلبات ديال الإعلان",
+    "تكتب Leserbrief يرد على مقال بالحجج لا بالغضب",
+    "تكتب Bewerbung تربط خبرتك بمتطلبات الإعلان",
     "تعرف الفرق بين النبرة العدائية والنبرة الحازمة"
    ],
    "vocab": [
@@ -261,14 +261,14 @@
      "ar": "رسالة القارئ",
      "pl": "die Leserbriefe",
      "ex": "Der Leserbrief bezieht sich auf den Artikel vom 3. Mai.",
-     "exAr": "رسالة القارئ كترجع للمقال ديال 3 ماي."
+     "exAr": "رسالة القارئ تعود إلى مقال 3 مايو."
     },
     {
      "de": "Bezug nehmen auf",
      "ar": "يرجع إلى، يشير إلى",
      "pl": "",
      "ex": "Ich nehme Bezug auf Ihren Beitrag vom Sonntag.",
-     "exAr": "كنرجع للمقال ديالك ديال نهار الأحد."
+     "exAr": "أعود إلى مقالك يوم الأحد."
     },
     {
      "de": "die Zuschrift",
@@ -282,21 +282,21 @@
      "ar": "رسالة التقديم",
      "pl": "die Anschreiben",
      "ex": "Das Anschreiben verbindet Erfahrung und Anforderung.",
-     "exAr": "رسالة التقديم كتربط الخبرة بالمتطلب."
+     "exAr": "رسالة التقديم تربط الخبرة بالمتطلب."
     },
     {
      "de": "die Anforderung",
      "ar": "المتطلب",
      "pl": "die Anforderungen",
      "ex": "Die Anforderungen im Inserat sind klar formuliert.",
-     "exAr": "المتطلبات فالإعلان مصاغة بوضوح."
+     "exAr": "المتطلبات في الإعلان مصاغة بوضوح."
     },
     {
      "de": "nachweisen",
      "ar": "يثبت، يبرهن",
      "pl": "",
      "ex": "Die Erfahrung lässt sich durch Zeugnisse nachweisen.",
-     "exAr": "الخبرة يمكن تثبت بالشهادات."
+     "exAr": "يمكن إثبات الخبرة بالشهادات."
     },
     {
      "de": "die Stelle antreten",
@@ -310,12 +310,12 @@
      "ar": "يبطل، يفند",
      "pl": "",
      "ex": "Der Autor entkräftet das Gegenargument nicht.",
-     "exAr": "الكاتب ما بطلش الحجة المعاكسة."
+     "exAr": "لا يُبطل الكاتب الحجة المعاكسة."
     }
    ],
    "grammar": {
-    "title": "جوج نصوص، جوج مقاصد",
-    "body": "الـLeserbrief كيرد على شي حاجة تنشرت. البداية كتحدد المرجع: «Ihr Beitrag vom 3. Mai zum Thema ... hat mich veranlasst, Folgendes anzumerken.» من بعد كتقول موقفك فجملة وحدة: «Ich halte die Argumentation für einseitig, weil ...» من بعد حجة وحدة قوية ماشي خمسة ضعيفة. والختام بلا تهديد: «Ich würde mich freuen, wenn die Redaktion auch diese Perspektive aufgreift.» الـBewerbung عندها منطق آخر: كل فقرة كتربط تجربة ديالك بمتطلب من الإعلان: «Sie suchen Erfahrung in der Projektleitung; in meiner letzten Stelle habe ich ...». بلا مبالغة: «Ich bin der perfekte Kandidat» كتبان ضعيفة. و«Ich könnte die Stelle zum 1. September antreten» أقوى من «Ich würde vielleicht können».",
+    "title": "نصان، مقصدان",
+    "body": "الـLeserbrief يرد على شيء نُشر. والبداية تحدد المرجع: «Ihr Beitrag vom 3. Mai zum Thema ... hat mich veranlasst, Folgendes anzumerken.» ثم تقول موقفك في جملة واحدة: «Ich halte die Argumentation für einseitig, weil ...» ثم حجة واحدة قوية لا خمس ضعيفة. والختام دون تهديد: «Ich würde mich freuen, wenn die Redaktion auch diese Perspektive aufgreift.» والـBewerbung لها منطق آخر: كل فقرة تربط تجربة عندك بمتطلب من الإعلان: «Sie suchen Erfahrung in der Projektleitung; in meiner letzten Stelle habe ich ...». وبلا مبالغة: «Ich bin der perfekte Kandidat» تبدو ضعيفة. و«Ich könnte die Stelle zum 1. September antreten» أقوى من «Ich würde vielleicht können».",
     "table": {
      "cols": [
       "النص",
@@ -333,7 +333,7 @@
       [
        "Leserbrief (نقد)",
        "Ich halte ... für einseitig",
-       "شنو ناقص بالضبط",
+       "ما الناقص بالضبط",
        "اقتراح بديل"
       ],
       [
@@ -350,15 +350,15 @@
       ]
      ]
     },
-    "tip": "فالـLeserbrief، الغضب كيخسر الحجة: «Das ist doch lächerlich» كتخلي القارئ يقرا غير النبرة. «Diese Darstellung greift zu kurz, weil ...» كتخليه يقرا الحجة. الفرق ماشي فالقوة، الفرق فالدقة.",
+    "tip": "في الـLeserbrief، الغضب يخسر الحجة: «Das ist doch lächerlich» تجعل القارئ يقرأ النبرة فقط. و«Diese Darstellung greift zu kurz, weil ...» تجعله يقرأ الحجة. والفرق ليس في القوة، الفرق في الدقة.",
     "examples": [
      {
       "de": "Ihr Beitrag vom 3. Mai hat mich veranlasst, eine andere Perspektive darzustellen.",
-      "ar": "المقال ديالك ديال 3 ماي خلاّني نقدم منظور آخر."
+      "ar": "مقالك في 3 مايو جعلني أقدم منظوراً آخر."
      },
      {
       "de": "Sie suchen Erfahrung in der Datenauswertung; in meiner letzten Tätigkeit habe ich drei Jahre lang Berichte ausgewertet.",
-      "ar": "كتقلبو على خبرة فتحليل البيانات؛ فآخر خدمة ديالي تحللت التقارير ثلاث سنين."
+      "ar": "تطلبون خبرة في تحليل البيانات؛ وفي آخر عمل لي حللت التقارير ثلاث سنوات."
      },
      {
       "de": "Ich könnte die Stelle zum 1. September antreten.",
@@ -370,22 +370,22 @@
     {
      "who": "Freund",
      "de": "Ich habe einen Leserbrief geschrieben. Er beginnt: Dieser Artikel ist eine Frechheit.",
-     "ar": "كتبت رسالة قارئ. كتبدا: هاد المقال وقاحة."
+     "ar": "كتبت رسالة قارئ. تبدأ: هذا المقال وقاحة."
     },
     {
      "who": "Youssef",
      "de": "Dann liest ihn niemand zu Ende. Schreib: Der Beitrag greift zu kurz, weil er die Kosten nennt, aber nicht die Folgen.",
-     "ar": "إذن حتى واحد ما غادي يقراه حتى الآخر. كتب: المقال قصير بزاف، حيت كيذكر التكاليف ولكن ماشي التبعات."
+     "ar": "إذن لن يقرأه أحد حتى النهاية. اكتب: المقال قصير جداً، لأنه يذكر التكاليف ولكن لا التبعات."
     },
     {
      "who": "Freund",
      "de": "Und wenn ich wirklich wütend bin?",
-     "ar": "وإلا كنت بصح مغضب؟"
+     "ar": "وإذا كنت حقاً غاضباً؟"
     },
     {
      "who": "Youssef",
      "de": "Dann schreib es kürzer und kälter. Kälte überzeugt mehr als Hitze.",
-     "ar": "إذن كتبو أقصر وأبرد. البرودة كتقنع أكثر من السخانة."
+     "ar": "إذن اكتبه أقصر وأبرد. البرودة تقنع أكثر من الحرارة."
     },
     {
      "who": "Freund",
@@ -395,31 +395,31 @@
     {
      "who": "Youssef",
      "de": "Streichen. Schreib, was du gemacht hast, und was davon zur Stelle passt. Der Rest ist Behauptung.",
-     "ar": "حيّدها. كتب شنو درت، وشنو من داكشي كيمشي مع المنصب. الباقي ادعاء."
+     "ar": "احذفها. اكتب ما فعلت، وما من ذلك يناسب المنصب. الباقي ادعاء."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد الرسالة: «Ihr Beitrag vom 14. April zur Zukunft der Innenstädte hat mich veranlasst, eine andere Perspektive darzustellen. Sie nennen vor allem den Onlinehandel als Ursache für leerstehende Geschäfte. Diese Erklärung greift zu kurz: In unserer Stadt standen bereits 2019, also vor dem Ausbau des Lieferverkehrs, zwölf Prozent der Ladenflächen leer. Die Ursache lag damals in den Mieten, nicht im Internet. Wer heute über Innenstädte spricht, sollte deshalb auch über Eigentümer und Leerstandskosten sprechen. Ich würde mich freuen, wenn die Redaktion diese Perspektive aufgreift.» — شنو الحجة الأساسية ديال الكاتب؟",
+     "q": "اقرأ هذه الرسالة: «Ihr Beitrag vom 14. April zur Zukunft der Innenstädte hat mich veranlasst, eine andere Perspektive darzustellen. Sie nennen vor allem den Onlinehandel als Ursache für leerstehende Geschäfte. Diese Erklärung greift zu kurz: In unserer Stadt standen bereits 2019, also vor dem Ausbau des Lieferverkehrs, zwölf Prozent der Ladenflächen leer. Die Ursache lag damals in den Mieten, nicht im Internet. Wer heute über Innenstädte spricht, sollte deshalb auch über Eigentümer und Leerstandskosten sprechen. Ich würde mich freuen, wenn die Redaktion diese Perspektive aufgreift.» — ما الحجة الأساسية عند الكاتب؟",
      "opts": [
       "الأسباب أقدم من التجارة الإلكترونية، وخاص نهضرو على الكري",
       "التجارة الإلكترونية هي السبب الوحيد",
-      "المحلات الخاوية ما كايناش"
+      "المحلات الخاوية غير موجودة"
      ],
      "a": 0,
      "why": "النص: Die Ursache lag damals in den Mieten, nicht im Internet."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة كتليق بـAnschreiben؟",
+     "q": "أي جملة تليق بـAnschreiben؟",
      "opts": [
       "Sie suchen Erfahrung in der Datenauswertung; diese habe ich drei Jahre lang gesammelt.",
       "Ich bin der perfekte Kandidat für alles.",
       "Ich brauche dringend einen Job."
      ],
      "a": 0,
-     "why": "كتوصل المتطلب بالخبرة بلا مبالغة."
+     "why": "تصل المتطلب بالخبرة دون مبالغة."
     },
     {
      "type": "fill",
@@ -431,7 +431,7 @@
      "type": "fill",
      "q": "Ich könnte die Stelle zum 1. September ___ . (antreten)",
      "a": "antreten",
-     "why": "antreten كيمشي فآخر الجملة فالمصدر مع الفعل المساعد."
+     "why": "antreten يذهب في آخر الجملة في المصدر مع الفعل المساعد."
     },
     {
      "type": "order",
@@ -440,7 +440,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيقترح المتحدث على المحرر؟",
+     "q": "اسمع: ماذا يقترح المتحدث على المحرر؟",
      "say": "Der Beitrag nennt nur eine Ursache. Ich würde mich freuen, wenn die Redaktion auch die Mietentwicklung aufgreift. Dazu ließen sich Zahlen aus dem städtischen Bericht heranziehen.",
      "opts": [
       "أن المحرر يضيف موضوع الكري مع أرقام",
@@ -454,7 +454,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "الـLeserbrief كتبدا بـ:",
+     "q": "الـLeserbrief تبدأ بـ:",
      "opts": [
       "مرجع للمقال",
       "هجوم شخصي",
@@ -465,7 +465,7 @@
     },
     {
      "type": "mcq",
-     "q": "«nachweisen» كتعني:",
+     "q": "«nachweisen» يعني:",
      "opts": [
       "يثبت",
       "ينفي",
@@ -476,14 +476,14 @@
     },
     {
      "type": "mcq",
-     "q": "«Ich würde mich freuen, wenn ...» كتعطي:",
+     "q": "«… … … …, … …» تعطي:",
      "opts": [
       "طلب مؤدب",
       "أمر",
       "تهديد"
      ],
      "a": 0,
-     "why": "صيغة مؤدبة باش تطلب شي حاجة."
+     "why": "صيغة مؤدبة لطلب شيء ما."
     }
    ]
   }

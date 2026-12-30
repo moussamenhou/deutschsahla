@@ -8,7 +8,7 @@
    "minutes": 17,
    "goals": [
     "تفهم قواعد الفرز والبيئة فألمانيا",
-    "تحكي على العادات ديالك فالدار",
+    "تحكي عن عاداتك في المنزل",
     "تستعمل sodass وso … dass"
    ],
    "vocab": [
@@ -17,7 +17,7 @@
      "ar": "النفايات",
      "pl": "",
      "ex": "Der Müll wird jede Woche abgeholt.",
-     "exAr": "النفايات كتاخد كل أسبوع."
+     "exAr": "تُجمع النفايات كل أسبوع."
     },
     {
      "de": "die Mülltrennung",
@@ -31,35 +31,35 @@
      "ar": "التغليف",
      "pl": "die Verpackungen",
      "ex": "Die Verpackung kommt in den gelben Sack.",
-     "exAr": "التغليف كيمشي فالساك الأصفر."
+     "exAr": "يُوضع التغليف في الكيس الأصفر."
     },
     {
      "de": "die Energie",
      "ar": "الطاقة",
      "pl": "die Energien",
      "ex": "Wir sparen Energie mit neuen Geräten.",
-     "exAr": "كنوفرو الطاقة بالأجهزة الجديدة."
+     "exAr": "نوفر الطاقة بالأجهزة الجديدة."
     },
     {
      "de": "der Verbrauch",
      "ar": "الاستهلاك",
      "pl": "",
      "ex": "Der Verbrauch ist im Winter höher.",
-     "exAr": "الاستهلاك كيكون أعلى فالشتا."
+     "exAr": "يكون الاستهلاك أعلى في الشتاء."
     },
     {
      "de": "vermeiden",
      "ar": "يتجنب",
      "pl": "",
      "ex": "Man sollte Plastik vermeiden.",
-     "exAr": "خاصك تتجنب البلاستيك."
+     "exAr": "عليك تجنب البلاستيك."
     },
     {
      "de": "die Umwelt",
      "ar": "البيئة",
      "pl": "",
      "ex": "Plastik schadet der Umwelt.",
-     "exAr": "البلاستيك كيضر البيئة."
+     "exAr": "البلاستيك يضر بالبيئة."
     },
     {
      "de": "recyceln",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "so … dass و sodass — النتيجة",
-    "body": "so … dass كتعني „بدرجة أن“، وsodass كتعني „ولهذا / حتى أن“. بجوج كيربطو النتيجة، والفعل كيمشي لآخر الجملة.",
+    "body": "so … dass تعني „إلى درجة أن“، وsodass تعني „ولهذا / حتى أن“. كلتاهما تربطان النتيجة، والفعل يذهب إلى آخر الجملة.",
     "table": {
      "cols": [
       "التركيب",
@@ -92,19 +92,19 @@
       [
        "deshalb (للمقارنة)",
        "لهذا",
-       "جملة جديدة، الفعل فالثاني: Deshalb bleibt wenig Müll."
+       "جملة جديدة، الفعل في الثاني: Deshalb bleibt wenig Müll."
       ]
      ]
     },
-    "tip": "so … dass كتجيب الصفة فبداية الجملة الثانوية: so laut, dass … . sodass كتجيب النتيجة مباشرة.",
+    "tip": "so … dass تجلب الصفة في بداية الجملة الثانوية: so laut, dass …. وsodass تجلب النتيجة مباشرة.",
     "examples": [
      {
       "de": "Die Flaschen sind so viele, dass ich keinen Platz habe.",
-      "ar": "القنينات بزاف بدرجة أن ما عنديش بلاصة."
+      "ar": "القنينات كثيرة إلى درجة أنه لا مكان عندي."
      },
      {
       "de": "Er trennt den Müll, sodass nur wenig Restmüll bleibt.",
-      "ar": "كيفرز النفايات حتى كيبقى قليل من النفايات المتبقية."
+      "ar": "يفرز النفايات بحيث تبقى كمية قليلة من النفايات المتبقية."
      }
     ]
    },
@@ -112,40 +112,40 @@
     {
      "who": "Frau Özdemir",
      "de": "Sie wohnen neu hier, oder? Wissen Sie schon, wie die Mülltrennung funktioniert?",
-     "ar": "نتا ساكن جديد هنا، واخا؟ واش عرفت كيفاش كيتدار فرز النفايات؟"
+     "ar": "أنت ساكن جديد هنا، أليس كذلك؟ هل عرفت كيف يجري فرز النفايات؟"
     },
     {
      "who": "Youssef",
      "de": "Nicht genau. Ich habe drei Tonnen gesehen und wusste nicht, was wohin kommt.",
-     "ar": "ماشي بالضبط. شفت ثلاثة ديال الحاويات وما عرفتش شنو كيمشي فين."
+     "ar": "ليس بالضبط. رأيت ثلاث حاويات ولم أعرف ما يذهب أين."
     },
     {
      "who": "Frau Özdemir",
      "de": "Papier in die blaue Tonne, Verpackungen in den gelben Sack, Restmüll in die graue.",
-     "ar": "الورق فالحاوية الزرقا، التغليف فالساك الأصفر، والباقي فالرمادية."
+     "ar": "الورق في الحاوية الزرقاء، التغليف في الكيس الأصفر، والباقي في الرمادية."
     },
     {
      "who": "Youssef",
      "de": "Und Glas? Die Flaschen sind so viele, dass ich keinen Platz habe.",
-     "ar": "والزجاج؟ القنينات بزاف بدرجة أن ما عنديش بلاصة."
+     "ar": "والزجاج؟ القنينات كثيرة إلى درجة أنه لا مكان عندي."
     },
     {
      "who": "Frau Özdemir",
      "de": "Glas bringt man zum Container. Der steht hinter dem Haus, sodass man nur zwei Minuten braucht.",
-     "ar": "الزجاج كيتجمع فالحاوية. كاينة مورا الدار، حتى كتحتاج غير جوج دقايق."
+     "ar": "الزجاج يُجمع في الحاوية. توجد خلف المنزل، بحيث تحتاج دقيقتين فقط."
     },
     {
      "who": "Youssef",
      "de": "Danke. Ich versuche, weniger Plastik zu kaufen, damit der Restmüll kleiner wird.",
-     "ar": "شكراً. غادي نحاول نشري بلاستيك أقل باش تنقص النفايات المتبقية."
+     "ar": "شكراً. سأحاول أن أشتري بلاستيكاً أقل حتى تنقص النفايات المتبقية."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Der gelbe Sack ist für Verpackungen aus Plastik und Metall. Glas und Papier gehören nicht hinein. — شنو كيمشي فالساك الأصفر؟",
+     "q": "Der gelbe Sack ist für Verpackungen aus Plastik und Metall. Glas und Papier gehören nicht hinein. — ما الذي يوضع في الكيس الأصفر؟",
      "opts": [
-      "التغليف ديال البلاستيك والمعدن",
+      "تغليف البلاستيك والمعدن",
       "الزجاج",
       "الورق"
      ],
@@ -160,7 +160,7 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة فيها so … dass صحيحة؟",
+     "q": "أي جملة فيها so … dass صحيحة؟",
      "opts": [
       "Es war so laut, dass ich nicht schlafen konnte.",
       "Es war so laut, damit ich nicht schlafen konnte.",
@@ -177,7 +177,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: الزجاج كيتجمع فالحاوية اللي مورا الدار. واش صحيح؟",
+     "q": "استمع: الزجاج يُجمع في الحاوية التي خلف المنزل. هل صحيح؟",
      "say": "Glas bringt man zum Container hinter dem Haus.",
      "opts": [
       "richtig",
@@ -188,11 +188,11 @@
     },
     {
      "type": "mcq",
-     "q": "Wir kaufen seit einem Jahr unverpackte Produkte, sodass unser Restmüll fast verschwunden ist. — شنو نتيجة هاد الاختيار؟",
+     "q": "Wir kaufen seit einem Jahr unverpackte Produkte, sodass unser Restmüll fast verschwunden ist. — ما نتيجة هذا الاختيار؟",
      "opts": [
-      "النفايات المتبقية نقصت بزاف",
+      "النفايات المتبقية نقصت كثيراً",
       "النفايات زادت",
-      "ما بقاو كيشريو والو"
+      "لم يعودوا يشترون شيئاً"
      ],
      "a": 0,
      "why": "fast verschwunden = تقريباً سالات."
@@ -223,7 +223,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني der Verbrauch؟",
+     "q": "ماذا يعني der Verbrauch؟",
      "opts": [
       "الاستهلاك",
       "الفرز",
@@ -240,38 +240,38 @@
    "de": "Bewusst einkaufen",
    "minutes": 17,
    "goals": [
-    "تفهم المعلومات على المنتوجات والشعارات",
-    "تحكي على اختياراتك فالشري",
+    "تفهم المعلومات على المنتجات والشعارات",
+    "تحكي عن اختياراتك في الشراء",
     "تستعمل sowohl … als auch وentweder … oder"
    ],
    "vocab": [
     {
      "de": "das Produkt",
-     "ar": "المنتوج",
+     "ar": "المنتج",
      "pl": "die Produkte",
      "ex": "Das Produkt kommt aus der Region.",
-     "exAr": "المنتوج كيجي من المنطقة."
+     "exAr": "المنتج يأتي من المنطقة."
     },
     {
      "de": "regional",
      "ar": "محلي (من المنطقة)",
      "pl": "",
      "ex": "Regionale Produkte haben kurze Wege.",
-     "exAr": "المنتوجات المحلية الطريق ديالها قصيرة."
+     "exAr": "المنتجات المحلية طرقها قصيرة."
     },
     {
      "de": "das Siegel",
      "ar": "علامة الجودة",
      "pl": "die Siegel",
      "ex": "Das Siegel zeigt, dass das Produkt bio ist.",
-     "exAr": "علامة الجودة كتبين بلي المنتوج بيولوجي."
+     "exAr": "علامة الجودة تبين أن المنتج بيولوجي."
     },
     {
      "de": "bio",
      "ar": "بيولوجي",
      "pl": "",
      "ex": "Bio-Gemüse ist oft etwas teurer.",
-     "exAr": "الخضرة البيولوجية غالباً غالية شوية."
+     "exAr": "الخضر العضوية غالباً أغلى قليلاً."
     },
     {
      "de": "der Preis",
@@ -285,26 +285,26 @@
      "ar": "الجودة",
      "pl": "die Qualitäten",
      "ex": "Ich achte auf die Qualität, nicht nur auf den Preis.",
-     "exAr": "كنراعي الجودة، ماشي غير الثمن."
+     "exAr": "أراعي الجودة، لا الثمن فقط."
     },
     {
      "de": "gebraucht",
      "ar": "مستعمل",
      "pl": "",
      "ex": "Ich kaufe gebrauchte Möbel.",
-     "exAr": "كنشري الأثاث المستعمل."
+     "exAr": "أشتري الأثاث المستعمل."
     },
     {
      "de": "verzichten auf",
      "ar": "يتخلى على",
      "pl": "",
      "ex": "Ich verzichte auf Plastiktüten.",
-     "exAr": "كنتخلى على الأكياس البلاستيكية."
+     "exAr": "أتخلى عن الأكياس البلاستيكية."
     }
    ],
    "grammar": {
     "title": "sowohl … als auch وentweder … oder",
-    "body": "هاد الروابط كتجي بجوج أجزاء. الجزء الأول فبداية الجملة، والجزء الثاني كيبدل ترتيبها.",
+    "body": "هذه الروابط تأتي بجزأين. الجزء الأول في بداية الجملة، والجزء الثاني يغير ترتيبها.",
     "table": {
      "cols": [
       "التركيب",
@@ -324,7 +324,7 @@
       ],
       [
        "nicht nur … sondern auch",
-       "ماشي غير… ولكن حتى",
+       "ليس فقط… بل أيضاً",
        "Ich achte nicht nur auf den Preis, sondern auch auf die Qualität."
       ],
       [
@@ -334,11 +334,11 @@
       ]
      ]
     },
-    "tip": "مورا sowohl/entweder فبداية الجملة كيجي الفعل مباشرة: Sowohl Obst als auch Gemüse kaufe ich regional.",
+    "tip": "بعد sowohl/entweder في بداية الجملة يأتي الفعل مباشرة: Sowohl Obst als auch Gemüse kaufe ich regional.",
     "examples": [
      {
       "de": "Ich achte nicht nur auf den Preis, sondern auch auf die Qualität.",
-      "ar": "كنراعي ماشي غير الثمن، ولكن حتى الجودة."
+      "ar": "أراعي ليس الثمن فقط، بل الجودة أيضاً."
      },
      {
       "de": "Je mehr ich weiß, desto weniger Plastik kaufe ich.",
@@ -350,42 +350,42 @@
     {
      "who": "Salma",
      "de": "Warum kaufst du das Bio-Gemüse? Es ist fast doppelt so teuer.",
-     "ar": "علاش كتشري الخضرة البيولوجية؟ الثمن ديالها تقريباً ضعف."
+     "ar": "لماذا تشتري الخضر العضوية؟ ثمنها تقريباً الضعف."
     },
     {
      "who": "Youssef",
      "de": "Ich achte nicht nur auf den Preis, sondern auch auf die Qualität.",
-     "ar": "كنراعي ماشي غير الثمن، ولكن حتى الجودة."
+     "ar": "أراعي ليس الثمن فقط، بل الجودة أيضاً."
     },
     {
      "who": "Salma",
      "de": "Und was bedeutet das Siegel da?",
-     "ar": "وشنو كتعني هاد العلامة؟"
+     "ar": "وماذا تعني هذه العلامة؟"
     },
     {
      "who": "Youssef",
      "de": "Es zeigt, dass das Produkt aus der Region kommt. So braucht der Transport weniger Energie.",
-     "ar": "كتبين بلي المنتوج من المنطقة. هكا النقل كيحتاج طاقة أقل."
+     "ar": "تبين أن المنتج من المنطقة. هكذا يحتاج النقل طاقة أقل."
     },
     {
      "who": "Salma",
      "de": "Ich kaufe entweder regional oder gar nicht, aber gebrauchte Möbel kaufe ich auch.",
-     "ar": "أنا إما كنشري محلي ولا ما كنشريش، ولكن الأثاث المستعمل حتى هو كنشريه."
+     "ar": "أنا إما أشتري محلياً أو لا أشتري، لكن الأثاث المستعمل أشتريه أيضاً."
     },
     {
      "who": "Youssef",
      "de": "Genau. Ich verzichte auch auf Plastiktüten, sowohl im Supermarkt als auch auf dem Markt.",
-     "ar": "بالضبط. وأنا حتى أنا كنتخلى على الأكياس البلاستيكية، فالسوبرماركت والسوق."
+     "ar": "بالضبط. وأنا أيضاً أتخلى عن الأكياس البلاستيكية، في السوبرماركت والسوق."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Unser Obst kommt aus der Region. Dadurch sind die Transportwege kurz und die Preise stabil. — علاش الأثمنة مستقرة؟",
+     "q": "Unser Obst kommt aus der Region. Dadurch sind die Transportwege kurz und die Preise stabil. — لماذا الأثمان مستقرة؟",
      "opts": [
-      "حيت الطريق قصيرة",
-      "حيت الفواكه مستوردة",
-      "حيت الجودة عالية"
+      "لأن الطريق قصيرة",
+      "لأن الفواكه مستوردة",
+      "لأن الجودة عالية"
      ],
      "a": 0,
      "why": "kurze Transportwege = طرق نقل قصيرة."
@@ -405,7 +405,7 @@
       "Je … desto"
      ],
      "a": 0,
-     "why": "اختيار بين جوج → entweder … oder."
+     "why": "اختيار بين اثنين → entweder … oder."
     },
     {
      "type": "fill",
@@ -415,7 +415,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: كيشري الفواكه والخضرة من المنطقة. واش صحيح؟",
+     "q": "استمع: يشتري الفواكه والخضر من المنطقة. هل صحيح؟",
      "say": "Ich kaufe sowohl Obst als auch Gemüse aus der Region.",
      "opts": [
       "richtig",
@@ -426,11 +426,11 @@
     },
     {
      "type": "mcq",
-     "q": "Je mehr ich über die Umwelt weiß, desto weniger Plastik kaufe ich. — شنو كتعني الجملة؟",
+     "q": "Je mehr ich über die Umwelt weiß, desto weniger Plastik kaufe ich. — ما معنى الجملة؟",
      "opts": [
       "كلما عرفت أكثر على البيئة، كلما شريت بلاستيك أقل",
       "كلما عرفت أكثر، كلما شريت بلاستيك أكثر",
-      "ما كيعرفش على البيئة"
+      "لا يعرف عن البيئة"
      ],
      "a": 0,
      "why": "je … desto = كلما … كلما."
@@ -457,11 +457,11 @@
       "Regionaler"
      ],
      "a": 0,
-     "why": "جمع بلا أداة → Regionale."
+     "why": "جمع دون أداة → Regionale."
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني gebraucht؟",
+     "q": "ماذا يعني gebraucht؟",
      "opts": [
       "مستعمل",
       "جديد",

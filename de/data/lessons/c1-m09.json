@@ -8,8 +8,8 @@
    "minutes": 24,
    "goals": [
     "تبني Erörterung كاملة: مقدمة، جزء، جزء معاكس، موازنة، خاتمة",
-    "تستعمل Redemittel ديال كل جزء بلا ما تعاود نفس الجملة",
-    "تعرف الفرق بين Erörterung خطية وجدلية وامتى كتستعمل كل وحدة"
+    "تستعمل Redemittel لكل جزء دون أن تعيد الجملة نفسها",
+    "تعرف الفرق بين Erörterung خطية وجدلية ومتى تُستعمل كل واحدة"
    ],
    "vocab": [
     {
@@ -17,14 +17,14 @@
      "ar": "المقالة الحجاجية",
      "pl": "die Erörterungen",
      "ex": "Die Erörterung verlangt eine klare Position.",
-     "exAr": "المقالة الحجاجية كتطلب موقفاً واضحاً."
+     "exAr": "المقالة الحجاجية تتطلب موقفاً واضحاً."
     },
     {
      "de": "die These",
      "ar": "الأطروحة",
      "pl": "die Thesen",
      "ex": "Die These wird in der Einleitung genannt.",
-     "exAr": "الأطروحة كتذكر فالمقدمة."
+     "exAr": "تُذكر الأطروحة في المقدمة."
     },
     {
      "de": "der Gesichtspunkt",
@@ -38,14 +38,14 @@
      "ar": "الموقف المكتوب",
      "pl": "die Stellungnahmen",
      "ex": "Die Stellungnahme folgt nach der Abwägung.",
-     "exAr": "الموقف كيجي من بعد الموازنة."
+     "exAr": "يأتي الموقف بعد الموازنة."
     },
     {
      "de": "der rote Faden",
      "ar": "الخط الناظم",
      "pl": "",
      "ex": "Ohne roten Faden wirkt der Text zusammenhanglos.",
-     "exAr": "بلا خط ناظم النص كيبان مفكك."
+     "exAr": "بدون خيط ناظم يبدو النص مفككاً."
     },
     {
      "de": "das Argument entkräften",
@@ -59,19 +59,19 @@
      "ar": "المقدمة",
      "pl": "die Einleitungen",
      "ex": "Die Einleitung führt zum Thema hin.",
-     "exAr": "المقدمة كتقدم للموضوع."
+     "exAr": "المقدمة تُمهّد للموضوع."
     },
     {
      "de": "der Schluss",
      "ar": "الخاتمة",
      "pl": "die Schlüsse",
      "ex": "Der Schluss enthält keine neuen Argumente.",
-     "exAr": "الخاتمة ما كتحملش حجج جديدة."
+     "exAr": "الخاتمة لا تحمل حججاً جديدة."
     }
    ],
    "grammar": {
     "title": "هيكل الـErörterung فخمس خطوات",
-    "body": "المقدمة: جملة وحدة كتقدم الموضوع بلا رأي: «Die Frage, ob ... , wird seit Jahren diskutiert.» الجزء الأول: الحجج اللي كتدعم جهة، كل واحدة بجملة توكيد + تعليل + مثال: «Zunächst spricht für X, dass ...». الجزء الثاني: الحجج المعاكسة، بصدق ماشي بتضعيف: «Allerdings wird eingewandt, dass ...». الموازنة: كتقارن: «Während X vor allem kurzfristig wirkt, betrifft Y die Grundlage.» الموقف: كتقول رأيك بوضوح: «Aus meiner Sicht überwiegt ...». الخاتمة: كتخلص بلا حجج جديدة: «Zusammenfassend lässt sich sagen, dass ...». فـErörterung خطية كتدافع على جهة وحدة من الأول؛ فـErörterung جدلية كتعطي الوجهين وتوازن. إلا ما عرفتيش شنو مطلوب، دير الجدلية: صعيبة أكثر، ولكن ما كتغلطش فالتوازن.",
+    "body": "المقدمة: جملة واحدة تقدم الموضوع دون رأي: «Die Frage, ob ... , wird seit Jahren diskutiert.» الجزء الأول: الحجج التي تدعم جهة، كل واحدة بجملة توكيد + تعليل + مثال: «Zunächst spricht für X, dass ...». الجزء الثاني: الحجج المعاكسة، بصدق لا بإضعاف: «Allerdings wird eingewandt, dass ...». الموازنة: تقارن: «Während X vor allem kurzfristig wirkt, betrifft Y die Grundlage.» الموقف: تقول رأيك بوضوح: «Aus meiner Sicht überwiegt ...». الخاتمة: تخلص دون حجج جديدة: «Zusammenfassend lässt sich sagen, dass ...». وفي Erörterung الخطية تدافع عن جهة واحدة من الأول؛ وفي Erörterung الجدلية تعطي الوجهين وتوازن. وإذا لم تعرف المطلوب، فاختر الجدلية: أصعب، ولكنك لا تخطئ في التوازن.",
     "table": {
      "cols": [
       "الجزء",
@@ -121,19 +121,19 @@
       ]
      ]
     },
-    "tip": "الخاتمة ماشي بلاصة لحجة جديدة. إلا زدت فيها حجة، القارئ كيحس أنك ما نظمتيش أفكارك. الخاتمة كترجع للأطروحة وكتقول النتيجة فجوج ولا ثلاثة جمل.",
+    "tip": "الخاتمة ليست مكاناً لحجة جديدة. وإذا زدت فيها حجة، يحس القارئ بأنك لم تنظم أفكارك. والخاتمة ترجع إلى الأطروحة وتقول النتيجة في جملتين أو ثلاث.",
     "examples": [
      {
       "de": "Die Frage, ob Studiengebühren sozialverträglich sind, wird seit Jahren kontrovers diskutiert.",
-      "ar": "السؤال واش الرسوم الدراسية مقبولة اجتماعياً كتناقش من سنين."
+      "ar": "السؤال عما إذا كانت الرسوم الدراسية مقبولة اجتماعياً يُناقش منذ سنوات."
      },
      {
       "de": "Allerdings wird eingewandt, dass die Gebühren Bewerber aus einkommensschwachen Familien abschrecken.",
-      "ar": "ولكن كيتعترض بأن الرسوم كتخوف المترشحين من الأسر ذات الدخل الضعيف."
+      "ar": "ولكن يُعترض بأن الرسوم تخيف المترشحين من الأسر ذات الدخل الضعيف."
      },
      {
       "de": "Zusammenfassend lässt sich sagen, dass eine soziale Staffelung der Gebühren sinnvoller wäre als ihre Abschaffung.",
-      "ar": "فالمجموع، يمكن القول أن تدرج الرسوم حسب الدخل معقول أكثر من إلغائها."
+      "ar": "في المجموع، يمكن القول إن تدرج الرسوم حسب الدخل معقول أكثر من إلغائها."
      }
     ]
    },
@@ -141,68 +141,68 @@
     {
      "who": "Tutorin",
      "de": "Deine Erörterung hat fünf Argumente für eine Seite und keines dagegen. Das ist keine Erörterung, das ist Werbung.",
-     "ar": "الـErörterung ديالك فيها خمس حجج لجهة وحتى وحدة معاكسة. هادي ماشي Erörterung، هادي إشهار."
+     "ar": "الـErörterung عندك فيها خمس حجج لجهة واحدة ولا واحدة معاكسة. هذه ليست Erörterung، هذه إعلان."
     },
     {
      "who": "Youssef",
      "de": "Aber meine Position ist doch klar.",
-     "ar": "ولكن الموقف ديالي واضح."
+     "ar": "ولكن موقفي واضح."
     },
     {
      "who": "Tutorin",
      "de": "Eine klare Position entsteht durch Abwägung, nicht durch Wiederholung. Nimm das stärkste Gegenargument und widerlege es.",
-     "ar": "الموقف الواضح كيتخلق بالموازنة، ماشي بالتكرار. خد أقوى حجة معاكسة وبطلها."
+     "ar": "الموقف الواضح يُخلق بالموازنة، لا بالتكرار. خذ أقوى حجة معاكسة وأبطلها."
     },
     {
      "who": "Youssef",
      "de": "Also: Zwar entlasten Gebühren den Haushalt, jedoch verschieben sie die Last auf die Studierenden.",
-     "ar": "إذن: صحيح أن الرسوم كتخفف على الميزانية، ولكن كتنقل الحمل على الطلبة."
+     "ar": "إذن: صحيح أن الرسوم تخفف على الميزانية، ولكنها تنقل الحمل إلى الطلبة."
     },
     {
      "who": "Tutorin",
      "de": "Besser. Und in der Einleitung? Da steht deine Meinung schon im ersten Satz.",
-     "ar": "أحسن. وفالمقدمة؟ رأيك كاين من الجملة الأولى."
+     "ar": "أفضل. وفي المقدمة؟ رأيك موجود من الجملة الأولى."
     },
     {
      "who": "Youssef",
      "de": "Ich ändere das: Die Einleitung stellt die Frage, die Stellungnahme kommt am Ende.",
-     "ar": "غادي نبدلها: المقدمة كتطرح السؤال، والموقف كيجي فالأخير."
+     "ar": "سأغيرها: المقدمة تطرح السؤال، والموقف يأتي في الآخر."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد المقطع: «Die Forderung, Universitäten sollten ihre Abschlüsse verschlanken, klingt modern und ist doch älter als ihr Ruf. Schon in den siebziger Jahren wurde beklagt, Studiengänge seien überladen. Zwar ist richtig, dass viele Curricula heute mehr Prüfungen enthalten als nötig; allerdings wird dabei übersehen, dass Prüfungen auch Orientierung geben. Wer sie streicht, verschiebt die Unsicherheit nur. Hinzu kommt, dass Arbeitgeber Abschlüsse vergleichen und dabei auf klare Profile achten. Aus meiner Sicht überwiegt deshalb der Nutzen einer behutsamen Reform: weniger Prüfungen ja, aber nur dort, wo sie nichts messen.» — أشمن جملة كتعطي الموقف؟",
+     "q": "اقرأ هذا المقطع: «Die Forderung, Universitäten sollten ihre Abschlüsse verschlanken, klingt modern und ist doch älter als ihr Ruf. Schon in den siebziger Jahren wurde beklagt, Studiengänge seien überladen. Zwar ist richtig, dass viele Curricula heute mehr Prüfungen enthalten als nötig; allerdings wird dabei übersehen, dass Prüfungen auch Orientierung geben. Wer sie streicht, verschiebt die Unsicherheit nur. Hinzu kommt, dass Arbeitgeber Abschlüsse vergleichen und dabei auf klare Profile achten. Aus meiner Sicht überwiegt deshalb der Nutzen einer behutsamen Reform: weniger Prüfungen ja, aber nur dort, wo sie nichts messen.» — أي جملة تعطي الموقف؟",
      "opts": [
       "Aus meiner Sicht überwiegt der Nutzen einer behutsamen Reform",
       "Zwar ist richtig, dass viele Curricula überladen sind",
       "Die Forderung klingt modern"
      ],
      "a": 0,
-     "why": "الموقف كيتعرف بـ«Aus meiner Sicht»."
+     "why": "الموقف يُعرف بـ«… … …»."
     },
     {
      "type": "mcq",
-     "q": "شنو ما خاصش يكون فالخاتمة؟",
+     "q": "ما الذي لا ينبغي أن يكون في الخاتمة؟",
      "opts": [
       "حجة جديدة",
       "إعادة الأطروحة",
       "النتيجة"
      ],
      "a": 0,
-     "why": "الخاتمة كتخلص، ما كتفتحش موضوع جديد."
+     "why": "الخاتمة تخلص، ولا تفتح موضوعاً جديداً."
     },
     {
      "type": "fill",
      "q": "Die Frage, ob ein Praktikum Pflicht sein sollte, wird kontrovers ___ .",
      "a": "diskutiert",
-     "why": "kontrovers diskutiert werden = كتناقش بجدل."
+     "why": "… = تناقش بجدل."
     },
     {
      "type": "fill",
      "q": "Allerdings wird ___, dass die Kosten steigen.",
      "a": "eingewandt",
-     "why": "es wird eingewandt, dass ... = كيتعترض بأن."
+     "why": "… = يُعترض بأن."
     },
     {
      "type": "order",
@@ -211,12 +211,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: أشمن بنية كيقترح المتحدث؟",
+     "q": "استمع: أي بنية يقترح المتحدث؟",
      "say": "Für eine Erörterung empfehle ich drei Schritte: erst die stärkste Gegenposition darstellen, dann die eigenen Argumente, und am Ende eine Abwägung, die klar sagt, welches Argument schwerer wiegt.",
      "opts": [
       "أولاً أقوى موقف معاكس، من بعد الحجج، من بعد موازنة",
       "أولاً الخاتمة، من بعد المقدمة",
-      "غير الحجج بلا موازنة"
+      "فقط الحجج دون موازنة"
      ],
      "a": 0,
      "why": "erst die stärkste Gegenposition, dann die eigenen Argumente, am Ende eine Abwägung."
@@ -225,7 +225,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Erörterung» كتعني:",
+     "q": "«Erörterung» يعني:",
      "opts": [
       "مقالة حجاجية",
       "قصة قصيرة",
@@ -236,22 +236,22 @@
     },
     {
      "type": "mcq",
-     "q": "فالـErörterung الجدلية كتعطي:",
+     "q": "في الـErörterung الجدلية تعطي:",
      "opts": [
       "الوجهين وتوازن",
       "جهة وحدة فقط",
-      "غير رأيك"
+      "فقط رأيك"
      ],
      "a": 0,
-     "why": "dialektisch = جوج جهات + موازنة."
+     "why": "dialektisch = جهتان + موازنة."
     },
     {
      "type": "mcq",
-     "q": "«Aus meiner Sicht» كتعني:",
+     "q": "«Aus meiner Sicht» يعني:",
      "opts": [
       "من وجهة نظري",
       "من وجهة نظر القانون",
-      "بلا رأي"
+      "دون رأي"
      ],
      "a": 0,
      "why": "صيغة تقديم الموقف الشخصي."
@@ -260,12 +260,12 @@
   },
   {
    "id": "c1-m09-l2",
-   "title": "Zusammenfassung: تلخيص بلا نسخ",
+   "title": "Zusammenfassung: تلخيص دون نسخ",
    "de": "Zusammenfassung und Inhaltsangabe",
    "minutes": 23,
    "goals": [
-    "تلخص نص C1 فربع الجمل الأساسية بلا ما تعاود كلام الكاتب",
-    "تستعمل الكلام المنقول والمصطلحات ديال التلخيص",
+    "تلخص نص C1 في ربع الجمل الأساسية دون إعادة كلام الكاتب",
+    "تستعمل الكلام المنقول ومصطلحات التلخيص",
     "تفرّق بين التلخيص والتحليل والرأي"
    ],
    "vocab": [
@@ -274,7 +274,7 @@
      "ar": "التلخيص",
      "pl": "die Zusammenfassungen",
      "ex": "Die Zusammenfassung umfasst maximal fünf Sätze.",
-     "exAr": "التلخيص كيتكون من خمس جمل بحد أقصى."
+     "exAr": "يتكون التلخيص من خمس جمل على الأكثر."
     },
     {
      "de": "der Kern",
@@ -285,50 +285,50 @@
     },
     {
      "de": "zuspitzen",
-     "ar": "يشدد، يبالغ فالتشديد",
+     "ar": "يشدد، يبالغ في التشديد",
      "pl": "",
      "ex": "Der Autor spitzt seine These bewusst zu.",
-     "exAr": "الكاتب كيشدد أطروحته بقصد."
+     "exAr": "يشدد الكاتب أطروحته بقصد."
     },
     {
      "de": "die Hauptaussage",
      "ar": "الفكرة الأساسية",
      "pl": "die Hauptaussagen",
      "ex": "Die Hauptaussage steht im zweiten Absatz.",
-     "exAr": "الفكرة الأساسية كاينة فالفقرة الثانية."
+     "exAr": "الفكرة الأساسية موجودة في الفقرة الثانية."
     },
     {
      "de": "weglassen",
      "ar": "يحيد، يتجاهل",
      "pl": "",
      "ex": "Beispiele lassen sich in einer Zusammenfassung weglassen.",
-     "exAr": "الأمثلة يمكن تحيد فالتلخيص."
+     "exAr": "يمكن حذف الأمثلة في التلخيص."
     },
     {
      "de": "sachlich",
      "ar": "موضوعي",
      "pl": "",
      "ex": "Die Zusammenfassung bleibt sachlich und wertet nicht.",
-     "exAr": "التلخيص كيبقى موضوعي وما كيقيّمش."
+     "exAr": "يبقى التلخيص موضوعياً ولا يقيّم."
     },
     {
      "de": "die Wertung",
      "ar": "التقييم",
      "pl": "die Wertungen",
      "ex": "Wertungen gehören nicht in eine Inhaltsangabe.",
-     "exAr": "التقييمات ما كتمشيش فالتلخيص."
+     "exAr": "التقييمات لا تصلح في التلخيص."
     },
     {
      "de": "hervorgehen aus",
      "ar": "يتبين من",
      "pl": "",
      "ex": "Aus dem Text geht hervor, dass die Autorin skeptisch bleibt.",
-     "exAr": "من النص كيتبين أن الكاتبة باقية متشككة."
+     "exAr": "من النص يتبين أن الكاتبة لا تزال متشككة."
     }
    ],
    "grammar": {
-    "title": "كيفاش تلخص: أربع حركات",
-    "body": "الأولى: حيّد كل شي ماشي أساسي — الأمثلة، الأرقام التفصيلية، الجمل الزايدة. الثانية: حوّل الكلام المباشر للكلام المنقول: «Der Autor erklärt, die Lage sei schwieriger als dargestellt.» الثالثة: اربط الأفكار بمنطقها: «Zunächst ... , anschließend ... , abschließend ...». الرابعة: بلا رأيك. إلا كتبتي «leider» ولا «überzeugend»، راه ولّى تحليل ماشي تلخيص. الصيغ: «Der Text handelt von ...»، «Im Mittelpunkt steht ...»، «Die Autorin argumentiert, dass ...»، «Abschließend fordert sie ...». الطول: C1 كيطلب تقريباً ربع النص الأصلي. نص 400 كلمة ← تلخيص 100 كلمة.",
+    "title": "كيف تلخص: أربع حركات",
+    "body": "الأولى: احذف كل ما ليس أساسياً، الأمثلة والأرقام التفصيلية والجمل الزائدة. الثانية: حوّل الكلام المباشر إلى الكلام المنقول: «Der Autor erklärt, die Lage sei schwieriger als dargestellt.» الثالثة: اربط الأفكار بمنطقها: «Zunächst ... , anschließend ... , abschließend ...». الرابعة: دون رأيك. إذا كتبت «leider» أو «überzeugend»، فقد صار تحليلاً لا تلخيصاً. والصيغ: «Der Text handelt von ...»، «Im Mittelpunkt steht ...»، «Die Autorin argumentiert, dass ...»، «Abschließend fordert sie ...». والطول: C1 يطلب تقريباً ربع النص الأصلي. نص 400 كلمة ← تلخيص 100 كلمة.",
     "table": {
      "cols": [
       "الوظيفة",
@@ -360,24 +360,24 @@
        "Abschließend fordert sie ..."
       ],
       [
-       "ما كيتقالش",
+       "لا يُقال",
        "keine Wertung, keine Beispiele, kein Zitat"
       ]
      ]
     },
-    "tip": "«Der Text sagt, dass ...» كتستعمل مرة وحدة. إلا عاودتيها فكل جملة، التلخيص كيبان طفولي. بدّل: «Der Autor argumentiert», «Er verweist auf», «Sie betont», «Es wird deutlich, dass».",
+    "tip": "«Der Text sagt, dass ...» تُستعمل مرة واحدة. وإذا أعدتها في كل جملة، يبدو التلخيص طفولياً. نوّع: «Der Autor argumentiert», «Er verweist auf», «Sie betont», «Es wird deutlich, dass».",
     "examples": [
      {
       "de": "Der Text handelt von den Folgen der Arbeitsverdichtung in akademischen Berufen.",
-      "ar": "النص كيتناول تبعات تكثيف العمل فالمهن الأكاديمية."
+      "ar": "يتناول النص تبعات تكثيف العمل في المهن الأكاديمية."
      },
      {
       "de": "Die Autorin argumentiert, befristete Stellen behinderten langfristige Forschung.",
-      "ar": "الكاتبة كتحتج بأن العقود المؤقتة كتعيق البحث طويل المدى."
+      "ar": "تحتج الكاتبة بأن العقود المؤقتة تعيق البحث طويل المدى."
      },
      {
       "de": "Abschließend fordert sie eine Verlängerung der Förderdauer.",
-      "ar": "فالختام كتطالب بتمديد مدة التمويل."
+      "ar": "في الختام تطالب بتمديد مدة التمويل."
      }
     ]
    },
@@ -385,38 +385,38 @@
     {
      "who": "Tutor",
      "de": "Deine Zusammenfassung ist fast so lang wie der Text.",
-     "ar": "التلخيص ديالك تقريباً بحال النص."
+     "ar": "تلخيصك تقريباً بطول النص."
     },
     {
      "who": "Youssef",
      "de": "Ich wollte nichts Wichtiges weglassen.",
-     "ar": "ما بغيتش نحيّد شي حاجة مهمة."
+     "ar": "لم أرد أن أحذف شيئاً مهماً."
     },
     {
      "who": "Tutor",
      "de": "Dann hast du das Wichtige nicht erkannt. Was ist die Hauptaussage in einem Satz?",
-     "ar": "إذن ما عرفتيش المهم. شنو الفكرة الأساسية فجملة وحدة؟"
+     "ar": "إذن لم تعرف المهم. ما الفكرة الأساسية في جملة واحدة؟"
     },
     {
      "who": "Youssef",
      "de": "Befristete Stellen verhindern, dass Forschung langfristig geplant wird.",
-     "ar": "العقود المؤقتة كتمنع أن البحث يتخطط لبعيد."
+     "ar": "العقود المؤقتة تمنع أن يُخطط للبحث على المدى البعيد."
     },
     {
      "who": "Tutor",
      "de": "Gut. Und der Rest? Die Beispiele, die Zahlen, die Anekdote am Anfang?",
-     "ar": "مزيان. والباقي؟ الأمثلة، الأرقام، الحكاية فالبداية؟"
+     "ar": "جيد. والباقي؟ الأمثلة، الأرقام، الحكاية في البداية؟"
     },
     {
      "who": "Youssef",
      "de": "Die fliegen raus. Ich behalte zwei Begründungen und die Forderung am Ende.",
-     "ar": "كيتحيدو. غادي نخلي جوج تعليلات والطلب اللي فالأخير."
+     "ar": "تُحذف. سأترك تعليلين والطلب الذي في الآخر."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Die Zahl der Promotionen steigt, die Zahl der Professuren nicht. Wer heute promoviert, arbeitet in der Regel mehrere Jahre auf befristeten Stellen, oft in Teilzeit, häufig an wechselnden Instituten. Das hat Folgen, die über die betroffenen Personen hinausgehen: Wer alle zwei Jahre den Standort wechselt, kann keine langfristigen Forschungsprojekte aufbauen, keine Datenreihen pflegen, keine Kooperationen vertiefen. Die Wissenschaftspolitik hat das Problem erkannt und Förderprogramme aufgelegt, die längere Laufzeiten versprechen. Eine Evaluation aus dem Jahr 2024 zeigt jedoch, dass die durchschnittliche Vertragsdauer kaum gestiegen ist; die Programme erreichen vor allem diejenigen, die ohnehin gut vernetzt sind. Die Autorinnen fordern deshalb nicht mehr Programme, sondern eine Quote für unbefristete Stellen.» — شنو كتطالب الكاتبات؟",
+     "q": "اقرأ هذا النص: «Die Zahl der Promotionen steigt, die Zahl der Professuren nicht. Wer heute promoviert, arbeitet in der Regel mehrere Jahre auf befristeten Stellen, oft in Teilzeit, häufig an wechselnden Instituten. Das hat Folgen, die über die betroffenen Personen hinausgehen: Wer alle zwei Jahre den Standort wechselt, kann keine langfristigen Forschungsprojekte aufbauen, keine Datenreihen pflegen, keine Kooperationen vertiefen. Die Wissenschaftspolitik hat das Problem erkannt und Förderprogramme aufgelegt, die längere Laufzeiten versprechen. Eine Evaluation aus dem Jahr 2024 zeigt jedoch, dass die durchschnittliche Vertragsdauer kaum gestiegen ist; die Programme erreichen vor allem diejenigen, die ohnehin gut vernetzt sind. Die Autorinnen fordern deshalb nicht mehr Programme, sondern eine Quote für unbefristete Stellen.» — بماذا تطالب الكاتبات؟",
      "opts": [
       "حصة إلزامية للعقود غير المؤقتة",
       "برامج تمويل جديدة",
@@ -427,14 +427,14 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة كتليق بتلخيص موضوعي؟",
+     "q": "أي جملة تليق بتلخيص موضوعي؟",
      "opts": [
       "Die Autorin argumentiert, befristete Stellen behinderten langfristige Forschung.",
       "Leider hat die Autorin völlig recht mit ihrer Kritik.",
       "Ich finde den Text langweilig."
      ],
      "a": 0,
-     "why": "التلخيص كينقل بلا تقييم شخصي."
+     "why": "التلخيص ينقل دون تقييم شخصي."
     },
     {
      "type": "fill",
@@ -455,12 +455,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو الفكرة الأساسية؟",
+     "q": "اسمع: ما الفكرة الأساسية؟",
      "say": "Der Text handelt von den Folgen befristeter Stellen. Die Autorin argumentiert, dass kurze Verträge langfristige Forschung verhindern. Abschließend fordert sie eine Quote für unbefristete Stellen.",
      "opts": [
-      "العقود القصيرة كتمنع البحث الطويل، وكتطالب بحصة للعقود الدائمة",
+      "العقود القصيرة تمنع البحث الطويل، وتطالب بحصة للعقود الدائمة",
       "العقود القصيرة كتفيد البحث",
-      "الكاتبة كتطالب بزيادة الرواتب"
+      "الكاتبة تطالب بزيادة الرواتب"
      ],
      "a": 0,
      "why": "kurze Verträge verhindern langfristige Forschung + Quote für unbefristete Stellen."
@@ -469,10 +469,10 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "التلخيص C1 كيكون تقريباً:",
+     "q": "التلخيص C1 يكون تقريباً:",
      "opts": [
       "ربع النص",
-      "بحال النص",
+      "كما في النص",
       "ضعف النص"
      ],
      "a": 0,
@@ -480,25 +480,25 @@
     },
     {
      "type": "mcq",
-     "q": "«Die Autorin argumentiert, dass ...» كتستعمل باش:",
+     "q": "«… … …, … …» تُستعمل لـ:",
      "opts": [
       "تنقل الحجة",
       "تعطي رأيك",
       "تنقد النص"
      ],
      "a": 0,
-     "why": "نقل الحجة بلا تبني."
+     "why": "نقل الحجة دون تبني."
     },
     {
      "type": "mcq",
-     "q": "شنو ما كيدخلش فالتلخيص؟",
+     "q": "ما الذي لا يدخل في التلخيص؟",
      "opts": [
       "رأيك الشخصي",
       "الفكرة الأساسية",
       "الحجج"
      ],
      "a": 0,
-     "why": "الرأي كيخرب التلخيص."
+     "why": "الرأي يخرب التلخيص."
     }
    ]
   }

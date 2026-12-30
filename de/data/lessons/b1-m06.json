@@ -17,21 +17,21 @@
      "ar": "العقد",
      "pl": "die Verträge",
      "ex": "Der Vertrag läuft zwei Jahre.",
-     "exAr": "العقد كيدوم عامين."
+     "exAr": "العقد يدوم عامين."
     },
     {
      "de": "die Verbindung",
      "ar": "الاتصال",
      "pl": "die Verbindungen",
      "ex": "Die Verbindung ist sehr langsam.",
-     "exAr": "الاتصال بطيء بزاف."
+     "exAr": "الاتصال بطيء جداً."
     },
     {
      "de": "der Tarif",
      "ar": "العرض / التسعيرة",
      "pl": "die Tarife",
      "ex": "Der Tarif kostet 30 Euro pro Monat.",
-     "exAr": "العرض كيكلف 30 يورو فالشهر."
+     "exAr": "العرض يكلف 30 يورو في الشهر."
     },
     {
      "de": "der Speicher",
@@ -45,7 +45,7 @@
      "ar": "الجهاز",
      "pl": "die Geräte",
      "ex": "Das Gerät ist zwei Jahre alt.",
-     "exAr": "الجهاز عندو عامين."
+     "exAr": "الجهاز لديه عامين."
     },
     {
      "de": "herunterladen",
@@ -59,19 +59,19 @@
      "ar": "العطب",
      "pl": "die Störungen",
      "ex": "Es gibt eine Störung im Netz.",
-     "exAr": "كاين عطب فالشبكة."
+     "exAr": "يوجد عطل في الشبكة."
     },
     {
      "de": "erreichbar",
      "ar": "يمكن الوصول ليه",
      "pl": "",
      "ex": "Sie sind im Moment nicht erreichbar.",
-     "exAr": "دابا ما يمكنش نوصلو ليكم."
+     "exAr": "الآن لا يمكن الوصول إليكم."
     }
    ],
    "grammar": {
     "title": "dass والأسئلة غير المباشرة",
-    "body": "كنستعملو dass باش نعطيو معلومة فجملة ثانوية، والأسئلة غير المباشرة كتبدا بـ ob ولا بـ W-Wort. فالحالتين الفعل كيمشي لآخر الجملة.",
+    "body": "نستعمل dass لإعطاء معلومة في جملة ثانوية، والأسئلة غير المباشرة تبدأ بـob أو بـW-Wort. وفي الحالتين يذهب الفعل إلى آخر الجملة.",
     "table": {
      "cols": [
       "النوع",
@@ -87,7 +87,7 @@
       [
        "سؤال بـ ob",
        "Ich weiß nicht, ob der Vertrag noch läuft.",
-       "ob = واش"
+       "ob = هل"
       ],
       [
        "سؤال بـ W-Wort",
@@ -96,15 +96,15 @@
       ]
      ]
     },
-    "tip": "فالسؤال غير المباشر ما كاينش علامة استفهام داخل الجملة، والفعل كيبقى فالأخير. هادي وحدة من أكثر الأغلاط فB1.",
+    "tip": "في السؤال غير المباشر لا توجد علامة استفهام داخل الجملة، والفعل يبقى في الآخر. وهذا من أكثر الأخطاء في B1.",
     "examples": [
      {
       "de": "Ich weiß nicht, ob mein Anschluss kaputt ist.",
-      "ar": "ما عرفتش واش الربط ديالي خايب."
+      "ar": "لا أعرف إن كان اتصالي معطوباً."
      },
      {
       "de": "Können Sie mir sagen, wann der Techniker kommt?",
-      "ar": "واش تقدر تقول ليا إيمتى كيجي التقني؟"
+      "ar": "هل يمكنك أن تقول لي متى يأتي التقني؟"
      }
     ]
    },
@@ -112,38 +112,38 @@
     {
      "who": "Herr Berg",
      "de": "Guten Tag, Kundenservice. Was kann ich für Sie tun?",
-     "ar": "نهار سعيد، خدمة العملاء. شنو نقدر ندير ليك؟"
+     "ar": "يوم سعيد، خدمة العملاء. ماذا يمكنني أن أفعل لك؟"
     },
     {
      "who": "Youssef",
      "de": "Ich habe seit zwei Tagen eine Störung. Ich weiß nicht, ob mein Anschluss kaputt ist.",
-     "ar": "عندي جوج أيام والعطب كاين. ما عرفتش واش الربط ديالي خايب."
+     "ar": "عندي منذ يومين عطل. لا أعرف إن كان اتصالي معطوباً."
     },
     {
      "who": "Herr Berg",
      "de": "Können Sie mir sagen, ob das Gerät eingeschaltet ist und wie die Lampe leuchtet?",
-     "ar": "واش تقدر تقول ليا واش الجهاز مشعل وكيفاش كتشعل اللامبة؟"
+     "ar": "هل يمكنك أن تقول لي إن كان الجهاز مشغلاً وكيف يضيء المصباح؟"
     },
     {
      "who": "Youssef",
      "de": "Die Lampe ist rot. Ich glaube, dass die Verbindung unterbrochen ist.",
-     "ar": "اللامبة حمرا. كنظن بلي الاتصال مقطوع."
+     "ar": "المصباح أحمر. أظن أن الاتصال مقطوع."
     },
     {
      "who": "Herr Berg",
      "de": "Ich sehe es im System. Wir schicken Ihnen einen neuen Router, das dauert drei Tage.",
-     "ar": "كنشوفو فالنظام. غادي نصيفطو ليك راوتر جديد، هادشي كياخد ثلاثة أيام."
+     "ar": "أراه في النظام. سنرسل لك راوتراً جديداً، هذا يأخذ ثلاثة أيام."
     },
     {
      "who": "Youssef",
      "de": "Und was kostet das? Ich möchte wissen, ob ich den Tarif wechseln kann.",
-     "ar": "وشحال هادشي؟ بغيت نعرف واش نقدر نبدل العرض."
+     "ar": "وكم هذا؟ أريد أن أعرف إن كان يمكنني تغيير العرض."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Ihr Vertrag läuft bis zum 30. September. Eine Kündigung ist bis vier Wochen vorher möglich. — إيمتى خاصك تلغي العقد؟",
+     "q": "Ihr Vertrag läuft bis zum 30. September. Eine Kündigung ist bis vier Wochen vorher möglich. — متى عليك أن تلغي العقد؟",
      "opts": [
       "أربعة أسابيع قبل 30 شتنبر",
       "ف30 شتنبر",
@@ -154,9 +154,9 @@
     },
     {
      "type": "fill",
-     "q": "Ich weiß nicht, ___ der Techniker heute kommt. (واش)",
+     "q": "Ich weiß nicht, ___ der Techniker heute kommt. (هل)",
      "a": "ob",
-     "why": "السؤال غير المباشر بلا W-Wort كياخد ob."
+     "why": "السؤال غير المباشر دون W-Wort يأخذ ob."
     },
     {
      "type": "mcq",
@@ -167,7 +167,7 @@
       "was kostet"
      ],
      "a": 0,
-     "why": "غير W-Wort كيجي قبل الفعل، والفعل كيمشي لآخر الجملة."
+     "why": "فقط W-Wort يأتي قبل الفعل، والفعل يذهب إلى آخر الجملة."
     },
     {
      "type": "fill",
@@ -177,18 +177,18 @@
     },
     {
      "type": "listen",
-     "q": "سمع: كاين عطب فالشبكة والتقني غيجي من بعد جوج أيام. واش صحيح؟",
+     "q": "اسمع: هناك عطل في الشبكة والتقني سيأتي بعد يومين. هل هذا صحيح؟",
      "say": "Es gibt eine Störung im Netz. Der Techniker kommt in zwei Tagen.",
      "opts": [
       "richtig",
       "falsch"
      ],
      "a": 0,
-     "why": "Störung = عطب، in zwei Tagen = من بعد جوج أيام."
+     "why": "Störung = عطب، in zwei Tagen = بعد يومين."
     },
     {
      "type": "mcq",
-     "q": "Bitte laden Sie die App herunter. — شنو خاصك تدير؟",
+     "q": "Bitte laden Sie die App herunter. — ماذا عليك أن تفعل؟",
      "opts": [
       "تنزل التطبيق",
       "تحيد التطبيق",
@@ -223,7 +223,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني die Störung؟",
+     "q": "ماذا يعني die Störung؟",
      "opts": [
       "عطب",
       "عقد",
@@ -240,9 +240,9 @@
    "de": "Nachrichten und soziale Medien",
    "minutes": 17,
    "goals": [
-    "تحكي على مصدر الأخبار ديالك",
-    "تعبر على رأيك فالإنترنت بجمل واضحة",
-    "تستعمل Passiv Präteritum فالأخبار"
+    "تحكي عن مصدر أخبارك",
+    "تعبر عن رأيك على الإنترنت بجمل واضحة",
+    "تستعمل Passiv Präteritum في الأخبار"
    ],
    "vocab": [
     {
@@ -250,28 +250,28 @@
      "ar": "الخبر",
      "pl": "die Nachrichten",
      "ex": "Ich lese die Nachrichten jeden Morgen.",
-     "exAr": "كنقرا الأخبار كل صباح."
+     "exAr": "أقرأ الأخبار كل صباح."
     },
     {
      "de": "die Quelle",
      "ar": "المصدر",
      "pl": "die Quellen",
      "ex": "Man sollte prüfen, ob die Quelle seriös ist.",
-     "exAr": "خاصك تشوف واش المصدر موثوق."
+     "exAr": "عليك التحقق مما إذا كان المصدر موثوقاً."
     },
     {
      "de": "die Werbung",
      "ar": "الإشهار",
      "pl": "die Werbungen",
      "ex": "Im Internet gibt es zu viel Werbung.",
-     "exAr": "فالإنترنت كاين إشهار بزاف."
+     "exAr": "على الإنترنت يوجد إعلان كثير."
     },
     {
      "de": "veröffentlichen",
      "ar": "ينشر",
      "pl": "",
      "ex": "Der Artikel wurde gestern veröffentlicht.",
-     "exAr": "المقال تنشر البارح."
+     "exAr": "المقال تنشر أمس."
     },
     {
      "de": "die Sicherheit",
@@ -285,26 +285,26 @@
      "ar": "الحساب (البروفايل)",
      "pl": "die Profile",
      "ex": "Ich habe mein Profil gelöscht.",
-     "exAr": "مسحت الحساب ديالي."
+     "exAr": "حذفت حسابي."
     },
     {
      "de": "löschen",
      "ar": "يمسح",
      "pl": "",
      "ex": "Ich lösche die Nachricht sofort.",
-     "exAr": "كنمسح الخبر دغيا."
+     "exAr": "أمسح الخبر فوراً."
     },
     {
      "de": "die Meinung",
      "ar": "الرأي",
      "pl": "die Meinungen",
      "ex": "Im Internet schreiben viele ihre Meinung.",
-     "exAr": "فالإنترنت بزاف كيكتبو الرأي ديالهم."
+     "exAr": "على الإنترنت يكتب كثيرون رأيهم."
     }
    ],
    "grammar": {
     "title": "Passiv Präteritum",
-    "body": "فالأخبار، الحدث كيتحكى فالماضي بالمبني للمجهول: wurde / wurden + Partizip II. هكا الخبر كيبقى هو المهم، ماشي شكون دارو.",
+    "body": "في الأخبار، يُحكى الحدث في الماضي بالمبني للمجهول: wurde / wurden + Partizip II. هكذا يبقى الخبر هو المهم، لا من فعله.",
     "table": {
      "cols": [
       "الزمن",
@@ -323,13 +323,13 @@
        "Der Artikel ist gestern veröffentlicht worden."
       ],
       [
-       "مع modal فالماضي",
+       "مع modal في الماضي",
        "musste + Partizip II + werden",
        "Das Profil musste gelöscht werden."
       ]
      ]
     },
-    "tip": "فالمبني للمجهول ديال الماضي: wurde (مفرد) / wurden (جمع). ما تخلطهاش مع wurde بمعنى „ولى“.",
+    "tip": "في المبني للمجهول للماضي: wurde (مفرد) / wurden (جمع). ولا تخلطها مع wurde بمعنى „أصبح“.",
     "examples": [
      {
       "de": "Der Bericht wurde am Montag veröffentlicht.",
@@ -337,7 +337,7 @@
      },
      {
       "de": "Viele Meldungen wurden ohne Quelle kopiert.",
-      "ar": "بزاف من الأخبار تنقلو بلا مصدر."
+      "ar": "كثير من الأخبار نُقلت دون مصدر."
      }
     ]
    },
@@ -345,51 +345,51 @@
     {
      "who": "Salma",
      "de": "Woher bekommst du deine Nachrichten?",
-     "ar": "منين كتجيب الأخبار ديالك؟"
+     "ar": "من أين تأتي بأخبارك؟"
     },
     {
      "who": "Youssef",
      "de": "Aus zwei Zeitungen im Internet. Ich prüfe immer, wer den Artikel veröffentlicht hat.",
-     "ar": "من جوج جرائد فالإنترنت. ديما كنشوف شكون نشر المقال."
+     "ar": "من جريدتين على الإنترنت. دائماً أتحقق من نشر المقال."
     },
     {
      "who": "Salma",
      "de": "Ich lese oft nur die Überschriften. Die werden schnell geschrieben.",
-     "ar": "أنا غالباً كنقرا غير العناوين. كيتكتبو بزربة."
+     "ar": "أنا غالباً أقرأ العناوين فقط. تُكتب بسرعة."
     },
     {
      "who": "Youssef",
      "de": "Genau. Viele Meldungen werden kopiert, ohne dass die Quelle genannt wird.",
-     "ar": "بالضبط. بزاف من الأخبار كتتنقل بلا ما يتذكر المصدر."
+     "ar": "بالضبط. كثير من الأخبار تُنقل دون ذكر المصدر."
     },
     {
      "who": "Salma",
      "de": "Und was machst du mit Werbung und Daten?",
-     "ar": "وشنو كتدير مع الإشهار والمعطيات؟"
+     "ar": "وماذا تفعل مع الإعلان والمعطيات؟"
     },
     {
      "who": "Youssef",
      "de": "Mein Profil wurde letztes Jahr gelöscht. Ich gebe nicht alles über mich preis.",
-     "ar": "الحساب ديالي تمسح العام اللي فات. ما كنعطيش كلشي عليا."
+     "ar": "حسابي حُذف العام الماضي. لا أعطي كل شيء عني."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Der Bericht wurde am Montag veröffentlicht, aber die Quelle wurde nicht genannt. — شنو ناقص فالتقرير؟",
+     "q": "Der Bericht wurde am Montag veröffentlicht, aber die Quelle wurde nicht genannt. — ما الناقص في التقرير؟",
      "opts": [
       "المصدر",
       "العنوان",
       "التاريخ"
      ],
      "a": 0,
-     "why": "die Quelle wurde nicht genannt = المصدر ما تذكرش."
+     "why": "… = المصدر لم يُذكر."
     },
     {
      "type": "fill",
      "q": "Der Artikel ___ gestern veröffentlicht. (werden, Präteritum)",
      "a": "wurde",
-     "why": "مفرد فالماضي: wurde."
+     "why": "مفرد في الماضي: wurde."
     },
     {
      "type": "mcq",
@@ -410,25 +410,25 @@
     },
     {
      "type": "listen",
-     "q": "سمع: خاصك تشوف شكون نشر المقال. واش صحيح؟",
+     "q": "اسمع: عليك أن ترى من نشر المقال. هل هذا صحيح؟",
      "say": "Man sollte immer prüfen, wer einen Artikel veröffentlicht hat.",
      "opts": [
       "richtig",
       "falsch"
      ],
      "a": 0,
-     "why": "prüfen = يتأكد، wer = شكون."
+     "why": "prüfen = يتأكد، wer = من."
     },
     {
      "type": "mcq",
-     "q": "Ich habe mein Profil gelöscht, weil ich nicht möchte, dass meine Daten überall stehen. — علاش مسح الحساب؟",
+     "q": "Ich habe mein Profil gelöscht, weil ich nicht möchte, dass meine Daten überall stehen. — لماذا حذف الحساب؟",
      "opts": [
-      "باش ما تكونش المعطيات ديالو فكل بلاصة",
-      "حيت ما عندوش إنترنت",
-      "حيت ما كيحبش الصور"
+      "لكي لا تكون معطياته في كل مكان",
+      "لأنه ليس لديه إنترنت",
+      "لأنه لا يحب الصور"
      ],
      "a": 0,
-     "why": "damit meine Daten nicht überall stehen = باش ما تكون المعطيات فكل بلاصة."
+     "why": "damit meine Daten nicht überall stehen = لكي لا تكون المعطيات في كل مكان."
     }
    ],
    "quiz": [
@@ -441,7 +441,7 @@
       "wird"
      ],
      "a": 0,
-     "why": "مفرد فالماضي → wurde."
+     "why": "مفرد في الماضي → wurde."
     },
     {
      "type": "mcq",
@@ -456,7 +456,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني die Quelle؟",
+     "q": "ماذا يعني die Quelle؟",
      "opts": [
       "المصدر",
       "الصورة",

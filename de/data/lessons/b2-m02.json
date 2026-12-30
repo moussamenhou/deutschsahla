@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "b2-m02-l1",
-   "title": "الرقمنة فالشغل",
+   "title": "الرقمنة في العمل",
    "de": "Digitalisierung",
    "minutes": 18,
    "goals": [
-    "تهدر على الرقمنة فالشغل بالمصطلحات الصحيحة",
+    "تتحدث عن الرقمنة في العمل بالمصطلحات الصحيحة",
     "تبني جملة بالمبني للمجهول مع الأفعال الناقصة (Passiv mit Modalverben)",
-    "تفرّق بين «الورق كيتْرَقْمَن» و«الناس كتْرَقْمَن»"
+    "تفرق بين «الورق يُرقَّم» و«الناس يُرقَّمون»"
    ],
    "vocab": [
     {
@@ -17,7 +17,7 @@
      "ar": "الرقمنة",
      "pl": "",
      "ex": "Die Digitalisierung verändert unsere Arbeit schneller als früher.",
-     "exAr": "الرقمنة كتبدل خدمتنا أسرع من قبل."
+     "exAr": "الرقمنة تبدل خدمتنا أسرع من قبل."
     },
     {
      "de": "der Datenschutz",
@@ -35,10 +35,10 @@
     },
     {
      "de": "papierlos",
-     "ar": "بلا ورق",
+     "ar": "بدون ورق",
      "pl": "",
      "ex": "Wir arbeiten seit diesem Jahr fast papierlos.",
-     "exAr": "كنخدمو من هاد العام تقريباً بلا ورق."
+     "exAr": "نعمل منذ هذا العام تقريباً بدون ورق."
     },
     {
      "de": "die Effizienz",
@@ -52,26 +52,26 @@
      "ar": "يحوّل لـ",
      "pl": "",
      "ex": "Wir stellen die Buchhaltung auf ein neues System um.",
-     "exAr": "كنحولو المحاسبة لنظام جديد."
+     "exAr": "نحوّل المحاسبة إلى نظام جديد."
     },
     {
      "de": "die Fortbildung",
      "ar": "التكوين المستمر",
      "pl": "die Fortbildungen",
      "ex": "Ohne Fortbildung bleiben die Mitarbeiter zurück.",
-     "exAr": "بلا تكوين مستمر، العمال كيبقاو مورا."
+     "exAr": "بدون تكوين مستمر، يتخلف العمال."
     },
     {
      "de": "entlasten",
      "ar": "يخفف العبء على",
      "pl": "",
      "ex": "Das neue Programm entlastet die Kollegen im Lager.",
-     "exAr": "البرنامج الجديد كيخفف العبء على الزملاء فالستوك."
+     "exAr": "البرنامج الجديد يخفف العبء عن الزملاء في المستودع."
     }
    ],
    "grammar": {
     "title": "المبني للمجهول مع الأفعال الناقصة",
-    "body": "فالشغل الرسمي كتستعمل بزاف صيغة «خاصها تدار» بلا ما تسمي اللي كيدير. التركيب: modal + … + Partizip II + werden.",
+    "body": "في العمل الرسمي تُستعمل كثيراً صيغة «يجب أن تُفعل» دون تسمية من يفعلها. والتركيب: modal + … + Partizip II + werden.",
     "table": {
      "cols": [
       "الزمن",
@@ -82,12 +82,12 @@
       [
        "Präsens",
        "Die Daten müssen täglich geprüft werden.",
-       "المعطيات خاصها تتراجع كل نهار."
+       "المعطيات يجب أن تُراجع كل يوم."
       ],
       [
        "Präteritum",
        "Die Daten mussten täglich geprüft werden.",
-       "المعطيات كان خاصها تتراجع كل نهار."
+       "كان يجب أن تُراجع المعطيات كل يوم."
       ],
       [
        "Perfekt",
@@ -97,29 +97,29 @@
       [
        "Negation",
        "Das Formular kann nicht online ausgefüllt werden.",
-       "الاستمارة ما يمكنش تتعمر أونلاين."
+       "الاستمارة لا يمكن أن تُملأ عبر الإنترنت."
       ],
       [
        "sollen",
        "Die Akten sollen digitalisiert werden.",
-       "الملفات خاصها تتْرَقْمَن."
+       "الملفات يجب أن تُرقَّم."
       ],
       [
        "Aktiv = Passiv",
        "Man muss die Daten prüfen. = Die Daten müssen geprüft werden.",
-       "نفس المعنى، الفاعل كيتحيّد."
+       "نفس المعنى، الفاعل يُحذف."
       ]
      ]
     },
-    "tip": "الترتيب دايمًا: الفعل الناقص فالأول، ومن بعد المكمّلات، ومن بعد Partizip II + werden فالأخير. متقولش «Die Daten müssen geprüft täglich werden».",
+    "tip": "الترتيب دائماً: الفعل الناقص في الأول، ثم المكملات، ثم Partizip II + werden في الآخر. ولا تقل «Die Daten müssen geprüft täglich werden».",
     "examples": [
      {
       "de": "Die Rechnungen können jetzt digital verschickt werden.",
-      "ar": "الفاتورات دابا يمكن تتصيفط رقمياً."
+      "ar": "الفاتورات يمكن أن تُرسل رقمياً الآن."
      },
      {
       "de": "Bis Freitag müssen alle Anträge eingereicht werden.",
-      "ar": "حتى للجمعة خاص كل الطلبات تتقدم."
+      "ar": "بحلول الجمعة يجب أن تُقدم كل الطلبات."
      }
     ]
    },
@@ -127,45 +127,45 @@
     {
      "who": "Herr Krämer",
      "de": "Wir stellen nächsten Monat die ganze Verwaltung auf ein neues System um.",
-     "ar": "الشهر الجاي غادي نحولو الإدارة كاملة لنظام جديد."
+     "ar": "الشهر القادم سنحوّل الإدارة كاملة إلى نظام جديد."
     },
     {
      "who": "Youssef",
      "de": "Und wie sollen die alten Akten übertragen werden?",
-     "ar": "وكيفاش خاص الملفات القديمة تتنقل؟"
+     "ar": "وكيف يجب أن تُنقل الملفات القديمة؟"
     },
     {
      "who": "Herr Krämer",
      "de": "Sie müssen zuerst gescannt und dann geprüft werden.",
-     "ar": "خاصهم أولاً يتسكاناو، ومن بعد يتراجعو."
+     "ar": "يجب أولاً مسحها ضوئياً، ثم مراجعتها."
     },
     {
      "who": "Youssef",
      "de": "Das kostet Zeit. Kann die Arbeit auf mehrere Kollegen verteilt werden?",
-     "ar": "هاد الشي كياخد وقت. واش يمكن الخدمة تتفرق على بزاف من الزملاء؟"
+     "ar": "هذا يأخذ وقتاً. هل يمكن توزيع العمل على كثير من الزملاء؟"
     },
     {
      "who": "Herr Krämer",
      "de": "Ja, aber der Datenschutz muss dabei eingehalten werden.",
-     "ar": "إيه، ولكن حماية المعطيات خاصها تتحترم."
+     "ar": "نعم، ولكن حماية المعطيات يجب أن تُحترم."
     },
     {
      "who": "Youssef",
      "de": "Dann brauchen wir eine kurze Fortbildung, sonst machen wir Fehler.",
-     "ar": "إذن خاصنا تكوين قصير، وإلا غادي نغلطو."
+     "ar": "إذن نحتاج تكويناً قصيراً، وإلا سنخطئ."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص (Wikipedia, Digitalisierung, CC BY-SA 4.0) ثم أجب: ⁦Unter Digitalisierung (von lateinisch digitus ‚Finger‘ und englisch digit ‚Ziffer‘) versteht man grundsätzlich die Umwandlung von analogen in digitale Informationen. Erstere sind stufenlos oder kontinuierlich darstellbare Werte (oder Daten), letztere sind diskrete Werte (oder digitale Daten). Sie werden mithilfe geeigneter technischer Methoden und Verfahren in ein digitales Format bzw. digitale Informationen überführt. Anschließend können die digitalen Daten nach dem EVA-Prinzip zu Zwecken der Datenverarbeitung oder Datenspeicherung verwendet werden.⁩ — السؤال: شنو كيتعرّف بيه النص الرقمنة؟",
+     "q": "اقرأ هذا النص (Wikipedia, Digitalisierung, CC BY-SA 4.0) ثم أجب: ⁦Unter Digitalisierung (von lateinisch digitus ‚Finger‘ und englisch digit ‚Ziffer‘) versteht man grundsätzlich die Umwandlung von analogen in digitale Informationen. Erstere sind stufenlos oder kontinuierlich darstellbare Werte (oder Daten), letztere sind diskrete Werte (oder digitale Daten). Sie werden mithilfe geeigneter technischer Methoden und Verfahren in ein digitales Format bzw. digitale Informationen überführt. Anschließend können die digitalen Daten nach dem EVA-Prinzip zu Zwecken der Datenverarbeitung oder Datenspeicherung verwendet werden.⁩ — السؤال: بماذا يُعرَّف النص الرقمنة؟",
      "opts": [
       "تحويل المعلومات من التناظري للرقمي",
       "شراء حواسيب جديدة",
-      "استعمال الإنترنت فالشغل"
+      "استعمال الإنترنت في العمل"
      ],
      "a": 0,
-     "why": "النص كيقول: Umwandlung von analogen in digitale Informationen."
+     "why": "النص يقول: Umwandlung von analogen in digitale Informationen."
     },
     {
      "type": "mcq",
@@ -182,7 +182,7 @@
      "type": "fill",
      "q": "Das Formular kann nicht online ausgefüllt ___.",
      "a": "werden",
-     "why": "المبني للمجهول مع modal كيسالي بـ werden."
+     "why": "المبني للمجهول مع … ينتهي بـ …"
     },
     {
      "type": "mcq",
@@ -203,7 +203,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو خاص يتدار بالملفات القديمة؟",
+     "q": "اسمع: ماذا يجب أن يُفعل بالملفات القديمة؟",
      "say": "Die alten Akten müssen zuerst gescannt und dann geprüft werden.",
      "opts": [
       "يتسكاناو ومن بعد يتراجعو",
@@ -228,11 +228,11 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى papierlos؟",
+     "q": "ما معنى papierlos؟",
      "opts": [
-      "بلا ورق",
-      "بلا فلوس",
-      "بلا إنترنت"
+      "بدون ورق",
+      "دون مال",
+      "دون إنترنت"
      ],
      "a": 0,
      "why": "das Papier = الورق."
@@ -246,7 +246,7 @@
       "Die Daten werden müssen geprüft."
      ],
      "a": 0,
-     "why": "Partizip II + werden فالأخير."
+     "why": "Partizip II + werden في الآخر."
     }
    ]
   },
@@ -256,8 +256,8 @@
    "de": "Führung",
    "minutes": 18,
    "goals": [
-    "تهدر على القيادة والمسؤولية فالفريق",
-    "تستعمل Konjunktiv II باش تقترح وتنصح بأدب",
+    "تتحدث عن القيادة والمسؤولية في الفريق",
+    "تستعمل Konjunktiv II للاقتراح والنصح بأدب",
     "تعطي نصيحة بصيغة «An deiner Stelle würde ich …»"
    ],
    "vocab": [
@@ -266,61 +266,61 @@
      "ar": "المسؤول، الإطار",
      "pl": "die Führungskräfte",
      "ex": "Eine gute Führungskraft hört zuerst zu.",
-     "exAr": "المسؤول المزيان كيسمع أولاً."
+     "exAr": "المسؤول الجيد يستمع أولاً."
     },
     {
      "de": "das Vertrauen",
      "ar": "الثقة",
      "pl": "",
      "ex": "Ohne Vertrauen funktioniert kein Team.",
-     "exAr": "بلا ثقة ما كتخدمش حتى فرقة."
+     "exAr": "بدون ثقة لا يعمل أي فريق."
     },
     {
      "de": "delegieren",
      "ar": "يفوّض",
      "pl": "",
      "ex": "Sie delegiert Aufgaben, statt alles selbst zu machen.",
-     "exAr": "كتفوّض المهام بدل ما تدير كلشي بوحدها."
+     "exAr": "تفوض المهام بدل أن تفعل كل شيء وحدها."
     },
     {
      "de": "vereinbaren",
      "ar": "يتفق على",
      "pl": "",
      "ex": "Wir vereinbaren jede Woche klare Ziele.",
-     "exAr": "كنتفقو كل سيمانة على أهداف واضحة."
+     "exAr": "نتفق كل أسبوع على أهداف واضحة."
     },
     {
      "de": "die Rückmeldung",
      "ar": "التغذية الراجعة، الملاحظة",
      "pl": "die Rückmeldungen",
      "ex": "Kritik ist nur dann hilfreich, wenn die Rückmeldung konkret ist.",
-     "exAr": "الانتقاد كينفع غير إلا كانت الملاحظة محددة."
+     "exAr": "لا يفيد النقد إلا إذا كانت الملاحظة محددة."
     },
     {
      "de": "die Verantwortung",
      "ar": "المسؤولية",
      "pl": "die Verantwortungen",
      "ex": "Wer entscheidet, trägt auch die Verantwortung.",
-     "exAr": "اللي كيقرر، كيتحمل حتى المسؤولية."
+     "exAr": "من يقرر يتحمل المسؤولية أيضاً."
     },
     {
      "de": "kritisieren",
      "ar": "ينتقد",
      "pl": "",
      "ex": "Man kann kritisieren, ohne jemanden zu verletzen.",
-     "exAr": "يمكن تنتقد بلا ما تجرح شي حد."
+     "exAr": "يمكن أن تنتقد دون أن تجرح أحداً."
     },
     {
      "de": "entscheiden",
      "ar": "يقرر",
      "pl": "",
      "ex": "Am Ende muss die Führungskraft entscheiden.",
-     "exAr": "فالأخير خاص المسؤول يقرر."
+     "exAr": "في النهاية يجب أن يقرر المسؤول."
     }
    ],
    "grammar": {
     "title": "Konjunktiv II: الاقتراح والنصيحة بأدب",
-    "body": "فالشغل، الأمر المباشر كيبان قاسح. Konjunktiv II كيخليك تقترح وتنصح بلا ما تفرض. كيتستعمل حتى فالشرط اللي ما وقعش.",
+    "body": "في العمل، يبدو الأمر المباشر قاسياً. وKonjunktiv II يجعلك تقترح وتنصح دون أن تفرض. ويُستعمل حتى في الشرط الذي لم يقع.",
     "table": {
      "cols": [
       "الصيغة",
@@ -360,7 +360,7 @@
       ]
      ]
     },
-    "tip": "würde + Infinitiv كتصلح مع أغلب الأفعال، ولكن مع sein وhaben وkönnen كتستعمل الصيغة القصيرة: wäre، hätte، könnte. متقولش «würde sein».",
+    "tip": "würde + Infinitiv تصلح مع أغلب الأفعال، ولكن مع sein وhaben وkönnen تستعمل الصيغة القصيرة: wäre، hätte، könnte. ولا تقل «würde sein».",
     "examples": [
      {
       "de": "Wenn wir mehr Zeit hätten, könnten wir das Projekt besser planen.",
@@ -368,7 +368,7 @@
      },
      {
       "de": "Ich würde vorschlagen, dass wir zuerst die Zahlen prüfen.",
-      "ar": "كنقترح أننا نراجعو الأرقام أولاً."
+      "ar": "أقترح أن نراجع الأرقام أولاً."
      }
     ]
    },
@@ -376,12 +376,12 @@
     {
      "who": "Sara",
      "de": "Mein Chef kritisiert mich vor dem ganzen Team. Was würdest du tun?",
-     "ar": "المدير ديالي كينتقدني قدام الفريق كامل. شنو كنتي غادي دير؟"
+     "ar": "مديري ينتقدني أمام الفريق كله. ماذا كنت ستفعلين؟"
     },
     {
      "who": "Youssef",
      "de": "An deiner Stelle würde ich um ein Gespräch unter vier Augen bitten.",
-     "ar": "فبلاصتك كنت غادي نطلب اجتماع بيناتنا بوحدنا."
+     "ar": "في مكانك كنت سأطلب اجتماعاً بيننا وحدنا."
     },
     {
      "who": "Sara",
@@ -391,30 +391,30 @@
     {
      "who": "Youssef",
      "de": "Dann wäre es sinnvoll, die Personalabteilung einzuschalten.",
-     "ar": "إذن غادي يكون معقول تدخلي قسم الموارد البشرية."
+     "ar": "إذن سيكون معقولاً أن تُدخلي قسم الموارد البشرية."
     },
     {
      "who": "Sara",
      "de": "Hätte ich früher reagieren sollen?",
-     "ar": "واش كان خاصني نتفاعل بكري؟"
+     "ar": "هل كان عليّ أن أتفاعل مبكراً؟"
     },
     {
      "who": "Youssef",
      "de": "Vielleicht, aber jetzt ist auch noch früh genug.",
-     "ar": "يمكن، ولكن دابا حتى هو مازال بكري."
+     "ar": "يمكن، ولكن الآن حتى هو لا يزال مبكراً."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Kritik sollte immer konkret sein: Wer nur sagt, es sei schlecht, hilft niemandem.» شنو كينقص فانتقاد بلا تفصيل؟",
+     "q": "اقرأ: «…» ماذا ينقص في انتقاد دون تفصيل؟",
      "opts": [
       "التحديد",
       "الصوت العالي",
       "الوقت"
      ],
      "a": 0,
-     "why": "النص كيطلب انتقاد محدد (konkret)."
+     "why": "النص يطلب انتقاداً محدداً (…)."
     },
     {
      "type": "mcq",
@@ -452,7 +452,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيقترح المتكلم؟",
+     "q": "اسمع: ماذا يقترح المتكلم؟",
      "say": "Ich würde vorschlagen, dass wir zuerst die Zahlen prüfen.",
      "opts": [
       "نراجعو الأرقام أولاً",
@@ -477,7 +477,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو أحسن صيغة للنصيحة بين الزملاء؟",
+     "q": "ما أفضل صيغة للنصيحة بين الزملاء؟",
      "opts": [
       "Du musst das machen.",
       "An deiner Stelle würde ich das machen.",
@@ -495,7 +495,7 @@
       "Ich würde das nicht machen."
      ],
      "a": 1,
-     "why": "الشرط غير الواقعي فالماضي: hätte … wäre gekommen ماشي هاد التركيب."
+     "why": "الشرط غير الواقعي في الماضي: hätte … wäre gekommen ليس هذا التركيب."
     }
    ]
   },
@@ -505,7 +505,7 @@
    "de": "Work-Life-Balance",
    "minutes": 18,
    "goals": [
-    "تحكي على الضغط فالشغل والحدود الشخصية",
+    "تحكي عن الضغط في العمل والحدود الشخصية",
     "تستعمل um … zu وohne … zu وanstatt … zu",
     "تفرّق بين um…zu (فاعل واحد) وdamit (فاعلين)"
    ],
@@ -515,21 +515,21 @@
      "ar": "الضغط، الحمل",
      "pl": "die Belastungen",
      "ex": "Die Belastung im Lager ist körperlich hoch.",
-     "exAr": "الضغط فالستوك جسمي بزاف."
+     "exAr": "العبء في المستودع جسمي كبير."
     },
     {
      "de": "die Überstunde",
      "ar": "ساعة إضافية",
      "pl": "die Überstunden",
      "ex": "Er macht jede Woche zehn Überstunden.",
-     "exAr": "كيدير عشر سوايع إضافية فالسيمانة."
+     "exAr": "يقوم بعشر ساعات إضافية في الأسبوع."
     },
     {
      "de": "abschalten",
      "ar": "يفصل، يرتاح تماماً",
      "pl": "",
      "ex": "Am Wochenende kann ich endlich abschalten.",
-     "exAr": "فنهاية السيمانة كنقدر نرتاح تماماً."
+     "exAr": "في نهاية الأسبوع أستطيع أن أرتاح تماماً."
     },
     {
      "de": "der Ausgleich",
@@ -543,14 +543,14 @@
      "ar": "الراحة، الاستجمام",
      "pl": "",
      "ex": "Ohne Erholung wird die Arbeit irgendwann gefährlich.",
-     "exAr": "بلا راحة، الشغل فشي نهار كيولي خطر."
+     "exAr": "بدون راحة، يصبح العمل يوماً ما خطراً."
     },
     {
      "de": "flexibel",
      "ar": "مرن",
      "pl": "",
      "ex": "Flexible Arbeitszeiten helfen Familien.",
-     "exAr": "أوقات الشغل المرنة كتعاون العائلات."
+     "exAr": "أوقات العمل المرنة تساعد الأسر."
     },
     {
      "de": "die Grenze",
@@ -564,12 +564,12 @@
      "ar": "يحترق مهنياً (burnout)",
      "pl": "",
      "ex": "Wer nie Pause macht, kann ausbrennen.",
-     "exAr": "اللي ما كيديرش راحة، يمكن يحترق."
+     "exAr": "من لا يأخذ راحة قد يصاب بالاحتراق النفسي."
     }
    ],
    "grammar": {
     "title": "جمل الـ Infinitiv: um … zu, ohne … zu, anstatt … zu",
-    "body": "هاد التراكيب كتربط جوج أفعال بلا ما تعاود الفاعل. كتستعمل بزاف فالشغل باش تشرح الهدف والطريقة.",
+    "body": "هذه التراكيب تربط فعلين دون إعادة الفاعل. وتُستعمل كثيراً في العمل لشرح الهدف والطريقة.",
     "table": {
      "cols": [
       "التركيب",
@@ -584,7 +584,7 @@
       ],
       [
        "ohne … zu",
-       "بلا ما",
+       "دون أن",
        "Er arbeitet weiter, ohne Pause zu machen."
       ],
       [
@@ -594,7 +594,7 @@
       ],
       [
        "statt … zu",
-       "بحال anstatt",
+       "مثل anstatt",
        "Er redet, statt zuzuhören."
       ],
       [
@@ -609,15 +609,15 @@
       ]
      ]
     },
-    "tip": "إلا كان الفاعل هو نفسه فالجوج جمل، استعمل um … zu. وإلا تبدل الفاعل، خاصك damit ولا ohne dass. و«zu» كتجي فآخر الجملة قبل الفعل.",
+    "tip": "إذا كان الفاعل هو نفسه في الجملتين، استعمل um … zu. وإذا تغير الفاعل، فتحتاج damit أو ohne dass. و«zu» تأتي في آخر الجملة قبل الفعل.",
     "examples": [
      {
       "de": "Viele Betriebe bieten Gleitzeit an, um ihre Mitarbeiter zu entlasten.",
-      "ar": "بزاف من الشركات كتعطي أوقات مرنة باش تخفف على العمال."
+      "ar": "كثير من الشركات تعطي أوقاتاً مرنة لتخفيف العبء عن العمال."
      },
      {
       "de": "Sie hat das Meeting verlassen, ohne sich zu verabschieden.",
-      "ar": "خرجت من الاجتماع بلا ما تسلم."
+      "ar": "خرجت من الاجتماع دون أن تسلم."
      }
     ]
    },
@@ -625,12 +625,12 @@
     {
      "who": "Kollegin",
      "de": "Du bist jeden Abend noch online. Wie schaffst du das?",
-     "ar": "نتا كل عشية مازال أونلاين. كيفاش كتقدر؟"
+     "ar": "أنت كل مساء لا تزال متصلاً. كيف تقدر؟"
     },
     {
      "who": "Youssef",
      "de": "Ehrlich gesagt schlecht. Ich mache zu viele Überstunden, um alles zu schaffen.",
-     "ar": "بالصراحة، ماشي مزيان. كندير سوايع إضافية بزاف باش نكمل كلشي."
+     "ar": "بصراحة، ليس جيداً. أقوم بساعات إضافية كثيرة لأنجز كل شيء."
     },
     {
      "who": "Kollegin",
@@ -640,30 +640,30 @@
     {
      "who": "Youssef",
      "de": "Fast nie. Ich habe Angst, dass die Arbeit liegen bleibt, wenn ich früher gehe.",
-     "ar": "تقريباً أبداً. كنخاف الخدمة تبقى إلا خرجت بكري."
+     "ar": "تقريباً أبداً. أخشى أن يبقى العمل إن خرجت مبكراً."
     },
     {
      "who": "Kollegin",
      "de": "An deiner Stelle würde ich mit dem Chef über die Aufgaben sprechen, anstatt alles allein zu machen.",
-     "ar": "فبلاصتك كنت غادي نهدر مع المدير على المهام، بدل ما ندير كلشي بوحدي."
+     "ar": "في مكانك كنت سأتحدث مع المدير عن المهام، بدل أن أفعل كل شيء وحدي."
     },
     {
      "who": "Youssef",
      "de": "Du hast recht. Ohne Erholung werde ich irgendwann krank.",
-     "ar": "عندك الحق. بلا راحة غادي نمرض فشي نهار."
+     "ar": "عندك الحق. بدون راحة سأمرض يوماً ما."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Wer dauerhaft mehr als fünfzig Stunden pro Woche arbeitet, riskiert seine Gesundheit.» شنو الخطر؟",
+     "q": "اقرأ: «…» ما الخطر؟",
      "opts": [
       "الصحة",
       "الفلوس",
       "الشهادة"
      ],
      "a": 0,
-     "why": "riskiert seine Gesundheit = كيخاطر بصحتو."
+     "why": "… = يخاطر بصحته."
     },
     {
      "type": "mcq",
@@ -680,13 +680,13 @@
      "type": "fill",
      "q": "Er arbeitet weiter, ohne Pause zu ___.",
      "a": "machen",
-     "why": "ohne … zu + Infinitiv فالأخير: machen."
+     "why": "ohne … zu + Infinitiv في الآخر: machen."
     },
     {
      "type": "fill",
      "q": "Er redet, ___ zuzuhören. (بدل ما يسمع)",
      "a": "statt",
-     "why": "statt … zu = بدل ما. كتجي قبل zu + Infinitiv."
+     "why": "statt … zu = بدل أن. تأتي قبل zu + Infinitiv."
     },
     {
      "type": "fill",
@@ -696,15 +696,15 @@
     },
     {
      "type": "listen",
-     "q": "سمع: علاش كيدير سوايع إضافية؟",
+     "q": "اسمع: لماذا يعمل ساعات إضافية؟",
      "say": "Ich mache zu viele Überstunden, um alles zu schaffen.",
      "opts": [
-      "باش يكمل كلشي",
-      "باش يربح أكثر",
-      "باش يتعلم الألمانية"
+      "ليكمل كل شيء",
+      "ليربح أكثر",
+      "ليتعلم الألمانية"
      ],
      "a": 0,
-     "why": "um alles zu schaffen = باش يكمل كلشي."
+     "why": "um alles zu schaffen = ليكمل كل شيء."
     }
    ],
    "quiz": [
@@ -721,7 +721,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى die Überstunde؟",
+     "q": "ما معنى die Überstunde؟",
      "opts": [
       "ساعة إضافية",
       "ساعة راحة",
@@ -739,7 +739,7 @@
       "Er kommt, ohne zu grüßen nicht."
      ],
      "a": 0,
-     "why": "ohne + zu + Infinitiv فالأخير."
+     "why": "ohne + zu + Infinitiv في الآخر."
     }
    ]
   }

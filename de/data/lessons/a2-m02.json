@@ -9,7 +9,7 @@
    "goals": [
     "تقرا إعلان شقة وتعرف الثمن والسطح والطابق بسرعة",
     "تفرّق بين warm وkalt وNebenkosten",
-    "تحكي على المكان اللي كاينة فيه الشقة بـ in/an/auf + Dativ"
+    "تحكي عن المكان الذي توجد فيه الشقة بـin/an/auf + Dativ"
    ],
    "vocab": [
     {
@@ -17,7 +17,7 @@
      "ar": "الشقة",
      "pl": "die Wohnungen",
      "ex": "Die Wohnung ist im dritten Stock.",
-     "exAr": "الشقة فالطابق التالت."
+     "exAr": "الشقة في الطابق الثالث."
     },
     {
      "de": "die Miete",
@@ -31,14 +31,14 @@
      "ar": "المصاريف الإضافية (الما، الضو)",
      "pl": "",
      "ex": "Die Nebenkosten sind im Preis nicht enthalten.",
-     "exAr": "المصاريف الإضافية ماشي داخلة فالثمن."
+     "exAr": "المصاريف الإضافية غير داخلة في الثمن."
     },
     {
      "de": "das Zimmer",
      "ar": "البيت (الغرفة)",
      "pl": "die Zimmer",
      "ex": "Die Wohnung hat zwei Zimmer.",
-     "exAr": "الشقة فيها جوج بيوت."
+     "exAr": "الشقة فيها بيتان."
     },
     {
      "de": "der Balkon",
@@ -52,26 +52,26 @@
      "ar": "الإعلان",
      "pl": "die Anzeigen",
      "ex": "Ich habe die Anzeige online gelesen.",
-     "exAr": "قريت الإعلان على الأنترنت."
+     "exAr": "قريت الإعلان على الإنترنت."
     },
     {
      "de": "die Kaution",
      "ar": "الضمان",
      "pl": "die Kautionen",
      "ex": "Die Kaution ist drei Monatsmieten.",
-     "exAr": "الضمان هو تلاتة ديال الشهور."
+     "exAr": "الضمان يعادل إيجار ثلاثة أشهر."
     },
     {
      "de": "umziehen",
-     "ar": "ينتقل (من دار لدار)",
+     "ar": "ينتقل (من منزل إلى منزل)",
      "pl": "",
      "ex": "Wir ziehen im Juli um.",
-     "exAr": "غادي ننتقلو فشهر يوليوز."
+     "exAr": "سننتقل في شهر يوليو."
     }
    ],
    "grammar": {
     "title": "المكان: in / an / auf + Dativ",
-    "body": "منين كتحكي فين شي حاجة كاينة (بلا حركة)، هاد الحروف كياخدو Dativ: in der, am (an dem), auf dem. منين كاينة حركة (لوين؟) كياخدو Akkusativ.",
+    "body": "حين تتحدث عن مكان وجود شيء (دون حركة)، تأخذ هذه الحروف Dativ: in der, am (an dem), auf dem. وحين تكون هناك حركة (إلى أين؟) تأخذ Akkusativ.",
     "table": {
      "cols": [
       "الحرف",
@@ -101,15 +101,15 @@
       ]
      ]
     },
-    "tip": "الاختصارات: an dem = am، bei dem = beim، in dem = im. هادو كتسمعهم كل نهار فالحكي.",
+    "tip": "الاختصارات: an dem = am، bei dem = beim، in dem = im. وهذه تسمعها كل يوم في الكلام.",
     "examples": [
      {
       "de": "Die Wohnung ist im dritten Stock.",
-      "ar": "الشقة فالطابق التالت."
+      "ar": "الشقة في الطابق الثالث."
      },
      {
       "de": "Wir sitzen auf dem Balkon.",
-      "ar": "كنقعدو فالبلكون."
+      "ar": "نجلس في البلكون."
      }
     ]
    },
@@ -117,38 +117,38 @@
     {
      "who": "Samira",
      "de": "Guten Tag, ich rufe wegen der Wohnung an. Ist sie noch frei?",
-     "ar": "نهار سعيد، كنعيط على الشقة. مازال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الشقة. لا تزال خاوية؟"
     },
     {
      "who": "Herr Roth",
      "de": "Ja, die Wohnung ist noch frei. Sie ist im zweiten Stock.",
-     "ar": "إيه، الشقة مازال خاوية. كاينة فالطابق التاني."
+     "ar": "نعم، الشقة لا تزال خاوية. موجودة في الطابق الثاني."
     },
     {
      "who": "Samira",
      "de": "Wie hoch ist die Miete mit Nebenkosten?",
-     "ar": "شحال السومة بالمصاريف الإضافية؟"
+     "ar": "كم الإيجار مع المصاريف الإضافية؟"
     },
     {
      "who": "Herr Roth",
      "de": "Achthundert Euro warm. Die Kaution ist zwei Monatsmieten.",
-     "ar": "تمنية مية يورو بالصوارد. الضمان جوج شهور."
+     "ar": "ثمانمئة يورو بالعربون. الضمان شهران."
     },
     {
      "who": "Samira",
      "de": "Gibt es einen Balkon und wie viele Zimmer hat die Wohnung?",
-     "ar": "واش كاين بلكون، وشحال من بيت فيها؟"
+     "ar": "هل يوجد بلكون، وكم غرفة فيها؟"
     },
     {
      "who": "Herr Roth",
      "de": "Zwei Zimmer und ein kleiner Balkon. Wann können Sie kommen?",
-     "ar": "جوج بيوت وبلكون صغير. إيمتى تقدر تجي؟"
+     "ar": "بيتان وشرفة صغيرة. متى تستطيع أن تأتي؟"
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«2-Zimmer-Wohnung, 780 € warm, 3. Stock, Balkon» شنو ما مذكورش فالإعلان؟",
+     "q": "«2-Zimmer-Wohnung, 780 € warm, 3. Stock, Balkon» ما الذي لم يُذكر في الإعلان؟",
      "opts": [
       "السومة",
       "الطابق",
@@ -182,17 +182,17 @@
     },
     {
      "type": "order",
-     "q": "رتّب: الشقة كاينة فالطابق التالت.",
+     "q": "رتّب: الشقة في الطابق الثالث.",
      "a": "Die Wohnung ist im dritten Stock.",
      "why": "im = in dem، وDativ: dritten."
     },
     {
      "type": "listen",
-     "q": "سمع: شحال الضمان؟",
+     "q": "اسمع: كم مدة الضمان؟",
      "say": "Die Kaution ist zwei Monatsmieten.",
      "opts": [
-      "جوج شهور",
-      "تلاتة شهور",
+      "شهران",
+      "ثلاثة أشهر",
       "شهر واحد"
      ],
      "a": 0,
@@ -202,9 +202,9 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«warm» فإعلان الشقة كتعني:",
+     "q": "«warm» في إعلان الشقة يعني:",
      "opts": [
-      "الثمن بلا مصاريف",
+      "الثمن دون مصاريف",
       "الثمن مع المصاريف الإضافية",
       "الثمن للشهر"
      ],
@@ -213,7 +213,7 @@
     },
     {
      "type": "mcq",
-     "q": "«umziehen» كتعني:",
+     "q": "«umziehen» يعني:",
      "opts": [
       "ينتقل لدار أخرى",
       "يخلّص الكرا",
@@ -231,19 +231,19 @@
       "auf den Straße"
      ],
      "a": 0,
-     "why": "المكان بلا حركة: auf der Straße."
+     "why": "المكان دون حركة: auf der Straße."
     }
    ]
   },
   {
    "id": "a2-m02-l2",
-   "title": "العقد والجار: منين كيكون مشكل",
+   "title": "العقد والجار: حين يكون هناك مشكل",
    "de": "Mietvertrag und Nachbarn",
    "minutes": 17,
    "goals": [
     "تفهم شروط العقد: المدة، الإلغاء، والتصليح",
-    "تشكي من مشكل فالدار بجمل واضحة",
-    "تستعمل wenn باش تحدد الشرط"
+    "تشتكي من مشكل في المنزل بجمل واضحة",
+    "تستعمل wenn لتحديد الشرط"
    ],
    "vocab": [
     {
@@ -258,54 +258,54 @@
      "ar": "الإلغاء (فسخ العقد)",
      "pl": "die Kündigungen",
      "ex": "Die Kündigung muss schriftlich sein.",
-     "exAr": "الإلغاء خاصو يكون مكتوب."
+     "exAr": "يجب أن يكون الإلغاء مكتوباً."
     },
     {
      "de": "der Nachbar",
      "ar": "الجار",
      "pl": "die Nachbarn",
      "ex": "Mein Nachbar ist sehr freundlich.",
-     "exAr": "الجار ديالي لطيف بزاف."
+     "exAr": "جاري لطيف جداً."
     },
     {
      "de": "die Heizung",
      "ar": "الشوفاج",
      "pl": "die Heizungen",
      "ex": "Die Heizung funktioniert nicht.",
-     "exAr": "الشوفاج ما كيخدمش."
+     "exAr": "التدفئة لا تعمل."
     },
     {
      "de": "kaputt",
-     "ar": "خايب / مهرّس",
+     "ar": "معطوب / محطّم",
      "pl": "",
      "ex": "Das Fenster ist kaputt.",
-     "exAr": "الشرجم خايب."
+     "exAr": "النافذة معطوبة."
     },
     {
      "de": "reparieren",
      "ar": "يصلّح",
      "pl": "",
      "ex": "Der Hausmeister repariert die Tür.",
-     "exAr": "الكونسيرج كيصلح الباب."
+     "exAr": "يصلح مدير العمارة الباب."
     },
     {
      "de": "der Lärm",
      "ar": "الصداع (الضوضاء)",
      "pl": "",
      "ex": "Der Lärm von der Straße ist schlimm.",
-     "exAr": "الصداع اللي من الزنقة خايب."
+     "exAr": "الضجيج القادم من الشارع سيئ."
     },
     {
      "de": "sich beschweren",
      "ar": "يشكي",
      "pl": "",
      "ex": "Ich beschwere mich beim Vermieter.",
-     "exAr": "كنشكي عند المالك."
+     "exAr": "أشكو عند المالك."
     }
    ],
    "grammar": {
     "title": "الشرط بـ wenn",
-    "body": "منين كتحكي على شرط («إلا وقع...»، «منين كيوقع...»)، كتستعمل wenn والفعل كيمشي لآخر الجملة. إلا بدات الجملة بـ wenn، كتجي الجملة الرئيسية من بعد الفاصلة والفعل فيها كيبدا.",
+    "body": "حين تتحدث عن شرط («إذا وقع...»، «عندما يقع...»)، تستعمل wenn والفعل يذهب إلى آخر الجملة. وإذا بدأت الجملة بـwenn، تأتي الجملة الرئيسية بعد الفاصلة والفعل فيها يبدأ.",
     "table": {
      "cols": [
       "wenn + جملة ثانوية",
@@ -330,19 +330,19 @@
       ]
      ]
     },
-    "tip": "منين Wenn كتكون فالبداية، الفعل ديال الجملة الرئيسية كيجي ديركت من بعد الفاصلة: Wenn es regnet, bleiben wir...",
+    "tip": "حين تكون Wenn في البداية، يأتي فعل الجملة الرئيسية مباشرة بعد الفاصلة: Wenn es regnet, bleiben wir...",
     "examples": [
      {
       "de": "Wenn der Nachbar laut ist, spreche ich mit ihm.",
-      "ar": "منين كيدير الجار صداع، كنهدر معاه."
+      "ar": "عندما يُحدث الجار ضجيجاً، أتحدث معه."
      },
      {
       "de": "Ich schreibe eine E-Mail, wenn die Heizung nicht funktioniert.",
-      "ar": "كنكتب إيميل منين الشوفاج ما كيخدمش."
+      "ar": "أكتب بريداً إلكترونياً عندما لا تعمل التدفئة."
      },
      {
       "de": "Wenn er Zeit hat, kommt er.",
-      "ar": "إلا كان عندو الوقت، كيجي."
+      "ar": "إذا كان عنده الوقت، يأتي."
      }
     ]
    },
@@ -350,38 +350,38 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, Herr Weber. Die Heizung in meiner Wohnung ist seit drei Tagen kaputt.",
-     "ar": "نهار سعيد سيد فيبر. الشوفاج فالشقة ديالي خايب من تلاتة أيام."
+     "ar": "يوم سعيد سيد فيبر. التدفئة في شقتي معطوبة منذ ثلاثة أيام."
     },
     {
      "who": "Herr Weber",
      "de": "Das tut mir leid. Haben Sie schon den Hausmeister angerufen?",
-     "ar": "سمح ليا. واش عيطتي للكونسيرج؟"
+     "ar": "عذراً. هل اتصلت بمدير العمارة؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, aber er hat keine Zeit. Wenn es so kalt bleibt, kann ich nicht hier wohnen.",
-     "ar": "إيه، ولكن ما عندوش الوقت. إلا بقا البرد هاكاك، ما نقدرش نسكن هنا."
+     "ar": "نعم، ولكن ليس عنده الوقت. إذا بقي البرد على هذا الحال، لا أستطيع السكن هنا."
     },
     {
      "who": "Herr Weber",
      "de": "Ich schicke morgen einen Techniker. Ist noch etwas kaputt?",
-     "ar": "غادي نصيفط تقني غدا. واش كاين شي حاجة أخرى خايبة؟"
+     "ar": "سأرسل تقنياً غداً. هل هناك شيء آخر معطوب؟"
     },
     {
      "who": "Youssef",
      "de": "Das Fenster im Schlafzimmer schließt nicht richtig. Und der Lärm von der Straße ist laut.",
-     "ar": "الشرجم فبيت النعاس ما كيتسدش مزيان. والصداع من الزنقة عالي."
+     "ar": "النافذة في غرفة النوم لا تُغلق جيداً. والضجيج من الشارع عالٍ."
     },
     {
      "who": "Herr Weber",
      "de": "Okay, ich schreibe alles auf. Wenn der Techniker kommt, rufen Sie mich bitte an.",
-     "ar": "واخا، غادي نكتب كلشي. منين يجي التقني، عيّط ليا عافاك."
+     "ar": "حسناً، سأكتب كل شيء. عندما يأتي التقني، اتصل بي من فضلك."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Die Kündigung muss schriftlich sein.» شنو خاص فالإلغاء؟",
+     "q": "«Die Kündigung muss schriftlich sein.» ما المطلوب في الإلغاء؟",
      "opts": [
       "يكون شفوي",
       "يكون مكتوب",
@@ -394,7 +394,7 @@
      "type": "fill",
      "q": "___ die Heizung kaputt ist, rufe ich den Hausmeister an. (Wenn / Dass)",
      "a": "Wenn",
-     "why": "شرط → Wenn، والفعل فالآخر: ist."
+     "why": "شرط → Wenn، والفعل في الآخر: ist."
     },
     {
      "type": "mcq",
@@ -405,7 +405,7 @@
       "bleibt"
      ],
      "a": 0,
-     "why": "wir + bleiben = bleiben، والفعل كيجي من بعد الفاصلة."
+     "why": "wir + bleiben = bleiben، والفعل يأتي بعد الفاصلة."
     },
     {
      "type": "fill",
@@ -415,17 +415,17 @@
     },
     {
      "type": "order",
-     "q": "رتّب: منين كيدير الجار صداع، كنهدر معاه.",
+     "q": "رتّب: حين يُحدث الجار ضجيجاً، أتكلم معه.",
      "a": "Wenn der Nachbar laut ist, spreche ich mit ihm.",
-     "why": "Wenn فالبداية، الفعل فالآخر، وفاصلة."
+     "why": "Wenn في البداية، الفعل في الآخر، وفاصلة."
     },
     {
      "type": "listen",
-     "q": "سمع: شحال من نهار والشوفاج خايب؟",
+     "q": "اسمع: كم يوماً والتدفئة معطلة؟",
      "say": "Die Heizung ist seit drei Tagen kaputt.",
      "opts": [
-      "جوج أيام",
-      "تلاتة أيام",
+      "يومان",
+      "ثلاثة أيام",
       "أربعة أيام"
      ],
      "a": 1,
@@ -437,7 +437,7 @@
      "type": "mcq",
      "q": "der Vermieter هو:",
      "opts": [
-      "المالك (اللي كيكري)",
+      "المالك (الذي يُكري)",
       "المكتري",
       "الجار"
      ],
@@ -446,7 +446,7 @@
     },
     {
      "type": "mcq",
-     "q": "«sich beschweren» كتعني:",
+     "q": "«sich beschweren» يعني:",
      "opts": [
       "يشكي",
       "يخلّص",
@@ -457,11 +457,11 @@
     },
     {
      "type": "mcq",
-     "q": "منين Wenn فالبداية، الفعل ديال الجملة الرئيسية:",
+     "q": "حين Wenn في البداية، فعل الجملة الرئيسية:",
      "opts": [
-      "كيجي فالآخر",
-      "كيجي ديركت من بعد الفاصلة",
-      "كيتحيد"
+      "يأتي في الآخر",
+      "يأتي مباشرة بعد الفاصلة",
+      "يُحذف"
      ],
      "a": 1,
      "why": "Wenn es regnet, bleiben wir..."

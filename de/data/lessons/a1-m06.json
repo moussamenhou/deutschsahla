@@ -3,7 +3,7 @@
  "lessons": [
   {
    "id": "a1-m06-l1",
-   "title": "فالسوبيرماركي",
+   "title": "في السوبرماركت",
    "de": "Im Supermarkt",
    "minutes": 15,
    "goals": [
@@ -17,14 +17,14 @@
      "ar": "الخبز",
      "pl": "die Brote",
      "ex": "Ich kaufe ein Brot.",
-     "exAr": "كنشري خبزة."
+     "exAr": "أشتري خبزاً."
     },
     {
      "de": "die Milch",
      "ar": "الحليب",
      "pl": "",
      "ex": "Die Milch ist im Kühlschrank.",
-     "exAr": "الحليب فالثلاجة."
+     "exAr": "الحليب في الثلاجة."
     },
     {
      "de": "das Obst",
@@ -38,40 +38,40 @@
      "ar": "الخضرة",
      "pl": "",
      "ex": "Ich esse viel Gemüse.",
-     "exAr": "كناكل خضرة بزاف."
+     "exAr": "آكل كثيراً من الخضر."
     },
     {
      "de": "das Fleisch",
      "ar": "اللحم",
      "pl": "",
      "ex": "Ich esse kein Fleisch.",
-     "exAr": "ما كناكلش اللحم."
+     "exAr": "لا آكل اللحم."
     },
     {
      "de": "die Kasse",
      "ar": "الكاشير",
      "pl": "die Kassen",
      "ex": "Bitte zahlen Sie an der Kasse.",
-     "exAr": "عافاك خلص فالكاشير."
+     "exAr": "من فضلك ادفع عند الصندوق."
     },
     {
      "de": "der Preis",
      "ar": "الثمن",
      "pl": "die Preise",
      "ex": "Der Preis ist gut.",
-     "exAr": "الثمن مزيان."
+     "exAr": "الثمن جيد."
     },
     {
      "de": "die Tüte",
      "ar": "الكيس",
      "pl": "die Tüten",
      "ex": "Möchten Sie eine Tüte?",
-     "exAr": "واش بغيتي كيس؟"
+     "exAr": "هل تريد كيساً؟"
     }
    ],
    "grammar": {
     "title": "Akkusativ: المفعول به",
-    "body": "المذكر كيتبدل: der → den، ein → einen. المؤنث والحيادي والجمع ما كيتبدلوش.",
+    "body": "المذكر يتغير: der → den، ein → einen. والمؤنث والحيادي والجمع لا تتغير.",
     "table": {
      "cols": [
       "Nominativ",
@@ -101,11 +101,11 @@
       ]
      ]
     },
-    "tip": "غير المذكر كيتبدل. هادي أول قاعدة ديال الحالات، ركز عليها مزيان.",
+    "tip": "غير المذكر يتغير. وهذه أول قاعدة في الحالات، فركز عليها جيداً.",
     "examples": [
      {
       "de": "Ich brauche einen Liter Milch.",
-      "ar": "خاصني لتر حليب."
+      "ar": "أحتاج لتر حليب."
      },
      {
       "de": "Ich nehme den Käse.",
@@ -117,7 +117,7 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wo finde ich das Brot?",
-     "ar": "العفو، فين نلقى الخبز؟"
+     "ar": "عذراً، أين أجد الخبز؟"
     },
     {
      "who": "Verkäuferin",
@@ -127,22 +127,22 @@
     {
      "who": "Youssef",
      "de": "Danke. Ich brauche auch einen Liter Milch.",
-     "ar": "شكرا. خاصني حتى لتر حليب."
+     "ar": "شكراً. أحتاج أيضاً لتر حليب."
     },
     {
      "who": "Verkäuferin",
      "de": "Die Milch ist hinten rechts.",
-     "ar": "الحليب فاللور على اليمين."
+     "ar": "الحليب في الخلف على اليمين."
     },
     {
      "who": "Youssef",
      "de": "Und was kostet das Obst?",
-     "ar": "وبشحال الفواكه؟"
+     "ar": "وبكم الفواكه؟"
     },
     {
      "who": "Verkäuferin",
      "de": "Die Äpfel kosten zwei Euro neunzig pro Kilo.",
-     "ar": "التفاح بجوج يورو وتسعين فالكيلو."
+     "ar": "التفاح باثنين يورو وتسعين للكيلو."
     }
    ],
    "exercises": [
@@ -161,15 +161,15 @@
      "type": "fill",
      "q": "Ich brauche ___ Milch. (die)",
      "a": "die",
-     "why": "Milch مؤنث، ما كيتبدلش."
+     "why": "… مؤنث، لا يتغير."
     },
     {
      "type": "mcq",
-     "q": "„an der Kasse“ كتعني:",
+     "q": "„an der Kasse“ تعني:",
      "opts": [
-      "فالكوزينة",
-      "فالكاشير",
-      "فالبالكون"
+      "في المطبخ",
+      "عند الصندوق",
+      "في الشرفة"
      ],
      "a": 1,
      "why": ""
@@ -182,13 +182,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: كنشري الخبز والحليب.",
+     "q": "رتّب: أشتري الخبز والحليب.",
      "a": "Ich kaufe das Brot und die Milch.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: بشحال التفاح؟",
+     "q": "اسمع واختر: بكم التفاح؟",
      "say": "Die Äpfel kosten zwei Euro neunzig pro Kilo.",
      "opts": [
       "2,90 للكيلو",
@@ -241,7 +241,7 @@
    "de": "Kleidung und Größen",
    "minutes": 15,
    "goals": [
-    "تشري حوايج وتجربهم",
+    "تشتري أشياء وتجربها",
     "تسأل على المقاس واللون",
     "تبدل ولا ترجع السلعة"
    ],
@@ -251,61 +251,61 @@
      "ar": "القميص",
      "pl": "die Hemden",
      "ex": "Das Hemd ist zu groß.",
-     "exAr": "القميص كبير بزاف."
+     "exAr": "القميص كبير جداً."
     },
     {
      "de": "die Hose",
      "ar": "السروال",
      "pl": "die Hosen",
      "ex": "Ich brauche eine schwarze Hose.",
-     "exAr": "خاصني سروال كحل."
+     "exAr": "أحتاج بنطالاً أسود."
     },
     {
      "de": "das Kleid",
      "ar": "الروب",
      "pl": "die Kleider",
      "ex": "Das Kleid ist schön.",
-     "exAr": "الروب زوين."
+     "exAr": "الفستان جميل."
     },
     {
      "de": "die Schuhe",
      "ar": "الصبابط",
      "pl": "",
      "ex": "Die Schuhe passen gut.",
-     "exAr": "الصبابط جاو مزيانين."
+     "exAr": "الحذاء مقاسه مناسب."
     },
     {
      "de": "die Größe",
      "ar": "المقاس",
      "pl": "die Größen",
      "ex": "Welche Größe haben Sie?",
-     "exAr": "شنو المقاس ديالك؟"
+     "exAr": "ما مقاسك؟"
     },
     {
      "de": "anprobieren",
      "ar": "يجرب",
      "pl": "",
      "ex": "Kann ich das anprobieren?",
-     "exAr": "واش نقدر نجربو؟"
+     "exAr": "هل يمكنني تجربته؟"
     },
     {
      "de": "passen",
      "ar": "يجي على القياس",
      "pl": "",
      "ex": "Das passt mir nicht.",
-     "exAr": "هادا ما جانيش."
+     "exAr": "هذا لا يناسبني."
     },
     {
      "de": "umtauschen",
      "ar": "يبدل السلعة",
      "pl": "",
      "ex": "Kann ich es umtauschen?",
-     "exAr": "واش نقدر نبدلو؟"
+     "exAr": "هل يمكنني تبديله؟"
     }
    ],
    "grammar": {
     "title": "passen و gefallen + Dativ",
-    "body": "„كيجيني“ = Das passt mir. „عجباني“ = Das gefällt mir. mir/dir هما الداتيف ديال ich/du.",
+    "body": "„يناسبني“ = Das passt mir. و„يعجبني“ = Das gefällt mir. وmir/dir هما الداتيف لـich/du.",
     "table": {
      "cols": [
       "الجملة",
@@ -314,15 +314,15 @@
      "rows": [
       [
        "Das passt mir.",
-       "هادا كيجيني."
+       "هذا يناسبني."
       ],
       [
        "Das gefällt mir.",
-       "هادا عجباني."
+       "هذا يعجبني."
       ],
       [
        "Passt es dir?",
-       "واش كيجيك؟"
+       "هل يناسبك؟"
       ],
       [
        "Die Schuhe passen ihm nicht.",
@@ -330,15 +330,15 @@
       ]
      ]
     },
-    "tip": "فالمغازة كتقول: Ich suche … in Größe M. و Haben Sie das in Blau?",
+    "tip": "في المتجر تقول: Ich suche … in Größe M. و Haben Sie das in Blau?",
     "examples": [
      {
       "de": "Ich suche ein Hemd in Größe M.",
-      "ar": "كنقلب على قميص مقاس M."
+      "ar": "أبحث عن قميص مقاس M."
      },
      {
       "de": "Die Hose passt mir sehr gut.",
-      "ar": "السروال جاني مزيان بزاف."
+      "ar": "البنطال يناسبني جيداً جداً."
      }
     ]
    },
@@ -346,38 +346,38 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich suche eine Hose.",
-     "ar": "نهار سعيد، كنقلب على سروال."
+     "ar": "يوم سعيد، أبحث عن بنطال."
     },
     {
      "who": "Verkäuferin",
      "de": "Welche Größe brauchen Sie?",
-     "ar": "شنو المقاس اللي خاصك؟"
+     "ar": "ما المقاس الذي تحتاجه؟"
     },
     {
      "who": "Youssef",
      "de": "Größe 50. Haben Sie die in Schwarz?",
-     "ar": "مقاس 50. واش عندكم بالكحل؟"
+     "ar": "مقاس 50. هل عندكم بالأسود؟"
     },
     {
      "who": "Verkäuferin",
      "de": "Ja, hier. Die Umkleidekabine ist dort.",
-     "ar": "إيه، ها هو. غرفة القياس تما."
+     "ar": "نعم، ها هو. غرفة القياس هناك."
     },
     {
      "who": "Youssef",
      "de": "Danke. … Die Hose ist zu lang.",
-     "ar": "شكرا. … السروال طويل بزاف."
+     "ar": "شكراً. … البنطال طويل جداً."
     },
     {
      "who": "Verkäuferin",
      "de": "Kein Problem, ich bringe eine Nummer kleiner.",
-     "ar": "ماشي مشكل، غانجيب نمرة أصغر."
+     "ar": "لا مشكل، سأحضر مقاساً أصغر."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "„Das ___ mir gut.“ (كيجيني)",
+     "q": "„Das ___ mir gut.“ (يأتيني)",
      "opts": [
       "gefällt",
       "passt",
@@ -411,21 +411,21 @@
     },
     {
      "type": "order",
-     "q": "رتّب: عندكم هادا بالأزرق؟",
+     "q": "رتّب: عندكم هذا بالأزرق؟",
      "a": "Haben Sie das in Blau?",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو مشكل السروال؟",
+     "q": "اسمع واختر: ما مشكلة البنطال؟",
      "say": "Die Hose ist zu lang.",
      "opts": [
-      "قصير بزاف",
-      "طويل بزاف",
-      "كبير بزاف"
+      "قصير جداً",
+      "طويل جداً",
+      "كبير جداً"
      ],
      "a": 1,
-     "why": "zu lang = طويل بزاف."
+     "why": "zu lang = طويل جداً."
     }
    ],
    "quiz": [
@@ -455,9 +455,9 @@
      "type": "mcq",
      "q": "„zu groß“ =",
      "opts": [
-      "كبير بزاف",
-      "مزيان",
-      "صغير بزاف"
+      "كبير جداً",
+      "جيد",
+      "صغير جداً"
      ],
      "a": 0,
      "why": ""

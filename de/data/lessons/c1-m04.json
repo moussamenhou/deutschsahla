@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "c1-m04-l1",
-   "title": "Passiv مع Modalverben: «خاصو يتدار»",
+   "title": "Passiv مع Modalverben: «يجب أن يُفعل»",
    "de": "Passiv mit Modalverben",
    "minutes": 22,
    "goals": [
-    "تبني Passiv مع modalverb فالحاضر والماضي",
-    "تعرف الترتيب الصحيح: Partizip + werden + Modalverb فالأخير",
-    "تعبر على الإلزام والسماح والإمكانية بلا ما تسمي الفاعل"
+    "تبني Passiv مع modalverb في الحاضر والماضي",
+    "تعرف الترتيب الصحيح: Partizip + werden + Modalverb في الآخر",
+    "تعبر عن الإلزام والسماح والإمكانية دون تسمية الفاعل"
    ],
    "vocab": [
     {
@@ -17,7 +17,7 @@
      "ar": "الترخيص، الموافقة الرسمية",
      "pl": "die Genehmigungen",
      "ex": "Ohne Genehmigung darf die Anlage nicht betrieben werden.",
-     "exAr": "بلا ترخيص ما يمكنش تشغيل المنشأة."
+     "exAr": "بدون ترخيص لا يمكن تشغيل المنشأة."
     },
     {
      "de": "bewilligen",
@@ -31,21 +31,21 @@
      "ar": "يودع، يقدم",
      "pl": "",
      "ex": "Der Antrag muss bis Freitag eingereicht werden.",
-     "exAr": "الطلب خاصو يتودع حتى الجمعة."
+     "exAr": "يجب إيداع الطلب بحلول يوم الجمعة."
     },
     {
      "de": "vorlegen",
      "ar": "يقدم للمراجعة",
      "pl": "",
      "ex": "Die Unterlagen sind im Original vorzulegen.",
-     "exAr": "الوثائق خاصها تتقدم فالأصل."
+     "exAr": "يجب تقديم الوثائق في الأصل."
     },
     {
      "de": "die Auflage",
      "ar": "الشرط الملزم، التحميل",
      "pl": "die Auflagen",
      "ex": "Die Genehmigung wurde mit strengen Auflagen erteilt.",
-     "exAr": "الترخيص تمنح بشروط صعيبة."
+     "exAr": "الترخيص تمنح بشروط صعبة."
     },
     {
      "de": "zuständig",
@@ -66,12 +66,12 @@
      "ar": "الطلب",
      "pl": "die Anträge",
      "ex": "Über den Antrag muss innerhalb von vier Wochen entschieden werden.",
-     "exAr": "خاص يتقرر فالطلب فخلال أربعة أسابيع."
+     "exAr": "يجب البت في الطلب خلال أربعة أسابيع."
     }
    ],
    "grammar": {
-    "title": "Passiv + Modalverb: الترتيب هو كل شي",
-    "body": "فالحاضر: modalverb فالمكان الثاني + ... + Partizip II + werden فالأخير. «Der Antrag muss geprüft werden.» فالماضي عندك جوج اختيارات. الأول، Präteritum: «Der Antrag musste geprüft werden». الثاني، الحاضر التام بـ«double infinitive»: «Der Antrag hat geprüft werden müssen» — وهاد الشكل كيتبدل فيه الترتيب: hat فالمكان الثاني، ومن بعد Partizip II ديال الفعل الأساسي، ومن بعد werden فالمصدر، ومن بعد الـmodalverb فالمصدر. الفاعل كيتحيد، وإلا بقى كيتزاد بـvon (للأشخاص) ولا durch (للوسائل والجهات). ولكن فالألمانية الرسمية، إلا كان الفاعل معروف وضروري، كيتبنى الجملة فالمبني للمعلوم ولا كيتزاد فآخر الجملة: «Der Antrag muss von der zuständigen Stelle geprüft werden».",
+    "title": "Passiv + Modalverb: الترتيب هو كل شيء",
+    "body": "في الحاضر: modalverb في المكان الثاني + ... + Partizip II + werden في الآخر. «Der Antrag muss geprüft werden.» وفي الماضي عندك خياران. الأول، Präteritum: «Der Antrag musste geprüft werden». الثاني، الحاضر التام بـ«double infinitive»: «Der Antrag hat geprüft werden müssen» — وفي هذا الشكل يتبدل الترتيب: hat في المكان الثاني، ثم Partizip II للفعل الأساسي، ثم werden في المصدر، ثم الـmodalverb في المصدر. والفاعل يُحذف، أو يبقى ويُضاف بـvon (للأشخاص) أو durch (للوسائل والجهات). ولكن في الألمانية الرسمية، إذا كان الفاعل معروفاً وضرورياً، تُبنى الجملة في المبني للمعلوم أو يُضاف في آخر الجملة: «Der Antrag muss von der zuständigen Stelle geprüft werden».",
     "table": {
      "cols": [
       "الزمن",
@@ -111,19 +111,19 @@
       ]
      ]
     },
-    "tip": "فالحاضر التام مع modalverb، الـwerden كيبقى فالمصدر وماشي geworden: «hat geprüft werden müssen» ماشي «hat geprüft geworden müssen». وهاد الغلطة كتوقع بزاف فالنصوص الرسمية.",
+    "tip": "في الحاضر التام مع modalverb، يبقى werden في المصدر لا geworden: «hat geprüft werden müssen» لا «hat geprüft geworden müssen». وهذا الخطأ يقع كثيراً في النصوص الرسمية.",
     "examples": [
      {
       "de": "Die Unterlagen müssen bis zum 15. des Monats eingereicht werden.",
-      "ar": "الوثائق خاصها تتودع حتى 15 ديال الشهر."
+      "ar": "الوثائق يجب أن تُودع بحلول 15 من الشهر."
      },
      {
       "de": "Über den Antrag hat innerhalb von vier Wochen entschieden werden müssen.",
-      "ar": "كان خاص يتقرر فالطلب فخلال أربعة أسابيع."
+      "ar": "كان يجب البت في الطلب خلال أربعة أسابيع."
      },
      {
       "de": "Die Baustelle durfte erst nach der Abnahme betreten werden.",
-      "ar": "ما كانش مسموح تدخل لورشة البناء غير من بعد القبول."
+      "ar": "لم يكن مسموحاً دخول ورشة البناء إلا بعد القبول."
      }
     ]
    },
@@ -131,27 +131,27 @@
     {
      "who": "Bauherrin",
      "de": "Wann kann mit dem Bau begonnen werden?",
-     "ar": "إمتى يمكن يبدا البناء؟"
+     "ar": "متى يمكن أن يبدأ البناء؟"
     },
     {
      "who": "Youssef",
      "de": "Erst wenn die Genehmigung erteilt worden ist. Der Antrag muss noch geprüft werden, und die Statik muss vorgelegt werden.",
-     "ar": "غير منين يتعطى الترخيص. الطلب مازال خاصو يتفحص، والحساب الإنشائي خاصو يتقدم."
+     "ar": "فقط عندما يُمنح الترخيص. الطلب لا يزال يحتاج إلى فحص، والحساب الإنشائي يجب أن يُقدم."
     },
     {
      "who": "Bauherrin",
      "de": "Und wie lange hat die Behörde dafür Zeit?",
-     "ar": "وشحال عندها الإدارة من وقت لهادشي؟"
+     "ar": "وكم عند الإدارة من وقت لهذا؟"
     },
     {
      "who": "Youssef",
      "de": "Über den Antrag muss innerhalb von drei Monaten entschieden werden. Verlängert werden darf die Frist nur einmal, und zwar um maximal zwei Monate.",
-     "ar": "خاص يتقرر فالطلب فخلال ثلاثة شهور. الأجل يمكن يتمدد غير مرة وحدة، وبحد أقصى شهرين."
+     "ar": "يجب البت في الطلب خلال ثلاثة أشهر. لا يمكن تمديد الأجل إلا مرة واحدة، وبحد أقصى شهرين."
     },
     {
      "who": "Bauherrin",
      "de": "Was passiert, wenn eine Auflage nicht erfüllt wird?",
-     "ar": "شنو كيوقع إلا ما تحققش شي شرط؟"
+     "ar": "ماذا يحدث إذا لم يُنفذ أحد الشروط؟"
     },
     {
      "who": "Youssef",
@@ -162,9 +162,9 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص الإداري: «Die Nutzung des Gemeinschaftsraums ist bei der Hausverwaltung anzumelden. Der Antrag muss spätestens zwei Wochen vor dem gewünschten Termin eingereicht werden; eine Bestätigung wird innerhalb von fünf Werktagen erteilt. Der Raum darf nur bis 22 Uhr genutzt werden, und nach der Veranstaltung muss er gereinigt hinterlassen werden. Für Schäden, die während der Nutzung entstehen, haftet der Antragstellende. Eine kommerzielle Nutzung ist nicht zulässig; sie kann nur in Ausnahmefällen genehmigt werden, wobei eine Gebühr von 40 Euro erhoben wird. Die Schlüsselübergabe erfolgt ausschließlich durch den Hausmeister.» — شنو خاص يدار من بعد النشاط؟",
+     "q": "اقرأ هذا النص الإداري: «Die Nutzung des Gemeinschaftsraums ist bei der Hausverwaltung anzumelden. Der Antrag muss spätestens zwei Wochen vor dem gewünschten Termin eingereicht werden; eine Bestätigung wird innerhalb von fünf Werktagen erteilt. Der Raum darf nur bis 22 Uhr genutzt werden, und nach der Veranstaltung muss er gereinigt hinterlassen werden. Für Schäden, die während der Nutzung entstehen, haftet der Antragstellende. Eine kommerzielle Nutzung ist nicht zulässig; sie kann nur in Ausnahmefällen genehmigt werden, wobei eine Gebühr von 40 Euro erhoben wird. Die Schlüsselübergabe erfolgt ausschließlich durch den Hausmeister.» — ما الذي يجب أن يُفعل بعد النشاط؟",
      "opts": [
-      "القاعة خاصها تتخلى نقية",
+      "القاعة يجب أن تبقى نظيفة",
       "خاص يتعطى مفتاح جديد",
       "خاص تدار رسالة شكر للإدارة"
      ],
@@ -173,40 +173,40 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة فيها Passiv + Modalverb صحيح؟",
+     "q": "أي جملة فيها Passiv + Modalverb صحيح؟",
      "opts": [
       "Der Antrag muss geprüft werden.",
       "Der Antrag muss geprüft geworden.",
       "Der Antrag muss werden geprüft."
      ],
      "a": 0,
-     "why": "Partizip II + werden فالأخير، والـwerden كيبقى فالمصدر."
+     "why": "Partizip II + werden في الآخر، والـwerden يبقى في المصدر."
     },
     {
      "type": "fill",
      "q": "Die Unterlagen ___ bis Freitag eingereicht werden. (müssen، مع sie)",
      "a": "müssen",
-     "why": "müssen مع sie فالحاضر: müssen."
+     "why": "müssen مع sie في الحاضر: müssen."
     },
     {
      "type": "fill",
-     "q": "Der Antrag hat geprüft werden ___ . (müssen، فالحاضر التام)",
+     "q": "Der Antrag hat geprüft werden ___ . (müssen، في الحاضر التام)",
      "a": "müssen",
-     "why": "double infinitive: werden + müssen فالأخير."
+     "why": "double infinitive: werden + müssen في الآخر."
     },
     {
      "type": "order",
-     "q": "رتّب الجملة فالماضي:",
+     "q": "رتّب الجملة في الماضي:",
      "a": "Über den Antrag musste innerhalb von vier Wochen entschieden werden."
     },
     {
      "type": "listen",
-     "q": "سمع: شنو مسموح وشنو ممنوع؟",
+     "q": "اسمع: ما المسموح وما الممنوع؟",
      "say": "Der Raum darf bis zweiundzwanzig Uhr genutzt werden. Nach der Veranstaltung muss er gereinigt hinterlassen werden. Eine kommerzielle Nutzung kann nur in Ausnahmefällen genehmigt werden; dafür wird eine Gebühr erhoben.",
      "opts": [
-      "الاستعمال التجاري ممكن غير فحالات استثنائية وبمقابل",
+      "الاستعمال التجاري ممكن فقط في حالات استثنائية وبمقابل",
       "الاستعمال التجاري ممنوع بشكل كامل",
-      "القاعة كتخلى كيفما كانت من بعد النشاط"
+      "القاعة تُخلى كما كانت بعد النشاط"
      ],
      "a": 0,
      "why": "nur in Ausnahmefällen genehmigt werden، وwird eine Gebühr erhoben."
@@ -215,7 +215,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "الحاضر التام ديال Passiv مع modalverb كيستعمل:",
+     "q": "الحاضر التام في Passiv مع modalverb يُستعمل:",
      "opts": [
       "hat + Partizip + werden + Modalverb",
       "ist + Partizip + Modalverb",
@@ -226,7 +226,7 @@
     },
     {
      "type": "mcq",
-     "q": "باش تسمي الجهة المسؤولة فـPassiv كتستعمل:",
+     "q": "لتسمية الجهة المسؤولة في Passiv تُستعمل:",
      "opts": [
       "von",
       "mit",
@@ -237,11 +237,11 @@
     },
     {
      "type": "mcq",
-     "q": "«Die Frist kann verlängert werden» كتعني:",
+     "q": "«Die Frist kann verlängert werden» يعني:",
      "opts": [
       "الأجل يمكن يتمدد",
       "الأجل تمدد",
-      "الأجل خاصو يتمدد"
+      "الأجل يجب أن يُمَد"
      ],
      "a": 0,
      "why": "kann + Partizip + werden = إمكانية."
@@ -255,8 +255,8 @@
    "minutes": 22,
    "goals": [
     "تستعمل sein + zu + Infinitiv وsich lassen عوض Passiv + modalverb",
-    "تعرف الصفات بـ-bar/-lich اللي كتعطي معنى الـPassiv",
-    "تفرّق بين «كيتدار» و«كيتعطى» (bekommen-Passiv) فالألمانية الإدارية"
+    "تعرف الصفات بـ-bar/-lich التي تعطي معنى الـPassiv",
+    "تفرق بين «يُفعل» و«يُعطى» (bekommen-Passiv) في الألمانية الإدارية"
    ],
    "vocab": [
     {
@@ -268,57 +268,57 @@
     },
     {
      "de": "sich lassen",
-     "ar": "يمكن، كيتقبل",
+     "ar": "يمكن، يُقبل",
      "pl": "",
      "ex": "Das Problem lässt sich in zwei Schritten lösen.",
      "exAr": "المشكل يمكن يتحل فجوج خطوات."
     },
     {
      "de": "es gilt",
-     "ar": "يجب، كيستوجب",
+     "ar": "يجب، يستوجب",
      "pl": "",
      "ex": "Es gilt, die Fristen genau zu beachten.",
-     "exAr": "كيستوجب نتبهو للآجال بدقة."
+     "exAr": "يستوجب أن ننتبه للآجال بدقة."
     },
     {
      "de": "erstattet bekommen",
      "ar": "يسترجع (الفلوس)",
      "pl": "",
      "ex": "Die Kosten werden Ihnen innerhalb von vier Wochen erstattet.",
-     "exAr": "التكاليف غادي ترجعو ليك فخلال أربعة أسابيع."
+     "exAr": "ستُرد إليك التكاليف خلال أربعة أسابيع."
     },
     {
      "de": "unvermeidbar",
      "ar": "لا مفر منه",
      "pl": "",
      "ex": "Die Verzögerung war unter diesen Umständen unvermeidbar.",
-     "exAr": "التأخير فهاد الظروف كان لا مفر منه."
+     "exAr": "كان التأخير في هذه الظروف لا مفر منه."
     },
     {
      "de": "die Überprüfung",
      "ar": "المراجعة، التدقيق",
      "pl": "die Überprüfungen",
      "ex": "Die Überprüfung der Daten dauert zwei Wochen.",
-     "exAr": "مراجعة البيانات كتاخد جوج أسابيع."
+     "exAr": "مراجعة البيانات تستغرق أسبوعين."
     },
     {
      "de": "entfallen",
      "ar": "يسقط، يلغى",
      "pl": "",
      "ex": "Mit der neuen Regelung entfällt die Gebühr.",
-     "exAr": "مع التنظيم الجديد كتسقط الرسوم."
+     "exAr": "مع التنظيم الجديد تسقط الرسوم."
     },
     {
      "de": "gelten als",
-     "ar": "كيتعبر، كيتعد",
+     "ar": "يُعتبر، يُعدّ",
      "pl": "",
      "ex": "Der Antrag gilt als eingereicht, sobald die Bestätigung vorliegt.",
-     "exAr": "الطلب كيتعبر مودع منين تكون الإشهاد كاينة."
+     "exAr": "يُعتبر الطلب مودعاً بمجرد توفر الإشهاد."
     }
    ],
    "grammar": {
     "title": "خمسة بدائل للـPassiv",
-    "body": "الألمانية الرسمية عندها بدائل كتخفف الجملة. الأول: sein + zu + Infinitiv: «Der Antrag ist zu prüfen» = خاصو يتفحص، و«ist nicht zu übersehen» = ما يمكنش ما تشوفوش. الثاني: sich lassen + Infinitiv: «Das lässt sich ändern» = يمكن يتبدل. الثالث: صفة بـ-bar ولا -lich: prüfbar (قابل للفحص)، lösbar (قابل للحل)، nachvollziehbar (قابل للفهم)، vermeidbar (قابل للتجنب). الرابع: bekommen-Passiv: «Er bekommt die Kosten erstattet» = كيسترجع التكاليف — هنا الفاعل كياخد، ماشي كيتدار عليه. الخامس: bleiben + zu + Infinitiv: «Es bleibt abzuwarten» = مازال خاصنا نستناو. هاد البدائل كتخلي النص أخف، ولكن كتخفي الفاعل بحال الـPassiv: اللي كتب «ist zu prüfen» ما قالش شكون كيتفحص.",
+    "body": "للألمانية الرسمية بدائل تخفف الجملة. الأول: sein + zu + Infinitiv: «Der Antrag ist zu prüfen» = يجب فحصه، و«ist nicht zu übersehen» = لا يمكن ألا تراه. الثاني: sich lassen + Infinitiv: «Das lässt sich ändern» = يمكن تغييره. الثالث: صفة بـ-bar أو -lich: prüfbar (قابل للفحص)، lösbar (قابل للحل)، nachvollziehbar (قابل للفهم)، vermeidbar (قابل للتجنب). الرابع: bekommen-Passiv: «Er bekommt die Kosten erstattet» = يسترجع التكاليف، وهنا الفاعل يأخذ، لا يُفعل به. الخامس: bleiben + zu + Infinitiv: «Es bleibt abzuwarten» = لا يزال علينا أن ننتظر. هذه البدائل تجعل النص أخف، ولكنها تخفي الفاعل مثل الـPassiv: من كتب «ist zu prüfen» لم يقل من يفحص.",
     "table": {
      "cols": [
       "البديل",
@@ -329,12 +329,12 @@
       [
        "sein + zu + Infinitiv",
        "Der Antrag ist zu prüfen.",
-       "خاصو يتفحص"
+       "يجب أن يُفحص"
       ],
       [
        "sein + zu + Infinitiv (نفي)",
        "Der Fehler ist nicht zu übersehen.",
-       "ما يمكنش ما تشوفوش"
+       "لا يمكن ألا تراه"
       ],
       [
        "sich lassen",
@@ -349,20 +349,20 @@
       [
        "bekommen-Passiv",
        "Sie bekommt die Gebühr erstattet.",
-       "كتسترجع الرسوم"
+       "تسترجع الرسوم"
       ],
       [
        "bleiben + zu",
        "Es bleibt abzuwarten.",
-       "مازال خاصنا نستناو"
+       "لا يزال علينا أن ننتظر"
       ]
      ]
     },
-    "tip": "sein + zu + Infinitiv كتعني إلزام ولا إمكانية على حساب السياق: «Die Rechnung ist bis Freitag zu bezahlen» = إلزام. «Das ist leicht zu erklären» = إمكانية. السياق والصيغة (nicht/kaum/leicht) هي اللي كتقرر.",
+    "tip": "sein + zu + Infinitiv تعني إلزاماً أو إمكانية حسب السياق: «Die Rechnung ist bis Freitag zu bezahlen» = إلزام. و«Das ist leicht zu erklären» = إمكانية. والسياق والصيغة (nicht/kaum/leicht) هي التي تقرر.",
     "examples": [
      {
       "de": "Die Unterlagen sind vollständig einzureichen; andernfalls ist der Antrag nicht bearbeitbar.",
-      "ar": "الوثائق خاصها تتودع كاملة؛ وإلا الطلب ما يمكنش يتعالج."
+      "ar": "الوثائق يجب أن تُودع كاملة؛ وإلا لا يمكن معالجة الطلب."
      },
      {
       "de": "Der Rückgang lässt sich auf zwei Faktoren zurückführen.",
@@ -370,7 +370,7 @@
      },
      {
       "de": "Es bleibt abzuwarten, ob die Frist eingehalten werden kann.",
-      "ar": "مازال خاصنا نستناو واش الأجل غادي يتحافظ عليه."
+      "ar": "لا يزال علينا أن ننتظر ما إذا كان الأجل سيُحافظ عليه."
      }
     ]
    },
@@ -378,56 +378,56 @@
     {
      "who": "Praktikant",
      "de": "Darf ich hier schreiben: Der Antrag muss von der Behörde geprüft werden?",
-     "ar": "واش نقدر نكتب هنا: الطلب خاصو يتفحص من الإدارة؟"
+     "ar": "هل يمكنني أن أكتب هنا: الطلب يجب أن تفحصه الإدارة؟"
     },
     {
      "who": "Youssef",
      "de": "Klar, aber es geht kürzer: Der Antrag ist von der Behörde zu prüfen. Das klingt knapper und weniger schwerfällig.",
-     "ar": "بالتأكيد، ولكن كاين أقصر: الطلب خاصو يتفحص من الإدارة. كيبدو أقصر وأقل ثقل."
+     "ar": "بالتأكيد، ولكن هناك أقصر: الطلب يجب أن تفحصه الإدارة. يبدو أقصر وأقل ثقلاً."
     },
     {
      "who": "Praktikant",
      "de": "Und wenn ich betonen will, dass es leicht möglich ist?",
-     "ar": "وإلا بغيت نشدد أنه ممكن بسهولة؟"
+     "ar": "وإذا أردت أن أشدد أنه ممكن بسهولة؟"
     },
     {
      "who": "Youssef",
      "de": "Dann schreib: Das lässt sich leicht prüfen. Oder mit einem Adjektiv: Der Antrag ist leicht prüfbar.",
-     "ar": "إذن كتب: هادشي يمكن يتحقق بسهولة. ولا بصفة: الطلب قابل للفحص بسهولة."
+     "ar": "إذن اكتب: هذا يمكن التحقق منه بسهولة. أو بصفة: الطلب قابل للفحص بسهولة."
     },
     {
      "who": "Praktikant",
      "de": "Und bei den Kosten? Wer bekommt was erstattet?",
-     "ar": "وبالنسبة للتكاليف؟ شكون كيسترجع شنو؟"
+     "ar": "وبالنسبة للتكاليف؟ من يسترجع ماذا؟"
     },
     {
      "who": "Youssef",
      "de": "Das ist das bekommen-Passiv: Die Antragstellenden bekommen die Gebühr erstattet. Achtung, nicht verwechseln mit dem normalen Passiv: Die Gebühr wird erstattet.",
-     "ar": "هذا هو bekommen-Passiv: أصحاب الطلبات كيسترجو الرسوم. رد بالك ما تخلطهش مع الـPassiv العادي: الرسوم كترجع."
+     "ar": "هذا هو bekommen-Passiv: أصحاب الطلبات يسترجعون الرسوم. انتبه ألا تخلطه مع الـPassiv العادي: الرسوم تُرجع."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Die Klage ist zulässig, aber unbegründet. Die Beklagte hat die Frist zwar versäumt, doch der Schaden ist nicht nachweisbar. Der Kläger trägt die Kosten des Verfahrens, da sein Antrag nicht erfolgreich war. Ob die Entscheidung rechtskräftig wird, bleibt abzuwarten; innerhalb eines Monats kann Beschwerde eingelegt werden. Die schriftliche Begründung ist den Parteien zuzustellen und zwar binnen zwei Wochen. Auf die Möglichkeit der Prozesskostenhilfe ist ausdrücklich hinzuweisen.» — شنو كيقول القرار على التكاليف؟",
+     "q": "اقرأ هذا النص: «Die Klage ist zulässig, aber unbegründet. Die Beklagte hat die Frist zwar versäumt, doch der Schaden ist nicht nachweisbar. Der Kläger trägt die Kosten des Verfahrens, da sein Antrag nicht erfolgreich war. Ob die Entscheidung rechtskräftig wird, bleibt abzuwarten; innerhalb eines Monats kann Beschwerde eingelegt werden. Die schriftliche Begründung ist den Parteien zuzustellen und zwar binnen zwei Wochen. Auf die Möglichkeit der Prozesskostenhilfe ist ausdrücklich hinzuweisen.» — ما الذي يقوله القرار عن التكاليف؟",
      "opts": [
-      "المدعي كيتحمل تكاليف المسطرة",
-      "المدعى عليه كيتحمل كلشي",
-      "التكاليف كتتقسم"
+      "المدعي يتحمل تكاليف المسطرة",
+      "المدعى عليه يتحمل كل شيء",
+      "التكاليف تُقسم"
      ],
      "a": 0,
      "why": "النص: Der Kläger trägt die Kosten des Verfahrens."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة هي البديل الصحيح لـ«Der Antrag muss geprüft werden»؟",
+     "q": "أي جملة هي البديل الصحيح لـ«Der Antrag muss geprüft werden»؟",
      "opts": [
       "Der Antrag ist zu prüfen.",
       "Der Antrag ist geprüft zu werden.",
       "Der Antrag lässt prüfen."
      ],
      "a": 0,
-     "why": "sein + zu + Infinitiv = خاصو يتدار."
+     "why": "sein + zu + Infinitiv = يجب أن يُفعل."
     },
     {
      "type": "fill",
@@ -437,9 +437,9 @@
     },
     {
      "type": "fill",
-     "q": "Der Fehler ist nicht zu ___ . (übersehen، فالنفي)",
+     "q": "Der Fehler ist nicht zu ___ . (übersehen، في النفي)",
      "a": "übersehen",
-     "why": "nicht zu übersehen = ما يمكنش ما تشوفوش."
+     "why": "… = لا يمكن ألا تراه."
     },
     {
      "type": "order",
@@ -448,21 +448,21 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو مازال ما تقررش؟",
+     "q": "اسمع: ما الذي لم يُقرر بعد؟",
      "say": "Die Beschwerde ist zulässig und wird geprüft. Ob die Entscheidung aufgehoben wird, bleibt abzuwarten. Die Begründung ist den Parteien binnen zwei Wochen zuzustellen.",
      "opts": [
-      "واش القرار غادي يتلغى",
-      "واش الاعتراض مقبول",
-      "واش التعليل غادي يتكتب"
+      "هل سيُلغى القرار",
+      "هل الاعتراض مقبول",
+      "هل سيُكتب التعليل"
      ],
      "a": 0,
-     "why": "Ob die Entscheidung aufgehoben wird, bleibt abzuwarten = مازال ما تقررش واش القرار يتلغى."
+     "why": "… = لم يُقرر بعد ما إذا كان القرار سيُلغى."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "«nachvollziehbar» كتعني:",
+     "q": "«nachvollziehbar» يعني:",
      "opts": [
       "قابل للفهم",
       "مرفوض",
@@ -473,22 +473,22 @@
     },
     {
      "type": "mcq",
-     "q": "bekommen-Passiv كيبدل:",
+     "q": "… يبدل:",
      "opts": [
-      "الفاعل اللي كياخد",
-      "الفاعل اللي كيدير",
+      "الفاعل الذي يتلقى",
+      "الفاعل الذي يفعل",
       "الزمن"
      ],
      "a": 0,
-     "why": "Er bekommt etwas erstattet = هو كياخد الاسترجاع."
+     "why": "Er bekommt etwas erstattet = هو يأخذ الاسترجاع."
     },
     {
      "type": "mcq",
-     "q": "«Es bleibt abzuwarten» كتعني:",
+     "q": "«Es bleibt abzuwarten» يعني:",
      "opts": [
-      "مازال ما معروفش، خاصنا نستناو",
-      "تسنى شوية واجاوب",
-      "ما غاديش نعرفو"
+      "لم يُعرف بعد، علينا أن ننتظر",
+      "انتظر قليلاً وأجب",
+      "لن أعرفه"
      ],
      "a": 0,
      "why": "تعبير ثابت: الأمر مازال مفتوح."

@@ -7,7 +7,7 @@
    "de": "Markt",
    "minutes": 18,
    "goals": [
-    "تشرح كيفاش كيتحدد الثمن فالسوق",
+    "تشرح كيف يتحدد الثمن في السوق",
     "تستعمل Komparativ وSuperlativ بدقة",
     "تبني جملة بـ je … desto"
    ],
@@ -17,7 +17,7 @@
      "ar": "السوق",
      "pl": "die Märkte",
      "ex": "Der Markt für gebrauchte Geräte wächst.",
-     "exAr": "سوق الأجهزة المستعملة كيكبر."
+     "exAr": "سوق الأجهزة المستعملة ينمو."
     },
     {
      "de": "die Nachfrage",
@@ -31,7 +31,7 @@
      "ar": "العرض",
      "pl": "die Angebote",
      "ex": "Das Angebot ist in dieser Woche besonders günstig.",
-     "exAr": "العرض هاد السيمانة رخيص بزاف."
+     "exAr": "العرض رخيص جداً هذا الأسبوع."
     },
     {
      "de": "der Wettbewerb",
@@ -52,14 +52,14 @@
      "ar": "الربح",
      "pl": "die Gewinne",
      "ex": "Der Gewinn ist im letzten Quartal gesunken.",
-     "exAr": "الربح نقص فالفصل الأخير."
+     "exAr": "انخفض الربح في الفصل الأخير."
     },
     {
      "de": "die Ware",
      "ar": "السلعة",
      "pl": "die Waren",
      "ex": "Die Ware kam beschädigt an.",
-     "exAr": "السلعة وصلات مخسرة."
+     "exAr": "السلعة وصلت مخسرة."
     },
     {
      "de": "sinken",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "المقارنة: Komparativ, Superlativ, je … desto",
-    "body": "فالاقتصاد كتقارن دايمًا: أغلى، أرخص، أكبر. و«je … desto» كتربط بين زوج تغييرات فمرة وحدة.",
+    "body": "في الاقتصاد تقارن دائماً: أغلى، أرخص، أكبر. و«je … desto» تربط بين تغييرين في وقت واحد.",
     "table": {
      "cols": [
       "الصيغة",
@@ -82,40 +82,40 @@
       [
        "Komparativ",
        "Die Preise werden immer billiger.",
-       "الأثمان كتولي أرخص"
+       "الأثمان تصبح أرخص"
       ],
       [
        "Superlativ",
        "Das ist das billigste Angebot.",
-       "هاد أرخص عرض"
+       "هذا أرخص عرض"
       ],
       [
        "so … wie",
        "Der Preis ist so hoch wie letztes Jahr.",
-       "بحال العام اللي فات"
+       "مثل العام الماضي"
       ],
       [
        "nicht so … wie",
        "Die Ware ist nicht so gut wie beschrieben.",
-       "ماشي بحال ما وصفوها"
+       "ليس كما وصفوها"
       ],
       [
        "je … desto",
        "Je größer die Nachfrage, desto höher der Preis.",
-       "بمقدار ما الطلب كبير، الثمن كيطلع"
+       "بقدر ما يكون الطلب كبيراً، يرتفع الثمن"
       ],
       [
        "ترتيب",
-       "desto + Komparativ … Verb فالأخير",
+       "desto + Komparativ … Verb في الآخر",
        "Je mehr wir produzieren, desto weniger kosten die Stücke."
       ]
      ]
     },
-    "tip": "je كتجيب جملة تبعية (الفعل فالأخير)، وdesto كتجيب الفعل فالأخير حتى هي. الترتيب: Je + … + Verb, desto + Komparativ + … + Verb.",
+    "tip": "je تجلب جملة تبعية (الفعل في الآخر)، وdesto تجلب الفعل في الآخر أيضاً. والترتيب: Je + … + Verb, desto + Komparativ + … + Verb.",
     "examples": [
      {
       "de": "Je länger die Lieferzeit, desto unzufriedener sind die Kunden.",
-      "ar": "بمقدار ما وقت التوصيل كيطول، العملاء كيكونو غير راضيين."
+      "ar": "بقدر ما يطول وقت التوصيل، يكون العملاء غير راضين."
      },
      {
       "de": "Der neue Anbieter ist günstiger als alle anderen.",
@@ -127,42 +127,42 @@
     {
      "who": "Chefin",
      "de": "Warum sind unsere Preise in diesem Jahr so stark gestiegen?",
-     "ar": "علاش الأثمان ديالنا طلعو بزاف هاد العام؟"
+     "ar": "لماذا ارتفعت أثماننا كثيراً هذا العام؟"
     },
     {
      "who": "Youssef",
      "de": "Weil die Nachfrage größer ist als das Angebot. Je knapper die Ware, desto höher der Preis.",
-     "ar": "حيت الطلب أكبر من العرض. بمقدار ما السلعة نادرة، الثمن كيطلع."
+     "ar": "لأن الطلب أكبر من العرض. بقدر ما تكون السلعة نادرة، يرتفع الثمن."
     },
     {
      "who": "Chefin",
      "de": "Und was macht die Konkurrenz?",
-     "ar": "وشنو كيدير المنافس؟"
+     "ar": "وماذا يفعل المنافس؟"
     },
     {
      "who": "Youssef",
      "de": "Sie verkauft billiger, aber mit längeren Lieferzeiten.",
-     "ar": "كيبع أرخص، ولكن بوقت توصيل أطول."
+     "ar": "تبيع أرخص، ولكن بوقت توصيل أطول."
     },
     {
      "who": "Chefin",
      "de": "Also ist unser Vorteil die Geschwindigkeit?",
-     "ar": "إذن الميزة ديالنا هي السرعة؟"
+     "ar": "إذن ميزتنا هي السرعة؟"
     },
     {
      "who": "Youssef",
      "de": "Genau. Das ist unser stärkstes Argument im Wettbewerb.",
-     "ar": "بالضبط. هادي أقوى حجة عندنا فالمنافسة."
+     "ar": "بالضبط. هذه أقوى حجة عندنا في المنافسة."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Wenn die Nachfrage steigt und das Angebot gleich bleibt, steigen die Preise.» شنو كيوقع إلا طلب الناس كثر والعرض ما تبدلش؟",
+     "q": "اقرأ: «…» ماذا يحدث إذا كثر طلب الناس ولم يتغير العرض؟",
      "opts": [
-      "الأثمان كتطلع",
+      "الأثمان ترتفع",
       "الأثمان كتنقص",
-      "ما كيوقع والو"
+      "لا يحدث شيء"
      ],
      "a": 0,
      "why": "النص: steigen die Preise."
@@ -203,7 +203,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: علاش الأثمان طلعو؟",
+     "q": "اسمع: لماذا ارتفعت الأثمان؟",
      "say": "Weil die Nachfrage größer ist als das Angebot.",
      "opts": [
       "الطلب أكبر من العرض",
@@ -228,7 +228,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى der Gewinn؟",
+     "q": "ما معنى der Gewinn؟",
      "opts": [
       "الربح",
       "الخسارة",
@@ -266,14 +266,14 @@
      "ar": "التضخم",
      "pl": "die Inflationen",
      "ex": "Die Inflation lag im letzten Jahr bei drei Prozent.",
-     "exAr": "التضخم كان ثلاثة فالمائة العام اللي فات."
+     "exAr": "بلغ التضخم ثلاثة في المائة العام الماضي."
     },
     {
      "de": "der Kredit",
      "ar": "القرض",
      "pl": "die Kredite",
      "ex": "Für die Wohnung braucht sie einen Kredit.",
-     "exAr": "باش تشري الدار، خاصها قرض."
+     "exAr": "لتشتري المنزل، تحتاج إلى قرض."
     },
     {
      "de": "die Schulden",
@@ -294,33 +294,33 @@
      "ar": "العملة",
      "pl": "die Währungen",
      "ex": "Der Kurs der Währung schwankt stark.",
-     "exAr": "سعر العملة كيتذبذب بزاف."
+     "exAr": "سعر العملة يتذبذب كثيراً."
     },
     {
      "de": "ausgeben",
      "ar": "يصرف",
      "pl": "",
      "ex": "Sie gibt jeden Monat mehr aus, als sie verdient.",
-     "exAr": "كتصرف كل شهر أكثر من اللي كتربح."
+     "exAr": "تصرف كل شهر أكثر مما تربح."
     },
     {
      "de": "das Einkommen",
      "ar": "المدخول",
      "pl": "die Einkommen",
      "ex": "Das Einkommen reicht für die Miete nicht.",
-     "exAr": "المدخول ما يكفيش للكري."
+     "exAr": "المدخول لا يكفي للإيجار."
     },
     {
      "de": "sparen",
      "ar": "يوفر، يقتصد",
      "pl": "",
      "ex": "Wegen der Inflation sparen die Leute mehr.",
-     "exAr": "بسبب التضخم، الناس كتوفرو أكثر."
+     "exAr": "بسبب التضخم، يوفر الناس أكثر."
     }
    ],
    "grammar": {
     "title": "حروف الجر مع Genitiv",
-    "body": "فالأسلوب الرسمي والاقتصادي، كتستعمل wegen وtrotz وwährend وaufgrund وangesichts مع Genitiv. هاد الشي كيخلي الجملة دقيقة وقصيرة.",
+    "body": "في الأسلوب الرسمي والاقتصادي، تستعمل wegen وtrotz وwährend وaufgrund وangesichts مع Genitiv. وهذا يجعل الجملة دقيقة وقصيرة.",
     "table": {
      "cols": [
       "الحرف",
@@ -360,7 +360,7 @@
       ]
      ]
     },
-    "tip": "فالكلام اليومي، wegen كتجي بزاف مع Dativ: «wegen dem Wetter». ولكن فالمكتوب الرسمي، Genitiv هو الصحيح: «wegen des Wetters». فامتحان B2 استعمل Genitiv.",
+    "tip": "في الكلام اليومي، تأتي wegen كثيراً مع Dativ: «wegen dem Wetter». ولكن في المكتوب الرسمي، Genitiv هو الصحيح: «wegen des Wetters». وفي امتحان B2 استعمل Genitiv.",
     "examples": [
      {
       "de": "Aufgrund der gestiegenen Zinsen sind Kredite teurer geworden.",
@@ -376,42 +376,42 @@
     {
      "who": "Kollege",
      "de": "Hast du gelesen, dass die Inflation wieder steigt?",
-     "ar": "قريتي بلي التضخم عاود طلع؟"
+     "ar": "قرأت أن التضخم ارتفع مرة أخرى؟"
     },
     {
      "who": "Youssef",
      "de": "Ja. Wegen der höheren Energiepreise wird alles teurer.",
-     "ar": "إيه. بسبب غلاء الطاقة، كلشي كيولي غالي."
+     "ar": "نعم. بسبب غلاء الطاقة، كل شيء يصبح غالياً."
     },
     {
      "who": "Kollege",
      "de": "Und trotz der hohen Zinsen nehmen die Leute weiter Kredite auf.",
-     "ar": "ورغم الفوائد العالية، الناس مازال كياخدو قروض."
+     "ar": "ورغم الفوائد العالية، لا يزال الناس يأخذون قروضاً."
     },
     {
      "who": "Youssef",
      "de": "Das verstehe ich nicht. Angesichts dieser Zinsen sollte man sparen, nicht leihen.",
-     "ar": "ما فهمتش. فضوء هاد الفوائد، خاص الواحد يوفر ماشي يقترض."
+     "ar": "لم أفهم. في ضوء هذه الفوائد، على المرء أن يوفر لا أن يقترض."
     },
     {
      "who": "Kollege",
      "de": "Viele haben aber keine Wahl: Die Mieten fressen das halbe Einkommen.",
-     "ar": "ولكن بزاف ما عندهمش خيار: الكري كياكل نص المدخول."
+     "ar": "ولكن كثيرين ليس عندهم خيار: الإيجار يأكل نصف المدخول."
     },
     {
      "who": "Youssef",
      "de": "Dann ist das Problem nicht der Kredit, sondern das Einkommen.",
-     "ar": "إذن المشكل ماشي القرض، المشكل هو المدخول."
+     "ar": "إذن المشكل ليس القرض، المشكل هو المدخول."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Die Zentralbank erhöht die Zinsen, um die Inflation zu bremsen. Für Kreditnehmer wird es dadurch teurer.» شنو كتوقع رفع الفوائد؟",
+     "q": "اقرأ: «…» ماذا تتوقع من رفع الفوائد؟",
      "opts": [
-      "القروض كتولي أغلى",
-      "القروض كتولي أرخص",
-      "التضخم كيزيد"
+      "القروض تصبح أغلى",
+      "القروض تصبح أرخص",
+      "التضخم يزيد"
      ],
      "a": 0,
      "why": "für Kreditnehmer wird es teurer."
@@ -448,11 +448,11 @@
      "type": "fill",
      "q": "Sie gibt jeden Monat mehr ___, als sie verdient. (ausgeben, 3. Person Singular)",
      "a": "aus",
-     "why": "الفعل ausgeben كيتفرق: gibt … aus."
+     "why": "الفعل … ينفصل: … … …"
     },
     {
      "type": "listen",
-     "q": "سمع: شنو المشكل الحقيقي حسب المتكلم؟",
+     "q": "اسمع: ما المشكلة الحقيقية حسب المتكلم؟",
      "say": "Das Problem ist nicht der Kredit, sondern das Einkommen.",
      "opts": [
       "المدخول",
@@ -477,7 +477,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى die Schulden؟",
+     "q": "ما معنى die Schulden؟",
      "opts": [
       "الديون",
       "المداخيل",
@@ -488,7 +488,7 @@
     },
     {
      "type": "mcq",
-     "q": "أي حرف كياخد Genitiv؟",
+     "q": "أي حرف يأخذ Genitiv؟",
      "opts": [
       "aufgrund",
       "mit",
@@ -505,9 +505,9 @@
    "de": "Konsum",
    "minutes": 18,
    "goals": [
-    "تناقش سلوك المستهلك والإشهار",
-    "تستعمل Funktionsverbgefüge بحال «in Frage stellen»",
-    "تكتب شكاية قصيرة بلا أخطاء فالأسلوب"
+    "تناقش سلوك المستهلك والإعلان",
+    "تستعمل Funktionsverbgefüge مثل «in Frage stellen»",
+    "تكتب شكاية قصيرة دون أخطاء في الأسلوب"
    ],
    "vocab": [
     {
@@ -515,28 +515,28 @@
      "ar": "الاستهلاك",
      "pl": "",
      "ex": "Der Konsum von Fleisch ist leicht gesunken.",
-     "exAr": "استهلاك اللحم نقص شوية."
+     "exAr": "انخفض استهلاك اللحم قليلاً."
     },
     {
      "de": "der Verbraucher",
      "ar": "المستهلك",
      "pl": "die Verbraucher",
      "ex": "Die Verbraucher fordern klarere Angaben.",
-     "exAr": "المستهلكين كيطلبو معلومات أوضح."
+     "exAr": "المستهلكون يطلبون معلومات أوضح."
     },
     {
      "de": "der Rabatt",
      "ar": "التخفيض",
      "pl": "die Rabatte",
      "ex": "Der Rabatt gilt nur für Mitglieder.",
-     "exAr": "التخفيض غير للأعضاء."
+     "exAr": "التخفيض للأعضاء فقط."
     },
     {
      "de": "die Werbung",
      "ar": "الإشهار",
      "pl": "die Werbungen",
      "ex": "Die Werbung verspricht mehr, als sie hält.",
-     "exAr": "الإشهار كيوعد أكثر من اللي كيعطي."
+     "exAr": "الإعلان يعد بأكثر مما يعطي."
     },
     {
      "de": "nachhaltig",
@@ -550,7 +550,7 @@
      "ar": "يرمي",
      "pl": "",
      "ex": "Wir werfen zu viel Essen weg.",
-     "exAr": "كنرمو بزاف من الماكلة."
+     "exAr": "نرمي كثيراً من الطعام."
     },
     {
      "de": "die Verpackung",
@@ -564,12 +564,12 @@
      "ar": "الشكاية",
      "pl": "die Reklamationen",
      "ex": "Die Reklamation wurde sofort bearbeitet.",
-     "exAr": "الشكاية تعالجت دغيا."
+     "exAr": "تمت معالجة الشكوى فوراً."
     }
    ],
    "grammar": {
     "title": "Funktionsverbgefüge: اسم + فعل",
-    "body": "فالأسلوب الرسمي، كتستعمل تركيب «اسم + فعل» بدل الفعل بوحدو: «eine Entscheidung treffen» بدل «entscheiden». هاد الشي كيتسمى Funktionsverbgefüge، وكيعطي النص نبرة مهنية.",
+    "body": "في الأسلوب الرسمي، تستعمل تركيب «اسم + فعل» بدل الفعل وحده: «eine Entscheidung treffen» بدل «entscheiden». وهذا يسمى Funktionsverbgefüge، ويعطي النص نبرة مهنية.",
     "table": {
      "cols": [
       "التركيب",
@@ -609,15 +609,15 @@
       ]
      ]
     },
-    "tip": "الفعل فهاد التركيب ضعيف فالمعنى (treffen, üben, nehmen)، والاسم هو اللي كيحمل المعنى. فالشكاية الرسمية كيخليو الجملة محترمة وقصيرة.",
+    "tip": "الفعل في هذا التركيب ضعيف في المعنى (treffen, üben, nehmen)، والاسم هو الذي يحمل المعنى. وفي الشكاية الرسمية يجعلون الجملة محترمة وقصيرة.",
     "examples": [
      {
       "de": "Ich möchte auf Ihre Anzeige Bezug nehmen.",
-      "ar": "بغيت نشير للإعلان ديالكم."
+      "ar": "أريد أن أشير إلى إعلانكم."
      },
      {
       "de": "Die Verpackung war beschädigt, deshalb stelle ich die Qualität in Frage.",
-      "ar": "التغليف كان مخسر، لهذا كنشكك فالجودة."
+      "ar": "كان التغليف تالفاً، لهذا أشك في الجودة."
      }
     ]
    },
@@ -625,45 +625,45 @@
     {
      "who": "Kundin",
      "de": "Ich möchte mich über die Lieferung beschweren.",
-     "ar": "بغيت نشكي على التوصيل."
+     "ar": "أريد الشكوى من التوصيل."
     },
     {
      "who": "Youssef",
      "de": "Das tut mir leid. Möchten Sie eine Reklamation schriftlich einreichen?",
-     "ar": "سمح ليا. واش بغيتي تقدمي شكاية كتابياً؟"
+     "ar": "عذراً. هل تريدين تقديم شكاية كتابياً؟"
     },
     {
      "who": "Kundin",
      "de": "Ja. Die Verpackung war beschädigt, und die Ware funktioniert nicht.",
-     "ar": "إيه. التغليف كان مخسر، والسلعة ما كتخدمش."
+     "ar": "نعم. التغليف كان تالفاً، والسلعة لا تعمل."
     },
     {
      "who": "Youssef",
      "de": "Wir nehmen die Ware zurück und stellen Ihnen ein Ersatzgerät zur Verfügung.",
-     "ar": "غادي نرجعو السلعة ونحطو رهن إشارتك جهاز بديل."
+     "ar": "سنرجع السلعة ونضع تحت تصرفك جهازاً بديلاً."
     },
     {
      "who": "Kundin",
      "de": "Und wer übernimmt die Versandkosten?",
-     "ar": "وشكون كيخلص مصاريف الإرسال؟"
+     "ar": "ومن يدفع مصاريف الإرسال؟"
     },
     {
      "who": "Youssef",
      "de": "In diesem Fall übernehmen wir die Kosten. Wir treffen hier eine Ausnahme.",
-     "ar": "فهاد الحالة حنا كنخلصو. هنا كنديرو استثناء."
+     "ar": "في هذه الحالة نحن ندفع. هنا نقوم باستثناء."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Werbung weckt Bedürfnisse, die wir vorher nicht hatten.» شنو كتقول الجملة على الإشهار؟",
+     "q": "اقرأ: «…» ماذا تقول الجملة عن الإشهار؟",
      "opts": [
-      "كيخلق حوايج محتاجينها من قبل",
-      "كيعطينا معلومات صحيحة",
-      "كيخفض الأثمان"
+      "يخلق أشياء نحتاجها مسبقاً",
+      "يعطينا معلومات صحيحة",
+      "يخفض الأثمان"
      ],
      "a": 0,
-     "why": "weckt Bedürfnisse = كيوقظ حاجات جديدة."
+     "why": "… = يوقظ حاجات جديدة."
     },
     {
      "type": "mcq",
@@ -701,12 +701,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو غادي تدير الشركة؟",
+     "q": "اسمع: ماذا ستفعل الشركة؟",
      "say": "Wir nehmen die Ware zurück und stellen Ihnen ein Ersatzgerät zur Verfügung.",
      "opts": [
       "ترجع السلعة وتعطي جهاز بديل",
-      "كتخلص غرامة",
-      "كتسد المحل"
+      "تُدفع غرامة",
+      "تسد المحل"
      ],
      "a": 0,
      "why": "zurücknehmen + Ersatzgerät zur Verfügung stellen."
@@ -726,7 +726,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى nachhaltig؟",
+     "q": "ما معنى nachhaltig؟",
      "opts": [
       "مستدام",
       "رخيص",

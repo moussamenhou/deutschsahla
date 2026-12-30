@@ -7,9 +7,9 @@
    "de": "Die Ausbildung",
    "minutes": 17,
    "goals": [
-    "تفهم عقد التكوين والشروط ديالو",
+    "تفهم عقد التكوين وشروطه",
     "تحكي على هدفك المهني بجمل واضحة",
-    "تستعمل Infinitiv mit zu فالكلام على النية"
+    "تستعمل Infinitiv mit zu في الكلام عن النية"
    ],
    "vocab": [
     {
@@ -17,61 +17,61 @@
      "ar": "التكوين المهني",
      "pl": "die Ausbildungen",
      "ex": "Ich mache eine Ausbildung als Elektriker.",
-     "exAr": "كندير تكوين مهني ككهربائي."
+     "exAr": "أقوم بتكوين مهني ككهربائي."
     },
     {
      "de": "der Ausbildungsplatz",
      "ar": "مقعد التكوين",
      "pl": "die Ausbildungsplätze",
      "ex": "Ich suche einen Ausbildungsplatz in Köln.",
-     "exAr": "كنقلب على مقعد تكوين فكولونيا."
+     "exAr": "أبحث عن مقعد تكوين في كولونيا."
     },
     {
      "de": "das Praktikum",
      "ar": "التدريب",
      "pl": "die Praktika",
      "ex": "Ich habe ein dreimonatiges Praktikum gemacht.",
-     "exAr": "درت تدريب ديال ثلاثة أشهر."
+     "exAr": "قمت بتدريب لمدة ثلاثة أشهر."
     },
     {
      "de": "der Abschluss",
      "ar": "الشهادة / التخرج",
      "pl": "die Abschlüsse",
      "ex": "Ich habe einen Abschluss in Elektrotechnik.",
-     "exAr": "عندي شهادة فالكهروتقنية."
+     "exAr": "عندي شهادة في الكهروتقنية."
     },
     {
      "de": "die Bewerbungsfrist",
      "ar": "آخر أجل للترشيح",
      "pl": "die Bewerbungsfristen",
      "ex": "Die Bewerbungsfrist endet am 31. Mai.",
-     "exAr": "آخر أجل للترشيح كيسالي ف31 ماي."
+     "exAr": "آخر أجل للترشيح ينتهي في 31 مايو."
     },
     {
      "de": "der Betrieb",
      "ar": "المؤسسة / الشركة",
      "pl": "die Betriebe",
      "ex": "Der Betrieb bildet zehn Jugendliche aus.",
-     "exAr": "المؤسسة كتكوّن عشرة ديال الشباب."
+     "exAr": "المؤسسة تكوّن عشرة شباب."
     },
     {
      "de": "die Vergütung",
      "ar": "تعويض التكوين",
      "pl": "die Vergütungen",
      "ex": "Die Vergütung im ersten Jahr ist niedrig.",
-     "exAr": "التعويض فالعام الأول قليل."
+     "exAr": "التعويض في العام الأول قليل."
     },
     {
      "de": "sich entscheiden",
      "ar": "يقرر",
      "pl": "",
      "ex": "Ich habe mich für eine Ausbildung im Handwerk entschieden.",
-     "exAr": "قررت ندير تكوين فالصناعة التقليدية."
+     "exAr": "قررت أن أقوم بتكوين في الصناعة التقليدية."
     }
    ],
    "grammar": {
     "title": "Infinitiv mit zu — النية والهدف",
-    "body": "الأفعال اللي كتعبر على النية كتاخد zu + المصدر فآخر الجملة: Ich hoffe, den Platz zu bekommen. مع الأفعال المنفصلة، zu كتدخل وسط الفعل: anzufangen.",
+    "body": "الأفعال التي تعبر عن النية تأخذ zu + المصدر في آخر الجملة: Ich hoffe, den Platz zu bekommen. ومع الأفعال المنفصلة، تدخل zu وسط الفعل: anzufangen.",
     "table": {
      "cols": [
       "الحالة",
@@ -87,24 +87,24 @@
       [
        "مع um … zu (هدف)",
        "Ich lerne Deutsch, um die Prüfung zu bestehen.",
-       "الفاعل واحد فالجملتين"
+       "الفاعل واحد في الجملتين"
       ],
       [
        "الأفعال المنفصلة",
        "Ich fange an, Deutsch zu lernen.",
-       "zu كتدخل وسط الفعل: an-zu-fangen"
+       "zu تدخل وسط الفعل: an-zu-fangen"
       ]
      ]
     },
-    "tip": "مع modal verbs ما كاينش zu: Ich muss lernen، ماشي Ich muss zu lernen.",
+    "tip": "مع modal verbs لا يوجد zu: Ich muss lernen، لا Ich muss zu lernen.",
     "examples": [
      {
       "de": "Ich hoffe, eine gute Stelle zu finden.",
-      "ar": "كنتمنى نلقى وظيفة مزيانة."
+      "ar": "أتمنى أن أجد وظيفة جيدة."
      },
      {
       "de": "Es ist wichtig, früh zu bewerben.",
-      "ar": "مهم تعرض الطلب بكري."
+      "ar": "مهم تعرض الطلب مبكراً."
      }
     ]
    },
@@ -112,32 +112,32 @@
     {
      "who": "Herr Aydin",
      "de": "Sie möchten eine Ausbildung machen. Welcher Bereich interessiert Sie?",
-     "ar": "بغيتي تدير تكوين مهني. أشمن مجال كيهمك؟"
+     "ar": "تريد أن تقوم بتكوين مهني. أي مجال يهمك؟"
     },
     {
      "who": "Youssef",
      "de": "Ich habe zwei Jahre im Lager gearbeitet. Ich möchte eine Ausbildung als Lagerlogistiker machen.",
-     "ar": "خدمت عامين فالمخزن. بغيت ندير تكوين فلوجيستيك المخازن."
+     "ar": "عملت عامين في المستودع. أريد القيام بتكوين في لوجستيك المخازن."
     },
     {
      "who": "Herr Aydin",
      "de": "Gut. Haben Sie einen Schulabschluss? Und wann endet Ihre Bewerbungsfrist?",
-     "ar": "مزيان. واش عندك شهادة مدرسية؟ وإيمتى كيسالي آخر أجل؟"
+     "ar": "جيد. هل عندك شهادة مدرسية؟ ومتى ينتهي آخر أجل؟"
     },
     {
      "who": "Youssef",
      "de": "Ich habe einen Abschluss. Die Frist endet im Juni, deshalb muss ich jetzt bewerben.",
-     "ar": "عندي شهادة. الأجل كيسالي فيونيو، لهذا خاصني نقدم دابا."
+     "ar": "عندي شهادة. الأجل ينتهي في يونيو، لهذا عليّ أن أتقدم الآن."
     },
     {
      "who": "Herr Aydin",
      "de": "Ich empfehle Ihnen, vorher ein Praktikum zu machen. So haben Sie bessere Chancen.",
-     "ar": "كننصحك تدير تدريب قبل. هكا تكون عندك حظوظ أكثر."
+     "ar": "أنصحك بالقيام بتدريب قبل. هكذا تكون عندك حظوظ أكثر."
     },
     {
      "who": "Youssef",
      "de": "Gute Idee. Ich versuche, nächste Woche drei Bewerbungen zu schreiben.",
-     "ar": "فكرة مزيانة. غادي نحاول نكتب ثلاثة طلبات الأسبوع الجاي."
+     "ar": "فكرة جيدة. سأحاول كتابة ثلاثة طلبات الأسبوع القادم."
     }
    ],
    "exercises": [
@@ -177,7 +177,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: المستشار نصحو يدير تدريب قبل ما يقدم. واش هادشي صحيح؟",
+     "q": "اسمع: المستشار نصحه بأن يجري تدريباً قبل أن يقدم. هل هذا صحيح؟",
      "say": "Sie sollten vor der Bewerbung ein Praktikum machen.",
      "opts": [
       "richtig",
@@ -188,14 +188,14 @@
     },
     {
      "type": "mcq",
-     "q": "Die Vergütung im ersten Ausbildungsjahr ist oft niedrig. — شنو كتعني Vergütung؟",
+     "q": "Die Vergütung im ersten Ausbildungsjahr ist oft niedrig. — ما تعني Vergütung؟",
      "opts": [
-      "الأجر اللي كياخد المتدرب",
+      "الأجر الذي يأخذه المتدرب",
       "ثمن التكوين",
       "مدة التكوين"
      ],
      "a": 0,
-     "why": "Vergütung = الأجر ديال المتدرب."
+     "why": "Vergütung = أجر المتدرب."
     }
    ],
    "quiz": [
@@ -223,7 +223,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني die Bewerbungsfrist؟",
+     "q": "ماذا يعني die Bewerbungsfrist؟",
      "opts": [
       "آخر أجل للترشيح",
       "وقت المقابلة",
@@ -240,7 +240,7 @@
    "de": "Lernen und Zeitplanung",
    "minutes": 17,
    "goals": [
-    "تحكي على طريقة التعلم ديالك",
+    "تحكي عن طريقة تعلمك",
     "تنظم وقتك وتحدد أهداف واقعية",
     "تفرّق بين damit و um … zu"
    ],
@@ -250,7 +250,7 @@
      "ar": "خطة التعلم",
      "pl": "die Lernpläne",
      "ex": "Mein Lernplan hat drei Ziele pro Woche.",
-     "exAr": "خطة التعلم ديالي فيها ثلاثة أهداف فالأسبوع."
+     "exAr": "خطة تعلمي فيها ثلاثة أهداف في الأسبوع."
     },
     {
      "de": "die Wiederholung",
@@ -264,47 +264,47 @@
      "ar": "يركز",
      "pl": "",
      "ex": "Ich kann mich morgens besser konzentrieren.",
-     "exAr": "كنقدر نركز أكثر فالصباح."
+     "exAr": "أستطيع التركيز أكثر في الصباح."
     },
     {
      "de": "die Pause",
      "ar": "الراحة",
      "pl": "die Pausen",
      "ex": "Nach 25 Minuten brauche ich eine kurze Pause.",
-     "exAr": "من بعد 25 دقيقة كنحتاج راحة قصيرة."
+     "exAr": "بعد 25 دقيقة أحتاج استراحة قصيرة."
     },
     {
      "de": "das Ziel",
      "ar": "الهدف",
      "pl": "die Ziele",
      "ex": "Mein Ziel ist die Prüfung im März.",
-     "exAr": "الهدف ديالي هو الامتحان فمارس."
+     "exAr": "هدفي هو الامتحان في مارس."
     },
     {
      "de": "der Fortschritt",
      "ar": "التقدم",
      "pl": "die Fortschritte",
      "ex": "Ich sehe jede Woche einen kleinen Fortschritt.",
-     "exAr": "كنشوف تقدم صغير كل أسبوع."
+     "exAr": "أرى تقدماً صغيراً كل أسبوع."
     },
     {
      "de": "das Gedächtnis",
      "ar": "الذاكرة",
      "pl": "",
      "ex": "Karteikarten helfen dem Gedächtnis.",
-     "exAr": "البطاقات كتعاون الذاكرة."
+     "exAr": "البطاقات تساعد الذاكرة."
     },
     {
      "de": "motiviert",
      "ar": "متحفز",
      "pl": "",
      "ex": "Ich bin motiviert, weil ich die Prüfung brauche.",
-     "exAr": "أنا متحفز حيت محتاج الامتحان."
+     "exAr": "أنا متحمس لأنني أحتاج الامتحان."
     }
    ],
    "grammar": {
     "title": "damit ولا um … zu؟",
-    "body": "إلا كان الفاعل واحد فالجملتين، كنستعملو um … zu + Infinitiv. إلا كان الفاعل مختالف، كنستعملو damit + جملة ثانوية. الفعل فجملة damit كيمشي لآخرها.",
+    "body": "إذا كان الفاعل واحداً في الجملتين، نستعمل um … zu + Infinitiv. وإذا كان الفاعل مختلفاً، نستعمل damit + جملة ثانوية. والفعل في جملة damit يذهب إلى آخرها.",
     "table": {
      "cols": [
       "التركيب",
@@ -324,20 +324,20 @@
       ],
       [
        "dass",
-       "معلومة، ماشي هدف",
+       "معلومة، لا هدف",
        "Ich hoffe, dass du mitkommst."
       ]
      ]
     },
-    "tip": "إلا حيّرتك، سول راسك: شكون كيدير الفعل فالجملة الثانية؟ إلا كان هو نفسه، um … zu هي الأسهل والأصح.",
+    "tip": "إذا حيّرك الأمر، فاسأل نفسك: من يفعل الفعل في الجملة الثانية؟ إذا كان هو نفسه، فـum … zu هي الأسهل والأصح.",
     "examples": [
      {
       "de": "Ich wiederhole die Wörter, um sie nicht zu vergessen.",
-      "ar": "كنعاود الكلمات باش ما ننساهاش."
+      "ar": "أعيد الكلمات حتى لا أنساها."
      },
      {
       "de": "Ich spreche langsam, damit du mich verstehst.",
-      "ar": "كنهدر بالشوية باش تفهمني."
+      "ar": "أتحدث ببطء حتى تفهمني."
      }
     ]
    },
@@ -345,45 +345,45 @@
     {
      "who": "Salma",
      "de": "Wie bereitest du dich auf die Prüfung vor?",
-     "ar": "كيفاش كتحضر للامتحان؟"
+     "ar": "كيف تحضر للامتحان؟"
     },
     {
      "who": "Youssef",
      "de": "Ich lerne jeden Tag eine Stunde, damit ich nicht alles am Ende machen muss.",
-     "ar": "كنقرا ساعة كل نهار باش ما نضطرش ندير كلشي فالأخير."
+     "ar": "أدرس ساعة كل يوم حتى لا أضطر إلى فعل كل شيء في الآخر."
     },
     {
      "who": "Salma",
      "de": "Und wie wiederholst du die Wörter?",
-     "ar": "وكيفاش كتعاود الكلمات؟"
+     "ar": "وكيف تعيد الكلمات؟"
     },
     {
      "who": "Youssef",
      "de": "Mit Karteikarten. Ich wiederhole die alten Wörter, um sie nicht zu vergessen.",
-     "ar": "بالبطاقات. كنعاود الكلمات القديمة باش ما ننساهاش."
+     "ar": "بالبطاقات. أعيد الكلمات القديمة حتى لا أنساها."
     },
     {
      "who": "Salma",
      "de": "Ich kann mich abends nicht konzentrieren. Was machst du?",
-     "ar": "أنا ما كنقدرش نركز بالليل. نتا شنو كتدير؟"
+     "ar": "لا أستطيع التركيز في الليل. ماذا تفعل أنت؟"
     },
     {
      "who": "Youssef",
      "de": "Ich lerne morgens, damit mein Kopf frisch ist. Und ich mache nach 25 Minuten eine Pause.",
-     "ar": "كنقرا فالصباح باش يكون راسي فريش. وكناخد راحة من بعد 25 دقيقة."
+     "ar": "أدرس في الصباح حتى يكون رأسي صافياً. وآخذ استراحة بعد 25 دقيقة."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Ich stehe um sechs auf, lerne zwei Stunden Deutsch und arbeite danach. Am Abend wiederhole ich nur die Wörter, damit ich nicht müde werde. — علاش كيعاود غير الكلمات بالليل؟",
+     "q": "Ich stehe um sechs auf, lerne zwei Stunden Deutsch und arbeite danach. Am Abend wiederhole ich nur die Wörter, damit ich nicht müde werde. — لماذا يعيد الكلمات فقط في الليل؟",
      "opts": [
-      "باش ما يتعبش",
-      "باش ما ينساش",
-      "باش يخدم"
+      "لكي لا يتعب",
+      "لكي لا ينسى",
+      "ليعمل"
      ],
      "a": 0,
-     "why": "damit ich nicht müde werde = باش ما نعياوش."
+     "why": "… = لكي لا نتعب."
     },
     {
      "type": "fill",
@@ -410,7 +410,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: كيدير راحة قصيرة من بعد 25 دقيقة. واش هادشي صحيح؟",
+     "q": "اسمع: يأخذ راحة قصيرة بعد 25 دقيقة. هل هذا صحيح؟",
      "say": "Nach fünfundzwanzig Minuten mache ich eine kurze Pause.",
      "opts": [
       "richtig",
@@ -421,11 +421,11 @@
     },
     {
      "type": "mcq",
-     "q": "Wiederholung ist wichtiger als neuer Stoff. — شنو معنى الجملة؟",
+     "q": "Wiederholung ist wichtiger als neuer Stoff. — ما معنى الجملة؟",
      "opts": [
       "المراجعة أهم من المحتوى الجديد",
       "المحتوى الجديد أهم من المراجعة",
-      "المراجعة ما كتنفعش"
+      "المراجعة لا تنفع"
      ],
      "a": 0,
      "why": "wichtiger als = أهم من، der Stoff = المحتوى."
@@ -456,7 +456,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني der Fortschritt؟",
+     "q": "ماذا يعني der Fortschritt؟",
      "opts": [
       "التقدم",
       "الراحة",

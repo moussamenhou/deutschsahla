@@ -17,60 +17,60 @@
      "ar": "محطة القطار",
      "pl": "die Bahnhöfe",
      "ex": "Der Bahnhof ist im Zentrum.",
-     "exAr": "المحطة فالوسط."
+     "exAr": "محطة القطار في الوسط."
     },
     {
      "de": "der Zug",
      "ar": "القطار/الطرين",
      "pl": "die Züge",
      "ex": "Der Zug fährt um acht.",
-     "exAr": "الطرين كيمشي فالثمانية."
+     "exAr": "القطار ينطلق في الثامنة."
     },
     {
      "de": "der Bus",
      "ar": "الباص",
      "pl": "die Busse",
      "ex": "Der Bus kommt in fünf Minuten.",
-     "exAr": "الباص كيجي فعشر دقايق."
+     "exAr": "الحافلة تصل بعد عشر دقائق."
     },
     {
      "de": "die Fahrkarte",
      "ar": "التذكرة",
      "pl": "die Fahrkarten",
      "ex": "Eine Fahrkarte nach Bonn, bitte.",
-     "exAr": "تذكرة لبون، عافاك."
+     "exAr": "تذكرة إلى بون، من فضلك."
     },
     {
      "de": "umsteigen",
      "ar": "يبدل الطرين/الباص",
      "pl": "",
      "ex": "Du musst in Köln umsteigen.",
-     "exAr": "خاصك تبدل فكولونيا."
+     "exAr": "عليك التبديل في كولونيا."
     },
     {
      "de": "die Haltestelle",
      "ar": "المحطة (باص)",
      "pl": "die Haltestellen",
      "ex": "Die Haltestelle ist dort.",
-     "exAr": "المحطة تما."
+     "exAr": "الموقف هناك."
     },
     {
      "de": "fahren",
      "ar": "يمشي (بمركبة)",
      "pl": "",
      "ex": "Ich fahre mit dem Zug.",
-     "exAr": "كنمشي بالطرين."
+     "exAr": "أذهب بالقطار."
     },
     {
      "de": "zu Fuß",
      "ar": "على رجليه",
      "pl": "",
      "ex": "Ich gehe zu Fuß.",
-     "exAr": "كنمشي على رجليا."
+     "exAr": "أذهب على قدمي."
     }
    ],
    "grammar": {
-    "title": "mit + Dativ: كيفاش كتمشي",
+    "title": "mit + Dativ: كيف تسير",
     "body": "mit dem Bus، mit der Bahn، mit dem Fahrrad. الرجل: zu Fuß. أما السيارة: mit dem Auto.",
     "table": {
      "cols": [
@@ -96,15 +96,15 @@
       ]
      ]
     },
-    "tip": "فالـ Dativ: der → dem، die → der، das → dem. نفس الشي بعد in، auf، bei.",
+    "tip": "في الـDativ: der → dem، die → der، das → dem. والشيء نفسه بعد in، auf، bei.",
     "examples": [
      {
       "de": "Ich fahre mit dem Bus zur Arbeit.",
-      "ar": "كنمشي بالباص للخدمة."
+      "ar": "أذهب بالحافلة إلى العمل."
      },
      {
       "de": "Der Zug hat zwanzig Minuten Verspätung.",
-      "ar": "الطرين عندو عشرين دقيقة تأخير."
+      "ar": "الطرين لديه عشرين دقيقة تأخير."
      }
     ]
    },
@@ -112,7 +112,7 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wann fährt der nächste Zug nach Bonn?",
-     "ar": "العفو، إيمتى كيمشي الطرين الجاي لبون؟"
+     "ar": "عذراً، متى ينطلق القطار القادم إلى بون؟"
     },
     {
      "who": "Beamter",
@@ -122,17 +122,17 @@
     {
      "who": "Youssef",
      "de": "Muss ich umsteigen?",
-     "ar": "واش خاصني نبدل؟"
+     "ar": "هل عليّ أن أبدل؟"
     },
     {
      "who": "Beamter",
      "de": "Nein, der Zug fährt direkt.",
-     "ar": "لا، الطرين كيمشي مباشرة."
+     "ar": "لا، القطار يمشي مباشرة."
     },
     {
      "who": "Youssef",
      "de": "Und was kostet die Fahrkarte?",
-     "ar": "وبشحال التذكرة؟"
+     "ar": "وبكم التذكرة؟"
     },
     {
      "who": "Beamter",
@@ -177,7 +177,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت تذكرة لبون.",
+     "q": "رتّب: أريد تذكرة إلى بون.",
      "a": "Ich möchte eine Fahrkarte nach Bonn.",
      "why": ""
     },
@@ -221,9 +221,9 @@
      "type": "mcq",
      "q": "„Der Zug fährt direkt.“ =",
      "opts": [
-      "كيتأخر",
-      "كيمشي مباشرة",
-      "كيبدل"
+      "يتأخر",
+      "يذهب مباشرة",
+      "يبدل"
      ],
      "a": 1,
      "why": ""
@@ -238,7 +238,7 @@
    "goals": [
     "تسأل على الطريق",
     "تفهم الجواب (يمين/يسار/قريب)",
-    "تستعمل الأمر فالاتجاهات"
+    "تستعمل الأمر في الاتجاهات"
    ],
    "vocab": [
     {
@@ -267,28 +267,28 @@
      "ar": "التقاطع",
      "pl": "die Kreuzungen",
      "ex": "An der Kreuzung links.",
-     "exAr": "فالتقاطع على اليسار."
+     "exAr": "عند التقاطع إلى اليسار."
     },
     {
      "de": "die Straße",
      "ar": "الزنقة",
      "pl": "die Straßen",
      "ex": "Welche Straße ist das?",
-     "exAr": "أناي زنقة هادي؟"
+     "exAr": "أي شارع هذا؟"
     },
     {
      "de": "weit",
      "ar": "بعيد",
      "pl": "",
      "ex": "Ist es weit?",
-     "exAr": "واش بعيد؟"
+     "exAr": "هل هو بعيد؟"
     },
     {
      "de": "nah",
      "ar": "قريب",
      "pl": "",
      "ex": "Nein, ganz nah.",
-     "exAr": "لا، قريب بزاف."
+     "exAr": "لا، قريب جداً."
     },
     {
      "de": "abbiegen",
@@ -300,7 +300,7 @@
    ],
    "grammar": {
     "title": "السؤال على الطريق",
-    "body": "Wie komme ich zum Bahnhof? (كيفاش نوصل لمحطة القطار؟) الجواب كيبدا بالفعل فالأمر: Gehen Sie …، Nehmen Sie …",
+    "body": "Wie komme ich zum Bahnhof? (كيف أصل إلى محطة القطار؟) والجواب يبدأ بالفعل في الأمر: Gehen Sie …، Nehmen Sie …",
     "table": {
      "cols": [
       "السؤال",
@@ -325,11 +325,11 @@
     "examples": [
      {
       "de": "Wie komme ich zum Bahnhof?",
-      "ar": "كيفاش نوصل لمحطة القطار؟"
+      "ar": "كيف أصل إلى محطة القطار؟"
      },
      {
       "de": "Biegen Sie an der Kreuzung links ab.",
-      "ar": "لف على اليسار فالتقاطع."
+      "ar": "انعطف يساراً عند التقاطع."
      }
     ]
    },
@@ -337,7 +337,7 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wie komme ich zum Bürgeramt?",
-     "ar": "العفو، كيفاش نوصل لدار المواطن؟"
+     "ar": "عذراً، كيف أصل إلى دار المواطن؟"
     },
     {
      "who": "Passantin",
@@ -352,17 +352,17 @@
     {
      "who": "Passantin",
      "de": "An der Kreuzung rechts. Das Amt ist neben der Post.",
-     "ar": "فالتقاطع على اليمين. الإدارة حدى البوسطا."
+     "ar": "عند التقاطع إلى اليمين. الإدارة بجانب البريد."
     },
     {
      "who": "Youssef",
      "de": "Ist es weit?",
-     "ar": "واش بعيد؟"
+     "ar": "هل هو بعيد؟"
     },
     {
      "who": "Passantin",
      "de": "Nein, fünf Minuten zu Fuß.",
-     "ar": "لا، خمس دقايق على الرجلين."
+     "ar": "لا، خمس دقائق سيراً على القدمين."
     }
    ],
    "exercises": [
@@ -408,7 +408,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شحال من دقيقة؟",
+     "q": "اسمع واختر: كم دقيقة؟",
      "say": "Nein, fünf Minuten zu Fuß.",
      "opts": [
       "50",
@@ -422,7 +422,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "„zur“ كتستعمل مع:",
+     "q": "„zur“ تُستعمل مع:",
      "opts": [
       "المذكر",
       "الجمع",

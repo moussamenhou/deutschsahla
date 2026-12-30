@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "b2-m03-l1",
-   "title": "البحث العلمي: كيفاش كيتّعرف الشي",
+   "title": "البحث العلمي: كيف يُعرَّف الشيء",
    "de": "Forschung",
    "minutes": 18,
    "goals": [
     "تحكي على دراسة علمية بخطواتها: فرضية، عينة، نتيجة",
     "تفرّق بين Vorgangspassiv وZustandspassiv",
-    "تستعمل المبني للمجهول فالنصوص العلمية"
+    "تستعمل المبني للمجهول في النصوص العلمية"
    ],
    "vocab": [
     {
@@ -17,7 +17,7 @@
      "ar": "البحث العلمي",
      "pl": "",
      "ex": "Die Forschung zu diesem Thema steckt noch in den Anfängen.",
-     "exAr": "البحث فهاد الموضوع مازال فبدايتو."
+     "exAr": "البحث في هذا الموضوع لا يزال في بداياته."
     },
     {
      "de": "die Studie",
@@ -45,21 +45,21 @@
      "ar": "يثبت",
      "pl": "",
      "ex": "Ein einzelnes Beispiel beweist gar nichts.",
-     "exAr": "مثال واحد ما كيثبتش والو."
+     "exAr": "مثال واحد لا يثبت شيئاً."
     },
     {
      "de": "die Stichprobe",
      "ar": "العينة",
      "pl": "die Stichproben",
      "ex": "Die Stichprobe war zu klein für ein sicheres Ergebnis.",
-     "exAr": "العينة كانت صغيرة بزاف لنتيجة مؤكدة."
+     "exAr": "كانت العينة صغيرة جداً لنتيجة مؤكدة."
     },
     {
      "de": "zuverlässig",
      "ar": "موثوق",
      "pl": "",
      "ex": "Diese Quelle ist zuverlässig.",
-     "exAr": "هاد المصدر موثوق."
+     "exAr": "هذا المصدر موثوق."
     },
     {
      "de": "der Versuch",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "Vorgangspassiv وZustandspassiv",
-    "body": "فالألمانية كاين جوج أنواع ديال المبني للمجهول: واحد كيوصف العملية (Vorgang) وواحد كيوصف النتيجة (Zustand). الفرق غير فالفعل: werden ولا sein.",
+    "body": "في الألمانية نوعان من المبني للمجهول: أحدهما يصف العملية (Vorgang) والآخر يصف النتيجة (Zustand). والفرق في الفعل فقط: werden أو sein.",
     "table": {
      "cols": [
       "الصيغة",
@@ -82,12 +82,12 @@
       [
        "Vorgangspassiv",
        "werden + Partizip II",
-       "Die Daten werden ausgewertet. (العملية كتوقع دابا)"
+       "Die Daten werden ausgewertet. (العملية تجري الآن)"
       ],
       [
        "Zustandspassiv",
        "sein + Partizip II",
-       "Die Daten sind ausgewertet. (النتيجة كاينة)"
+       "Die Daten sind ausgewertet. (النتيجة موجودة)"
       ],
       [
        "Passiv Präteritum",
@@ -111,15 +111,15 @@
       ]
      ]
     },
-    "tip": "فالبحث، «wurde … veröffentlicht» كتعني النشر وقع، و«ist … veröffentlicht» كتعني النص كاين منشور دابا. الفرق صغير فالكلمات وكبير فالمعنى.",
+    "tip": "في البحث، «wurde … veröffentlicht» تعني أن النشر وقع، و«ist … veröffentlicht» تعني أن النص منشور الآن. والفرق صغير في الكلمات وكبير في المعنى.",
     "examples": [
      {
       "de": "Die Umfrage wurde von einem unabhängigen Institut durchgeführt.",
-      "ar": "الاستطلاع دار من طرف معهد مستقل."
+      "ar": "أُجري الاستطلاع من طرف معهد مستقل."
      },
      {
       "de": "Die Ergebnisse sind in der Zeitschrift veröffentlicht.",
-      "ar": "النتائج منشورة فالمجلة."
+      "ar": "النتائج منشورة في المجلة."
      }
     ]
    },
@@ -127,7 +127,7 @@
     {
      "who": "Dozent",
      "de": "Ihre Hypothese ist interessant. Wie wollen Sie sie prüfen?",
-     "ar": "الفرضية ديالك مثيرة. كيفاش بغيتي تفحصها؟"
+     "ar": "فرضيتك مثيرة. كيف تريد فحصها؟"
     },
     {
      "who": "Youssef",
@@ -137,35 +137,35 @@
     {
      "who": "Dozent",
      "de": "Und wenn die Ergebnisse nicht eindeutig sind?",
-     "ar": "وإلا كانت النتائج ماشي واضحة؟"
+     "ar": "وإذا كانت النتائج غير واضحة؟"
     },
     {
      "who": "Youssef",
      "de": "Dann wird der Versuch mit einer größeren Gruppe wiederholt.",
-     "ar": "إذن غادي تتعاود التجربة بمجموعة أكبر."
+     "ar": "إذن ستُعاد التجربة بمجموعة أكبر."
     },
     {
      "who": "Dozent",
      "de": "Gut. Wichtig ist, dass die Methode offen dokumentiert wird.",
-     "ar": "مزيان. المهم أن المنهج يتوثق بوضوح."
+     "ar": "جيد. المهم أن المنهج يوثق بوضوح."
     },
     {
      "who": "Youssef",
      "de": "Verstanden. Die Daten werden anonymisiert, bevor sie ausgewertet werden.",
-     "ar": "فهمت. المعطيات كتتحيّد منها الأسماء قبل ما تتراجع."
+     "ar": "فهمت. تُحذف الأسماء من المعطيات قبل مراجعتها."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Eine gute Studie beschreibt zuerst die Methode, dann die Ergebnisse. Wer die Methode nicht nennt, macht seine Ergebnisse angreifbar.» شنو كيخاص يكون فالأول؟",
+     "q": "اقرأ: «…» ما الذي ينبغي أن يكون أولاً؟",
      "opts": [
       "المنهج",
       "النتائج",
       "اسم الباحث"
      ],
      "a": 0,
-     "why": "النص كيقول: أولاً die Methode."
+     "why": "النص يقول: أولاً die Methode."
     },
     {
      "type": "mcq",
@@ -186,7 +186,7 @@
     },
     {
      "type": "mcq",
-     "q": "«Die Ergebnisse ___ in der Zeitschrift veröffentlicht.» — النشر وقع فالماضي، والنتيجة مازالة. أي صيغة كتوصف الحالة؟",
+     "q": "«Die Ergebnisse ___ in der Zeitschrift veröffentlicht.» — النشر وقع في الماضي، والنتيجة لا تزال. أي صيغة تصف الحالة؟",
      "opts": [
       "sind",
       "werden",
@@ -203,21 +203,21 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو وقع فالاستطلاع؟",
+     "q": "اسمع: ماذا حدث في الاستطلاع؟",
      "say": "Die Umfrage wurde von einem unabhängigen Institut durchgeführt.",
      "opts": [
-      "دار من طرف معهد مستقل",
-      "تبدل فالأخير",
+      "أُعد من طرف معهد مستقل",
+      "تبدل في الأخير",
       "تعاود من جديد"
      ],
      "a": 0,
-     "why": "wurde … durchgeführt = دار من طرف."
+     "why": "wurde … durchgeführt = أُنجز من طرف."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Die Daten ___ ausgewertet.» (العملية كتوقع دابا)",
+     "q": "«Die Daten ___ ausgewertet.» (العملية تقع الآن)",
      "opts": [
       "werden",
       "sind",
@@ -228,7 +228,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتسمّى الجملة اللي كتوصف النتيجة؟",
+     "q": "ما اسم الجملة التي تصف النتيجة؟",
      "opts": [
       "Vorgangspassiv",
       "Zustandspassiv",
@@ -258,7 +258,7 @@
    "goals": [
     "تحكي على الذكاء الاصطناعي بدقة: تعلم، معطيات، تحيز",
     "تستعمل Futur I وVermutungen (dürfte, müsste, könnte)",
-    "تفرّق بين التأكيد والتوقع فالنقاش"
+    "تفرق بين التأكيد والتوقع في النقاش"
    ],
    "vocab": [
     {
@@ -266,49 +266,49 @@
      "ar": "الذكاء الاصطناعي",
      "pl": "",
      "ex": "Künstliche Intelligenz ersetzt keine Ärzte, sie unterstützt sie.",
-     "exAr": "الذكاء الاصطناعي ما كيعوّضش الأطباء، كيعاونهم."
+     "exAr": "الذكاء الاصطناعي لا يعوض الأطباء، بل يساعدهم."
     },
     {
      "de": "der Algorithmus",
      "ar": "الخوارزمية",
      "pl": "die Algorithmen",
      "ex": "Der Algorithmus entscheidet, welche Beiträge man sieht.",
-     "exAr": "الخوارزمية هي اللي كتقرر شنو من المنشورات كتشوف."
+     "exAr": "الخوارزمية هي التي تقرر أي المنشورات ترى."
     },
     {
      "de": "die Datenmenge",
      "ar": "حجم المعطيات",
      "pl": "die Datenmengen",
      "ex": "Ohne große Datenmengen funktioniert das System nicht.",
-     "exAr": "بلا معطيات كثيرة، النظام ما كيخدمش."
+     "exAr": "بدون كمية كبيرة من المعطيات لا يعمل النظام."
     },
     {
      "de": "trainieren",
      "ar": "يدرّب",
      "pl": "",
      "ex": "Das Modell wird mit Millionen von Texten trainiert.",
-     "exAr": "الموديل كيتدرّب بملايين النصوص."
+     "exAr": "يُدرَّب النموذج بملايين النصوص."
     },
     {
      "de": "die Vorhersage",
      "ar": "التوقع",
      "pl": "die Vorhersagen",
      "ex": "Die Vorhersage lag diesmal daneben.",
-     "exAr": "التوقع هاد المرة غلط."
+     "exAr": "التوقع كان خاطئاً هذه المرة."
     },
     {
      "de": "die Verzerrung",
      "ar": "التحيز، التشويه",
      "pl": "die Verzerrungen",
      "ex": "Die Verzerrung entsteht durch einseitige Daten.",
-     "exAr": "التحيز كيجي من معطيات من جهة وحدة."
+     "exAr": "ينشأ التحيز من معطيات من جهة واحدة."
     },
     {
      "de": "ersetzen",
      "ar": "يعوّض",
      "pl": "",
      "ex": "Software kann keine Verantwortung übernehmen.",
-     "exAr": "السوفتوير ما يقدرش يتحمل المسؤولية."
+     "exAr": "البرمجيات لا يمكنها تحمل المسؤولية."
     },
     {
      "de": "der Fortschritt",
@@ -320,7 +320,7 @@
    ],
    "grammar": {
     "title": "Futur I والتوقع: dürfte, müsste, könnte",
-    "body": "باش تهدر على المستقبل كتستعمل werden + Infinitiv. وباش تعبّر على توقع بدرجات متفاوتة، كاينين أفعال ناقصة كتعطي شك: dürfte (غالباً)، müsste (منطقياً)، könnte (ممكن).",
+    "body": "للحديث عن المستقبل تستعمل werden + Infinitiv. وللتعبير عن توقع بدرجات متفاوتة، هناك أفعال ناقصة تعطي شكاً: dürfte (غالباً)، müsste (منطقياً)، könnte (ممكن).",
     "table": {
      "cols": [
       "الصيغة",
@@ -340,12 +340,12 @@
       ],
       [
        "müsste",
-       "منطقياً، إلا كان كلشي صحيح",
+       "منطقياً، إذا كان كل شيء صحيحاً",
        "Das müsste eigentlich funktionieren."
       ],
       [
        "könnte",
-       "ممكن، بلا تأكيد",
+       "ممكن، دون تأكيد",
        "Das könnte ein Fehler im System sein."
       ],
       [
@@ -360,15 +360,15 @@
       ]
      ]
     },
-    "tip": "فالنقاش، «Das wird so sein» كيبان حكم نهائي. «Das dürfte so sein» كيخليك محترم وأقرب للحقيقة العلمية. هاد الفرق كيتقيّم فـ B2.",
+    "tip": "في النقاش، «Das wird so sein» تبدو حكماً نهائياً. و«Das dürfte so sein» تجعلك محترماً وأقرب إلى الحقيقة العلمية. وهذا الفرق يُقيَّم في B2.",
     "examples": [
      {
       "de": "Bis 2030 dürften die meisten Anträge digital bearbeitet werden.",
-      "ar": "حتى 2030، غالباً أغلب الطلبات غادي تتعالج رقمياً."
+      "ar": "حتى 2030، غالباً ستُعالج أغلب الطلبات رقمياً."
      },
      {
       "de": "Das könnte für ältere Menschen ein Problem sein.",
-      "ar": "هاد الشي يمكن يكون مشكل على الناس الكبار."
+      "ar": "هذا يمكن أن يكون مشكلاً للناس الكبار."
      }
     ]
    },
@@ -376,45 +376,45 @@
     {
      "who": "Nadia",
      "de": "Glaubst du, dass KI bald unsere Jobs übernimmt?",
-     "ar": "واش كتظن أن الذكاء الاصطناعي غادي ياخد خدمتنا قريب؟"
+     "ar": "هل تظن أن الذكاء الاصطناعي سيأخذ وظائفنا قريباً؟"
     },
     {
      "who": "Youssef",
      "de": "Teilweise. Einfache Aufgaben wird Software übernehmen, komplexe Entscheidungen eher nicht.",
-     "ar": "جزئياً. المهام الساهلة غادي ياخدها السوفتوير، ولكن القرارات المعقدة ماشي بالساهل."
+     "ar": "جزئياً. المهام السهلة ستأخذها البرمجيات، ولكن القرارات المعقدة ليس بسهولة."
     },
     {
      "who": "Nadia",
      "de": "Und was passiert mit den Menschen, die diese Aufgaben gemacht haben?",
-     "ar": "و شنو غادي يوقع للناس اللي كانو كيديرو هاد المهام؟"
+     "ar": "وماذا سيحدث للناس الذين كانوا يقومون بهذه المهام؟"
     },
     {
      "who": "Youssef",
      "de": "Sie müssten weitergebildet werden. Das dürfte die größte Aufgabe der nächsten Jahre sein.",
-     "ar": "خاصهم يتكوّنو من جديد. وغالباً هادي غادي تكون أكبر مهمة فالسنتين الجايين."
+     "ar": "يجب أن يتدربوا من جديد. وغالباً ستكون هذه أكبر مهمة في السنتين القادمتين."
     },
     {
      "who": "Nadia",
      "de": "Könnte der Staat das nicht einfach vorschreiben?",
-     "ar": "واش ما يقدرش غير الدولة تفرض هاد الشي؟"
+     "ar": "ألا يمكن للدولة وحدها أن تفرض هذا؟"
     },
     {
      "who": "Youssef",
      "de": "Er könnte es, aber die Firmen müssten dann auch zahlen.",
-     "ar": "يمكن ليها، ولكن الشركات خاصها حتى هي تخلص."
+     "ar": "يمكن لها، ولكن الشركات عليها هي أيضاً أن تدفع."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Ein Modell ist nur so gut wie die Daten, mit denen es trainiert wurde.» شنو كيقصد الكاتب؟",
+     "q": "اقرأ: «…» ماذا يقصد الكاتب؟",
      "opts": [
-      "جودة المعطيات كتحدد جودة النتيجة",
-      "الموديل دايمًا مزيان",
-      "المعطيات ما مهماش"
+      "جودة المعطيات تحدد جودة النتيجة",
+      "النموذج دائماً جيد",
+      "المعطيات غير مهمة"
      ],
      "a": 0,
-     "why": "النص كيقول: الموديل كيكون بقدر المعطيات."
+     "why": "النص يقول: النموذج يكون بقدر المعطيات."
     },
     {
      "type": "mcq",
@@ -425,11 +425,11 @@
       "müssen nicht"
      ],
      "a": 0,
-     "why": "dürfte = غالباً، وهاد الشي مناسب لتوقع اقتصادي."
+     "why": "dürfte = غالباً، وهذا الشيء مناسب لتوقع اقتصادي."
     },
     {
      "type": "fill",
-     "q": "Das ___ ein Fehler im System sein. (ممكن، بلا تأكيد)",
+     "q": "Das ___ ein Fehler im System sein. (ممكن، دون تأكيد)",
      "a": "könnte",
      "why": "könnte = Konjunktiv II من können، توقع ممكن."
     },
@@ -442,7 +442,7 @@
       "Das ist so."
      ],
      "a": 0,
-     "why": "müsste = منطقياً خاصها تخدم."
+     "why": "müsste = منطقياً ينبغي أن تعمل."
     },
     {
      "type": "fill",
@@ -452,12 +452,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيقول المتكلم على الذكاء الاصطناعي والشغل؟",
+     "q": "اسمع: ماذا يقول المتكلم عن الذكاء الاصطناعي والعمل؟",
      "say": "Einfache Aufgaben wird Software übernehmen, komplexe Entscheidungen eher nicht.",
      "opts": [
-      "غادي ياخد المهام الساهلة، ماشي القرارات المعقدة",
-      "غادي ياخد كلشي",
-      "ما غادي ياخد والو"
+      "سيأخذ المهام السهلة، لا القرارات المعقدة",
+      "سيأخذ كل شيء",
+      "لن يأخذ شيئاً"
      ],
      "a": 0,
      "why": "einfache Aufgaben … komplexe Entscheidungen eher nicht."
@@ -466,14 +466,14 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "شنو معنى die Verzerrung؟",
+     "q": "ما معنى die Verzerrung؟",
      "opts": [
       "التحيز",
       "السرعة",
       "الدقة"
      ],
      "a": 0,
-     "why": "Verzerrung = تشويه/تحيز فالمعطيات."
+     "why": "Verzerrung = تشويه/تحيز في المعطيات."
     },
     {
      "type": "mcq",
@@ -488,7 +488,7 @@
     },
     {
      "type": "mcq",
-     "q": "أي صيغة كتعبّر على استحالة؟",
+     "q": "أي صيغة تعبر عن استحالة؟",
      "opts": [
       "Das kann nicht stimmen.",
       "Das dürfte stimmen.",
@@ -501,12 +501,12 @@
   },
   {
    "id": "b2-m03-l3",
-   "title": "الأخلاق فالتقنية",
+   "title": "الأخلاق في التقنية",
    "de": "Ethik",
    "minutes": 18,
    "goals": [
     "تناقش قراراً تقنياً من الناحية الأخلاقية",
-    "تستعمل Konjunktiv II فالماضي باش تحكي على اللي كان يمكن يتدار",
+    "تستعمل Konjunktiv II في الماضي للحديث عما كان يمكن أن يحدث",
     "توازن بين الفوائد والمخاطر بلغة دقيقة"
    ],
    "vocab": [
@@ -515,21 +515,21 @@
      "ar": "الأخلاق، الإتيقا",
      "pl": "",
      "ex": "Die Ethik fragt nicht nur, was möglich ist, sondern was richtig ist.",
-     "exAr": "الإتيقا ما كتسولش غير شنو ممكن، ولكن شنو صحيح."
+     "exAr": "الأخلاق لا تسأل فقط عما هو ممكن، بل عما هو صحيح."
     },
     {
      "de": "der Eingriff",
      "ar": "التدخل",
      "pl": "die Eingriffe",
      "ex": "Ein Eingriff in die Privatsphäre braucht eine klare Grundlage.",
-     "exAr": "التدخل فالحياة الخاصة كيحتاج أساس واضح."
+     "exAr": "التدخل في الحياة الخاصة يحتاج أساساً واضحاً."
     },
     {
      "de": "die Folge",
      "ar": "العاقبة، النتيجة",
      "pl": "die Folgen",
      "ex": "Die Folgen für die Betroffenen sind schwer abzuschätzen.",
-     "exAr": "العواقب على المعنيين صعيب تتقدّر."
+     "exAr": "العواقب على المعنيين صعب تتقدّر."
     },
     {
      "de": "abwägen",
@@ -543,33 +543,33 @@
      "ar": "الكرامة",
      "pl": "",
      "ex": "Die Würde des Menschen ist nicht verhandelbar.",
-     "exAr": "كرامة الإنسان ما كتتفاوضش."
+     "exAr": "كرامة الإنسان غير قابلة للتفاوض."
     },
     {
      "de": "der Missbrauch",
      "ar": "سوء الاستعمال",
      "pl": "",
      "ex": "Der Missbrauch von Daten muss bestraft werden.",
-     "exAr": "سوء استعمال المعطيات خاصو يتعاقب."
+     "exAr": "سوء استعمال المعطيات يجب أن يُعاقب."
     },
     {
      "de": "vertretbar",
      "ar": "مقبول أخلاقياً",
      "pl": "",
      "ex": "Ist dieser Eingriff ethisch vertretbar?",
-     "exAr": "واش هاد التدخل مقبول أخلاقياً؟"
+     "exAr": "هل هذا التدخل مقبول أخلاقياً؟"
     },
     {
      "de": "verbieten",
      "ar": "يمنع",
      "pl": "",
      "ex": "Der Staat hat das Verfahren verboten.",
-     "exAr": "الدولة منعات هاد الطريقة."
+     "exAr": "منعت الدولة هذه الطريقة."
     }
    ],
    "grammar": {
-    "title": "Konjunktiv II فالماضي: اللي كان يمكن يتدار",
-    "body": "باش تحكي على قرار فات وندمت عليه ولا كان يمكن يتدار بشكل آخر، كتستعمل hätte/wäre + Partizip II. هاد الصيغة أساسية فالنقاش الأخلاقي.",
+    "title": "Konjunktiv II في الماضي: ما كان يمكن أن يحدث",
+    "body": "للحديث عن قرار مضى وندمت عليه أو كان يمكن أن يُتخذ بشكل آخر، تستعمل hätte/wäre + Partizip II. هذه الصيغة أساسية في النقاش الأخلاقي.",
     "table": {
      "cols": [
       "الصيغة",
@@ -589,7 +589,7 @@
       ],
       [
        "hätte … können",
-       "كان عندو القدرة",
+       "كان لديه القدرة",
        "Wir hätten das verhindern können."
       ],
       [
@@ -599,7 +599,7 @@
       ],
       [
        "wenn … hätte",
-       "شرط فالماضي",
+       "شرط في الماضي",
        "Wenn wir das gewusst hätten, hätten wir reagiert."
       ],
       [
@@ -609,7 +609,7 @@
       ]
      ]
     },
-    "tip": "الفعل فالأخير دايمًا Partizip II، والفعل الناقص قبلو: «hätte fragen müssen». الترتيب هذا ثابت، ومقلوبو غلط.",
+    "tip": "الفعل في الآخر دائماً Partizip II، والفعل الناقص قبله: «hätte fragen müssen». وهذا الترتيب ثابت، وعكسه خطأ.",
     "examples": [
      {
       "de": "Man hätte die Betroffenen vorher informieren müssen.",
@@ -625,12 +625,12 @@
     {
      "who": "Moderatorin",
      "de": "Eine Firma testet Gesichtserkennung in Bahnhöfen. Ist das vertretbar?",
-     "ar": "شركة كتختبر التعرف على الوجه فمحطات القطار. واش هاد الشي مقبول؟"
+     "ar": "شركة تختبر التعرف على الوجه في محطات القطار. هل هذا مقبول؟"
     },
     {
      "who": "Youssef",
      "de": "Nur mit klarer gesetzlicher Grundlage. Ohne sie wäre es ein Eingriff in die Privatsphäre.",
-     "ar": "غير بأساس قانوني واضح. بلا هاد الشي، غادي يكون تدخل فالحياة الخاصة."
+     "ar": "فقط بأساس قانوني واضح. بدون ذلك، سيكون تدخلاً في الحياة الخاصة."
     },
     {
      "who": "Moderatorin",
@@ -640,30 +640,30 @@
     {
      "who": "Youssef",
      "de": "Dann müsste man die Folgen trotzdem abwägen, nicht nur den Nutzen.",
-     "ar": "حتى إيلا، خاص الواحد يوازن العواقب، ماشي غير الفائدة."
+     "ar": "حتى إذا، على المرء أن يوازن العواقب، لا الفائدة فقط."
     },
     {
      "who": "Moderatorin",
      "de": "Was hätte die Firma besser machen können?",
-     "ar": "شنو كان يمكن للشركة تدير أحسن؟"
+     "ar": "ما كان يمكن للشركة أن تفعل أفضل؟"
     },
     {
      "who": "Youssef",
      "de": "Sie hätte vorher eine unabhängige Prüfung machen müssen.",
-     "ar": "كان خاصها تدير فحص مستقل من قبل."
+     "ar": "كان عليها أن تجري فحصاً مستقلاً من قبل."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Nicht alles, was technisch möglich ist, ist auch ethisch vertretbar.» شنو الفكرة؟",
+     "q": "اقرأ: «…» ما الفكرة؟",
      "opts": [
-      "الممكن تقنياً ماشي دايمًا مقبول أخلاقياً",
+      "الممكن تقنياً ليس دائماً مقبولاً أخلاقياً",
       "التقنية دايمًا غالطة",
-      "الأخلاق كتمنع التقنية"
+      "الأخلاق تمنع التقنية"
      ],
      "a": 0,
-     "why": "النص كيفرّق بين الممكن والمقبول."
+     "why": "النص يفرق بين الممكن والمقبول."
     },
     {
      "type": "mcq",
@@ -678,7 +678,7 @@
     },
     {
      "type": "fill",
-     "q": "Wir ___ das verhindern können. (كان يمكن لينا)",
+     "q": "Wir ___ das verhindern können. (كان يمكن لنا)",
      "a": "hätten",
      "why": "hätten … können = كان يمكن."
     },
@@ -691,7 +691,7 @@
       "wären"
      ],
      "a": 0,
-     "why": "الشرط فالماضي: wenn … gewusst hätten."
+     "why": "الشرط في الماضي: wenn … gewusst hätten."
     },
     {
      "type": "fill",
@@ -701,7 +701,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كان خاص الشركة تدير؟",
+     "q": "اسمع: ماذا كان يجب أن تفعل الشركة؟",
      "say": "Sie hätte vorher eine unabhängige Prüfung machen müssen.",
      "opts": [
       "فحص مستقل من قبل",
@@ -709,13 +709,13 @@
       "تخلص غرامة"
      ],
      "a": 0,
-     "why": "hätte … machen müssen = كان خاصها تدير."
+     "why": "hätte … machen müssen = كان عليها أن تفعل."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "أي جملة كتحكي على اللي كان يمكن يتدار فالماضي؟",
+     "q": "أي جملة تحكي عما كان يمكن أن يُفعل في الماضي؟",
      "opts": [
       "Ich hätte anders entschieden.",
       "Ich würde anders entscheiden.",
@@ -726,7 +726,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى vertretbar؟",
+     "q": "ما معنى vertretbar؟",
      "opts": [
       "مقبول",
       "ممنوع",
@@ -744,7 +744,7 @@
       "wäre"
      ],
      "a": 0,
-     "why": "واقع فالماضي = Perfekt: hat verboten."
+     "why": "واقع في الماضي = Perfekt: hat verboten."
     }
    ]
   }

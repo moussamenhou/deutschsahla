@@ -17,42 +17,42 @@
      "ar": "الطبيب",
      "pl": "die Ärzte",
      "ex": "Ich gehe zum Arzt.",
-     "exAr": "كنمشي عند الطبيب."
+     "exAr": "أذهب إلى الطبيب."
     },
     {
      "de": "die Schmerzen",
      "ar": "الوجع",
      "pl": "",
      "ex": "Ich habe Kopfschmerzen.",
-     "exAr": "عندي وجع فالراس."
+     "exAr": "أشعر بصداع."
     },
     {
      "de": "der Kopf",
      "ar": "الراس",
      "pl": "die Köpfe",
      "ex": "Mein Kopf tut weh.",
-     "exAr": "راسي كيوجعني."
+     "exAr": "رأسي يؤلمني."
     },
     {
      "de": "der Bauch",
      "ar": "الكرش",
      "pl": "die Bäuche",
      "ex": "Mir tut der Bauch weh.",
-     "exAr": "كرشي كيوجعني."
+     "exAr": "بطني يؤلمني."
     },
     {
      "de": "das Fieber",
-     "ar": "السخانة",
+     "ar": "الحرارة",
      "pl": "",
      "ex": "Ich habe Fieber.",
-     "exAr": "عندي سخانة."
+     "exAr": "عندي حرارة."
     },
     {
      "de": "krank",
      "ar": "مريض",
      "pl": "",
      "ex": "Ich bin seit gestern krank.",
-     "exAr": "أنا مريض من البارح."
+     "exAr": "أنا مريض من أمس."
     },
     {
      "de": "gesund",
@@ -70,8 +70,8 @@
     }
    ],
    "grammar": {
-    "title": "wehtun: كيوجعني",
-    "body": "„راسي كيوجعني“ = Mein Kopf tut weh. ولا Mir tut der Kopf weh. الشخص كيجي فالداتيف: mir، dir، ihm، ihr.",
+    "title": "wehtun: يؤلمني",
+    "body": "„رأسي يؤلمني“ = Mein Kopf tut weh. أو Mir tut der Kopf weh. والشخص يأتي في الداتيف: mir، dir، ihm، ihr.",
     "table": {
      "cols": [
       "الجملة",
@@ -80,31 +80,31 @@
      "rows": [
       [
        "Mir tut der Kopf weh.",
-       "راسي كيوجعني."
+       "رأسي يؤلمني."
       ],
       [
        "Tut dir etwas weh?",
-       "واش شي حاجة كتوجعك؟"
+       "هل يؤلمك شيء؟"
       ],
       [
        "Mir tun die Beine weh.",
-       "رجليا كيوجعوني."
+       "ساقاي تؤلمانني."
       ],
       [
        "Ich habe Halsschmerzen.",
-       "عندي وجع فالحلق."
+       "عندي ألم في الحلق."
       ]
      ]
     },
-    "tip": "Schmerzen كتجمع: Kopfschmerzen، Bauchschmerzen، Zahnschmerzen، Halsschmerzen.",
+    "tip": "Schmerzen تُجمع: Kopfschmerzen، Bauchschmerzen، Zahnschmerzen، Halsschmerzen.",
     "examples": [
      {
       "de": "Ich habe seit zwei Tagen Fieber.",
-      "ar": "عندي سخانة من جوج أيام."
+      "ar": "لدي حرارة منذ يومين."
      },
      {
       "de": "Mir tut der Hals weh.",
-      "ar": "حلقي كيوجعني."
+      "ar": "حلقي يؤلمني."
      }
     ]
    },
@@ -112,32 +112,32 @@
     {
      "who": "Ärztin",
      "de": "Guten Tag. Was fehlt Ihnen?",
-     "ar": "نهار سعيد. شنو كتحس؟"
+     "ar": "يوم سعيد. ما الذي تشعر به؟"
     },
     {
      "who": "Youssef",
      "de": "Ich habe seit zwei Tagen Kopfschmerzen und Fieber.",
-     "ar": "عندي من جوج أيام وجع فالراس وسخانة."
+     "ar": "عندي منذ يومين صداع وحرارة."
     },
     {
      "who": "Ärztin",
      "de": "Tut Ihnen auch der Hals weh?",
-     "ar": "واش حلقك حتى هو كيوجعك؟"
+     "ar": "هل حلقك أيضاً يؤلمك؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, ein bisschen.",
-     "ar": "إيه، شوية."
+     "ar": "نعم، قليلاً."
     },
     {
      "who": "Ärztin",
      "de": "Sie haben eine Erkältung. Bleiben Sie zwei Tage zu Hause.",
-     "ar": "عندك زكام. بقى جوج أيام فالدار."
+     "ar": "عندك زكام. ابق في المنزل يومين."
     },
     {
      "who": "Youssef",
      "de": "Danke. Brauche ich Medikamente?",
-     "ar": "شكرا. واش خاصني دوا؟"
+     "ar": "شكراً. هل أحتاج دواءً؟"
     }
    ],
    "exercises": [
@@ -154,7 +154,7 @@
     },
     {
      "type": "fill",
-     "q": "Ich habe ___. (وجع فالراس)",
+     "q": "Ich habe ___. (ألم في الرأس)",
      "a": "Kopfschmerzen",
      "why": ""
     },
@@ -162,9 +162,9 @@
      "type": "mcq",
      "q": "„Was fehlt Ihnen?“ =",
      "opts": [
-      "فين كتسكن؟",
-      "شنو عندك؟ / شنو كتحس؟",
-      "شنو سميتك؟"
+      "أين تسكن؟",
+      "ما الذي عندك؟ / ما الذي تشعر به؟",
+      "ما اسمك؟"
      ],
      "a": 1,
      "why": ""
@@ -177,17 +177,17 @@
     },
     {
      "type": "order",
-     "q": "رتّب: عندي سخانة من البارح.",
+     "q": "رتّب: عندي حرارة من أمس.",
      "a": "Ich habe seit gestern Fieber.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو عند المريض؟",
+     "q": "اسمع واختر: ما الذي عند المريض؟",
      "say": "Sie haben eine Erkältung.",
      "opts": [
-      "وجع فالكرش",
-      "سخانة",
+      "وجع في البطن",
+      "حرارة",
       "زكام"
      ],
      "a": 2,
@@ -201,7 +201,7 @@
      "opts": [
       "الوجع",
       "الدوا",
-      "السخانة"
+      "الحرارة"
      ],
      "a": 0,
      "why": ""
@@ -246,21 +246,21 @@
      "ar": "الموعد",
      "pl": "die Termine",
      "ex": "Ich brauche einen Termin.",
-     "exAr": "خاصني موعد."
+     "exAr": "أحتاج موعداً."
     },
     {
      "de": "die Krankenkasse",
      "ar": "صندوق المرض",
      "pl": "die Krankenkassen",
      "ex": "Die Krankenkasse zahlt.",
-     "exAr": "صندوق المرض كيخلص."
+     "exAr": "صندوق المرض يدفع."
     },
     {
      "de": "das Rezept",
      "ar": "الوصفة الطبية",
      "pl": "die Rezepte",
      "ex": "Hier ist mein Rezept.",
-     "exAr": "ها هي الوصفة ديالي."
+     "exAr": "ها هي وصفتي."
     },
     {
      "de": "die Apotheke",
@@ -274,33 +274,33 @@
      "ar": "القرص",
      "pl": "die Tabletten",
      "ex": "Nehmen Sie zwei Tabletten.",
-     "exAr": "خد جوج قروص."
+     "exAr": "خذ قرصين."
     },
     {
      "de": "dreimal täglich",
-     "ar": "ثلاث مرات فالنهار",
+     "ar": "ثلاث مرات في اليوم",
      "pl": "",
      "ex": "Dreimal täglich nach dem Essen.",
-     "exAr": "ثلاث مرات فالنهار من بعد الماكلة."
+     "exAr": "ثلاث مرات في اليوم بعد الطعام."
     },
     {
      "de": "sich ausruhen",
      "ar": "يرتاح",
      "pl": "",
      "ex": "Sie sollten sich ausruhen.",
-     "exAr": "خاصك ترتاح."
+     "exAr": "عليك أن ترتاح."
     },
     {
      "de": "die Bescheinigung",
      "ar": "الشهادة الطبية",
      "pl": "die Bescheinigungen",
      "ex": "Ich brauche eine Bescheinigung für die Arbeit.",
-     "exAr": "خاصني شهادة للخدمة."
+     "exAr": "أحتاج شهادة للعمل."
     }
    ],
    "grammar": {
     "title": "النصيحة: sollten + المصدر",
-    "body": "„خاصك/الأحسن ليك“ = Sie sollten … . كتستعمل باش تعطي نصيحة بلا أمر.",
+    "body": "„عليك/الأفضل لك“ = Sie sollten …. وتُستعمل لإعطاء نصيحة دون أمر.",
     "table": {
      "cols": [
       "الجملة",
@@ -309,31 +309,31 @@
      "rows": [
       [
        "Sie sollten viel trinken.",
-       "خاصك تشرب بزاف."
+       "عليك أن تشرب كثيراً."
       ],
       [
        "Sie sollten sich ausruhen.",
-       "خاصك ترتاح."
+       "عليك أن ترتاح."
       ],
       [
        "Du solltest zum Arzt gehen.",
-       "خاصك تمشي عند الطبيب."
+       "عليك أن تذهب إلى الطبيب."
       ],
       [
        "Sie sollten nicht rauchen.",
-       "خاصك ما تدخنش."
+       "عليك ألا تدخن."
       ]
      ]
     },
-    "tip": "فالصيدلية: Ich habe ein Rezept. Haben Sie etwas gegen Kopfschmerzen?",
+    "tip": "في الصيدلية: Ich habe ein Rezept. Haben Sie etwas gegen Kopfschmerzen?",
     "examples": [
      {
       "de": "Nehmen Sie die Tabletten dreimal täglich.",
-      "ar": "خد القروص ثلاث مرات فالنهار."
+      "ar": "تناول الحبوب ثلاث مرات في اليوم."
      },
      {
       "de": "Haben Sie etwas gegen Husten?",
-      "ar": "واش عندكم شي حاجة للكحة؟"
+      "ar": "هل عندكم شيء للسعال؟"
      }
     ]
    },
@@ -341,27 +341,27 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich brauche einen Termin.",
-     "ar": "نهار سعيد، خاصني موعد."
+     "ar": "يوم سعيد، أحتاج موعداً."
     },
     {
      "who": "Praxis",
      "de": "Morgen um neun Uhr ist noch frei.",
-     "ar": "غدا فالتسعة مازال خاوي."
+     "ar": "غداً في التاسعة لا يزال شاغراً."
     },
     {
      "who": "Youssef",
      "de": "Das passt gut. Ich habe auch eine Frage zur Bescheinigung.",
-     "ar": "هادا مناسب. عندي حتى سؤال على الشهادة."
+     "ar": "هذا مناسب. عندي أيضاً سؤال عن الشهادة."
     },
     {
      "who": "Praxis",
      "de": "Die bekommen Sie beim Termin.",
-     "ar": "غاتاخدها فالموعد."
+     "ar": "ستأخذها في الموعد."
     },
     {
      "who": "Youssef",
      "de": "Danke. Und wo ist die nächste Apotheke?",
-     "ar": "شكرا. وفين أقرب صيدلية؟"
+     "ar": "شكراً. وأين أقرب صيدلية؟"
     },
     {
      "who": "Praxis",
@@ -391,9 +391,9 @@
      "type": "mcq",
      "q": "„dreimal täglich“ =",
      "opts": [
-      "ثلاث مرات فالأسبوع",
+      "ثلاث مرات في الأسبوع",
       "ثلاث حبات",
-      "ثلاث مرات فالنهار"
+      "ثلاث مرات في اليوم"
      ],
      "a": 2,
      "why": "täglich = يوميا."
@@ -406,7 +406,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: خاصك ترتاح فالدور.",
+     "q": "رتّب: عليك أن ترتاح في الدور.",
      "a": "Sie sollten sich ausruhen.",
      "why": ""
     },
@@ -429,7 +429,7 @@
      "q": "„gegen Kopfschmerzen“ =",
      "opts": [
       "ضد وجع الراس",
-      "بلا وجع الراس",
+      "دون وجع الرأس",
       "مع وجع الراس"
      ],
      "a": 0,
@@ -448,10 +448,10 @@
     },
     {
      "type": "mcq",
-     "q": "„Gute Besserung!“ كتقولها:",
+     "q": "„Gute Besserung!“ تُقال:",
      "opts": [
-      "فالمطعم",
-      "فالبنك",
+      "في المطعم",
+      "في البنك",
       "للمريض (شفاء عاجل)"
      ],
      "a": 2,

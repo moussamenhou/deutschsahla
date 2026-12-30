@@ -7,9 +7,9 @@
    "de": "Konjunktiv I: indirekte Rede",
    "minutes": 22,
    "goals": [
-    "تبني Konjunktiv I من أي فعل فالحاضر والماضي",
-    "تنقل كلام شي واحد بلا ما تتبنى مسؤولية اللي قال",
-    "تعرف منين Konjunktiv I كيبان بحال الـIndikativ، وشنو كدير فحال هاد الحالة"
+    "تبني Konjunktiv I من أي فعل في الحاضر والماضي",
+    "تنقل كلام أحد دون أن تتبنى مسؤولية ما قال",
+    "تعرف متى يبدو Konjunktiv I مثل الـIndikativ، وما تفعل في هذه الحالة"
    ],
    "vocab": [
     {
@@ -24,35 +24,35 @@
      "ar": "الادعاء",
      "pl": "die Behauptungen",
      "ex": "Diese Behauptung ist durch keine Zahl belegt.",
-     "exAr": "هاد الادعاء ما مدعومش بأي رقم."
+     "exAr": "هذا الادعاء غير مدعوم بأي رقم."
     },
     {
      "de": "behaupten",
      "ar": "يدّعي",
      "pl": "",
      "ex": "Die Firma behauptet, der Fehler sei bekannt gewesen.",
-     "exAr": "الشركة كتدّعي أن الخطأ كان معروف."
+     "exAr": "تدّعي الشركة أن الخطأ كان معروفاً."
     },
     {
      "de": "angeben",
      "ar": "يصرّح، يذكر",
      "pl": "",
      "ex": "Die Behörde gibt an, alle Anträge geprüft zu haben.",
-     "exAr": "الإدارة كتصرح أنها راجعت جميع الطلبات."
+     "exAr": "تصرّح الإدارة بأنها راجعت جميع الطلبات."
     },
     {
      "de": "laut",
      "ar": "حسب، على حسب",
      "pl": "",
      "ex": "Laut Bericht sind die Kosten um zwölf Prozent gestiegen.",
-     "exAr": "حسب التقرير، التكاليف طلعات باثنعش فالمية."
+     "exAr": "حسب التقرير، ارتفعت التكاليف اثني عشر في المائة."
     },
     {
      "de": "die Quelle",
      "ar": "المصدر",
      "pl": "die Quellen",
      "ex": "Der Artikel nennt keine Quelle für diese Zahl.",
-     "exAr": "المقال ما كيذكرش مصدر لهاد الرقم."
+     "exAr": "المقال لا يذكر مصدراً لهذا الرقم."
     },
     {
      "de": "widerlegen",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "Konjunktiv I: الشكل والاستعمال",
-    "body": "Konjunktiv I كيتبنى من جذر الفعل فالمصدر + اللواحق: -e, -est, -e, -en, -et, -en. يعني: ich komme, du kommest, er komme, wir kommen, ihr kommet, sie kommen. الفعل sein عندو شكل خاص: ich sei, du seist, er sei, wir seien. الأفعال القوية كيتبدل فيها الحرف: können ← könne, müssen ← müsse, wissen ← wisse, haben ← habe, werden ← werde. الاستعمال: باش تنقل كلام شي واحد بلا ما تأكدو ولا تنفيه. «Er sagt, er komme morgen.» = هو كيقول أنه غادي يجي غدا، وأنا ما كنضمنش. المشكل الوحيد: فبعض الضمائر الشكل كيبان بحال الـIndikativ (wir kommen, sie kommen). فهاد الحالة كتستعمل Konjunktiv II ولا würde: «Sie sagten, sie kämen später» ولا «sie würden später kommen».",
+    "body": "يُبنى Konjunktiv I من جذر الفعل في المصدر + اللواحق: -e, -est, -e, -en, -et, -en. يعني: ich komme, du kommest, er komme, wir kommen, ihr kommet, sie kommen. والفعل sein له شكل خاص: ich sei, du seist, er sei, wir seien. وفي الأفعال القوية يتغير الحرف: können ← könne, müssen ← müsse, wissen ← wisse, haben ← habe, werden ← werde. الاستعمال: لنقل كلام أحد دون تأكيده أو نفيه. «Er sagt, er komme morgen.» أي هو يقول إنه سيأتي غداً، وأنا لا أضمن ذلك. المشكل الوحيد: في بعض الضمائر يبدو الشكل مثل الـIndikativ (wir kommen, sie kommen). وفي هذه الحالة تستعمل Konjunktiv II أو würde: «Sie sagten, sie kämen später» أو «sie würden später kommen».",
     "table": {
      "cols": [
       "الكلام المباشر",
@@ -84,7 +84,7 @@
       ],
       [
        "Wir prüfen den Antrag.",
-       "Sie sagt, sie prüften den Antrag. (Konj. II حيت الشكل متطابق)"
+       "Sie sagt, sie prüften den Antrag. (Konj. II لأن الشكل متطابق)"
       ],
       [
        "Ich kann nicht kommen.",
@@ -104,11 +104,11 @@
       ]
      ]
     },
-    "tip": "Konjunktiv I ما عندوش ماضي حقيقي. باش تنقل كلام فالماضي كتستعمل habe/sei + Partizip: «Er sagte, er habe den Brief nicht erhalten.» إلا كان النقل ديالك فالماضي، الفعل الرئيسي كيولي sagte، ولكن Konjunktiv I كيبقى هو هو.",
+    "tip": "Konjunktiv I ليس له ماضٍ حقيقي. ولنقل كلام في الماضي تستعمل habe/sei + Partizip: «Er sagte, er habe den Brief nicht erhalten.» وإذا كان نقلك في الماضي، يصبح الفعل الرئيسي sagte، ولكن Konjunktiv I يبقى هو هو.",
     "examples": [
      {
       "de": "Die Ministerin erklärte, die Reform sei notwendig und werde noch in diesem Jahr beschlossen.",
-      "ar": "الوزيرة صرحت أن الإصلاح ضروري وأنه غادي يتقرر هاد العام."
+      "ar": "صرحت الوزيرة أن الإصلاح ضروري وأنه سيُقرر هذا العام."
      },
      {
       "de": "Der Zeuge gab an, er habe den Wagen nicht gesehen.",
@@ -116,7 +116,7 @@
      },
      {
       "de": "Die Forscher betonen, ihre Ergebnisse seien vorläufig.",
-      "ar": "الباحثون كيشددو أن نتائجهم مؤقتة."
+      "ar": "يشدد الباحثون على أن نتائجهم مؤقتة."
      }
     ]
    },
@@ -124,17 +124,17 @@
     {
      "who": "Sara",
      "de": "Was hat der Prüfungsausschuss gestern eigentlich entschieden?",
-     "ar": "شنو قررت لجنة الامتحان البارح بالضبط؟"
+     "ar": "ماذا قررت لجنة الامتحان أمس بالضبط؟"
     },
     {
      "who": "Youssef",
      "de": "Der Vorsitzende sagte, die Frist werde um zwei Wochen verlängert.",
-     "ar": "الرئيس قال أن الأجل غادي يتزاد بجوج أسابيع."
+     "ar": "قال الرئيس إن الأجل سيمدد بأسبوعين."
     },
     {
      "who": "Sara",
      "de": "Sagte er das wörtlich? Dann schreibe ich es so ins Protokoll.",
-     "ar": "قالها هكاك بالحرف؟ إذن غادي نكتبها هكاك فالمحضر."
+     "ar": "قالها هكذا بالحرف؟ إذن سأكتبها هكذا في المحضر."
     },
     {
      "who": "Youssef",
@@ -144,21 +144,21 @@
     {
      "who": "Sara",
      "de": "Gut. Dann formuliere ich: Der Vorsitzende gab an, die Frist werde verlängert; die Beschwerden seien geprüft worden.",
-     "ar": "مزيان. إذن غادي نكتب: الرئيس صرّح أن الأجل غادي يتزاد، وأن الشكايات تراجعت."
+     "ar": "جيد. إذن سأكتب: صرّح الرئيس أن الأجل سيمدد، وأن الشكايات روجعت."
     },
     {
      "who": "Youssef",
      "de": "Genau. Und wichtig: keine Wertung. Im Protokoll steht nur, was gesagt wurde, nicht was wir davon halten.",
-     "ar": "بالضبط. والمهم: بلا تقييم. فالمحضر كيتكتب غير اللي تقال، ماشي شنو كنشوفو فيه."
+     "ar": "بالضبط. والمهم: دون تقييم. في المحضر يُكتب فقط ما قيل، لا ما نراه فيه."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد الخبر: «Die Universität hat am Montag mitgeteilt, die Zahl der Studienplätze werde im kommenden Semester nicht erhöht. Ein Sprecher erklärte, die Kapazitäten seien ausgeschöpft; zudem fehle es an Lehrpersonal. Die Studierendenvertretung kritisierte die Entscheidung. Ihre Vorsitzende sagte, man habe die Betroffenen nicht gefragt und erst aus der Presse von den Plänen erfahren. Das Ministerium teilte mit, es prüfe den Vorgang; eine Entscheidung sei noch nicht gefallen.» — شنو كتقول رئيسة الطلبة؟",
+     "q": "اقرأ هذا الخبر: «Die Universität hat am Montag mitgeteilt, die Zahl der Studienplätze werde im kommenden Semester nicht erhöht. Ein Sprecher erklärte, die Kapazitäten seien ausgeschöpft; zudem fehle es an Lehrpersonal. Die Studierendenvertretung kritisierte die Entscheidung. Ihre Vorsitzende sagte, man habe die Betroffenen nicht gefragt und erst aus der Presse von den Plänen erfahren. Das Ministerium teilte mit, es prüfe den Vorgang; eine Entscheidung sei noch nicht gefallen.» — ما الذي تقوله رئيسة الطلبة؟",
      "opts": [
-      "أن الطلبة ما تسولاوش وسمعو بالخطة من الجرائد",
-      "أن الجامعة غادي تزيد المقاعد",
+      "أن الطلبة لم يُسألوا وسمعوا بالخطة من الجرائد",
+      "أن الجامعة ستزيد المقاعد",
       "أن الوزارة قررت إلغاء الخطة"
      ],
      "a": 0,
@@ -166,14 +166,14 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة فيها Konjunktiv I صحيح؟",
+     "q": "أي جملة فيها Konjunktiv I صحيح؟",
      "opts": [
       "Er sagt, er kommt morgen.",
       "Er sagt, er komme morgen.",
       "Er sagt, er kam morgen."
      ],
      "a": 1,
-     "why": "komme هو Konjunktiv I ديال kommen مع er."
+     "why": "komme هو Konjunktiv I للفعل kommen مع er."
     },
     {
      "type": "fill",
@@ -194,12 +194,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو قال المتحدث بالضبط؟",
+     "q": "اسمع: ماذا قال المتحدث بالضبط؟",
      "say": "Der Sprecher der Gewerkschaft erklärte, die Verhandlungen seien gescheitert. Die Arbeitgeber hätten kein Angebot vorgelegt, und ein neuer Termin stehe noch nicht fest.",
      "opts": [
-      "المفاوضات فشلت، وما كاينش موعد جديد",
-      "المفاوضات نجحت، وغادي يكون اتفاق",
-      "المفاوضات ما بداتش بعد"
+      "المفاوضات فشلت، ولا يوجد موعد جديد",
+      "المفاوضات نجحت، وسيكون اتفاق",
+      "المفاوضات لم تبدأ بعد"
      ],
      "a": 0,
      "why": "die Verhandlungen seien gescheitert = المفاوضات فشلت، und ein neuer Termin stehe noch nicht fest."
@@ -208,7 +208,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "Konjunktiv I ديال wissen مع er هو:",
+     "q": "Konjunktiv I للفعل wissen مع er هو:",
      "opts": [
       "wisst",
       "wisse",
@@ -219,37 +219,37 @@
     },
     {
      "type": "mcq",
-     "q": "علاش كنستعملو Konjunktiv I؟",
+     "q": "لماذا نستعمل Konjunktiv I؟",
      "opts": [
-      "باش نأكدو الخبر",
-      "باش ننقلو كلام بلا ما نأكدوه",
-      "باش نكتبو الشرط"
+      "لتأكيد الخبر",
+      "لنقل الكلام دون تأكيده",
+      "لكتابة الشرط"
      ],
      "a": 1,
-     "why": "Konjunktiv I هي صيغة نقل الكلام بلا ضمان."
+     "why": "Konjunktiv I هي صيغة نقل الكلام دون ضمان."
     },
     {
      "type": "mcq",
-     "q": "إلا كان الشكل ديال Konjunktiv I بحال الـIndikativ، شنو كدير؟",
+     "q": "إذا كان شكل Konjunktiv I مثل الـIndikativ، ماذا تفعل؟",
      "opts": [
-      "كتستعمل Konjunktiv II ولا würde",
-      "كتستعمل الماضي",
-      "كتحيّد الفعل"
+      "تستعمل Konjunktiv II أو würde",
+      "تستعمل الماضي",
+      "تحذف الفعل"
      ],
      "a": 0,
-     "why": "باش يبقى الفرق باين: sie kämen ولا sie würden kommen."
+     "why": "ليبقى الفرق واضحاً: sie kämen أم sie würden kommen."
     }
    ]
   },
   {
    "id": "c1-m02-l2",
-   "title": "الكلام المنقول فالأخبار والعلم والمحضر",
+   "title": "الكلام المنقول في الأخبار والعلم والمحضر",
    "de": "Indirekte Rede in Nachrichten, Wissenschaft und Protokoll",
    "minutes": 23,
    "goals": [
     "تنقل كلام المصادر بأفعال دقيقة: erklärt, betont, räumt ein, bestreitet, dementiert",
-    "تكتب محضر اجتماع بالكلام المنقول بلا تقييم",
-    "تنقل نتائج بحث وتفرّق بين «كيقول» و«كيبين»"
+    "تكتب محضر اجتماع بالكلام المنقول دون تقييم",
+    "تنقل نتائج بحث وتفرق بين «يقول» و«يبين»"
    ],
    "vocab": [
     {
@@ -257,21 +257,21 @@
      "ar": "المحضر",
      "pl": "die Protokolle",
      "ex": "Das Protokoll hält nur fest, was besprochen wurde.",
-     "exAr": "المحضر كيثبّت غير اللي تدار فيه النقاش."
+     "exAr": "يسجل المحضر فقط ما جرى بحثه."
     },
     {
      "de": "zitieren",
      "ar": "يقتبس",
      "pl": "",
      "ex": "Sie zitierte die Studie aus dem Jahr 2022.",
-     "exAr": "هي اقتبست الدراسة ديال 2022."
+     "exAr": "هي اقتبست دراسة 2022."
     },
     {
      "de": "wörtlich",
      "ar": "حرفياً",
      "pl": "",
      "ex": "Ich gebe das Zitat wörtlich wieder.",
-     "exAr": "كنقل الاقتباس حرفياً."
+     "exAr": "أنقل الاقتباس حرفياً."
     },
     {
      "de": "sinngemäß",
@@ -311,7 +311,7 @@
    ],
    "grammar": {
     "title": "النقل: الفعل، المصدر، والنية",
-    "body": "الفعل اللي كيدخل النقل كيحدد النبرة: erklären وmitteilen محايدين، betonen كيشدد، einräumen كيعترف، bestreiten وdementieren كينفيو، beteuern كيحلف. حيّدهم من بعضاهم وكيتبدل المعنى كامل. فالأخبار، المصدر كيتذكر: laut + Dativ ولا Genitiv (laut Bericht, laut dem Sprecher)، ولا «wie aus einer Erklärung hervorgeht». فالعلم، ما كنقولوش «er sagt» ولكن «die Studie zeigt»، «die Daten deuten darauf hin»، «es lässt sich festhalten». النتيجة كتتنقل بKonjunktiv I: «Die Ergebnisse zeigten, dass die Werte gestiegen seien». فالمحضر، كل جملة كتبدا بالفاعل ومن بعد الفعل: «Frau Berger erklärte, der Antrag sei fristgerecht eingegangen.» بلا صفات ولا تعاليق.",
+    "body": "الفعل الذي يدخل النقل يحدد النبرة: erklären وmitteilen محايدان، وbetonen يشدد، وeinräumen يعترف، وbestreiten وdementieren ينفيان، وbeteuern يحلف. وافصل بينها فيتغير المعنى كله. وفي الأخبار، يُذكر المصدر: laut + Dativ أو Genitiv (laut Bericht, laut dem Sprecher)، أو «wie aus einer Erklärung hervorgeht». وفي العلم، لا نقول «er sagt» بل «die Studie zeigt»، «die Daten deuten darauf hin»، «es lässt sich festhalten». والنتيجة تُنقل بـKonjunktiv I: «Die Ergebnisse zeigten, dass die Werte gestiegen seien». وفي المحضر، كل جملة تبدأ بالفاعل ثم الفعل: «Frau Berger erklärte, der Antrag sei fristgerecht eingegangen.» دون صفات ودون تعليقات.",
     "table": {
      "cols": [
       "الفعل",
@@ -351,19 +351,19 @@
       ]
      ]
     },
-    "tip": "فرّق بين «هو كيقول» و«الوثيقة كتقول». «Laut Protokoll» كتعني المحضر هو المصدر، و«Er sagte» كتعني أنك سمعتيه. إلا كان المصدر ماشي واضح، القارئ كيغلط فالمسؤولية.",
+    "tip": "فرّق بين «هو يقول» و«الوثيقة تقول». «Laut Protokoll» تعني أن المحضر هو المصدر، و«Er sagte» تعني أنك سمعته. وإذا كان المصدر غير واضح، يخطئ القارئ في المسؤولية.",
     "examples": [
      {
       "de": "Wie aus dem Protokoll hervorgeht, wurde der Beschluss einstimmig gefasst.",
-      "ar": "كيتبين من المحضر أن القرار اتخذ بالإجماع."
+      "ar": "يتبين من المحضر أن القرار اتُّخذ بالإجماع."
      },
      {
       "de": "Die Autoren räumen ein, dass die Stichprobe klein gewesen sei.",
-      "ar": "المؤلفون كيعترفو بأن العينة كانت صغيرة."
+      "ar": "يعترف المؤلفون بأن العينة كانت صغيرة."
      },
      {
       "de": "Laut einer Erklärung des Ministeriums prüft eine Kommission den Fall.",
-      "ar": "حسب بيان الوزارة، لجنة كتراجع الحالة."
+      "ar": "حسب بيان الوزارة، لجنة تراجع الحالة."
      }
     ]
    },
@@ -371,7 +371,7 @@
     {
      "who": "Redakteurin",
      "de": "Wir haben zwei Quellen. Die eine sagt, der Vertrag sei unterschrieben; die andere bestreitet es. Was schreiben wir?",
-     "ar": "عندنا جوج مصادر. واحد كيقول أن العقد تسنى، والآخر كينفي. شنو نكتبو؟"
+     "ar": "لدينا مصدران. أحدهما يقول إن العقد وُقّع، والآخر ينفي. ماذا نكتب؟"
     },
     {
      "who": "Youssef",
@@ -386,34 +386,34 @@
     {
      "who": "Youssef",
      "de": "Dann haben wir korrekt wiedergegeben, was gesagt wurde. Genau dafür steht der Konjunktiv: Wir behaupten nicht, wir berichten.",
-     "ar": "إذن نكونو نقلنا بدقة اللي تقال. وهادشي بالضبط علاش كاين Konjunktiv: حنا ما كندّعيوش، حنا كنبلغو."
+     "ar": "إذن نكون قد نقلنا بدقة ما قيل. وهذا بالضبط سبب وجود Konjunktiv: نحن لا ندّعي، نحن نبلّغ."
     },
     {
      "who": "Redakteurin",
      "de": "Gut. Dann formuliere ich die Überschrift neutral und nenne im Text beide Quellen.",
-     "ar": "مزيان. إذن غادي نكتب العنوان بلا ميلان، وفالنص كنذكر الجوج مصادر."
+     "ar": "جيد. إذن سأكتب العنوان دون ميل، وفي النص أذكر المصدرين."
     },
     {
      "who": "Youssef",
      "de": "Einverstanden. Und kein Adjektiv, das eine Seite bewertet. Sachlich bleiben.",
-     "ar": "متافق. وبلا شي صفة كتقيّم شي جهة. نبقاو موضوعيين."
+     "ar": "موافق. وبلا أي صفة تقيّم جهة. نبقى موضوعيين."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد المحضر: «Sitzung des Ausschusses, 14. Mai. Der Vorsitzende eröffnete die Sitzung und stellte die Beschlussfähigkeit fest. Frau Dr. Weber berichtete über den Stand der Erhebung; sie gab an, die Befragung sei abgeschlossen, die Auswertung stehe noch aus. Herr Lang betonte, die Kosten seien bereits überschritten; er verlangte einen Zwischenbericht bis Ende des Monats. Frau Dr. Weber räumte ein, dass der Zeitplan nicht eingehalten werden könne, und schlug vor, die Auswertung extern zu vergeben. Der Ausschuss beschloss einstimmig, den Vorschlag zu prüfen. Die nächste Sitzung findet am 11. Juni statt.» — شنو اعترفت بيه الدكتورة فيبر؟",
+     "q": "اقرأ هذا المحضر: «Sitzung des Ausschusses, 14. Mai. Der Vorsitzende eröffnete die Sitzung und stellte die Beschlussfähigkeit fest. Frau Dr. Weber berichtete über den Stand der Erhebung; sie gab an, die Befragung sei abgeschlossen, die Auswertung stehe noch aus. Herr Lang betonte, die Kosten seien bereits überschritten; er verlangte einen Zwischenbericht bis Ende des Monats. Frau Dr. Weber räumte ein, dass der Zeitplan nicht eingehalten werden könne, und schlug vor, die Auswertung extern zu vergeben. Der Ausschuss beschloss einstimmig, den Vorschlag zu prüfen. Die nächste Sitzung findet am 11. Juni statt.» — بماذا اعترفت الدكتورة فيبر؟",
      "opts": [
-      "أن الوقت المحدد ما غاديش يتحافظ عليه",
+      "أن الموعد المحدد لن يُحافظ عليه",
       "أن الميزانية كافية",
-      "أن الاستقصاء مازال ما بداش"
+      "أن الاستقصاء لم يبدأ بعد"
      ],
      "a": 0,
      "why": "النص: räumte ein, dass der Zeitplan nicht eingehalten werden könne."
     },
     {
      "type": "mcq",
-     "q": "أشمن فعل كيعبر على النفي فالنقل؟",
+     "q": "أي فعل يعبر عن النفي في النقل؟",
      "opts": [
       "einräumen",
       "dementieren",
@@ -432,7 +432,7 @@
      "type": "fill",
      "q": "Laut ___ (der Bericht) sind die Kosten gestiegen.",
      "a": "Bericht",
-     "why": "laut + Dativ، ولكن بعد laut كيتحيد الarticل فالأخبار: laut Bericht."
+     "why": "laut + Dativ، ولكن بعد laut تُحذف أداة التعريف في الأخبار: laut Bericht."
     },
     {
      "type": "order",
@@ -441,12 +441,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كتقول المتحدثة على النتائج؟",
+     "q": "اسمع: ماذا تقول المتحدثة عن النتائج؟",
      "say": "Die Autorinnen betonen, die Ergebnisse seien vorläufig. Zwar deute alles auf einen Zusammenhang hin, doch die Stichprobe sei zu klein, um daraus Empfehlungen abzuleiten. Weitere Erhebungen seien geplant.",
      "opts": [
       "النتائج مؤقتة، والعينة صغيرة، وخاص مزيد من الاستقصاء",
       "النتائج نهائية وكافية للتوصيات",
-      "ما كاينش ارتباط بين الظواهر"
+      "لا يوجد ارتباط بين الظواهر"
      ],
      "a": 0,
      "why": "seien vorläufig، die Stichprobe sei zu klein، weitere Erhebungen seien geplant."
@@ -455,29 +455,29 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Laut Bericht» كتعني:",
+     "q": "«Laut Bericht» يعني:",
      "opts": [
       "حسب التقرير",
       "ضد التقرير",
-      "بلا تقرير"
+      "دون تقرير"
      ],
      "a": 0,
-     "why": "laut = حسب، كتحدد المصدر."
+     "why": "laut = حسب، تحدد المصدر."
     },
     {
      "type": "mcq",
-     "q": "فالمحضر، شنو ما خاصش يكون؟",
+     "q": "في المحضر، ما الذي لا ينبغي أن يكون؟",
      "opts": [
       "الكلام المنقول",
       "التقييم الشخصي",
       "أسماء المتحدثين"
      ],
      "a": 1,
-     "why": "المحضر كيثبّت اللي تقال، ماشي رأي الكاتب."
+     "why": "المحضر يثبت ما قيل، لا رأي الكاتب."
     },
     {
      "type": "mcq",
-     "q": "أشمن صيغة كتستعمل باش تنقل نتيجة علمية؟",
+     "q": "أي صيغة تُستعمل لنقل نتيجة علمية؟",
      "opts": [
       "Konjunktiv I",
       "Imperativ",

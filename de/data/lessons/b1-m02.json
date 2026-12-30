@@ -7,8 +7,8 @@
    "de": "Die Wohnungssuche",
    "minutes": 17,
    "goals": [
-    "تفهم إعلان شقة وتقرا الشروط ديالو",
-    "تسول على المساحة والكراء والضمان بلا ما تنسى شي حاجة",
+    "تفهم إعلان شقة وتقرأ شروطه",
+    "تسأل عن المساحة والإيجار والضمان دون أن تنسى شيئاً",
     "تستعمل الجملة الواصفة بالحرف (in der / mit dem)"
    ],
    "vocab": [
@@ -31,14 +31,14 @@
      "ar": "المصاريف الإضافية",
      "pl": "",
      "ex": "In den Nebenkosten ist Wasser enthalten.",
-     "exAr": "الماء داخل فالمصاريف الإضافية."
+     "exAr": "الماء داخل في المصاريف الإضافية."
     },
     {
      "de": "die Besichtigung",
      "ar": "المعاينة (زيارة الشقة)",
      "pl": "die Besichtigungen",
      "ex": "Die Besichtigung ist am Samstag um elf.",
-     "exAr": "المعاينة نهار السبت فالحادية عشر."
+     "exAr": "المعاينة يوم السبت في الحادية عشرة."
     },
     {
      "de": "der Quadratmeter",
@@ -49,29 +49,29 @@
     },
     {
      "de": "unmöbliert",
-     "ar": "بلا أثاث",
+     "ar": "بدون أثاث",
      "pl": "",
      "ex": "Die Wohnung ist unmöbliert, ich brauche eigene Möbel.",
-     "exAr": "الشقة بلا أثاث، خاصني الأثاث ديالي."
+     "exAr": "الشقة بدون أثاث، فأحتاج إلى أثاثي الخاص."
     },
     {
      "de": "der Vermieter",
-     "ar": "المالك (اللي كيكري)",
+     "ar": "المالك (الذي يُكري)",
      "pl": "die Vermieter",
      "ex": "Der Vermieter möchte die letzten Gehaltsnachweise sehen.",
-     "exAr": "المالك بغى يشوف آخر كشوف الأجر."
+     "exAr": "المالك يريد أن يرى آخر كشوف الأجر."
     },
     {
      "de": "der Stadtteil",
      "ar": "الحي",
      "pl": "die Stadtteile",
      "ex": "Ich suche eine Wohnung in einem ruhigen Stadtteil.",
-     "exAr": "كنقلب على شقة فحي هادي."
+     "exAr": "أبحث عن شقة في حي هادئ."
     }
    ],
    "grammar": {
     "title": "الجملة الواصفة بالحرف (Relativsatz mit Präposition)",
-    "body": "إلا كان الفعل كيطلب حرف جر، الحرف كيجي قبل الضمير الواصف: Die Wohnung, in der ich wohne, ist ruhig. الحرف كيتحدد من الفعل، والضمير كيتبع جنس الاسم.",
+    "body": "إذا كان الفعل يطلب حرف جر، يأتي الحرف قبل الضمير الواصف: Die Wohnung, in der ich wohne, ist ruhig. والحرف يتحدد من الفعل، والضمير يتبع جنس الاسم.",
     "table": {
      "cols": [
       "الاسم",
@@ -101,15 +101,15 @@
       ]
      ]
     },
-    "tip": "الحرف كيجي من الفعل: wohnen in, sprechen mit, sich interessieren für, sich freuen auf. حفظ الفعل مع الحرف ديالو من الأول.",
+    "tip": "الحرف يأتي من الفعل: wohnen in, sprechen mit, sich interessieren für, sich freuen auf. احفظ الفعل مع حرفه من الأول.",
     "examples": [
      {
       "de": "Das ist die Wohnung, für die ich mich interessiere.",
-      "ar": "هادي هي الشقة اللي مهتم بها."
+      "ar": "هذه هي الشقة التي أهتم بها."
      },
      {
       "de": "Der Nachbar, mit dem ich rede, ist Rentner.",
-      "ar": "الجار اللي كنهدر معاه متقاعد."
+      "ar": "الجار الذي أتحدث معه متقاعد."
      }
     ]
    },
@@ -117,17 +117,17 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
-     "ar": "نهار سعيد، كنعيّط على الإعلان. واش الشقة مازال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. هل الشقة لا تزال خاوية؟"
     },
     {
      "who": "Herr Brandt",
      "de": "Ja, die Wohnung, die Sie gesehen haben, ist noch frei.",
-     "ar": "إيه، الشقة اللي شفتي مازال خاوية."
+     "ar": "نعم، الشقة التي رأيتها لا تزال خاوية."
     },
     {
      "who": "Youssef",
      "de": "Wie hoch ist die Miete und was ist in den Nebenkosten enthalten?",
-     "ar": "شحال الكراء وشنو داخل فالمصاريف الإضافية؟"
+     "ar": "كم الإيجار وما الداخل في المصاريف الإضافية؟"
     },
     {
      "who": "Herr Brandt",
@@ -137,12 +137,12 @@
     {
      "who": "Youssef",
      "de": "Gut. Wann ist die Besichtigung, und was soll ich mitbringen?",
-     "ar": "مزيان. إيمتى المعاينة وشنو خاصني نجيب؟"
+     "ar": "جيد. متى المعاينة وماذا عليّ أن أحضر؟"
     },
     {
      "who": "Herr Brandt",
      "de": "Am Samstag um elf. Bringen Sie bitte die letzten drei Gehaltsnachweise mit.",
-     "ar": "السبت فالحادية عشر. جيب معاك آخر ثلاثة كشوف الأجر عافاك."
+     "ar": "السبت في الحادية عشرة. أحضر معك آخر ثلاثة كشوف الأجر من فضلك."
     }
    ],
    "exercises": [
@@ -165,18 +165,18 @@
     },
     {
      "type": "mcq",
-     "q": "Die Wohnung ist unmöbliert, die Küche ist neu. — شنو كتعني unmöbliert؟",
+     "q": "Die Wohnung ist unmöbliert, die Küche ist neu. — ما تعني unmöbliert؟",
      "opts": [
-      "بلا أثاث",
+      "بدون أثاث",
       "بأثاث كامل",
-      "بلا مطبخ"
+      "دون مطبخ"
      ],
      "a": 0,
-     "why": "möbliert = بأثاث، unmöbliert = بلا أثاث."
+     "why": "möbliert = بأثاث، unmöbliert = دون أثاث."
     },
     {
      "type": "mcq",
-     "q": "شنو معنى Die Kaution ist drei Monatsmieten؟",
+     "q": "ما معنى Die Kaution ist drei Monatsmieten؟",
      "opts": [
       "الضمان هو ثلاثة أشهر كراء",
       "الكراء ثلاثة أشهر",
@@ -236,7 +236,7 @@
       "الضمان"
      ],
      "a": 0,
-     "why": "Nebenkosten = المصاريف اللي كتزيد على الكراء."
+     "why": "Nebenkosten = المصاريف التي تزيد على الكراء."
     }
    ]
   },
@@ -256,42 +256,42 @@
      "ar": "الضجيج",
      "pl": "",
      "ex": "Der Lärm aus der Wohnung über mir ist zu laut.",
-     "exAr": "الضجيج اللي من الشقة اللي فوقي عالي بزاف."
+     "exAr": "الضجيج القادم من الشقة فوقي عالٍ جداً."
     },
     {
      "de": "sich beschweren",
      "ar": "يشتكي",
      "pl": "",
      "ex": "Ich möchte mich über den Lärm beschweren.",
-     "exAr": "بغيت نشكي على الضجيج."
+     "exAr": "أريد الشكوى من الضجيج."
     },
     {
      "de": "die Hausordnung",
      "ar": "قواعد العمارة",
      "pl": "die Hausordnungen",
      "ex": "In der Hausordnung steht, dass man nach 22 Uhr leise sein muss.",
-     "exAr": "فقواعد العمارة مكتوب بلي خاصك تكون هادي من بعد 22."
+     "exAr": "في قواعد العمارة مكتوب أن عليك أن تكون هادئاً بعد 22."
     },
     {
      "de": "Rücksicht nehmen",
      "ar": "يراعي الآخرين",
      "pl": "",
      "ex": "Bitte nehmen Sie Rücksicht auf die Nachbarn.",
-     "exAr": "عافاك راعي الجيران."
+     "exAr": "من فضلك راع الجيران."
     },
     {
      "de": "der Konflikt",
      "ar": "الخلاف",
      "pl": "die Konflikte",
      "ex": "Wir wollen den Konflikt ohne Streit lösen.",
-     "exAr": "بغينا نحلو الخلاف بلا مشاكل."
+     "exAr": "نريد حل الخلاف بدون مشاكل."
     },
     {
      "de": "die Lösung",
      "ar": "الحل",
      "pl": "die Lösungen",
      "ex": "Wir haben eine gute Lösung gefunden.",
-     "exAr": "لقينا حل مزيان."
+     "exAr": "وجدنا حلاً جيداً."
     },
     {
      "de": "die Verwaltung",
@@ -310,7 +310,7 @@
    ],
    "grammar": {
     "title": "obwohl و trotzdem — التعبير على التناقض",
-    "body": "obwohl كتربط جملة ثانوية والفعل كيمشي لآخرها. trotzdem كتبدا جملة جديدة والفعل كيجي مباشرة من بعدها. بجوج كيعنيو تناقض، ولكن التركيب مختالف.",
+    "body": "obwohl تربط جملة ثانوية والفعل يذهب إلى آخرها. وtrotzdem تبدأ جملة جديدة ويأتي الفعل مباشرة بعدها. كلتاهما تعنيان تناقضاً، ولكن التركيب مختلف.",
     "table": {
      "cols": [
       "الكلمة",
@@ -321,29 +321,29 @@
      "rows": [
       [
        "obwohl",
-       "واخا",
+       "رغم أن",
        "جملة ثانوية: الفعل لآخر",
        "Obwohl ich ihn gebeten habe, ist der Lärm laut."
       ],
       [
        "trotzdem",
        "مع ذلك",
-       "جملة جديدة: الفعل فالثاني",
+       "جملة جديدة: الفعل في الثاني",
        "Der Lärm ist laut. Trotzdem macht er die Musik an."
       ],
       [
        "deshalb",
        "لهذا (نتيجة)",
-       "جملة جديدة: الفعل فالثاني",
+       "جملة جديدة: الفعل في الثاني",
        "Der Lärm war zu laut, deshalb habe ich mit ihm gesprochen."
       ]
      ]
     },
-    "tip": "ما تجمعش obwohl وtrotzdem فجملة وحدة. إما Obwohl …, … ولا … Trotzdem …",
+    "tip": "لا تجمع obwohl وtrotzdem في جملة واحدة. إما Obwohl …, … أو … Trotzdem …",
     "examples": [
      {
       "de": "Obwohl die Hausordnung es verbietet, feiert er bis Mitternacht.",
-      "ar": "واخا قواعد العمارة كتمنع هادشي، كيحتفل حتى منتصف الليل."
+      "ar": "رغم أن قواعد العمارة تمنع هذا، يحتفل حتى منتصف الليل."
      },
      {
       "de": "Ich habe ihn freundlich gebeten. Trotzdem ist es laut geblieben.",
@@ -355,45 +355,45 @@
     {
      "who": "Youssef",
      "de": "Guten Abend, Herr Petrov. Haben Sie kurz Zeit? Ich möchte mit Ihnen über etwas sprechen.",
-     "ar": "مسا الخير سيد بيتروف. واش عندك شي دقيقة؟ بغيت نهدر معاك على شي حاجة."
+     "ar": "مساء الخير سيد بيتروف. هل عندك دقيقة؟ أريد أن أتحدث معك في شيء."
     },
     {
      "who": "Herr Petrov",
      "de": "Ja, natürlich. Ist etwas passiert?",
-     "ar": "إيه، طبعاً. واش وقع شي حاجة؟"
+     "ar": "نعم، طبعاً. هل وقع شيء؟"
     },
     {
      "who": "Youssef",
      "de": "Obwohl die Hausordnung nach 22 Uhr Ruhe verlangt, ist die Musik ziemlich laut.",
-     "ar": "واخا قواعد العمارة كتطلب الهدوء من بعد 22، الموسيقى عالية شوية."
+     "ar": "رغم أن قواعد العمارة تطلب الهدوء بعد 22، الموسيقى عالية قليلاً."
     },
     {
      "who": "Herr Petrov",
      "de": "Oh, das tut mir leid. Ich habe die Lautstärke nicht bemerkt.",
-     "ar": "آه، سمح ليا. ما حسيتش بالصوت."
+     "ar": "آه، عذراً. لم أنتبه إلى الصوت."
     },
     {
      "who": "Youssef",
      "de": "Kein Problem. Ich wollte Sie nicht ärgern. Könnten Sie abends etwas leiser machen?",
-     "ar": "ماشي مشكل. ما بغيتش نزعفك. واش تقدر تنقص الصوت بالليل شوية؟"
+     "ar": "لا مشكل. لم أرد أن أغضبك. هل يمكنك أن تخفض الصوت في الليل قليلاً؟"
     },
     {
      "who": "Herr Petrov",
      "de": "Klar. Trotzdem danke, dass Sie direkt mit mir gesprochen haben. So lösen wir den Konflikt ohne Verwaltung.",
-     "ar": "بالتأكيد. مع ذلك شكراً بلي هدرتي معايا ديريكت. هكا كنحلو الخلاف بلا الإدارة."
+     "ar": "بالتأكيد. مع ذلك شكراً لأنك تحدثت معي مباشرة. هكذا نحل الخلاف بدون الإدارة."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "أشمن جملة صحيحة؟",
+     "q": "أي جملة صحيحة؟",
      "opts": [
       "Obwohl ich leise bin, er ist laut.",
       "Obwohl ich leise bin, ist er laut.",
       "Obwohl ich bin leise, ist er laut."
      ],
      "a": 1,
-     "why": "فالجملة الثانوية الفعل كيمشي لآخر: …, ist er laut."
+     "why": "في الجملة الثانوية الفعل يذهب إلى الآخر: …, ist er laut."
     },
     {
      "type": "fill",
@@ -403,14 +403,14 @@
     },
     {
      "type": "mcq",
-     "q": "Obwohl die Hausordnung Ruhe verlangt, ist es jede Nacht laut. — أشمن جملة كتعطي نفس المعنى؟",
+     "q": "Obwohl die Hausordnung Ruhe verlangt, ist es jede Nacht laut. — أي جملة تعطي المعنى نفسه؟",
      "opts": [
       "Es ist jede Nacht laut, obwohl Ruhe verlangt wird.",
       "Es ist jede Nacht laut, deshalb verlangt die Hausordnung Ruhe.",
       "Die Hausordnung verlangt Ruhe, weil es jede Nacht laut ist."
      ],
      "a": 0,
-     "why": "obwohl = واخا؛ الجملة كتعاود نفس التناقض بترتيب صحيح."
+     "why": "… = رغم أن؛ الجملة تعيد التناقض نفسه بترتيب صحيح."
     },
     {
      "type": "fill",
@@ -420,23 +420,23 @@
     },
     {
      "type": "mcq",
-     "q": "شنو أحسن خطوة أولى مع جار كيدير الضجيج؟",
+     "q": "ما أفضل خطوة أولى مع جار يُحدث ضجيجاً؟",
      "opts": [
       "نهدر معاه بهدوء قبل ما نكتب للإدارة",
       "نكتب للإدارة ديريكت",
       "نضرب الباب بقوة"
      ],
      "a": 0,
-     "why": "الهضرة المباشرة والهادية أولاً، والإدارة آخر حل."
+     "why": "الكلام المباشر والهادئ أولاً، والإدارة آخر حل."
     },
     {
      "type": "listen",
      "q": "سمع واختار المعنى",
      "say": "Bitte nehmen Sie Rücksicht auf die Nachbarn.",
      "opts": [
-      "عافاك راعي الجيران",
-      "عافاك سد الباب",
-      "عافاك خلص الكراء"
+      "من فضلك راعِ الجيران",
+      "من فضلك أغلق الباب",
+      "من فضلك ادفع الإيجار"
      ],
      "a": 0,
      "why": "Rücksicht nehmen auf = يراعي."
@@ -452,7 +452,7 @@
       "Deshalb"
      ],
      "a": 0,
-     "why": "جملة ثانوية + الفعل فالأخير → Obwohl."
+     "why": "جملة ثانوية + الفعل في الآخر → Obwohl."
     },
     {
      "type": "mcq",
@@ -467,7 +467,7 @@
     },
     {
      "type": "mcq",
-     "q": "Rücksicht nehmen auf كتعني:",
+     "q": "Rücksicht nehmen auf يعني:",
      "opts": [
       "يراعي",
       "يكتب",

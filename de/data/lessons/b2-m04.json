@@ -7,9 +7,9 @@
    "de": "Institutionen",
    "minutes": 18,
    "goals": [
-    "تعرف شنو كتعني مؤسسة وشنو كتعني مصلحة مختصة",
+    "تعرف ما تعنيه مؤسسة وما تعنيه مصلحة مختصة",
     "تبني جملة موصولة بحرف جر (Relativsatz mit Präposition)",
-    "تكتب وتفهم طلب رسمي بلا غلط"
+    "تكتب وتفهم طلباً رسمياً دون خطأ"
    ],
    "vocab": [
     {
@@ -17,14 +17,14 @@
      "ar": "الإدارة العمومية",
      "pl": "die Behörden",
      "ex": "Die Behörde hat sechs Wochen Zeit für die Antwort.",
-     "exAr": "الإدارة عندها ستة أسابيع باش تجاوب."
+     "exAr": "لدى الإدارة ستة أسابيع للرد."
     },
     {
      "de": "der Antrag",
      "ar": "الطلب",
      "pl": "die Anträge",
      "ex": "Der Antrag muss unterschrieben eingereicht werden.",
-     "exAr": "الطلب خاصو يتقدم موقّع."
+     "exAr": "يجب تقديم الطلب موقّعاً."
     },
     {
      "de": "zuständig",
@@ -38,21 +38,21 @@
      "ar": "يقدّم (طلب)",
      "pl": "",
      "ex": "Reichen Sie die Unterlagen bis Montag ein.",
-     "exAr": "قدّم الوثائق حتى للاثنين."
+     "exAr": "قدّم الوثائق بحلول يوم الاثنين."
     },
     {
      "de": "die Frist",
      "ar": "الأجل",
      "pl": "die Fristen",
      "ex": "Die Frist läuft am Freitag ab.",
-     "exAr": "الأجل كيسالي نهار الجمعة."
+     "exAr": "الأجل ينتهي يوم الجمعة."
     },
     {
      "de": "der Bescheid",
      "ar": "الجواب الرسمي",
      "pl": "die Bescheide",
      "ex": "Der Bescheid kam erst nach drei Monaten.",
-     "exAr": "الجواب الرسمي جا غير من بعد ثلاثة شهور."
+     "exAr": "لم يصل الرد الرسمي إلا بعد ثلاثة أشهر."
     },
     {
      "de": "beantragen",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "الجملة الموصولة بحرف جر",
-    "body": "إلا كان الفعل كيحتاج حرف جر، الحرف كيجي فالجملة الموصولة قبل الاسم الموصول، والحالة كيحددها الحرف: «der Antrag, auf den ich warte».",
+    "body": "إذا كان الفعل يحتاج حرف جر، يأتي الحرف في الجملة الموصولة قبل الاسم الموصول، والحالة يحددها الحرف: «der Antrag, auf den ich warte».",
     "table": {
      "cols": [
       "الصيغة",
@@ -106,20 +106,20 @@
       ],
       [
        "wo",
-       "بلاصة",
+       "مكان",
        "Die Stadt, wo ich wohne, ist klein."
       ]
      ]
     },
-    "tip": "الحرف كيجي قبل الاسم الموصول، والفعل فالأخير. متقولش «Der Antrag, den ich warte auf». وdessen مع المذكر/المحايد، deren مع المؤنث والجمع.",
+    "tip": "الحرف يأتي قبل الاسم الموصول، والفعل في الآخر. ولا تقل «Der Antrag, den ich warte auf». وdessen مع المذكر/الحيادي، وderen مع المؤنث والجمع.",
     "examples": [
      {
       "de": "Die Stelle, bei der ich angefragt habe, hat noch nicht geantwortet.",
-      "ar": "المصلحة اللي سولت فيها مازال ما جاوباتش."
+      "ar": "المصلحة التي سألت فيها لم تجب بعد."
      },
      {
       "de": "Das Formular, mit dem Sie den Antrag stellen, finden Sie online.",
-      "ar": "الاستمارة اللي كتقدم بيها الطلب كاينة أونلاين."
+      "ar": "الاستمارة التي يُقدَّم بها الطلب موجودة عبر الإنترنت."
      }
     ]
    },
@@ -127,42 +127,42 @@
     {
      "who": "Youssef",
      "de": "Guten Tag. Ich habe vor drei Wochen einen Antrag gestellt, auf den ich noch warte.",
-     "ar": "نهار مزيان. قدمت طلب من ثلاثة أسابيع ومازال كنستنى فيه."
+     "ar": "يوم سعيد. قدمت طلباً منذ ثلاثة أسابيع ولا أزال أنتظره."
     },
     {
      "who": "Beamtin",
      "de": "Wie ist Ihre Vorgangsnummer?",
-     "ar": "شنو هو رقم الملف ديالك؟"
+     "ar": "ما رقم ملفك؟"
     },
     {
      "who": "Youssef",
      "de": "Sie steht in dem Brief, den ich bekommen habe, aber leider ist die Frist schon abgelaufen.",
-     "ar": "كاين فالرسالة اللي توصلت بيها، ولكن للأسف الأجل سالا."
+     "ar": "موجود في الرسالة التي توصلت بها، ولكن للأسف الأجل انتهى."
     },
     {
      "who": "Beamtin",
      "de": "Für Verlängerungen ist eine andere Abteilung zuständig, deren Nummer ich Ihnen geben kann.",
-     "ar": "للتمديدات قسم آخر هو المختص، ونقدر نعطيك الرقم ديالو."
+     "ar": "للتمديدات قسم آخر مختص، ويمكنني أن أعطيك رقمه."
     },
     {
      "who": "Youssef",
      "de": "Danke. Kann ich das schriftlich beantragen, oder muss ich persönlich kommen?",
-     "ar": "شكراً. واش نقدر نطلبها كتابياً، ولا خاصني نجي بنفسي؟"
+     "ar": "شكراً. هل يمكنني أن أطلبها كتابياً، أم عليّ أن آتي بنفسي؟"
     },
     {
      "who": "Beamtin",
      "de": "Schriftlich reicht. Alles, was Sie brauchen, steht im Merkblatt.",
-     "ar": "كتابياً كافي. كلشي اللي محتاج كاين فالورقة التوضيحية."
+     "ar": "كتابياً يكفي. كل ما تحتاجه موجود في الورقة التوضيحية."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Wer einen Antrag stellt, sollte die Frist notieren: Nach Ablauf der Frist beginnt das Verfahren von vorn.» شنو كيوقع من بعد الأجل؟",
+     "q": "اقرأ: «…» ماذا يحدث بعد الأجل؟",
      "opts": [
-      "المسطرة كتبدا من الأول",
-      "الطلب كيتقبل أوتوماتيكياً",
-      "الإدارة كتعطي الجواب"
+      "المسطرة تبدأ من الأول",
+      "الطلب يُقبل أوتوماتيكياً",
+      "الإدارة تعطي الجواب"
      ],
      "a": 0,
      "why": "von vorn = من جديد."
@@ -199,11 +199,11 @@
      "type": "fill",
      "q": "Das ist alles, ___ Sie brauchen.",
      "a": "was",
-     "why": "من بعد alles كيجي was."
+     "why": "بعد alles يأتي was."
     },
     {
      "type": "listen",
-     "q": "سمع: شنو خاص يتدار بالطلب؟",
+     "q": "اسمع: ماذا يجب أن يُفعل بالطلب؟",
      "say": "Der Antrag muss unterschrieben eingereicht werden.",
      "opts": [
       "يتقدم موقّع",
@@ -224,11 +224,11 @@
       "deren"
      ],
      "a": 0,
-     "why": "للبلاصة كتستعمل wo."
+     "why": "للمكان تُستعمل wo."
     },
     {
      "type": "mcq",
-     "q": "شنو معنى zuständig؟",
+     "q": "ما معنى zuständig؟",
      "opts": [
       "مختص، مسؤول",
       "ممنوع",
@@ -257,8 +257,8 @@
    "minutes": 18,
    "goals": [
     "تحكي على الانتخابات والحملة الانتخابية",
-    "تنقل كلام شخص آخر بلا ما تعاودو حرفياً (indirekte Rede)",
-    "تستعمل Konjunktiv I فالصحافة والتقارير"
+    "تنقل كلام شخص آخر دون إعادته حرفياً (indirekte Rede)",
+    "تستعمل Konjunktiv I في الصحافة والتقارير"
    ],
    "vocab": [
     {
@@ -266,42 +266,42 @@
      "ar": "الانتخابات",
      "pl": "die Wahlen",
      "ex": "Die Wahl findet im September statt.",
-     "exAr": "الانتخابات غادي توقع فشتنبر."
+     "exAr": "ستُجرى الانتخابات في سبتمبر."
     },
     {
      "de": "wählen",
      "ar": "ينتخب",
      "pl": "",
      "ex": "Zum ersten Mal darf sie dieses Jahr wählen.",
-     "exAr": "هاد العام غادي تنتخب لأول مرة."
+     "exAr": "ستنتخب هذا العام لأول مرة."
     },
     {
      "de": "die Stimme",
      "ar": "الصوت الانتخابي",
      "pl": "die Stimmen",
      "ex": "Die Partei hat zwei Prozent der Stimmen verloren.",
-     "exAr": "الحزب خسر جوج فالمائة من الأصوات."
+     "exAr": "خسر الحزب اثنين في المائة من الأصوات."
     },
     {
      "de": "der Kandidat",
      "ar": "المرشح",
      "pl": "die Kandidaten",
      "ex": "Der Kandidat hat seine Ziele vorgestellt.",
-     "exAr": "المرشح قدم الأهداف ديالو."
+     "exAr": "قدّم المرشح أهدافه."
     },
     {
      "de": "die Mehrheit",
      "ar": "الأغلبية",
      "pl": "die Mehrheiten",
      "ex": "Eine Mehrheit ist noch nicht gesichert.",
-     "exAr": "الأغلبية مازال ما تأكدتش."
+     "exAr": "الأغلبية لم تتأكد بعد."
     },
     {
      "de": "die Regierung",
      "ar": "الحكومة",
      "pl": "die Regierungen",
      "ex": "Die Regierung will die Regeln ändern.",
-     "exAr": "الحكومة بغات تبدل القواعد."
+     "exAr": "الحكومة تريد تغيير القواعد."
     },
     {
      "de": "die Opposition",
@@ -320,7 +320,7 @@
    ],
    "grammar": {
     "title": "النقل غير المباشر: Konjunktiv I",
-    "body": "إلا كنتي كتنقل كلام شي حد، ما كتعاودش كلامو بحالو، ولكن كتستعمل Konjunktiv I. هاد الشي كيبيّن أنك كتنقل، ماشي كتأكد. الصحافة كتستعملو بزاف.",
+    "body": "إذا كنت تنقل كلام أحد، لا تعيد كلامه كما هو، بل تستعمل Konjunktiv I. وهذا يبيّن أنك تنقل، لا تؤكد. والصحافة تستعمله كثيراً.",
     "table": {
      "cols": [
       "الصيغة",
@@ -345,7 +345,7 @@
       ],
       [
        "würde + Infinitiv",
-       "إلا ما بانش الفرق",
+       "إذا لم يظهر الفرق",
        "Er sagt, er würde kommen."
       ],
       [
@@ -360,7 +360,7 @@
       ]
      ]
     },
-    "tip": "إلا كان Konjunktiv I نفسو بحال المضارع العادي (بحال wir kommen)، كتستعمل würde + Infinitiv باش يبان النقل. هاد القاعدة كتفرق بين كلامك وكلام غيرك.",
+    "tip": "إذا كان Konjunktiv I نفسه مثل المضارع العادي (مثل wir kommen)، تستعمل würde + Infinitiv ليظهر النقل. وهذه القاعدة تفرق بين كلامك وكلام غيرك.",
     "examples": [
      {
       "de": "Die Ministerin sagte, die Reform sei notwendig.",
@@ -376,45 +376,45 @@
     {
      "who": "Nadia",
      "de": "Was stand heute in der Zeitung?",
-     "ar": "شنو كان اليوم فالجورنال؟"
+     "ar": "ما كان اليوم في الجريدة؟"
     },
     {
      "who": "Youssef",
      "de": "Der Kandidat sagte, er wolle die Steuern senken.",
-     "ar": "المرشح قال أنه باغي ينقص الضرائب."
+     "ar": "قال المرشح إنه يريد تخفيض الضرائب."
     },
     {
      "who": "Nadia",
      "de": "Und wie hat die Opposition reagiert?",
-     "ar": "وكيفاش تفاعلات المعارضة؟"
+     "ar": "وكيف تفاعلت المعارضة؟"
     },
     {
      "who": "Youssef",
      "de": "Sie meinte, das sei nicht finanzierbar.",
-     "ar": "قالت أن هاد الشي ما يمكنش يتمول."
+     "ar": "قالت إن هذا لا يمكن تمويله."
     },
     {
      "who": "Nadia",
      "de": "Glaubst du das?",
-     "ar": "واش كتصدق هاد الشي؟"
+     "ar": "هل تصدق هذا؟"
     },
     {
      "who": "Youssef",
      "de": "Ich weiß nicht. Der Bericht sagt nur, was die Parteien behaupten, nicht was stimmt.",
-     "ar": "ما عرفتش. التقرير كيقول غير شنو كيدعيو الأحزاب، ماشي شنو صحيح."
+     "ar": "لا أعرف. التقرير يقول فقط ما تدّعيه الأحزاب، لا ما هو صحيح."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «In der indirekten Rede zeigt der Sprecher, dass er nur weitergibt, was jemand anderes gesagt hat.» شنو كيبيّن النقل غير المباشر؟",
+     "q": "اقرأ: «…» ماذا يبين النقل غير المباشر؟",
      "opts": [
-      "أن الكلام ديال شي حد آخر",
+      "أن الكلام لشخص آخر",
       "أن الكلام صحيح",
       "أن الكلام قديم"
      ],
      "a": 0,
-     "why": "النقل كيبيّن المصدر، ماشي الصحة."
+     "why": "النقل يبين المصدر، لا الصحة."
     },
     {
      "type": "mcq",
@@ -452,25 +452,25 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو قال المرشح؟",
+     "q": "اسمع: ماذا قال المرشح؟",
      "say": "Der Kandidat sagte, er wolle die Steuern senken.",
      "opts": [
-      "باغي ينقص الضرائب",
-      "باغي يزيد الضرائب",
-      "ما قالش شي حاجة"
+      "يريد أن ينقص الضرائب",
+      "يريد أن يزيد الضرائب",
+      "لم يقل شيئاً"
      ],
      "a": 0,
-     "why": "wolle … senken = باغي ينقص."
+     "why": "wolle … senken = يريد أن ينقص."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "علاش كنستعملو Konjunktiv I؟",
+     "q": "لماذا نستعمل Konjunktiv I؟",
      "opts": [
-      "باش ننقلو كلام شي حد",
-      "باش نأمرو",
-      "باش نحكيو على المستقبل"
+      "لنقل كلام شخص ما",
+      "للأمر",
+      "للحديث عن المستقبل"
      ],
      "a": 0,
      "why": "Konjunktiv I = النقل غير المباشر."
@@ -488,10 +488,10 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى sich enthalten فالتصويت؟",
+     "q": "ما معنى sich enthalten فالتصويت؟",
      "opts": [
       "يمتنع",
-      "يصوت بلا",
+      "يصوت دون",
       "يصوت مرتين"
      ],
      "a": 0,
@@ -506,7 +506,7 @@
    "minutes": 18,
    "goals": [
     "تشارك فنقاش عام بموقف واضح وحجج",
-    "تستعمل Partizipialkonstruktionen باش تكثف الجملة",
+    "تستعمل Partizipialkonstruktionen لتكثيف الجملة",
     "تحوّل جملة موصولة لصفة مركبة"
    ],
    "vocab": [
@@ -529,14 +529,14 @@
      "ar": "الحل الوسط",
      "pl": "die Kompromisse",
      "ex": "Am Ende stand ein Kompromiss.",
-     "exAr": "فالأخير توصلو لحل وسط."
+     "exAr": "في النهاية توصلوا إلى حل وسط."
     },
     {
      "de": "die Minderheit",
      "ar": "الأقلية",
      "pl": "die Minderheiten",
      "ex": "Eine Minderheit lehnt den Plan ab.",
-     "exAr": "أقلية كترفض الخطة."
+     "exAr": "أقلية ترفض الخطة."
     },
     {
      "de": "durchsetzen",
@@ -550,26 +550,26 @@
      "ar": "المقاومة",
      "pl": "",
      "ex": "Gegen die Pläne gibt es großen Widerstand.",
-     "exAr": "كاين مقاومة كبيرة ضد الخطط."
+     "exAr": "توجد مقاومة كبيرة ضد الخطط."
     },
     {
      "de": "die Maßnahme",
      "ar": "الإجراء",
      "pl": "die Maßnahmen",
      "ex": "Die beschlossenen Maßnahmen greifen langsam.",
-     "exAr": "الإجراءات اللي تقررو كيبداو كيبانو بشوية."
+     "exAr": "الإجراءات المتخذة تبدأ بالظهور ببطء."
     },
     {
      "de": "umstritten",
      "ar": "مثير للجدل",
      "pl": "",
      "ex": "Das Projekt ist bis heute umstritten.",
-     "exAr": "المشروع مازال مثير للجدل حتى اليوم."
+     "exAr": "المشروع لا يزال مثيراً للجدل حتى اليوم."
     }
    ],
    "grammar": {
     "title": "الصفة المركبة من جملة: Partizipialkonstruktion",
-    "body": "بدل ما تقول «die Mieten, die steigen»، كتقول «die steigenden Mieten». هاد الشي كيقصر الجملة وكيعطي أسلوب رسمي وصحافي.",
+    "body": "بدل أن تقول «die Mieten, die steigen»، تقول «die steigenden Mieten». وهذا يقصر الجملة ويعطي أسلوباً رسمياً وصحافياً.",
     "table": {
      "cols": [
       "التركيب",
@@ -579,7 +579,7 @@
      "rows": [
       [
        "Partizip I + Nomen",
-       "كيوقع دابا",
+       "يقع الآن",
        "die steigenden Mieten"
       ],
       [
@@ -599,25 +599,25 @@
       ],
       [
        "مع فاعل",
-       "من كيدير",
+       "من يفعل",
        "die von der Regierung beschlossenen Maßnahmen"
       ],
       [
        "ملاحظة",
-       "بلا أداة",
+       "دون أداة",
        "ein viel diskutiertes Problem"
       ]
      ]
     },
-    "tip": "الصفة كتاخد النهاية ديال النعت العادي حسب الحالة والجنس: «die steigendEN Mieten» (جمع، Nominativ). هاد النهاية هي اللي كيغلطو فيها بزاف.",
+    "tip": "الصفة تأخذ نهاية النعت العادي حسب الحالة والجنس: «die steigendEN Mieten» (جمع، Nominativ). وهذه النهاية هي التي يُخطئ فيها كثيرون.",
     "examples": [
      {
       "de": "Die seit Jahren steigenden Mieten belasten viele Familien.",
-      "ar": "الكري اللي كيطلع من سنين كيتقل على بزاف من العائلات."
+      "ar": "الإيجار الذي يرتفع منذ سنوات يثقل على كثير من العائلات."
      },
      {
       "de": "Die von der Regierung beschlossenen Maßnahmen sind umstritten.",
-      "ar": "الإجراءات اللي قرراتها الحكومة مثيرة للجدل."
+      "ar": "الإجراءات التي قررتها الحكومة مثيرة للجدل."
      }
     ]
    },
@@ -625,42 +625,42 @@
     {
      "who": "Moderator",
      "de": "Die steigenden Mieten sind das Thema heute. Was fordern Sie?",
-     "ar": "الكري اللي كيطلع هو موضوع اليوم. شنو كتطالبو؟"
+     "ar": "الإيجار المرتفع هو موضوع اليوم. ماذا تطالبون؟"
     },
     {
      "who": "Youssef",
      "de": "Wir fordern eine feste Obergrenze für die nächsten fünf Jahre.",
-     "ar": "كنطالبو بسقف محدد لخمس سنين الجايين."
+     "ar": "نطالب بسقف محدد للسنوات الخمس القادمة."
     },
     {
      "who": "Gegenseite",
      "de": "Eine solche Maßnahme würde den Wohnungsbau bremsen.",
-     "ar": "إجراء بحال هادا غادي يوقف البناء."
+     "ar": "إجراء مثل هذا سيوقف البناء."
     },
     {
      "who": "Youssef",
      "de": "Das ist ein ernst zu nehmender Einwand, aber die Mieten sind schon jetzt unbezahlbar.",
-     "ar": "هاد اعتراض خاص ياخد بعين الاعتبار، ولكن الكري دابا ما يتقدرش يتخلص."
+     "ar": "هذا اعتراض يجب أن يؤخذ بعين الاعتبار، ولكن الإيجار الآن لا يمكن تحمله."
     },
     {
      "who": "Moderator",
      "de": "Gibt es einen Kompromiss?",
-     "ar": "واش كاين حل وسط؟"
+     "ar": "هل يوجد حل وسط؟"
     },
     {
      "who": "Youssef",
      "de": "Ja: eine Grenze nur in den Städten mit der größten Nachfrage.",
-     "ar": "إيه: سقف غير فالمدن اللي فيها الطلب كبير."
+     "ar": "نعم: سقف فقط في المدن التي فيها الطلب كبير."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «In einer Debatte gewinnt nicht, wer lauter spricht, sondern wer die besseren Gründe hat.» شنو كيربح فالنقاش؟",
+     "q": "اقرأ: «…» ماذا يربح في النقاش؟",
      "opts": [
-      "اللي عندو حجج أقوى",
-      "اللي كيهدر بالعالي",
-      "اللي كيهدر أكثر"
+      "من لديه حجج أقوى",
+      "الذي يتحدث بصوت عالٍ",
+      "الذي يتحدث أكثر"
      ],
      "a": 0,
      "why": "die besseren Gründe = الحجج الأحسن."
@@ -701,7 +701,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كتطالب الجهة اللي كتهدر؟",
+     "q": "استمع: بماذا تطالب الجهة التي تتحدث؟",
      "say": "Wir fordern eine feste Obergrenze für die nächsten fünf Jahre.",
      "opts": [
       "سقف ثابت للكري",
@@ -715,7 +715,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«die ___ Preise» (الأسعار اللي كتطلع دابا)",
+     "q": "«die ___ Preise» (الأسعار التي ترتفع الآن)",
      "opts": [
       "steigenden",
       "gestiegenen",
@@ -726,7 +726,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو معنى umstritten؟",
+     "q": "ما معنى umstritten؟",
      "opts": [
       "مثير للجدل",
       "واضح",

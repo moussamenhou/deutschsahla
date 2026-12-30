@@ -8,8 +8,8 @@
    "minutes": 22,
    "goals": [
     "تبني Konjunktiv II الماضي: hätte/wäre + Partizip II",
-    "تعبر على الندم والشرط اللي ما تحققش",
-    "تفرّق بين «لو كان» و«لو دار» فالجملة الوحدة"
+    "تعبر عن الندم والشرط الذي لم يتحقق",
+    "تفرق بين «لو كان» و«لو فعل» في الجملة نفسها"
    ],
    "vocab": [
     {
@@ -17,21 +17,21 @@
      "ar": "العتاب، اللوم",
      "pl": "die Vorwürfe",
      "ex": "Der Vorwurf, er habe nichts unternommen, wiegt schwer.",
-     "exAr": "العتاب بأنه ما دار والو تقيل."
+     "exAr": "اللوم على أنه لم يفعل شيئاً يقع ثقيلاً."
     },
     {
      "de": "bereuen",
      "ar": "يندم على",
      "pl": "",
      "ex": "Ich bereue, dass ich damals nicht widersprochen habe.",
-     "exAr": "كنندم أني ما عارضتش ديك الساعة."
+     "exAr": "أندم على أنني لم أعترض آنذاك."
     },
     {
      "de": "versäumen",
      "ar": "يفوّت، يضيّع",
      "pl": "",
      "ex": "Hätte er den Termin nicht versäumt, wäre der Antrag bewilligt worden.",
-     "exAr": "لو ما فوّتش الموعد، الطلب كان غادي يتقبل."
+     "exAr": "لو لم يفوّت الموعد، لكان الطلب قد قُبل."
     },
     {
      "de": "die Unterlassung",
@@ -45,7 +45,7 @@
      "ar": "يمتنع عن، يحيد",
      "pl": "",
      "ex": "Er hätte die Bemerkung besser unterlassen.",
-     "exAr": "كان خير ليه يحيد ديك الملاحظة."
+     "exAr": "كان أفضل له أن يحذف تلك الملاحظة."
     },
     {
      "de": "die Konsequenz",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "Konjunktiv II الماضي: hätte/wäre + Partizip",
-    "body": "باش تحكي على شي حاجة ما وقعتش فالماضي، كتستعمل hätte ولا wäre + Partizip II. «Ich hätte mehr lernen sollen» = كان خاصني نقرا أكثر. «Er wäre gekommen» = كان غادي يجي. الأفعال اللي كتاخد sein فالماضي كتاخد wäre: «Sie wäre früher gegangen». الأفعال اللي كتاخد haben كتاخد hätte: «Wir hätten das gewusst». والأفعال اللي كتاخد werden كتاخد würde: «Es würde gemacht werden». ملاحظة مهمة: فالماضي، Konjunktiv II ما كيتبدلش حسب الزمن — الجملة الرئيسية والفرعية بجوج كيبقاو فهاد الشكل: «Wenn er das gewusst hätte, hätte er anders entschieden.» الجملة الشرطية كتقلب: wenn + الفعل فالأخير، ومن بعد الجملة الرئيسية كتبدا بالفعل.",
+    "body": "للحديث عن شيء لم يقع في الماضي، تستعمل hätte أو wäre + Partizip II. «Ich hätte mehr lernen sollen» = كان عليّ أن أدرس أكثر. «Er wäre gekommen» = كان سيأتي. والأفعال التي تأخذ sein في الماضي تأخذ wäre: «Sie wäre früher gegangen». والأفعال التي تأخذ haben تأخذ hätte: «Wir hätten das gewusst». والأفعال التي تأخذ werden تأخذ würde: «Es würde gemacht werden». وملاحظة مهمة: في الماضي، لا يتغير Konjunktiv II حسب الزمن — الجملة الرئيسية والفرعية كلتاهما تبقى في هذا الشكل: «Wenn er das gewusst hätte, hätte er anders entschieden.» والجملة الشرطية تقلب: wenn + الفعل في الآخر، ثم الجملة الرئيسية تبدأ بالفعل.",
     "table": {
      "cols": [
       "المعنى",
@@ -90,7 +90,7 @@
        "Sie wäre lieber zu Hause geblieben."
       ],
       [
-       "شرط ما تحققش",
+       "شرط لم يتحقق",
        "wenn ... hätte, hätte ...",
        "Wenn wir mehr Zeit gehabt hätten, hätten wir es geschafft."
       ],
@@ -111,19 +111,19 @@
       ]
      ]
     },
-    "tip": "ماشي كل شرط كيتكتب بـwenn فالأول. إلا بدا الشرط بجملة رئيسية، كتقلب الترتيب: «Hätte er den Termin nicht versäumt, wäre der Antrag bewilligt worden.» بلا wenn، ولكن الفعل فالأول. ورد بالك: «wenn ... würde» ماشي دايماً صحيح فالماضي — استعمل hätte/wäre.",
+    "tip": "ليس كل شرط يُكتب بـwenn في الأول. وإذا بدأ الشرط بجملة رئيسية، ينقلب الترتيب: «Hätte er den Termin nicht versäumt, wäre der Antrag bewilligt worden.» دون wenn، ولكن الفعل في الأول. وانتبه: «wenn ... würde» ليست دائماً صحيحة في الماضي — استعمل hätte/wäre.",
     "examples": [
      {
       "de": "Hätte die Kommission die Zahlen früher geprüft, wäre der Fehler aufgefallen.",
-      "ar": "لو راجعت اللجنة الأرقام بكري، الخطأ كان غادي يبان."
+      "ar": "لو راجعت اللجنة الأرقام مبكراً، لكان الخطأ سيظهر."
      },
      {
       "de": "Wir hätten die Entscheidung ohne Rücksprache nicht treffen dürfen.",
-      "ar": "ما كانش خاصنا ناخدو القرار بلا مشاورة."
+      "ar": "ما كان علينا أن نتخذ القرار دون مشاورة."
      },
      {
       "de": "Er wäre bereit gewesen, die Kosten zu übernehmen.",
-      "ar": "كان غادي يكون مستعد يتحمل التكاليف."
+      "ar": "كان سيكون مستعداً لتحمل التكاليف."
      }
     ]
    },
@@ -131,38 +131,38 @@
     {
      "who": "Vorgesetzte",
      "de": "Der Bericht ist zu spät angekommen. Was ist passiert?",
-     "ar": "التقرير وصل متأخر. شنو وقع؟"
+     "ar": "وصل التقرير متأخراً. ما الذي حدث؟"
     },
     {
      "who": "Youssef",
      "de": "Ich hätte die Frist im System eintragen müssen. Dann hätte das Team die Vorlage rechtzeitig gesehen.",
-     "ar": "كان خاصني نكتب الأجل فالنظام. إذن الفريق كان غادي يشوف النموذج فوقتو."
+     "ar": "كان عليّ أن أكتب الأجل في النظام. إذن كان الفريق سيرى النموذج في وقته."
     },
     {
      "who": "Vorgesetzte",
      "de": "Und warum haben Sie es nicht getan?",
-     "ar": "وعلاش ما درتيهاش؟"
+     "ar": "ولماذا لم تفعلها؟"
     },
     {
      "who": "Youssef",
      "de": "Ich war zwei Tage krank. Aber das ist keine Entschuldigung: Ich hätte einen Kollegen informieren sollen.",
-     "ar": "كنت مريض جوج أيام. ولكن هادشي ماشي عذر: كان خاصني نخبر شي زميل."
+     "ar": "كنت مريضاً يومين. ولكن هذا ليس عذراً: كان عليّ أن أخبر أحد الزملاء."
     },
     {
      "who": "Vorgesetzte",
      "de": "Wenn Sie das getan hätten, wäre der Schaden nicht entstanden. Für das nächste Mal: Vertretung schriftlich regeln.",
-     "ar": "لو درتي هكاك، الضرر ما كانش غادي يوقع. المرة الجاية: نظم النيابة كتابياً."
+     "ar": "لو فعلت ذلك، لما وقع الضرر. المرة القادمة: نظم النيابة كتابياً."
     },
     {
      "who": "Youssef",
      "de": "Verstanden. Ich hätte es besser machen können, und ich werde es künftig so handhaben.",
-     "ar": "مفهوم. كان نقدر ندير أحسن، وغادي نديرها هكاك من دابا."
+     "ar": "مفهوم. كنت أستطيع أن أفعل أفضل، وسأفعلها هكذا من الآن."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Rückblickend ist die Entscheidung schwer zu verteidigen. Der Ausschuss tagte am 3. März, ohne die Stellungnahme der Fachabteilung abzuwarten. Wäre diese Stellungnahme eingegangen, hätte sie auf zwei Risiken hingewiesen: die fehlende Genehmigung und die ungeklärte Finanzierung. Beide Punkte wurden später zum Problem. Die Vorsitzende räumte inzwischen ein, man hätte die Sitzung verschieben können. Sie betonte jedoch, zum damaligen Zeitpunkt habe man unter erheblichem Zeitdruck gestanden. Der Bericht der internen Revision kommt zu dem Schluss, dass der Schaden bei sorgfältigerer Prüfung vermeidbar gewesen wäre.» — شنو كيستنتج تقرير المراجعة الداخلية؟",
+     "q": "اقرأ هذا النص: «Rückblickend ist die Entscheidung schwer zu verteidigen. Der Ausschuss tagte am 3. März, ohne die Stellungnahme der Fachabteilung abzuwarten. Wäre diese Stellungnahme eingegangen, hätte sie auf zwei Risiken hingewiesen: die fehlende Genehmigung und die ungeklärte Finanzierung. Beide Punkte wurden später zum Problem. Die Vorsitzende räumte inzwischen ein, man hätte die Sitzung verschieben können. Sie betonte jedoch, zum damaligen Zeitpunkt habe man unter erheblichem Zeitdruck gestanden. Der Bericht der internen Revision kommt zu dem Schluss, dass der Schaden bei sorgfältigerer Prüfung vermeidbar gewesen wäre.» — ما الذي يستنتجه تقرير المراجعة الداخلية؟",
      "opts": [
       "أن الضرر كان يمكن تجنبه بفحص أكثر عناية",
       "أن الضرر كان حتمي",
@@ -173,40 +173,40 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة كتعبر على الندم فالماضي؟",
+     "q": "أي جملة تعبر عن الندم في الماضي؟",
      "opts": [
       "Ich hätte ihn warnen sollen.",
       "Ich warne ihn.",
       "Ich würde ihn warnen."
      ],
      "a": 0,
-     "why": "hätte + Partizip + Modalverb = كان خاصني/كان نقدر فالماضي."
+     "why": "hätte + Partizip + Modalverb = كان عليّ/كنت أستطيع في الماضي."
     },
     {
      "type": "fill",
      "q": "Wenn er die Zahlen geprüft ___, wäre der Fehler aufgefallen.",
      "a": "hätte",
-     "why": "الشرط غير الواقع فالماضي: hätte + Partizip."
+     "why": "الشرط غير الواقع في الماضي: hätte + Partizip."
     },
     {
      "type": "fill",
      "q": "Sie ___ lieber zu Hause geblieben.",
      "a": "wäre",
-     "why": "الفعل bleiben كياخد sein، إذن wäre + Partizip."
+     "why": "الفعل bleiben يأخذ sein، إذن wäre + Partizip."
     },
     {
      "type": "order",
-     "q": "رتّب الجملة الشرطية بلا wenn:",
+     "q": "رتّب الجملة الشرطية دون wenn:",
      "a": "Hätte die Kommission die Zahlen geprüft wäre der Fehler aufgefallen."
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كان خاص يتدار؟",
+     "q": "اسمع: ماذا كان يجب أن يُفعل؟",
      "say": "Wir hätten den Antrag erst prüfen müssen, bevor wir ihn weiterleiten. Jetzt fehlt die Genehmigung, und das Verfahren ruht. Hätte die Fachabteilung mitentschieden, wäre uns das erspart geblieben.",
      "opts": [
-      "كان خاصهم يراجعو الطلب قبل ما يصيفطوه",
-      "كان خاصهم يصيفطو الطلب بلا مراجعة",
-      "كان خاصهم يلغيو المسطرة"
+      "كان عليهم أن يراجعوا الطلب قبل أن يرسلوه",
+      "كان عليهم أن يرسلوا الطلب دون مراجعة",
+      "كان عليهم أن يلغوا المسطرة"
      ],
      "a": 0,
      "why": "hätten erst prüfen müssen, bevor wir ihn weiterleiten."
@@ -215,36 +215,36 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "Konjunktiv II الماضي ديال «kommen» مع er هو:",
+     "q": "Konjunktiv II الماضي للفعل «kommen» مع er هو:",
      "opts": [
       "er wäre gekommen",
       "er hätte gekommen",
       "er würde gekommen"
      ],
      "a": 0,
-     "why": "kommen كياخد sein: wäre gekommen."
+     "why": "kommen يأخذ sein: wäre gekommen."
     },
     {
      "type": "mcq",
-     "q": "«Ich hätte es wissen müssen» كتعني:",
+     "q": "«Ich hätte es wissen müssen» يعني:",
      "opts": [
-      "كان خاصني نعرفو",
-      "خاصني نعرفو دابا",
-      "غادي نعرفو"
+      "كان عليّ أن أعرفه",
+      "عليّ أن أعرفه الآن",
+      "سأعرفه"
      ],
      "a": 0,
-     "why": "hätte + wissen + müssen = كان خاصني نكون عارف."
+     "why": "hätte + wissen + müssen = كان عليّ أن أكون عارفاً."
     },
     {
      "type": "mcq",
-     "q": "شنو كيتزاد مع «wenn» فالجملة الشرطية؟",
+     "q": "ما الذي يُضاف مع «wenn» في الجملة الشرطية؟",
      "opts": [
-      "الفعل كيمشي فالأخير",
-      "الفعل كيجي فالأول",
-      "ما كاينش فعل"
+      "الفعل يذهب في الآخر",
+      "الفعل يأتي في الأول",
+      "لا يوجد فعل"
      ],
      "a": 0,
-     "why": "فالنسبة بـwenn الفعل المصرّف كيمشي فالأخير."
+     "why": "فالنسبة بـwenn الفعل المصرّف يذهب في الآخر."
     }
    ]
   },
@@ -255,7 +255,7 @@
    "minutes": 22,
    "goals": [
     "تستعمل könnte, müsste, sollte, dürfte بمعانيها الدقيقة: عرض، إلزام، نصيحة، احتمال",
-    "تصيغ طلب مهني مؤدب بلا ما تكون مباشر ولا ضعيف",
+    "تصوغ طلباً مهنياً مؤدباً دون أن تكون مباشراً ولا ضعيفاً",
     "تعبر على الأمنية والاستثناء بـes sei denn وandernfalls"
    ],
    "vocab": [
@@ -271,21 +271,21 @@
      "ar": "يقترح بقوة، ينصح",
      "pl": "",
      "ex": "Wir legen Ihnen nahe, den Antrag zu überarbeiten.",
-     "exAr": "كننصحوك بقوة تعاود الطلب."
+     "exAr": "ننصحك بقوة بإعادة الطلب."
     },
     {
      "de": "angebracht",
      "ar": "مستحسن، مناسب",
      "pl": "",
      "ex": "Eine kurze Entschuldigung wäre angebracht.",
-     "exAr": "شي اعتذار قصير كان غادي يكون مناسب."
+     "exAr": "اعتذار قصير سيكون مناسباً."
     },
     {
      "de": "die Zurückhaltung",
      "ar": "التحفظ",
      "pl": "",
      "ex": "Bei diesem Ton wäre Zurückhaltung klüger.",
-     "exAr": "بهاد النبرة، التحفظ كان غادي يكون أعقل."
+     "exAr": "بهذه النبرة، كان التحفظ أعقل."
     },
     {
      "de": "der Vorbehalt",
@@ -299,26 +299,26 @@
      "ar": "إلا إذا",
      "pl": "",
      "ex": "Wir beginnen um neun, es sei denn, jemand ist verhindert.",
-     "exAr": "كنبداو فالتاسعة، إلا إذا شي واحد ما قدرش."
+     "exAr": "نبدأ في التاسعة، إلا إذا تعذر على أحد الحضور."
     },
     {
      "de": "andernfalls",
-     "ar": "وإلا، فالحالة الأخرى",
+     "ar": "وإلا، في الحالة الأخرى",
      "pl": "",
      "ex": "Die Frist endet am Freitag; andernfalls verfällt der Anspruch.",
-     "exAr": "الأجل كيسالي نهار الجمعة؛ وإلا كيسقط الحق."
+     "exAr": "الأجل ينتهي يوم الجمعة؛ وإلا يسقط الحق."
     },
     {
      "de": "die Rücksicht",
      "ar": "المراعاة، الاعتبار",
      "pl": "",
      "ex": "Aus Rücksicht auf die Angehörigen wurde nichts veröffentlicht.",
-     "exAr": "مراعاة للعائلة، ما تنشر والو."
+     "exAr": "مراعاة للعائلة، لا تنشر شيئاً."
     }
    ],
    "grammar": {
     "title": "Modalverben فـKonjunktiv II: أربع درجات",
-    "body": "كل modalverb فـKonjunktiv II عندو معنى خاص. könnte = عرض ولا إمكانية: «Wir könnten den Termin verschieben». müsste = إلزام منطقي: «Der Bericht müsste längst da sein». sollte = نصيحة ولا توقع: «Sie sollten das schriftlich machen». dürfte = احتمال قوي: «Das dürfte reichen». الأدب المهني كيتبنى على هاد الأفعال: عوض «Schicken Sie mir den Bericht» كتقول «Könnten Sie mir den Bericht bis Freitag schicken?» ولا «Wäre es möglich, dass ...». الشك كيتعبر بـ«dürfte» و«sollte» بلا ما تتهم: «Das dürfte ein Versehen sein». الاستثناء كيتصاغ بـes sei denn (إلا إذا)، والبديل السلبي بـandernfalls (وإلا). والأمنية كتاخد doch ولا nur: «Wenn ich doch mehr Zeit hätte!»",
+    "body": "كل modalverb في Konjunktiv II له معنى خاص. könnte = عرض أو إمكانية: «Wir könnten den Termin verschieben». müsste = إلزام منطقي: «Der Bericht müsste längst da sein». sollte = نصيحة أو توقع: «Sie sollten das schriftlich machen». dürfte = احتمال قوي: «Das dürfte reichen». والأدب المهني يُبنى على هذه الأفعال: بدل «Schicken Sie mir den Bericht» تقول «Könnten Sie mir den Bericht bis Freitag schicken?» أو «Wäre es möglich, dass ...». والشك يُعبَّر عنه بـ«dürfte» و«sollte» دون اتهام: «Das dürfte ein Versehen sein». والاستثناء يُصاغ بـes sei denn (إلا إذا)، والبديل السلبي بـandernfalls (وإلا). والأمنية تأخذ doch أو nur: «Wenn ich doch mehr Zeit hätte!»",
     "table": {
      "cols": [
       "الفعل",
@@ -348,7 +348,7 @@
       ],
       [
        "hätte ... können",
-       "قدرة ما تستعملاتش",
+       "قدرة لم تُستعمل",
        "Sie hätten uns informieren können."
       ],
       [
@@ -358,19 +358,19 @@
       ]
      ]
     },
-    "tip": "«Sollte» ماشي غير نصيحة: فالجملة الشرطية كتعني «إلا وقع». «Sollte der Antrag abgelehnt werden, legen wir Widerspruch ein» = إلا ترفض الطلب، غادي نعترضو. وهاد الشكل كيتستعمل بزاف فالإدارة حيت كيبعد الاحتمال بلا ما يأكدو.",
+    "tip": "«Sollte» ليس نصيحة فقط: في الجملة الشرطية تعني «إذا وقع». «Sollte der Antrag abgelehnt werden, legen wir Widerspruch ein» = إذا رُفض الطلب، سنعترض. وهذا الشكل يُستعمل كثيراً في الإدارة لأنه يبعد الاحتمال دون تأكيده.",
     "examples": [
      {
       "de": "Könnten Sie mir bis Montag mitteilen, ob die Mittel bewilligt werden?",
-      "ar": "واش تقدر تخبرني حتى الاثنين واش الموارد غادي تتقبل؟"
+      "ar": "هل يمكنك أن تخبرني بحلول الاثنين إن كانت الموارد ستُقبل؟"
      },
      {
       "de": "Sollte die Frist nicht reichen, wäre eine Verlängerung zu beantragen.",
-      "ar": "إلا ما كفاتش المدة، خاص يتقدم طلب تمديد."
+      "ar": "إذا لم تكفِ المدة، يجب تقديم طلب تمديد."
      },
      {
       "de": "Das dürfte ein Missverständnis sein; andernfalls müssten wir reagieren.",
-      "ar": "هادشي غالباً سوء فهم؛ وإلا كان خاصنا نتفاعلو."
+      "ar": "هذا غالباً سوء فهم؛ وإلا كان علينا أن نتفاعل."
      }
     ]
    },
@@ -378,41 +378,41 @@
     {
      "who": "Kundin",
      "de": "Ich möchte den Vertrag kündigen. Geht das sofort?",
-     "ar": "بغيت نفسخ العقد. واش ممكن دغيا؟"
+     "ar": "أريد فسخ العقد. هل هذا ممكن فوراً؟"
     },
     {
      "who": "Youssef",
      "de": "Grundsätzlich ja, allerdings müssten wir die Kündigungsfrist beachten. Sie könnten aber eine Ausnahme beantragen.",
-     "ar": "من حيث المبدأ إيه، ولكن خاصنا نحترمو أجل الإشعار. ولكن تقدري تطلبي استثناء."
+     "ar": "من حيث المبدأ نعم، ولكن علينا أن نحترم أجل الإشعار. ولكن يمكنك أن تطلبي استثناءً."
     },
     {
      "who": "Kundin",
      "de": "Und wie lange würde das dauern?",
-     "ar": "وشحال غادي ياخد هادشي؟"
+     "ar": "وكم سيأخذ هذا؟"
     },
     {
      "who": "Youssef",
      "de": "Zwei bis drei Wochen. Es wäre allerdings sinnvoll, den Antrag schriftlich einzureichen, es sei denn, Sie kommen persönlich vorbei.",
-     "ar": "من جوج لثلاثة أسابيع. ولكن غادي يكون معقول تودعي الطلب كتابياً، إلا إذا جيتي بنفسك."
+     "ar": "من أسبوعين إلى ثلاثة. ولكن سيكون معقولاً أن تودعي الطلب كتابياً، إلا إذا جئت بنفسك."
     },
     {
      "who": "Kundin",
      "de": "Dann schicke ich ihn heute. Sollte ich eine Bestätigung verlangen?",
-     "ar": "إذن غادي نصيفطو اليوم. واش خاصني نطلب إشهاد؟"
+     "ar": "إذن سأرسله اليوم. هل عليّ أن أطلب إشهاداً؟"
     },
     {
      "who": "Youssef",
      "de": "Das sollten Sie auf jeden Fall tun. Andernfalls könnten Sie später nicht nachweisen, dass Sie fristgerecht gehandelt haben.",
-     "ar": "خاصك تديري هكاك بلا شك. وإلا ما تقدريش تثبتي من بعد أنك تصرفتي فوقت."
+     "ar": "عليك أن تفعلي ذلك دون شك. وإلا لن تستطيعي إثبات أنك تصرفت في الوقت المناسب."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد الإيميل المهني: «Sehr geehrte Frau Neumann, vielen Dank für Ihre Rückmeldung vom 4. Juni. Zu Ihrem Einwand, die Kostenaufstellung sei unvollständig, möchten wir wie folgt Stellung nehmen: Die Positionen 4 und 7 wurden nachträglich ergänzt; die aktualisierte Fassung erhalten Sie mit dieser Nachricht. Ob die Gesamtsumme damit abschließend bestätigt werden kann, dürfte von der noch ausstehenden Prüfung durch die Revision abhängen. Wir legen Ihnen nahe, die Freigabe erst nach deren Rückmeldung zu erteilen, es sei denn, der Zeitplan lässt dies nicht zu. Sollte eine Zwischenfreigabe erforderlich sein, müssten wir dies schriftlich vereinbaren. Für Rückfragen stehen wir Ihnen gern zur Verfügung.» — شنو كيقترح الكاتب بخصوص المصادقة؟",
+     "q": "اقرأ هذا البريد المهني: «Sehr geehrte Frau Neumann, vielen Dank für Ihre Rückmeldung vom 4. Juni. Zu Ihrem Einwand, die Kostenaufstellung sei unvollständig, möchten wir wie folgt Stellung nehmen: Die Positionen 4 und 7 wurden nachträglich ergänzt; die aktualisierte Fassung erhalten Sie mit dieser Nachricht. Ob die Gesamtsumme damit abschließend bestätigt werden kann, dürfte von der noch ausstehenden Prüfung durch die Revision abhängen. Wir legen Ihnen nahe, die Freigabe erst nach deren Rückmeldung zu erteilen, es sei denn, der Zeitplan lässt dies nicht zu. Sollte eine Zwischenfreigabe erforderlich sein, müssten wir dies schriftlich vereinbaren. Für Rückfragen stehen wir Ihnen gern zur Verfügung.» — ما الذي يقترحه الكاتب بخصوص المصادقة؟",
      "opts": [
       "يستنى رأي المراجعة قبل المصادقة، إلا إذا الوقت ما سمحش",
-      "يصادق دغيا بلا مراجعة",
+      "يصادق بسرعة دون مراجعة",
       "يلغي العملية"
      ],
      "a": 0,
@@ -420,26 +420,26 @@
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة فيها عرض مهني مؤدب؟",
+     "q": "أي جملة فيها عرض مهني مؤدب؟",
      "opts": [
       "Schicken Sie mir den Bericht bis Freitag.",
       "Könnten Sie mir den Bericht bis Freitag schicken?",
       "Der Bericht muss bis Freitag da sein."
      ],
      "a": 1,
-     "why": "Könnten ... ? هي الصيغة المؤدبة ديال الطلب."
+     "why": "Könnten ... ? هي الصيغة المؤدبة للطلب."
     },
     {
      "type": "fill",
      "q": "___ der Antrag abgelehnt werden, legen wir Widerspruch ein.",
      "a": "Sollte",
-     "why": "Sollte فالأول = إلا وقع (شرط محتمل)."
+     "why": "Sollte في الأول = إذا وقع (شرط محتمل)."
     },
     {
      "type": "fill",
      "q": "Die Frist endet am Freitag; ___ verfällt der Anspruch.",
      "a": "andernfalls",
-     "why": "andernfalls = وإلا، فالحالة الأخرى."
+     "why": "andernfalls = وإلا، في الحالة الأخرى."
     },
     {
      "type": "order",
@@ -448,12 +448,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو الاحتمال اللي كيطرحو المتحدث؟",
+     "q": "استمع: ما الاحتمال الذي يطرحه المتحدث؟",
      "say": "Die Verzögerung dürfte auf die Umstellung der Software zurückgehen. Sollte sich das bestätigen, müssten wir den Zeitplan um zwei Wochen anpassen. Andernfalls könnten wir die Frist nur mit zusätzlichem Personal halten.",
      "opts": [
       "التأخير غالباً بسبب تغيير البرنامج، وقد يلزم تأخير الجدول",
       "التأخير بسبب نقص الموظفين بشكل مؤكد",
-      "ما كاينش أي احتمال للتأخير"
+      "لا يوجد أي احتمال للتأخير"
      ],
      "a": 0,
      "why": "dürfte auf die Umstellung der Software zurückgehen، ومن بعد müssten wir den Zeitplan anpassen."
@@ -462,29 +462,29 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Das dürfte reichen» كتعني:",
+     "q": "«Das dürfte reichen» يعني:",
      "opts": [
       "غالباً كافي",
-      "ماشي كافي",
-      "خاصو يزيد"
+      "غير كافٍ",
+      "يجب أن يزيد"
      ],
      "a": 0,
      "why": "dürfte = احتمال قوي، يعني غالباً."
     },
     {
      "type": "mcq",
-     "q": "«es sei denn» كتعني:",
+     "q": "«es sei denn» يعني:",
      "opts": [
       "إلا إذا",
-      "حيت",
-      "باش"
+      "لأن",
+      "لكي"
      ],
      "a": 0,
      "why": "es sei denn = إلا إذا (استثناء)."
     },
     {
      "type": "mcq",
-     "q": "أشمن واحد كيعبر على قدرة ما تستعملاتش فالماضي؟",
+     "q": "أي واحد يعبر عن قدرة لم تُستعمل في الماضي؟",
      "opts": [
       "Sie hätten uns informieren können.",
       "Sie können uns informieren.",

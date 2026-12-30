@@ -8,7 +8,7 @@
    "minutes": 17,
    "goals": [
     "تحكي على هواياتك بالتفصيل",
-    "تفهم إعلان ديال نادي وتسول على الشروط",
+    "تفهم إعلان نادٍ وتسأل عن الشروط",
     "تستعمل je … desto"
    ],
    "vocab": [
@@ -31,21 +31,21 @@
      "ar": "العضوية",
      "pl": "die Mitgliedschaften",
      "ex": "Die Mitgliedschaft kostet 10 Euro im Monat.",
-     "exAr": "العضوية كتكلف 10 يورو فالشهر."
+     "exAr": "العضوية تكلف 10 يورو في الشهر."
     },
     {
      "de": "die Freizeit",
      "ar": "وقت الفراغ",
      "pl": "",
      "ex": "In meiner Freizeit spiele ich Fußball.",
-     "exAr": "فوقت الفراغ كنلعب الكورة."
+     "exAr": "في وقت الفراغ ألعب كرة القدم."
     },
     {
      "de": "sich treffen",
      "ar": "يتلاقاو",
      "pl": "",
      "ex": "Wir treffen uns jeden Dienstag.",
-     "exAr": "كنتلاقاو كل نهار الثلاثاء."
+     "exAr": "نتقابل كل يوم ثلاثاء."
     },
     {
      "de": "die Veranstaltung",
@@ -59,19 +59,19 @@
      "ar": "المدرب",
      "pl": "die Trainer",
      "ex": "Der Trainer erklärt die Übungen.",
-     "exAr": "المدرب كيشرح التمارين."
+     "exAr": "المدرب يشرح التمارين."
     },
     {
      "de": "ausprobieren",
      "ar": "يجرب",
      "pl": "",
      "ex": "Ich möchte den Kurs zuerst ausprobieren.",
-     "exAr": "بغيت نجرب الدورة قبل."
+     "exAr": "أريد تجربة الدورة أولاً."
     }
    ],
    "grammar": {
     "title": "je … desto — كلما … كلما",
-    "body": "je … desto كتربط جوج تغييرات فحال بعض: كلما زاد الأول، زاد الثاني. بعد je كيجي الجزء الثانوي والفعل لآخرو، وبعد desto كيجي الفعل مباشرة.",
+    "body": "je … desto تربط تغييرين متلازمين: كلما زاد الأول، زاد الثاني. بعد je يأتي الجزء الثانوي والفعل في آخره، وبعد desto يأتي الفعل مباشرة.",
     "table": {
      "cols": [
       "التركيب",
@@ -96,7 +96,7 @@
       ]
      ]
     },
-    "tip": "ما تنساش المقارنة: besser (ماشي gut)، mehr (ماشي viel)، länger، öfter. جوج أجزاء كيحتاجو صيغة المقارنة.",
+    "tip": "لا تنسَ المقارنة: besser (لا gut)، mehr (لا viel)، länger، öfter. والجزآن يحتاجان صيغة المقارنة.",
     "examples": [
      {
       "de": "Je öfter ich trainiere, desto besser werde ich.",
@@ -104,7 +104,7 @@
      },
      {
       "de": "Je früher du kommst, desto mehr Plätze hast du.",
-      "ar": "كلما جيتي بكري، كلما لقيتي بلايص أكثر."
+      "ar": "كلما جئت مبكراً، كلما وجدت أماكن أكثر."
      }
     ]
    },
@@ -112,45 +112,45 @@
     {
      "who": "Salma",
      "de": "Du spielst Fußball, oder? Bist du in einem Verein?",
-     "ar": "نتا كتلعب الكورة، واخا؟ واش نتا فجمعية؟"
+     "ar": "أنت تلعب كرة القدم، أليس كذلك؟ هل أنت في جمعية؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, seit drei Monaten. Die Mitgliedschaft kostet zehn Euro im Monat.",
-     "ar": "إيه، من ثلاثة شهور. العضوية كتكلف عشرة يورو فالشهر."
+     "ar": "نعم، منذ ثلاثة أشهر. العضوية تكلف عشرة يورو في الشهر."
     },
     {
      "who": "Salma",
      "de": "Und wie oft trainiert ihr?",
-     "ar": "وشحال كتتمرنو فالأسبوع؟"
+     "ar": "وكم مرة تتدربون في الأسبوع؟"
     },
     {
      "who": "Youssef",
      "de": "Zweimal pro Woche. Je öfter ich trainiere, desto besser werde ich.",
-     "ar": "مرتين فالأسبوع. كلما تمرنت أكثر، كلما وليت أحسن."
+     "ar": "مرتين في الأسبوع. كلما تدربت أكثر، كلما صرت أفضل."
     },
     {
      "who": "Salma",
      "de": "Ich möchte auch etwas ausprobieren. Gibt es Angebote für Anfänger?",
-     "ar": "أنا حتى أنا بغيت نجرب شي حاجة. واش كاين شي عرض للمبتدئين؟"
+     "ar": "أنا أيضاً أريد تجربة شيء. هل يوجد عرض للمبتدئين؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, am Samstag gibt es ein Probetraining. Je früher du kommst, desto mehr Plätze hast du.",
-     "ar": "إيه، نهار السبت كاين تدريب تجريبي. كلما جيتي بكري، كلما لقيتي بلايص أكثر."
+     "ar": "نعم، يوم السبت يوجد تدريب تجريبي. كلما جئت مبكراً، وجدت أماكن أكثر."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Der Verein sucht neue Mitglieder. Probetraining jeden Samstag um 10 Uhr, kostenlos. Anfänger sind willkommen. — شنو كاين نهار السبت؟",
+     "q": "Der Verein sucht neue Mitglieder. Probetraining jeden Samstag um 10 Uhr, kostenlos. Anfänger sind willkommen. — ما يوجد يوم السبت؟",
      "opts": [
       "تدريب تجريبي مجاني",
       "مباراة رسمية",
       "اجتماع إداري"
      ],
      "a": 0,
-     "why": "Probetraining … kostenlos = تدريب تجريبي بلا فلوس."
+     "why": "Probetraining … kostenlos = تدريب تجريبي دون مقابل."
     },
     {
      "type": "fill",
@@ -167,7 +167,7 @@
       "Umso"
      ],
      "a": 0,
-     "why": "الجزء الأول كيبدا بـ Je."
+     "why": "الجزء الأول يبدأ بـ Je."
     },
     {
      "type": "fill",
@@ -177,22 +177,22 @@
     },
     {
      "type": "listen",
-     "q": "سمع: التدريب التجريبي كل سبت فالعشرة وبلا فلوس. واش صحيح؟",
+     "q": "اسمع: التدريب التجريبي كل سبت في العاشرة ودون مقابل. هل هذا صحيح؟",
      "say": "Das Probetraining ist jeden Samstag um zehn Uhr kostenlos.",
      "opts": [
       "richtig",
       "falsch"
      ],
      "a": 0,
-     "why": "jeden Samstag = كل سبت، kostenlos = بلا فلوس."
+     "why": "jeden Samstag = كل سبت، kostenlos = دون مقابل."
     },
     {
      "type": "mcq",
-     "q": "In meiner Freizeit treffe ich Freunde und spiele Fußball. — شنو كيدير فوقت الفراغ؟",
+     "q": "In meiner Freizeit treffe ich Freunde und spiele Fußball. — ماذا يفعل في وقت الفراغ؟",
      "opts": [
-      "كيتلاقى مع الصحاب ويلعب الكورة",
-      "كيخدم",
-      "كيسافر"
+      "يتقابل مع الأصدقاء ويلعب كرة القدم",
+      "يعمل",
+      "يسافر"
      ],
      "a": 0,
      "why": "sich treffen = يتلاقى، Fußball spielen = يلعب الكورة."
@@ -223,7 +223,7 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني ausprobieren؟",
+     "q": "ماذا يعني ausprobieren؟",
      "opts": [
       "يجرب",
       "يشري",
@@ -241,7 +241,7 @@
    "minutes": 17,
    "goals": [
     "تحكي على عمل تطوعي فحياتك",
-    "تفهم إعلان ديال تطوع وشروطو",
+    "تفهم إعلاناً للتطوع وشروطه",
     "تستعمل الجملة الواصفة بـ was وwo"
    ],
    "vocab": [
@@ -257,42 +257,42 @@
      "ar": "تطوعي",
      "pl": "",
      "ex": "Sie arbeitet ehrenamtlich im Altenheim.",
-     "exAr": "كتخدم تطوعياً فدار العجزة."
+     "exAr": "تعمل تطوعياً في دار العجزة."
     },
     {
      "de": "der Freiwillige",
      "ar": "المتطوع",
      "pl": "die Freiwilligen",
      "ex": "Die Freiwilligen helfen beim Fest.",
-     "exAr": "المتطوعين كيعاونو فالعيد."
+     "exAr": "المتطوعون يساعدون في العيد."
     },
     {
      "de": "die Hilfe",
      "ar": "المساعدة",
      "pl": "die Hilfen",
      "ex": "Ohne Hilfe geht es nicht.",
-     "exAr": "بلا مساعدة ما كاينش."
+     "exAr": "بدون مساعدة لا يمكن."
     },
     {
      "de": "sich engagieren",
      "ar": "ينخرط / يلتزم",
      "pl": "",
      "ex": "Viele junge Leute engagieren sich im Sportverein.",
-     "exAr": "بزاف من الشباب كينخرطو فالجمعية الرياضية."
+     "exAr": "كثير من الشباب يشاركون في الجمعية الرياضية."
     },
     {
      "de": "die Gemeinschaft",
      "ar": "الجماعة",
      "pl": "die Gemeinschaften",
      "ex": "Das Fest stärkt die Gemeinschaft.",
-     "exAr": "العيد كيقوي الجماعة."
+     "exAr": "العيد يقوّي الجماعة."
     },
     {
      "de": "der Einsatz",
      "ar": "المشاركة / الجهد",
      "pl": "die Einsätze",
      "ex": "Der Einsatz ist zwei Stunden pro Woche.",
-     "exAr": "المشاركة ساعتين فالأسبوع."
+     "exAr": "المشاركة ساعتان في الأسبوع."
     },
     {
      "de": "sinnvoll",
@@ -304,7 +304,7 @@
    ],
    "grammar": {
     "title": "الجملة الواصفة بـ was وwo",
-    "body": "بعد شيء غير محدد (alles, nichts, etwas) كنستعملو was. وبعد المكان كنستعملو wo. وwas كتستعمل حتى ملي الجملة كاملة هي اللي كتوضح.",
+    "body": "بعد شيء غير محدد (alles, nichts, etwas) نستعمل was. وبعد المكان نستعمل wo. وwas تُستعمل حتى عندما تكون الجملة كاملة هي التي توضح.",
     "table": {
      "cols": [
       "الضمير",
@@ -333,11 +333,11 @@
     "examples": [
      {
       "de": "Ich möchte etwas machen, was mit Menschen zu tun hat.",
-      "ar": "بغيت ندير شي حاجة عندها علاقة بالناس."
+      "ar": "أريد أن أفعل شيئاً له علاقة بالناس."
      },
      {
       "de": "Alles, was du brauchst, erklären wir vor Ort.",
-      "ar": "كلشي اللي كتحتاج، كنشرحوه ليك فالمكان."
+      "ar": "كل ما تحتاجه نشرحه لك في المكان."
      }
     ]
    },
@@ -345,45 +345,45 @@
     {
      "who": "Frau Berger",
      "de": "Sie interessieren sich für ein Ehrenamt? Was möchten Sie machen?",
-     "ar": "نتا مهتم بالعمل التطوعي؟ شنو بغيت تدير؟"
+     "ar": "أنت مهتم بالعمل التطوعي؟ ماذا تريد أن تفعل؟"
     },
     {
      "who": "Youssef",
      "de": "Ich möchte etwas machen, was mit Menschen zu tun hat. Ich habe gehört, dass Sie Hilfe brauchen.",
-     "ar": "بغيت ندير شي حاجة عندها علاقة بالناس. سمعت بلي كتحتاجو مساعدة."
+     "ar": "أريد أن أفعل شيئاً له علاقة بالناس. سمعت أنكم تحتاجون مساعدة."
     },
     {
      "who": "Frau Berger",
      "de": "Ja. Die Tafel, wo wir arbeiten, ist im Zentrum. Der Einsatz ist samstags, zwei Stunden.",
-     "ar": "إيه. التافل اللي كنخدمو فيه فالوسط. المشاركة نهار السبت، ساعتين."
+     "ar": "نعم. التافل الذي نعمل فيه في الوسط. المشاركة يوم السبت، ساعتان."
     },
     {
      "who": "Youssef",
      "de": "Das passt gut. Gibt es etwas, was ich vorher wissen muss?",
-     "ar": "هادشي كيمشي مزيان. واش كاين شي حاجة خاصني نعرفها قبل؟"
+     "ar": "هذا يسير جيداً. هل هناك شيء عليّ أن أعرفه قبل؟"
     },
     {
      "who": "Frau Berger",
      "de": "Sie sollten zuverlässig sein. Alles andere, was Sie brauchen, erklären wir vor Ort.",
-     "ar": "خاصك تكون موثوق. أي حاجة أخرى كتحتاجها كنشرحوهالك فالمكان."
+     "ar": "عليك أن تكون موثوقاً. أي شيء آخر تحتاجه نشرحه لك في المكان."
     },
     {
      "who": "Youssef",
      "de": "Gut. Ich engagiere mich gern, weil die Arbeit sinnvoll ist.",
-     "ar": "مزيان. كنحب ننخرط حيت الخدمة مفيدة."
+     "ar": "جيد. أحب أن أنخرط لأن العمل مفيد."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "Wir suchen Freiwillige für die Ausgabe am Samstag. Der Einsatz dauert zwei Stunden. Erfahrung ist nicht nötig. — شنو ماشي ضروري؟",
+     "q": "Wir suchen Freiwillige für die Ausgabe am Samstag. Der Einsatz dauert zwei Stunden. Erfahrung ist nicht nötig. — ما غير الضروري؟",
      "opts": [
       "الخبرة",
       "الوقت",
       "الالتزام"
      ],
      "a": 0,
-     "why": "Erfahrung ist nicht nötig = الخبرة ماشي ضرورية."
+     "why": "Erfahrung ist nicht nötig = الخبرة غير ضرورية."
     },
     {
      "type": "fill",
@@ -410,25 +410,25 @@
     },
     {
      "type": "listen",
-     "q": "سمع: العمل التطوعي كياخد ساعتين فالأسبوع. واش صحيح؟",
+     "q": "اسمع: العمل التطوعي يستغرق ساعتين في الأسبوع. هل هذا صحيح؟",
      "say": "Der Einsatz bei der Tafel dauert zwei Stunden pro Woche.",
      "opts": [
       "richtig",
       "falsch"
      ],
      "a": 0,
-     "why": "zwei Stunden pro Woche = ساعتين فالأسبوع."
+     "why": "zwei Stunden pro Woche = ساعتين في الأسبوع."
     },
     {
      "type": "mcq",
-     "q": "Viele junge Leute engagieren sich ehrenamtlich. — شنو كيديرو؟",
+     "q": "Viele junge Leute engagieren sich ehrenamtlich. — ماذا يفعلون؟",
      "opts": [
-      "كيشاركو بلا مقابل",
-      "كيخدمو بأجر",
-      "غير كيتعلمو"
+      "يشاركون دون مقابل",
+      "يعملون بأجر",
+      "فقط يتعلمون"
      ],
      "a": 0,
-     "why": "ehrenamtlich = تطوعي بلا مقابل."
+     "why": "ehrenamtlich = تطوعي دون مقابل."
     }
    ],
    "quiz": [
@@ -456,9 +456,9 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كتعني ehrenamtlich؟",
+     "q": "ماذا يعني ehrenamtlich؟",
      "opts": [
-      "تطوعي بلا مقابل",
+      "تطوعي دون مقابل",
       "بأجر",
       "بالساعة"
      ],

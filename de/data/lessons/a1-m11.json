@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "a1-m11-l1",
-   "title": "شنو درت البارح",
+   "title": "ماذا فعلت أمس",
    "de": "Was hast du gemacht?",
    "minutes": 15,
    "goals": [
     "تبني الماضي مع haben",
-    "تعرف Partizip II ديال الأفعال العادية",
-    "تحكي على نهار كامل فالماضي"
+    "تعرف Partizip II للأفعال العادية",
+    "تحكي عن نهار كامل في الماضي"
    ],
    "vocab": [
     {
@@ -17,14 +17,14 @@
      "ar": "يدير",
      "pl": "",
      "ex": "Was hast du gemacht?",
-     "exAr": "شنو درتي؟"
+     "exAr": "ماذا فعلت؟"
     },
     {
      "de": "arbeiten",
      "ar": "يخدم",
      "pl": "",
      "ex": "Ich habe gestern gearbeitet.",
-     "exAr": "البارح خدمت."
+     "exAr": "أمس خدمت."
     },
     {
      "de": "kaufen",
@@ -38,28 +38,28 @@
      "ar": "يتعلم",
      "pl": "",
      "ex": "Ich habe zwei Stunden gelernt.",
-     "exAr": "تعلمت جوج سوايع."
+     "exAr": "تعلمت ساعتين."
     },
     {
      "de": "gestern",
-     "ar": "البارح",
+     "ar": "أمس",
      "pl": "",
      "ex": "Gestern war ich zu Hause.",
-     "exAr": "البارح كنت فالدار."
+     "exAr": "أمس كنت في المنزل."
     },
     {
      "de": "letzte Woche",
-     "ar": "الأسبوع اللي فات",
+     "ar": "الأسبوع الماضي",
      "pl": "",
      "ex": "Letzte Woche habe ich angefangen.",
-     "exAr": "الأسبوع اللي فات بديت."
+     "exAr": "بدأت الأسبوع الماضي."
     },
     {
      "de": "zuerst",
-     "ar": "فالأول",
+     "ar": "أولاً",
      "pl": "",
      "ex": "Zuerst habe ich gefrühstückt.",
-     "exAr": "فالأول تفطرت."
+     "exAr": "أولاً تناولت الفطور."
     },
     {
      "de": "danach",
@@ -101,15 +101,15 @@
       ]
      ]
     },
-    "tip": "الأفعال اللي كتخلص بـ -ieren ما كتاخدش ge-: studieren → studiert، telefonieren → telefoniert.",
+    "tip": "الأفعال التي تنتهي بـ-ieren لا تأخذ ge-: studieren → studiert، telefonieren → telefoniert.",
     "examples": [
      {
       "de": "Ich habe gestern im Lager gearbeitet.",
-      "ar": "البارح خدمت فالمخزن."
+      "ar": "أمس عملت في المستودع."
      },
      {
       "de": "Hast du schon gegessen?",
-      "ar": "واش كليتي دابا؟"
+      "ar": "هل أكلت الآن؟"
      }
     ]
    },
@@ -117,12 +117,12 @@
     {
      "who": "Anna",
      "de": "Was hast du gestern gemacht?",
-     "ar": "شنو درتي البارح؟"
+     "ar": "ماذا فعلت أمس؟"
     },
     {
      "who": "Youssef",
      "de": "Zuerst habe ich gefrühstückt, dann habe ich zwei Stunden Deutsch gelernt.",
-     "ar": "فالأول تفطرت، من بعد تعلمت الألمانية جوج سوايع."
+     "ar": "أولاً تناولت الفطور، ثم تعلمت الألمانية ساعتين."
     },
     {
      "who": "Anna",
@@ -137,12 +137,12 @@
     {
      "who": "Anna",
      "de": "Hast du auch ferngesehen?",
-     "ar": "واش تفرجتي فالتلفازة حتى؟"
+     "ar": "هل شاهدت التلفاز أيضاً؟"
     },
     {
      "who": "Youssef",
      "de": "Nein, ich habe bis zehn Uhr gearbeitet.",
-     "ar": "لا، خدمت حتى العشرة."
+     "ar": "لا، عملت حتى العاشرة."
     }
    ],
    "exercises": [
@@ -155,7 +155,7 @@
       "habe"
      ],
      "a": 2,
-     "why": "arbeiten كتاخد haben."
+     "why": "arbeiten تأخذ haben."
     },
     {
      "type": "fill",
@@ -182,13 +182,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: البارح خدمت فالمخزن.",
+     "q": "رتّب: أمس عملت في المخزن.",
      "a": "Ich habe gestern im Lager gearbeitet.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو دار فالأول؟",
+     "q": "اسمع واختر: ماذا فعل أولاً؟",
      "say": "Zuerst habe ich gefrühstückt.",
      "opts": [
       "قرا",
@@ -202,22 +202,22 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "„Ich habe ___ studiert.“ (بلا ge)",
+     "q": "„Ich habe ___ studiert.“ (دون ge)",
      "opts": [
       "bin",
       "habe",
       "hatte"
      ],
      "a": 1,
-     "why": "studieren → studiert بلا ge."
+     "why": "studieren → studiert دون ge."
     },
     {
      "type": "mcq",
      "q": "„letzte Woche“ =",
      "opts": [
       "الأسبوع الجاي",
-      "هاد الأسبوع",
-      "الأسبوع اللي فات"
+      "هذا الأسبوع",
+      "الأسبوع الماضي"
      ],
      "a": 2,
      "why": ""
@@ -227,7 +227,7 @@
      "q": "„danach“ =",
      "opts": [
       "من بعد",
-      "فالأول",
+      "أولاً",
       "دائما"
      ],
      "a": 0,
@@ -241,8 +241,8 @@
    "de": "Ich bin gefahren",
    "minutes": 15,
    "goals": [
-    "تفرّق بين haben و sein فالماضي",
-    "تعرف Partizip ديال الحركة",
+    "تفرق بين haben و sein في الماضي",
+    "تعرف Partizip الحركة",
     "تحكي على السفر"
    ],
    "vocab": [
@@ -272,7 +272,7 @@
      "ar": "يبقى",
      "pl": "",
      "ex": "Ich bin zu Hause geblieben.",
-     "exAr": "بقيت فالدار."
+     "exAr": "بقيت في المنزل."
     },
     {
      "de": "sehen",
@@ -300,12 +300,12 @@
      "ar": "السفر/الرحلة",
      "pl": "die Reisen",
      "ex": "Die Reise war schön.",
-     "exAr": "الرحلة كانت زوينة."
+     "exAr": "كانت الرحلة جميلة."
     }
    ],
    "grammar": {
     "title": "sein ولا haben؟",
-    "body": "أفعال الحركة والتغيير (gehen, fahren, kommen, bleiben) كتاخد sein. الباقي كياخد haben.",
+    "body": "أفعال الحركة والتغيير (gehen, fahren, kommen, bleiben) تأخذ sein. والباقي يأخذ haben.",
     "table": {
      "cols": [
       "المصدر",
@@ -344,7 +344,7 @@
     "examples": [
      {
       "de": "Wir sind letztes Jahr nach Deutschland gekommen.",
-      "ar": "جينا لألمانيا العام اللي فات."
+      "ar": "جئنا إلى ألمانيا العام الماضي."
      },
      {
       "de": "Ich bin drei Tage in Köln geblieben.",
@@ -356,17 +356,17 @@
     {
      "who": "Anna",
      "de": "Wie war deine Reise nach Hamburg?",
-     "ar": "كيفاش كانت الرحلة ديالك لهامبورغ؟"
+     "ar": "كيف كانت رحلتك إلى هامبورغ؟"
     },
     {
      "who": "Youssef",
      "de": "Sehr schön. Wir sind mit dem Zug gefahren.",
-     "ar": "زوينة بزاف. مشينا بالطرين."
+     "ar": "جميل جداً. ذهبنا بالقطار."
     },
     {
      "who": "Anna",
      "de": "Und was habt ihr dort gemacht?",
-     "ar": "وشنو درتو تما؟"
+     "ar": "وماذا فعلتم هناك؟"
     },
     {
      "who": "Youssef",
@@ -376,12 +376,12 @@
     {
      "who": "Anna",
      "de": "Wie lange seid ihr geblieben?",
-     "ar": "وشحال بقيتو؟"
+     "ar": "وكم بقيتم؟"
     },
     {
      "who": "Youssef",
      "de": "Nur zwei Tage. Am Sonntag sind wir zurückgekommen.",
-     "ar": "غير جوج أيام. نهار الأحد رجعنا."
+     "ar": "يومان فقط. يوم الأحد رجعنا."
     }
    ],
    "exercises": [
@@ -394,7 +394,7 @@
       "hat"
      ],
      "a": 0,
-     "why": "fahren كتاخد sein."
+     "why": "fahren تأخذ sein."
     },
     {
      "type": "fill",
@@ -427,7 +427,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: كيفاش مشاو؟",
+     "q": "اسمع واختر: كيف ذهبوا؟",
      "say": "Wir sind mit dem Zug gefahren.",
      "opts": [
       "بالطوموبيل",

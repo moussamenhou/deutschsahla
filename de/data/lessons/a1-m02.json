@@ -17,28 +17,28 @@
      "ar": "الرقم",
      "pl": "die Zahlen",
      "ex": "Die Zahl 21 schreibt man einundzwanzig.",
-     "exAr": "الرقم 21 كيتكتب einundzwanzig."
+     "exAr": "الرقم 21 يُكتب einundzwanzig."
     },
     {
      "de": "die Nummer",
      "ar": "الرقم/النمرة",
      "pl": "die Nummern",
      "ex": "Wie ist deine Telefonnummer?",
-     "exAr": "شنو نمرة تيليفونك؟"
+     "exAr": "ما رقم هاتفك؟"
     },
     {
      "de": "die Postleitzahl",
      "ar": "الرمز البريدي",
      "pl": "die Postleitzahlen",
      "ex": "Meine Postleitzahl ist 40210.",
-     "exAr": "الرمز البريدي ديالي 40210."
+     "exAr": "رمزي البريدي 40210."
     },
     {
      "de": "kosten",
      "ar": "يتكلف / الثمن",
      "pl": "",
      "ex": "Wie viel kostet die Fahrkarte?",
-     "exAr": "بشحال التذكرة؟"
+     "exAr": "كم ثمن التذكرة؟"
     },
     {
      "de": "das Jahr",
@@ -59,7 +59,7 @@
      "ar": "اليورو",
      "pl": "die Euro",
      "ex": "Das macht zwölf Euro fünfzig.",
-     "exAr": "هادا 12 يورو و50."
+     "exAr": "هذا 12 يورو و50."
     },
     {
      "de": "die Million",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "قاعدة الأرقام من 13 حتى 99",
-    "body": "من 13 حتى 19: الرقم + zehn (dreizehn, vierzehn). من 21: الوحدات قبل العشرات + und (einundzwanzig = واحد وعشرين).",
+    "body": "من 13 حتى 19: الرقم + zehn (dreizehn, vierzehn). ومن 21: الوحدات قبل العشرات + und (einundzwanzig = واحد وعشرون).",
     "table": {
      "cols": [
       "الرقم",
@@ -118,15 +118,15 @@
       ]
      ]
     },
-    "tip": "رقم الهاتف كيتقرا رقم برقم: 0176 45 89 12 = null eins sieben sechs, vier fünf, acht neun, eins zwei.",
+    "tip": "رقم الهاتف يُقرأ رقماً رقماً: 0176 45 89 12 = null eins sieben sechs, vier fünf, acht neun, eins zwei.",
     "examples": [
      {
       "de": "Ich wohne in der Nummer 14.",
-      "ar": "كنسكن فالنمرة 14."
+      "ar": "أسكن في الرقم 14."
      },
      {
       "de": "Es kostet neunzehn Euro.",
-      "ar": "كيتكلف 19 يورو."
+      "ar": "يكلف 19 يورو."
      }
     ]
    },
@@ -134,7 +134,7 @@
     {
      "who": "Beamter",
      "de": "Wie ist Ihre Telefonnummer?",
-     "ar": "شنو نمرة التيليفون ديالكم؟"
+     "ar": "ما رقم هاتفكم؟"
     },
     {
      "who": "Youssef",
@@ -154,18 +154,18 @@
     {
      "who": "Beamter",
      "de": "Danke. Das kostet zwölf Euro fünfzig.",
-     "ar": "شكرا. هادا 12 يورو و50."
+     "ar": "شكراً. هذا 12 يورو و50."
     },
     {
      "who": "Youssef",
      "de": "Bitte schön.",
-     "ar": "هاك."
+     "ar": "تفضل."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "كيفاش كتكتب 21؟",
+     "q": "كيف تكتب 21؟",
      "opts": [
       "einundzwanzig",
       "zwanzigundeins",
@@ -182,7 +182,7 @@
     },
     {
      "type": "mcq",
-     "q": "„Es ist halb acht“ كتعني:",
+     "q": "„Es ist halb acht“ تعني:",
      "opts": [
       "السبعة والنص",
       "سبعة وثلاثين",
@@ -199,7 +199,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: بشحال هاد التذكرة؟",
+     "q": "رتّب: بكم هذه التذكرة؟",
      "a": "Wie viel kostet diese Fahrkarte?",
      "why": ""
     },
@@ -219,7 +219,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "كيفاش كتقرا 0761؟",
+     "q": "كيف تُقرأ 0761؟",
      "opts": [
       "sieben sechs eins null",
       "null sechs sieben eins",
@@ -241,7 +241,7 @@
     },
     {
      "type": "mcq",
-     "q": "من 13 حتى 19 كتزيد:",
+     "q": "من 13 إلى 19 تزيد:",
      "opts": [
       "zehn",
       "und",
@@ -275,14 +275,14 @@
      "ar": "ساعة (مدة)",
      "pl": "die Stunden",
      "ex": "Der Kurs dauert zwei Stunden.",
-     "exAr": "الدورة كتدوم ساعتين."
+     "exAr": "الدورة تدوم ساعتين."
     },
     {
      "de": "die Minute",
      "ar": "الدقيقة",
      "pl": "die Minuten",
      "ex": "In zehn Minuten bin ich da.",
-     "exAr": "فعشر دقايق نوصل."
+     "exAr": "في عشر دقائق أصل."
     },
     {
      "de": "der Termin",
@@ -303,26 +303,26 @@
      "ar": "غدا",
      "pl": "",
      "ex": "Morgen beginnt der Kurs.",
-     "exAr": "غدا كتبدا الدورة."
+     "exAr": "غداً تبدأ الدورة."
     },
     {
      "de": "gestern",
-     "ar": "البارح",
+     "ar": "أمس",
      "pl": "",
      "ex": "Gestern war ich krank.",
-     "exAr": "البارح كنت مريض."
+     "exAr": "أمس كنت مريض."
     },
     {
      "de": "pünktlich",
-     "ar": "فالوقت",
+     "ar": "في الموعد",
      "pl": "",
      "ex": "Bitte kommen Sie pünktlich.",
-     "exAr": "عافاك جي فالوقت."
+     "exAr": "من فضلك تعال في الموعد."
     }
    ],
    "grammar": {
     "title": "الوقت: رسمي وغير رسمي",
-    "body": "غير رسمي: Es ist fünf nach drei (3:05)، halb vier (3:30)، Viertel vor vier (3:45). رسمي فالإدارة والقطارات: fünfzehn Uhr fünf.",
+    "body": "غير رسمي: Es ist fünf nach drei (3:05)، halb vier (3:30)، Viertel vor vier (3:45). ورسمي في الإدارة والقطارات: fünfzehn Uhr fünf.",
     "table": {
      "cols": [
       "الساعة",
@@ -352,11 +352,11 @@
       ]
      ]
     },
-    "tip": "um = فـ (um acht Uhr). am = فنهار (am Montag). واخا halb vier كتعني 3:30 ماشي 4:30: الألمانية كتقيس للنص اللي جاي.",
+    "tip": "um = في (um acht Uhr). am = في يوم (am Montag). وانتبه: halb vier تعني 3:30 لا 4:30، فالألمانية تقيس إلى النصف القادم.",
     "examples": [
      {
       "de": "Der Termin ist um neun Uhr.",
-      "ar": "الموعد فالتاسعة."
+      "ar": "الموعد في التاسعة."
      },
      {
       "de": "Am Montag habe ich keine Zeit.",
@@ -368,7 +368,7 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, wie spät ist es?",
-     "ar": "العفو، شحال فالساعة؟"
+     "ar": "عذراً، كم الساعة؟"
     },
     {
      "who": "Frau",
@@ -378,12 +378,12 @@
     {
      "who": "Youssef",
      "de": "Danke. Wann beginnt der Deutschkurs?",
-     "ar": "شكرا. إيمتى كتبدا دورة الألمانية؟"
+     "ar": "شكراً. متى تبدأ دورة الألمانية؟"
     },
     {
      "who": "Frau",
      "de": "Um neun Uhr. Aber am Montag beginnt er um zehn.",
-     "ar": "فالتاسعة. ولكن نهار الاثنين كتبدا فالعشرة."
+     "ar": "في التاسعة. ولكن يوم الاثنين تبدأ في العاشرة."
     },
     {
      "who": "Youssef",
@@ -433,13 +433,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: الموعد غدا فالعشرة.",
+     "q": "رتّب: الموعد غداً في العاشرة.",
      "a": "Der Termin ist morgen um zehn Uhr.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: إيمتى كيبدا الدرس؟",
+     "q": "اسمع واختر: متى يبدأ الدرس؟",
      "say": "Am Montag beginnt der Kurs um zehn Uhr.",
      "opts": [
       "التاسعة",
@@ -447,7 +447,7 @@
       "العاشرة والنص"
      ],
      "a": 1,
-     "why": "um zehn = فالعشرة."
+     "why": "um zehn = في العاشرة."
     }
    ],
    "quiz": [
@@ -464,7 +464,7 @@
     },
     {
      "type": "mcq",
-     "q": "أيام الأسبوع كتاخد:",
+     "q": "أيام الأسبوع تأخذ:",
      "opts": [
       "am",
       "in",

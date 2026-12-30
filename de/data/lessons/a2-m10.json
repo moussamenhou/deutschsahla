@@ -9,7 +9,7 @@
    "goals": [
     "تحضر لزيارة وتعطي هدية بجمل صحيحة",
     "تستعمل helfen, gefallen, gehören, passen مع Dativ",
-    "تشكر وتعطي رأيك فالماكلة بلا ما تخلط"
+    "تشكر وتعطي رأيك في الطعام دون خلط"
    ],
    "vocab": [
     {
@@ -17,14 +17,14 @@
      "ar": "الهدية",
      "pl": "die Geschenke",
      "ex": "Das Geschenk gefällt ihr sehr.",
-     "exAr": "الهدية عجباتها بزاف."
+     "exAr": "أعجبتها الهدية كثيراً."
     },
     {
      "de": "gratulieren",
      "ar": "يهنّي",
      "pl": "",
      "ex": "Ich gratuliere dir zum Geburtstag.",
-     "exAr": "كنهنييك بعيد الميلاد."
+     "exAr": "أهنئك بعيد الميلاد."
     },
     {
      "de": "gehören",
@@ -45,11 +45,11 @@
      "ar": "يعاون",
      "pl": "",
      "ex": "Kannst du mir helfen?",
-     "exAr": "واش تقدر تعاوني؟"
+     "exAr": "هل يمكنك مساعدتي؟"
     },
     {
      "de": "schmecken",
-     "ar": "يكون بنين (فالماكلة)",
+     "ar": "يكون لذيذاً (في الطعام)",
      "pl": "",
      "ex": "Der Kuchen schmeckt den Kindern.",
      "exAr": "الغاتو بنين عند الدراري."
@@ -70,8 +70,8 @@
     }
    ],
    "grammar": {
-    "title": "أفعال كتاخد Dativ",
-    "body": "شي أفعال كتاخد المفعول فـDativ بلا حرف جر: helfen, gefallen, gehören, passen, schmecken, danken, gratulieren, zuhören. الضمائر: mir, dir, ihm, ihr, uns, euch, ihnen.",
+    "title": "أفعال تأخذ Dativ",
+    "body": "بعض الأفعال تأخذ المفعول في Dativ دون حرف جر: helfen, gefallen, gehören, passen, schmecken, danken, gratulieren, zuhören. والضمائر: mir, dir, ihm, ihr, uns, euch, ihnen.",
     "table": {
      "cols": [
       "الفعل",
@@ -106,7 +106,7 @@
       ]
      ]
     },
-    "tip": "ماتقولش «Das gefällt mich». الصحيح: Das gefällt mir. الحاجة كتعجب ليك، ماشي كتعجبك مباشرة.",
+    "tip": "لا تقل «Das gefällt mich». الصحيح: Das gefällt mir. فالشيء يعجب لك، لا يعجبك مباشرة.",
     "examples": [
      {
       "de": "Das Geschenk gefällt meiner Mutter.",
@@ -114,7 +114,7 @@
      },
      {
       "de": "Kannst du mir bitte helfen?",
-      "ar": "واش تقدر تعاوني عافاك؟"
+      "ar": "هل يمكنك مساعدتي من فضلك؟"
      }
     ]
    },
@@ -127,27 +127,27 @@
     {
      "who": "Youssef",
      "de": "Danke, das ist sehr nett. Darf ich es gleich öffnen?",
-     "ar": "شكراً، هادشي لطيف بزاف. واش نقدر نحلها دابا؟"
+     "ar": "شكراً، هذا لطيف جداً. هل يمكنني فتحها الآن؟"
     },
     {
      "who": "Samira",
      "de": "Ja, natürlich. Ich hoffe, es gefällt dir.",
-     "ar": "إيه، طبعاً. كنتمنى تعجبك."
+     "ar": "نعم، طبعاً. أتمنى أن تعجبك."
     },
     {
      "who": "Youssef",
      "de": "Ein Buch über Köln! Das gefällt mir sehr. Wie hast du das gewusst?",
-     "ar": "كتاب على كولونيا! عجبني بزاف. كيفاش عرفتي؟"
+     "ar": "كتاب عن كولونيا! أعجبني كثيراً. كيف عرفت؟"
     },
     {
      "who": "Samira",
      "de": "Deine Schwester hat mir geholfen. Sie hat mir den Tipp gegeben.",
-     "ar": "خوتك عاوْناتني. هي اللي عطاتني الفكرة."
+     "ar": "أختك ساعدتني. هي التي أعطتني الفكرة."
     },
     {
      "who": "Youssef",
      "de": "Der Kuchen schmeckt übrigens fantastisch. Möchtest du noch ein Stück?",
-     "ar": "الغاتو بالمناسبة بنين بزاف. بغيتي شي قطعة أخرى؟"
+     "ar": "الكيك بالمناسبة لذيذ جداً. هل تريد قطعة أخرى؟"
     }
    ],
    "exercises": [
@@ -193,7 +193,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو عطات ليه؟",
+     "q": "اسمع: ماذا أعطته له؟",
      "say": "Ich habe dir ein Buch gekauft.",
      "opts": [
       "كتاب",
@@ -207,10 +207,10 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Der Kuchen schmeckt mir.» كتعني:",
+     "q": "«Der Kuchen schmeckt mir.» يعني:",
      "opts": [
       "الغاتو بنين عندي",
-      "الغاتو ديالي",
+      "كعكتي",
       "الغاتو غالي"
      ],
      "a": 0,
@@ -218,7 +218,7 @@
     },
     {
      "type": "mcq",
-     "q": "Dativ ديال «er»:",
+     "q": "Dativ للضمير «er»:",
      "opts": [
       "ihn",
       "ihm",
@@ -229,7 +229,7 @@
     },
     {
      "type": "mcq",
-     "q": "«gehören» كتعني:",
+     "q": "«gehören» يعني:",
      "opts": [
       "يكون ملك لـ",
       "يعجب",
@@ -263,28 +263,28 @@
      "ar": "يدعو",
      "pl": "",
      "ex": "Wir laden dich zum Essen ein.",
-     "exAr": "كنعرضوك على الماكلة."
+     "exAr": "ندعوك إلى الطعام."
     },
     {
      "de": "sich freuen",
      "ar": "يفرح",
      "pl": "",
      "ex": "Ich freue mich sehr.",
-     "exAr": "كنفرح بزاف."
+     "exAr": "أفرح كثيراً."
     },
     {
      "de": "absagen",
      "ar": "يعتذر / يلغي",
      "pl": "",
      "ex": "Leider muss ich absagen.",
-     "exAr": "للأسف خاصني نعتذر."
+     "exAr": "للأسف عليّ أن أعتذر."
     },
     {
      "de": "zusagen",
      "ar": "يقبل الدعوة",
      "pl": "",
      "ex": "Ich sage gern zu.",
-     "exAr": "كنقبل بكل سرور."
+     "exAr": "أقبل بكل سرور."
     },
     {
      "de": "die Feier",
@@ -298,19 +298,19 @@
      "ar": "المضيف",
      "pl": "die Gastgeber",
      "ex": "Der Gastgeber hat alles vorbereitet.",
-     "exAr": "المضيف وجّد كلشي."
+     "exAr": "المضيف أعد كل شيء."
     },
     {
      "de": "mitbringen",
      "ar": "يجيب معاه",
      "pl": "",
      "ex": "Ich bringe einen Salat mit.",
-     "exAr": "غادي نجيب معايا سلاطة."
+     "exAr": "سأحضر معي سلطة."
     }
    ],
    "grammar": {
     "title": "أفعال مع حروف جر: sich freuen auf / über",
-    "body": "شي أفعال كتحتاج حرف جر معين: sich freuen auf + Akkusativ (على شي حاجة جاية)، sich freuen über + Akkusativ (على شي حاجة وقعات ولا كاينة دابا)، sich interessieren für، danken für. الحرف خاصو يتحفظ مع الفعل.",
+    "body": "بعض الأفعال تحتاج حرف جر معيناً: sich freuen auf + Akkusativ (على شيء قادم)، sich freuen über + Akkusativ (على شيء وقع أو موجود الآن)، sich interessieren für، danken für. والحرف يجب أن يُحفظ مع الفعل.",
     "table": {
      "cols": [
       "الفعل + الحرف",
@@ -340,7 +340,7 @@
       ]
      ]
     },
-    "tip": "auf كتستعمل للمستقبل (شي حاجة جاية)، وüber للحاضر ولا اللي وقع. هاد الفرق كيتسول عليه فالامتحانات.",
+    "tip": "auf تُستعمل للمستقبل (شيء قادم)، وüber للحاضر أو ما وقع. وهذا الفرق يُسأل عنه في الامتحانات.",
     "examples": [
      {
       "de": "Ich freue mich auf deinen Besuch.",
@@ -356,7 +356,7 @@
     {
      "who": "Samira",
      "de": "Ich möchte dich zu meiner Feier am Samstag einladen.",
-     "ar": "بغيت نعرضك لحفلة ديالي نهار السبت."
+     "ar": "أريد أن أدعوك إلى حفلتي يوم السبت."
     },
     {
      "who": "Youssef",
@@ -366,49 +366,49 @@
     {
      "who": "Samira",
      "de": "Um sieben. Kannst du etwas mitbringen?",
-     "ar": "فالسبعة. واش تقدر تجيب شي حاجة معاك؟"
+     "ar": "في السابعة. هل يمكنك أن تحضر شيئاً معك؟"
     },
     {
      "who": "Youssef",
      "de": "Natürlich. Ich bringe einen Salat mit. Soll ich noch etwas holen?",
-     "ar": "طبعاً. غادي نجيب سلاطة. واش نجيب شي حاجة أخرى؟"
+     "ar": "طبعاً. سأحضر سلطة. هل أحضر شيئاً آخر؟"
     },
     {
      "who": "Samira",
      "de": "Nein, das ist genug. Danke, ich freue mich über deine Hilfe.",
-     "ar": "لا، هادشي كافي. شكراً، فرحانة بمعاونتك."
+     "ar": "لا، هذا كافٍ. شكراً، أنا سعيدة بمساعدتك."
     },
     {
      "who": "Youssef",
      "de": "Bis Samstag! Und wenn etwas dazwischenkommt, sage ich dir rechtzeitig ab.",
-     "ar": "حتى السبت! وإلا وقع شي حاجة، غادي نعتذر ليك فالوقت."
+     "ar": "إلى السبت! وإذا حدث شيء، سأعتذر إليك في الوقت المناسب."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Ich freue mich auf die Feier.» كتعني:",
+     "q": "«Ich freue mich auf die Feier.» تعني:",
      "opts": [
       "متشوق للحفلة (جاية)",
-      "فرحان بالحفلة اللي فاتت",
-      "ما بغيتش الحفلة"
+      "مسرور بالحفلة الماضية",
+      "لم أرد الحفلة"
      ],
      "a": 0,
-     "why": "auf = شي حاجة جاية."
+     "why": "auf = شيء قادم."
     },
     {
      "type": "fill",
      "q": "Ich freue mich ___ dein Geschenk. (über / auf)",
      "a": "über",
-     "why": "شي حاجة وقعات/كاينة دابا → über."
+     "why": "شيء وقع/موجود الآن → über."
     },
     {
      "type": "mcq",
-     "q": "«Leider muss ich absagen.» كتعني:",
+     "q": "«Leider muss ich absagen.» تعني:",
      "opts": [
-      "للأسف خاصني نعتذر",
-      "غادي نجي",
-      "غادي نجيب شي حاجة"
+      "للأسف عليّ أن أعتذر",
+      "سآتي",
+      "سأجلب شيئاً"
      ],
      "a": 0,
      "why": "absagen = يعتذر."
@@ -427,12 +427,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: إيمتى كتبدا الحفلة؟",
+     "q": "سمع: متى تبدأ الحفلة؟",
      "say": "Die Feier fängt um sieben Uhr an.",
      "opts": [
-      "فالستة",
-      "فالسبعة",
-      "فالتامنة"
+      "في السادسة",
+      "في السابعة",
+      "في الثامنة"
      ],
      "a": 1,
      "why": "sieben = 7."
@@ -463,7 +463,7 @@
     },
     {
      "type": "mcq",
-     "q": "باش تعتذر على دعوة كتستعمل:",
+     "q": "للاعتذار عن دعوة تُستعمل:",
      "opts": [
       "zusagen",
       "absagen",

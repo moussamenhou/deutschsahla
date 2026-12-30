@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "c1-m05-l1",
-   "title": "الجمل المتداخلة: شنو كيدخل فشنو",
+   "title": "الجمل المتداخلة: ما الذي يدخل في ماذا",
    "de": "Komplexe Satzgefüge und Wortstellung",
    "minutes": 23,
    "goals": [
-    "تبني جملة فيها جوج ولا ثلاثة ديال الجمل الفرعية بلا ما تضيع الترتيب",
+    "تبني جملة فيها جملتان أو ثلاث جمل فرعية دون أن تضيع الترتيب",
     "تعرف مواقع الـKorrelat: es, daran, darauf, davon",
-    "تستعمل sofern, sobald, wobei, insofern als باش تربط الأفكار بدقة"
+    "تستعمل sofern, sobald, wobei, insofern als لربط الأفكار بدقة"
    ],
    "vocab": [
     {
@@ -17,14 +17,14 @@
      "ar": "بشرط أن، إذا",
      "pl": "",
      "ex": "Sofern die Mittel bewilligt werden, beginnt das Projekt im Mai.",
-     "exAr": "بشرط أن تتقبل الموارد، المشروع كيبدا فماي."
+     "exAr": "بشرط أن تُقبل الموارد، يبدأ المشروع في مايو."
     },
     {
      "de": "sobald",
      "ar": "بمجرد أن",
      "pl": "",
      "ex": "Sobald die Rückmeldung vorliegt, informieren wir Sie.",
-     "exAr": "بمجرد ما توصل الإجابة، كنخبروك."
+     "exAr": "بمجرد وصول الرد، سنخبركم."
     },
     {
      "de": "wobei",
@@ -38,7 +38,7 @@
      "ar": "من حيث أن",
      "pl": "",
      "ex": "Der Bericht ist nützlich, insofern als er die Lücken benennt.",
-     "exAr": "التقرير مفيد، من حيث أنه كيسمي الثغرات."
+     "exAr": "التقرير مفيد من حيث إنه يسمّي الثغرات."
     },
     {
      "de": "die Bedingung",
@@ -52,7 +52,7 @@
      "ar": "الارتباط، السياق",
      "pl": "die Zusammenhänge",
      "ex": "Es besteht ein Zusammenhang zwischen beiden Zahlen.",
-     "exAr": "كاين ارتباط بين الجوج أرقام."
+     "exAr": "يوجد ارتباط بين الرقمين."
     },
     {
      "de": "hinzukommt, dass",
@@ -63,15 +63,15 @@
     },
     {
      "de": "davon ausgehen",
-     "ar": "ينطلق من، كيعتبر",
+     "ar": "ينطلق من، يعتبر",
      "pl": "",
      "ex": "Wir gehen davon aus, dass die Genehmigung erteilt wird.",
-     "exAr": "كننطلقو من أن الترخيص غادي يتعطى."
+     "exAr": "ننطلق من أن الترخيص سيُمنح."
     }
    ],
    "grammar": {
-    "title": "الترتيب فالجملة المتداخلة",
-    "body": "الجملة الألمانية كتسمح بجوج جمل فرعيتين فنفس المستوى: «Weil die Frist abgelaufen ist und keine Verlängerung beantragt wurde, muss der Antrag abgelehnt werden.» هنا الجملة الرئيسية كتبدا من بعد الفاصلة بالفعل: muss. وإلا بدات الجملة الفرعية فالأول، الفعل ديال الرئيسية كيجي مباشرة من بعد الفاصلة. الجملة الفرعية داخل جملة فرعية كتكون متداخلة، والفعل ديال الجملة الداخلية كيجي قبل الفعل ديال الخارجية: «Ich glaube, dass er sagt, dass er kommen will» — will قبل kommen؟ لا: «dass er kommen will» هي الجملة الداخلية كاملة، و«dass er sagt» كتحيط بيها. الـKorrelat كيعلن على الجملة اللي جاية: «Ich gehe davon aus, dass ...»، «Es ist wichtig, dass ...»، «Wir halten es für sinnvoll, dass ...». إلا حيدتي الـKorrelat، الجملة كتبقى صحيحة ولكن أقل طبيعية.",
+    "title": "الترتيب في الجملة المتداخلة",
+    "body": "تسمح الجملة الألمانية بجملتين فرعيتين في المستوى نفسه: «Weil die Frist abgelaufen ist und keine Verlängerung beantragt wurde, muss der Antrag abgelehnt werden.» وهنا تبدأ الجملة الرئيسية بعد الفاصلة بالفعل: muss. وإذا بدأت الجملة الفرعية في الأول، يأتي فعل الجملة الرئيسية مباشرة بعد الفاصلة. والجملة الفرعية داخل جملة فرعية تكون متداخلة، وفعل الجملة الداخلية يأتي قبل فعل الجملة الخارجية: «Ich glaube, dass er sagt, dass er kommen will» — will قبل kommen؟ لا: «dass er kommen will» هي الجملة الداخلية كاملة، و«dass er sagt» تحيط بها. والـKorrelat يعلن عن الجملة القادمة: «Ich gehe davon aus, dass ...»، «Es ist wichtig, dass ...»، «Wir halten es für sinnvoll, dass ...». وإذا حذفت الـKorrelat، تبقى الجملة صحيحة ولكنها أقل طبيعية.",
     "table": {
      "cols": [
       "البنية",
@@ -79,11 +79,11 @@
      ],
      "rows": [
       [
-       "جملة فرعية فالأول",
+       "جملة فرعية في الأول",
        "Weil die Frist abgelaufen ist, muss der Antrag abgelehnt werden."
       ],
       [
-       "جوج جمل فرعية",
+       "جملتان فرعيتان",
        "Weil die Frist abgelaufen ist und niemand reagiert hat, wurde abgelehnt."
       ],
       [
@@ -108,19 +108,19 @@
       ]
      ]
     },
-    "tip": "فالجملة الفرعية كاين غير فعل مصرّف واحد فالأخير. إلا لقيت راسك كتكتب جوج أفعال مصرّفين فآخر جملة وحدة، راه كاين خطأ: إما زيد جملة فرعية جديدة، وإما حوّل واحد منهم لمصدر.",
+    "tip": "في الجملة الفرعية يوجد فعل مصرّف واحد فقط في الآخر. وإذا وجدت نفسك تكتب فعلين مصرفين في آخر جملة واحدة، ففيها خطأ: إما أضف جملة فرعية جديدة، أو حوّل واحداً منهما إلى مصدر.",
     "examples": [
      {
       "de": "Sofern die Unterlagen vollständig sind und die Frist gewahrt wurde, wird der Antrag bearbeitet.",
-      "ar": "بشرط أن تكون الوثائق كاملة وأن الأجل تحافظ عليه، الطلب كيتعالج."
+      "ar": "بشرط أن تكون الوثائق كاملة وأن يُحافظ على الأجل، يُعالج الطلب."
      },
      {
       "de": "Ich gehe davon aus, dass die Kommission, die im März getagt hat, die Zahlen geprüft hat.",
-      "ar": "كننطلق من أن اللجنة، اللي تدارت فمارس، راجعت الأرقام."
+      "ar": "أنطلق من أن اللجنة، التي شُكلت في مارس، راجعت الأرقام."
      },
      {
       "de": "Die Studie ist insofern relevant, als sie die Kostenfolgen benennt.",
-      "ar": "الدراسة مهمة من حيث أنها كتسمي تبعات التكاليف."
+      "ar": "الدراسة مهمة من حيث إنها تسمّي تبعات التكاليف."
      }
     ]
    },
@@ -128,56 +128,56 @@
     {
      "who": "Kollege",
      "de": "Dieser Satz hat vier Nebensätze. Kannst du ihn aufteilen?",
-     "ar": "هاد الجملة فيها ربعة ديال الجمل الفرعية. واش تقدر تقسمها؟"
+     "ar": "هذه الجملة فيها أربع جمل فرعية. هل يمكنك تقسيمها؟"
     },
     {
      "who": "Youssef",
      "de": "Ja. Ich mache zwei Sätze daraus: Weil die Frist abgelaufen ist, muss neu beantragt werden. Ob die Mittel dann noch verfügbar sind, ist offen.",
-     "ar": "إيه. غادي ندير منها جوج جمل: حيت الأجل سالا، خاص يتقدم طلب جديد. واش الموارد غادي تكون متوفرة ديك الساعة، هادشي مفتوح."
+     "ar": "نعم. سأجعل منها جملتين: لأن الأجل انتهى، يجب تقديم طلب جديد. هل ستكون الموارد متوفرة آنذاك، هذا مفتوح."
     },
     {
      "who": "Kollege",
      "de": "Und was machst du mit dem Korrelat im dritten Satz?",
-     "ar": "وشنو غادي تدير بالـKorrelat فالجملة الثالثة؟"
+     "ar": "وماذا ستفعل بـKorrelat في الجملة الثالثة؟"
     },
     {
      "who": "Youssef",
      "de": "Ich lasse es stehen: Wir gehen davon aus, dass die Prüfung zwei Wochen dauert. Ohne davon klingt es holprig.",
-     "ar": "غادي نخليها: كننطلقو من أن المراجعة كتاخد جوج أسابيع. بلا davon كيبدو مقطّع."
+     "ar": "سأتركها: ننطلق من أن المراجعة تستغرق أسبوعين. بدون davon تبدو متقطعة."
     },
     {
      "who": "Kollege",
      "de": "Gut. Achte nur darauf, dass die Hauptaussage nicht im letzten Nebensatz verschwindet.",
-     "ar": "مزيان. غير رد بالك ما تضيعش الفكرة الرئيسية فآخر جملة فرعية."
+     "ar": "جيد. فقط انتبه ألا تضيع الفكرة الرئيسية في آخر جملة فرعية."
     },
     {
      "who": "Youssef",
      "de": "Stimmt. Ich stelle die Hauptaussage nach vorn und hänge die Bedingungen an.",
-     "ar": "صحيح. غادي نحط الفكرة الرئيسية فالأول ونعلق الشروط من بعد."
+     "ar": "صحيح. سأضع الفكرة الرئيسية في الأول وأعلق الشروط بعدها."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Wer heute einen Studienplatz sucht, trifft auf ein System, das nach Leistung sortiert und zugleich Teilhabe verspricht. Dass beide Ziele gleichzeitig erreicht werden können, bezweifeln inzwischen auch diejenigen, die das Auswahlverfahren mitentwickelt haben. Hinzu kommt, dass die Zahl der Bewerbungen stärker wächst als die Zahl der Plätze, sodass selbst gute Noten keine Garantie mehr darstellen. Sofern die Länder ihre Kapazitäten nicht erhöhen, wird sich die Lage weiter verschärfen, wobei die Diskussion über Auswahlkriterien allein die Knappheit nicht beseitigt. Bemerkenswert ist, dass niemand die Abschaffung des Numerus clausus fordert, obwohl seine Grenzen seit Jahren bekannt sind.» — شنو كيقول النص على مناقشة معايير الاختيار؟",
+     "q": "اقرأ هذا النص: «Wer heute einen Studienplatz sucht, trifft auf ein System, das nach Leistung sortiert und zugleich Teilhabe verspricht. Dass beide Ziele gleichzeitig erreicht werden können, bezweifeln inzwischen auch diejenigen, die das Auswahlverfahren mitentwickelt haben. Hinzu kommt, dass die Zahl der Bewerbungen stärker wächst als die Zahl der Plätze, sodass selbst gute Noten keine Garantie mehr darstellen. Sofern die Länder ihre Kapazitäten nicht erhöhen, wird sich die Lage weiter verschärfen, wobei die Diskussion über Auswahlkriterien allein die Knappheit nicht beseitigt. Bemerkenswert ist, dass niemand die Abschaffung des Numerus clausus fordert, obwohl seine Grenzen seit Jahren bekannt sind.» — ما الذي يقوله النص عن مناقشة معايير الاختيار؟",
      "opts": [
-      "أنها بوحدها ما كتحلش مشكل قلة المقاعد",
-      "أنها كتحل المشكل نهائياً",
-      "أنها ما كاينةش"
+      "أنها وحدها لا تحل مشكل قلة المقاعد",
+      "أنها تحل المشكل نهائياً",
+      "أنها غير موجودة"
      ],
      "a": 0,
      "why": "النص: wobei die Diskussion über Auswahlkriterien allein die Knappheit nicht beseitigt."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة فيها ترتيب صحيح للجملة الفرعية فالأول؟",
+     "q": "أي جملة فيها ترتيب صحيح للجملة الفرعية في الأول؟",
      "opts": [
       "Weil die Frist abgelaufen ist, muss der Antrag abgelehnt werden.",
       "Weil die Frist abgelaufen ist, der Antrag muss abgelehnt werden.",
       "Weil die Frist ist abgelaufen, muss der Antrag abgelehnt werden."
      ],
      "a": 0,
-     "why": "الفعل المصرّف فالأخير فالجملة الفرعية، والرئيسية كتبدا بالفعل."
+     "why": "الفعل المصرّف في الآخر في الجملة الفرعية، والرئيسية تبدأ بالفعل."
     },
     {
      "type": "fill",
@@ -198,12 +198,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو الشرط باش يبدا المشروع؟",
+     "q": "اسمع: ما الشرط ليبدأ المشروع؟",
      "say": "Sofern die Mittel bis Ende April bewilligt werden und die Genehmigung vorliegt, beginnt das Projekt im Mai. Andernfalls verschiebt sich der Start um ein Quartal, wobei die Kosten dadurch nicht steigen.",
      "opts": [
       "الموارد والترخيص بجوج قبل نهاية أبريل",
-      "غير الترخيص",
-      "ما كاينش شرط"
+      "فقط الترخيص",
+      "لا يوجد شرط"
      ],
      "a": 0,
      "why": "Sofern die Mittel ... bewilligt werden und die Genehmigung vorliegt."
@@ -212,33 +212,33 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«wobei» كتعني:",
+     "q": "«wobei» يعني:",
      "opts": [
       "مع أن / حيث",
-      "حيت",
-      "باش"
+      "لأن",
+      "لكي"
      ],
      "a": 0,
-     "why": "wobei كتزيد معلومة مصاحبة أو متناقضة."
+     "why": "wobei تزيد معلومة مصاحبة أو متناقضة."
     },
     {
      "type": "mcq",
-     "q": "«Ich gehe davon aus, dass ...» كتعني:",
+     "q": "«Ich gehe davon aus, dass ...» يعني:",
      "opts": [
-      "كننطلق من أن",
-      "كنشك فأن",
-      "كنرفض أن"
+      "أنطلق من أن",
+      "أشك في أن",
+      "أرفض أن"
      ],
      "a": 0,
      "why": "davon ausgehen = يعتبر، ينطلق من."
     },
     {
      "type": "mcq",
-     "q": "فالجملة الفرعية، الفعل المصرّف كيجي:",
+     "q": "فالجملة الفرعية، الفعل المصرّف يأتي:",
      "opts": [
-      "فالأخير",
-      "فالأول",
-      "فالمكان الثاني"
+      "في الآخر",
+      "أولاً",
+      "في المكان الثاني"
      ],
      "a": 0,
      "why": "القاعدة الأساسية: الفعل المصرّف فآخر الجملة الفرعية."
@@ -247,63 +247,63 @@
   },
   {
    "id": "c1-m05-l2",
-   "title": "ترتيب وسط الجملة: من كيجي قبل من",
+   "title": "ترتيب وسط الجملة: من يأتي قبل من",
    "de": "Wortstellung im Mittelfeld",
    "minutes": 22,
    "goals": [
-    "ترتب المتممات فالوسط بـTeKaMoLo بلا ما تحفظ القاعدة كقاعدة عمياء",
-    "تعرف شنو كيتقدم: الضمير، المعروف، واللي كيربط مع الجملة اللي قبل",
-    "تستعمل الإخراج من الجملة (Ausklammerung) باش تخفف جملة طويلة"
+    "ترتب المتممات في الوسط بـTeKaMoLo دون أن تحفظ القاعدة حفظاً أعمى",
+    "تعرف ما يتقدم: الضمير، المعروف، وما يربط بالجملة السابقة",
+    "تستعمل الإخراج من الجملة (Ausklammerung) لتخفيف جملة طويلة"
    ],
    "vocab": [
     {
      "de": "das Vorfeld",
-     "ar": "الموضع الأول فالجملة",
+     "ar": "الموضع الأول في الجملة",
      "pl": "die Vorfelder",
      "ex": "Im Vorfeld steht meist das Bekannte.",
-     "exAr": "فالموضع الأول كيجي غالباً المعروف."
+     "exAr": "في الموضع الأول يأتي غالباً المعروف."
     },
     {
      "de": "das Mittelfeld",
      "ar": "وسط الجملة",
      "pl": "die Mittelfelder",
      "ex": "Im Mittelfeld entscheidet sich die Verständlichkeit.",
-     "exAr": "فوسط الجملة كيتقرر وضوح المعنى."
+     "exAr": "في وسط الجملة يتقرر وضوح المعنى."
     },
     {
      "de": "die Ausklammerung",
      "ar": "الإخراج من الجملة (التأخير)",
      "pl": "die Ausklammerungen",
      "ex": "Die Ausklammerung entlastet lange Sätze.",
-     "exAr": "التأخير كيخفف الجمل الطويلة."
+     "exAr": "التأخير يخفف الجمل الطويلة."
     },
     {
      "de": "die Hervorhebung",
      "ar": "الإبراز",
      "pl": "die Hervorhebungen",
      "ex": "Durch die Stellung am Satzende entsteht eine Hervorhebung.",
-     "exAr": "بالموضع فآخر الجملة كيتخلق إبراز."
+     "exAr": "الموضع في آخر الجملة يخلق إبرازاً."
     },
     {
      "de": "die Reihenfolge",
      "ar": "الترتيب",
      "pl": "die Reihenfolgen",
      "ex": "Die Reihenfolge der Angaben folgt der Logik des Lesers.",
-     "exAr": "ترتيب المعطيات كيتبع منطق القارئ."
+     "exAr": "ترتيب المعطيات يتبع منطق القارئ."
     },
     {
      "de": "der Fokus",
      "ar": "التركيز",
      "pl": "",
      "ex": "Der Fokus liegt auf der Folge, nicht auf der Ursache.",
-     "exAr": "التركيز على النتيجة، ماشي على السبب."
+     "exAr": "التركيز على النتيجة، لا على السبب."
     },
     {
      "de": "hervorheben",
      "ar": "يبرز",
      "pl": "",
      "ex": "Was am Ende steht, wird hervorgehoben.",
-     "exAr": "اللي كيجي فالأخير كيتبرز."
+     "exAr": "ما يأتي في النهاية يُبرَز."
     },
     {
      "de": "die Satzglieder",
@@ -314,8 +314,8 @@
     }
    ],
    "grammar": {
-    "title": "TeKaMoLo واللي كيسبقها",
-    "body": "الترتيب الافتراضي فوسط الجملة هو TeKaMoLo: Temporal (إمتى)، Kausal (علاش)، Modal (كيفاش)، Lokal (فين). «Sie hat gestern wegen des Termins schnell in der Stadt gearbeitet» — ولكن هاد الترتيب ماشي قانون، هو نقطة انطلاق. اللي كيسبق هو: الضمائر قبل الأسماء («Ich habe es ihm gestern gesagt»)، والمعروف قبل الجديد، واللي كيربط مع الجملة السابقة كيجي فالأول. Negation «nicht» كتجي قبل الشي اللي كتنفي: «Ich habe den Bericht nicht gelesen» (نفيت القراءة)، و«Ich habe nicht den Bericht gelesen» (نفيت التقرير، ماشي حاجة أخرى). والإخراج (Ausklammerung): إلا كانت الجملة تقيلة، كتخرج الجزء الطويل من بعد الفعل المصرّف: «Ich habe das gesehen, was du meinst» ماشي «Ich habe das, was du meinst, gesehen» — الجوج صحيحين، ولكن الثاني تقيل.",
+    "title": "TeKaMoLo وما يسبقها",
+    "body": "الترتيب الافتراضي في وسط الجملة هو TeKaMoLo: Temporal (متى)، Kausal (لماذا)، Modal (كيف)، Lokal (أين). «Sie hat gestern wegen des Termins schnell in der Stadt gearbeitet» — ولكن هذا الترتيب ليس قانوناً، بل نقطة انطلاق. والذي يسبق هو: الضمائر قبل الأسماء («Ich habe es ihm gestern gesagt»)، والمعروف قبل الجديد، والذي يربط بالجملة السابقة يأتي في الأول. والنفي «nicht» يأتي قبل الشيء الذي تنفيه: «Ich habe den Bericht nicht gelesen» (نفيت القراءة)، و«Ich habe nicht den Bericht gelesen» (نفيت التقرير، لا شيئاً آخر). والإخراج (Ausklammerung): إذا كانت الجملة ثقيلة، يخرج الجزء الطويل بعد الفعل المصرّف: «Ich habe das gesehen, was du meinst» لا «Ich habe das, was du meinst, gesehen» — كلتاهما صحيحة، ولكن الثانية ثقيلة.",
     "table": {
      "cols": [
       "القاعدة",
@@ -346,16 +346,16 @@
       [
        "الإخراج",
        "Wir haben das geprüft, was im Antrag steht.",
-       "الجزء الطويل كيتأخر"
+       "الجزء الطويل يتأخر"
       ],
       [
-       "التأكيد فالأخير",
+       "التأكيد في الآخر",
        "Das entscheidet die Kommission.",
        "التركيز على الفاعل"
       ]
      ]
     },
-    "tip": "الموضع الأول ماشي ديال الزينة: هو اللي كيربط الجملة باللي قبلها. إلا كتبت كل جملة كتبدا بـ«Die Kommission»، النص كيولي مقطّع. بدّل: «Die Kommission prüfte den Antrag. Dabei fiel ein Fehler auf. Diesen Fehler...»",
+    "tip": "الموضع الأول ليس للزينة: هو الذي يربط الجملة بما قبلها. وإذا كتبت كل جملة تبدأ بـ«Die Kommission»، يصبح النص مقطّعاً. نوّع: «Die Kommission prüfte den Antrag. Dabei fiel ein Fehler auf. Diesen Fehler...»",
     "examples": [
      {
       "de": "Die Behörde hat den Antrag im März wegen formaler Mängel abgelehnt.",
@@ -363,11 +363,11 @@
      },
      {
       "de": "Den Vorschlag hat die Kommission geprüft, ohne die Betroffenen zu hören.",
-      "ar": "الاقتراح راجعته اللجنة بلا ما تسمع للمعنيين."
+      "ar": "راجعت اللجنة الاقتراح دون أن تستمع للمعنيين."
      },
      {
       "de": "Wir haben es Ihnen bereits gestern schriftlich mitgeteilt.",
-      "ar": "حنا خبرناك كتابياً البارح."
+      "ar": "نحن أخبرناك كتابياً أمس."
      }
     ]
    },
@@ -375,17 +375,17 @@
     {
      "who": "Lektor",
      "de": "In diesem Satz stehen sechs Angaben hintereinander. Der Leser verliert den Faden.",
-     "ar": "فهاد الجملة كاينين ستة ديال المعطيات متتالية. القارئ كيتلخبط."
+     "ar": "في هذه الجملة ستة معطيات متتالية. القارئ يرتبك."
     },
     {
      "who": "Youssef",
      "de": "Ich weiß. Ich habe alles nach TeKaMoLo sortiert, aber es klingt trotzdem wie eine Liste.",
-     "ar": "كنعرف. رتبت كلشي بـTeKaMoLo، ولكن واخا هكاك كيبان بحال ليستة."
+     "ar": "أعرف. رتبت كل شيء بـTeKaMoLo، ولكن رغم ذلك يبدو كقائمة."
     },
     {
      "who": "Lektor",
      "de": "Dann teilen Sie den Satz. Die Zeitangabe kann in den ersten Satz, die Begründung in den zweiten.",
-     "ar": "إذن قسم الجملة. معطى الوقت يمشي فالجملة الأولى، والتعليل فالثانية."
+     "ar": "إذن اقسم الجملة. معطى الوقت يمكن أن يذهب في الجملة الأولى، والتعليل في الثانية."
     },
     {
      "who": "Youssef",
@@ -395,7 +395,7 @@
     {
      "who": "Lektor",
      "de": "Besser. Und im zweiten Satz können Sie den Grund ans Ende stellen, dann wird er betont.",
-     "ar": "أحسن. وفالجملة الثانية تقدر تحط السبب فالأخير، إذن كيتبرز."
+     "ar": "أفضل. وفي الجملة الثانية يمكنك وضع السبب في الآخر، فيُبرز."
     },
     {
      "who": "Youssef",
@@ -406,9 +406,9 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Behördensprache leidet selten an falschen Informationen, häufig aber an einer unglücklichen Reihenfolge. Wer schreibt, dass die Behörde den Antrag im März wegen fehlender Unterlagen nach gründlicher Prüfung endgültig abgelehnt hat, hat alles richtig gemacht und nichts verständlich. Die Leserinnen und Leser müssen sechs Angaben gleichzeitig behalten, bis sie das Verb erreichen. Untersuchungen zur Verständlichkeit zeigen, dass Sätze mit mehr als drei Angaben im Mittelfeld deutlich häufiger abgebrochen werden. Empfohlen wird deshalb, Angaben auf zwei Sätze zu verteilen und das Wichtigste an den Anfang zu setzen. Was zuerst kommt, wird behalten; was zuletzt kommt, wird betont.» — شنو كيوصي النص؟",
+     "q": "اقرأ هذا النص: «Behördensprache leidet selten an falschen Informationen, häufig aber an einer unglücklichen Reihenfolge. Wer schreibt, dass die Behörde den Antrag im März wegen fehlender Unterlagen nach gründlicher Prüfung endgültig abgelehnt hat, hat alles richtig gemacht und nichts verständlich. Die Leserinnen und Leser müssen sechs Angaben gleichzeitig behalten, bis sie das Verb erreichen. Untersuchungen zur Verständlichkeit zeigen, dass Sätze mit mehr als drei Angaben im Mittelfeld deutlich häufiger abgebrochen werden. Empfohlen wird deshalb, Angaben auf zwei Sätze zu verteilen und das Wichtigste an den Anfang zu setzen. Was zuerst kommt, wird behalten; was zuletzt kommt, wird betont.» — بماذا يوصي النص؟",
      "opts": [
-      "تقسيم المعطيات على جوج جمل ووضع الأهم فالأول",
+      "تقسيم المعطيات على جملتين ووضع الأهم أولاً",
       "حذف الأفعال",
       "كتابة كل المعطيات فجملة وحدة"
      ],
@@ -417,26 +417,26 @@
     },
     {
      "type": "mcq",
-     "q": "فين كتجي «nicht» إلا بغيتي تنفي التقرير بالضبط (ماشي حاجة أخرى)؟",
+     "q": "أين تأتي «nicht» إذا أردت نفي التقرير بالضبط (لا شيئاً آخر)؟",
      "opts": [
       "Ich habe nicht den Bericht gelesen.",
       "Ich habe den Bericht nicht gelesen.",
       "Ich nicht habe den Bericht gelesen."
      ],
      "a": 0,
-     "why": "nicht قبل المنفي: هنا التقرير هو المنفي، ماشي القراءة."
+     "why": "nicht قبل المنفي: هنا التقرير هو المنفي، لا القراءة."
     },
     {
      "type": "fill",
-     "q": "Ich habe ___ ihr gestern gesagt. (الضمير ديال «es»)",
+     "q": "Ich habe ___ ihr gestern gesagt. (الضمير لـ«es»)",
      "a": "es",
-     "why": "الضمير كيجي قبل الاسم فوسط الجملة: es ihr."
+     "why": "الضمير يأتي قبل الاسم في وسط الجملة: es ihr."
     },
     {
      "type": "fill",
      "q": "Wir haben das geprüft, ___ im Antrag steht.",
      "a": "was",
-     "why": "الإخراج: das, was ... — الجملة النسبية كتجي من بعد الفعل."
+     "why": "الإخراج: das, was ... — الجملة النسبية تأتي بعد الفعل."
     },
     {
      "type": "order",
@@ -445,12 +445,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيتبرز فالجملة؟",
+     "q": "استمع: ما الذي يُبرز في الجملة؟",
      "say": "Die Kommission hat den Antrag geprüft. Abgelehnt hat sie ihn nicht wegen der Kosten, sondern wegen fehlender Unterlagen.",
      "opts": [
       "سبب الرفض: نقص الوثائق",
       "سبب الرفض: التكاليف",
-      "ما كاينش رفض"
+      "لا يوجد رفض"
      ],
      "a": 0,
      "why": "nicht wegen der Kosten, sondern wegen fehlender Unterlagen — التأكيد على السبب الحقيقي."
@@ -459,7 +459,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "TeKaMoLo كتعني:",
+     "q": "TeKaMoLo يعني:",
      "opts": [
       "Temporal, Kausal, Modal, Lokal",
       "Tempus, Kasus, Modus, Lokal",
@@ -470,25 +470,25 @@
     },
     {
      "type": "mcq",
-     "q": "شنو كيجي قبل: الضمير ولا الاسم؟",
+     "q": "ما الذي يأتي قبل: الضمير أم الاسم؟",
      "opts": [
       "الضمير",
       "الاسم",
       "حسب الطول"
      ],
      "a": 0,
-     "why": "الضمائر كتسبق الأسماء فوسط الجملة."
+     "why": "الضمائر تسبق الأسماء في وسط الجملة."
     },
     {
      "type": "mcq",
-     "q": "«Ausklammerung» كتعني:",
+     "q": "«Ausklammerung» يعني:",
      "opts": [
       "تأخير جزء من الجملة من بعد الفعل",
       "حذف الفعل",
       "قلب الجملة"
      ],
      "a": 0,
-     "why": "كتخرج الجزء الطويل من بعد الفعل المصرّف."
+     "why": "تخرج الجزء الطويل بعد الفعل المصرّف."
     }
    ]
   }

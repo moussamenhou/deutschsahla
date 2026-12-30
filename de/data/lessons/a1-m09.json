@@ -7,7 +7,7 @@
    "de": "Berufe und Arbeitsplatz",
    "minutes": 15,
    "goals": [
-    "تقول شنو كتخدم",
+    "تقول ماذا تعمل",
     "تستعمل arbeiten als",
     "تحكي على وقت الخدمة والزملاء"
    ],
@@ -17,49 +17,49 @@
      "ar": "المهنة",
      "pl": "die Berufe",
      "ex": "Was ist Ihr Beruf?",
-     "exAr": "شنو المهنة ديالك؟"
+     "exAr": "ما مهنتك؟"
     },
     {
      "de": "die Arbeit",
      "ar": "الخدمة",
      "pl": "die Arbeiten",
      "ex": "Die Arbeit beginnt um sieben.",
-     "exAr": "الخدمة كتبدا فالسبعة."
+     "exAr": "يبدأ العمل في السابعة."
     },
     {
      "de": "der Kollege",
      "ar": "الزميل",
      "pl": "die Kollegen",
      "ex": "Meine Kollegen sind nett.",
-     "exAr": "الزملاء ديالي لطفاء."
+     "exAr": "زملائي لطفاء."
     },
     {
      "de": "der Chef",
      "ar": "المدير/الشيف",
      "pl": "die Chefs",
      "ex": "Der Chef ist heute nicht da.",
-     "exAr": "الشيف اليوم ما كاينش."
+     "exAr": "المدير غير موجود اليوم."
     },
     {
      "de": "das Büro",
      "ar": "المكتب",
      "pl": "die Büros",
      "ex": "Ich arbeite im Büro.",
-     "exAr": "كنخدم فالمكتب."
+     "exAr": "أعمل في المكتب."
     },
     {
      "de": "die Ausbildung",
      "ar": "التكوين",
      "pl": "die Ausbildungen",
      "ex": "Ich mache eine Ausbildung.",
-     "exAr": "كنتبع تكوينا."
+     "exAr": "أتابع تكويناً."
     },
     {
      "de": "die Stelle",
      "ar": "المنصب",
      "pl": "die Stellen",
      "ex": "Ich suche eine Stelle.",
-     "exAr": "كنقلب على منصب."
+     "exAr": "أبحث عن منصب."
     },
     {
      "de": "der Lohn",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "arbeiten als + المهنة",
-    "body": "باش تقول „كنخدم كـ…“: Ich arbeite als Lagerhelfer. المهنة كتجي بلا Artikel بعد als.",
+    "body": "لتقول „أعمل كـ…“: Ich arbeite als Lagerhelfer. والمهنة تأتي دون أداة تعريف بعد als.",
     "table": {
      "cols": [
       "الجملة",
@@ -80,11 +80,11 @@
      "rows": [
       [
        "Ich arbeite als Koch.",
-       "كنخدم كطباخ."
+       "أعمل طباخاً."
       ],
       [
        "Er arbeitet als Fahrer.",
-       "كيخدم كسواق."
+       "يعمل سائقاً."
       ],
       [
        "Sie ist Ärztin.",
@@ -92,7 +92,7 @@
       ],
       [
        "Ich arbeite bei einer Firma.",
-       "كنخدم فشركة."
+       "أعمل في شركة."
       ]
      ]
     },
@@ -100,11 +100,11 @@
     "examples": [
      {
       "de": "Ich arbeite als Lagerhelfer bei einer Firma in Köln.",
-      "ar": "كنخدم كمساعد مخزن فشركة فكولونيا."
+      "ar": "أعمل مساعد مستودع في شركة في كولونيا."
      },
      {
       "de": "Die Arbeit macht mir Spaß.",
-      "ar": "الخدمة كتعجبني."
+      "ar": "العمل يعجبني."
      }
     ]
    },
@@ -112,32 +112,32 @@
     {
      "who": "Anna",
      "de": "Was machst du beruflich?",
-     "ar": "شنو كتخدم؟"
+     "ar": "ماذا تعمل؟"
     },
     {
      "who": "Youssef",
      "de": "Ich arbeite als Lagerhelfer.",
-     "ar": "كنخدم كمساعد مخزن."
+     "ar": "أعمل مساعد مستودع."
     },
     {
      "who": "Anna",
      "de": "Wo genau?",
-     "ar": "فين بالضبط؟"
+     "ar": "أين بالضبط؟"
     },
     {
      "who": "Youssef",
      "de": "Bei einer Firma in Köln, im Lager.",
-     "ar": "فشركة فكولونيا، فالمخزن."
+     "ar": "في شركة في كولونيا، في المستودع."
     },
     {
      "who": "Anna",
      "de": "Und wie sind die Kollegen?",
-     "ar": "وكيفاش الزملاء؟"
+     "ar": "وكيف الزملاء؟"
     },
     {
      "who": "Youssef",
      "de": "Sehr nett. Aber der Chef ist manchmal streng.",
-     "ar": "لطفاء بزاف. ولكن الشيف بعض المرات صعيب."
+     "ar": "لطفاء جداً. ولكن المدير صعب بعض المرات."
     }
    ],
    "exercises": [
@@ -177,13 +177,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: كنقلب على منصب فكولونيا.",
+     "q": "رتّب: أبحث عن منصب في كولونيا.",
      "a": "Ich suche eine Stelle in Köln.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو المهنة؟",
+     "q": "اسمع واختر: ما المهنة؟",
      "say": "Ich arbeite als Lagerhelfer.",
      "opts": [
       "طباخ",
@@ -246,7 +246,7 @@
      "ar": "طلب الخدمة",
      "pl": "die Bewerbungen",
      "ex": "Ich schicke meine Bewerbung.",
-     "exAr": "كنصيفط طلب الخدمة ديالي."
+     "exAr": "أرسل طلب التوظيف الخاص بي."
     },
     {
      "de": "der Lebenslauf",
@@ -288,19 +288,19 @@
      "ar": "يعرّف على راسو",
      "pl": "",
      "ex": "Können Sie sich kurz vorstellen?",
-     "exAr": "واش تقدر تعرّف على راسك بشوية؟"
+     "exAr": "هل يمكنك تقديم نفسك بإيجاز؟"
     },
     {
      "de": "die Unterlagen",
      "ar": "الوثائق",
      "pl": "",
      "ex": "Bitte schicken Sie die Unterlagen.",
-     "exAr": "عافاك صيفط الوثائق."
+     "exAr": "من فضلك أرسل الوثائق."
     }
    ],
    "grammar": {
-    "title": "الرسمي فالتليفون",
-    "body": "فالتليفون مع شركة كتستعمل Sie: Guten Tag, mein Name ist … Ich rufe wegen der Stelle an.",
+    "title": "الرسمي في الهاتف",
+    "body": "في الهاتف مع شركة تستعمل Sie: Guten Tag, mein Name ist … Ich rufe wegen der Stelle an.",
     "table": {
      "cols": [
       "الصيغة",
@@ -309,15 +309,15 @@
      "rows": [
       [
        "Guten Tag, mein Name ist Youssef El Amrani.",
-       "نهار سعيد، سميتي يوسف العمراني."
+       "يوم سعيد، سميتي يوسف العمراني."
       ],
       [
        "Ich rufe wegen der Stelle an.",
-       "كنعيط بخصوص المنصب."
+       "أتصل بخصوص المنصب."
       ],
       [
        "Könnten Sie mich mit Herrn Weber verbinden?",
-       "واش تقدر توصلني مع السيد فيبر؟"
+       "هل يمكنك أن توصلني بالسيد فيبر؟"
       ],
       [
        "Vielen Dank für Ihre Zeit.",
@@ -325,15 +325,15 @@
       ]
      ]
     },
-    "tip": "Herr = السيد، Frau = السيدة. فالمكتوب: Sehr geehrte Damen und Herren (للجهات الرسمية).",
+    "tip": "Herr = السيد، Frau = السيدة. وفي المكتوب: Sehr geehrte Damen und Herren (للجهات الرسمية).",
     "examples": [
      {
       "de": "Ich rufe wegen der Anzeige an.",
-      "ar": "كنعيط بخصوص الأنونس."
+      "ar": "أتصل بخصوص الإعلان."
      },
      {
       "de": "Können Sie sich kurz vorstellen?",
-      "ar": "واش تقدر تعرّف على راسك بشوية؟"
+      "ar": "هل يمكنك تقديم نفسك بإيجاز؟"
      }
     ]
    },
@@ -341,32 +341,32 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, mein Name ist Youssef El Amrani. Ich rufe wegen der Stelle an.",
-     "ar": "نهار سعيد، سميتي يوسف العمراني. كنعيط بخصوص المنصب."
+     "ar": "يوم سعيد، اسمي يوسف العمراني. أتصل بخصوص المنصب."
     },
     {
      "who": "Firma",
      "de": "Guten Tag. Haben Sie schon Berufserfahrung?",
-     "ar": "نهار سعيد. واش عندك تجربة فالمجال؟"
+     "ar": "يوم سعيد. هل عندك تجربة في المجال؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, zwei Jahre im Lager.",
-     "ar": "إيه، عامين فالمخزن."
+     "ar": "نعم، عامين في المستودع."
     },
     {
      "who": "Firma",
      "de": "Sehr gut. Können Sie am Donnerstag zum Gespräch kommen?",
-     "ar": "مزيان بزاف. واش تقدر تجي للمقابلة نهار الخميس؟"
+     "ar": "جيد جداً. هل يمكنك أن تأتي للمقابلة يوم الخميس؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, gern. Um wie viel Uhr?",
-     "ar": "إيه، بكل سرور. فشحال؟"
+     "ar": "نعم، بكل سرور. في كم الساعة؟"
     },
     {
      "who": "Firma",
      "de": "Um zehn Uhr. Bringen Sie bitte Ihre Unterlagen mit.",
-     "ar": "فالعشرة. جيب معاك الوثائق."
+     "ar": "في العاشرة. أحضر وثائقك معك."
     }
    ],
    "exercises": [
@@ -426,7 +426,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "„Bewerbung“ كتعني:",
+     "q": "„Bewerbung“ يعني:",
      "opts": [
       "المقابلة",
       "طلب الخدمة",
@@ -448,7 +448,7 @@
     },
     {
      "type": "mcq",
-     "q": "مع الشركة كتستعمل:",
+     "q": "مع الشركة تُستعمل:",
      "opts": [
       "ihr",
       "Sie",

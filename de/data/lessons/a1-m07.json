@@ -9,7 +9,7 @@
    "goals": [
     "تسمّي الوجبات والمشروبات",
     "تطلب بأدب بـ ich möchte",
-    "تحكي على واش نتا فايق ولا جيعان"
+    "تحكي عما إذا كنت شبعان أم جائعاً"
    ],
    "vocab": [
     {
@@ -17,42 +17,42 @@
      "ar": "الفطور",
      "pl": "die Frühstücke",
      "ex": "Das Frühstück ist um sieben.",
-     "exAr": "الفطور فالسابعة."
+     "exAr": "الفطور في السابعة."
     },
     {
      "de": "das Mittagessen",
      "ar": "الغدا",
      "pl": "die Mittagessen",
      "ex": "Zum Mittagessen esse ich Reis.",
-     "exAr": "فالغدا كناكل الروز."
+     "exAr": "في الغداء آكل الأرز."
     },
     {
      "de": "das Abendessen",
      "ar": "العشا",
      "pl": "die Abendessen",
      "ex": "Das Abendessen ist um acht.",
-     "exAr": "العشا فالثمانية."
+     "exAr": "العشاء في الثامنة."
     },
     {
      "de": "der Kaffee",
      "ar": "القهوة",
      "pl": "die Kaffees",
      "ex": "Ich trinke Kaffee ohne Zucker.",
-     "exAr": "كنشرب القهوة بلا سكر."
+     "exAr": "أشرب القهوة بدون سكر."
     },
     {
      "de": "das Wasser",
      "ar": "الماء",
      "pl": "",
      "ex": "Ein Glas Wasser, bitte.",
-     "exAr": "كاس ما، عافاك."
+     "exAr": "كأس ماء، من فضلك."
     },
     {
      "de": "hungrig",
      "ar": "جيعان",
      "pl": "",
      "ex": "Ich bin sehr hungrig.",
-     "exAr": "أنا جيعان بزاف."
+     "exAr": "أنا جائع جداً."
     },
     {
      "de": "satt",
@@ -63,15 +63,15 @@
     },
     {
      "de": "möchten",
-     "ar": "يبغي (بأدب)",
+     "ar": "يرغب (بأدب)",
      "pl": "",
      "ex": "Ich möchte einen Tee.",
-     "exAr": "بغيت أتاي."
+     "exAr": "أريد شاياً."
     }
    ],
    "grammar": {
     "title": "möchten: الطلب بأدب",
-    "body": "möchten كتستعمل باش تطلب: ich möchte …، wir möchten … . فالمطعم هي أنسب من „ich will“.",
+    "body": "تُستعمل möchten للطلب: ich möchte …، wir möchten …. وفي المطعم هي أنسب من „ich will“.",
     "table": {
      "cols": [
       "الضمير",
@@ -105,11 +105,11 @@
     "examples": [
      {
       "de": "Ich möchte ein Wasser, bitte.",
-      "ar": "بغيت ما، عافاك."
+      "ar": "أريد ماءً، من فضلك."
      },
      {
       "de": "Möchtest du auch etwas?",
-      "ar": "واش بغيتي حتى نتا شي حاجة؟"
+      "ar": "هل تريد أنت أيضاً شيئاً؟"
      }
     ]
    },
@@ -117,12 +117,12 @@
     {
      "who": "Anna",
      "de": "Was isst du zum Frühstück?",
-     "ar": "شنو كتاكل فالفطور؟"
+     "ar": "ماذا تأكل في الفطور؟"
     },
     {
      "who": "Youssef",
      "de": "Ich esse Brot mit Käse und ich trinke Tee.",
-     "ar": "كناكل الخبز مع الفروماج وكنشرب أتاي."
+     "ar": "آكل الخبز مع الجبن وأشرب الشاي."
     },
     {
      "who": "Anna",
@@ -132,12 +132,12 @@
     {
      "who": "Youssef",
      "de": "Meistens Reis mit Gemüse. Ich esse kein Fleisch.",
-     "ar": "غالبا الروز مع الخضرة. ما كناكلش اللحم."
+     "ar": "غالباً الأرز مع الخضر. لا آكل اللحم."
     },
     {
      "who": "Anna",
      "de": "Möchtest du einen Kaffee?",
-     "ar": "واش بغيتي قهوة؟"
+     "ar": "هل تريد قهوة؟"
     },
     {
      "who": "Youssef",
@@ -182,13 +182,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت قهوة بلا سكر.",
+     "q": "رتّب: أريد قهوة دون سكر.",
      "a": "Ich möchte einen Kaffee ohne Zucker.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو كيشرب فالفطور؟",
+     "q": "اسمع واختر: ماذا يشرب في الفطور؟",
      "say": "Ich trinke morgens Tee mit Milch.",
      "opts": [
       "أتاي بالحليب",
@@ -202,11 +202,11 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "„Möchtest du auch etwas?“ كتعني:",
+     "q": "„Möchtest du auch etwas?“ يعني:",
      "opts": [
-      "واش بغيتي حتى نتا شي حاجة؟",
-      "واش عندك ما؟",
-      "واش كليتي؟"
+      "هل تريد أنت أيضاً شيئاً؟",
+      "هل عندك شيء؟",
+      "هل أكلت؟"
      ],
      "a": 0,
      "why": ""
@@ -237,13 +237,13 @@
   },
   {
    "id": "a1-m07-l2",
-   "title": "فالمطعم",
+   "title": "في المطعم",
    "de": "Im Restaurant",
    "minutes": 15,
    "goals": [
     "تقرا السعرات وكتطلب",
     "تسأل على النصيحة",
-    "تخلص وتعطي بقشيش"
+    "تدفع وتعطي بقشيشاً"
    ],
    "vocab": [
     {
@@ -251,49 +251,49 @@
      "ar": "قائمة الأكل",
      "pl": "die Speisekarten",
      "ex": "Die Speisekarte, bitte.",
-     "exAr": "القائمة، عافاك."
+     "exAr": "قائمة الطعام، من فضلك."
     },
     {
      "de": "bestellen",
      "ar": "يطلب",
      "pl": "",
      "ex": "Wir möchten bestellen.",
-     "exAr": "بغينا نطلبو."
+     "exAr": "نريد أن نطلب."
     },
     {
      "de": "die Rechnung",
      "ar": "الحساب",
      "pl": "die Rechnungen",
      "ex": "Die Rechnung, bitte!",
-     "exAr": "الحساب، عافاك!"
+     "exAr": "الحساب، من فضلك!"
     },
     {
      "de": "bezahlen",
      "ar": "يخلص",
      "pl": "",
      "ex": "Ich möchte mit Karte bezahlen.",
-     "exAr": "بغيت نخلص بالكارت."
+     "exAr": "أريد الدفع بالبطاقة."
     },
     {
      "de": "der Kellner",
      "ar": "الجرسون",
      "pl": "die Kellner",
      "ex": "Der Kellner ist sehr freundlich.",
-     "exAr": "الجرسون ودود بزاف."
+     "exAr": "النادل ودود جداً."
     },
     {
      "de": "schmecken",
      "ar": "يكون بنين",
      "pl": "",
      "ex": "Das schmeckt sehr gut!",
-     "exAr": "هادا بنين بزاف!"
+     "exAr": "هذا لذيذ جداً!"
     },
     {
      "de": "empfehlen",
      "ar": "ينصح",
      "pl": "",
      "ex": "Was empfehlen Sie?",
-     "exAr": "شنو كتنصح؟"
+     "exAr": "بماذا تنصح؟"
     },
     {
      "de": "das Trinkgeld",
@@ -305,7 +305,7 @@
    ],
    "grammar": {
     "title": "طلبات مؤدبة",
-    "body": "Ich hätte gern … (كنبغي ناخد …) و Könnten Sie …? (واش تقدر …؟) هما الصيغ اللي كتسمع فالمطاعم.",
+    "body": "Ich hätte gern … (أريد أن آخذ …) و Könnten Sie …? (هل يمكنك …؟) هما الصيغتان اللتان تسمعهما في المطاعم.",
     "table": {
      "cols": [
       "الصيغة",
@@ -314,15 +314,15 @@
      "rows": [
       [
        "Ich hätte gern ein Wasser.",
-       "بغيت ما."
+       "أريد ماءً."
       ],
       [
        "Könnten Sie mir helfen?",
-       "واش تقدر تعاوني؟"
+       "هل يمكنك مساعدتي؟"
       ],
       [
        "Was empfehlen Sie?",
-       "شنو كتنصح؟"
+       "بماذا تنصح؟"
       ],
       [
        "Zusammen oder getrennt?",
@@ -330,15 +330,15 @@
       ]
      ]
     },
-    "tip": "„Zusammen oder getrennt?“ كيسولك الجرسون واش كل واحد يخلص راسو. جواب: Zusammen, bitte.",
+    "tip": "„Zusammen oder getrennt?“ يسألك النادل إن كان كل واحد يدفع عن نفسه. والجواب: Zusammen, bitte.",
     "examples": [
      {
       "de": "Ich hätte gern die Rechnung.",
-      "ar": "بغيت الحساب."
+      "ar": "أريد الحساب."
      },
      {
       "de": "Das Essen schmeckt hervorragend.",
-      "ar": "الأكل بنين بزاف."
+      "ar": "الأكل لذيذ جداً."
      }
     ]
    },
@@ -346,12 +346,12 @@
     {
      "who": "Kellner",
      "de": "Guten Abend! Möchten Sie bestellen?",
-     "ar": "مسا الخير! بغيتو تطلبو؟"
+     "ar": "مساء الخير! هل تريدون أن تطلبوا؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, ich hätte gern die Tagessuppe und ein Wasser.",
-     "ar": "إيه، بغيت شوربة النهار وما."
+     "ar": "نعم، أريد شوربة اليوم وماءً."
     },
     {
      "who": "Kellner",
@@ -361,12 +361,12 @@
     {
      "who": "Youssef",
      "de": "Was empfehlen Sie?",
-     "ar": "شنو كتنصح؟"
+     "ar": "بماذا تنصح؟"
     },
     {
      "who": "Kellner",
      "de": "Der Fisch ist heute sehr gut.",
-     "ar": "الحوت اليوم بنين بزاف."
+     "ar": "السمك اليوم لذيذ جداً."
     },
     {
      "who": "Youssef",
@@ -396,9 +396,9 @@
      "type": "mcq",
      "q": "„Das schmeckt gut“ =",
      "opts": [
-      "هادا غالي",
-      "هادا بارد",
-      "هادا بنين"
+      "هذا غالٍ",
+      "هذا بارد",
+      "هذا لذيذ"
      ],
      "a": 2,
      "why": ""
@@ -411,13 +411,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: بغيت نخلص بالكارت.",
+     "q": "رتّب: أريد أن أدفع بالبطاقة.",
      "a": "Ich möchte mit Karte bezahlen.",
      "why": ""
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شنو كتنصح الجرسونة؟",
+     "q": "اسمع واختر: ماذا تنصح النادلة؟",
      "say": "Der Fisch ist heute sehr gut.",
      "opts": [
       "الشوربة",
@@ -435,7 +435,7 @@
      "opts": [
       "بارد ولا سخون",
       "داخل ولا برا",
-      "مع بعض ولا مفرقين فالحساب"
+      "معاً أم منفصلين في الحساب"
      ],
      "a": 2,
      "why": ""

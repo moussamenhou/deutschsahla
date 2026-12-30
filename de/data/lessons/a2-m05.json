@@ -3,12 +3,12 @@
  "lessons": [
   {
    "id": "a2-m05-l1",
-   "title": "إرجاع السلعة: كيفاش تشكي بلا ما تتعصّب",
+   "title": "إرجاع السلعة: كيف تشتكي دون أن تنفعل",
    "de": "Reklamation und Umtausch",
    "minutes": 17,
    "goals": [
-    "ترجّع سلعة خايبة وتبدّلها بجمل واضحة ومؤدبة",
-    "تفهم شنو كتعني Garantie وKassenbon",
+    "ترجع سلعة معطوبة وتبدلها بجمل واضحة ومؤدبة",
+    "تفهم ما تعنيه Garantie وKassenbon",
     "تربط السبب بالنتيجة بـ deshalb"
    ],
    "vocab": [
@@ -17,61 +17,61 @@
      "ar": "الفاتورة",
      "pl": "die Rechnungen",
      "ex": "Haben Sie die Rechnung noch?",
-     "exAr": "واش مازال عندك الفاتورة؟"
+     "exAr": "هل لا تزال الفاتورة عندك؟"
     },
     {
      "de": "umtauschen",
      "ar": "يبدّل السلعة",
      "pl": "",
      "ex": "Kann ich die Jacke umtauschen?",
-     "exAr": "واش نقدر نبدّل الجاكيط؟"
+     "exAr": "هل يمكنني تبديل الجاكيت؟"
     },
     {
      "de": "die Garantie",
      "ar": "الضمان",
      "pl": "die Garantien",
      "ex": "Auf das Handy gibt es zwei Jahre Garantie.",
-     "exAr": "التليفون عندو عامين ضمان."
+     "exAr": "التليفون لديه عامين ضمان."
     },
     {
      "de": "der Kassenbon",
      "ar": "وصل الكاشير",
      "pl": "die Kassenbons",
      "ex": "Ohne Kassenbon ist der Umtausch schwierig.",
-     "exAr": "بلا وصل الكاشير، التبديل صعيب."
+     "exAr": "بدون فاتورة الصندوق، يصعب التبديل."
     },
     {
      "de": "der Mangel",
      "ar": "العيب",
      "pl": "die Mängel",
      "ex": "Das Gerät hat einen Mangel.",
-     "exAr": "الجهاز عندو عيب."
+     "exAr": "الجهاز لديه عيب."
     },
     {
      "de": "zurückgeben",
      "ar": "يرجّع",
      "pl": "",
      "ex": "Ich möchte das Gerät zurückgeben.",
-     "exAr": "بغيت نرجّع الجهاز."
+     "exAr": "أريد إرجاع الجهاز."
     },
     {
      "de": "der Verkäufer",
      "ar": "البائع",
      "pl": "die Verkäufer",
      "ex": "Der Verkäufer war sehr freundlich.",
-     "exAr": "البائع كان لطيف بزاف."
+     "exAr": "كان البائع لطيفاً جداً."
     },
     {
      "de": "die Rückerstattung",
      "ar": "إرجاع الفلوس",
      "pl": "die Rückerstattungen",
      "ex": "Ich möchte eine Rückerstattung.",
-     "exAr": "بغيت يترجعو ليا الفلوس."
+     "exAr": "أريد استرداد المال."
     }
    ],
    "grammar": {
     "title": "deshalb — النتيجة",
-    "body": "منين تعطي النتيجة ديال شي حاجة، كتستعمل deshalb ولا deswegen. الفعل كيجي ديركت من بعدها (الترتيب كيتعكس): deshalb + فعل + فاعل.",
+    "body": "حين تعطي نتيجة شيء، تستعمل deshalb أو deswegen. والفعل يأتي مباشرة بعدها (ينقلب الترتيب): deshalb + فعل + فاعل.",
     "table": {
      "cols": [
       "السبب",
@@ -96,11 +96,11 @@
       ]
      ]
     },
-    "tip": "ما تخلطش: weil + الفعل فالآخر، ولكن deshalb + الفعل فالبداية (من بعد deshalb).",
+    "tip": "لا تخلط: weil + الفعل في الآخر، ولكن deshalb + الفعل في البداية (بعد deshalb).",
     "examples": [
      {
       "de": "Das Handy funktioniert nicht. Deshalb möchte ich es umtauschen.",
-      "ar": "التليفون ما كيخدمش. لهذا بغيت نبدّلو."
+      "ar": "الهاتف لا يعمل. لهذا أريد تبديله."
      },
      {
       "de": "Ich habe die Rechnung verloren. Deshalb habe ich keine Garantie.",
@@ -112,42 +112,42 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich habe diese Kaffeemaschine letzte Woche hier gekauft. Sie funktioniert nicht.",
-     "ar": "نهار سعيد، شريت هاد الماكينة ديال القهوة هنا السيمانة اللي فاتت. ما كتخدمش."
+     "ar": "يوم سعيد، اشتريت هذه الآلة للقهوة هنا الأسبوع الماضي. لا تعمل."
     },
     {
      "who": "Frau Baumann",
      "de": "Haben Sie den Kassenbon dabei?",
-     "ar": "واش معاك وصل الكاشير؟"
+     "ar": "هل فاتورة الصندوق معك؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, hier ist er. Auf das Gerät gibt es doch zwei Jahre Garantie, oder?",
-     "ar": "إيه، ها هو. الجهاز عندو عامين ضمان، صح؟"
+     "ar": "إيه، ها هو. الجهاز لديه عامين ضمان، صح؟"
     },
     {
      "who": "Frau Baumann",
      "de": "Richtig. Möchten Sie umtauschen oder das Geld zurück?",
-     "ar": "صحيح. واش بغيتي تبدّل ولا ترجع ليك الفلوس؟"
+     "ar": "صحيح. هل تريد التبديل أم استرداد المال؟"
     },
     {
      "who": "Youssef",
      "de": "Ich möchte das Geld zurück. Das Gerät hat einen Mangel, deshalb möchte ich es nicht noch einmal.",
-     "ar": "بغيت الفلوس. الجهاز فيه عيب، لهذا ما بغيتوش مرة أخرى."
+     "ar": "أريد المال. الجهاز فيه عيب، لهذا لا أريده مرة أخرى."
     },
     {
      "who": "Frau Baumann",
      "de": "Kein Problem. Die Rückerstattung dauert drei bis fünf Tage.",
-     "ar": "ماشي مشكل. إرجاع الفلوس كياخد من تلاتة حتى خمسة أيام."
+     "ar": "لا مشكل. إرجاع المال يأخذ من ثلاثة حتى خمسة أيام."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Auf das Gerät gibt es zwei Jahre Garantie.» شنو كتعني؟",
+     "q": "«Auf das Gerät gibt es zwei Jahre Garantie.» ما معناها؟",
      "opts": [
-      "الجهاز عندو عامين ضمان",
+      "الجهاز لديه عامين ضمان",
       "الجهاز قديم عامين",
-      "خاصك تخلّص عامين"
+      "عليك أن تدفع عامين"
      ],
      "a": 0,
      "why": "Garantie = الضمان."
@@ -167,7 +167,7 @@
       "Deshalb weil das Gerät kaputt ist, bringe ich es zurück."
      ],
      "a": 1,
-     "why": "إما weil وإما deshalb، ما كيتجمعوش."
+     "why": "إما … وإما …، لا يجتمعان."
     },
     {
      "type": "fill",
@@ -183,11 +183,11 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شحال كياخد إرجاع الفلوس؟",
+     "q": "اسمع: كم يستغرق إرجاع المال؟",
      "say": "Die Rückerstattung dauert drei bis fünf Tage.",
      "opts": [
-      "من جوج لتلاتة أيام",
-      "من تلاتة لخمسة أيام",
+      "من يومين إلى ثلاثة أيام",
+      "من ثلاثة إلى خمسة أيام",
       "سيمانة"
      ],
      "a": 1,
@@ -197,7 +197,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«umtauschen» كتعني:",
+     "q": "«umtauschen» يعني:",
      "opts": [
       "يبدّل السلعة",
       "يرجّع الفلوس",
@@ -223,7 +223,7 @@
      "opts": [
       "فاعل + فعل",
       "فعل + فاعل",
-      "فعل فالآخر"
+      "فعل في الآخر"
      ],
      "a": 1,
      "why": "Deshalb bringe ich..."
@@ -236,9 +236,9 @@
    "de": "Online kaufen und Lieferung",
    "minutes": 16,
    "goals": [
-    "تفهم معلومات التوصيل فإيميل ولا فالتتبع",
+    "تفهم معلومات التوصيل في بريد أو في التتبع",
     "تشكي من تأخير التوصيل بالتيليفون",
-    "تستعمل Passiv: «كيتوصل» بلا ما تقول شكون"
+    "تستعمل Passiv: «يُستلم» دون أن تقول من"
    ],
    "vocab": [
     {
@@ -246,42 +246,42 @@
      "ar": "التوصيل",
      "pl": "die Lieferungen",
      "ex": "Die Lieferung kommt am Dienstag.",
-     "exAr": "التوصيل كيجي نهار الثلاثاء."
+     "exAr": "التوصيل يأتي يوم الثلاثاء."
     },
     {
      "de": "bestellen",
      "ar": "يطلب (يشري)",
      "pl": "",
      "ex": "Ich bestelle das Buch online.",
-     "exAr": "كنطلب الكتاب أونلاين."
+     "exAr": "أطلب الكتاب عبر الإنترنت."
     },
     {
      "de": "die Bestellung",
      "ar": "الطلب",
      "pl": "die Bestellungen",
      "ex": "Meine Bestellung ist noch nicht da.",
-     "exAr": "الطلب ديالي مازال ما وصلش."
+     "exAr": "طلبي لم يصل بعد."
     },
     {
      "de": "die Lieferzeit",
      "ar": "مدة التوصيل",
      "pl": "die Lieferzeiten",
      "ex": "Die Lieferzeit ist drei bis fünf Tage.",
-     "exAr": "مدة التوصيل من تلاتة لخمسة أيام."
+     "exAr": "مدة التوصيل من ثلاثة إلى خمسة أيام."
     },
     {
      "de": "das Paket",
      "ar": "الكولية",
      "pl": "die Pakete",
      "ex": "Das Paket ist heute angekommen.",
-     "exAr": "الكولية وصلات اليوم."
+     "exAr": "الكولية وصلت اليوم."
     },
     {
      "de": "die Adresse",
      "ar": "العنوان",
      "pl": "die Adressen",
      "ex": "Ist die Adresse noch richtig?",
-     "exAr": "واش العنوان مازال صحيح؟"
+     "exAr": "هل العنوان لا يزال صحيحاً؟"
     },
     {
      "de": "der Versand",
@@ -300,7 +300,7 @@
    ],
    "grammar": {
     "title": "Passiv الحاضر: wird + Partizip II",
-    "body": "منين اللي كيدير الفعل ماشي مهم، ولا ما بغيتيش تقول شكون، كتستعمل Passiv: werden (wird) + Partizip II فالآخر. مثلاً: «الكولية كتوصل غدا» بلا ما تقول شكون كيوصلها.",
+    "body": "حين لا يكون من يفعل الفعل مهماً، أو لا تريد أن تقول من، تستعمل Passiv: werden (wird) + Partizip II في الآخر. مثلاً: «الطرد يصل غداً» دون أن تقول من يوصله.",
     "table": {
      "cols": [
       "الفاعل",
@@ -313,31 +313,31 @@
        "Das Paket",
        "wird",
        "morgen geliefert.",
-       "الكولية كتوصل غدا."
+       "الطرد يصل غداً."
       ],
       [
        "Die Rechnung",
        "wird",
        "per E-Mail geschickt.",
-       "الفاتورة كتتصيفط بالإيميل."
+       "الفاتورة تُرسل بالبريد الإلكتروني."
       ],
       [
        "Die Bestellung",
        "wird",
        "am Montag bearbeitet.",
-       "الطلب كيتعالج نهار الاثنين."
+       "الطلب يُعالج يوم الاثنين."
       ]
      ]
     },
-    "tip": "Partizip II ديال الأفعال الضعيفة كيبدا بـ ge- وكيسالي بـ -t: geliefert, geschickt, bestellt.",
+    "tip": "Partizip II للأفعال الضعيفة يبدأ بـge- وينتهي بـ-t: geliefert, geschickt, bestellt.",
     "examples": [
      {
       "de": "Die Ware wird morgen verschickt.",
-      "ar": "السلعة كتتصيفط غدا."
+      "ar": "السلعة تُرسل غداً."
      },
      {
       "de": "Das Geld wird in drei Tagen zurückgezahlt.",
-      "ar": "الفلوس كترجع فثلاثة أيام."
+      "ar": "المال يُرجع في ثلاثة أيام."
      }
     ]
    },
@@ -345,45 +345,45 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich rufe wegen meiner Bestellung an. Sie sollte am Montag kommen.",
-     "ar": "نهار سعيد، كنعيط على الطلب ديالي. كان خاصو يوصل نهار الاثنين."
+     "ar": "يوم سعيد، أتصل بخصوص طلبي. كان يجب أن يصل يوم الاثنين."
     },
     {
      "who": "Herr Vogt",
      "de": "Wie ist die Bestellnummer, bitte?",
-     "ar": "شنو رقم الطلب عافاك؟"
+     "ar": "ما رقم الطلب من فضلك؟"
     },
     {
      "who": "Youssef",
      "de": "Vier drei zwei eins. Das Paket ist immer noch nicht da.",
-     "ar": "أربعة تلاتة جوج واحد. الكولية مازال ما وصلاتش."
+     "ar": "أربعة ثلاثة اثنان واحد. الحقيبة لم تصل بعد."
     },
     {
      "who": "Herr Vogt",
      "de": "Die Lieferung wird gerade vorbereitet. Sie kommt am Donnerstag.",
-     "ar": "التوصيل كيتحضر دابا. غادي يوصل نهار الخميس."
+     "ar": "التوصيل قيد التحضير الآن. سيصل يوم الخميس."
     },
     {
      "who": "Youssef",
      "de": "Das ist zu spät. Ich brauche das Paket diese Woche.",
-     "ar": "هادشي متأخر بزاف. خاصني الكولية هاد السيمانة."
+     "ar": "هذا متأخر جداً. أحتاج الطرد هذا الأسبوع."
     },
     {
      "who": "Herr Vogt",
      "de": "Es tut mir leid. Wenn Sie möchten, wird die Bestellung per Express geschickt.",
-     "ar": "سمح ليا. إلا بغيتي، الطلب كيتصيفط بالإكسبرس."
+     "ar": "عذراً. إذا أردت، يُرسل الطلب بالإكسبرس."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Das Paket wird morgen geliefert.» شنو معناها؟",
+     "q": "«Das Paket wird morgen geliefert.» ما معناها؟",
      "opts": [
-      "الكولية غادي توصل غدا",
-      "أنا غادي نوصل الكولية غدا",
-      "الكولية وصلات غدا"
+      "الحقيبة ستوصل غداً",
+      "أنا سأوصل الحقيبة غداً",
+      "الكولية وصلت غدا"
      ],
      "a": 0,
-     "why": "Passiv: كتوصل بلا ما نقولو شكون."
+     "why": "… تصل دون أن نقول من."
     },
     {
      "type": "fill",
@@ -410,13 +410,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: الطلب كيتعالج نهار الاثنين.",
+     "q": "رتّب: الطلب يُعالج يوم الاثنين.",
      "a": "Die Bestellung wird am Montag bearbeitet.",
-     "why": "wird + Partizip II فالآخر."
+     "why": "wird + Partizip II في الآخر."
     },
     {
      "type": "listen",
-     "q": "سمع: إيمتى غادي توصل الكولية؟",
+     "q": "اسمع: متى ستصل الحقيبة؟",
      "say": "Die Lieferung kommt am Donnerstag.",
      "opts": [
       "الاثنين",
@@ -441,7 +441,7 @@
     },
     {
      "type": "mcq",
-     "q": "Partizip II ديال «liefern»:",
+     "q": "Partizip II للفعل «liefern»:",
      "opts": [
       "liefert",
       "geliefert",
@@ -452,11 +452,11 @@
     },
     {
      "type": "mcq",
-     "q": "فـ Passiv، اللي كيدير الفعل:",
+     "q": "في Passiv، من يقوم بالفعل:",
      "opts": [
-      "كيتحيد ولا كيولي ماشي مهم",
-      "كيجي فالبداية",
-      "كيتعاود مرتين"
+      "يُحذف أو يصبح غير مهم",
+      "يأتي في البداية",
+      "يتكرر مرتين"
      ],
      "a": 0,
      "why": ""

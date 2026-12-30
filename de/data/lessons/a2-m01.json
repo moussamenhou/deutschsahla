@@ -3,13 +3,13 @@
  "lessons": [
   {
    "id": "a2-m01-l1",
-   "title": "إعلان الخدمة: شنو كيطلبو منك",
+   "title": "إعلان الوظيفة: ما الذي يطلبونه منك",
    "de": "Stellenanzeigen lesen",
    "minutes": 16,
    "goals": [
-    "تقرا إعلان خدمة ألماني وتعرف شنو كيطلبو فيه بالضبط",
-    "تفرّق بين Teilzeit وVollzeit وAusbildung بلا ما تترجم كل كلمة",
-    "تجاوب على سؤال «شنو كيطلب هاد الإعلان؟» من أول قراية"
+    "تقرأ إعلان وظيفة ألمانياً وتعرف ما يطلبونه فيه بالضبط",
+    "تفرق بين Teilzeit وVollzeit وAusbildung دون ترجمة كل كلمة",
+    "تجيب على سؤال «ما الذي يطلبه هذا الإعلان؟» من أول قراءة"
    ],
    "vocab": [
     {
@@ -17,66 +17,66 @@
      "ar": "الوظيفة / المنصب",
      "pl": "die Stellen",
      "ex": "Ich suche eine Stelle als Verkäufer.",
-     "exAr": "كنقلب على وظيفة كبائع."
+     "exAr": "أبحث عن وظيفة كبائع."
     },
     {
      "de": "die Bewerbung",
      "ar": "طلب التوظيف (الترشيح)",
      "pl": "die Bewerbungen",
      "ex": "Meine Bewerbung ist fertig.",
-     "exAr": "طلب التوظيف ديالي وجد."
+     "exAr": "طلب التوظيف الخاص بي جاهز."
     },
     {
      "de": "die Erfahrung",
      "ar": "الخبرة",
      "pl": "die Erfahrungen",
      "ex": "Ich habe zwei Jahre Erfahrung im Verkauf.",
-     "exAr": "عندي عامين ديال الخبرة فالبيع."
+     "exAr": "لديّ عامان من الخبرة في البيع."
     },
     {
      "de": "die Ausbildung",
      "ar": "التكوين المهني",
      "pl": "die Ausbildungen",
      "ex": "Er macht eine Ausbildung als Koch.",
-     "exAr": "كيدير تكوين مهني كطباّخ."
+     "exAr": "يقوم بتكوين مهني كطاهٍ."
     },
     {
      "de": "die Kenntnisse",
      "ar": "المعرفة / المهارات",
      "pl": "",
      "ex": "Gute Deutschkenntnisse sind wichtig.",
-     "exAr": "معرفة مزيانة بالألمانية مهمة."
+     "exAr": "المعرفة الجيدة بالألمانية مهمة."
     },
     {
      "de": "die Arbeitszeit",
      "ar": "وقت العمل",
      "pl": "die Arbeitszeiten",
      "ex": "Die Arbeitszeit ist von neun bis siebzehn Uhr.",
-     "exAr": "وقت العمل من التسعة حتى السبعة عشر."
+     "exAr": "وقت العمل من التاسعة حتى السابعة عشرة."
     },
     {
      "de": "flexibel",
      "ar": "مرن",
      "pl": "",
      "ex": "Wir arbeiten flexibel.",
-     "exAr": "كنخدمو بمرونة."
+     "exAr": "نعمل بمرونة."
     },
     {
      "de": "sich bewerben",
      "ar": "يترشّح",
      "pl": "",
      "ex": "Ich bewerbe mich um die Stelle.",
-     "exAr": "كنترشح للوظيفة."
+     "exAr": "أترشح للوظيفة."
     }
    ],
    "grammar": {
-    "title": "الجملة الثانوية بـ weil (علاش)",
-    "body": "منين تعطي السبب، كتستعمل weil، والفعل كيمشي لآخر الجملة. الجملة الرئيسية كتبقى عادية، وكتحط فاصلة قبل weil.",
+    "title": "الجملة الثانوية بـ weil (لماذا)",
+    "body": "حين تعطي السبب، تستعمل weil، والفعل يذهب إلى آخر الجملة. والجملة الرئيسية تبقى عادية، وتضع فاصلة قبل weil.",
     "table": {
      "cols": [
       "الجملة الرئيسية",
       "weil",
-      "الجملة الثانوية (الفعل فالآخر)"
+      "الجملة الثانوية (الفعل في الآخر)"
      ],
      "rows": [
       [
@@ -96,19 +96,19 @@
       ]
      ]
     },
-    "tip": "ما تقولش «weil ich muss Geld verdienen». الفعل muss كيمشي لآخر الجملة: weil ich Geld verdienen muss.",
+    "tip": "لا تقل «weil ich muss Geld verdienen». والفعل muss يذهب إلى آخر الجملة: weil ich Geld verdienen muss.",
     "examples": [
      {
       "de": "Ich bewerbe mich, weil die Arbeitszeit flexibel ist.",
-      "ar": "كنترشح حيت وقت العمل مرن."
+      "ar": "أترشح لأن وقت العمل مرن."
      },
      {
       "de": "Sie sucht eine Stelle, weil sie umziehen möchte.",
-      "ar": "كتقلب على وظيفة حيت بغات تنتقل."
+      "ar": "تبحث عن وظيفة لأنها تريد الانتقال."
      },
      {
       "de": "Tom kommt nicht, weil er keine Zeit hat.",
-      "ar": "توم ما غاديش يجي حيت ما عندوش الوقت."
+      "ar": "توم لن يأتي لأنه ليس عنده الوقت."
      }
     ]
    },
@@ -116,38 +116,38 @@
     {
      "who": "Samira",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Stelle noch frei?",
-     "ar": "نهار سعيد، كنعيط على الإعلان. الوظيفة مازال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الوظيفة لا تزال خاوية؟"
     },
     {
      "who": "Herr Klein",
      "de": "Ja, wir suchen noch eine Verkäuferin.",
-     "ar": "إيه، مازال كنقلبو على بائعة."
+     "ar": "نعم، لا نزال نبحث عن بائعة."
     },
     {
      "who": "Samira",
      "de": "Wie viele Stunden pro Woche ist die Arbeitszeit?",
-     "ar": "شحال من ساعة فالأسبوع وقت العمل؟"
+     "ar": "كم ساعة في الأسبوع وقت العمل؟"
     },
     {
      "who": "Herr Klein",
      "de": "Dreißig Stunden, von Montag bis Freitag. Am Samstag arbeiten wir nicht.",
-     "ar": "تلاتين ساعة، من الاثنين للجمعة. نهار السبت ما كنخدموش."
+     "ar": "ثلاثون ساعة، من الاثنين إلى الجمعة. يوم السبت لا نعمل."
     },
     {
      "who": "Samira",
      "de": "Ich habe zwei Jahre Erfahrung im Verkauf. Soll ich meine Bewerbung schicken?",
-     "ar": "عندي عامين خبرة فالبيع. واش نصيفط طلب التوظيف؟"
+     "ar": "عندي خبرة عامين في البيع. هل أرسل طلب التوظيف؟"
     },
     {
      "who": "Herr Klein",
      "de": "Ja, bitte per E-Mail. Wir laden Sie dann zum Gespräch ein.",
-     "ar": "إيه، بالبريد الإلكتروني. من بعد كنعيطو ليك للمقابلة."
+     "ar": "نعم، بالبريد الإلكتروني. بعد ذلك ندعوك للمقابلة."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Verkäuferin (Teilzeit, 30 Std./Woche) gesucht. Erfahrung nötig.» شنو ضروري فهاد الإعلان؟",
+     "q": "«Verkäuferin (Teilzeit, 30 Std./Woche) gesucht. Erfahrung nötig.» ما الضروري في هذا الإعلان؟",
      "opts": [
       "الشهادة الجامعية",
       "الخبرة",
@@ -160,7 +160,7 @@
      "type": "fill",
      "q": "Ich bewerbe mich, ___ die Stelle interessant ist. (weil / dass)",
      "a": "weil",
-     "why": "كنعطي السبب، إذن weil، والفعل كيمشي لآخر الجملة."
+     "why": "أعطي السبب، إذن …، والفعل يذهب إلى آخر الجملة."
     },
     {
      "type": "mcq",
@@ -171,7 +171,7 @@
       "Wenn"
      ],
      "a": 0,
-     "why": "السبب فبداية الجملة: Weil + الفعل فالآخر + فاصلة."
+     "why": "السبب في بداية الجملة: Weil + الفعل في الآخر + فاصلة."
     },
     {
      "type": "fill",
@@ -181,13 +181,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: أنا كنترشح للوظيفة حيت وقت العمل مرن.",
+     "q": "رتّب: أنا أترشح للوظيفة لأن وقت العمل مرن.",
      "a": "Ich bewerbe mich, weil die Arbeitszeit flexibel ist.",
-     "why": "weil كتجرّ الفعل لآخر الجملة."
+     "why": "… تجرّ الفعل إلى آخر الجملة."
     },
     {
      "type": "listen",
-     "q": "سمع واختار: شحال من ساعة فالأسبوع؟",
+     "q": "اسمع واختر: كم ساعة في الأسبوع؟",
      "say": "Die Arbeitszeit ist dreißig Stunden pro Woche.",
      "opts": [
       "عشرين ساعة",
@@ -201,7 +201,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Kenntnisse» فإعلان الخدمة كتعني:",
+     "q": "«Kenntnisse» في إعلان الخدمة يعني:",
      "opts": [
       "الخبرة",
       "المعرفة والمهارات",
@@ -216,33 +216,33 @@
      "opts": [
       "راجل",
       "مرا",
-      "ما مهمش"
+      "ليست مهمة"
      ],
      "a": 1,
-     "why": "Verkäuferin مؤنث، كتزاد -in."
+     "why": "Verkäuferin مؤنث، تُزاد -in."
     },
     {
      "type": "mcq",
-     "q": "فالجملة بـ weil، الفعل:",
+     "q": "في الجملة بـ weil، الفعل:",
      "opts": [
-      "كيجي فالبداية",
-      "كيمشي لآخر الجملة",
-      "كيتحيد"
+      "يأتي في البداية",
+      "يذهب إلى آخر الجملة",
+      "يُحذف"
      ],
      "a": 1,
-     "why": "weil كترسل الفعل لآخر الجملة."
+     "why": "weil ترسل الفعل إلى آخر الجملة."
     }
    ]
   },
   {
    "id": "a2-m01-l2",
-   "title": "المقابلة: كيفاش تحكي على راسك",
+   "title": "المقابلة: كيف تتحدث عن نفسك",
    "de": "Das Bewerbungsgespräch",
    "minutes": 17,
    "goals": [
-    "تجاوب على الأسئلة الروتينية فالمقابلة بجمل بسيطة وصحيحة",
-    "تعطي معلومات إضافية بـ dass بلا ما تقطع الجملة",
-    "تحكي على الخبرة والوقت اللي كتخدم فيه"
+    "تجيب على الأسئلة الروتينية في المقابلة بجمل بسيطة وصحيحة",
+    "تعطي معلومات إضافية بـdass دون أن تقطع الجملة",
+    "تحكي عن الخبرة ووقت العمل"
    ],
    "vocab": [
     {
@@ -250,14 +250,14 @@
      "ar": "المقابلة / الحوار",
      "pl": "die Gespräche",
      "ex": "Das Gespräch ist am Montag um zehn Uhr.",
-     "exAr": "المقابلة نهار الاثنين فالعشرة."
+     "exAr": "المقابلة يوم الاثنين في العاشرة."
     },
     {
      "de": "der Lebenslauf",
      "ar": "السيرة الذاتية",
      "pl": "die Lebensläufe",
      "ex": "Schicken Sie uns bitte Ihren Lebenslauf.",
-     "exAr": "صيفط لينا السيرة الذاتية ديالك."
+     "exAr": "أرسل لنا سيرتك الذاتية."
     },
     {
      "de": "die Firma",
@@ -271,21 +271,21 @@
      "ar": "المهمة",
      "pl": "die Aufgaben",
      "ex": "Meine Aufgabe ist die Kasse.",
-     "exAr": "المهمة ديالي هي الكاشير."
+     "exAr": "مهمتي هي الكاشير."
     },
     {
      "de": "die Kollegin",
-     "ar": "الزميلة فالخدمة",
+     "ar": "الزميلة في العمل",
      "pl": "die Kolleginnen",
      "ex": "Meine Kollegin hilft mir immer.",
-     "exAr": "الزميلة ديالي كتعاوني ديما."
+     "exAr": "زميلتي تساعدني دائماً."
     },
     {
      "de": "pünktlich",
-     "ar": "فالوقت",
+     "ar": "في الموعد",
      "pl": "",
      "ex": "Sei bitte pünktlich!",
-     "exAr": "كون فالوقت عافاك!"
+     "exAr": "كن في الموعد من فضلك!"
     },
     {
      "de": "die Frage",
@@ -299,12 +299,12 @@
      "ar": "يجاوب",
      "pl": "",
      "ex": "Er antwortet ruhig und klar.",
-     "exAr": "كيجاوب بهدوء ووضوح."
+     "exAr": "يجيب بهدوء ووضوح."
     }
    ],
    "grammar": {
     "title": "dass — معلومات إضافية",
-    "body": "منين تعطي معلومة إضافية على شي حاجة قلتيها، كتستعمل dass. بحال weil، الفعل كيمشي لآخر الجملة. الفرق: weil كتعطي السبب، وdass كتعطي المعلومة.",
+    "body": "حين تعطي معلومة إضافية عن شيء قلته، تستعمل dass. ومثل weil، يذهب الفعل إلى آخر الجملة. والفرق: weil تعطي السبب، وdass تعطي المعلومة.",
     "table": {
      "cols": [
       "الجملة الرئيسية",
@@ -329,15 +329,15 @@
       ]
      ]
     },
-    "tip": "dass فيها جوج حروف s. الفعل بعدها كيمشي لآخر الجملة، حتى إلا كانت الجملة طويلة.",
+    "tip": "dass فيها حرفا s. والفعل بعدها يذهب إلى آخر الجملة، حتى لو كانت الجملة طويلة.",
     "examples": [
      {
       "de": "Ich denke, dass ich die Aufgabe gut machen kann.",
-      "ar": "كنظن بلي نقدر ندير المهمة مزيان."
+      "ar": "أظن أنني أستطيع أداء المهمة جيداً."
      },
      {
       "de": "Sie sagt, dass sie am Montag anfängt.",
-      "ar": "كتقول بلي كتبدا نهار الاثنين."
+      "ar": "تقول إنها تبدأ يوم الاثنين."
      }
     ]
    },
@@ -345,27 +345,27 @@
     {
      "who": "Frau Berger",
      "de": "Guten Morgen, Herr El Amrani. Wie lange arbeiten Sie schon im Verkauf?",
-     "ar": "صباح الخير سيد العمراني. شحال عندك كتخدم فالبيع؟"
+     "ar": "صباح الخير سيد العمراني. منذ متى تعمل في البيع؟"
     },
     {
      "who": "Youssef",
      "de": "Seit zwei Jahren. Ich arbeite in einem kleinen Laden in Köln.",
-     "ar": "من عامين. كنخدم فحانوت صغير فكولونيا."
+     "ar": "منذ عامين. أعمل في متجر صغير في كولونيا."
     },
     {
      "who": "Frau Berger",
      "de": "Warum möchten Sie zu uns kommen?",
-     "ar": "علاش بغيتي تجي عندنا؟"
+     "ar": "لماذا تريد أن تأتي عندنا؟"
     },
     {
      "who": "Youssef",
      "de": "Ich glaube, dass ich hier mehr lernen kann. Und die Arbeitszeit ist für mich besser.",
-     "ar": "كنظن بلي نقدر نتعلم أكثر هنا. ووقت العمل مناسب ليا أكثر."
+     "ar": "أظن أنني أستطيع أن أتعلم أكثر هنا. ووقت العمل مناسب لي أكثر."
     },
     {
      "who": "Frau Berger",
      "de": "Können Sie auch am Wochenende arbeiten?",
-     "ar": "واش تقدر تخدم حتى فآخر الأسبوع؟"
+     "ar": "هل يمكنك أن تعمل أيضاً في نهاية الأسبوع؟"
     },
     {
      "who": "Youssef",
@@ -376,11 +376,11 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Wir suchen eine Verkäuferin. Sie arbeiten im Team und sind flexibel.» شنو كيطلبو؟",
+     "q": "«Wir suchen eine Verkäuferin. Sie arbeiten im Team und sind flexibel.» ما الذي يطلبونه؟",
      "opts": [
       "الخدمة بوحدك",
       "العمل ففريق والمرونة",
-      "السفر بزاف"
+      "السفر كثيراً"
      ],
      "a": 1,
      "why": "im Team = ففريق، flexibel = مرن."
@@ -389,7 +389,7 @@
      "type": "fill",
      "q": "Ich glaube, ___ ich die Aufgabe gut machen kann. (dass / weil)",
      "a": "dass",
-     "why": "معلومة إضافية، ماشي سبب."
+     "why": "معلومة إضافية، لا سبب."
     },
     {
      "type": "mcq",
@@ -400,28 +400,28 @@
       "komme"
      ],
      "a": 0,
-     "why": "er + kommen = kommt، وفـ dass كيجي فالآخر."
+     "why": "er + kommen = kommt، وفي dass يأتي في الآخر."
     },
     {
      "type": "fill",
      "q": "Ich arbeite ___ zwei Jahren in Köln. (seit / vor)",
      "a": "seit",
-     "why": "seit + مدة = من ... حتى دابا."
+     "why": "seit + مدة = من ... حتى الآن."
     },
     {
      "type": "order",
-     "q": "رتّب: هي كتقول بلي كتبدا نهار الاثنين.",
+     "q": "رتّب: هي تقول إنها تبدأ يوم الاثنين.",
      "a": "Sie sagt, dass sie am Montag anfängt.",
-     "why": "dass + الفعل فالآخر: anfängt."
+     "why": "dass + الفعل في الآخر: anfängt."
     },
     {
      "type": "listen",
-     "q": "سمع: علاش بغى يخدم عندهم؟",
+     "q": "اسمع: لماذا أراد أن يعمل عندهم؟",
      "say": "Ich möchte bei Ihnen mehr lernen.",
      "opts": [
-      "باش يتعلم أكثر",
-      "باش يخدم أقل",
-      "باش يسافر"
+      "ليتعلم أكثر",
+      "ليعمل أقل",
+      "ليسافر"
      ],
      "a": 0,
      "why": "mehr lernen = يتعلم أكثر."
@@ -448,18 +448,18 @@
       "In 2023"
      ],
      "a": 0,
-     "why": "seit = من (حتى دابا)."
+     "why": "seit = من (حتى الآن)."
     },
     {
      "type": "mcq",
-     "q": "فالجملة بـ dass، الفعل:",
+     "q": "في الجملة بـ dass، الفعل:",
      "opts": [
-      "كيجي فالبداية",
-      "كيمشي لآخر الجملة",
-      "كيتحيد"
+      "يأتي في البداية",
+      "يذهب إلى آخر الجملة",
+      "يُحذف"
      ],
      "a": 1,
-     "why": "بحال weil: الفعل فالآخر."
+     "why": "مثل weil: الفعل في الآخر."
     }
    ]
   }

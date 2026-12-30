@@ -8,8 +8,8 @@
    "minutes": 16,
    "goals": [
     "تفهم خبر قصير وتعرف الفكرة الرئيسية",
-    "تقارن بين جوج حوايج بـ als وwie",
-    "تستعمل Komparativ وSuperlativ بلا غلط"
+    "تقارن بين شيئين بـ als وwie",
+    "تستعمل Komparativ وSuperlativ دون خطأ"
    ],
    "vocab": [
     {
@@ -24,25 +24,25 @@
      "ar": "الجريدة",
      "pl": "die Zeitungen",
      "ex": "Ich lese die Zeitung online.",
-     "exAr": "كنقرا الجريدة أونلاين."
+     "exAr": "أقرأ الجريدة عبر الإنترنت."
     },
     {
      "de": "der Bericht",
      "ar": "التقرير",
      "pl": "die Berichte",
      "ex": "Der Bericht ist sehr lang.",
-     "exAr": "التقرير طويل بزاف."
+     "exAr": "التقرير طويل جداً."
     },
     {
      "de": "die Sendung",
-     "ar": "البرنامج (فالتلفزة/الراديو)",
+     "ar": "البرنامج (في التلفزيون/الراديو)",
      "pl": "die Sendungen",
      "ex": "Die Sendung beginnt um acht.",
-     "exAr": "البرنامج كيبدا فالثمانية."
+     "exAr": "يبدأ البرنامج في الثامنة."
     },
     {
      "de": "aktuell",
-     "ar": "حالي / ديال دابا",
+     "ar": "حالي / في الوقت الحاضر",
      "pl": "",
      "ex": "Die Informationen sind aktuell.",
      "exAr": "المعلومات حالية."
@@ -52,14 +52,14 @@
      "ar": "الإشهار",
      "pl": "die Werbungen",
      "ex": "Es gibt zu viel Werbung.",
-     "exAr": "كاين إشهار بزاف."
+     "exAr": "يوجد إعلان كثير."
     },
     {
      "de": "informieren",
      "ar": "يخبر / يعلم",
      "pl": "",
      "ex": "Ich informiere mich im Internet.",
-     "exAr": "كنعرف الأخبار من الأنترنت."
+     "exAr": "أتعرف على الأخبار من الإنترنت."
     },
     {
      "de": "vergleichen",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "Komparativ وSuperlativ",
-    "body": "باش تقارن: كتزيد -er للصفة (schnell → schneller) وكتربط بـ als. وللأعلى كتستعمل am + -sten (am schnellsten). شي صفات كيتبدلو: gut → besser → am besten، viel → mehr → am meisten، gern → lieber → am liebsten.",
+    "body": "للمقارنة: تزيد -er للصفة (schnell → schneller) وتربط بـ als. وللأعلى تستعمل am + -sten (am schnellsten). وبعض الصفات تتغير: gut → besser → am besten، viel → mehr → am meisten، gern → lieber → am liebsten.",
     "table": {
      "cols": [
       "الصفة",
@@ -106,15 +106,15 @@
       ]
      ]
     },
-    "tip": "من بعد المقارنة كتستعمل als (من)، ماشي wie. wie كتستعمل منين جوج حوايج متساويين: «so teuer wie».",
+    "tip": "بعد المقارنة تستعمل als (من)، لا wie. وwie تُستعمل عندما يكون الشيئان متساويين: «so teuer wie».",
     "examples": [
      {
       "de": "Die Zeitung ist teurer als das Internet.",
-      "ar": "الجريدة غالية أكثر من الأنترنت."
+      "ar": "الجريدة غالية أكثر من الإنترنت."
      },
      {
       "de": "Diese Sendung ist am interessantesten.",
-      "ar": "هاد البرنامج هو الأكثر تشويقاً."
+      "ar": "هذا البرنامج هو الأكثر تشويقاً."
      }
     ]
    },
@@ -122,12 +122,12 @@
     {
      "who": "Samira",
      "de": "Hast du den Bericht über die Mieten in Köln gelesen?",
-     "ar": "قريتي التقرير على السومة فكولونيا؟"
+     "ar": "قرأت التقرير على السومة فكولونيا؟"
     },
     {
      "who": "Youssef",
      "de": "Ja. Die Wohnungen sind jetzt teurer als vor zwei Jahren.",
-     "ar": "إيه. الشقق دابا غاليين أكثر من عامين هادي."
+     "ar": "نعم. الشقق الآن أغلى من عامين مضيا."
     },
     {
      "who": "Samira",
@@ -137,27 +137,27 @@
     {
      "who": "Youssef",
      "de": "Ich informiere mich lieber online. Die Zeitung kostet mehr und hat viel Werbung.",
-     "ar": "كنفضل نعرف الأخبار أونلاين. الجريدة غالية وفيها إشهار بزاف."
+     "ar": "أفضل التعرف على الأخبار عبر الإنترنت. الجريدة غالية وفيها إعلان كثير."
     },
     {
      "who": "Samira",
      "de": "Aber die Zeitung ist oft besser als viele Websites.",
-     "ar": "ولكن الجريدة غالباً أحسن من بزاف من المواقع."
+     "ar": "ولكن الجريدة غالباً أفضل من كثير من المواقع."
     },
     {
      "who": "Youssef",
      "de": "Das stimmt. Am besten ist: beides lesen und vergleichen.",
-     "ar": "هاداك صحيح. الأحسن: تقرا بجوج وتقارن."
+     "ar": "ذاك صحيح. الأفضل: تقرأ الاثنين وتقارن."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Die Wohnungen sind teurer als vor zwei Jahren.» شنو كتعني؟",
+     "q": "«Die Wohnungen sind teurer als vor zwei Jahren.» ما معناها؟",
      "opts": [
       "السومة نقصت",
       "السومة زادت",
-      "السومة بحال بحال"
+      "السعر متساوٍ"
      ],
      "a": 1,
      "why": "teurer als = أغلى من."
@@ -177,7 +177,7 @@
       "Die Zeitung ist mehr teuer als das Internet."
      ],
      "a": 1,
-     "why": "المقارنة كتاخد als."
+     "why": "المقارنة تأخذ als."
     },
     {
      "type": "fill",
@@ -187,13 +187,13 @@
     },
     {
      "type": "order",
-     "q": "رتّب: هاد البرنامج هو الأكثر تشويقاً.",
+     "q": "رتّب: هذا البرنامج هو الأكثر تشويقاً.",
      "a": "Diese Sendung ist am interessantesten.",
      "why": "Superlativ: am ...-sten."
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيدير بزاف فالجريدة؟",
+     "q": "اسمع: ماذا يفعل كثيراً في الجريدة؟",
      "say": "Die Zeitung hat zu viel Werbung.",
      "opts": [
       "الإشهار",
@@ -207,7 +207,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "Komparativ ديال «gut»:",
+     "q": "Komparativ للصفة «gut»:",
      "opts": [
       "guter",
       "besser",
@@ -218,7 +218,7 @@
     },
     {
      "type": "mcq",
-     "q": "«aktuell» كتعني:",
+     "q": "«aktuell» يعني:",
      "opts": [
       "قديم",
       "حالي",
@@ -229,7 +229,7 @@
     },
     {
      "type": "mcq",
-     "q": "«vergleichen» كتعني:",
+     "q": "«vergleichen» يعني:",
      "opts": [
       "يقارن",
       "يقرا",
@@ -242,13 +242,13 @@
   },
   {
    "id": "a2-m09-l2",
-   "title": "قول الرأي ديالك",
+   "title": "قل رأيك",
    "de": "Die eigene Meinung sagen",
    "minutes": 17,
    "goals": [
-    "تقول الرأي ديالك وتعطي السبب",
-    "توافق ولا تخالف بلا ما تكون فظ",
-    "تعرف فين كيمشي الفعل من بعد «Ich finde»"
+    "تقول رأيك وتعطي السبب",
+    "توافق أو تخالف دون أن تكون فظاً",
+    "تعرف أين يذهب الفعل بعد «Ich finde»"
    ],
    "vocab": [
     {
@@ -256,28 +256,28 @@
      "ar": "الرأي",
      "pl": "die Meinungen",
      "ex": "Meiner Meinung nach ist das falsch.",
-     "exAr": "فرأيي، هادشي غالط."
+     "exAr": "في رأيي، هذا خطأ."
     },
     {
      "de": "der Grund",
      "ar": "السبب",
      "pl": "die Gründe",
      "ex": "Was ist der Grund dafür?",
-     "exAr": "شنو السبب فهادشي؟"
+     "exAr": "ما سبب ذلك؟"
     },
     {
      "de": "das Argument",
      "ar": "الحجة",
      "pl": "die Argumente",
      "ex": "Das ist ein gutes Argument.",
-     "exAr": "هادي حجة زوينة."
+     "exAr": "هذه حجة جميلة."
     },
     {
      "de": "zustimmen",
      "ar": "يوافق",
      "pl": "",
      "ex": "Da stimme ich dir zu.",
-     "exAr": "هنا كنوافقك."
+     "exAr": "هنا أوافقك."
     },
     {
      "de": "die Diskussion",
@@ -291,14 +291,14 @@
      "ar": "يكون صحيح",
      "pl": "",
      "ex": "Das stimmt nicht.",
-     "exAr": "هادشي ماشي صحيح."
+     "exAr": "هذا غير صحيح."
     },
     {
      "de": "eigentlich",
-     "ar": "فالحقيقة / أصلاً",
+     "ar": "في الحقيقة / في الأصل",
      "pl": "",
      "ex": "Eigentlich finde ich das gut.",
-     "exAr": "فالحقيقة كنشوف هادشي مزيان."
+     "exAr": "في الحقيقة أرى هذا جيداً."
     },
     {
      "de": "der Vorschlag",
@@ -310,7 +310,7 @@
    ],
    "grammar": {
     "title": "الرأي: Ich finde, dass ... / Meiner Meinung nach ...",
-    "body": "باش تقول الرأي: «Ich finde, dass ...» (والفعل كيمشي لآخر الجملة)، ولا «Meiner Meinung nach ...» (والفعل كيجي ديركت من بعدها). و«Da stimme ich dir zu» هي أبسط طريقة توافق بيها.",
+    "body": "لإبداء الرأي: «Ich finde, dass ...» (والفعل يذهب إلى آخر الجملة)، أو «Meiner Meinung nach ...» (والفعل يأتي مباشرة بعدها). و«Da stimme ich dir zu» أبسط طريقة توافق بها.",
     "table": {
      "cols": [
       "البداية",
@@ -320,7 +320,7 @@
      "rows": [
       [
        "Ich finde,",
-       "dass + فعل فالآخر",
+       "dass + فعل في الآخر",
        "Ich finde, dass die Idee gut ist."
       ],
       [
@@ -330,7 +330,7 @@
       ],
       [
        "Ich glaube,",
-       "dass + فعل فالآخر",
+       "dass + فعل في الآخر",
        "Ich glaube, dass wir mehr Zeit brauchen."
       ],
       [
@@ -340,15 +340,15 @@
       ]
      ]
     },
-    "tip": "ما تخلطش: «Meiner Meinung nach» ماشي جملة كاملة، كتحتاج الفعل من بعدها. و«Ich bin einverstanden» = موافق.",
+    "tip": "لا تخلط: «Meiner Meinung nach» ليست جملة كاملة، تحتاج الفعل بعدها. و«Ich bin einverstanden» = موافق.",
     "examples": [
      {
       "de": "Meiner Meinung nach lernen Kinder schneller.",
-      "ar": "فرأيي، الدراري كيتعلمو بسرعة أكثر."
+      "ar": "في رأيي، الأطفال يتعلمون بسرعة أكثر."
      },
      {
       "de": "Ich finde, dass die Arbeit zu viel Zeit kostet.",
-      "ar": "كنشوف بلي الخدمة كتاخد وقت بزاف."
+      "ar": "أرى أن العمل يأخذ وقتاً كثيراً."
      }
     ]
    },
@@ -356,32 +356,32 @@
     {
      "who": "Samira",
      "de": "Was denkst du über Homeoffice?",
-     "ar": "شنو كتشوف فالعمل من الدار؟"
+     "ar": "ما رأيك في العمل من المنزل؟"
     },
     {
      "who": "Youssef",
      "de": "Meiner Meinung nach ist Homeoffice gut, aber nicht jeden Tag.",
-     "ar": "فرأيي، العمل من الدار مزيان، ولكن ماشي كل نهار."
+     "ar": "في رأيي، العمل من المنزل جيد، ولكن ليس كل يوم."
     },
     {
      "who": "Samira",
      "de": "Warum? Ich finde, dass man zu Hause besser arbeitet.",
-     "ar": "علاش؟ كنشوف بلي الواحد كيخدم أحسن فالدار."
+     "ar": "لماذا؟ أرى أن المرء يعمل أفضل في المنزل."
     },
     {
      "who": "Youssef",
      "de": "Das stimmt teilweise. Aber der Kontakt mit den Kollegen fehlt mir.",
-     "ar": "هادشي صحيح جزئياً. ولكن كيتوحشني التواصل مع الزملاء."
+     "ar": "هذا صحيح جزئياً. ولكن أفتقد التواصل مع الزملاء."
     },
     {
      "who": "Samira",
      "de": "Da stimme ich dir zu. Vielleicht zwei Tage im Büro und drei Tage zu Hause?",
-     "ar": "هنا كنوافقك. واش جوج أيام فالمكتب وتلاتة فالدار؟"
+     "ar": "هنا أوافقك. هل يومان في المكتب وثلاثة في المنزل؟"
     },
     {
      "who": "Youssef",
      "de": "Das ist ein guter Vorschlag. Ich finde, dass wir das testen sollten.",
-     "ar": "هادا اقتراح زوين. كنشوف بلي خاصنا نجربوه."
+     "ar": "هذا اقتراح جميل. أرى أن علينا تجربته."
     }
    ],
    "exercises": [
@@ -404,10 +404,10 @@
     },
     {
      "type": "mcq",
-     "q": "«Da stimme ich dir zu.» كتعني:",
+     "q": "«Da stimme ich dir zu.» تعني:",
      "opts": [
-      "كنوافقك",
-      "كنخالفك",
+      "أوافقك",
+      "أخالفك",
       "ما عرفتش"
      ],
      "a": 0,
@@ -421,17 +421,17 @@
     },
     {
      "type": "order",
-     "q": "رتّب: فرأيي، العمل من الدار مزيان.",
+     "q": "رتّب: في رأيي، العمل من البيت جيد.",
      "a": "Meiner Meinung nach ist Homeoffice gut.",
      "why": "من بعد العبارة: ist + فاعل."
     },
     {
      "type": "listen",
-     "q": "سمع: شحال من نهار كيبغي فالمكتب؟",
+     "q": "استمع: كم يوماً يريد في المكتب؟",
      "say": "Ich möchte zwei Tage im Büro arbeiten.",
      "opts": [
-      "جوج أيام",
-      "تلاتة أيام",
+      "يومان",
+      "ثلاثة أيام",
       "كل نهار"
      ],
      "a": 0,
@@ -441,10 +441,10 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Das stimmt nicht.» كتعني:",
+     "q": "«Das stimmt nicht.» يعني:",
      "opts": [
-      "هادشي صحيح",
-      "هادشي ماشي صحيح",
+      "هذا صحيح",
+      "هذا غير صحيح",
       "ما فهمتش"
      ],
      "a": 1,
@@ -465,9 +465,9 @@
      "type": "mcq",
      "q": "من بعد «Ich finde,» الفعل:",
      "opts": [
-      "كيجي ديركت",
-      "كيمشي لآخر الجملة",
-      "كيتحيد"
+      "يأتي مباشرة",
+      "يذهب إلى آخر الجملة",
+      "يُحذف"
      ],
      "a": 1,
      "why": "Ich finde, dass ... ist."

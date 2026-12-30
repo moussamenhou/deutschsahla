@@ -3,12 +3,12 @@
  "lessons": [
   {
    "id": "a2-m03-l1",
-   "title": "عند الطبيب: كيفاش تشرح اللي كتحس",
+   "title": "عند الطبيب: كيف تشرح ما تشعر به",
    "de": "Beim Arzt",
    "minutes": 17,
    "goals": [
-    "تحجز موعد عند الطبيب وتشرح الأعراض ديالك",
-    "تستعمل sollen وmüssen وdürfen باش تفهم النصيحة ديال الطبيب",
+    "تحجز موعداً عند الطبيب وتشرح أعراضك",
+    "تستعمل sollen وmüssen وdürfen لفهم نصيحة الطبيب",
     "تقول من إيمتى وأنت مريض بـ seit"
    ],
    "vocab": [
@@ -17,7 +17,7 @@
      "ar": "الطبيب",
      "pl": "die Ärzte",
      "ex": "Ich muss zum Arzt gehen.",
-     "exAr": "خاصني نمشي للطبيب."
+     "exAr": "عليّ أن أذهب إلى الطبيب."
     },
     {
      "de": "der Termin",
@@ -31,35 +31,35 @@
      "ar": "الأوجاع",
      "pl": "",
      "ex": "Ich habe Schmerzen im Rücken.",
-     "exAr": "عندي أوجاع فالظهر."
+     "exAr": "عندي آلام في الظهر."
     },
     {
      "de": "das Fieber",
-     "ar": "السخانة",
+     "ar": "الحرارة",
      "pl": "",
      "ex": "Er hat hohes Fieber.",
-     "exAr": "عندو سخانة عالية."
+     "exAr": "لديه حرارة عالية."
     },
     {
      "de": "der Husten",
      "ar": "الكحة",
      "pl": "",
      "ex": "Der Husten ist seit einer Woche da.",
-     "exAr": "الكحة كاينة من سيمانة."
+     "exAr": "السعال موجود منذ أسبوع."
     },
     {
      "de": "untersuchen",
      "ar": "يفحص",
      "pl": "",
      "ex": "Der Arzt untersucht den Patienten.",
-     "exAr": "الطبيب كيفحص المريض."
+     "exAr": "الطبيب يفحص المريض."
     },
     {
      "de": "die Krankschreibung",
      "ar": "الشهادة الطبية (الراحة)",
      "pl": "die Krankschreibungen",
      "ex": "Ich brauche eine Krankschreibung für die Arbeit.",
-     "exAr": "خاصني شهادة طبية للخدمة."
+     "exAr": "أحتاج شهادة طبية للعمل."
     },
     {
      "de": "krank",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "Modalverben: müssen, sollen, dürfen",
-    "body": "أفعال المساعدة كيبدلو المعنى: müssen = خاصني (ضروري)، sollen = خاصني (نصيحة ولا أمر)، dürfen = مسموح ليا / ما مسموحش (مع nicht). الفعل الثاني كيمشي لآخر الجملة فالمصدر.",
+    "body": "أفعال المساعدة تغيّر المعنى: müssen = عليّ (ضروري)، sollen = عليّ (نصيحة أو أمر)، dürfen = مسموح لي / غير مسموح (مع nicht). والفعل الثاني يذهب إلى آخر الجملة في المصدر.",
     "table": {
      "cols": [
       "الضمير",
@@ -118,15 +118,15 @@
       ]
      ]
     },
-    "tip": "الطبيب كيقول: «Sie sollen viel trinken» (نصيحة) و«Sie müssen im Bett bleiben» (ضروري). و«Sie dürfen nicht rauchen» = ممنوع.",
+    "tip": "الطبيب يقول: «Sie sollen viel trinken» (نصيحة) و«Sie müssen im Bett bleiben» (ضروري). و«Sie dürfen nicht rauchen» = ممنوع.",
     "examples": [
      {
       "de": "Sie sollen viel Wasser trinken.",
-      "ar": "خاصك تشرب الماء بزاف."
+      "ar": "عليك أن تشرب الماء كثيراً."
      },
      {
       "de": "Ich darf nicht schwer heben.",
-      "ar": "ما مسموح ليش نرفع الحوايج التقيلة."
+      "ar": "ما مسموح ليش نرفع الأشياء التقيلة."
      }
     ]
    },
@@ -134,45 +134,45 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich habe einen Termin um zehn Uhr. Mein Name ist El Amrani.",
-     "ar": "نهار سعيد، عندي موعد فالعشرة. سميتي العمراني."
+     "ar": "يوم سعيد، عندي موعد في العاشرة. اسمي العمراني."
     },
     {
      "who": "Dr. Neumann",
      "de": "Kommen Sie bitte rein. Was fehlt Ihnen?",
-     "ar": "دخل عافاك. شنو كتحس؟"
+     "ar": "ادخل من فضلك. ما الذي تشعر به؟"
     },
     {
      "who": "Youssef",
      "de": "Ich habe seit drei Tagen Husten und Fieber. Und ich habe Schmerzen im Hals.",
-     "ar": "عندي من تلاتة أيام الكحة والسخانة. وعندي أوجاع فالحلق."
+     "ar": "عندي منذ ثلاثة أيام سعال وحرارة. وعندي آلام في الحلق."
     },
     {
      "who": "Dr. Neumann",
      "de": "Bitte atmen Sie tief. Haben Sie auch Kopfschmerzen?",
-     "ar": "تنفّس بعمق عافاك. واش عندك حتى أوجاع فالراس؟"
+     "ar": "تنفس بعمق من فضلك. هل عندك أيضاً آلام في الرأس؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, ein bisschen. Ich muss am Freitag wieder arbeiten.",
-     "ar": "إيه، شوية. خاصني نرجع نخدم نهار الجمعة."
+     "ar": "نعم، قليلاً. عليّ أن أعود إلى العمل يوم الجمعة."
     },
     {
      "who": "Dr. Neumann",
      "de": "Sie sollen drei Tage zu Hause bleiben. Ich schreibe Ihnen eine Krankschreibung.",
-     "ar": "خاصك تبقى فالدار تلاتة أيام. غادي نكتب ليك شهادة طبية."
+     "ar": "عليك أن تبقى في المنزل ثلاثة أيام. سأكتب لك شهادة طبية."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Sie sollen viel trinken.» شنو كتعني؟",
+     "q": "«Sie sollen viel trinken.» ما معناها؟",
      "opts": [
       "ممنوع تشرب",
-      "خاصك تشرب بزاف",
-      "واش بغيتي تشرب؟"
+      "عليك أن تشرب كثيراً",
+      "هل تريد أن تشرب؟"
      ],
      "a": 1,
-     "why": "sollen = نصيحة: خاصك."
+     "why": "sollen = نصيحة: عليك."
     },
     {
      "type": "fill",
@@ -195,25 +195,25 @@
      "type": "fill",
      "q": "Ich habe ___ drei Tagen Fieber. (seit / vor)",
      "a": "seit",
-     "why": "seit + مدة = من ... حتى دابا."
+     "why": "seit + مدة = من ... حتى الآن."
     },
     {
      "type": "order",
-     "q": "رتّب: خاصك تبقى فالدار تلاتة أيام.",
+     "q": "رتّب: عليك أن تبقى في البيت ثلاثة أيام.",
      "a": "Sie sollen drei Tage zu Hause bleiben.",
-     "why": "الفعل bleiben كيمشي لآخر الجملة فالمصدر."
+     "why": "الفعل bleiben يذهب إلى آخر الجملة في المصدر."
     },
     {
      "type": "listen",
-     "q": "سمع: شنو عند المريض؟",
+     "q": "اسمع: ما الذي عند المريض؟",
      "say": "Ich habe Husten und Fieber.",
      "opts": [
-      "الكحة والسخانة",
-      "أوجاع فالرجل",
-      "ما كيشربش الماء"
+      "الكحة والحرارة",
+      "آلام في الساق",
+      "لا يشرب الماء"
      ],
      "a": 0,
-     "why": "Husten = الكحة، Fieber = السخانة."
+     "why": "Husten = الكحة، Fieber = الحرارة."
     }
    ],
    "quiz": [
@@ -222,7 +222,7 @@
      "q": "die Krankschreibung هي:",
      "opts": [
       "الوصفة الطبية",
-      "الشهادة الطبية للخدمة",
+      "الشهادة الطبية للعمل",
       "التأمين"
      ],
      "a": 1,
@@ -232,20 +232,20 @@
      "type": "mcq",
      "q": "«Was fehlt Ihnen?» معناها:",
      "opts": [
-      "شنو كتحس؟",
-      "فين كتسكن؟",
-      "شنو كتخدم؟"
+      "ما الذي تشعر به؟",
+      "أين تسكن؟",
+      "ماذا تعمل؟"
      ],
      "a": 0,
      "why": ""
     },
     {
      "type": "mcq",
-     "q": "المصدر (Infinitiv) فالجملة بـ Modalverb:",
+     "q": "المصدر (Infinitiv) في الجملة بـ Modalverb:",
      "opts": [
-      "كيجي فالبداية",
-      "كيمشي لآخر الجملة",
-      "كيتحيد"
+      "يأتي في البداية",
+      "يذهب إلى آخر الجملة",
+      "يُحذف"
      ],
      "a": 1,
      "why": "Ich muss zum Arzt gehen."
@@ -259,7 +259,7 @@
    "minutes": 16,
    "goals": [
     "تطلب دوا من الصيدلية وتفهم الجرعة",
-    "تفهم شنو كتعني الوصفة والتأمين الصحي",
+    "تفهم ما تعنيه الوصفة والتأمين الصحي",
     "تعطي نصيحة ولا أمر بـ Imperativ"
    ],
    "vocab": [
@@ -275,54 +275,54 @@
      "ar": "الوصفة الطبية",
      "pl": "die Rezepte",
      "ex": "Sie brauchen ein Rezept für dieses Medikament.",
-     "exAr": "خاصك وصفة لهاد الدوا."
+     "exAr": "تحتاج وصفة لهذا الدواء."
     },
     {
      "de": "die Tablette",
      "ar": "القرص (الحبة)",
      "pl": "die Tabletten",
      "ex": "Nehmen Sie zwei Tabletten am Tag.",
-     "exAr": "خود جوج حبات فالنهار."
+     "exAr": "تناول حبتين في اليوم."
     },
     {
      "de": "die Krankenkasse",
      "ar": "صندوق التأمين الصحي",
      "pl": "die Krankenkassen",
      "ex": "Die Krankenkasse bezahlt die Behandlung.",
-     "exAr": "التأمين الصحي كيخلّص العلاج."
+     "exAr": "التأمين الصحي يسدد تكاليف العلاج."
     },
     {
      "de": "die Versicherung",
      "ar": "التأمين",
      "pl": "die Versicherungen",
      "ex": "Haben Sie eine Versicherung?",
-     "exAr": "واش عندك تأمين؟"
+     "exAr": "هل عندك تأمين؟"
     },
     {
      "de": "die Karte",
      "ar": "البطاقة",
      "pl": "die Karten",
      "ex": "Bitte geben Sie mir Ihre Karte.",
-     "exAr": "عطيني البطاقة ديالك عافاك."
+     "exAr": "أعطني بطاقتك من فضلك."
     },
     {
      "de": "der Hustensaft",
      "ar": "شراب الكحة",
      "pl": "die Hustensäfte",
      "ex": "Der Hustensaft hilft schnell.",
-     "exAr": "شراب الكحة كيعاون بسرعة."
+     "exAr": "شراب السعال يساعد بسرعة."
     },
     {
      "de": "empfehlen",
      "ar": "ينصح",
      "pl": "",
      "ex": "Ich empfehle Ihnen diesen Tee.",
-     "exAr": "كننصحك بهاد الأتاي."
+     "exAr": "أنصحك بهذا الشاي."
     }
    ],
    "grammar": {
     "title": "الأمر: Imperativ (du / ihr / Sie)",
-    "body": "باش تعطي أمر ولا نصيحة: مع du كتحيد -st، مع ihr كتحيد -t، ومع Sie كتعكس الترتيب (الفعل + Sie). كتزيد bitte باش تكون مؤدب.",
+    "body": "لإعطاء أمر أو نصيحة: مع du تحذف -st، ومع ihr تحذف -t، ومع Sie تعكس الترتيب (الفعل + Sie). وتزيد bitte لتكون مؤدباً.",
     "table": {
      "cols": [
       "",
@@ -351,7 +351,7 @@
       ]
      ]
     },
-    "tip": "مع du، الأفعال القوية كيتبدل الحرف: nehmen → Nimm، essen → Iss. ومع Sie، الفعل كيجي قبل Sie: Trinken Sie viel Wasser!",
+    "tip": "مع du، تتغير الأفعال القوية: nehmen → Nimm، essen → Iss. ومع Sie، يأتي الفعل قبل Sie: Trinken Sie viel Wasser!",
     "examples": [
      {
       "de": "Nehmen Sie die Tablette nach dem Essen.",
@@ -359,7 +359,7 @@
      },
      {
       "de": "Trink viel Wasser und bleib im Bett.",
-      "ar": "شرب الماء بزاف وبقى فالنعاس."
+      "ar": "اشرب الماء كثيراً وابق في السرير."
      }
     ]
    },
@@ -367,45 +367,45 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich habe hier ein Rezept von Dr. Neumann.",
-     "ar": "نهار سعيد، عندي هنا وصفة من الدكتورة نويمان."
+     "ar": "يوم سعيد، عندي هنا وصفة من الدكتورة نويمان."
     },
     {
      "who": "Frau Sommer",
      "de": "Einen Moment bitte. Haben Sie Ihre Versichertenkarte?",
-     "ar": "شوية عافاك. واش عندك البطاقة ديال التأمين؟"
+     "ar": "لحظة من فضلك. هل عندك بطاقة التأمين؟"
     },
     {
      "who": "Youssef",
      "de": "Ja, hier bitte. Ist das Medikament teuer?",
-     "ar": "إيه، ها هي. واش الدوا غالي؟"
+     "ar": "نعم، ها هو. هل الدواء غالٍ؟"
     },
     {
      "who": "Frau Sommer",
      "de": "Nein, die Krankenkasse bezahlt es. Sie zahlen nur fünf Euro.",
-     "ar": "لا، التأمين كيخلّصو. غادي تخلّص غير خمسة يورو."
+     "ar": "لا، التأمين الصحي يدفعه. ستدفع خمسة يورو فقط."
     },
     {
      "who": "Youssef",
      "de": "Wie oft soll ich die Tabletten nehmen?",
-     "ar": "شحال من مرة خاصني ناخد الحبات؟"
+     "ar": "كم مرة عليّ أن آخذ الحبوب؟"
     },
     {
      "who": "Frau Sommer",
      "de": "Nehmen Sie dreimal täglich eine Tablette nach dem Essen. Und trinken Sie viel Wasser.",
-     "ar": "خود تلاتة مرات فالنهار حبة من بعد الماكلة. وشرب الماء بزاف."
+     "ar": "تناول حبة ثلاث مرات في اليوم بعد الطعام. واشرب الماء كثيراً."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "«Nehmen Sie dreimal täglich eine Tablette.» شنو معناها؟",
+     "q": "«Nehmen Sie dreimal täglich eine Tablette.» ما معناها؟",
      "opts": [
-      "حبة فاليوم",
-      "تلاتة حبات فالنهار",
-      "تلاتة حبات فالسيمانة"
+      "حبة في اليوم",
+      "ثلاث حبات في اليوم",
+      "ثلاث حبات في الأسبوع"
      ],
      "a": 1,
-     "why": "dreimal täglich = تلاتة مرات فالنهار."
+     "why": "dreimal täglich = ثلاث مرات في اليوم."
     },
     {
      "type": "fill",
@@ -438,15 +438,15 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شحال خاصو يخلّص؟",
+     "q": "اسمع: كم عليه أن يدفع؟",
      "say": "Sie zahlen nur fünf Euro.",
      "opts": [
       "خمسة يورو",
       "خمسين يورو",
-      "والو"
+      "لا شيء"
      ],
      "a": 0,
-     "why": "fünf = 5، nur = غير."
+     "why": "fünf = 5، nur = فقط."
     }
    ],
    "quiz": [
@@ -463,11 +463,11 @@
     },
     {
      "type": "mcq",
-     "q": "«täglich» كتعني:",
+     "q": "«täglich» يعني:",
      "opts": [
-      "فالسيمانة",
-      "فالنهار (يومياً)",
-      "فالشهر"
+      "في الأسبوع",
+      "في اليوم (يومياً)",
+      "في الشهر"
      ],
      "a": 1,
      "why": ""

@@ -7,7 +7,7 @@
    "de": "Wissenschaftssprache: Definieren und Belegen",
    "minutes": 23,
    "goals": [
-    "تعرف مصطلح علمي بدقة بلا ما تدور فحلقة",
+    "تعرف مصطلحاً علمياً بدقة دون أن تدور في حلقة",
     "تستعمل صيغ الاستدلال والتحفظ العلمي",
     "تربط النتيجة بالمصدر بـlaut, gemäß, zufolge, nach Angaben"
    ],
@@ -24,7 +24,7 @@
      "ar": "العينة",
      "pl": "die Stichproben",
      "ex": "Die Stichprobe umfasst 400 Personen.",
-     "exAr": "العينة كتشمل 400 شخص."
+     "exAr": "تشمل العينة 400 شخص."
     },
     {
      "de": "es lässt sich zeigen",
@@ -38,7 +38,7 @@
      "ar": "يشير إلى، يدل على",
      "pl": "",
      "ex": "Die Ergebnisse deuten auf einen Zusammenhang hin.",
-     "exAr": "النتائج كتشير لوجود ارتباط."
+     "exAr": "تشير النتائج إلى وجود ارتباط."
     },
     {
      "de": "gemäß",
@@ -71,7 +71,7 @@
    ],
    "grammar": {
     "title": "التعريف، الاستدلال، والتحفظ",
-    "body": "التعريف العلمي عندو شكل ثابت: «Unter X versteht man ...» ولا «X bezeichnet ...». بلا «X ist wenn». الاستدلال: «Die Daten zeigen, dass ...» (نتيجة)، «Die Ergebnisse deuten darauf hin, dass ...» (مؤشر)، «Es lässt sich vermuten, dass ...» (فرضية). التحفظ العلمي ضروري: «dürfte»، «scheint»، «lässt sich nicht ausschließen». المرجع: laut + Dativ، gemäß + Dativ، nach Angaben + Genitiv، وzufolge كتجي بعد الاسم: «den Autoren zufolge». الغلطة الشائعة: خلط الفرضية بالنتيجة. «Die Hypothese, dass ... , bestätigte sich» (تأكدت) مقابل «Die Hypothese ließ sich nicht widerlegen» (ما تبطلاتش) — الجوج ماشي نفس الشي.",
+    "body": "التعريف العلمي له شكل ثابت: «Unter X versteht man ...» أو «X bezeichnet ...». دون «X ist wenn». والاستدلال: «Die Daten zeigen, dass ...» (نتيجة)، «Die Ergebnisse deuten darauf hin, dass ...» (مؤشر)، «Es lässt sich vermuten, dass ...» (فرضية). والتحفظ العلمي ضروري: «dürfte»، «scheint»، «lässt sich nicht ausschließen». والمرجع: laut + Dativ، gemäß + Dativ، nach Angaben + Genitiv، وzufolge تأتي بعد الاسم: «den Autoren zufolge». والغلط الشائع: خلط الفرضية بالنتيجة. «Die Hypothese, dass ... , bestätigte sich» (تأكدت) مقابل «Die Hypothese ließ sich nicht widerlegen» (لم تُبطل) — وكلتاهما ليستا الشيء نفسه.",
     "table": {
      "cols": [
       "الوظيفة",
@@ -111,19 +111,19 @@
       ]
      ]
     },
-    "tip": "فالألمانية العلمية، «beweisen» كلمة قوية بزاف. استعمل «stützen» (تدعم)، «bestätigen» (تأكد)، «nahelegen» (تقترح). إلا كتبت «Die Studie beweist», والمراجع كيسولك على الدليل الكامل.",
+    "tip": "في الألمانية العلمية، «beweisen» كلمة قوية جداً. استعمل «stützen» (تدعم)، «bestätigen» (تؤكد)، «nahelegen» (تقترح). وإذا كتبت «Die Studie beweist»، سيسألك المراجع عن الدليل الكامل.",
     "examples": [
      {
       "de": "Unter Nominalstil versteht man die Häufung von Substantivkonstruktionen.",
-      "ar": "بالأسلوب الاسمي كيتفهم تكديس البنيات الاسمية."
+      "ar": "بالأسلوب الاسمي يُفهم تكديس البنيات الاسمية."
      },
      {
       "de": "Die Ergebnisse deuten darauf hin, dass die Maßnahme wirkt, wenngleich die Stichprobe klein ist.",
-      "ar": "النتائج كتشير أن الإجراء كيأثر، ولو أن العينة صغيرة."
+      "ar": "تشير النتائج إلى أن الإجراء يؤثر، ولو أن العينة صغيرة."
      },
      {
       "de": "Den Autorinnen zufolge lässt sich der Effekt nicht eindeutig belegen.",
-      "ar": "حسب الكاتبات، الأثر ما يمكنش يثبت بوضوح."
+      "ar": "حسب الكاتبات، لا يمكن إثبات الأثر بوضوح."
      }
     ]
    },
@@ -131,17 +131,17 @@
     {
      "who": "Doktorandin",
      "de": "Ich habe geschrieben: Die Studie beweist, dass Homeoffice produktiver macht.",
-     "ar": "كتبت: الدراسة كتثبت أن الخدمة من الدار كتزيد الإنتاجية."
+     "ar": "كتبت: الدراسة تثبت أن العمل من المنزل يزيد الإنتاجية."
     },
     {
      "who": "Youssef",
      "de": "Zu stark. Die Studie stützt die Annahme, mehr nicht. Beweise gibt es in den Sozialwissenschaften selten.",
-     "ar": "قوية بزاف. الدراسة كتدعم الفرضية، ماشي أكثر. البراهين فالعلم الاجتماعي نادرة."
+     "ar": "قوية جداً. الدراسة تدعم الفرضية، لا أكثر. البراهين في علم الاجتماع نادرة."
     },
     {
      "who": "Doktorandin",
      "de": "Also: Die Ergebnisse deuten darauf hin, dass ...",
-     "ar": "إذن: النتائج كتشير إلى أن ..."
+     "ar": "إذن: تشير النتائج إلى أن ..."
     },
     {
      "who": "Youssef",
@@ -151,36 +151,36 @@
     {
      "who": "Doktorandin",
      "de": "Und wie zitiere ich die Quelle?",
-     "ar": "وكيفاش نستشهد بالمصدر؟"
+     "ar": "وكيف أستشهد بالمصدر؟"
     },
     {
      "who": "Youssef",
      "de": "Den Autorinnen zufolge oder laut Studie. Nicht «die Studie sagt», das klingt wie ein Gespräch.",
-     "ar": "Den Autorinnen zufolge ولا laut Studie. ماشي «الدراسة كتقول»، هادي كتبان بحال حديث."
+     "ar": "Den Autorinnen zufolge أو laut Studie. ليس «الدراسة تقول»، فهذه تبدو كأنها حديث."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «Unter Arbeitsverdichtung versteht man die Zunahme von Aufgaben bei gleichbleibender Arbeitszeit. Der Begriff ist unscharf, und das ist beabsichtigt: Er beschreibt ein Phänomen, keine Messgröße. Studien deuten darauf hin, dass Verdichtung vor allem dort zunimmt, wo Kontrolle durch Kennzahlen eingeführt wurde. Gemäß einer Erhebung unter 1200 Beschäftigten berichten 62 Prozent von mindestens zwei zusätzlichen Aufgaben in fünf Jahren, ohne dass sich die Arbeitszeit verändert hätte. Es lässt sich jedoch nicht ausschließen, dass die Erinnerung die Zahlen verzerrt. Den Autorinnen zufolge sind die Befunde dennoch robust: Sie zeigen sich in allen Berufsgruppen, wenngleich unterschiedlich stark.» — شنو التحفظ اللي كيذكرو النص؟",
+     "q": "اقرأ هذا النص: «Unter Arbeitsverdichtung versteht man die Zunahme von Aufgaben bei gleichbleibender Arbeitszeit. Der Begriff ist unscharf, und das ist beabsichtigt: Er beschreibt ein Phänomen, keine Messgröße. Studien deuten darauf hin, dass Verdichtung vor allem dort zunimmt, wo Kontrolle durch Kennzahlen eingeführt wurde. Gemäß einer Erhebung unter 1200 Beschäftigten berichten 62 Prozent von mindestens zwei zusätzlichen Aufgaben in fünf Jahren, ohne dass sich die Arbeitszeit verändert hätte. Es lässt sich jedoch nicht ausschließen, dass die Erinnerung die Zahlen verzerrt. Den Autorinnen zufolge sind die Befunde dennoch robust: Sie zeigen sich in allen Berufsgruppen, wenngleich unterschiedlich stark.» — ما التحفظ الذي يذكره النص؟",
      "opts": [
       "الذاكرة يمكن تشوه الأرقام",
       "الأرقام كاملة وصحيحة",
-      "ما كاينش عينة"
+      "لا توجد عينة"
      ],
      "a": 0,
      "why": "النص: Es lässt sich nicht ausschließen, dass die Erinnerung die Zahlen verzerrt."
     },
     {
      "type": "mcq",
-     "q": "أشمن صيغة هي الأنسب باش تنقل نتيجة بحذر؟",
+     "q": "أي صيغة هي الأنسب لنقل نتيجة بحذر؟",
      "opts": [
       "Die Ergebnisse deuten darauf hin, dass ...",
       "Die Studie beweist endgültig, dass ...",
       "Alle wissen, dass ..."
      ],
      "a": 0,
-     "why": "deuten auf ... hin = مؤشر، ماشي برهان."
+     "why": "deuten auf ... hin = مؤشر، لا برهان."
     },
     {
      "type": "fill",
@@ -192,7 +192,7 @@
      "type": "fill",
      "q": "Den Autoren ___ ist die Stichprobe repräsentativ.",
      "a": "zufolge",
-     "why": "zufolge كتجي بعد الاسم فـDativ."
+     "why": "zufolge تأتي بعد الاسم فـDativ."
     },
     {
      "type": "order",
@@ -201,12 +201,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو الحد اللي كيذكر الباحث؟",
+     "q": "استمع: ما الحد الذي يذكره الباحث؟",
      "say": "Die Stichprobe umfasst einhundertzwanzig Personen. Die Ergebnisse lassen sich daher nur begrenzt übertragen, wenngleich sie in allen Gruppen sichtbar sind.",
      "opts": [
       "العينة صغيرة، إذن التعميم محدود",
       "النتائج كاملة وقابلة للتعميم",
-      "ما كاينش نتائج"
+      "لا توجد نتائج"
      ],
      "a": 0,
      "why": "nur begrenzt übertragen + einhundertzwanzig Personen."
@@ -215,7 +215,7 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Unter X versteht man ...» كتستعمل لـ:",
+     "q": "«Unter X versteht man ...» تُستعمل لـ:",
      "opts": [
       "التعريف",
       "النفي",
@@ -226,21 +226,21 @@
     },
     {
      "type": "mcq",
-     "q": "«beweisen» كتعني:",
+     "q": "«beweisen» يعني:",
      "opts": [
       "يثبت بشكل قاطع",
       "يقترح",
       "ينفي"
      ],
      "a": 0,
-     "why": "كلمة قوية، ما كتستعملش بسهولة فالعلم."
+     "why": "كلمة قوية، لا تُستعمل بسهولة في العلم."
     },
     {
      "type": "mcq",
-     "q": "«zufolge» كتجي:",
+     "q": "«zufolge» تأتي:",
      "opts": [
       "بعد الاسم",
-      "فالأول",
+      "أولاً",
       "فآخر الجملة"
      ],
      "a": 0,
@@ -250,12 +250,12 @@
   },
   {
    "id": "c1-m11-l2",
-   "title": "فالشغل: العرض والتفاوض والاجتماع",
+   "title": "في العمل: العرض والتفاوض والاجتماع",
    "de": "Berufssprache: Präsentieren und Verhandeln",
    "minutes": 23,
    "goals": [
     "تعرض فكرة فاجتماع بترتيب واضح وبجمل قصيرة",
-    "تتفاوض بجمل كتفتح الباب وما كتسكروش",
+    "تتفاوض بجمل تفتح الباب ولا تسده",
     "تعرف صيغ المقاطعة المؤدبة والرجوع للنقطة"
    ],
    "vocab": [
@@ -264,32 +264,32 @@
      "ar": "الاقتراح",
      "pl": "die Vorschläge",
      "ex": "Mein Vorschlag wäre, mit dem kleineren Modul zu beginnen.",
-     "exAr": "الاقتراح ديالي هو نبداو بالوحدة الصغيرة."
+     "exAr": "اقتراحي هو أن نبدأ بالوحدة الصغيرة."
     },
     {
      "de": "die Tagesordnung",
      "ar": "جدول الأعمال",
      "pl": "die Tagesordnungen",
      "ex": "Der Punkt steht nicht auf der Tagesordnung.",
-     "exAr": "النقطة ماشي فجدول الأعمال."
+     "exAr": "النقطة ليست في جدول الأعمال."
     },
     {
      "de": "auf den Punkt kommen",
-     "ar": "يدخل فالموضوع مباشرة",
+     "ar": "يدخل في الموضوع مباشرة",
      "pl": "",
      "ex": "Kommen wir auf den Punkt: Wer übernimmt die Aufgabe?",
-     "exAr": "ندخلو فالموضوع: شكون كيتولى المهمة؟"
+     "exAr": "ندخل في الموضوع: من يتولى المهمة؟"
     },
     {
      "de": "der Spielraum",
      "ar": "هامش المناورة",
      "pl": "die Spielräume",
      "ex": "Beim Preis haben wir wenig Spielraum.",
-     "exAr": "فالثمن عندنا هامش قليل."
+     "exAr": "في الثمن لدينا هامش قليل."
     },
     {
      "de": "entgegenkommen",
-     "ar": "يتنازل، يجي فالطريق",
+     "ar": "يتنازل، يأتي في منتصف الطريق",
      "pl": "",
      "ex": "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen.",
      "exAr": "نقدرو نتنازلو ليك فآجال التسليم."
@@ -299,26 +299,26 @@
      "ar": "التعهد، الموافقة",
      "pl": "die Zusagen",
      "ex": "Ohne Zusage können wir nicht planen.",
-     "exAr": "بلا تعهد ما نقدروش نخططو."
+     "exAr": "بدون تعهد لا يمكننا التخطيط."
     },
     {
      "de": "unterbrechen",
      "ar": "يقاطع",
      "pl": "",
      "ex": "Darf ich Sie kurz unterbrechen?",
-     "exAr": "واش نقدر نقاطعك شوية؟"
+     "exAr": "هل يمكنني مقاطعتك قليلاً؟"
     },
     {
      "de": "zusammenfassen",
      "ar": "يجمع، يلخص",
      "pl": "",
      "ex": "Lassen Sie mich zusammenfassen, was wir vereinbart haben.",
-     "exAr": "خليني نلخص اللي اتفقنا عليه."
+     "exAr": "دعني ألخص ما اتفقنا عليه."
     }
    ],
    "grammar": {
-    "title": "جمل كتخدم فالاجتماع",
-    "body": "العرض كيبدا بالهدف: «Ich möchte Ihnen drei Punkte vorstellen.» ومن بعد التقسيم: «Zunächst ... , anschließend ... , abschließend ...». الاقتراح كيتصاغ بـKonjunktiv II: «Ich würde vorschlagen, ...» ولا «Mein Vorschlag wäre, ...» — أقوى من «vielleicht könnten wir eventuell». المقاطعة المؤدبة: «Darf ich kurz unterbrechen?» ولا «Entschuldigung, dazu eine Anmerkung.» الرجوع للنقطة: «Um auf Ihren Punkt zurückzukommen ...». التفاوض: «Wir könnten Ihnen bei X entgegenkommen, wenn Sie bei Y ...». الجملة اللي كتسالي الاتفاق: «Halten wir fest: Sie liefern bis Freitag, wir prüfen bis Montag.» هادي أقوى من «Also dann, mal sehen».",
+    "title": "جمل تفيد في الاجتماع",
+    "body": "يبدأ العرض بالهدف: «Ich möchte Ihnen drei Punkte vorstellen.» ثم التقسيم: «Zunächst ... , anschließend ... , abschließend ...». والاقتراح يُصاغ بـKonjunktiv II: «Ich würde vorschlagen, ...» أو «Mein Vorschlag wäre, ...» — أقوى من «vielleicht könnten wir eventuell». والمقاطعة المؤدبة: «Darf ich kurz unterbrechen?» أو «Entschuldigung, dazu eine Anmerkung.» والعودة إلى النقطة: «Um auf Ihren Punkt zurückzukommen ...». والتفاوض: «Wir könnten Ihnen bei X entgegenkommen, wenn Sie bei Y ...». والجملة التي تُنهي الاتفاق: «Halten wir fest: Sie liefern bis Freitag, wir prüfen bis Montag.» وهذه أقوى من «Also dann, mal sehen».",
     "table": {
      "cols": [
       "الموقف",
@@ -355,11 +355,11 @@
       ]
      ]
     },
-    "tip": "فالاجتماع، الجمل القصيرة أقوى من الطويلة. «Wir prüfen das bis Montag» كتوصل. «Wir würden dann gegebenenfalls möglicherweise prüfen» كتخلي الاجتماع يعاود من الأول.",
+    "tip": "في الاجتماع، الجمل القصيرة أقوى من الطويلة. «Wir prüfen das bis Montag» تصل. و«Wir würden dann gegebenenfalls möglicherweise prüfen» تجعل الاجتماع يعيد من الأول.",
     "examples": [
      {
       "de": "Mein Vorschlag wäre, mit dem kleineren Modul zu beginnen und im Herbst zu erweitern.",
-      "ar": "الاقتراح ديالي هو نبداو بالوحدة الصغيرة ونوسعو فالخريف."
+      "ar": "اقتراحي هو أن نبدأ بالوحدة الصغيرة ونوسع في الخريف."
      },
      {
       "de": "Wir könnten Ihnen bei den Lieferzeiten entgegenkommen, wenn Sie die Menge erhöhen.",
@@ -367,7 +367,7 @@
      },
      {
       "de": "Halten wir fest: Sie liefern bis Freitag, wir prüfen bis Montag.",
-      "ar": "نثبتو: نتا كتسلم حتى الجمعة، وحنا كنراجعو حتى الاثنين."
+      "ar": "لنثبت: أنت تسلّم حتى الجمعة، ونحن نراجع حتى الاثنين."
      }
     ]
    },
@@ -375,12 +375,12 @@
     {
      "who": "Kunde",
      "de": "Ihr Preis liegt über unserem Budget. Gibt es Spielraum?",
-     "ar": "الثمن ديالك فوق الميزانية ديالنا. واش كاين هامش؟"
+     "ar": "ثمنك فوق ميزانيتنا. هل هناك هامش؟"
     },
     {
      "who": "Youssef",
      "de": "Beim Preis haben wir wenig Spielraum, bei den Lieferzeiten dafür mehr. Wir könnten Ihnen zwei Wochen entgegenkommen.",
-     "ar": "فالثمن عندنا هامش قليل، ولكن فآجال التسليم أكثر. نقدرو نتنازلو ليك بجوج أسابيع."
+     "ar": "في الثمن عندنا هامش قليل، ولكن في آجال التسليم أكثر. يمكننا أن نتنازل لك بأسبوعين."
     },
     {
      "who": "Kunde",
@@ -390,34 +390,34 @@
     {
      "who": "Youssef",
      "de": "Dann lässt sich über den Preis reden. Sagen wir: zehn Prozent mehr Menge, fünf Prozent Rabatt.",
-     "ar": "إذن يمكن نهضرو فالثمن. نقولو: عشرة فالمية زيادة فالكمية، وخمسة فالمية تخفيض."
+     "ar": "إذن يمكن التحدث في الثمن. نقول: عشرة في المائة زيادة في الكمية، وخمسة في المائة تخفيض."
     },
     {
      "who": "Kunde",
      "de": "Das muss ich intern abstimmen.",
-     "ar": "هادشي خاصني نتفق عليه داخلياً."
+     "ar": "هذا عليّ أن أتفق عليه داخلياً."
     },
     {
      "who": "Youssef",
      "de": "Verständlich. Halten wir fest: Sie prüfen bis Donnerstag, ich halte das Angebot bis Freitag offen.",
-     "ar": "مفهوم. نثبتو: نتا كتراجع حتى الخميس، وأنا كنخلي العرض مفتوح حتى الجمعة."
+     "ar": "مفهوم. لنثبت: أنت تراجع حتى الخميس، وأنا أترك العرض مفتوحاً حتى الجمعة."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا هاد النص: «In Verhandlungen entscheidet selten das stärkste Argument, sondern die Reihenfolge. Wer mit dem Preis beginnt, verhandelt über den Preis. Wer mit den Bedingungen beginnt, verhandelt über das Paket. Erfahrene Einkäufer nutzen ein einfaches Mittel: Sie lassen den Anbieter zuerst sprechen und fragen dann nach dem, was nicht im Angebot steht, etwa nach Reaktionszeiten oder Vertragsstrafen. Wer darauf keine Antwort hat, verliert an Glaubwürdigkeit, ohne dass über den Preis gesprochen wurde. Ebenso wichtig ist die Formulierung des Abschlusses: Wer am Ende sagt, man werde sehen, hat nichts vereinbart; wer festhält, wer was bis wann liefert, hat einen Auftrag.» — شنو الفكرة الأساسية؟",
+     "q": "اقرأ هذا النص: «In Verhandlungen entscheidet selten das stärkste Argument, sondern die Reihenfolge. Wer mit dem Preis beginnt, verhandelt über den Preis. Wer mit den Bedingungen beginnt, verhandelt über das Paket. Erfahrene Einkäufer nutzen ein einfaches Mittel: Sie lassen den Anbieter zuerst sprechen und fragen dann nach dem, was nicht im Angebot steht, etwa nach Reaktionszeiten oder Vertragsstrafen. Wer darauf keine Antwort hat, verliert an Glaubwürdigkeit, ohne dass über den Preis gesprochen wurde. Ebenso wichtig ist die Formulierung des Abschlusses: Wer am Ende sagt, man werde sehen, hat nichts vereinbart; wer festhält, wer was bis wann liefert, hat einen Auftrag.» — ما الفكرة الأساسية؟",
      "opts": [
       "ترتيب النقاط وصياغة الختام أهم من قوة الحجة",
-      "الثمن هو كلشي",
-      "خاص ما تهدرش"
+      "الثمن هو كل شيء",
+      "يجب ألا تتحدث"
      ],
      "a": 0,
      "why": "النص: selten das stärkste Argument, sondern die Reihenfolge + wer festhält, hat einen Auftrag."
     },
     {
      "type": "mcq",
-     "q": "أشمن جملة هي رفض مؤدب؟",
+     "q": "أي جملة هي رفض مؤدب؟",
      "opts": [
       "Das lässt sich so nicht umsetzen, weil die Kapazität fehlt.",
       "Nein, das geht nicht.",
@@ -445,12 +445,12 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو اتفقو عليه؟",
+     "q": "اسمع: على ماذا اتفقوا؟",
      "say": "Halten wir fest: Sie liefern bis Freitag die ersten fünfzig Einheiten, wir prüfen bis Montag und geben dann die Restmenge frei. Beim Preis bleiben wir beim Angebot.",
      "opts": [
       "تسليم 50 وحدة حتى الجمعة، والمراجعة حتى الاثنين",
-      "تسليم كلشي دغيا",
-      "تخفيض فالثمن"
+      "تسليم كل شيء بسرعة",
+      "تخفيض في الثمن"
      ],
      "a": 0,
      "why": "erste fünfzig Einheiten bis Freitag, Prüfung bis Montag, Preis bleibt."
@@ -459,36 +459,36 @@
    "quiz": [
     {
      "type": "mcq",
-     "q": "«Spielraum» كتعني:",
+     "q": "«Spielraum» يعني:",
      "opts": [
       "هامش المناورة",
       "قاعة الاجتماع",
       "ملعب"
      ],
      "a": 0,
-     "why": "فالتفاوض: مجال للتنازل."
+     "why": "في التفاوض: مجال للتنازل."
     },
     {
      "type": "mcq",
-     "q": "«auf den Punkt kommen» كتعني:",
+     "q": "«auf den Punkt kommen» يعني:",
      "opts": [
-      "يدخل فالموضوع",
+      "يدخل في الموضوع",
       "يخرج من الموضوع",
       "يعاود من الأول"
      ],
      "a": 0,
-     "why": "كتعني الهدر بلا لف ودوران."
+     "why": "تعني الكلام دون لف ودوران."
     },
     {
      "type": "mcq",
-     "q": "أشمن صيغة كتسالي الاتفاق؟",
+     "q": "أي صيغة تُنهي الاتفاق؟",
      "opts": [
       "Halten wir fest: ...",
       "Mal sehen.",
       "Vielleicht später."
      ],
      "a": 0,
-     "why": "كتثبت شكون كيدير شنو حتى إمتى."
+     "why": "تثبت من يفعل ماذا وإلى متى."
     }
    ]
   }

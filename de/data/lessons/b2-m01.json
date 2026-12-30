@@ -8,30 +8,30 @@
    "minutes": 18,
    "goals": [
     "تبني حجة كاملة بأربع خطوات: أطروحة، تعليل، مثال، نتيجة",
-    "تفرّق بين السبب والنتيجة فالجملة",
-    "تستعمل الروابط denn وdeshalb وfolglich وdemzufolge بلا خلط"
+    "تفرق بين السبب والنتيجة في الجملة",
+    "تستعمل الروابط denn وdeshalb وfolglich وdemzufolge دون خلط"
    ],
    "vocab": [
     {
      "de": "die These",
-     "ar": "الأطروحة، الفكرة اللي كتدافع عليها",
+     "ar": "الأطروحة، الفكرة التي تدافع عنها",
      "pl": "die Thesen",
      "ex": "Meine These lautet, dass Homeoffice die Produktivität steigert.",
-     "exAr": "الأطروحة ديالي هي أن الخدمة من الدار كتزيد الإنتاجية."
+     "exAr": "أطروحتي هي أن العمل من المنزل يزيد الإنتاجية."
     },
     {
      "de": "die Begründung",
      "ar": "التعليل، السبب",
      "pl": "die Begründungen",
      "ex": "Ohne Begründung wirkt eine Meinung beliebig.",
-     "exAr": "بلا تعليل، الرأي كيبان عشوائي."
+     "exAr": "بدون تعليل، يبدو الرأي عشوائياً."
     },
     {
      "de": "der Beleg",
      "ar": "الدليل، الحجة المادية",
      "pl": "die Belege",
      "ex": "Für diese Behauptung fehlt mir ein Beleg.",
-     "exAr": "هاد الادعاء ناقصو دليل."
+     "exAr": "هذا الادعاء ينقصه دليل."
     },
     {
      "de": "das Argument",
@@ -45,14 +45,14 @@
      "ar": "التناقض",
      "pl": "die Widersprüche",
      "ex": "Seine Zahlen stehen im Widerspruch zum Bericht.",
-     "exAr": "الأرقام ديالو كتناقض التقرير."
+     "exAr": "أرقامه تتناقض مع التقرير."
     },
     {
      "de": "folglich",
      "ar": "وبالتالي، إذن",
      "pl": "",
      "ex": "Die Kosten steigen, folglich müssen wir sparen.",
-     "exAr": "التكاليف كتطلع، وبالتالي خاصنا نوفرو."
+     "exAr": "ترتفع التكاليف، وبالتالي يجب أن نوفر."
     },
     {
      "de": "demzufolge",
@@ -66,12 +66,12 @@
      "ar": "يقنع",
      "pl": "",
      "ex": "Mit diesem Beispiel kannst du niemanden überzeugen.",
-     "exAr": "بهاد المثال ما غادي تقنع حتى واحد."
+     "exAr": "بهذا المثال لن تقنع أحداً."
     }
    ],
    "grammar": {
     "title": "بنية الحجة والروابط المنطقية",
-    "body": "الحجة القوية فيها أربع خطوات: الأطروحة (These)، التعليل (Begründung)، المثال (Beispiel)، والنتيجة (Schluss). الروابط هي اللي كتخلي المنطق باين: denn كتعطي السبب، وdeshalb وfolglich وdemzufolge كتعطيو النتيجة.",
+    "body": "الحجة القوية فيها أربع خطوات: الأطروحة (These)، التعليل (Begründung)، المثال (Beispiel)، والنتيجة (Schluss). والروابط هي التي تجعل المنطق بادياً: denn تعطي السبب، وdeshalb وfolglich وdemzufolge تعطي النتيجة.",
     "table": {
      "cols": [
       "الرابط",
@@ -86,12 +86,12 @@
       ],
       [
        "weil",
-       "سبب، والفعل فالأخير",
+       "سبب، والفعل في الآخر",
        "Ich bleibe zu Hause, weil ich krank bin."
       ],
       [
        "deshalb",
-       "نتيجة، والفعل فالأول",
+       "نتيجة، والفعل في الأول",
        "Ich bin krank, deshalb bleibe ich zu Hause."
       ],
       [
@@ -111,15 +111,15 @@
       ]
      ]
     },
-    "tip": "deshalb وfolglich كيجيو فالأول ديال الجملة والفعل موراهم مباشرة. ولكن denn كتخلي الترتيب عادي بحال واش الجملة مستقلة. متقولش «weil bin ich krank».",
+    "tip": "deshalb وfolglich يأتيان في أول الجملة والفعل بعدهما مباشرة. ولكن denn يترك الترتيب عادياً كأن الجملة مستقلة. ولا تقل «weil bin ich krank».",
     "examples": [
      {
       "de": "Die Mieten steigen, deshalb ziehen viele Familien aufs Land.",
-      "ar": "الكري كيطلع، لهذا بزاف من العائلات كتنتقل للبادية."
+      "ar": "الإيجار يرتفع، لهذا تنتقل كثير من العائلات إلى الريف."
      },
      {
       "de": "Ich bin für das Verbot, denn die Risiken sind zu groß.",
-      "ar": "أنا مع المنع، حيت المخاطر كبيرة بزاف."
+      "ar": "أنا مع المنع، لأن المخاطر كبيرة جداً."
      }
     ]
    },
@@ -127,27 +127,27 @@
     {
      "who": "Anna",
      "de": "Sag mal, was hältst du von einem Handyverbot in der Schule?",
-     "ar": "قول ليا، شنو كتشوف فمنع التيليفون فالمدرسة؟"
+     "ar": "قل لي، ما رأيك في منع الهاتف في المدرسة؟"
     },
     {
      "who": "Youssef",
      "de": "Ich bin dafür, denn die Konzentration leidet nachweislich unter den Geräten.",
-     "ar": "أنا معاه، حيت التركيز كيتضرر بالتيليفونات، وهاد الشي مثبت."
+     "ar": "أنا معه، لأن التركيز يتضرر بالهواتف، وهذا مثبت."
     },
     {
      "who": "Anna",
      "de": "Das sehe ich anders. Meiner Meinung nach lernen die Schüler mit dem Handy auch Medienkompetenz.",
-     "ar": "أنا كنشوف العكس. فرأيي، التلاميذ كيتعلمو مع التيليفون حتى الكفاءة الرقمية."
+     "ar": "أنا أرى العكس. في رأيي، يتعلم التلاميذ مع الهاتف حتى الكفاءة الرقمية."
     },
     {
      "who": "Youssef",
      "de": "Ein gutes Argument, aber dafür braucht es kein Handy im Unterricht.",
-     "ar": "حجة مزيانة، ولكن ماشي شرط التيليفون فالقسم باش تتعلم هاد الشي."
+     "ar": "حجة جيدة، ولكن لا يشترط الهاتف في القسم لتعلم هذا."
     },
     {
      "who": "Anna",
      "de": "Demzufolge wären wir uns einig, dass es klare Regeln braucht, oder?",
-     "ar": "بناءً على هاد الشي، حنا متافقين أنه خاصنا قواعد واضحة، واخا؟"
+     "ar": "بناءً على ذلك، نحن متفقون على أننا نحتاج قواعد واضحة، أليس كذلك؟"
     },
     {
      "who": "Youssef",
@@ -158,14 +158,14 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Wer eine Behauptung aufstellt, muss sie begründen. Fehlt die Begründung, bleibt die Aussage eine bloße Meinung.» شنو كيقول النص؟",
+     "q": "اقرأ: «…» ماذا يقول النص؟",
      "opts": [
-      "الادعاء بلا تعليل كيبقى غير رأي",
+      "الادعاء دون تعليل يبقى مجرد رأي",
       "الادعاء دايمًا غالط",
       "الرأي أهم من التعليل"
      ],
      "a": 0,
-     "why": "النص كيقول: بلا تعليل، الجملة كتبقى غير رأي شخصي."
+     "why": "النص يقول: دون تعليل، الجملة تبقى مجرد رأي شخصي."
     },
     {
      "type": "mcq",
@@ -176,24 +176,24 @@
       "weil"
      ],
      "a": 1,
-     "why": "الجملة الثانية نتيجة: الفعل فالأول، إذن deshalb."
+     "why": "الجملة الثانية نتيجة: الفعل في الأول، إذن deshalb."
     },
     {
      "type": "fill",
      "q": "Ich komme später, ___ ich noch einen Termin habe.",
      "a": "weil",
-     "why": "السبب والفعل فالأخير: weil."
+     "why": "السبب والفعل في الآخر: weil."
     },
     {
      "type": "mcq",
-     "q": "«Wir sollten das Projekt stoppen.» شنو ناقص فهاد الحجة؟",
+     "q": "«Wir sollten das Projekt stoppen.» ما الناقص في هذه الحجة؟",
      "opts": [
       "النتيجة",
       "التعليل",
       "المثال"
      ],
      "a": 1,
-     "why": "الأطروحة كاينة، ولكن بلا سبب. التعليل ناقص."
+     "why": "الأطروحة موجودة، ولكن دون سبب. التعليل ناقص."
     },
     {
      "type": "fill",
@@ -203,15 +203,15 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو النتيجة فهاد الجملة؟",
+     "q": "اسمع: ما النتيجة في هذه الجملة؟",
      "say": "Die Mieten steigen, deshalb ziehen viele Familien aufs Land.",
      "opts": [
       "العائلات كتنتقل للبادية",
       "الكري نقصت",
-      "العائلات كتشري دور"
+      "العائلات تشتري منازل"
      ],
      "a": 0,
-     "why": "deshalb كتعطي النتيجة: الانتقال للبادية."
+     "why": "… تعطي النتيجة: الانتقال إلى الريف."
     }
    ],
    "quiz": [
@@ -224,11 +224,11 @@
       "denn"
      ],
      "a": 1,
-     "why": "النتيجة والفعل فالأول: deshalb."
+     "why": "النتيجة والفعل في الأول: deshalb."
     },
     {
      "type": "mcq",
-     "q": "كيفاش كتسمّى الخطوة اللي كتعطي السبب؟",
+     "q": "كيف تُسمى الخطوة التي تعطي السبب؟",
      "opts": [
       "النتيجة",
       "التعليل",
@@ -246,7 +246,7 @@
       "deshalb"
      ],
      "a": 2,
-     "why": "النتيجة، والفعل فالأول: deshalb."
+     "why": "النتيجة، والفعل في الأول: deshalb."
     }
    ]
   },
@@ -258,7 +258,7 @@
    "goals": [
     "تعترض على رأي بأدب وبلا ما تفقد الحوار",
     "تستعمل zwar … aber وobwohl وtrotzdem وdennoch",
-    "تعطي حق الجملة اللي معاك قبل ما تخالفها"
+    "تعطي حق الجملة التي معك قبل أن تخالفها"
    ],
    "vocab": [
     {
@@ -266,61 +266,61 @@
      "ar": "الاعتراض",
      "pl": "die Einwände",
      "ex": "Gegen diesen Einwand habe ich ein Argument.",
-     "exAr": "عندي حجة ضد هاد الاعتراض."
+     "exAr": "عندي حجة ضد هذا الاعتراض."
     },
     {
      "de": "einwenden",
      "ar": "يعترض",
      "pl": "",
      "ex": "Da muss ich einwenden, dass die Zahlen alt sind.",
-     "exAr": "هنا خاصني نعترض: الأرقام قديمة."
+     "exAr": "هنا عليّ أن أعترض: الأرقام قديمة."
     },
     {
      "de": "zwar",
      "ar": "صحيح أن… (ولكن)",
      "pl": "",
      "ex": "Das ist zwar richtig, aber nicht die ganze Wahrheit.",
-     "exAr": "هاد الشي صحيح، ولكن ماشي هو الحقيقة كاملة."
+     "exAr": "هذا صحيح، لكنه ليس الحقيقة كاملة."
     },
     {
      "de": "dennoch",
      "ar": "ومع ذلك",
      "pl": "",
      "ex": "Die Lage ist schwierig; dennoch bleiben wir optimistisch.",
-     "exAr": "الوضع صعيب، ومع ذلك كنبقاو متفائلين."
+     "exAr": "الوضع صعب، ومع ذلك نبقى متفائلين."
     },
     {
      "de": "das Gegenargument",
      "ar": "الحجة المضادة",
      "pl": "die Gegenargumente",
      "ex": "Auf dieses Gegenargument war ich nicht vorbereitet.",
-     "exAr": "ماتوقعتش هاد الحجة المضادة."
+     "exAr": "لم أتوقع هذه الحجة المضادة."
     },
     {
      "de": "überzeugend",
      "ar": "مقنع",
      "pl": "",
      "ex": "Ihre Erklärung war kurz, aber überzeugend.",
-     "exAr": "الشرح ديالها كان قصير، ولكن مقنع."
+     "exAr": "كان شرحها قصيراً، لكنه مقنع."
     },
     {
      "de": "zustimmen",
      "ar": "يوافق",
      "pl": "",
      "ex": "In diesem Punkt stimme ich Ihnen zu.",
-     "exAr": "فهاد النقطة كنوافقك."
+     "exAr": "في هذه النقطة أوافقك."
     },
     {
      "de": "der Standpunkt",
      "ar": "الموقف، وجهة النظر",
      "pl": "die Standpunkte",
      "ex": "Wir vertreten hier zwei verschiedene Standpunkte.",
-     "exAr": "حنا كنمثلو هنا جوج مواقف مختلفين."
+     "exAr": "نحن نمثل هنا موقفين مختلفين."
     }
    ],
    "grammar": {
     "title": "الجملة الاستدراكية: zwar, obwohl, trotzdem",
-    "body": "باش تعترض بذكاء، كتعطي حق الطرف الآخر أولاً، ومن بعد كتجيب المخالفة. هاد الشي كيسمّى Konzession، وكيتستعمل بزاف فالمناقشات وفي امتحان B2.",
+    "body": "للاعتراض بذكاء، تعطي الطرف الآخر حقه أولاً، ثم تجيب المخالفة. وهذا يسمى Konzession، ويُستعمل كثيراً في المناقشات وفي امتحان B2.",
     "table": {
      "cols": [
       "الرابط",
@@ -330,7 +330,7 @@
      "rows": [
       [
        "obwohl",
-       "تبعية، الفعل فالأخير",
+       "تبعية، الفعل في الآخر",
        "Obwohl es regnet, gehen wir spazieren."
       ],
       [
@@ -340,31 +340,31 @@
       ],
       [
        "trotzdem",
-       "نتيجة معاكسة، الفعل فالأول",
+       "نتيجة معاكسة، الفعل في الأول",
        "Es regnet. Trotzdem gehen wir spazieren."
       ],
       [
        "dennoch",
-       "بحال trotzdem، ولكن أرقى",
+       "مثل trotzdem، ولكن أرقى",
        "Die Lage ist schwierig; dennoch bleiben wir ruhig."
       ],
       [
        "trotz + Genitiv",
-       "مع اسم، ماشي مع فعل",
+       "مع اسم، لا مع فعل",
        "Trotz des Regens gehen wir spazieren."
       ],
       [
        "einerseits … andererseits",
-       "جوج جهات متقابلين",
+       "جهتان متقابلتان",
        "Einerseits spart es Zeit, andererseits kostet es Geld."
       ]
      ]
     },
-    "tip": "zwar ما كتجيش بوحدها: دايمًا خاصها aber ولا doch فجملة أخرى. وobwohl كتحوّل الفعل لآخر الجملة، ولكن trotzdem كتخليه فالأول.",
+    "tip": "zwar لا تأتي وحدها: تحتاج دائماً aber أو doch في جملة أخرى. وobwohl تحول الفعل إلى آخر الجملة، ولكن trotzdem تتركه في الأول.",
     "examples": [
      {
       "de": "Ich verstehe Ihren Einwand, trotzdem bleibe ich bei meiner Meinung.",
-      "ar": "كنفهم اعتراضك، ومع ذلك كنبقى على رأيي."
+      "ar": "أفهم اعتراضك، ومع ذلك أبقى على رأيي."
      },
      {
       "de": "Obwohl die Studie alt ist, sind die Ergebnisse noch relevant.",
@@ -376,27 +376,27 @@
     {
      "who": "Leiterin",
      "de": "Wir sollten das Projekt noch dieses Jahr starten.",
-     "ar": "خاصنا نبداو المشروع هاد العام."
+     "ar": "علينا أن نبدأ المشروع هذا العام."
     },
     {
      "who": "Youssef",
      "de": "Ich verstehe den Wunsch, aber ich habe einen Einwand: Das Team ist zu klein.",
-     "ar": "كنفهم الرغبة، ولكن عندي اعتراض: الفريق صغير بزاف."
+     "ar": "أفهم الرغبة، ولكن عندي اعتراض: الفريق صغير جداً."
     },
     {
      "who": "Leiterin",
      "de": "Das ist zwar richtig, aber wir können externe Kollegen dazuholen.",
-     "ar": "هاد الشي صحيح، ولكن نقدر نجيبو زملاء من برا."
+     "ar": "هذا صحيح، ولكن يمكننا أن نجلب زملاء من الخارج."
     },
     {
      "who": "Youssef",
      "de": "Obwohl das möglich ist, kostet es Zeit und Geld.",
-     "ar": "رغم أن هاد الشي ممكن، كياخد وقت وفلوس."
+     "ar": "رغم أن هذا ممكن، فإنه يأخذ وقتاً ومالاً."
     },
     {
      "who": "Leiterin",
      "de": "Dennoch bin ich überzeugt, dass wir es versuchen sollten.",
-     "ar": "ومع ذلك أنا مقتنع أنه خاصنا نجربو."
+     "ar": "ومع ذلك أنا مقتنع بأن علينا تجربته."
     },
     {
      "who": "Youssef",
@@ -407,14 +407,14 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Ein guter Widerspruch beginnt nicht mit Nein, sondern mit Verständnis.» شنو أحسن بداية للاعتراض؟",
+     "q": "اقرأ: «…» ما أفضل بداية للاعتراض؟",
      "opts": [
       "«Das ist falsch.»",
       "«Ich verstehe Sie, aber …»",
       "«Das interessiert mich nicht.»"
      ],
      "a": 1,
-     "why": "النص كيقول: الاعتراض المزيان كيبدا بالفهم، ماشي بالرفض."
+     "why": "النص يقول: الاعتراض الجيد يبدأ بالفهم، لا بالرفض."
     },
     {
      "type": "mcq",
@@ -431,33 +431,33 @@
      "type": "fill",
      "q": "___ es regnet, gehen wir spazieren.",
      "a": "obwohl",
-     "why": "الفعل فالأخير (regnet)، إذن obwohl."
+     "why": "الفعل في الآخر (regnet)، إذن obwohl."
     },
     {
      "type": "mcq",
-     "q": "«Die Wohnung ist klein. ___ nehmen wir sie.» شنو كيمشي فهاد الفراغ؟",
+     "q": "«Die Wohnung ist klein. ___ nehmen wir sie.» ما الذي يصلح في هذا الفراغ؟",
      "opts": [
       "Trotzdem",
       "Weil",
       "Damit"
      ],
      "a": 0,
-     "why": "نتيجة معاكسة والفعل فالأول: Trotzdem."
+     "why": "نتيجة معاكسة والفعل في الأول: Trotzdem."
     },
     {
      "type": "fill",
      "q": "___ des schlechten Wetters fand das Fest statt.",
      "a": "trotz",
-     "why": "مع اسم فالمجرور (des Wetters): trotz."
+     "why": "مع اسم في المجرور (des Wetters): trotz."
     },
     {
      "type": "listen",
-     "q": "سمع: واش المتكلم موافق ولا معترض؟",
+     "q": "اسمع: هل المتكلم موافق أم معترض؟",
      "say": "Ich verstehe Ihren Einwand, trotzdem bleibe ich bei meiner Meinung.",
      "opts": [
       "معترض، وباقي على رأيه",
       "موافق تماماً",
-      "ما عندو رأي"
+      "ما لديه رأي"
      ],
      "a": 0,
      "why": "trotzdem + bleibe ich bei meiner Meinung = باقي على رأيه."
@@ -473,11 +473,11 @@
       "Deshalb"
      ],
      "a": 0,
-     "why": "الفعل فالأخير (steigen) = obwohl."
+     "why": "الفعل في الآخر (steigen) = obwohl."
     },
     {
      "type": "mcq",
-     "q": "شنو معنى dennoch؟",
+     "q": "ما معنى dennoch؟",
      "opts": [
       "لهذا السبب",
       "ومع ذلك",
@@ -495,7 +495,7 @@
       "Zwar es ist teuer, aber gut."
      ],
      "a": 2,
-     "why": "من بعد zwar كيجي الفعل مباشرة: «Zwar ist es teuer»."
+     "why": "بعد zwar يأتي الفعل مباشرة: «Zwar ist es teuer»."
     }
    ]
   },
@@ -505,9 +505,9 @@
    "de": "Zusammenfassen",
    "minutes": 18,
    "goals": [
-    "تلخّص نصاً طويلاً فجمل قصيرة بلا ما تعاود كلام الكاتب",
-    "تحوّل الأفعال لأسماء باش تختصر (Nominalisierung)",
-    "تستعمل Redemittel ديال التلخيص بحال laut Text وder Autor betont"
+    "تلخص نصاً طويلاً في جمل قصيرة دون إعادة كلام الكاتب",
+    "تحوّل الأفعال إلى أسماء للاختصار (Nominalisierung)",
+    "تستعمل Redemittel التلخيص مثل laut Text وder Autor betont"
    ],
    "vocab": [
     {
@@ -515,35 +515,35 @@
      "ar": "التلخيص",
      "pl": "die Zusammenfassungen",
      "ex": "Schreib am Ende eine Zusammenfassung in fünf Sätzen.",
-     "exAr": "كتب فالأخير تلخيص فخمس جمل."
+     "exAr": "اكتب في النهاية تلخيصاً في خمس جمل."
     },
     {
      "de": "zusammenfassen",
      "ar": "يلخّص",
      "pl": "",
      "ex": "Kannst du das in einem Satz zusammenfassen?",
-     "exAr": "واش تقدر تلخصها فجملة وحدة؟"
+     "exAr": "هل يمكنك تلخيصها في جملة واحدة؟"
     },
     {
      "de": "der Kernpunkt",
      "ar": "النقطة الأساسية",
      "pl": "die Kernpunkte",
      "ex": "Der Kernpunkt des Textes ist der Zeitmangel.",
-     "exAr": "النقطة الأساسية فالنص هي نقص الوقت."
+     "exAr": "النقطة الأساسية في النص هي نقص الوقت."
     },
     {
      "de": "die Aussage",
      "ar": "المضمون، القول",
      "pl": "die Aussagen",
      "ex": "Die zentrale Aussage steht im zweiten Absatz.",
-     "exAr": "المضمون المركزي كاين فالفقرة الثانية."
+     "exAr": "المضمون المركزي موجود في الفقرة الثانية."
     },
     {
      "de": "wesentlich",
      "ar": "أساسي، جوهري",
      "pl": "",
      "ex": "Nenne nur die wesentlichen Punkte.",
-     "exAr": "ذكر غير النقط الأساسية."
+     "exAr": "اذكر النقط الأساسية فقط."
     },
     {
      "de": "verzichten auf",
@@ -569,7 +569,7 @@
    ],
    "grammar": {
     "title": "الأسلوب الاسمي: تحويل الفعل لاسم",
-    "body": "فالتلخيص كتحوّل الأفعال والصفات لأسماء، وهاد الشي كيسمّى Nominalisierung. كيخلي الجملة قصيرة ورسمية، ولكن بزاف منو كيخنق النص، إذن استعملو بحدود.",
+    "body": "في التلخيص تحوّل الأفعال والصفات إلى أسماء، وهذا يسمى Nominalisierung. وهو يجعل الجملة قصيرة ورسمية، ولكن كثرة منه تخنق النص، فاستعمله بحدود.",
     "table": {
      "cols": [
       "فعل / صفة",
@@ -609,15 +609,15 @@
       ]
      ]
     },
-    "tip": "من بعد الاسم كيجي المكمّل فالمجرور: «der Anstieg der Preise» ماشي «der Anstieg von die Preise». وملاحظة: التلخيص ما فيهش رأيك نتا، غير اللي قاله الكاتب.",
+    "tip": "بعد الاسم يأتي المكمل في المجرور: «der Anstieg der Preise» لا «der Anstieg von die Preise». وملاحظة: التلخيص لا يحمل رأيك أنت، بل ما قاله الكاتب.",
     "examples": [
      {
       "de": "Laut Text führt der Anstieg der Mieten zu sozialen Problemen.",
-      "ar": "حسب النص، ارتفاع الكري كيؤدي لمشاكل اجتماعية."
+      "ar": "حسب النص، ارتفاع الإيجار يؤدي إلى مشاكل اجتماعية."
      },
      {
       "de": "Der Autor betont die Bedeutung von Bildung.",
-      "ar": "الكاتب كيشدد على أهمية التعليم."
+      "ar": "يشدد الكاتب على أهمية التعليم."
      }
     ]
    },
@@ -625,73 +625,73 @@
     {
      "who": "Kursleiterin",
      "de": "Youssef, kannst du den Text in drei Sätzen zusammenfassen?",
-     "ar": "يوسف، واش تقدر تلخص النص فثلاث جمل؟"
+     "ar": "يوسف، هل يمكنك تلخيص النص في ثلاث جمل؟"
     },
     {
      "who": "Youssef",
      "de": "Der Text beschreibt den Anstieg der Mieten in großen Städten.",
-     "ar": "النص كيوصف ارتفاع الكري فالمدن الكبار."
+     "ar": "النص يصف ارتفاع الإيجار في المدن الكبرى."
     },
     {
      "who": "Kursleiterin",
      "de": "Gut. Und was ist die zentrale Aussage?",
-     "ar": "مزيان. وشنو هو المضمون المركزي؟"
+     "ar": "جيد. وما هو المضمون المركزي؟"
     },
     {
      "who": "Youssef",
      "de": "Die Aussage ist, dass der Staat eingreifen muss.",
-     "ar": "المضمون هو أن الدولة خاصها تتدخل."
+     "ar": "المضمون هو أن على الدولة أن تتدخل."
     },
     {
      "who": "Kursleiterin",
      "de": "Sehr gut. Warum nennst du keine Beispiele?",
-     "ar": "زوينة بزاف. علاش ما ذكرتيش أمثلة؟"
+     "ar": "جميل جداً. لماذا لم تذكري أمثلة؟"
     },
     {
      "who": "Youssef",
      "de": "Weil ich auf Details verzichte: Eine Zusammenfassung braucht nur das Wesentliche.",
-     "ar": "حيت كنستغنى على التفاصيل: التلخيص كيحتاج غير الأساسي."
+     "ar": "لأنني أستغني عن التفاصيل: التلخيص يحتاج الأساسي فقط."
     }
    ],
    "exercises": [
     {
      "type": "mcq",
-     "q": "اقرا: «Eine Zusammenfassung gibt den Inhalt in eigenen Worten wieder. Sie enthält keine persönliche Bewertung.» شنو ما خاصش يكون فالتلخيص؟",
+     "q": "اقرأ: «…» ما الذي لا ينبغي أن يكون في التلخيص؟",
      "opts": [
-      "رأي ديالك",
+      "رأيك",
       "المضمون",
-      "كلامك نتا"
+      "كلامك أنت"
      ],
      "a": 0,
-     "why": "النص كيقول: بلا تقييم شخصي."
+     "why": "النص يقول: دون تقييم شخصي."
     },
     {
      "type": "mcq",
-     "q": "حوّل: «Die Preise steigen stark.» — أي اسم كيمشي؟",
+     "q": "حوّل: «…» — أي اسم يناسب؟",
      "opts": [
       "der Anstieg der Preise",
       "die Steigung von Preise",
       "das Steigen die Preise"
      ],
      "a": 0,
-     "why": "steigen ← der Anstieg، والمكمّل فالمجرور: der Preise."
+     "why": "steigen ← der Anstieg، والمكمل في المجرور: der Preise."
     },
     {
      "type": "fill",
      "q": "Laut Text ___ die Mieten in allen Großstädten. (steigen, Präsens, 3. Person Plural)",
      "a": "steigen",
-     "why": "laut Text + فعل فالمضارع: die Mieten steigen."
+     "why": "laut Text + فعل في المضارع: die Mieten steigen."
     },
     {
      "type": "mcq",
-     "q": "أي جملة تلخيص مزيان؟",
+     "q": "أي جملة تلخيص جيدة؟",
      "opts": [
       "Der Text ist langweilig und zu kompliziert.",
       "Der Autor beschreibt die Folgen des Wohnungsmangels.",
       "Ich finde, dass der Autor recht hat."
      ],
      "a": 1,
-     "why": "التلخيص كيوصف مضمون النص بلا رأي شخصي."
+     "why": "التلخيص يصف مضمون النص دون رأي شخصي."
     },
     {
      "type": "fill",
@@ -701,21 +701,21 @@
     },
     {
      "type": "listen",
-     "q": "سمع: شنو كيدير المتكلم؟",
+     "q": "اسمع: ماذا يفعل المتكلم؟",
      "say": "Laut Text führt der Anstieg der Mieten zu sozialen Problemen.",
      "opts": [
-      "كيلخص فكرة من النص",
-      "كيعطي رأيه الشخصي",
-      "كيسول سؤال"
+      "يلخص فكرة من النص",
+      "يعطي رأيه الشخصي",
+      "يطرح سؤالاً"
      ],
      "a": 0,
-     "why": "laut Text = حسب النص، إذن هادي تلخيص."
+     "why": "laut Text = حسب النص، إذن هذه تلخيص."
     }
    ],
    "quiz": [
     {
      "type": "mcq",
-     "q": "أي صيغة كتصلح للتلخيص؟",
+     "q": "أي صيغة تصلح للتلخيص؟",
      "opts": [
       "Der Verbrauch sinkt.",
       "Wir haben weniger verbraucht, das war super.",
@@ -733,18 +733,18 @@
       "Wie"
      ],
      "a": 0,
-     "why": "laut + Dativ بلا أداة: laut Text."
+     "why": "laut + Dativ دون أداة: laut Text."
     },
     {
      "type": "mcq",
-     "q": "شنو كيخصك تحيّد من التلخيص؟",
+     "q": "ما الذي عليك حذفه من التلخيص؟",
      "opts": [
       "الأمثلة والتفاصيل",
       "الأفكار الأساسية",
       "اسم الكاتب"
      ],
      "a": 0,
-     "why": "التلخيص كيحيّد الأمثلة والتفاصيل."
+     "why": "التلخيص يحذف الأمثلة والتفاصيل."
     }
    ]
   }
