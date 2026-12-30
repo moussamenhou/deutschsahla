@@ -654,7 +654,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk. Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis. Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht. Der Mann sitzt auf der Bank am Wasser und trinkt langsam. Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia. Sie gibt ihm immer mehr Eis. Er sagt nichts. Eines Tages regnet es. Der Mann steht im Regen und wartet. Nadia ruft: Kommen Sie rein! Sie werden ganz nass! Er ist nass. Sie gibt ihm ein Handtuch und einen Eistee ohne Eis. Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack. Am nächsten Tag steht der Becher zehn Minuten in der Sonne. Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber. Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
-   "translation_ar": "يوليوز في كولونيا. عند الساقية الحر قاتل. نادية تعمل في كشك صغير. كل يوم مع الثالثة يأتي رجل. يقول: شاي بارد، من فضلك. بدون ثلج. نادية تضحك في سرها. شاي بارد بدون ثلج؟ لماذا؟ لا تسأله. الرجل يجلس على المقعد عند الماء ويشرب ببطء. لم يقل شكراً أبداً. نادية تفكر: ربما هو حزين. تزيد له الثلج دائماً. وهو لا يقول شيئاً. في أحد الأيام بدأ المطر. الرجل واقف في المطر وينتظر. نادية نادت: ادخل! سيمر الماء! كان مبلولاً. أعطته منشفة وشاياً بارداً بدون ثلج. عندها قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم. في اليوم التالي، بقي الكأس عشر دقائق في الشمس. الشاي بارد، ولكن ليس مثلجاً. قال السيد فيبر: هذا أفضل شاي في كولونيا. في غشت جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
+   "translation_ar": "يوليوز في كولونيا. عند الساقية الحر قاتل. نادية تعمل في كشك صغير. كل يوم مع الثالثة يأتي رجل. يقول: شاي بارد، من فضلك. بدون ثلج. نادية تضحك في سرها. شاي بارد بدون ثلج؟ لماذا؟ لا تسأله. الرجل يجلس على المقعد عند الماء ويشرب ببطء. لم يقل شكراً أبداً. نادية تفكر: ربما هو حزين. تزيد له الثلج دائماً. وهو لا يقول شيئاً. في أحد الأيام بدأ المطر. الرجل واقف في المطر وينتظر. نادية نادت: ادخل! سيمر الماء! كان مبلولاً. أعطته منشفة وشاياً بارداً بدون ثلج. ثم قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم. في اليوم التالي، بقي الكأس عشر دقائق في الشمس. الشاي بارد، ولكن ليس مثلجاً. قال السيد فيبر: هذا أفضل شاي في كولونيا. في غشت جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
    "vocab": [
     {
      "de": "der Kiosk",
@@ -765,7 +765,7 @@
      "start": 68.11,
      "end": 76.94,
      "de": "Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack.",
-     "ar": "عندها قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم."
+     "ar": "ثم قال: شكراً. أسناني حساسة. ولكنني أموت على الطعم."
     },
     {
      "start": 77.24,
@@ -809,7 +809,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig. Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis. Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen. Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln? Oder vier große Karotten? Omas Handschrift ist wirklich schwer. Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher. Tim kauft zwanzig Karotten. Die Suppe ist orange und süß. Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe! Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa. Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig! Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen. Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen. Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
-   "translation_ar": "نانتي روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ. نانتي تطبخ دائماً حريرتها المشهورة بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حريرة وحلوى. أراد أن يطبخ الحريرة للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط نانتي صعب حقاً. اتصل بأخوته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبحت الحريرة برتقالية وحلوة. مع السادسة جاءت العائلة. قال عمه بيتر: هذه ليست حريرة بالبطاطا! ضحك الجميع. احمرّ وجه تيم. عندها جاءت نانتي روزا. نظرت في الطنجرة وضحكت: وصفة حريرة الجزر! الصفحة أربعين! قال تيم بصوت خافت: أريد أن أطبخ حريرة البطاطا. لم أستطع قراءة خطك. أرته نانتي الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحريرة لذيذة كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى نانتي. الصفحة واحد وأربعين.",
+   "translation_ar": "نانتي روزا ستصبح في الثمانين. العائلة ستقيم حفلة في ليبزيغ. نانتي تطبخ دائماً حريرتها المشهورة بالبطاطا. ولكن الوصفة سر. يوم السبت وجد تيم كرّاسة في المكتبة: روزا. حريرة وحلوى. أراد أن يطبخ الحريرة للحفلة. قرأ: أربع حبات بطاطا كبيرة؟ أو أربع حبات جزر كبيرة؟ خط نانتي صعب حقاً. اتصل بأخوته. قالت ميا: جزر! بلا شك. اشترى تيم عشرين حبة جزر. أصبحت الحريرة برتقالية وحلوة. مع السادسة جاءت العائلة. قال عمه بيتر: هذه ليست حريرة بالبطاطا! ضحك الجميع. احمرّ وجه تيم. ثم جاءت نانتي روزا. نظرت في الطنجرة وضحكت: وصفة حريرة الجزر! الصفحة أربعين! قال تيم بصوت خافت: أريد أن أطبخ حريرة البطاطا. لم أستطع قراءة خطك. أرته نانتي الصفحة ثمانية وثلاثين. ثم طبخا معاً. الحريرة لذيذة كما في كل مرة. تيم كتب في الكرّاسة: من تيم. إلى نانتي. الصفحة واحد وأربعين.",
    "vocab": [
     {
      "de": "das Rezept",
@@ -914,7 +914,7 @@
      "start": 63.51,
      "end": 70.9,
      "de": "Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa.",
-     "ar": "ضحك الجميع. احمرّ وجه تيم. عندها جاءت نانتي روزا."
+     "ar": "ضحك الجميع. احمرّ وجه تيم. ثم جاءت نانتي روزا."
     },
     {
      "start": 71.2,
@@ -1429,7 +1429,7 @@
    "subtitles": "burned-in",
    "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig. Lea muss am Samstag arbeiten. Kannst du die Torte abholen? Die Konditorei ist in der Nähe. Du musst nur den Karton tragen. Jonas nimmt die Straßenbahn. Der Karton ist groß und schwer. An der Haltestelle steigt er aus. Der Karton bleibt in der Straßenbahn. Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt! Die Bahn hält. Der Karton ist da. Aber die Torte ist halb auf einer Seite. Er ruft die Konditorei an. Um sechs? Unmöglich, sagt die Frau. Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung. Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin. Sie arbeiten zusammen. Um halb sechs steht eine neue Torte auf dem Tisch. Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe. Nächste Woche bringst du die Nachbarin mit, sagt sie. Jonas sagt: Sehr gern.",
-   "translation_ar": "يوناس يسكن في فيينا. أم لييا لديها عيد ميلاد وستصبح ستين. على لييا أن تعمل يوم السبت. قالت: هل يمكنك أن تجلب الكعكة؟ محل الحلوى قريب. عليك فقط أن تحمل الكرتونة. ركب يوناس في الترامواي. الكرتونة كبيرة وثقيلة. عند المحطة نزل. الكرتونة بقيت في الترامواي. جرى محطتين خلف الترامواي وينادي: توقف! توقف الترامواي. الكرتونة موجودة. ولكن نصف الكعكة سقط على الجانب. اتصل بمحل الحلوى. قالت المرأة: مع السادسة؟ مستحيل. لديه الدقيق، البيض، الزبدة والفراولة. ولكن ليس لديه الوقت ولا الفكرة. عندها قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات. عملا معاً. مع الخامسة والنصف، كانت هناك كعكة جديدة على الطاولة. في الحفلة قالت السيدة شاهين: هذه الكعكة أفضل واحدة أكلتها في حياتي. قالت: الأسبوع القادم أحضر معك الجارة. وقال يوناس: بكل سرور.",
+   "translation_ar": "يوناس يسكن في فيينا. أم لييا لديها عيد ميلاد وستصبح ستين. على لييا أن تعمل يوم السبت. قالت: هل يمكنك أن تجلب الكعكة؟ محل الحلوى قريب. عليك فقط أن تحمل الكرتونة. ركب يوناس في الترامواي. الكرتونة كبيرة وثقيلة. عند المحطة نزل. الكرتونة بقيت في الترامواي. جرى محطتين خلف الترامواي وينادي: توقف! توقف الترامواي. الكرتونة موجودة. ولكن نصف الكعكة سقط على الجانب. اتصل بمحل الحلوى. قالت المرأة: مع السادسة؟ مستحيل. لديه الدقيق، البيض، الزبدة والفراولة. ولكن ليس لديه الوقت ولا الفكرة. ثم قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات. عملا معاً. مع الخامسة والنصف، كانت هناك كعكة جديدة على الطاولة. في الحفلة قالت السيدة شاهين: هذه الكعكة أفضل واحدة أكلتها في حياتي. قالت: الأسبوع القادم أحضر معك الجارة. وقال يوناس: بكل سرور.",
    "vocab": [
     {
      "de": "die Torte",
@@ -1540,7 +1540,7 @@
      "start": 70.63,
      "end": 79.15,
      "de": "Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin.",
-     "ar": "عندها قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات."
+     "ar": "ثم قرعت الجارة. السيدة كوفالسكي عمرها تسعين عاماً وعملت أربعين عاماً في الحلويات."
     },
     {
      "start": 79.45,
