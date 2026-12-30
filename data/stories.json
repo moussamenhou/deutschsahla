@@ -2,7 +2,7 @@
  "version": 1,
  "updated": "2026-12-30",
  "level": "A2–B1",
- "count": 4,
+ "count": 10,
  "aspect_ratio": "9:16",
  "resolution": "720x1280",
  "films": [
@@ -636,6 +636,936 @@
     "illustrations": "AI-generated for Almaniti",
     "narration": "Microsoft neural voice de-DE-KatjaNeural",
     "music": "Almaniti (synthesised)"
+   }
+  },
+  {
+   "id": "der-eistee",
+   "title_de": "Der Eistee am Kanal",
+   "title_ar": "أتاي بارد حدّ الساقية",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 104.2,
+   "video": "assets/film/der-eistee.mp4",
+   "cover": "assets/img/stories/der-eistee.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk. Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis. Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht. Der Mann sitzt auf der Bank am Wasser und trinkt langsam. Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia. Sie gibt ihm immer mehr Eis. Er sagt nichts. Eines Tages regnet es. Der Mann steht im Regen und wartet. Nadia ruft: Kommen Sie rein! Sie werden ganz nass! Er ist nass. Sie gibt ihm ein Handtuch und einen Eistee ohne Eis. Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack. Am nächsten Tag steht der Becher zehn Minuten in der Sonne. Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber. Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
+   "translation_ar": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير. كل نهار مع الثلاثة كيجي راجل. كيقول: أتاي بارد، عافاك. بلا تلج. نادية كتضحك فسرها. أتاي بارد بلا تلج؟ علاش؟ ما كتسولوش. الراجل كيجلس على البنكة حدّ الما وكيشرب بشوية. عمره ما قال شكراً. نادية كتفكر: واخا يكون حزين. كتزيدلو فالتلج دايماً. وهو ما كيقول والو. نهار من الأيام بدا الشتي. الراجل واقف فالشتي وكيتسنا. نادية صيّطت: دخل! غادي تفوت بالما! كان مبلول. عطاتو منشفة وأتاي بارد بلا تلج. تما قال: شكراً. سناني حسّاسة. ولكن كنموت على الطعم. نهار من بعد، الكاس بقا عشر دقايق فالشمس. الأتاي بارد، ولكن ماشي مثلج. قال سيد فيبر: هاد أحسن أتاي فكولونيا. فغشت جاب ليها نبتة صغيرة للكشك. دابا كتعرف سميتو. وهو كيعرف سميتها.",
+   "vocab": [
+    {
+     "de": "der Kiosk",
+     "ar": "الكشك",
+     "pl": "die Kioske",
+     "ex": "Der Kiosk am Kanal verkauft kalte Getränke.",
+     "exAr": "الكشك اللي حدّ الساقية كيبيع المشروبات الباردة."
+    },
+    {
+     "de": "der Eistee",
+     "ar": "أتاي بارد",
+     "pl": "die Eistees",
+     "ex": "Im Sommer trinke ich jeden Tag Eistee.",
+     "exAr": "فالصيف كنشرب أتاي بارد كل نهار."
+    },
+    {
+     "de": "empfindlich",
+     "ar": "حسّاس",
+     "pl": "",
+     "ex": "Meine Zähne sind empfindlich. Kaltes tut weh.",
+     "exAr": "سناني حسّاسة. البارد كيوجعني."
+    },
+    {
+     "de": "der Becher",
+     "ar": "الكاس",
+     "pl": "die Becher",
+     "ex": "Sie gibt ihm den Becher mit einem Strohhalm.",
+     "exAr": "كتعطيه الكاس بالشربوط."
+    },
+    {
+     "de": "das Handtuch",
+     "ar": "المنشفة",
+     "pl": "die Handtücher",
+     "ex": "Er ist nass. Sie bringt ihm ein Handtuch.",
+     "exAr": "هو مبلول. جابتلو منشفة."
+    },
+    {
+     "de": "der Geschmack",
+     "ar": "الطعم",
+     "pl": "die Geschmäcker",
+     "ex": "Der Geschmack ist gut, aber der Tee ist zu kalt.",
+     "exAr": "الطعم مزيان، ولكن الأتاي بارد بزاف."
+    },
+    {
+     "de": "fremd",
+     "ar": "ماشي معروف / غريب",
+     "pl": "",
+     "ex": "Ich rede nicht gern mit fremden Menschen.",
+     "exAr": "ما كنتكلمش بزاف مع الناس اللي ما نعرفهمش."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 12.44,
+     "de": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
+     "ar": "يوليوز فكولونيا. حدّ الساقية السخانة قاتلة. نادية كتخدم فكشك صغير."
+    },
+    {
+     "start": 12.74,
+     "end": 21.6,
+     "de": "Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis.",
+     "ar": "كل نهار مع الثلاثة كيجي راجل. كيقول: أتاي بارد، عافاك. بلا تلج."
+    },
+    {
+     "start": 21.9,
+     "end": 30.78,
+     "de": "Nadia findet das lustig. Eistee ohne Eis? Warum? Sie fragt nicht.",
+     "ar": "نادية كتضحك فسرها. أتاي بارد بلا تلج؟ علاش؟ ما كتسولوش."
+    },
+    {
+     "start": 31.08,
+     "end": 35.9,
+     "de": "Der Mann sitzt auf der Bank am Wasser und trinkt langsam.",
+     "ar": "الراجل كيجلس على البنكة حدّ الما وكيشرب بشوية."
+    },
+    {
+     "start": 36.2,
+     "end": 42.8,
+     "de": "Er sagt nie Danke. Vielleicht ist er traurig, denkt Nadia.",
+     "ar": "عمره ما قال شكراً. نادية كتفكر: واخا يكون حزين."
+    },
+    {
+     "start": 43.1,
+     "end": 48.07,
+     "de": "Sie gibt ihm immer mehr Eis. Er sagt nichts.",
+     "ar": "كتزيدلو فالتلج دايماً. وهو ما كيقول والو."
+    },
+    {
+     "start": 48.37,
+     "end": 54.82,
+     "de": "Eines Tages regnet es. Der Mann steht im Regen und wartet.",
+     "ar": "نهار من الأيام بدا الشتي. الراجل واقف فالشتي وكيتسنا."
+    },
+    {
+     "start": 55.12,
+     "end": 60.91,
+     "de": "Nadia ruft: Kommen Sie rein! Sie werden ganz nass!",
+     "ar": "نادية صيّطت: دخل! غادي تفوت بالما!"
+    },
+    {
+     "start": 61.21,
+     "end": 67.81,
+     "de": "Er ist nass. Sie gibt ihm ein Handtuch und einen Eistee ohne Eis.",
+     "ar": "كان مبلول. عطاتو منشفة وأتاي بارد بلا تلج."
+    },
+    {
+     "start": 68.11,
+     "end": 76.94,
+     "de": "Da sagt er: Danke. Meine Zähne sind empfindlich. Aber ich liebe den Geschmack.",
+     "ar": "تما قال: شكراً. سناني حسّاسة. ولكن كنموت على الطعم."
+    },
+    {
+     "start": 77.24,
+     "end": 82.21,
+     "de": "Am nächsten Tag steht der Becher zehn Minuten in der Sonne.",
+     "ar": "نهار من بعد، الكاس بقا عشر دقايق فالشمس."
+    },
+    {
+     "start": 82.51,
+     "end": 90.81,
+     "de": "Der Tee ist kühl, aber nicht kalt. Das ist der beste Eistee in Köln, sagt Herr Weber.",
+     "ar": "الأتاي بارد، ولكن ماشي مثلج. قال سيد فيبر: هاد أحسن أتاي فكولونيا."
+    },
+    {
+     "start": 91.11,
+     "end": 101.19,
+     "de": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
+     "ar": "فغشت جاب ليها نبتة صغيرة للكشك. دابا كتعرف سميتو. وهو كيعرف سميتها."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "omas-rezept",
+   "title_de": "Omas Rezept",
+   "title_ar": "الوصفة ديال نانتي",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 108.2,
+   "video": "assets/film/omas-rezept.mp4",
+   "cover": "assets/img/stories/omas-rezept.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig. Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis. Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen. Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln? Oder vier große Karotten? Omas Handschrift ist wirklich schwer. Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher. Tim kauft zwanzig Karotten. Die Suppe ist orange und süß. Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe! Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa. Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig! Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen. Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen. Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
+   "translation_ar": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ. نانتي دايماً كتطيب الحريرة المشهورة ديالها بالبطاطا. ولكن الوصفة سر. نهار السبت، تيم لقى كرّاسة فالكتبخانة: روزا. حريرة وحلوة. بغا يطيب الحريرة للحفلة. قرا: ربعة بطاطات كبار؟ ولا ربعة خيزّو كبار؟ خط نانتي صعيب بالحق. عيّط لخوتو. ميا قالت: خيزّو! بلا شك. تيم شرا عشرين خيزّة. الحريرة ولّات برتقالية وحلوة. مع الستة جات العائلة. عمّو بيتر قال: هادي ماشي حريرة بالبطاطا! كلشي ضحك. تيم ولّى وجهو حمر. تما جات نانتي روزا. شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين! تيم قال بصوت واطي: بغيت ندير الحريرة ديال البطاطا. ما قدرتش نقرا الخط ديالك. نانتي وراتو الصفحة ثمانية وتلاتين. ومن بعد طيّبو بجوج. الحريرة بنينة بحال دايماً. تيم كتب فالكرّاسة: من تيم. لنانتي. الصفحة واحد وأربعين.",
+   "vocab": [
+    {
+     "de": "das Rezept",
+     "ar": "الوصفة",
+     "pl": "die Rezepte",
+     "ex": "Das Rezept ist ein Geheimnis.",
+     "exAr": "الوصفة سر."
+    },
+    {
+     "de": "die Handschrift",
+     "ar": "الخط",
+     "pl": "die Handschriften",
+     "ex": "Omas Handschrift ist schwer zu lesen.",
+     "exAr": "خط نانتي صعيب يتقرا."
+    },
+    {
+     "de": "die Kartoffel",
+     "ar": "البطاطا",
+     "pl": "die Kartoffeln",
+     "ex": "Er kauft vier große Kartoffeln.",
+     "exAr": "شرا ربعة بطاطات كبار."
+    },
+    {
+     "de": "die Karotte",
+     "ar": "الخيزّة",
+     "pl": "die Karotten",
+     "ex": "Die Suppe mit Karotten ist orange.",
+     "exAr": "الحريرة بالخيزّو برتقالية."
+    },
+    {
+     "de": "schneiden",
+     "ar": "يقطّع",
+     "pl": "",
+     "ex": "Tim schneidet die Zwiebeln.",
+     "exAr": "تيم كيقطّع البصلة."
+    },
+    {
+     "de": "der Topf",
+     "ar": "الطنجرة",
+     "pl": "die Töpfe",
+     "ex": "Die Suppe ist im Topf.",
+     "exAr": "الحريرة فالطنجرة."
+    },
+    {
+     "de": "zusammen",
+     "ar": "بجوج / مع بعضياتنا",
+     "pl": "",
+     "ex": "Sie kochen zusammen.",
+     "exAr": "طيّبو بجوج."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 10.14,
+     "de": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
+     "ar": "نانتي روزا غادي تولّي عندها ثمانين عام. العائلة غادي تدير حفلة فليبزيغ."
+    },
+    {
+     "start": 10.44,
+     "end": 17.9,
+     "de": "Oma kocht immer ihre berühmte Kartoffelsuppe. Aber das Rezept ist ein Geheimnis.",
+     "ar": "نانتي دايماً كتطيب الحريرة المشهورة ديالها بالبطاطا. ولكن الوصفة سر."
+    },
+    {
+     "start": 18.2,
+     "end": 25.88,
+     "de": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
+     "ar": "نهار السبت، تيم لقى كرّاسة فالكتبخانة: روزا. حريرة وحلوة."
+    },
+    {
+     "start": 26.18,
+     "end": 33.45,
+     "de": "Er will die Suppe für die Party kochen. Er liest: Vier große Kartoffeln?",
+     "ar": "بغا يطيب الحريرة للحفلة. قرا: ربعة بطاطات كبار؟"
+    },
+    {
+     "start": 33.75,
+     "end": 40.18,
+     "de": "Oder vier große Karotten? Omas Handschrift ist wirklich schwer.",
+     "ar": "ولا ربعة خيزّو كبار؟ خط نانتي صعيب بالحق."
+    },
+    {
+     "start": 40.48,
+     "end": 48.6,
+     "de": "Er ruft seine Schwester an. Mia sagt: Karotten! Ganz sicher.",
+     "ar": "عيّط لخوتو. ميا قالت: خيزّو! بلا شك."
+    },
+    {
+     "start": 48.9,
+     "end": 55.57,
+     "de": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
+     "ar": "تيم شرا عشرين خيزّة. الحريرة ولّات برتقالية وحلوة."
+    },
+    {
+     "start": 55.87,
+     "end": 63.21,
+     "de": "Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe!",
+     "ar": "مع الستة جات العائلة. عمّو بيتر قال: هادي ماشي حريرة بالبطاطا!"
+    },
+    {
+     "start": 63.51,
+     "end": 70.9,
+     "de": "Alle lachen. Tim ist rot im Gesicht. Da kommt Oma Rosa.",
+     "ar": "كلشي ضحك. تيم ولّى وجهو حمر. تما جات نانتي روزا."
+    },
+    {
+     "start": 71.2,
+     "end": 78.88,
+     "de": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
+     "ar": "شافت فالطنجرة وضحكات: الوصفة ديال حريرة الخيزّو! الصفحة أربعين!"
+    },
+    {
+     "start": 79.18,
+     "end": 87.51,
+     "de": "Tim sagt leise: Ich wollte deine Kartoffelsuppe machen. Ich konnte deine Handschrift nicht lesen.",
+     "ar": "تيم قال بصوت واطي: بغيت ندير الحريرة ديال البطاطا. ما قدرتش نقرا الخط ديالك."
+    },
+    {
+     "start": 87.81,
+     "end": 94.2,
+     "de": "Oma zeigt ihm Seite achtunddreißig. Dann kochen sie zusammen.",
+     "ar": "نانتي وراتو الصفحة ثمانية وتلاتين. ومن بعد طيّبو بجوج."
+    },
+    {
+     "start": 94.5,
+     "end": 105.2,
+     "de": "Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
+     "ar": "الحريرة بنينة بحال دايماً. تيم كتب فالكرّاسة: من تيم. لنانتي. الصفحة واحد وأربعين."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "die-erste-schicht",
+   "title_de": "Die erste Schicht",
+   "title_ar": "أول شيفت",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 104.7,
+   "video": "assets/film/die-erste-schicht.mp4",
+   "cover": "assets/img/stories/die-erste-schicht.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden. Die Arbeit beginnt um vier. Am ersten Tag ist er zehn Minuten zu früh. Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen. Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell. Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker. Dann klingelt eine Kundin an der Tür und er vergisst den Wecker. Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz. Er könnte sie in den Müll werfen. Frau Ott würde es vielleicht nicht merken. Aber er geht zu ihr und sagt: Es tut mir leid. Ich habe den Wecker vergessen. Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken. Sie arbeiten zusammen, bis es hell wird. Mert stellt drei Wecker. Um sieben stehen die neuen Brötchen warm im Regal. Die erste Kundin ist eine alte Frau. Um acht kommt Merts Mutter. Frau Ott sagt: Der erste Tag war schwer. Aber er ist geblieben.",
+   "translation_ar": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن. الخدمة كتبدا مع الربعة. أول نهار جا عشر دقايق قبل الوقت. مولات المخبزة سميتها مدام أوت. غير قالت: غسل يديك. ومن بعد بدا. وراتو العجين، الفرّان والبلايص. شرحات كلشي بسرعة. مع الربعة والنص كان خاصو يدخل البطبوط للفرّان. دار منبّه. من بعد طقّات واحد الكليانة الباب ونسى المنبّه. عشرين دقيقة من بعد، الريحة ولّات ريحة محروق. ستين بطبوطة ولّاو كحلين. يقدر يرميهم فالزبل. يمكن مدام أوت ما تلاحظش. ولكن مشى عندها وقال: سمح ليا. نسيت المنبّه. مدام أوت شافتو مدة: اللي ما كيحرقش والو، عمره ما طيّب. خدمو بجوج حتى طلعات الشمس. ميرت دار تلاتة ديال المنبّهات. مع السبعة، البطبوط الجديد سخون فالرف. أول كليانة مرا كبيرة. مع الثمنية جات مّو. مدام أوت قالت: أول نهار كان صعيب. ولكن بقى.",
+   "vocab": [
+    {
+     "de": "die Schicht",
+     "ar": "الشيفت",
+     "pl": "die Schichten",
+     "ex": "Die erste Schicht beginnt um vier.",
+     "exAr": "أول شيفت كيبدا مع الربعة."
+    },
+    {
+     "de": "der Teig",
+     "ar": "العجين",
+     "pl": "die Teige",
+     "ex": "Der Teig muss eine Stunde ruhen.",
+     "exAr": "العجين خاصو يرتاح ساعة."
+    },
+    {
+     "de": "das Blech",
+     "ar": "البلاصة (صينية الفرّان)",
+     "pl": "die Bleche",
+     "ex": "Er schiebt das Blech in den Ofen.",
+     "exAr": "كيدخل البلاصة للفرّان."
+    },
+    {
+     "de": "verbrennen",
+     "ar": "يحرق",
+     "pl": "",
+     "ex": "Die Brötchen sind verbrannt.",
+     "exAr": "البطبوطات تحرقو."
+    },
+    {
+     "de": "merken",
+     "ar": "يلاحظ",
+     "pl": "",
+     "ex": "Sie hat den Fehler nicht gemerkt.",
+     "exAr": "ما لاحظاتش الغلط."
+    },
+    {
+     "de": "stolz",
+     "ar": "فخور",
+     "pl": "",
+     "ex": "Er ist stolz auf seine Arbeit.",
+     "exAr": "هو فخور بالخدمة ديالو."
+    },
+    {
+     "de": "rauswerfen",
+     "ar": "يطرد",
+     "pl": "",
+     "ex": "Sie hat ihn nicht rausgeworfen.",
+     "exAr": "ما طرداتوش."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 9.75,
+     "de": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
+     "ar": "ميرت عندو اثنين وعشرين عام وعندو خدمة جديدة فمخبزة فدرسدن."
+    },
+    {
+     "start": 10.05,
+     "end": 17.54,
+     "de": "Die Arbeit beginnt um vier. Am ersten Tag ist er zehn Minuten zu früh.",
+     "ar": "الخدمة كتبدا مع الربعة. أول نهار جا عشر دقايق قبل الوقت."
+    },
+    {
+     "start": 17.84,
+     "end": 26.53,
+     "de": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
+     "ar": "مولات المخبزة سميتها مدام أوت. غير قالت: غسل يديك. ومن بعد بدا."
+    },
+    {
+     "start": 26.83,
+     "end": 34.2,
+     "de": "Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell.",
+     "ar": "وراتو العجين، الفرّان والبلايص. شرحات كلشي بسرعة."
+    },
+    {
+     "start": 34.5,
+     "end": 41.67,
+     "de": "Um halb fünf soll er die Brötchen in den Ofen schieben. Er stellt einen Wecker.",
+     "ar": "مع الربعة والنص كان خاصو يدخل البطبوط للفرّان. دار منبّه."
+    },
+    {
+     "start": 41.97,
+     "end": 47.2,
+     "de": "Dann klingelt eine Kundin an der Tür und er vergisst den Wecker.",
+     "ar": "من بعد طقّات واحد الكليانة الباب ونسى المنبّه."
+    },
+    {
+     "start": 47.5,
+     "end": 55.02,
+     "de": "Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz.",
+     "ar": "عشرين دقيقة من بعد، الريحة ولّات ريحة محروق. ستين بطبوطة ولّاو كحلين."
+    },
+    {
+     "start": 55.32,
+     "end": 62.16,
+     "de": "Er könnte sie in den Müll werfen. Frau Ott würde es vielleicht nicht merken.",
+     "ar": "يقدر يرميهم فالزبل. يمكن مدام أوت ما تلاحظش."
+    },
+    {
+     "start": 62.46,
+     "end": 69.99,
+     "de": "Aber er geht zu ihr und sagt: Es tut mir leid. Ich habe den Wecker vergessen.",
+     "ar": "ولكن مشى عندها وقال: سمح ليا. نسيت المنبّه."
+    },
+    {
+     "start": 70.29,
+     "end": 76.27,
+     "de": "Frau Ott schaut ihn lange an: Wer nichts verbrennt, hat nie gebacken.",
+     "ar": "مدام أوت شافتو مدة: اللي ما كيحرقش والو، عمره ما طيّب."
+    },
+    {
+     "start": 76.57,
+     "end": 83.12,
+     "de": "Sie arbeiten zusammen, bis es hell wird. Mert stellt drei Wecker.",
+     "ar": "خدمو بجوج حتى طلعات الشمس. ميرت دار تلاتة ديال المنبّهات."
+    },
+    {
+     "start": 83.42,
+     "end": 91.63,
+     "de": "Um sieben stehen die neuen Brötchen warm im Regal. Die erste Kundin ist eine alte Frau.",
+     "ar": "مع السبعة، البطبوط الجديد سخون فالرف. أول كليانة مرا كبيرة."
+    },
+    {
+     "start": 91.93,
+     "end": 101.67,
+     "de": "Um acht kommt Merts Mutter. Frau Ott sagt: Der erste Tag war schwer. Aber er ist geblieben.",
+     "ar": "مع الثمنية جات مّو. مدام أوت قالت: أول نهار كان صعيب. ولكن بقى."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "der-falsche-koffer",
+   "title_de": "Der falsche Koffer",
+   "title_ar": "الفاليز اللي ماشي ديالي",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 101.9,
+   "video": "assets/film/der-falsche-koffer.mp4",
+   "cover": "assets/img/stories/der-falsche-koffer.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde. Am Gepäckband nimmt er seinen schwarzen Koffer und fährt nach Hause. Zu Hause öffnet er den Koffer. Darin sind keine Hemden. Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade. Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg. Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend. Am nächsten Morgen steht eine kleine Frau am Band drei. Sie hält seinen Koffer. Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig. Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe. Die Frau sagt: Mein Koffer war auch schwarz. Ich habe auch nicht geschaut. Sie lachen. Sie heißt Frau Klein und gibt ihm das Glas Marmelade. Zu Hause isst er Brot mit Marmelade. Es ist die beste Marmelade seines Lebens. Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
+   "translation_ar": "سيد بيتروف طار من إستنبول لهامبورغ. كان تعيان بزاف. فالحزام ديال الفاليزات شدّ الفاليز الكحل ديالو ومشى للدار. فالدار حلّ الفاليز. ما لقىش القمصان. لقى معطف أحمر، تلاتة ديال الكتوبة وجرّة كونفيتر. شدّ الفاليز اللي ماشي ديالو. الفاليز ديالو فين ما كان فهامبورغ. عيّط للمطار. قالولو: كاينة مرا كتقلّب على الفاليز ديالك. غاضبة بزاف. الصباح من بعد، مرا صغيرة واقفة فالحزام تلاتة. شادة الفاليز ديالو. قالت: خديت الفاليز ديالي! مّي كتسنا فالكونفيتر. عندها تسعين عام. سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون. المرا قالت: حتى الفاليز ديالي كان كحل. حتى أنا ما شفتش. ضحكو بجوج. سميتها مدام كلاين وعطاتو جرّة الكونفيتر. فالدار كلا الخبز بالكونفيتر. كانت أحسن كونفيتر فحياتو. نهار الحد جلس فكتبخانتها. المرا الكبيرة قالت: نتا كتشبه لراجلي.",
+   "vocab": [
+    {
+     "de": "der Koffer",
+     "ar": "الفاليز",
+     "pl": "die Koffer",
+     "ex": "Er nimmt den falschen Koffer.",
+     "exAr": "شدّ الفاليز اللي ماشي ديالو."
+    },
+    {
+     "de": "das Gepäckband",
+     "ar": "الحزام ديال الفاليزات",
+     "pl": "die Gepäckbänder",
+     "ex": "Am Gepäckband warten viele Leute.",
+     "exAr": "فالحزام كيتسناو ناس بزاف."
+    },
+    {
+     "de": "die Marmelade",
+     "ar": "الكونفيتر",
+     "pl": "die Marmeladen",
+     "ex": "Sie macht Brot mit Marmelade.",
+     "exAr": "كتدير الخبز بالكونفيتر."
+    },
+    {
+     "de": "wütend",
+     "ar": "غاضب",
+     "pl": "",
+     "ex": "Die Dame war sehr wütend.",
+     "exAr": "المرا كانت غاضبة بزاف."
+    },
+    {
+     "de": "sich entschuldigen",
+     "ar": "يسمح / يعتذر",
+     "pl": "",
+     "ex": "Er entschuldigt sich bei ihr.",
+     "exAr": "سمح ليها."
+    },
+    {
+     "de": "allein",
+     "ar": "بوحدو",
+     "pl": "",
+     "ex": "Er lebt allein in Hamburg.",
+     "exAr": "ساكن بوحدو فهامبورغ."
+    },
+    {
+     "de": "die Nachricht",
+     "ar": "الميساج",
+     "pl": "die Nachrichten",
+     "ex": "Er schreibt ihr eine Nachricht.",
+     "exAr": "كتب ليها ميساج."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 9.73,
+     "de": "Herr Petrov fliegt von Istanbul nach Hamburg. Er ist sehr müde.",
+     "ar": "سيد بيتروف طار من إستنبول لهامبورغ. كان تعيان بزاف."
+    },
+    {
+     "start": 10.03,
+     "end": 15.74,
+     "de": "Am Gepäckband nimmt er seinen schwarzen Koffer und fährt nach Hause.",
+     "ar": "فالحزام ديال الفاليزات شدّ الفاليز الكحل ديالو ومشى للدار."
+    },
+    {
+     "start": 16.04,
+     "end": 21.97,
+     "de": "Zu Hause öffnet er den Koffer. Darin sind keine Hemden.",
+     "ar": "فالدار حلّ الفاليز. ما لقىش القمصان."
+    },
+    {
+     "start": 22.27,
+     "end": 28.0,
+     "de": "Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade.",
+     "ar": "لقى معطف أحمر، تلاتة ديال الكتوبة وجرّة كونفيتر."
+    },
+    {
+     "start": 28.3,
+     "end": 35.34,
+     "de": "Er hat den falschen Koffer. Sein eigener Koffer ist irgendwo in Hamburg.",
+     "ar": "شدّ الفاليز اللي ماشي ديالو. الفاليز ديالو فين ما كان فهامبورغ."
+    },
+    {
+     "start": 35.64,
+     "end": 44.16,
+     "de": "Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend.",
+     "ar": "عيّط للمطار. قالولو: كاينة مرا كتقلّب على الفاليز ديالك. غاضبة بزاف."
+    },
+    {
+     "start": 44.46,
+     "end": 51.9,
+     "de": "Am nächsten Morgen steht eine kleine Frau am Band drei. Sie hält seinen Koffer.",
+     "ar": "الصباح من بعد، مرا صغيرة واقفة فالحزام تلاتة. شادة الفاليز ديالو."
+    },
+    {
+     "start": 52.2,
+     "end": 60.43,
+     "de": "Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig.",
+     "ar": "قالت: خديت الفاليز ديالي! مّي كتسنا فالكونفيتر. عندها تسعين عام."
+    },
+    {
+     "start": 60.73,
+     "end": 68.65,
+     "de": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
+     "ar": "سيد بيتروف سمح ليها وشرح كلشي: الطيارة، التعبان، نفس اللون."
+    },
+    {
+     "start": 68.95,
+     "end": 76.03,
+     "de": "Die Frau sagt: Mein Koffer war auch schwarz. Ich habe auch nicht geschaut.",
+     "ar": "المرا قالت: حتى الفاليز ديالي كان كحل. حتى أنا ما شفتش."
+    },
+    {
+     "start": 76.33,
+     "end": 82.52,
+     "de": "Sie lachen. Sie heißt Frau Klein und gibt ihm das Glas Marmelade.",
+     "ar": "ضحكو بجوج. سميتها مدام كلاين وعطاتو جرّة الكونفيتر."
+    },
+    {
+     "start": 82.82,
+     "end": 90.62,
+     "de": "Zu Hause isst er Brot mit Marmelade. Es ist die beste Marmelade seines Lebens.",
+     "ar": "فالدار كلا الخبز بالكونفيتر. كانت أحسن كونفيتر فحياتو."
+    },
+    {
+     "start": 90.92,
+     "end": 98.89,
+     "de": "Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
+     "ar": "نهار الحد جلس فكتبخانتها. المرا الكبيرة قالت: نتا كتشبه لراجلي."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "das-fenster",
+   "title_de": "Das Fenster im dritten Stock",
+   "title_ar": "الشرجم ديال الطابق التالت",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "duration_s": 104.2,
+   "video": "assets/film/das-fenster.mp4",
+   "cover": "assets/img/stories/das-fenster.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock. Jeden Tag sitzt sie am Fenster und schaut auf die Straße. Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt. Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück. Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer. Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe. Meine Mutter sagt, du bist krank. Die Suppe ist warm. In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie. Emre schaut aus dem Fenster: Dein Fenster geht nicht auf. Es ist kaputt. Seit fünf Jahren, sagt sie. Ich habe keine Kraft mehr. Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es. Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel. Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
+   "translation_ar": "مدام ألبرخت عندها ثمانين عام وساكنة ففرانكفورت فالطابق التالت. كل نهار كتقعد حدّ الشرجم وكتشوف للزنقة. فالدار ساكنة عائلة جديدة. أمره الصغير عندو تسع سنين. كل صباح كيمشي للمدرسة وكيسلّم بالإيد لفوق. وهي كترد ليه. فالشتا، مدام ألبرخت مرّضات. تلاتة ديال الأيام والشرجم خاوي. النهار الرابع، طقّ الباب. أمره واقف تما بسلطانية ديال الحريرة. قال: مّي قالت ليا راك مرّيضة. الحريرة سخونة. فالدار معلّقة تصويرة قديمة. قالت: هادا راجلي. أمره شاف من الشرجم: الشرجم ديالك ما كيتحلش. خاسر. قالت: من خمس سنين. ما بقاتش عندي القوة. نهار السبت جا بّات أمره بصندوق ديال الأدوات. خدم جوج سوايع. من بعد قال: جرّبي. مدام ألبرخت حلّات الشرجم. الهوا النقي دخل. سمعات الطوموبيلات والطيور. فالصيف قالت بصوت عالي: صباح الخير، أمره! وهو صيّط: صباح الخير، مدام ألبرخت!",
+   "vocab": [
+    {
+     "de": "der Stock",
+     "ar": "الطابق",
+     "pl": "die Stockwerke",
+     "ex": "Sie wohnt im dritten Stock.",
+     "exAr": "ساكنة فالطابق التالت."
+    },
+    {
+     "de": "winken",
+     "ar": "يسلّم بالإيد / يلوّح",
+     "pl": "",
+     "ex": "Der Junge winkt jeden Morgen.",
+     "exAr": "الولد كيسلّم بالإيد كل صباح."
+    },
+    {
+     "de": "krank",
+     "ar": "مرّيض",
+     "pl": "",
+     "ex": "Sie war drei Tage krank.",
+     "exAr": "كانت مرّيضة تلاتة ديال الأيام."
+    },
+    {
+     "de": "die Suppe",
+     "ar": "الحريرة",
+     "pl": "die Suppen",
+     "ex": "Die Suppe ist noch warm.",
+     "exAr": "الحريرة مازال سخونة."
+    },
+    {
+     "de": "kaputt",
+     "ar": "خاسر",
+     "pl": "",
+     "ex": "Das Fenster ist kaputt.",
+     "exAr": "الشرجم خاسر."
+    },
+    {
+     "de": "reparieren",
+     "ar": "يصلح",
+     "pl": "",
+     "ex": "Er repariert das Fenster am Samstag.",
+     "exAr": "كيصلح الشرجم نهار السبت."
+    },
+    {
+     "de": "die Kraft",
+     "ar": "القوة",
+     "pl": "die Kräfte",
+     "ex": "Ich habe keine Kraft mehr.",
+     "exAr": "ما بقاتش عندي القوة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 8.67,
+     "de": "Frau Albrecht ist achtzig und wohnt in Frankfurt im dritten Stock.",
+     "ar": "مدام ألبرخت عندها ثمانين عام وساكنة ففرانكفورت فالطابق التالت."
+    },
+    {
+     "start": 8.97,
+     "end": 13.77,
+     "de": "Jeden Tag sitzt sie am Fenster und schaut auf die Straße.",
+     "ar": "كل نهار كتقعد حدّ الشرجم وكتشوف للزنقة."
+    },
+    {
+     "start": 14.07,
+     "end": 21.51,
+     "de": "Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt.",
+     "ar": "فالدار ساكنة عائلة جديدة. أمره الصغير عندو تسع سنين."
+    },
+    {
+     "start": 21.81,
+     "end": 28.77,
+     "de": "Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück.",
+     "ar": "كل صباح كيمشي للمدرسة وكيسلّم بالإيد لفوق. وهي كترد ليه."
+    },
+    {
+     "start": 29.07,
+     "end": 36.06,
+     "de": "Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer.",
+     "ar": "فالشتا، مدام ألبرخت مرّضات. تلاتة ديال الأيام والشرجم خاوي."
+    },
+    {
+     "start": 36.36,
+     "end": 42.81,
+     "de": "Am vierten Tag klingelt es. Emre steht da mit einer Schüssel Suppe.",
+     "ar": "النهار الرابع، طقّ الباب. أمره واقف تما بسلطانية ديال الحريرة."
+    },
+    {
+     "start": 43.11,
+     "end": 49.04,
+     "de": "Meine Mutter sagt, du bist krank. Die Suppe ist warm.",
+     "ar": "قال: مّي قالت ليا راك مرّيضة. الحريرة سخونة."
+    },
+    {
+     "start": 49.34,
+     "end": 55.87,
+     "de": "In der Wohnung hängt ein altes Foto. Das ist mein Mann, sagt sie.",
+     "ar": "فالدار معلّقة تصويرة قديمة. قالت: هادا راجلي."
+    },
+    {
+     "start": 56.17,
+     "end": 63.06,
+     "de": "Emre schaut aus dem Fenster: Dein Fenster geht nicht auf. Es ist kaputt.",
+     "ar": "أمره شاف من الشرجم: الشرجم ديالك ما كيتحلش. خاسر."
+    },
+    {
+     "start": 63.36,
+     "end": 69.5,
+     "de": "Seit fünf Jahren, sagt sie. Ich habe keine Kraft mehr.",
+     "ar": "قالت: من خمس سنين. ما بقاتش عندي القوة."
+    },
+    {
+     "start": 69.8,
+     "end": 81.58,
+     "de": "Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es.",
+     "ar": "نهار السبت جا بّات أمره بصندوق ديال الأدوات. خدم جوج سوايع. من بعد قال: جرّبي."
+    },
+    {
+     "start": 81.88,
+     "end": 91.65,
+     "de": "Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel.",
+     "ar": "مدام ألبرخت حلّات الشرجم. الهوا النقي دخل. سمعات الطوموبيلات والطيور."
+    },
+    {
+     "start": 91.95,
+     "end": 101.24,
+     "de": "Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
+     "ar": "فالصيف قالت بصوت عالي: صباح الخير، أمره! وهو صيّط: صباح الخير، مدام ألبرخت!"
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
+   }
+  },
+  {
+   "id": "die-torte",
+   "title_de": "Die Torte für Frau Sahin",
+   "title_ar": "التورتة ديال مدام شاهين",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "duration_s": 104.7,
+   "video": "assets/film/die-torte.mp4",
+   "cover": "assets/img/stories/die-torte.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig. Lea muss am Samstag arbeiten. Kannst du die Torte abholen? Die Konditorei ist in der Nähe. Du musst nur den Karton tragen. Jonas nimmt die Straßenbahn. Der Karton ist groß und schwer. An der Haltestelle steigt er aus. Der Karton bleibt in der Straßenbahn. Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt! Die Bahn hält. Der Karton ist da. Aber die Torte ist halb auf einer Seite. Er ruft die Konditorei an. Um sechs? Unmöglich, sagt die Frau. Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung. Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin. Sie arbeiten zusammen. Um halb sechs steht eine neue Torte auf dem Tisch. Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe. Nächste Woche bringst du die Nachbarin mit, sagt sie. Jonas sagt: Sehr gern.",
+   "translation_ar": "يوناس ساكن ففيينا. مّو ديال لييا عندها عيد ميلاد وغادي تولّي ستين. لييا خاصها تخدم نهار السبت. قالت: واش تقدر تجيب التورتة؟ الحلوة قريبة. غير خاصك تحمل الكارطونة. يوناس ركب فالترامواي. الكارطونة كبيرة وثقيلة. فالمحطة هبط. الكارطونة بقات فالترامواي. جرى جوج محطات مورا الترامواي وكيصيّط: وقف! الترامواي وقف. الكارطونة كاينة. ولكن التورتة نصها طايح على جنب. عيّط للحلوة. المرا قالت: مع الستة؟ مستحيل. عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة. تما طقّات الجارة. مدام كوفالسكي عندها تسعين عام وخدمت أربعين عام فالحلويات. خدمو بجوج. مع الخمسة والنص، كاينة تورتة جديدة فالطابلة. فالحفلة قالت مدام شاهين: هاد التورتة أحسن واحدة كليتها فحياتي. قالت: السيمانة الجاية جيب معاك الجارة. ويوناس قال: بكل سرور.",
+   "vocab": [
+    {
+     "de": "die Torte",
+     "ar": "التورتة",
+     "pl": "die Torten",
+     "ex": "Die Torte ist für sechzig Personen.",
+     "exAr": "التورتة لستين واحد."
+    },
+    {
+     "de": "der Karton",
+     "ar": "الكارطونة",
+     "pl": "die Kartons",
+     "ex": "Der Karton ist groß und schwer.",
+     "exAr": "الكارطونة كبيرة وثقيلة."
+    },
+    {
+     "de": "die Haltestelle",
+     "ar": "المحطة",
+     "pl": "die Haltestellen",
+     "ex": "Er steigt an der Haltestelle aus.",
+     "exAr": "هبط فالمحطة."
+    },
+    {
+     "de": "rennen",
+     "ar": "يجري",
+     "pl": "",
+     "ex": "Er rennt hinter der Bahn her.",
+     "exAr": "جرى مورا الترامواي."
+    },
+    {
+     "de": "der Kühlschrank",
+     "ar": "الفريجيدير",
+     "pl": "die Kühlschränke",
+     "ex": "Im Kühlschrank sind Eier und Butter.",
+     "exAr": "فالفريجيدير كاين البيض والزبدة."
+    },
+    {
+     "de": "die Nachbarin",
+     "ar": "الجارة",
+     "pl": "die Nachbarinnen",
+     "ex": "Die Nachbarin hilft ihm.",
+     "exAr": "الجارة عاوناتو."
+    },
+    {
+     "de": "helfen",
+     "ar": "يعاون",
+     "pl": "",
+     "ex": "Sie hilft ihm mit dem Kuchen.",
+     "exAr": "عاوناتو فالحلوة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.2,
+     "end": 10.64,
+     "de": "Jonas wohnt in Wien. Leas Mutter hat Geburtstag und wird sechzig.",
+     "ar": "يوناس ساكن ففيينا. مّو ديال لييا عندها عيد ميلاد وغادي تولّي ستين."
+    },
+    {
+     "start": 10.94,
+     "end": 17.32,
+     "de": "Lea muss am Samstag arbeiten. Kannst du die Torte abholen?",
+     "ar": "لييا خاصها تخدم نهار السبت. قالت: واش تقدر تجيب التورتة؟"
+    },
+    {
+     "start": 17.62,
+     "end": 24.08,
+     "de": "Die Konditorei ist in der Nähe. Du musst nur den Karton tragen.",
+     "ar": "الحلوة قريبة. غير خاصك تحمل الكارطونة."
+    },
+    {
+     "start": 24.38,
+     "end": 31.05,
+     "de": "Jonas nimmt die Straßenbahn. Der Karton ist groß und schwer.",
+     "ar": "يوناس ركب فالترامواي. الكارطونة كبيرة وثقيلة."
+    },
+    {
+     "start": 31.35,
+     "end": 38.22,
+     "de": "An der Haltestelle steigt er aus. Der Karton bleibt in der Straßenbahn.",
+     "ar": "فالمحطة هبط. الكارطونة بقات فالترامواي."
+    },
+    {
+     "start": 38.52,
+     "end": 44.4,
+     "de": "Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt!",
+     "ar": "جرى جوج محطات مورا الترامواي وكيصيّط: وقف!"
+    },
+    {
+     "start": 44.7,
+     "end": 53.14,
+     "de": "Die Bahn hält. Der Karton ist da. Aber die Torte ist halb auf einer Seite.",
+     "ar": "الترامواي وقف. الكارطونة كاينة. ولكن التورتة نصها طايح على جنب."
+    },
+    {
+     "start": 53.44,
+     "end": 61.56,
+     "de": "Er ruft die Konditorei an. Um sechs? Unmöglich, sagt die Frau.",
+     "ar": "عيّط للحلوة. المرا قالت: مع الستة؟ مستحيل."
+    },
+    {
+     "start": 61.86,
+     "end": 70.33,
+     "de": "Er hat Mehl, Eier, Butter und Erdbeeren. Aber er hat keine Zeit und keine Ahnung.",
+     "ar": "عندو الدقيق، البيض، الزبدة والفراولة. ولكن ما عندوش الوقت ولا الفكرة."
+    },
+    {
+     "start": 70.63,
+     "end": 79.15,
+     "de": "Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin.",
+     "ar": "تما طقّات الجارة. مدام كوفالسكي عندها تسعين عام وخدمت أربعين عام فالحلويات."
+    },
+    {
+     "start": 79.45,
+     "end": 86.62,
+     "de": "Sie arbeiten zusammen. Um halb sechs steht eine neue Torte auf dem Tisch.",
+     "ar": "خدمو بجوج. مع الخمسة والنص، كاينة تورتة جديدة فالطابلة."
+    },
+    {
+     "start": 86.92,
+     "end": 93.88,
+     "de": "Bei der Feier sagt Frau Sahin: Diese Torte ist die beste, die ich je gegessen habe.",
+     "ar": "فالحفلة قالت مدام شاهين: هاد التورتة أحسن واحدة كليتها فحياتي."
+    },
+    {
+     "start": 94.18,
+     "end": 101.7,
+     "de": "Nächste Woche bringst du die Nachbarin mit, sagt sie. Jonas sagt: Sehr gern.",
+     "ar": "قالت: السيمانة الجاية جيب معاك الجارة. ويوناس قال: بكل سرور."
+    }
+   ],
+   "credits": {
+    "story": "Almaniti (original)",
+    "illustrations": "AI-generated for Almaniti",
+    "narration": "Microsoft neural voice de-DE-KatjaNeural",
+    "music": "Almaniti (synthesised pad)"
    }
   }
  ]
