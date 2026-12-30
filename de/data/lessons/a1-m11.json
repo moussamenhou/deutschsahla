@@ -9,7 +9,7 @@
    "goals": [
     "تبني الماضي مع haben",
     "تعرف Partizip II للأفعال العادية",
-    "تحكي عن نهار كامل في الماضي"
+    "تتحدث عن يوم كامل في الماضي"
    ],
    "vocab": [
     {
@@ -286,7 +286,7 @@
      "ar": "ياكل",
      "pl": "",
      "ex": "Wir haben Fisch gegessen.",
-     "exAr": "كلينا الحوت."
+     "exAr": "أكلنا السمك."
     },
     {
      "de": "trinken",
@@ -304,7 +304,7 @@
     }
    ],
    "grammar": {
-    "title": "sein ولا haben؟",
+    "title": "sein أم haben؟",
     "body": "أفعال الحركة والتغيير (gehen, fahren, kommen, bleiben) تأخذ sein. والباقي يأخذ haben.",
     "table": {
      "cols": [
@@ -371,7 +371,7 @@
     {
      "who": "Youssef",
      "de": "Wir haben den Hafen gesehen und Fisch gegessen.",
-     "ar": "شفنا الميناء وكلينا الحوت."
+     "ar": "رأينا الميناء وأكلنا السمك."
     },
     {
      "who": "Anna",
@@ -430,7 +430,7 @@
      "q": "اسمع واختر: كيف ذهبوا؟",
      "say": "Wir sind mit dem Zug gefahren.",
      "opts": [
-      "بالطوموبيل",
+      "بالسيارة",
       "بالطرين",
       "بالباص"
      ],

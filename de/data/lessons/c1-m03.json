@@ -52,7 +52,7 @@
      "ar": "النتيجة، التبعة",
      "pl": "die Konsequenzen",
      "ex": "Die Konsequenzen wären vermeidbar gewesen.",
-     "exAr": "التبعات كانو قابلين للتجنب."
+     "exAr": "كانت التبعات قابلة للتجنب."
     },
     {
      "de": "vermeidbar",
@@ -491,7 +491,7 @@
       "Sie könnten uns informieren."
      ],
      "a": 0,
-     "why": "hätte + Infinitiv + können = كانو قدرو وما داروش."
+     "why": "hätte + Infinitiv + können = كانوا قادرين ولم يفعلوا."
     }
    ]
   }

@@ -31,7 +31,7 @@
      "ar": "مع أن، حيث",
      "pl": "",
      "ex": "Die Zahlen stiegen, wobei die Fallzahlen sanken.",
-     "exAr": "الأرقام طلعات، حيث عدد الحالات نقص."
+     "exAr": "ارتفعت الأرقام، حيث نقص عدد الحالات."
     },
     {
      "de": "insofern als",
@@ -201,7 +201,7 @@
      "q": "اسمع: ما الشرط ليبدأ المشروع؟",
      "say": "Sofern die Mittel bis Ende April bewilligt werden und die Genehmigung vorliegt, beginnt das Projekt im Mai. Andernfalls verschiebt sich der Start um ein Quartal, wobei die Kosten dadurch nicht steigen.",
      "opts": [
-      "الموارد والترخيص بجوج قبل نهاية أبريل",
+      "الموارد والترخيص كلاهما قبل نهاية أبريل",
       "فقط الترخيص",
       "لا يوجد شرط"
      ],

@@ -70,7 +70,7 @@
     }
    ],
    "grammar": {
-    "title": "Perfekt: haben ولا sein؟",
+    "title": "Perfekt: haben أم sein؟",
     "body": "Perfekt = haben/sein + Partizip II في الآخر. وتستعمل sein مع الأفعال التي تعني حركة من مكان إلى مكان (fahren, gehen, kommen) أو تغيراً في الحالة (aufstehen, einschlafen). والباقي يأخذ haben.",
     "table": {
      "cols": [
@@ -110,7 +110,7 @@
     "examples": [
      {
       "de": "Ich bin am Samstag nach Bonn gefahren.",
-      "ar": "مشيت لبون نهار السبت."
+      "ar": "ذهبت إلى بون يوم السبت."
      },
      {
       "de": "Wir haben einen Kuchen gemacht.",

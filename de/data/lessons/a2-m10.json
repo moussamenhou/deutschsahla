@@ -52,7 +52,7 @@
      "ar": "يكون لذيذاً (في الطعام)",
      "pl": "",
      "ex": "Der Kuchen schmeckt den Kindern.",
-     "exAr": "الغاتو بنين عند الدراري."
+     "exAr": "الكعكة لذيذة عند الأولاد."
     },
     {
      "de": "passen",
@@ -209,9 +209,9 @@
      "type": "mcq",
      "q": "«Der Kuchen schmeckt mir.» يعني:",
      "opts": [
-      "الغاتو بنين عندي",
+      "الكعكة لذيذة عندي",
       "كعكتي",
-      "الغاتو غالي"
+      "الكعكة غالية"
      ],
      "a": 0,
      "why": ""
@@ -246,7 +246,7 @@
    "de": "Einladungen: zusagen und absagen",
    "minutes": 17,
    "goals": [
-    "تقبل ولا تعتذر على دعوة بجمل مؤدبة",
+    "تقبل أو تعتذر على دعوة بجمل مؤدبة",
     "تستعمل sich freuen auf / über بالصحيح",
     "تكتب دعوة قصيرة لصاحبك"
    ],
@@ -291,7 +291,7 @@
      "ar": "الحفلة",
      "pl": "die Feiern",
      "ex": "Die Feier ist am Samstag.",
-     "exAr": "الحفلة نهار السبت."
+     "exAr": "الحفلة يوم السبت."
     },
     {
      "de": "der Gastgeber",
@@ -302,7 +302,7 @@
     },
     {
      "de": "mitbringen",
-     "ar": "يجيب معاه",
+     "ar": "يجلب معه",
      "pl": "",
      "ex": "Ich bringe einen Salat mit.",
      "exAr": "سأحضر معي سلطة."
@@ -361,7 +361,7 @@
     {
      "who": "Youssef",
      "de": "Sehr gern! Ich freue mich auf die Feier. Wann fängt sie an?",
-     "ar": "بكل سرور! متشوق للحفلة. إيمتى كتبدا؟"
+     "ar": "بكل سرور! متشوق للحفلة. متى تبدأ؟"
     },
     {
      "who": "Samira",

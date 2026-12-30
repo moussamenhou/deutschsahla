@@ -63,7 +63,7 @@
     },
     {
      "de": "die Rückerstattung",
-     "ar": "إرجاع الفلوس",
+     "ar": "إرجاع النقود",
      "pl": "die Rückerstattungen",
      "ex": "Ich möchte eine Rückerstattung.",
      "exAr": "أريد استرداد المال."
@@ -104,7 +104,7 @@
      },
      {
       "de": "Ich habe die Rechnung verloren. Deshalb habe ich keine Garantie.",
-      "ar": "ضيّعت الفاتورة. لهذا ما عنديش الضمان."
+      "ar": "ضيّعت الفاتورة. لهذا ليس عندي الضمان."
      }
     ]
    },
@@ -122,7 +122,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier ist er. Auf das Gerät gibt es doch zwei Jahre Garantie, oder?",
-     "ar": "إيه، ها هو. الجهاز لديه عامين ضمان، صح؟"
+     "ar": "نعم، ها هو. الجهاز لديه ضمان عامين، صح؟"
     },
     {
      "who": "Frau Baumann",
@@ -177,7 +177,7 @@
     },
     {
      "type": "order",
-     "q": "رتّب: ضيّعت الفاتورة، لهذا ما عنديش الضمان.",
+     "q": "رتّب: ضيّعت الفاتورة، لهذا ليس عندي الضمان.",
      "a": "Ich habe die Rechnung verloren, deshalb habe ich keine Garantie.",
      "why": "deshalb + فعل + فاعل."
     },
@@ -188,7 +188,7 @@
      "opts": [
       "من يومين إلى ثلاثة أيام",
       "من ثلاثة إلى خمسة أيام",
-      "سيمانة"
+      "أسبوع"
      ],
      "a": 1,
      "why": "drei bis fünf = من 3 حتى 5."
@@ -200,7 +200,7 @@
      "q": "«umtauschen» يعني:",
      "opts": [
       "يبدّل السلعة",
-      "يرجّع الفلوس",
+      "يرجّع النقود",
       "يشري"
      ],
      "a": 0,
@@ -271,10 +271,10 @@
     },
     {
      "de": "das Paket",
-     "ar": "الكولية",
+     "ar": "الحقيبة",
      "pl": "die Pakete",
      "ex": "Das Paket ist heute angekommen.",
-     "exAr": "الكولية وصلت اليوم."
+     "exAr": "الحقيبة وصلت اليوم."
     },
     {
      "de": "die Adresse",
@@ -380,7 +380,7 @@
      "opts": [
       "الحقيبة ستوصل غداً",
       "أنا سأوصل الحقيبة غداً",
-      "الكولية وصلت غدا"
+      "الحقيبة وصلت غداً"
      ],
      "a": 0,
      "why": "… تصل دون أن نقول من."

@@ -45,7 +45,7 @@
      "ar": "يعلم (بـ X)",
      "pl": "",
      "ex": "Kreuzen Sie a, b oder c an.",
-     "exAr": "علّم a ولا b ولا c."
+     "exAr": "علّم a أو b أو c."
     },
     {
      "de": "richtig",
@@ -361,7 +361,7 @@
     {
      "who": "Samira",
      "de": "Und die Anrede? «Hallo Thomas» oder «Lieber Thomas»?",
-     "ar": "والتحية؟ «Hallo Thomas» ولا «Lieber Thomas»؟"
+     "ar": "والتحية؟ «Hallo Thomas» أم «Lieber Thomas»؟"
     },
     {
      "who": "Youssef",

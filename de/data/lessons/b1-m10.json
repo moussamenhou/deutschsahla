@@ -42,7 +42,7 @@
     },
     {
      "de": "abheben",
-     "ar": "يسحب فلوس",
+     "ar": "يسحب نقوداً",
      "pl": "",
      "ex": "Ich hebe am Automaten Geld ab.",
      "exAr": "أسحب المال من الآلة."
@@ -230,9 +230,9 @@
      "type": "mcq",
      "q": "ماذا يعني abheben؟",
      "opts": [
-      "يسحب فلوس",
-      "يحول فلوس",
-      "يودع فلوس"
+      "يسحب نقوداً",
+      "يحول نقوداً",
+      "يودع نقوداً"
      ],
      "a": 0,
      "why": "abheben = يسحب من الحساب."
@@ -255,7 +255,7 @@
      "ar": "الفاتورة",
      "pl": "die Rechnungen",
      "ex": "Die Rechnung ist am Freitag fällig.",
-     "exAr": "الفاتورة مستحقة نهار الجمعة."
+     "exAr": "الفاتورة مستحقة يوم الجمعة."
     },
     {
      "de": "fällig",
@@ -321,7 +321,7 @@
       [
        "während",
        "خلال / بينما",
-       "+ Genitiv ولا جملة",
+       "+ Genitiv أو جملة",
        "Während der Probezeit kann man kündigen."
       ],
       [

@@ -193,14 +193,14 @@
     },
     {
      "type": "mcq",
-     "q": "Im Reiseführer steht, dass das Museum montags geschlossen ist. — إيمتى مسدود المتحف؟",
+     "q": "Im Reiseführer steht, dass das Museum montags geschlossen ist. — متى يكون المتحف مغلقاً؟",
      "opts": [
       "الاثنين",
       "الأحد",
       "الجمعة"
      ],
      "a": 0,
-     "why": "montags = كل نهار الاثنين."
+     "why": "montags = كل يوم اثنين."
     }
    ],
    "quiz": [
@@ -342,7 +342,7 @@
      },
      {
       "de": "Nachdem ich die Buchung storniert hatte, bekam ich das Geld zurück.",
-      "ar": "من بعد ما لغيت الحجز، رجعو ليا الفلوس."
+      "ar": "بعد أن ألغيت الحجز، أرجعوا لي النقود."
      }
     ]
    },
@@ -360,7 +360,7 @@
     {
      "who": "Youssef",
      "de": "Ja, hier. Nachdem ich in Köln angekommen war, bin ich direkt zu Ihnen gekommen.",
-     "ar": "إيه، ها هي. من بعد ما وصلت لكولونيا، جيت ديريكت لعندكم."
+     "ar": "نعم، ها هي. بعد أن وصلت إلى كولونيا، جئت مباشرة إليكم."
     },
     {
      "who": "Frau Roth",

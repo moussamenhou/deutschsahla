@@ -143,7 +143,7 @@
    "exercises": [
     {
      "type": "mcq",
-     "q": "Bewerbungen für den Ausbildungsplatz bitte bis zum 15. März an den Betrieb schicken. Ein Praktikum vorher ist erwünscht. — إيمتى آخر أجل للترشيح؟",
+     "q": "Bewerbungen für den Ausbildungsplatz bitte bis zum 15. März an den Betrieb schicken. Ein Praktikum vorher ist erwünscht. — متى آخر أجل للترشيح؟",
      "opts": [
       "15 مارس",
       "15 ماي",
@@ -303,7 +303,7 @@
     }
    ],
    "grammar": {
-    "title": "damit ولا um … zu؟",
+    "title": "damit أم um … zu؟",
     "body": "إذا كان الفاعل واحداً في الجملتين، نستعمل um … zu + Infinitiv. وإذا كان الفاعل مختلفاً، نستعمل damit + جملة ثانوية. والفعل في جملة damit يذهب إلى آخرها.",
     "table": {
      "cols": [

@@ -370,7 +370,7 @@
     {
      "who": "Youssef",
      "de": "Am Samstag ja, aber am Sonntag nicht.",
-     "ar": "نهار السبت إيه، ولكن نهار الأحد لا."
+     "ar": "يوم السبت نعم، ولكن يوم الأحد لا."
     }
    ],
    "exercises": [
@@ -378,7 +378,7 @@
      "type": "mcq",
      "q": "«Wir suchen eine Verkäuferin. Sie arbeiten im Team und sind flexibel.» ما الذي يطلبونه؟",
      "opts": [
-      "الخدمة بوحدك",
+      "العمل وحدك",
       "العمل ففريق والمرونة",
       "السفر كثيراً"
      ],

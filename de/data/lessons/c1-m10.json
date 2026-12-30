@@ -161,7 +161,7 @@
      "type": "mcq",
      "q": "اقرأ هذا المحضر: «Protokoll der Sitzung der Studienkommission vom 12. Juni. Anwesend: Frau Prof. Adler (Vorsitz), Herr Dr. Berg, Frau Cicek, Herr Demir. Entschuldigt: Frau Ebert. Der Vorsitz eröffnet die Sitzung um 14:05 Uhr und stellt die Beschlussfähigkeit fest. Punkt 2: Herr Dr. Berg berichtet über die Ergebnisse der Umfrage; die Rücklaufquote lag bei 34 Prozent. Es wird vermerkt, dass eine zweite Erhebung nötig ist. Punkt 3: Die Kommission beschließt mit vier von vier Stimmen, die Frist für die Abgabe der Abschlussarbeiten um zwei Wochen zu verlängern. Punkt 4: Die Beratung über die neue Prüfungsordnung wird auf die nächste Sitzung vertagt. Die Sitzung wird um 15:40 Uhr geschlossen.» — ماذا تقرر في النقطة 3؟",
      "opts": [
-      "تمديد أجل إيداع البحوث بجوج أسابيع",
+      "تمديد أجل إيداع البحوث أسبوعين",
       "إلغاء الامتحانات",
       "تأجيل كل شيء"
      ],
@@ -201,7 +201,7 @@
      "q": "اسمع: ماذا تقرر؟",
      "say": "Die Kommission beschließt mit vier von vier Stimmen, die Frist um zwei Wochen zu verlängern. Die Beratung über die Prüfungsordnung wird vertagt. Die nächste Sitzung findet am dritten Juli statt.",
      "opts": [
-      "تمديد الأجل بجوج أسابيع وتأجيل مناقشة النظام",
+      "تمديد الأجل أسبوعين وتأجيل مناقشة النظام",
       "رفض التمديد",
       "إلغاء الاجتماع"
      ],

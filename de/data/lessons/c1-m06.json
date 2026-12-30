@@ -101,7 +101,7 @@
       ],
       [
        "erweitertes Attribut",
-       "معطيات زايدة",
+       "معطيات زائدة",
        "die im März beschlossene neue Fassung"
       ],
       [
@@ -141,7 +141,7 @@
     {
      "who": "Gutachterin",
      "de": "Ja, oder in zwei Sätze: Die Behörde hat alle Unterlagen geprüft. Danach traf sie ihre Entscheidung.",
-     "ar": "إيه، ولا فجوج جمل: الإدارة راجعت جميع الوثائق. من بعد خدات قرارها."
+     "ar": "نعم، أو في جملتين: الإدارة راجعت جميع الوثائق. بعد ذلك اتخذت قرارها."
     },
     {
      "who": "Youssef",
@@ -176,7 +176,7 @@
      "q": "ما الفرق بين «die zu prüfenden Anträge» و«die geprüften Anträge»؟",
      "opts": [
       "الأولى يجب أن تُفحص، والثانية فُحصت",
-      "بجوج نفس المعنى",
+      "كلاهما نفس المعنى",
       "الأولى فُحصت، والثانية يجب أن تُفحص"
      ],
      "a": 0,

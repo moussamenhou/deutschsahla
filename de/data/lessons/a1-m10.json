@@ -412,7 +412,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: إيمتى الموعد؟",
+     "q": "اسمع واختر: متى الموعد؟",
      "say": "Morgen um neun Uhr ist noch frei.",
      "opts": [
       "غدا 19:00",

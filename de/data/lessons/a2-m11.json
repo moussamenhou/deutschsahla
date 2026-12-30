@@ -14,7 +14,7 @@
    "vocab": [
     {
      "de": "der Müll",
-     "ar": "الزبل",
+     "ar": "النفايات",
      "pl": "",
      "ex": "Der Müll wird am Montag abgeholt.",
      "exAr": "تُجمع النفايات يوم الاثنين."
@@ -178,7 +178,7 @@
      "type": "fill",
      "q": "Wirf die Batterien nicht in den ___ ! (Müll / Umwelt)",
      "a": "Müll",
-     "why": "in den Müll = في الزبل."
+     "why": "in den Müll = في النفايات."
     },
     {
      "type": "order",

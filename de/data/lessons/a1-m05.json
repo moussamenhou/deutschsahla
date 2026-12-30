@@ -236,7 +236,7 @@
    "de": "Termine machen",
    "minutes": 15,
    "goals": [
-    "تحدد موعد وتأجلو ولا تلغيه",
+    "تحدد موعداً وتؤجله أو تلغيه",
     "تستعمل können و müssen",
     "تعتذر على التأخير"
    ],
@@ -341,7 +341,7 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich habe einen Termin am Donnerstag.",
-     "ar": "يوم سعيد، عندي موعد نهار الخميس."
+     "ar": "يوم سعيد، عندي موعد يوم الخميس."
     },
     {
      "who": "Sekretärin",

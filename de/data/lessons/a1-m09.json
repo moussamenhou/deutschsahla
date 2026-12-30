@@ -281,7 +281,7 @@
      "ar": "المقابلة/الحوار",
      "pl": "die Gespräche",
      "ex": "Das Gespräch ist am Dienstag.",
-     "exAr": "المقابلة نهار الثلاثاء."
+     "exAr": "المقابلة يوم الثلاثاء."
     },
     {
      "de": "sich vorstellen",
@@ -412,7 +412,7 @@
     },
     {
      "type": "listen",
-     "q": "سمع واختار: إيمتى المقابلة؟",
+     "q": "اسمع واختر: متى المقابلة؟",
      "say": "Das Gespräch ist am Donnerstag um zehn Uhr.",
      "opts": [
       "الخميس 10:00",

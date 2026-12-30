@@ -28,10 +28,10 @@
     },
     {
      "de": "die Küche",
-     "ar": "الكوزينة",
+     "ar": "المطبخ",
      "pl": "die Küchen",
      "ex": "Die Küche ist neu.",
-     "exAr": "الكوزينة جديدة."
+     "exAr": "المطبخ جديد."
     },
     {
      "de": "das Bad",
@@ -117,7 +117,7 @@
     {
      "who": "Vermieter",
      "de": "Ja, die Wohnung ist frei. Sie hat 45 Quadratmeter.",
-     "ar": "إيه، الشقة خاوية. فيها 45 متر مربع."
+     "ar": "نعم، الشقة خاوية. فيها 45 متراً مربعاً."
     },
     {
      "who": "Youssef",
@@ -137,7 +137,7 @@
     {
      "who": "Vermieter",
      "de": "Ja, und die Küche ist neu.",
-     "ar": "إيه، والكوزينة جديدة."
+     "ar": "نعم، والمطبخ جديد."
     }
    ],
    "exercises": [

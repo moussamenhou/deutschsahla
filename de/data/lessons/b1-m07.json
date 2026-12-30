@@ -314,12 +314,12 @@
      "rows": [
       [
        "sowohl … als auch",
-       "بجوج (زائد)",
+       "كلاهما (زائد)",
        "Ich kaufe sowohl Obst als auch Gemüse regional."
       ],
       [
        "entweder … oder",
-       "إما … ولا",
+       "إما … أو",
        "Entweder kaufe ich neu oder gebraucht."
       ],
       [
@@ -422,7 +422,7 @@
       "falsch"
      ],
      "a": 0,
-     "why": "sowohl … als auch = بجوج."
+     "why": "sowohl … als auch = كلاهما."
     },
     {
      "type": "mcq",
@@ -446,7 +446,7 @@
       "je … desto"
      ],
      "a": 0,
-     "why": "بجوج فحال بعض → sowohl … als auch."
+     "why": "كلاهما معاً → sowohl … als auch."
     },
     {
      "type": "mcq",

@@ -360,7 +360,7 @@
      },
      {
       "de": "Am Montag habe ich keine Zeit.",
-      "ar": "نهار الاثنين ما عنديش الوقت."
+      "ar": "يوم الاثنين ليس عندي وقت."
      }
     ]
    },
@@ -427,9 +427,9 @@
     },
     {
      "type": "fill",
-     "q": "___ Montag habe ich einen Termin. (فنهار الاثنين)",
+     "q": "___ Montag habe ich einen Termin. (فيوم الاثنين)",
      "a": "Am",
-     "why": "am + النهار."
+     "why": "am + اليوم."
     },
     {
      "type": "order",
@@ -475,7 +475,7 @@
     },
     {
      "type": "mcq",
-     "q": "„Ich habe ___ Zeit.“ (ما عنديش الوقت)",
+     "q": "„Ich habe ___ Zeit.“ (ليس عندي وقت)",
      "opts": [
       "kein",
       "nicht",

@@ -101,7 +101,7 @@
       ]
      ]
     },
-    "tip": "زيد bitte فآخر الجملة ولا فبدايتها: Einen Kaffee, bitte.",
+    "tip": "أضف bitte في آخر الجملة أو في بدايتها: Einen Kaffee, bitte.",
     "examples": [
      {
       "de": "Ich möchte ein Wasser, bitte.",
@@ -283,7 +283,7 @@
     },
     {
      "de": "schmecken",
-     "ar": "يكون بنين",
+     "ar": "يكون لذيذاً",
      "pl": "",
      "ex": "Das schmeckt sehr gut!",
      "exAr": "هذا لذيذ جداً!"
@@ -326,7 +326,7 @@
       ],
       [
        "Zusammen oder getrennt?",
-       "مع بعض ولا مفرقين؟"
+       "معاً أم منفصلين؟"
       ]
      ]
     },
@@ -371,7 +371,7 @@
     {
      "who": "Youssef",
      "de": "Dann nehme ich den Fisch. Danke!",
-     "ar": "إذن غاناخد الحوت. شكرا!"
+     "ar": "إذن سآخذ السمك. شكراً!"
     }
    ],
    "exercises": [
@@ -421,11 +421,11 @@
      "say": "Der Fisch ist heute sehr gut.",
      "opts": [
       "الشوربة",
-      "الحوت",
+      "السمك",
       "اللحم"
      ],
      "a": 1,
-     "why": "Fisch = الحوت."
+     "why": "Fisch = السمك."
     }
    ],
    "quiz": [
@@ -433,8 +433,8 @@
      "type": "mcq",
      "q": "„Zusammen oder getrennt?“ معناها:",
      "opts": [
-      "بارد ولا سخون",
-      "داخل ولا برا",
+      "بارد أم ساخن",
+      "داخل أم خارج",
       "معاً أم منفصلين في الحساب"
      ],
      "a": 2,
