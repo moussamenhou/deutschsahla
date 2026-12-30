@@ -1,5 +1,6 @@
 import {ICON,esc,store,toast,norm} from '../core.js';
 import * as D from '../data.js';
+import {langAr} from '../data.js';
 import {shell} from '../ui.js';
 import {addCard,hasCard,removeCard,keyOf,cardStats} from '../srs.js';
 
@@ -25,7 +26,8 @@ export async function dictPage(){
       <h1 class="h2">${d.length} كلمة${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
       <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 لتسمع.':D.getLang()==='fr'?'كل كلمة معها جنسها (le / la)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.':'كل كلمة معها جنسها (der/die/das)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.'}</p>
       <div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.6rem">
-        <a class="btn btn-sm btn-ghost" href="#/dict/quiz">${ICON.target||''} اختبار من العربية إلى الألمانية</a>
+        <a class="btn btn-sm btn-ghost" href="#/match">${ICON.cards||ICON.target||''} مطابقة الكلمات</a>
+        <a class="btn btn-sm btn-ghost" href="#/dict/quiz">${ICON.target||''} اختبار من العربية إلى ${langAr()}</a>
         <a class="btn btn-sm btn-ghost" href="#/cards">بطاقاتي (${cardStats().total})</a>
         <a class="btn btn-sm btn-ghost" href="#/cards/progress">إحصاء المفردات</a>
       </div>
@@ -33,7 +35,9 @@ export async function dictPage(){
     <div class="searchbar">${ICON.search}<input id="q" placeholder="${D.getLang()==='en'?'قلّب بالإنجليزية ولا بالعربية…':D.getLang()==='fr'?'قلّب بالفرنسية ولا بالعربية…':'قلّب بالألمانية ولا بالعربية…'}" autocomplete="off"></div>
     <div class="filters wrap" id="flv">${LEVELS.map((l,i)=>{
         const n=l==='all'?d.length:lvCount(l);
-        return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}</div>
+        return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}
+      <button data-lv="none">بلا مستوى <span class="tiny">${d.filter(w=>!w.level).length}</span></button></div>
+    <p class="tiny" style="margin:.35rem 0 0">${d.filter(w=>w.level).length} كلمة مرتبطة بالمستوى الذي تُدرَّس فيه، و${d.filter(w=>!w.level).length} كلمة في القاموس لم تُدرَّس في مستوى بعد — وهي التي تُكمل العدد ${d.length}.</p>
     <div class="filters wrap" id="fpos">${POS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-pos="${k}">${l}</button>`).join('')}</div>
     <details class="theme-fold"><summary>حسب الموضوع <span class="tiny">(اختياري)</span></summary>
       <div class="filters wrap" id="fth">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
@@ -69,7 +73,7 @@ export async function dictPage(){
       const term=norm(q.value);
       const inList=w=>openList?!!((store.s.lists[openList]||{}).words||{})[w.de]:true;
       const listFilter=w=>!openList||!onlyList||inList(w);
-      const items=d.filter(w=>(lv==='all'||w.level===lv)&&(pos==='all'||w.pos===pos)&&(theme==='all'||w.theme===theme)
+      const items=d.filter(w=>(lv==='all'||(lv==='none'?!w.level:w.level===lv))&&(pos==='all'||w.pos===pos)&&(theme==='all'||w.theme===theme)
         &&(!favOnly||isFav(w.de))&&listFilter(w)&&(!term||norm(w.de).includes(term)||String(w.ar).includes(q.value.trim())));
       cnt.textContent=`${items.length} كلمة`;
       list.innerHTML=items.length?items.slice(0,400).map(w=>{
@@ -158,7 +162,7 @@ export async function dictQuiz(){
     <div class="crumb"><a href="#/dict">القاموس</a><span class="sep">/</span><span>اختبار المفردات</span></div>
     <div class="page-head"><div class="kicker">اختبار</div>
       <h1 class="h2">${pool.length!==d.length?'من مفرداتك المفضلة':'من القاموس'}</h1>
-      <p class="lead" style="margin:0">${qs.length} أسئلة، نصفها من العربية إلى الألمانية ونصفها بالعكس. كل جواب يظهر صحيحاً أو خاطئاً فوراً.</p></div>
+      <p class="lead" style="margin:0">${qs.length} أسئلة، نصفها من العربية إلى ${langAr()} ونصفها بالعكس. كل جواب يظهر صحيحاً أو خاطئاً فوراً.</p></div>
     <div id="qz"></div>
   </div>`,{active:'dict'});
   return {html,mount:(el)=>{
@@ -180,7 +184,7 @@ export async function dictQuiz(){
       }
       const q=qs[i];
       const prompt=q.dir==='ar2de'?q.w.ar:q.w.de.replace(/^(der|die|das)\s/,'');
-      const hint=q.dir==='ar2de'?'اختر الألمانية الصحيحة':'اختر المعنى العربي';
+      const hint=q.dir==='ar2de'?`اختر ${langAr()} الصحيحة`:'اختر المعنى العربي';
       box.innerHTML=`<div class="card card-pad">
         <div class="row-between"><span class="tiny">${i+1} / ${qs.length}</span><span class="chip">${hint}</span></div>
         <div class="h3" style="margin:.5rem 0 .9rem" ${q.dir==='ar2de'?'':''}>${esc(prompt)}</div>

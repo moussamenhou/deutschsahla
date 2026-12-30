@@ -359,6 +359,8 @@ function mountRun(el, ctx) {
           state.answers[id] = ta.value; saveState(state);
           const wc = stage.querySelector('#tr-wc');
           if (wc) wc.textContent = String(ta.value.trim().split(/\s+/).filter(Boolean).length);
+          const sc = stage.querySelector('#tr-sc');
+          if (sc) sc.textContent = String(ta.value.split(/[.!?؟]+/).filter(x => x.trim().length).length);
         });
       }
       const rev = stage.querySelector('#tr-reveal');
@@ -447,6 +449,8 @@ function mountRun(el, ctx) {
   const taskHTML = (it, n, answered, shown) => {
     const val = state.answers[it.id] || '';
     const words = String(val).trim().split(/\s+/).filter(Boolean).length;
+    /* the unit the prompt is written in: a full stop, a question mark or an exclamation */
+    const sentences = String(val).split(/[.!?؟]+/).filter(x => x.trim().length).length;
     const checks = state.self[it.id] || [];
     const done = checks.filter(Boolean).length;
     const isWrite = part.type === 'write';
@@ -463,7 +467,14 @@ function mountRun(el, ctx) {
       <div class="small tr-prompt" style="white-space:pre-line;margin-top:.35rem">${esc(it.prompt || '')}</div>
       ${(it.redemittel && it.redemittel.length) ? `<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${it.redemittel.map(r => `<span class="chip">${esc(r)}</span>`).join('')}</div>` : ''}
       ${isWrite ? `<textarea class="input tr-write" data-write="${it.id}" placeholder="اكتب هنا… (${it.points ? it.points + ' نقطة' : ''})">${esc(val)}</textarea>
-        <div class="tiny" style="margin-top:.3rem">الكلمات: <b class="num" id="tr-wc">${words}</b></div>`
+        <div class="row-between tiny" style="margin-top:.3rem;gap:.5rem;flex-wrap:wrap">
+          <span>الكلمات: <b class="num" id="tr-wc">${words}</b>
+            · الجمل: <b class="num" id="tr-sc">${sentences}</b>
+            ${(function(){const m=/(\d+)\s*كلمة/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · المطلوب نحو ${m[1]} كلمة</span>`:'';})()}
+            ${(function(){const m=/(\d+)\s*(?:-|–|إلى)\s*(\d+)\s*جمل/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · ${m[1]}-${m[2]} جمل</span>`:'';})()}
+          </span>
+          <span style="color:var(--muted)">لا تصحيح آلي للنص</span>
+        </div>`
       : `<div class="listen-box" style="margin-top:.6rem"><button class="audio-btn" data-play-model="${it.id}" aria-label="اسمع النموذج">${ICON.speaker}</button>
           <div class="txt">سجّل صوتك في الهاتف، ثم استمع إلى النموذج وقارن.</div></div>`}
       ${shown ? `<div class="tr-model" style="margin-top:.7rem">
@@ -471,7 +482,8 @@ function mountRun(el, ctx) {
           <div class="de" style="white-space:pre-line;margin-top:.3rem">${esc(it.model)}</div>
           ${(it.checklist && it.checklist.length) ? `<hr class="divider">
           <div class="row-between"><div class="h4">قيّم نفسك</div><span class="tiny">غطّيت <b class="num" id="tr-self">${done}/${it.checklist.length}</b></span></div>
-          <ul class="tr-checks">${it.checklist.map((c, i) => `<li><label><input type="checkbox" data-check="${i}" ${checks[i] ? 'checked' : ''}><span>${esc(c)}</span></label></li>`).join('')}</ul>` : ''}
+          <ul class="tr-checks">${it.checklist.map((c, i) => `<li><label><input type="checkbox" data-check="${i}" ${checks[i] ? 'checked' : ''}><span>${esc(c)}</span></label></li>`).join('')}</ul>
+          <p class="tiny" style="margin:.5rem 0 0;color:var(--muted)">هذه قائمة تراجعها بنفسك: المنصة لا تحكم على الأسلوب ولا على الصياغة ولا على الإملاء. النموذج فوق هو المرجع.</p>` : ''}
         </div>`
       : `<button class="btn btn-navy btn-sm" id="tr-reveal" style="margin-top:.6rem">شاهد النموذج وقارن</button>`}
       <p class="tiny tr-over" id="tr-over" ${state.over[it.id] ? '' : 'hidden'}>الوقت المقترح لهذه المهمة سالا. كمّل عادي: التدريب ما كيوقفش.</p>

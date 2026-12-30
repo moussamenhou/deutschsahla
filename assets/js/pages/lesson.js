@@ -192,6 +192,16 @@ export default async function lessonPage(idIn){
         <div id="doneBox" hidden style="margin-top:1rem"></div>
       </section>
 
+      <div class="card card-pad" style="margin-top:1.2rem">
+        <div class="row-between" style="gap:.5rem;flex-wrap:wrap">
+          <div style="min-width:0">
+            <div class="h4">ترجم حوار هذا الدرس</div>
+            <p class="tiny" style="margin:.2rem 0 0">تكتب الجمل بالألمانية من العربية، ويُقبل ما يطابق جملة الدرس. ما تخطئ فيه يُحفظ في قائمة الأخطاء.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="#/translate/${esc(les.id)}">ابدأ الترجمة</a>
+        </div>
+      </div>
+
       <nav class="lesson-nav" aria-label="التنقل بين الدروس">
         ${prev?`<a class="btn btn-sm btn-ghost" href="#/lesson/${prev.id}">${ICON.arrowR} الدرس السابق</a>`:'<span></span>'}
         ${next?`<a class="btn btn-sm btn-navy" href="#/lesson/${next.lesson.id}">الدرس الجاي ${ICON.arrow}</a>`:`<a class="btn btn-sm btn-navy" href="#/learn/${lvl}">كمّل المسار</a>`}

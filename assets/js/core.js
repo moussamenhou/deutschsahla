@@ -13,7 +13,7 @@ export const uid=()=>Math.random().toString(36).slice(2,9);
 
 const fresh=()=>({
   v:1,profile:{name:'',level:'a1',targetDate:'',minutes:20,days:5,placement:null,startedAt:todayStr()},
-  xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},favs:{},lists:{},
+  xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},favs:{},lists:{},mistakes:{},
   daily:{date:'',done:false,score:0},plan:null,writing:{},badges:[],theme:'light',seen:{},lang:'de',checks:{},
   listen:{pace:1,level:'',kind:'mix',weak:{},recent:[],last:null,
     stats:{dict:{n:0,caught:0,total:0},ear:{n:0,caught:0,total:0}},best:{dict:0,ear:0},hist:[]}

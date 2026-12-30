@@ -10,6 +10,10 @@ const SITE=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
 export const getSite=()=>SITE;
 /* which language a level or lesson id belongs to: en-a1 -> en, fr-a1 -> fr, a1 -> de */
 export const idLang=id=>/^en-/.test(id||'')?'en':/^fr-/.test(id||'')?'fr':'de';
+/* the language of this site, named in Arabic - every page that mentions a language
+   takes it from here instead of writing «الألمانية» into the copy */
+export const langAr=(l)=>{const x=l||getLang();return x==='en'?'الإنجليزية':x==='fr'?'الفرنسية':'الألمانية';};
+export const langIn=()=>{const x=getLang();return x==='en'?'بالإنجليزية':x==='fr'?'بالفرنسية':'بالألمانية';};
 export const getLang=()=>SITE||(()=>{const l=(store.s&&store.s.lang)||'de';return (l==='en'||l==='fr')?l:'de';})();
 export function setLang(l){if(SITE)return;const v=(l==='en'||l==='fr')?l:'de';if(store.s.lang!==v){store.s.lang=v;store.save();}}
 /* Media (films, covers, story stills) stays shared at the Pages root while the data that

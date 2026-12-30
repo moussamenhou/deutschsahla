@@ -17,6 +17,8 @@ import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
 import {watchPage,watchShelf} from './pages/watch.js';
+import translatePage,{mistakesPage} from './pages/translate.js';
+import matchPage from './pages/match.js';
 import {shell} from './ui.js';
 
 /* a shell cached before the three-site split boots without ALMANITI_SITE and then
@@ -60,7 +62,10 @@ const routes=[
   [/^\/learn\/?$/,learnIndex],
   [/^\/learn\/([a-z0-9-]+)\/?$/,levelPage],
   [/^\/lesson\/([a-z0-9-]+)\/?$/,lessonPage],
+  [/^\/translate\/([a-z0-9-]+)\/?$/,translatePage],
+  [/^\/mistakes\/?$/,mistakesPage],
   [/^\/dict\/quiz\/?$/,dictQuiz],
+  [/^\/match\/?$/,matchPage],
   [/^\/dict\/?$/,dictPage],
   [/^\/cards\/?$/,cardsHub],
   [/^\/cards\/review\/?$/,reviewPage],

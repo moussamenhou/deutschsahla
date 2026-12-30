@@ -2,6 +2,7 @@ import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download
   minutesOn,minutesBetween,dailyGoal,setDailyGoal} from '../core.js';
 import {nextLesson} from './learn.js';
 import * as D from '../data.js';
+import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
 import * as SPK from '../speak.js';
@@ -148,7 +149,7 @@ export async function progressPage(){
   const shellHtml=shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">لوحة التحكم</div>
-      <h1 class="h2">${store.s.profile.name?`أهلاً ${esc(store.s.profile.name)}`:'تقدمك في الألمانية'}</h1>
+      <h1 class="h2">${store.s.profile.name?`أهلاً ${esc(store.s.profile.name)}`:`تقدمك في ${langAr()}`}</h1>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip chip-gold">${ICON[r.icon]||ICON.star} ${r.name}</span>
         <span class="chip">${store.s.xp} نقطة</span>
@@ -255,10 +256,10 @@ export async function planPage(){
       <div class="row-between"><div class="h4">مختبر السمع</div><a class="btn btn-sm btn-ghost" href="#/listen">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — والسمع هنا ليس من امتحان telc.</p>
     </div>
-    <div class="card card-pad" style="margin-top:1rem">
+    ${D.getLang()==='de'?`<div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
-      <p class="tiny" style="margin:.3rem 0 0">أربع قصص قصيرة بالألمانية بترجمة عربية ومفردات.</p>
-    </div>
+      <p class="tiny" style="margin:.3rem 0 0">قصص قصيرة بالألمانية بترجمة عربية ومفردات، كل واحدة مع فيلمها.</p>
+    </div>`:''}
     <form class="card card-pad" id="planForm">
       <label class="field"><span>اسمك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">

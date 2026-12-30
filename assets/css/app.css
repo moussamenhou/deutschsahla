@@ -648,3 +648,13 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .list-plain a{overflow-wrap:anywhere}
 /* a download button carrying a long file name must wrap inside the card, not push the page */
 .list-plain .btn{max-width:100%;white-space:normal;text-align:start;overflow-wrap:anywhere;line-height:1.5}
+/* matching: two columns of tappable cards, nothing that needs explaining */
+.mt-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem}
+.mt-col{display:grid;gap:.4rem;align-content:start}
+.mt-item{display:block;width:100%;text-align:start;padding:.55rem .6rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);font-size:.82rem;color:var(--ink);cursor:pointer;min-height:2.4rem;line-height:1.4;
+  transition:border-color .15s,background .15s}
+.mt-item:hover{border-color:var(--gold)}
+.mt-item.sel{border-color:var(--gold);background:var(--gold-soft)}
+.mt-item.done{opacity:.45;border-color:rgba(201,155,46,.5);background:rgba(201,155,46,.1);cursor:default}
+.mt-item.bad{border-color:rgba(180,60,60,.6);background:rgba(180,60,60,.08)}
