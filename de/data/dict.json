@@ -43,7 +43,7 @@
  },
  {
   "de": "der Mann",
-  "ar": "الساق",
+  "ar": "الرجل",
   "pl": "die Männer",
   "theme": "greet",
   "pos": "n"
@@ -239,7 +239,7 @@
  },
  {
   "de": "das Jahr",
-  "ar": "السن",
+  "ar": "السنة",
   "pl": "die Jahre",
   "theme": "time",
   "pos": "n"
@@ -1611,7 +1611,7 @@
  },
  {
   "de": "gesund",
-  "ar": "صحيح",
+  "ar": "سليم",
   "pl": "",
   "theme": "adj",
   "pos": "adj"
@@ -2493,7 +2493,7 @@
  },
  {
   "de": "nah",
-  "ar": "قريباً",
+  "ar": "قريب",
   "pl": "",
   "theme": "dir",
   "pos": "x"
@@ -2563,7 +2563,7 @@
  },
  {
   "de": "bis",
-  "ar": "أيضاً",
+  "ar": "حتى",
   "pl": "",
   "theme": "prep",
   "pos": "x"
@@ -5216,7 +5216,7 @@
  },
  {
   "de": "die Adresse",
-  "ar": "العنوان",
+  "ar": "العنوان (البريدي)",
   "pl": "die Adressen",
   "theme": "shop",
   "pos": "n"
@@ -6959,7 +6959,7 @@
  },
  {
   "de": "der Punkt",
-  "ar": "الدرجة",
+  "ar": "النقطة",
   "pl": "die Punkte",
   "theme": "exam",
   "pos": "n"
