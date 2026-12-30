@@ -80,6 +80,11 @@ export async function levelsView(){
   const examBy={};(e.exams||[]).forEach(x=>{(examBy[x.level]=examBy[x.level]||[]).push(x.id)});
   return c.levels.map(lv=>({...lv,examIds:examBy[lv.id]||[]}));
 }
+/* the same numbers stats() computes, written at build time by build/build_stats.py
+   so a screen that only prints counts does not fetch the dictionary, the exams and
+   every lesson file to do it */
+export const statsFile=()=>getJSON(root()+'stats.json');
+
 export async function stats(){
   const [c,d,e,pl]=await Promise.all([course(),dict(),exams(),placement()]);
   const l=await allLessons();

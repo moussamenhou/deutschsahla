@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-4225a79711'; /* seo:stamp */
+const VERSION = 'v2-e5cd3b3054'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 const LANGS = ['de', 'en', 'fr'];
 const shellName = lang => 'almaniti-shell-' + lang + '-' + VERSION;
@@ -78,7 +78,7 @@ const SHARED = [
    trainer and the audio manifest are megabytes a visitor has not asked for yet;
    they are cached the first time they are actually opened (see the fetch handler),
    which is exactly what the download page promises: offline for what you opened. */
-const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/site.json', 'data/course.json'];
+const PER_SITE = ['index.html', 'manifest.webmanifest', 'data/site.json', 'data/course.json', 'data/stats.json'];
 
 const PRECACHE = [
   './',

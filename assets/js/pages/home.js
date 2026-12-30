@@ -1,4 +1,4 @@
-import {ICON,esc,mix,loadAudioManifest} from '../core.js';
+import {ICON,esc,mix} from '../core.js';
 import {skillStrip,tabbar} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
@@ -253,16 +253,18 @@ export default async function home(){
        dictionary, exam papers, audio manifest - about 800KB that used to sit in
        front of the hero */
     const fill=()=>{
-      Promise.all([D.stats(),D.exams(),loadAudioManifest()]).then(([s2,e2,man])=>{
+      /* one small file, computed at build time from the same sources: no dictionary,
+         no exam papers, no audio manifest and no 120 lesson files on this screen */
+      D.statsFile().then(s2=>{
         const set=(k,v)=>{el.querySelectorAll(`[data-st="${k}"]`).forEach(n=>{n.textContent=v;});};
         set('lessons',s2.lessons);set('vocab',s2.vocab);set('exercises',s2.exercises);
         set('hours',Math.round(s2.minutes/60));set('words',s2.words);
-        const n=(e2.exams||[]).length;
+        const n=s2.exams||0;
         set('exams',n);
         set('examsLabel',n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
-        const lvls=[...new Set((e2.exams||[]).map(x=>String(x.level).toUpperCase()))];
+        set('audio',s2.audioFiles||0);
+        const lvls=s2.examLevels||[];
         set('examLevels',lvls.length?' ('+lvls.join(' · ')+')':'');
-        set('audio',man?Object.keys(man).length:0);
       }).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(fill,{timeout:1200});else setTimeout(fill,300);
