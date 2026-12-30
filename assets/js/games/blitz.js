@@ -50,12 +50,14 @@ export default function blitzGame(){
           const {improved,xp}=recordRound('blitz',rec);
           stage.innerHTML=resultCard({id:'blitz',score,right,total,seconds:ROUND,improved,xp,missed:rec.missed,
             extra:bestStreak>=3?`<div class="gx-strip">أطول سلسلة: <b class="num">${bestStreak}</b> صحيح متتابع</div>`:'',
-            note:right>=20?'سرعة ودقة. هذا المستوى يظهر في المحادثة.':(right>=12?'جيد. الأدوات هي التي تحتاج قليلاً من التركيز.':(latLang()==='fr'?'على راحتك قليلاً، واجعل un/une هو الأول.':'على راحتك قليلاً، واجعل der/die/das هو الأول.'))});
+            note:right>=20?'سرعة ودقة. هذا المستوى يظهر في المحادثة.':(right>=12?'جيد. الأدوات هي التي تحتاج قليلاً من التركيز.':(latLang()==='fr'?'على راحتك قليلاً، واجعل un/une هو الأول.':latLang()==='en'?'على راحتك قليلاً. اقرأ الكلمة كاملة قبل الحكم.':'على راحتك قليلاً، واجعل der/die/das هو الأول.'))});
         };
 
         const makeItem=()=>{
           const r=Math.random();
-          if(r<0.46){
+          /* an English deck carries no gender and no plural column, so those two
+             rounds are skipped there instead of drawing an empty word */
+          if(r<0.46&&nouns.length){
             const w=nextNoun();
             const good=articleOf(w);
             const others=ARTS.filter(a=>a!==good);

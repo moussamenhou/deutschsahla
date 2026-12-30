@@ -48,8 +48,8 @@ export async function examIndex(){
             ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شاهد النتيجة</a>`:''}
           </div>
         </div>`}).join('')}
-      ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' و ')}</h3><p>مستوياتها مفتوحة، ونماذج ${missing.map(l=>l.name).join(' و ')} في الطريق. وستكون الأجزاء بالشكل نفسه، بسمع أطول وكتابة بمقال.</p></div>`:''}
-      ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' و ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
+      ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' · ')}</h3><p>مستوياتها مفتوحة، ونماذج ${missing.map(l=>l.name).join(' · ')} في الطريق. وستكون الأجزاء بالشكل نفسه، بسمع أطول وكتابة بمقال.</p></div>`:''}
+      ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' · ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
     </div>
     <p class="tiny" style="margin-top:1.2rem">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
@@ -115,7 +115,7 @@ function mountExam(el,ex,run){
       h+=p.tasks.map(t=>`<div class="q-block">
         <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} نقطة</span>`:''}</div>
         <p class="small">${mix(esc(t.prompt))}</p>
-        ${p.type==='write'?`<textarea class="input" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
+        ${p.type==='write'?`<textarea class="input" dir="ltr" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
         <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
           <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>

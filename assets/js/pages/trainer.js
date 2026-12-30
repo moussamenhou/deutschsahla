@@ -363,6 +363,48 @@ function mountRun(el, ctx) {
           if (sc) sc.textContent = String(ta.value.split(/[.!?؟]+/).filter(x => x.trim().length).length);
         });
       }
+      /* recording: only if the browser really can record. No recording is ever faked. */
+      const recBtn = stage.querySelector('[data-recbtn]');
+      if (recBtn) {
+        const rid = recBtn.dataset.recbtn;
+        const stateEl = stage.querySelector(`[data-recstate="${rid}"]`);
+        const audio = stage.querySelector(`[data-recaudio="${rid}"]`);
+        let rec = null, chunks = [], url = null, t0 = 0, tickRec = null;
+        const canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+        if (!canRec) {
+          recBtn.disabled = true;
+          if (stateEl) stateEl.textContent = 'هذا المتصفح لا يسمح بالتسجيل: سجّل بصوت هاتفك ثم قارن بالنموذج.';
+        }
+        recBtn.addEventListener('click', async () => {
+          if (rec && rec.state === 'recording') {
+            rec.stop(); return;
+          }
+          try {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            chunks = []; rec = new MediaRecorder(stream);
+            rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+            rec.onstop = () => {
+              stream.getTracks().forEach(t => t.stop());
+              clearInterval(tickRec);
+              const blob = new Blob(chunks, { type: chunks[0] ? chunks[0].type : 'audio/webm' });
+              if (url) URL.revokeObjectURL(url);
+              url = URL.createObjectURL(blob);
+              if (audio) { audio.src = url; audio.hidden = false; }
+              recBtn.textContent = 'أعد التسجيل';
+              const secs = Math.round((Date.now() - t0) / 1000);
+              if (stateEl) stateEl.textContent = `سجّلت ${secs} ثانية. اسمعه وقارنه بالنموذج.`;
+            };
+            rec.start(); t0 = Date.now();
+            recBtn.textContent = 'أوقف التسجيل';
+            if (stateEl) stateEl.textContent = 'يسجّل…';
+            tickRec = setInterval(() => {
+              if (stateEl) stateEl.textContent = `يسجّل… ${Math.round((Date.now() - t0) / 1000)} ث`;
+            }, 500);
+          } catch (err) {
+            if (stateEl) stateEl.textContent = 'لم نتمكن من فتح الميكروفون. اسمح للتسجيل من إعدادات المتصفح.';
+          }
+        });
+      }
       const rev = stage.querySelector('#tr-reveal');
       if (rev) rev.addEventListener('click', () => { state.shown[id] = true; saveState(state); draw(); });
       stage.querySelectorAll('[data-check]').forEach(cb => cb.addEventListener('change', () => {
@@ -466,7 +508,7 @@ function mountRun(el, ctx) {
       <div class="h4" style="margin-top:.5rem">${esc(it.title || '')}</div>
       <div class="small tr-prompt" style="white-space:pre-line;margin-top:.35rem">${esc(it.prompt || '')}</div>
       ${(it.redemittel && it.redemittel.length) ? `<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${it.redemittel.map(r => `<span class="chip">${esc(r)}</span>`).join('')}</div>` : ''}
-      ${isWrite ? `<textarea class="input tr-write" data-write="${it.id}" placeholder="اكتب هنا… (${it.points ? it.points + ' نقطة' : ''})">${esc(val)}</textarea>
+      ${isWrite ? `<textarea class="input tr-write" dir="ltr" data-write="${it.id}" placeholder="اكتب هنا… (${it.points ? it.points + ' نقطة' : ''})">${esc(val)}</textarea>
         <div class="row-between tiny" style="margin-top:.3rem;gap:.5rem;flex-wrap:wrap">
           <span>الكلمات: <b class="num" id="tr-wc">${words}</b>
             · الجمل: <b class="num" id="tr-sc">${sentences}</b>
@@ -476,7 +518,15 @@ function mountRun(el, ctx) {
           <span style="color:var(--muted)">لا تصحيح آلي للنص</span>
         </div>`
       : `<div class="listen-box" style="margin-top:.6rem"><button class="audio-btn" data-play-model="${it.id}" aria-label="اسمع النموذج">${ICON.speaker}</button>
-          <div class="txt">سجّل صوتك في الهاتف، ثم استمع إلى النموذج وقارن.</div></div>`}
+          <div class="txt">استمع إلى النموذج، ثم قل المهمة بصوتك وقارن بنفسك.</div></div>
+        <div class="tr-rec" data-rec="${it.id}" style="margin-top:.6rem">
+          <div class="row" style="gap:.5rem;flex-wrap:wrap;align-items:center">
+            <button class="btn btn-ghost btn-sm" data-recbtn="${it.id}">سجّل صوتك</button>
+            <span class="tiny" data-recstate="${it.id}">لم تسجّل بعد</span>
+          </div>
+          <audio data-recaudio="${it.id}" controls hidden style="width:100%;margin-top:.5rem"></audio>
+          <p class="tiny" style="margin:.35rem 0 0;color:var(--muted)">التسجيل يبقى في هذا الجهاز ولا يُرسل إلى أي مكان، ولا نحكم على نطقك آلياً: تسمعه أنت وتقارنه بالنموذج.</p>
+        </div>`}
       ${shown ? `<div class="tr-model" style="margin-top:.7rem">
           <div class="tag">نموذج الجواب</div>
           <div class="de" style="white-space:pre-line;margin-top:.3rem">${esc(it.model)}</div>

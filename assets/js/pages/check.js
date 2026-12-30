@@ -112,7 +112,7 @@ function mount(el,c,rec){
           <div class="h4" style="font-size:.95rem">${esc(t.title)}</div>
           <p class="small">${esc(t.prompt)}</p>
           ${p.type==='write'
-            ?`<textarea class="input" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
+            ?`<textarea class="input" dir="ltr" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
             :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
           <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
             <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>

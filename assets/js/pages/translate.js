@@ -1,9 +1,10 @@
-/* Almaniti — الترجمة: من العربية إلى الألمانية، بجمل من حوار الدرس نفسه.
+/* Almaniti — الترجمة: من العربية إلى لغة الموقع، بجمل من حوار الدرس نفسه.
    التصحيح مطابقة مع الجملة كما كُتبت في الدرس (بعد تجاهل التشكيل وعلامات الوقف
    وحالة الأحرف)، وليس حكماً على صياغة حرة: لهذا يُعرض الجواب الصحيح دائماً. */
 import {ICON,esc,store,toast,addXp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
+import {langAr, langIn} from '../data.js';
 
 const norm=s=>String(s||'').toLowerCase()
   .replace(/ß/g,'ss').replace(/[.,!?;:„“"'’()\-–—]/g,' ')
@@ -34,7 +35,7 @@ export default async function translatePage(lessonId){
     <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span>
       <a href="#/lesson/${esc(lessonId)}">${esc(les.title)}</a><span class="sep">/</span><span>ترجمة</span></div>
     <div class="page-head"><div class="kicker">ترجمة</div>
-      <h1 class="h2">اكتب الألمانية</h1>
+      <h1 class="h2">اكتب ${langAr()}</h1>
       <p class="lead" style="margin:0">${lines.length} جمل من حوار «${esc(les.title)}». تُقبل الجملة إذا طابقت ما في الدرس، مع تجاهل الأحرف الكبيرة وعلامات الوقف. والجواب الصحيح يظهر دائماً بعد المحاولة.</p></div>
     <div id="tr-list"></div>
   </div>`,{active:'learn'});
@@ -46,7 +47,7 @@ export default async function translatePage(lessonId){
         <div class="row-between"><span class="tiny num">${i+1}/${lines.length}</span>${ln.who?`<span class="chip">${esc(ln.who)}</span>`:''}</div>
         <div class="h4" style="margin:.4rem 0 .1rem">${esc(ln.ar)}</div>
         <div class="row" style="gap:.4rem;margin-top:.5rem;flex-wrap:wrap">
-          <input class="input" data-in="${i}" placeholder="اكتب الجملة بالألمانية…" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1 1 12rem">
+          <input class="input" dir="ltr" data-in="${i}" placeholder="اكتب الجملة ${langIn()}…" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1 1 12rem">
           <button class="btn btn-primary btn-sm" data-check="${i}">تحقّق</button>
         </div>
         <div class="small" data-fb="${i}" style="margin-top:.4rem" hidden></div>
@@ -99,15 +100,22 @@ export async function mistakesPage(){
           <div class="tiny">${esc(v.ar)}</div>
           ${v.mine?`<div class="tiny" style="margin-top:.25rem">كتبت: <span class="de" style="text-decoration:line-through;text-decoration-color:rgba(180,60,60,.55)">${esc(v.mine)}</span></div>`:''}
           <div class="row" style="gap:.4rem;margin-top:.35rem;flex-wrap:wrap">
-            <input class="input" data-fix="${esc(k)}" placeholder="اكتبها صحيحة هنا…" autocomplete="off" spellcheck="false" style="flex:1 1 10rem">
+            <input class="input" dir="ltr" data-fix="${esc(k)}" placeholder="اكتبها صحيحة هنا…" autocomplete="off" spellcheck="false" style="flex:1 1 10rem">
             <button class="btn btn-ghost btn-sm" data-fixbtn="${esc(k)}">صحّح</button>
           </div>
           <div class="tiny" data-fixfb="${esc(k)}" style="margin-top:.25rem"></div>
           <div class="tiny" style="color:var(--muted-2)">${esc(v.at||'')}${v.src?` · <a href="#/lesson/${esc(v.src)}" style="color:var(--gold)">الدرس</a>`:''}</div>
         </div>`).join('')}
       </div>
-    </div>`:`<div class="card card-pad"><p class="small" style="margin:0">لا شيء هنا بعد. ابدأ بتمرين ترجمة من أي درس، وستُحفظ الجمل التي لم تطابقها.</p>
-      <a class="btn btn-primary btn-sm" style="margin-top:.6rem" href="#/learn">إلى المسار</a></div>`}
+    </div>`:`<div class="card card-pad">
+      <div class="h4" style="margin:0">القائمة فارغة</div>
+      <p class="small" style="margin:.3rem 0 .7rem">لا تصل جملة إلى هنا إلا إذا أخطأت فيها في تمرين الترجمة. جرّب واحداً، وستعود إليك الجمل التي تحتاجها.</p>
+      <div class="row" style="gap:.4rem;flex-wrap:wrap">
+        <a class="btn btn-primary btn-sm" href="#/translate/a1-m01-l1">تمرين ترجمة</a>
+        <a class="btn btn-ghost btn-sm" href="#/match">مطابقة الكلمات</a>
+        <a class="btn btn-ghost btn-sm" href="#/dict/quiz">اختبار المفردات</a>
+      </div>
+    </div>`}
   </div>`,{active:'learn'});
   return {html,mount:(el)=>{
     const b=el.querySelector('#clear');

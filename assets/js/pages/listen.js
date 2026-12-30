@@ -229,11 +229,27 @@ async function sessionPage(mode){
   return {html,mount:(el)=>mountSession(el,{idx,mode,items,level})};
 }
 
+/* the transcript control: the text shown is exactly the string the audio speaks
+   (the audio is keyed by it), and opening it is an explicit act the session
+   records, so a sentence that was read never counts as one that was heard */
+function wireTranscript(stage,hint,state){
+  const btn=stage.querySelector('#ls-text'),box=stage.querySelector('#ls-transcript');
+  if(!btn||!box)return;
+  btn.addEventListener('click',()=>{
+    const open=box.hidden;
+    box.hidden=!open;
+    btn.textContent=open?'أخفِ النص':'اعرض النص';
+    btn.setAttribute('aria-expanded',String(open));
+    if(open){state.revealed=true;hint.textContent='النص مفتوح: هذه قراءة الآن، ولن تُحتسب الجملة في السماع.';}
+    else hint.textContent='اضغط لتسمع الجملة. استماع أول + إعادة واحدة عاديين.';
+  });
+}
+
 function mountSession(el,{idx,mode,items,level}){
   const stage=el.querySelector('#ls-stage');
   const cnt=el.querySelector('#ls-count'),bar=el.querySelector('#ls-bar'),
         playsChip=el.querySelector('#ls-plays'),paceNote=el.querySelector('#ls-pace-note');
-  const state={i:0,plays:0,answers:[],started:Date.now(),opts:null,locked:false};
+  const state={i:0,plays:0,answers:[],started:Date.now(),opts:null,locked:false,revealed:false};
 
   const setProgress=()=>{
     cnt.textContent=`${state.i+1}/${items.length}`;
@@ -268,7 +284,7 @@ function mountSession(el,{idx,mode,items,level}){
 
   const next=()=>{
     if(state.i>=items.length-1){finish();return;}
-    state.i++;state.plays=0;state.locked=false;state.opts=null;
+    state.i++;state.plays=0;state.locked=false;state.opts=null;state.revealed=false;
     draw();
     const btn=stage.querySelector('#ls-play');
     if(btn){ /* next item auto-plays inside the click, so it is a real gesture */
@@ -299,14 +315,14 @@ function mountSession(el,{idx,mode,items,level}){
     location.hash='#/listen/result';
   };
 
-  const corrHtml=(it,{caught,typed,missed,extra,spell,words,typedWords})=>{
+  const corrHtml=(it,{caught,typed,missed,extra,spell,words,typedWords,revealed})=>{
     const slow=state.plays>=3;
     return `<div class="ls-corr">
       <div class="ls-verdict ${caught?'ok':'miss'}">
         <span class="ls-vic">${caught?ICON.check:'!'}</span>
         <div style="min-width:0">
-          <b>${caught?'سمعتها كاملة':'لم تسمع كل الكلمات'}</b>
-          <span>${caught?(slow?'صحيحة، لكن بعد 3 استماعات أو أكثر — ستعود للمراجعة.':'صحيحة من أول مرة أو بإعادة واحدة.'):`${missed.length} كلمة فاتوك من ${words.filter(w=>!w.gap).length}`}</span>
+          <b>${caught?'سمعتها كاملة':(revealed?'قرأتها لا سمعتها':'لم تسمع كل الكلمات')}</b>
+          <span>${revealed?'فتحت النص قبل الجواب، فلا تُحتسب هذه الجملة في السماع. أعد الجلسة بلا فتح النص لتكون النتيجة عن أذنك.':(caught?(slow?'صحيحة، لكن بعد 3 استماعات أو أكثر — ستعود للمراجعة.':'صحيحة من أول مرة أو بإعادة واحدة.'):`${missed.length} كلمة فاتوك من ${words.filter(w=>!w.gap).length}`)}</span>
         </div>
       </div>
       <div class="ls-block">
@@ -343,6 +359,16 @@ function mountSession(el,{idx,mode,items,level}){
       <button class="ls-play" id="ls-play" aria-label="اسمع الجملة">${ICON.speaker}<span>اسمع</span></button>
       <div class="ls-hint" id="ls-hint">اضغط لتسمع الجملة. استماع أول + إعادة واحدة عاديين.</div>
       <div class="ls-speed"><span class="ls-lbl">السرعة</span>${speedChips(LS.pace(),{step:true})}</div>
+      <div class="ls-textrow">
+        <button class="btn btn-ghost btn-sm" id="ls-text" aria-expanded="false" aria-controls="ls-transcript">اعرض النص</button>
+        <span class="tiny">النص هو نفسه ما يقوله الصوت، بلا زيادة ولا نقصان.</span>
+      </div>
+      <div class="ls-transcript" id="ls-transcript" hidden>
+        <div class="ls-lbl">${SENT_LBL()}</div>
+        <div class="ls-marked de" dir="ltr">${esc(it.de)}</div>
+        <div class="ls-ar">${esc(it.ar)}</div>
+        <p class="tiny" style="margin:.5rem 0 0">إن فتحت النص قبل أن تجيب، صارت الجملة تمرين قراءة لا سماع، ولا تُحتسب لك في النتيجة.</p>
+      </div>
       <label class="ls-field">
         <span class="ls-lbl">اكتب ما سمعت (${IN_LANG()})</span>
         <textarea id="ls-answer" class="input de" dir="ltr" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${PH()}"></textarea>
@@ -361,18 +387,19 @@ function mountSession(el,{idx,mode,items,level}){
       if(a)hint.textContent=state.plays<=1?'استماع أول. لديك إعادة واحدة عادية.':'هذه إعادة. ومن الثالث، يُحتسب كل استماع في النتيجة.';
     });
     wirePace();
+    wireTranscript(stage,hint,state);
     const reveal=(gaveUp)=>{
       if(state.locked)return;
       state.locked=true;
       const typed=answer.value.trim();
       const m=LS.markDictation(it.de,typed);
-      const caught=!gaveUp&&m.caught;
-      record(caught,{typed,missed:m.missedWords,extra:m.extra});
+      const caught=!gaveUp&&!state.revealed&&m.caught;
+      record(caught,{typed,missed:m.missedWords,extra:m.extra,revealed:state.revealed});
       answer.disabled=true;
       stage.querySelector('#ls-check').disabled=true;
       stage.querySelector('#ls-give').disabled=true;
       corr.hidden=false;
-      corr.innerHTML=corrHtml(it,{...m,caught,typed});
+      corr.innerHTML=corrHtml(it,{...m,caught,typed,revealed:state.revealed});
       corr.querySelector('#ls-next').addEventListener('click',next);
       corr.querySelectorAll('[data-lplay]').forEach(b=>b.addEventListener('click',()=>LS.playItem(b.dataset.lplay,b,LS.pace())));
       corr.scrollIntoView({behavior:'smooth',block:'nearest'});
@@ -395,6 +422,16 @@ function mountSession(el,{idx,mode,items,level}){
       <button class="ls-play" id="ls-play" aria-label="اسمع">${ICON.speaker}<span>اسمع</span></button>
       <div class="ls-hint" id="ls-hint">استمع، ثم اختر المعنى. لا ترجمة قبل أن تجيب.</div>
       <div class="ls-speed"><span class="ls-lbl">السرعة</span>${speedChips(LS.pace(),{step:true})}</div>
+      <div class="ls-textrow">
+        <button class="btn btn-ghost btn-sm" id="ls-text" aria-expanded="false" aria-controls="ls-transcript">اعرض النص</button>
+        <span class="tiny">النص هو نفسه ما يقوله الصوت، بلا زيادة ولا نقصان.</span>
+      </div>
+      <div class="ls-transcript" id="ls-transcript" hidden>
+        <div class="ls-lbl">${it.mode==='w'?'الكلمة':'الجملة'}</div>
+        <div class="ls-marked de" dir="ltr">${esc(it.de)}</div>
+        <div class="ls-ar">${esc(it.ar)}</div>
+        <p class="tiny" style="margin:.5rem 0 0">إن فتحت النص قبل أن تجيب، صار السؤال قراءة لا سماعاً، ولا يُحتسب لك.</p>
+      </div>
       <div class="ls-opts" id="ls-opts">
         ${state.opts.map((o,j)=>`<button class="ls-opt" data-opt="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o.ar)}</span></button>`).join('')}
       </div>
@@ -407,22 +444,23 @@ function mountSession(el,{idx,mode,items,level}){
       if(a)hint.textContent=state.plays<=1?'استماع أول. لديك إعادة واحدة عادية.':'هذه إعادة. ومن الثالث، يُحتسب كل استماع في النتيجة.';
     });
     wirePace();
+    wireTranscript(stage,hint,state);
     stage.querySelectorAll('[data-opt]').forEach(b=>b.addEventListener('click',()=>{
       if(state.locked)return;
       state.locked=true;
-      const j=+b.dataset.opt,ok=!!state.opts[j].ok;
+      const j=+b.dataset.opt,right=!!state.opts[j].ok,ok=right&&!state.revealed;
       stage.querySelectorAll('[data-opt]').forEach(x=>{
         x.disabled=true;
         if(state.opts[+x.dataset.opt].ok)x.classList.add('right');
         else if(x===b)x.classList.add('wrong');
       });
-      record(ok,{typed:'',missed:[]});
+      record(ok,{typed:'',missed:[],revealed:state.revealed});
       corr.hidden=false;
       corr.innerHTML=`<div class="ls-corr">
         <div class="ls-verdict ${ok?'ok':'miss'}">
           <span class="ls-vic">${ok?ICON.check:'!'}</span>
-          <div style="min-width:0"><b>${ok?'صحيح':'ليس هو'}</b>
-          <span>${ok?(state.plays>=3?'صحيح، لكن بعد 3 استماعات — ستعود للمراجعة.':'صحيح من أول مرة أو بإعادة واحدة.'):'المعنى الصحيح محدّد بالأخضر فوق.'}</span></div>
+          <div style="min-width:0"><b>${ok?'صحيح':(state.revealed?'قرأتها لا سمعتها':(right?'صحيح، لكن بعد فتح النص':'ليس هو'))}</b>
+          <span>${state.revealed?'فتحت النص قبل الجواب، فلا يُحتسب هذا العنصر في السماع.':(ok?(state.plays>=3?'صحيح، لكن بعد 3 استماعات — ستعود للمراجعة.':'صحيح من أول مرة أو بإعادة واحدة.'):'المعنى الصحيح محدّد بالأخضر فوق.')}</span></div>
         </div>
         <div class="ls-block">
           <div class="ls-lbl">${it.mode==='w'?'الكلمة':'الجملة'}</div>
@@ -458,6 +496,7 @@ export async function listenResult(){
   const slow=res.items.filter(x=>x.caught&&x.plays>=3);
   const words=LS.cleanWords(missed.flatMap(x=>x.missed&&x.missed.length?x.missed:[x.de]));
   const oneListen=res.items.filter(x=>x.caught&&x.plays<=1).length;
+  const revealed=res.items.filter(x=>x.revealed);
   const afterReplay=res.items.filter(x=>x.caught&&x.plays===2).length;
   const nextPace=Math.min(LS.PACES.length-1,LS.paceIndex(res.pace)+1);
   const canStep=res.pct>=80&&nextPace>LS.paceIndex(res.pace);
@@ -478,6 +517,7 @@ export async function listenResult(){
         <span class="chip">استمعت إليه مرة واحدة: ${oneListen}</span>
         <span class="chip">بعد إعادة واحدة: ${afterReplay}</span>
         ${slow.length?`<span class="chip chip-gold">بعد 3 مرات استماع أو أكثر: ${slow.length}</span>`:''}
+        ${revealed.length?`<span class="chip chip-err">قرأت النص قبل الجواب: ${revealed.length}</span>`:''}
         <span class="chip">السرعة ×${res.pace}</span>
         <span class="chip">${res.seconds}s</span>
       </div>
@@ -518,6 +558,12 @@ export async function listenResult(){
         <div class="ls-marked de" dir="ltr">${esc(x.de)}</div>
         <div class="ls-rev-ar">${esc(x.ar)}</div>
       </div>`).join('')}</div>
+    </div>`:''}
+
+    ${revealed.length?`<div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">قرأتها لا سمعتها</div><span class="chip chip-err">${revealed.length} عنصر</span></div>
+      <p class="small" style="margin:.3rem 0 .6rem">فتحت النص قبل أن تجيب في هذه العناصر، فلم تُحتسب في السماع. والقراءة مع الصوت طريقة صحيحة للتعلّم، لكنها ليست قياساً للأذن.</p>
+      <div class="ls-words">${revealed.slice(0,8).map(x=>`<button class="chip de" data-lplay="${esc(x.de)}">${ICON.speaker} ${esc(x.de)}</button>`).join('')}</div>
     </div>`:''}
 
     ${canStep?`<div class="ls-stepup">

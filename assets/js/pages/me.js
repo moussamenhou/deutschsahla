@@ -6,6 +6,7 @@ import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
 import * as SPK from '../speak.js';
+import {PAY_LINK,SUPPORT_AMOUNTS,waSupport} from '../support.js';
 
 /* level ids are language-prefixed in English (en-a1 …); German ones are bare (a1 …) */
 function lvHref(id){const l=D.getLang();if(l==='de')return id;return new RegExp('^'+l+'-').test(id)?id:l+'-'+id;}
@@ -155,6 +156,9 @@ export async function progressPage(){
         <span class="chip">${store.s.xp} نقطة</span>
         <span class="chip">${ICON.flame} ${store.s.streak.count} أيام متتالية</span>
         <a class="chip" href="#/plan" style="text-decoration:none">${ICON.target||''} خطة الدراسة</a>
+        <a class="chip" href="#/read" style="text-decoration:none">القراءة</a>
+        <a class="chip" href="#/write" style="text-decoration:none">الكتابة</a>
+        <a class="chip" href="#/premium" style="text-decoration:none">الدعم والشكر</a>
       </div>
     </div>
 
@@ -180,7 +184,7 @@ export async function progressPage(){
       <div class="row-between tiny" style="margin-top:.3rem"><span>${fmtDate(last14[0])}</span><span>اليوم</span></div>
     </div>
 
-    <div class="grid" style="grid-template-columns:1fr;margin-top:1rem">
+    <div class="grid" style="grid-template-columns:minmax(0,1fr);margin-top:1rem">
       <div class="card card-pad">
         <div class="h4">المهارات</div>
         <div class="skill-list" style="margin-top:.6rem">
@@ -255,6 +259,14 @@ export async function planPage(){
     <div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">مختبر السمع</div><a class="btn btn-sm btn-ghost" href="#/listen">افتح</a></div>
       <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — والسمع هنا ليس من امتحان telc.</p>
+    </div>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">القراءة</div><a class="btn btn-sm btn-ghost" href="#/read">افتح</a></div>
+      <p class="tiny" style="margin:.3rem 0 0">نصوص الموقع فقرة فقرة، والترجمة تُفتح حين تحتاجها، ثم أسئلة من مفردات النص نفسه.</p>
+    </div>
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="row-between"><div class="h4">الكتابة</div><a class="btn btn-sm btn-ghost" href="#/write">افتح</a></div>
+      <p class="tiny" style="margin:.3rem 0 0">مهام Schreiben كلها في صفحة واحدة: مسودة محفوظة في متصفحك، عدّاد كلمات وجمل، نموذج للمقارنة، وقائمة تحقق بيدك.</p>
     </div>
     ${D.getLang()==='de'?`<div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
@@ -408,27 +420,45 @@ export async function placementPage(){
 }
 
 export async function premiumPage(){
-  const [site,c]=await Promise.all([D.site(),D.course()]);
-  const soonLv=c.levels.filter(l=>l.status!=='ready');
-  const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
-  return shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">الثمن</div><h1 class="h2">ما هو متوفر، وما هو قادم</h1>
-      <p class="lead" style="margin:0">بلا مواربة: ما هو موجود اليوم مفتوح ومجاني. النسخة الكاملة لم تُطلق بعد، ولن نطلب منك مالاً قبل أن تكون جاهزة.</p></div>
-    <div class="plans" style="margin-top:0">
-      <div class="plan"><div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
-        <div class="price">0 <small>درهم</small></div>
-        <ul><li>${c.levels.filter(l=>l.status==='ready').map(l=>l.name).join(' · ')||'—'} كاملين</li><li>القاموس بالنطق</li><li>بطاقات المفردات</li><li>كل الامتحانات التجريبية</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
-        <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a></div>
-      <div class="plan hot"><div class="row-between"><div class="h3" style="color:#F7F4EC">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
-        <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
-        <ul>${soonLv.length?`<li>${soonLv.map(l=>l.name).join(' · ')} كاملين</li>`:`<li>كل المستويات ${c.levels[0].name} → ${c.levels[c.levels.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
-        <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
-        <div class="note">بلا دفع الآن. وحين تكون الخدمة جاهزة، نتواصل معك ونتفق.</div></div>
+  const site=await D.site();
+  const wa=waSupport(site.whatsapp,0);
+  const html=shell(`<div class="page page-narrow">
+    <div class="page-head"><div class="kicker">الدعم</div><h1 class="h2">ادعم ألمانيتي</h1>
+      <p class="lead" style="margin:0">كل ما على الموقع مفتوح: بلا تسجيل، بلا إعلانات، وبلا محتوى مقفل. من أراد أن يساهم في استمراره فله ذلك، ولا شيء هنا مقابل مال.</p></div>
+
+    <div class="card card-pad">
+      <div class="h4">اختر مبلغاً</div>
+      <p class="small" style="margin:.3rem 0 .9rem">${SUPPORT_AMOUNTS.join(' أو ')} درهم، أو مبلغ آخر تكتبه أنت. الضغط على المبلغ يفتح واتساب برسالة فيها المبلغ.</p>
+      <div class="sup-amts">
+        ${SUPPORT_AMOUNTS.map(n=>`<a class="sup-amt" href="${waSupport(site.whatsapp,n)}" target="_blank" rel="noopener"><b>${n}</b><small>درهم</small></a>`).join('')}
+        <button class="sup-amt sup-amt-other" type="button" data-sup-other>مبلغ آخر</button>
+      </div>
+      <div class="sup-other" data-sup-box hidden>
+        <label class="field"><span>المبلغ بالدرهم</span><input class="input" type="number" min="1" step="1" inputmode="numeric" placeholder="مثلاً 75" data-sup-amt></label>
+        <a class="btn btn-primary" data-sup-go href="${wa}" target="_blank" rel="noopener">أرسل على واتساب</a>
+        <p class="tiny" data-sup-hint style="flex-basis:100%;margin:.1rem 0 0">اكتب المبلغ أولاً.</p>
+      </div>
+      ${PAY_LINK?`<a class="btn btn-navy btn-block" style="margin-top:.8rem" href="${PAY_LINK}" target="_blank" rel="noopener">ادفع عبر الإنترنت</a>`:''}
+      <div class="note">الدفع لا يقع على الموقع: لا نطلب منك بطاقة هنا، ولا يخصم الموقع أي مبلغ. يُتفق عليه في واتساب بإحدى طريقتين: تحويل بنكي إلى CIH، أو بطاقة Mastercard.</div>
     </div>
+
     <div class="card card-pad" style="margin-top:1rem">
-      <div class="h4">لماذا ${site.premium.price} درهم في السنة؟</div>
-      <p class="small">معهد تقليدي يكلّف 3000-5000 درهم للمستوى الواحد. هنا لديك كل المستويات، بنماذج امتحانات، بثمن درس خصوصي واحد. والسعر مناسب لأن المحتوى مكتوب ومنظم، لا لأن هناك شيئاً سحرياً.</p>
-      <div class="h4" style="margin-top:.8rem">ما لن نقوله</div>
+      <div class="h4">على ماذا يذهب الدعم</div>
+      <ul class="list-plain" style="margin-top:.4rem">
+        <li><span class="ic">•</span><span>استضافة الموقع والنطاق، حتى يبقى مفتوحاً للجميع.</span></li>
+        <li><span class="ic">•</span><span>تجهيز الملفات الصوتية: التسجيل والمراجعة.</span></li>
+        <li><span class="ic">•</span><span>كتابة الدروس ونماذج الامتحانات الجديدة.</span></li>
+      </ul>
+      <p class="small" style="margin:.6rem 0 0">ولا يشتري الدعم شيئاً مقفلاً: من لم يدفع يرى ما يرى من دفع.</p>
+    </div>
+
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="h4">شكراً</div>
+      <p class="small" style="margin:.4rem 0 0">لا يوجد داعمون بعد، فهذا القسم فارغ اليوم. وأول من يدعم يُكتب اسمه هنا إن أراد، أو يبقى الدعم بلا اسم.</p>
+    </div>
+
+    <div class="card card-pad" style="margin-top:1rem">
+      <div class="h4">ما لن نقوله</div>
       <ul class="list-plain" style="margin-top:.4rem">
         <li><span class="ic">•</span><span>لا شهادة معتمدة من telc: تلك لا تُؤخذ إلا من مركز امتحان رسمي.</span></li>
         <li><span class="ic">•</span><span>لا يوجد أساتذة الآن: المحتوى مكتوب، والتصحيح ذاتي مقابل نموذج.</span></li>
@@ -436,6 +466,25 @@ export async function premiumPage(){
       </ul>
     </div>
   </div>`,{active:'me'});
+  return {html,mount(el){
+    const btn=el.querySelector('[data-sup-other]');
+    const box=el.querySelector('[data-sup-box]');
+    const inp=el.querySelector('[data-sup-amt]');
+    const go=el.querySelector('[data-sup-go]');
+    const hint=el.querySelector('[data-sup-hint]');
+    if(!btn||!box||!inp||!go||!hint)return;
+    const sync=()=>{
+      const n=parseInt(inp.value,10);
+      const ok=Number.isFinite(n)&&n>0;
+      go.href=ok?waSupport(site.whatsapp,n):wa;
+      go.classList.toggle('is-off',!ok);
+      go.setAttribute('aria-disabled',ok?'false':'true');
+      hint.textContent=ok?`ستفتح رسالة واتساب فيها المبلغ: ${n} درهم.`:'اكتب المبلغ أولاً.';
+    };
+    btn.addEventListener('click',()=>{box.hidden=false;btn.hidden=true;inp.focus();});
+    inp.addEventListener('input',sync);
+    sync();
+  }};
 }
 
 export async function certPage(level){

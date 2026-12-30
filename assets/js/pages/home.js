@@ -1,6 +1,7 @@
 import {ICON,esc,mix,loadAudioManifest} from '../core.js';
 import {skillStrip} from '../ui.js';
 import * as D from '../data.js';
+import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
@@ -10,7 +11,7 @@ export default async function home(){
   const lv=c.levels;
   const ready=lv.filter(x=>x.status==='ready');
   const soon=lv.filter(x=>x.status!=='ready');
-  const lvNames=a=>a.map(x=>x.name).join(' و ');
+  const lvNames=a=>a.map(x=>x.name).join(' · ');
   const les=l1.lessons[0];
   const demo=les.dialog.slice(0,3);
   const audioCount=man?Object.keys(man).length:0;
@@ -31,7 +32,7 @@ export default async function home(){
   </a>
   <nav class="lp-links" aria-label="أقسام الصفحة">
     <a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
-    <a href="#pricing" data-scroll="#pricing">الثمن</a>
+    <a href="#pricing" data-scroll="#pricing">الدعم</a>
   </nav>
   <div class="lp-nav-cta">
     <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
@@ -160,7 +161,7 @@ export default async function home(){
       <li>${st.lessons} درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
       <li>قاموس ${st.words} كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
-      <li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')} بمؤقت${examLevels.length?` (${examLevels.join(' و ')})`:''} بنماذج جواب</li>
+      <li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')} بمؤقت${examLevels.length?` (${examLevels.join(' · ')})`:''} بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
       <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، وليست من telc)</li>
     </ul></div>
@@ -176,22 +177,25 @@ export default async function home(){
 </div></section>
 
 <section class="sect sect-alt" id="pricing"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">الثمن</div><h2 class="h2">مجاني الآن. والنسخة الكاملة قيد الإطلاق.</h2>
-    <p>لا توجد بوابة دفع مفتوحة الآن، لأن النسخة الكاملة لم تكتمل بعد. وكل ما هو موجود اليوم مفتوح بلا مقابل.</p></div>
+  <div class="sect-head rv"><div class="kicker">الدعم</div><h2 class="h2">كل شيء مفتوح. ومن أراد أن يدعمه، فله ذلك.</h2>
+    <p>لا اشتراك، ولا بوابة دفع، ولا محتوى مقفل: كل ما على الموقع مفتوح بلا مقابل. والدعم اختياري، ويُتفق عليه في واتساب.</p></div>
   <div class="plans rv">
     <div class="plan">
       <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (${st.lessons} درساً في ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' و ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <ul><li>كل الدروس المتوفرة (${st.lessons} درساً في ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' · ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
       <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
       <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
     </div>
     <div class="plan hot">
-      <div class="row-between"><div class="h3" style="color:#F8F6EF">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
-      <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
-      <ul>${soon.length?`<li>${lvNames(soon)} كاملين</li>`:`<li>كل المستويات ${lv[0].name} → ${lv[lv.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية للتمرين 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
-      <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
-      <div class="note">${site.premium.price} ${site.premium.currency} في السنة. لن نطلب منك مالاً قبل أن تكون الخدمة جاهزة.</div>
+      <div class="row-between"><div class="h3" style="color:#F8F6EF">دعم الموقع</div><span class="chip chip-gold">اختياري</span></div>
+      <p class="small" style="color:rgba(247,244,236,.75);margin:.55rem 0 .8rem">${SUPPORT_AMOUNTS.join(' أو ')} درهم، أو مبلغ آخر تكتبه. والدعم لا يفتح شيئاً مقفلاً: الموقع يبقى مفتوحاً للجميع.</p>
+      <div class="sup-amts">
+        ${SUPPORT_AMOUNTS.map(n=>`<a class="sup-amt" href="${waSupport(site.whatsapp,n)}" target="_blank" rel="noopener"><b>${n}</b><small>درهم</small></a>`).join('')}
+        <a class="sup-amt sup-amt-other" href="#/premium">مبلغ آخر</a>
+      </div>
+      <a class="btn btn-primary btn-block" style="margin-top:.8rem" href="${wa}" target="_blank" rel="noopener">تواصل على واتساب</a>
+      <div class="note">الدفع يُتفق عليه في واتساب: تحويل بنكي إلى CIH أو بطاقة Mastercard. ولا يُخصم أي مبلغ على الموقع.</div>
     </div>
   </div>
 </div></section>
@@ -202,9 +206,9 @@ export default async function home(){
     ${[
       ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} درساً في ${ready.reduce((n,x)=>n+x.readyModules,0)} وحدة.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
       ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها ألمانيتي هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
-      ['هل يجب أن أدفع لأبدأ؟','لا. كل ما هو موجود اليوم مفتوح ومجاني. النسخة الكاملة (A2–C1 + التصحيح + الجلسات) لم تُطلق بعد، وحينها سنعلن السعر وطريقة الدفع.'],
+      ['هل يجب أن أدفع لأبدأ؟','لا. كل ما على الموقع مفتوح ومجاني: الدروس، القاموس، البطاقات، والامتحانات التجريبية. ولا يوجد اشتراك ولا محتوى مقفل.'],
       ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],
-      ['هل يوجد أستاذ يصحح لي؟','الآن لا. الكتابة والمحادثة لهما نموذج جواب ومعايير تصحيح تقارن بها إجابتك. والتصحيح البشري ضمن النسخة الكاملة.'],
+      ['هل يوجد أستاذ يصحح لي؟','الآن لا. الكتابة والمحادثة لهما نموذج جواب ومعايير تصحيح تقارن بها إجابتك، ولا نبيع تصحيحاً بشرياً.'],
       ['كم من الوقت أحتاج؟','15 دقيقة في اليوم كافية. و24 درساً في A1 تُوزَّع على 6 أسابيع إذا درست درساً كل يومين.']
     ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
   </div>
@@ -225,7 +229,7 @@ export default async function home(){
       <li><a href="${wa}" target="_blank" rel="noopener">واتساب</a></li>
       <li><a href="#/placement">اختبار المستوى</a></li>
       <li><a href="#/plan">خطة الدراسة</a></li>
-      <li><a href="#/premium">الثمن</a></li>
+      <li><a href="#/premium">الدعم والشكر</a></li>
       <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>

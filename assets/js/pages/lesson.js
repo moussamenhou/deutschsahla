@@ -1,5 +1,6 @@
 import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm} from '../core.js';
 import * as D from '../data.js';
+import {langAr} from '../data.js';
 import {shell} from '../ui.js';
 import {addCard,hasCard,keyOf,removeCard} from '../srs.js';
 
@@ -30,7 +31,7 @@ function exBlock(x,i){
     return `<div class="ex" data-ex="${i}" data-type="fill" data-a="${esc(x.a)}">
       <div class="q-num">عمّر الفراغ ${n}</div>
       <div class="ex-q">${mix(esc(x.q))}</div>
-      <div class="ex-fill"><input class="input" placeholder="اكتب الكلمة" aria-label="الجواب"><button class="btn btn-sm btn-navy" data-check>تحقق</button></div>
+      <div class="ex-fill"><input class="input" dir="ltr" placeholder="اكتب الكلمة" aria-label="الجواب"><button class="btn btn-sm btn-navy" data-check>تحقق</button></div>
       <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
     </div>`;
   }
@@ -196,7 +197,7 @@ export default async function lessonPage(idIn){
         <div class="row-between" style="gap:.5rem;flex-wrap:wrap">
           <div style="min-width:0">
             <div class="h4">ترجم حوار هذا الدرس</div>
-            <p class="tiny" style="margin:.2rem 0 0">تكتب الجمل بالألمانية من العربية، ويُقبل ما يطابق جملة الدرس. ما تخطئ فيه يُحفظ في قائمة الأخطاء.</p>
+            <p class="tiny" style="margin:.2rem 0 0">تكتب الجمل ${langAr()} من العربية، ويُقبل ما يطابق جملة الدرس. ما تخطئ فيه يُحفظ في قائمة الأخطاء.</p>
           </div>
           <a class="btn btn-ghost btn-sm" href="#/translate/${esc(les.id)}">ابدأ الترجمة</a>
         </div>

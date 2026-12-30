@@ -13,7 +13,9 @@ export const bareOf=w=>String(w&&w.de||'').replace(artRe(),'');
 export const wc=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
 /* the language code for lang="" on the word elements, so a screen reader and
    the hyphenation rules get French words as French */
-export const latLang=()=>D.getLang()==='fr'?'fr':'de';
+/* the Latin language this site teaches: en used to fall through to 'de' here, which put
+   German wording and a lang="de" attribute on the English site's games */
+export const latLang=()=>{const l=D.getLang();return l==='fr'?'fr':(l==='en'?'en':'de');};
 
 /* caches are per language: switching DE → FR in the running app must not hand
    the games the deck it loaded a moment ago */

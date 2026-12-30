@@ -1,8 +1,9 @@
-/* Almaniti — المطابقة: كلمة ألمانية ومعناها العربي، من القاموس نفسه.
+/* Almaniti — المطابقة: كلمة بلغة الموقع ومعناها العربي، من القاموس نفسه.
    لا شيء مُخترع هنا: الكلمات ومعانيها كما في القاموس، والزوج الصحيح يبقى ظاهراً. */
 import {ICON,esc,store,toast,addXp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
+import {langAr} from '../data.js';
 
 const shuffle=a=>a.slice().sort(()=>Math.random()-.5);
 const N=6;
@@ -14,7 +15,7 @@ export default async function matchPage(){
     <div class="crumb"><a href="#/dict">القاموس</a><span class="sep">/</span><span>المطابقة</span></div>
     <div class="page-head"><div class="kicker">تمرين</div>
       <h1 class="h2">طابق الكلمة بمعناها</h1>
-      <p class="lead" style="margin:0">ست كلمات في كل دور، من القاموس. اضغط الكلمة الألمانية ثم معناها العربي. الزوج الصحيح يبقى مفتوحاً.</p>
+      <p class="lead" style="margin:0">ست كلمات في كل دور، من القاموس. اضغط الكلمة ${langAr()} ثم معناها العربي. الزوج الصحيح يبقى مفتوحاً.</p>
       <div class="filters wrap" id="lv" style="margin-top:.6rem">
         ${levels.map((l,i)=>`<button class="${i===0?'on':''}" data-lv="${l}">${l==='all'?'كل المستويات':l}</button>`).join('')}
       </div>
@@ -54,12 +55,14 @@ export default async function matchPage(){
           fb.textContent='';
           if(matched===N){
             round++;right+=matched===tries?1:0;
-            board.insertAdjacentHTML('beforeend',`<div class="card card-pad" style="margin-top:.8rem">
+            board.insertAdjacentHTML('beforeend',`<div class="card card-pad" id="mt-sum" style="margin-top:.8rem;margin-bottom:6rem">
               <div class="h4">الدور كامل: ${matched} أزواج في ${tries} محاولة</div>
               <div class="row" style="gap:.4rem;margin-top:.6rem;flex-wrap:wrap">
                 <button class="btn btn-primary btn-sm" id="mt-next">دور آخر</button>
                 <a class="btn btn-ghost btn-sm" href="#/dict">إلى القاموس</a>
               </div></div>`);
+            const sum=board.querySelector('#mt-sum');
+            if(sum)sum.scrollIntoView({block:'center',behavior:'smooth'});
             board.querySelector('#mt-next').addEventListener('click',start);
             toast('أحسنت');
           }

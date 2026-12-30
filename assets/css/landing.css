@@ -189,7 +189,7 @@ html[data-theme="dark"] .lvl-cell .go{color:var(--gold-2)}
 
 /* pricing */
 .plans{display:grid;gap:.9rem;margin-top:1.8rem}
-@media(min-width:820px){.plans{grid-template-columns:1fr 1fr;align-items:start}}
+@media(min-width:820px){.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(1.2rem,3vw,1.7rem);display:flex;flex-direction:column;gap:.65rem}
 .plan.hot{background:var(--navy-900);color:#F7F4EC;border-color:rgba(201,155,46,.42);position:relative;overflow:hidden}
 .plan.hot::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 88% -10%,rgba(201,155,46,.20),transparent 70%);pointer-events:none}
