@@ -1,4 +1,5 @@
 import {ICON,esc,mix,loadAudioManifest} from '../core.js';
+import {skillStrip} from '../ui.js';
 import * as D from '../data.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
@@ -14,6 +15,8 @@ export default async function home(){
   const demo=les.dialog.slice(0,3);
   const audioCount=man?Object.keys(man).length:0;
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
+  /* the number as he writes it: international form, shown, not only behind the link */
+  const NUM=`+${site.whatsapp}`;
   /* the hero shows a real exercise from lesson 1 — same data the lesson page uses */
   const pool=[...(les.exercises||[]),...(les.quiz||[])];
   const heroQ=pool.find(x=>(x.type==='mcq'||x.type==='listen')&&x.opts&&x.opts.length)||null;
@@ -52,6 +55,8 @@ export default async function home(){
         <span>${ICON.check} بلا بطاقة بنكية</span>
         <span>${ICON.check} كل المحتوى مفتوح الآن</span>
       </div>
+      <!-- the four skills named the way telc names them, each one a direct way in -->
+      ${skillStrip()}
     </div>
 
     <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
@@ -224,6 +229,7 @@ export default async function home(){
       <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>
+  <p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>
   <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب في ألمانيا</span></div>
 </div></footer>`;
 

@@ -13,7 +13,7 @@ export const uid=()=>Math.random().toString(36).slice(2,9);
 
 const fresh=()=>({
   v:1,profile:{name:'',level:'a1',targetDate:'',minutes:20,days:5,placement:null,startedAt:todayStr()},
-  xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},
+  xp:0,streak:{last:'',count:0,best:0},days:{},lessons:{},cards:{},exams:{},favs:{},lists:{},
   daily:{date:'',done:false,score:0},plan:null,writing:{},badges:[],theme:'light',seen:{},lang:'de',checks:{},
   listen:{pace:1,level:'',kind:'mix',weak:{},recent:[],last:null,
     stats:{dict:{n:0,caught:0,total:0},ear:{n:0,caught:0,total:0}},best:{dict:0,ear:0},hist:[]}
@@ -49,6 +49,45 @@ export function addXp(n,{lesson=false}={}){
   d.xp+=n; if(lesson)d.lessons+=1;
   store.save();checkBadges();
 }
+
+/* ---------- time on task ----------
+   The site is local-only, so "time learned" is measured here: real seconds with the
+   tab visible and the learner active. Nothing is estimated and nothing is invented -
+   a day with no activity has no entry. */
+export const dayOf=()=>(store.s.days[todayStr()]||(store.s.days[todayStr()]={xp:0,lessons:0,items:0,m:0}));
+export function addMinutes(min){
+  if(!(min>0))return;
+  const d=dayOf();
+  d.m=Math.round(((d.m||0)+min)*10)/10;
+  store.save();
+}
+/* one call per 30 s while the page is visible and the learner touched it in the last
+   three minutes; a tab left open all evening does not count as study time */
+let lastAct=0, lastTick=0, ticking=false;
+export function noteActivity(){lastAct=Date.now();}
+export function startClock(){
+  if(ticking)return; ticking=true;
+  const step=()=>{
+    const now=Date.now();
+    if(document.visibilityState==='visible'&&lastAct&&now-lastAct<180000&&lastTick&&now-lastTick<90000){
+      addMinutes(Math.min(60,(now-lastTick)/60000));
+    }
+    lastTick=now;
+  };
+  lastTick=Date.now();
+  setInterval(step,30000);
+  ['pointerdown','keydown','scroll','touchstart'].forEach(ev=>
+    window.addEventListener(ev,noteActivity,{passive:true}));
+  document.addEventListener('visibilitychange',()=>{noteActivity();lastTick=Date.now();});
+}
+export const minutesOn=d=>Math.round(((store.s.days[d]||{}).m||0));
+export function minutesBetween(days){
+  let m=0,lessons=0,xp=0;
+  for(const d of days){const e=store.s.days[d]||{};m+=e.m||0;lessons+=e.lessons||0;xp+=e.xp||0;}
+  return {m:Math.round(m),lessons,xp};
+}
+export const dailyGoal=()=>Math.max(5,Number(store.s.profile.minutes)||20);
+export function setDailyGoal(min){store.s.profile.minutes=Math.max(5,Math.min(120,Math.round(min)));store.save();}
 
 /* ---------- badges ---------- */
 export const BADGES=[

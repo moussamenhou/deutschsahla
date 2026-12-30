@@ -51,7 +51,7 @@ export async function listenIndex(){
   try{ [idx,c]=await Promise.all([LS.ready(),D.course()]); }
   catch(e){
     return shell(`<div class="page page-narrow" style="padding-top:2rem">
-      <div class="kicker">مختبر السمع</div>
+      <div class="kicker">مختبر السمع · <span class="de">Hören</span></div>
       <h1 class="h2">مختبر السمع غير متوفر في هذا الموقع بعد</h1>
       <p class="small">هذا الموقع لا يحتوي على مواد السمع الخاصة بلغته حتى الآن. المواد الموجودة تعمل عادياً: الدروس، والقاموس، والبطاقات، والتمارين.</p>
       <a class="btn btn-navy" href="#/learn">إلى الدروس</a></div>`,{active:'listen'});
@@ -68,7 +68,7 @@ export async function listenIndex(){
   const html=shell(`
   <div class="page">
     <div class="page-head">
-      <div class="kicker">مختبر السمع</div>
+      <div class="kicker">مختبر السمع · <span class="de">Hören</span></div>
       <h1 class="h2">استمع، واكتب، وانظر ما فاتك</h1>
       <p class="lead" style="margin:0">كل شيء هنا مبني على الصوت الموجود في المنصة: <b>${idx.counts.sent}</b> جملة و<b>${idx.counts.words}</b> كلمة مسجّلة بصوت ${VOICE()}. ولم نضف أي تسجيل جديد — رتّبناها فقط لتتدرّب على السمع.</p>
     </div>

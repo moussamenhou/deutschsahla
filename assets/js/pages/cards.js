@@ -2,7 +2,7 @@
 import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
-import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang} from '../srs.js';
+import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang,allCards} from '../srs.js';
 
 /* The article is the language's own: der/die/das in German, un/une/le/la/des
    and the elided l' in French. The chip keeps its colour by gender group so
@@ -129,7 +129,7 @@ export async function reviewPage(){
       </div>
       <div class="rv-actions" id="actions" hidden>
         <button class="rv-btn rv-knew" data-a="knew">عرفتها</button>
-        <button class="rv-btn rv-again" data-a="again">وريني عاوتاني</button>
+        <button class="rv-btn rv-again" data-a="again">أرني مرة أخرى</button>
       </div>
       <p class="rv-status tiny" id="status" aria-live="polite"></p>
     </div>
@@ -264,17 +264,50 @@ export async function vocabProgress(){
   const day=dayState(),c=cfg(),st=cardStats();
   const hard=leeches(8);
   const words=byKey(deck);
-  const pct=cov.total?Math.round(cov.known/cov.total*100):0;
+  /* one unit on this page: a distinct word. Counting "entries" in one line and "words" in
+     the next gave two different numbers for the same word "mastered", which is exactly
+     what a page about trust cannot do. */
+  const cardsAll=allCards(), cardMap=new Map(cardsAll.map(c=>[c.k,c]));
+  const deckKeys=new Set((deck.words||[]).map(w=>w.k));
+  const isKnown=k=>{const c=cardMap.get(k);return !!c&&c.b>=KNOWN_BOX;};
+  const isLearn=k=>{const c=cardMap.get(k);return !!c&&c.b>0&&c.b<KNOWN_BOX;};
+  const inDeck=k=>deckKeys.has(k);
+  const mastered=[...new Set(cardsAll.map(c=>c.k))].filter(k=>inDeck(k)&&isKnown(k)).length;
+  const learning=[...new Set(cardsAll.map(c=>c.k))].filter(k=>inDeck(k)&&isLearn(k)&&!isKnown(k)).length;
+  const untouched=Math.max(0,deck.unique-mastered-learning);
+  const pct=deck.unique?Math.round(mastered/deck.unique*100):0;
+  /* one format at every value: the true figure to one decimal, so 2 of 1279 is 0.2%
+     and 1279 of 1279 is 100.0%. No special case, and nothing to wrap inside the ring. */
+  const pctLabel=deck.unique?(mastered/deck.unique*100).toFixed(1)+'%':'—';
   /* the split comes from the deck itself, so the sentence is true for whichever
      language is on screen instead of repeating one language's numbers */
   const dictEntries=((deck.levels||[]).find(l=>l.id==='dict')||{}).entries||0;
   const lessonEntries=(deck.levels||[]).filter(l=>l.id!=='dict').reduce((n,l)=>n+(l.entries||0),0);
-  const seg=(n,cls)=>`<i class="${cls}" style="width:${cov.total?(n/cov.total*100):0}%"></i>`;
-  const bar=(b)=>`<div class="skill rv-skill">
-      <span>${esc(b.name)}</span>
-      <div class="bar"><i style="width:${b.entries?Math.round(b.known/b.entries*100):0}%"></i></div>
-      <span class="v num">${num(b.known)}/${num(b.entries)}</span>
+  const seg=(n,cls)=>`<i class="${cls}" style="width:${deck.unique?(n/deck.unique*100):0}%"></i>`;
+  /* the level rows are a partition, not a membership list: every distinct word sits in
+     exactly one row - the lowest level that teaches it - so the column adds up to the
+     headline. Words the dictionary carries but no lesson teaches get their own row. */
+  const levelOf=new Map();
+  (deck.words||[]).forEach(w=>{
+    const lv=(w.lv||[])[0];
+    levelOf.set(w.k, lv?String(lv).toLowerCase():null);
+  });
+  const rowsForLevels=deck.levels.filter(l=>l.id!=='dict');
+  const bucketOf=id=>{
+    const keys=[...deckKeys].filter(k=>(levelOf.get(k)||null)===(id||null));
+    return {keys,known:keys.filter(isKnown).length,learning:keys.filter(k2=>isLearn(k2)&&!isKnown(k2)).length};
+  };
+  const levelRows=[
+    ...rowsForLevels.map(l=>({name:l.name,id:l.id,...bucketOf(l.id)})),
+    {name:'بلا مستوى بعد',id:null,...bucketOf(null)}
+  ];
+  const row=(x)=>`<div class="skill rv-skill">
+      <span>${esc(x.name)}</span>
+      <div class="bar"><i style="width:${x.keys.length?Math.round(x.known/x.keys.length*100):0}%"></i></div>
+      <span class="v num">${num(x.known)}/${num(x.keys.length)}</span>
     </div>`;
+  const bar=row;
+  const levelSum=levelRows.reduce((n,x)=>n+x.keys.length,0);
 
   const html=shell(`<div class="page">
     <div class="page-head">
@@ -286,28 +319,34 @@ export async function vocabProgress(){
     <div class="card card-pad rv-total">
       <div class="row-between" style="gap:1rem">
         <div>
-          <div class="rv-big"><b class="num">${num(cov.known)}</b><span class="tiny"> / ${num(cov.total)} مدخل</span></div>
-          <div class="tiny">${num(cov.words)} كلمة فريدة متقنة من ${num(cov.unique)} · ${num(day.done||0)} جواب اليوم</div>
+          <div class="rv-big"><b class="num">${num(mastered)}</b><span class="tiny"> / ${num(deck.unique)} كلمة</span></div>
+          <div class="tiny">كلمة متقنة من أصل ${num(deck.unique)} في القاموس والدروس · ${num(day.done||0)} جواب اليوم</div>
         </div>
-        <div class="score-ring" style="--p:${pct}"><span>${num(pct)}%</span></div>
+        <div class="score-ring" style="--p:${pct}"><span>${pctLabel}</span></div>
       </div>
-      <div class="rv-seg">${seg(cov.known,'k')}${seg(cov.learning,'l')}${seg(cov.fresh,'f')}</div>
+      <div class="rv-seg">${seg(mastered,'k')}${seg(learning,'l')}${seg(untouched,'f')}</div>
+      ${(()=>{const cards=allCards();const forgotten=cards.filter(c=>(c.l||0)>=1&&c.b<KNOWN_BOX).length;
+        const hardN=cards.filter(c=>(c.l||0)>=2).length;
+        return `<div class="rv-legend" style="margin-top:.35rem">
+          <span><i class="l"></i> نسيتها مرة على الأقل ${num(forgotten)}</span>
+          <span><i class="l"></i> تعود إليك كثيراً ${num(hardN)}</span>
+        </div>`;})()}
       <div class="rv-legend">
-        <span><i class="k"></i> متقنة ${num(cov.known)}</span>
-        <span><i class="l"></i> في التعلم ${num(cov.learning)}</span>
-        <span><i class="f"></i> باقية ${num(cov.fresh)}</span>
+        <span><i class="k"></i> متقنة ${num(mastered)}</span>
+        <span><i class="l"></i> في التعلم ${num(learning)}</span>
+        <span><i class="f"></i> باقية ${num(untouched)}</span>
       </div>
-      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة تضم ${num(deck.unique)} كلمة فريدة، والمكرر مدمج في بطاقة واحدة. «متقنة» = أجبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات أو أكثر.</p>
+      <p class="tiny rv-note">«متقنة» = كلمة أجبت فيها «عرفتها» حتى وصلت الصندوق ${num(KNOWN_BOX)}. وكل الأرقام هنا كلمات فريدة: الكلمة نفسها في القاموس وفي درس تُحسب مرة واحدة، وتُنسَب إلى أول مستوى يُدرّسها. ومجموع صفوف المستويات يساوي العدد الكلي: ${num(levelSum)} كلمة.</p>
     </div>
 
     <div class="rv-block">
-      <div class="row-between"><div class="h3">حسب المستوى</div><span class="tiny">مدخلات</span></div>
-      <div class="rv-bars">${cov.levels.map(bar).join('')}</div>
+      <div class="row-between"><div class="h3">حسب المستوى</div><span class="tiny">كلمات</span></div>
+      <div class="rv-bars">${levelRows.map(row).join('')}</div>
     </div>
 
     <div class="rv-block">
-      <div class="row-between"><div class="h3">حسب الموضوع</div><span class="tiny">${num(cov.themes.length)} موضوع</span></div>
-      <div class="rv-bars rv-two">${cov.themes.map(bar).join('')}</div>
+      <div class="row-between"><div class="h3">حسب الموضوع</div><span class="tiny">${num(deck.themes.length)} موضوع</span></div>
+      <div class="rv-bars rv-two">${deck.themes.map(bar).join('')}</div>
     </div>
 
     <div class="rv-block">

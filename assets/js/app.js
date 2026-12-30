@@ -1,10 +1,10 @@
 
 /* Almaniti — router + global behaviour */
-import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc} from './core.js';
+import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc,startClock,noteActivity} from './core.js';
 import home from './pages/home.js';
 import {learnIndex,levelPage} from './pages/learn.js';
 import lessonPage from './pages/lesson.js';
-import {dictPage} from './pages/study.js';
+import {dictPage,dictQuiz} from './pages/study.js';
 import {cardsHub,reviewPage,vocabProgress} from './pages/cards.js';
 import {trainerIndex,trainerLevel,trainerRun,trainerResult} from './pages/trainer.js';
 import {gamesIndex,playPage} from './pages/games.js';
@@ -17,6 +17,7 @@ import {examIndex,examRun,examResult} from './pages/exam.js';
 import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
 import {watchPage,watchShelf} from './pages/watch.js';
+import {shell} from './ui.js';
 
 /* a shell cached before the three-site split boots without ALMANITI_SITE and then
    runs today's assets underneath yesterday's document. Under /almaniti/ that is a
@@ -38,13 +39,28 @@ if(!window.ALMANITI_SITE && /\/almaniti\//.test(location.pathname) && !sessionSt
 
 document.documentElement.classList.add('anim');
 applyTheme();
+/* real time-on-task, counted only while the learner is actually here */
+noteActivity();startClock();
 const app=document.getElementById('app');
+
+/* an address that matches no route is a wrong link, not the home page: say so and
+   offer the two places a visitor actually wants, instead of silently rendering home */
+const notFound=()=>shell(`<div class="page page-narrow">
+  <div class="page-head"><div class="kicker">404</div><h1 class="h2">الصفحة غير موجودة</h1>
+    <p class="lead" style="margin:0">الرابط الذي فتحته لا يطابق صفحة في هذا الموقع. ربما تغيّر الرابط أو فيه خطأ مطبعي.</p></div>
+  <div class="row" style="gap:.5rem;flex-wrap:wrap">
+    <a class="btn btn-navy" href="#/">الرئيسية</a>
+    <a class="btn btn-ghost" href="#/learn">المسار والدروس</a>
+    <a class="btn btn-ghost" href="#/dict">القاموس</a>
+  </div>
+</div>`,{active:''});
 
 const routes=[
   [/^\/?$/,home],
   [/^\/learn\/?$/,learnIndex],
   [/^\/learn\/([a-z0-9-]+)\/?$/,levelPage],
   [/^\/lesson\/([a-z0-9-]+)\/?$/,lessonPage],
+  [/^\/dict\/quiz\/?$/,dictQuiz],
   [/^\/dict\/?$/,dictPage],
   [/^\/cards\/?$/,cardsHub],
   [/^\/cards\/review\/?$/,reviewPage],
@@ -129,10 +145,14 @@ export async function render(){
       return;
     }
   }
-  if(getLang()!=='de'&&path==='/')path='/learn';
+  /* a site without a landing of its own opens on its path page, and that page then
+     has to say what the site is before it shows a dashboard of zeroes */
+  let landingIntro=false;
+  if(getLang()!=='de'&&path==='/'){path='/learn';landingIntro=true;}
   let page=null,params=[];
   for(const [re,fn] of routes){const m=path.match(re);if(m){page=fn;params=m.slice(1);break;}}
-  if(!page){page=home;params=[];}
+  if(!page){page=notFound;params=[];}
+  else if(landingIntro&&page===learnIndex)params=['home'];
   try{
     if(currentCleanup){try{currentCleanup()}catch(e){} currentCleanup=null;}
     window.scrollTo({top:0,behavior:'instant'});

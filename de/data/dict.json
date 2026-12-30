@@ -4,35 +4,45 @@
   "ar": "اليوم",
   "pl": "die Tage",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Morgen",
   "ar": "الصباح",
   "pl": "die Morgen",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Abend",
   "ar": "المساء",
   "pl": "die Abende",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "die Nacht",
   "ar": "الليل",
   "pl": "die Nächte",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Name",
   "ar": "الاسم",
   "pl": "die Namen",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "die Frau",
@@ -53,14 +63,18 @@
   "ar": "الطفل",
   "pl": "die Kinder",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "der Freund",
   "ar": "الصديق",
   "pl": "die Freunde",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "die Freundin",
@@ -74,7 +88,9 @@
   "ar": "الجار",
   "pl": "die Nachbarn",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "der Mensch",
@@ -95,35 +111,45 @@
   "ar": "الأم",
   "pl": "die Mütter",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "der Vater",
   "ar": "الأب",
   "pl": "die Väter",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "die Eltern",
   "ar": "الوالدان",
   "pl": "",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "der Bruder",
   "ar": "الأخ",
   "pl": "die Brüder",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "die Schwester",
   "ar": "الأخت",
   "pl": "die Schwestern",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "der Sohn",
@@ -193,35 +219,45 @@
   "ar": "العدد",
   "pl": "die Zahlen",
   "theme": "numbers",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Nummer",
   "ar": "الرقم",
   "pl": "die Nummern",
   "theme": "numbers",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Uhr",
   "ar": "الساعة",
   "pl": "die Uhren",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Stunde",
   "ar": "ساعة (مدة)",
   "pl": "die Stunden",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Minute",
   "ar": "الدقيقة",
   "pl": "die Minuten",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Woche",
@@ -242,70 +278,90 @@
   "ar": "السنة",
   "pl": "die Jahre",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "der Termin",
   "ar": "الموعد",
   "pl": "die Termine",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "der Kalender",
   "ar": "التقويم",
   "pl": "die Kalender",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "die Zeit",
   "ar": "الوقت",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "der Geburtstag",
   "ar": "عيد الميلاد",
   "pl": "die Geburtstage",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "das Frühstück",
   "ar": "الفطور",
   "pl": "die Frühstücke",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Mittagessen",
   "ar": "الغداء",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Abendessen",
   "ar": "العشاء",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Brot",
   "ar": "الخبز",
   "pl": "die Brote",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Milch",
   "ar": "الحليب",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Käse",
@@ -326,7 +382,9 @@
   "ar": "اللحم",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Fisch",
@@ -340,14 +398,18 @@
   "ar": "الفاكهة",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "das Gemüse",
   "ar": "الخضروات",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Apfel",
@@ -403,7 +465,9 @@
   "ar": "القهوة",
   "pl": "die Kaffees",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Tee",
@@ -417,7 +481,9 @@
   "ar": "الماء",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Saft",
@@ -445,21 +511,27 @@
   "ar": "قائمة الطعام",
   "pl": "die Speisekarten",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Rechnung",
   "ar": "الفاتورة",
   "pl": "die Rechnungen",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Trinkgeld",
   "ar": "الإكرامية",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Supermarkt",
@@ -473,7 +545,9 @@
   "ar": "السوق",
   "pl": "die Märkte",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "das Geschäft",
@@ -487,7 +561,9 @@
   "ar": "الثمن",
   "pl": "die Preise",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "das Geld",
@@ -501,21 +577,27 @@
   "ar": "اليورو",
   "pl": "die Euros",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Kasse",
   "ar": "الصندوق",
   "pl": "die Kassen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Tüte",
   "ar": "الكيس",
   "pl": "die Tüten",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Quittung",
@@ -529,35 +611,45 @@
   "ar": "العرض",
   "pl": "die Angebote",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Größe",
   "ar": "المقاس",
   "pl": "die Größen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "das Hemd",
   "ar": "القميص",
   "pl": "die Hemden",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Hose",
   "ar": "البنطال",
   "pl": "die Hosen",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "das Kleid",
   "ar": "الفستان",
   "pl": "die Kleider",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Jacke",
@@ -578,7 +670,9 @@
   "ar": "الأحذية",
   "pl": "",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Mantel",
@@ -620,7 +714,9 @@
   "ar": "الشقة",
   "pl": "die Wohnungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "das Haus",
@@ -634,21 +730,27 @@
   "ar": "الغرفة",
   "pl": "die Zimmer",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "die Küche",
   "ar": "المطبخ",
   "pl": "die Küchen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "das Bad",
   "ar": "الحمام",
   "pl": "die Bäder",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "das Schlafzimmer",
@@ -662,35 +764,45 @@
   "ar": "الشرفة",
   "pl": "die Balkone",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "die Miete",
   "ar": "الإيجار",
   "pl": "die Mieten",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "die Kaution",
   "ar": "الضمان",
   "pl": "die Kautionen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "der Vertrag",
   "ar": "العقد",
   "pl": "die Verträge",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "die Möbel",
   "ar": "الأثاث",
   "pl": "",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "der Tisch",
@@ -746,7 +858,9 @@
   "ar": "التدفئة",
   "pl": "die Heizungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Schlüssel",
@@ -760,91 +874,117 @@
   "ar": "العمل",
   "pl": "die Arbeiten",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "der Beruf",
   "ar": "المهنة",
   "pl": "die Berufe",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Stelle",
   "ar": "المنصب",
   "pl": "die Stellen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Firma",
   "ar": "الشركة",
   "pl": "die Firmen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "der Chef",
   "ar": "المدير",
   "pl": "die Chefs",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Kollegin",
   "ar": "الزميلة",
   "pl": "die Kolleginnen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "das Büro",
   "ar": "المكتب",
   "pl": "die Büros",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Ausbildung",
   "ar": "التدريب المهني",
   "pl": "die Ausbildungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Erfahrung",
   "ar": "الخبرة",
   "pl": "die Erfahrungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Bewerbung",
   "ar": "طلب التوظيف",
   "pl": "die Bewerbungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "der Lebenslauf",
   "ar": "السيرة الذاتية",
   "pl": "die Lebensläufe",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "das Gespräch",
   "ar": "المقابلة/الحوار",
   "pl": "die Gespräche",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "der Lohn",
   "ar": "الأجر",
   "pl": "die Löhne",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "der Urlaub",
@@ -858,35 +998,45 @@
   "ar": "الاستراحة",
   "pl": "die Pausen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Feierabend",
   "ar": "نهاية يوم العمل",
   "pl": "die Feierabende",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "der Bahnhof",
   "ar": "محطة القطار",
   "pl": "die Bahnhöfe",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "der Zug",
   "ar": "القطار",
   "pl": "die Züge",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "der Bus",
   "ar": "الحافلة",
   "pl": "die Busse",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "die Straßenbahn",
@@ -921,14 +1071,18 @@
   "ar": "التذكرة",
   "pl": "die Fahrkarten",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "die Haltestelle",
   "ar": "محطة الحافلات",
   "pl": "die Haltestellen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "der Flughafen",
@@ -942,7 +1096,9 @@
   "ar": "الرحلة",
   "pl": "die Reisen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "das Hotel",
@@ -963,21 +1119,27 @@
   "ar": "الشارع",
   "pl": "die Straßen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "die Kreuzung",
   "ar": "التقاطع",
   "pl": "die Kreuzungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "die Karte",
   "ar": "الخريطة/البطاقة",
   "pl": "die Karten",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "der Pass",
@@ -998,14 +1160,18 @@
   "ar": "التأخير",
   "pl": "die Verspätungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Arzt",
   "ar": "الطبيب",
   "pl": "die Ärzte",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Ärztin",
@@ -1019,7 +1185,9 @@
   "ar": "العيادة",
   "pl": "die Praxen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "das Krankenhaus",
@@ -1033,35 +1201,45 @@
   "ar": "الصيدلية",
   "pl": "die Apotheken",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "das Rezept",
   "ar": "الوصفة",
   "pl": "die Rezepte",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Tablette",
   "ar": "القرص",
   "pl": "die Tabletten",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Schmerzen",
   "ar": "الألم",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "das Fieber",
   "ar": "الحمى",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Erkältung",
@@ -1075,28 +1253,36 @@
   "ar": "صندوق التأمين الصحي",
   "pl": "die Krankenkassen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Bescheinigung",
   "ar": "الشهادة",
   "pl": "die Bescheinigungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Kopf",
   "ar": "الرأس",
   "pl": "die Köpfe",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Bauch",
   "ar": "البطن",
   "pl": "die Bäuche",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Hals",
@@ -1166,14 +1352,18 @@
   "ar": "المدرسة",
   "pl": "die Schulen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Kurs",
   "ar": "الدورة",
   "pl": "die Kurse",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Lehrer",
@@ -1187,7 +1377,9 @@
   "ar": "الأستاذة",
   "pl": "die Lehrerinnen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Schüler",
@@ -1222,63 +1414,81 @@
   "ar": "الامتحان",
   "pl": "die Prüfungen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Aufgabe",
   "ar": "التمرين",
   "pl": "die Aufgaben",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Antwort",
   "ar": "الجواب",
   "pl": "die Antworten",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Frage",
   "ar": "السؤال",
   "pl": "die Fragen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "das Wort",
   "ar": "الكلمة",
   "pl": "die Wörter",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "der Satz",
   "ar": "الجملة",
   "pl": "die Sätze",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Sprache",
   "ar": "اللغة",
   "pl": "die Sprachen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "das Ergebnis",
   "ar": "النتيجة",
   "pl": "die Ergebnisse",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Note",
   "ar": "الدرجة",
   "pl": "die Noten",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "der Fehler",
@@ -1292,28 +1502,36 @@
   "ar": "المدينة",
   "pl": "die Städte",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "das Dorf",
   "ar": "القرية",
   "pl": "die Dörfer",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "das Land",
   "ar": "البلاد",
   "pl": "die Länder",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "das Amt",
   "ar": "الدائرة الحكومية",
   "pl": "die Ämter",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "die Post",
@@ -1460,14 +1678,18 @@
   "ar": "كبير",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "klein",
   "ar": "صغير",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "lang",
@@ -1495,7 +1717,9 @@
   "ar": "قديم/كبير في السن",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "gut",
@@ -1572,14 +1796,18 @@
   "ar": "صحيح",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "falsch",
   "ar": "خطأ",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "müde",
@@ -1593,7 +1821,9 @@
   "ar": "جائع",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "durstig",
@@ -1607,14 +1837,18 @@
   "ar": "مريض",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "gesund",
   "ar": "سليم",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "glücklich",
@@ -1635,7 +1869,9 @@
   "ar": "لطيف",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "freundlich",
@@ -1649,28 +1885,36 @@
   "ar": "هادئ",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "laut",
   "ar": "مرتفع (الصوت)",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "wichtig",
   "ar": "مهم",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "frei",
   "ar": "فارغ/متاح",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "voll",
@@ -1726,21 +1970,27 @@
   "ar": "يذهب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "kommen",
   "ar": "يأتي",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "fahren",
   "ar": "يقود",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "fliegen",
@@ -1754,21 +2004,27 @@
   "ar": "يسكن",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "heißen",
   "ar": "يُدعى",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "sprechen",
   "ar": "يتحدث",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "sagen",
@@ -1789,35 +2045,45 @@
   "ar": "يجيب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "lernen",
   "ar": "يتعلم",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "arbeiten",
   "ar": "يعمل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "machen",
   "ar": "يفعل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "kaufen",
   "ar": "يشتري",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "verkaufen",
@@ -1831,56 +2097,72 @@
   "ar": "يأكل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "trinken",
   "ar": "يشرب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "schlafen",
   "ar": "ينام",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "aufstehen",
   "ar": "يستيقظ",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "einkaufen",
   "ar": "يتسوق",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "kochen",
   "ar": "يطبخ",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "bezahlen",
   "ar": "يدفع",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "bestellen",
   "ar": "يطلب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "suchen",
@@ -1908,14 +2190,18 @@
   "ar": "يساعد",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "warten",
   "ar": "ينتظر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "verstehen",
@@ -1936,7 +2222,9 @@
   "ar": "يرى",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "lesen",
@@ -1971,7 +2259,9 @@
   "ar": "يبدأ",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "aufhören",
@@ -2020,7 +2310,9 @@
   "ar": "يتدرب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "vergessen",
@@ -2104,70 +2396,90 @@
   "ar": "يبقى",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "umziehen",
   "ar": "ينتقل إلى سكن آخر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "anrufen",
   "ar": "يتصل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "absagen",
   "ar": "يلغي",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "verschieben",
   "ar": "يؤجل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "empfehlen",
   "ar": "ينصح",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "schmecken",
   "ar": "يكون لذيذاً",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "passen",
   "ar": "يناسب المقاس",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "anprobieren",
   "ar": "يقيس (الملابس)",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "umtauschen",
   "ar": "يستبدل السلعة",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "reisen",
@@ -2342,14 +2654,18 @@
   "ar": "أولاً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "danach",
   "ar": "بعد ذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "auch",
@@ -2412,21 +2728,27 @@
   "ar": "اليوم",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "morgen",
   "ar": "غداً",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "gestern",
   "ar": "أمس",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "jetzt",
@@ -2461,42 +2783,54 @@
   "ar": "في الموعد",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "links",
   "ar": "على اليسار",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "rechts",
   "ar": "على اليمين",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "geradeaus",
   "ar": "إلى الأمام",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "weit",
   "ar": "بعيد",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "nah",
   "ar": "قريب",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "oben",
@@ -2622,4340 +2956,5580 @@
   "ar": "الإعلان",
   "pl": "die Anzeigen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "die Voraussetzung",
   "ar": "الشرط المطلوب",
   "pl": "die Voraussetzungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "die Vollzeit",
   "ar": "الدوام الكامل",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "sich bewerben",
   "ar": "يقدم طلب توظيف",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "das Vorstellungsgespräch",
   "ar": "مقابلة العمل",
   "pl": "die Vorstellungsgespräche",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "der Arbeitgeber",
   "ar": "صاحب العمل",
   "pl": "die Arbeitgeber",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "die Stärke",
   "ar": "نقطة القوة",
   "pl": "die Stärken",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "die Schwäche",
   "ar": "نقطة الضعف",
   "pl": "die Schwächen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "zuverlässig",
   "ar": "موثوق",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "das Gehalt",
   "ar": "الأجر",
   "pl": "die Gehälter",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "العمل والبحث عن وظيفة"
  },
  {
   "de": "sich vorstellen",
   "ar": "يعرّف عن نفسه",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Nebenkosten",
   "ar": "المصاريف الإضافية",
   "pl": "",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Besichtigung",
   "ar": "المعاينة (زيارة الشقة)",
   "pl": "die Besichtigungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "der Quadratmeter",
   "ar": "المتر المربع",
   "pl": "die Quadratmeter",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "unmöbliert",
   "ar": "بدون أثاث",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "der Vermieter",
   "ar": "المالك (الذي يؤجّر)",
   "pl": "die Vermieter",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "der Stadtteil",
   "ar": "الحي",
   "pl": "die Stadtteile",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "der Lärm",
   "ar": "الضجيج",
   "pl": "",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "sich beschweren",
   "ar": "يشتكي",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Hausordnung",
   "ar": "النظام الداخلي للبناية",
   "pl": "die Hausordnungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "Rücksicht nehmen",
   "ar": "يراعي الآخرين",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "der Konflikt",
   "ar": "الخلاف",
   "pl": "die Konflikte",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "die Lösung",
   "ar": "الحل",
   "pl": "die Lösungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Verwaltung",
   "ar": "إدارة البناية",
   "pl": "die Verwaltungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "sich einigen",
   "ar": "يتفقون",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السكن والجيران"
  },
  {
   "de": "die Beschwerden",
   "ar": "الشكاوى (الأعراض)",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Krankmeldung",
   "ar": "الشهادة المرضية",
   "pl": "die Krankmeldungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "sich ausruhen",
   "ar": "يرتاح",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Überweisung",
   "ar": "الإحالة لطبيب مختص",
   "pl": "die Überweisungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Facharzt",
   "ar": "الطبيب المختص",
   "pl": "die Fachärzte",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Nebenwirkung",
   "ar": "الأثر الجانبي",
   "pl": "die Nebenwirkungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Versichertenkarte",
   "ar": "بطاقة التأمين",
   "pl": "die Versichertenkarten",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Behandlung",
   "ar": "العلاج",
   "pl": "die Behandlungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Beitrag",
   "ar": "الاشتراك الشهري",
   "pl": "die Beiträge",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "sich ernähren",
   "ar": "يتغذى",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Bewegung",
   "ar": "الحركة (الرياضة)",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Vorsorge",
   "ar": "الفحص الوقائي",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Stress",
   "ar": "التوتر / الضغط",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "der Ausbildungsplatz",
   "ar": "مقعد التكوين",
   "pl": "die Ausbildungsplätze",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "das Praktikum",
   "ar": "التدريب",
   "pl": "die Praktika",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "der Abschluss",
   "ar": "الشهادة / التخرج",
   "pl": "die Abschlüsse",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "die Bewerbungsfrist",
   "ar": "آخر موعد للتقديم",
   "pl": "die Bewerbungsfristen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "der Betrieb",
   "ar": "المؤسسة / الشركة",
   "pl": "die Betriebe",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "die Vergütung",
   "ar": "تعويض التكوين",
   "pl": "die Vergütungen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "sich entscheiden",
   "ar": "يقرر",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "der Lernplan",
   "ar": "خطة التعلم",
   "pl": "die Lernpläne",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "die Wiederholung",
   "ar": "المراجعة",
   "pl": "die Wiederholungen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "sich konzentrieren",
   "ar": "يركز",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "das Ziel",
   "ar": "الهدف",
   "pl": "die Ziele",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "der Fortschritt",
   "ar": "التقدم",
   "pl": "die Fortschritte",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "das Gedächtnis",
   "ar": "الذاكرة",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "motiviert",
   "ar": "متحفز",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "التكوين والتعلم"
  },
  {
   "de": "die Buchung",
   "ar": "الحجز",
   "pl": "die Buchungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "der Aufenthalt",
   "ar": "مدة الإقامة",
   "pl": "die Aufenthalte",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Unterkunft",
   "ar": "مكان الإقامة",
   "pl": "die Unterkünfte",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "stornieren",
   "ar": "يلغي الحجز",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Reisebestätigung",
   "ar": "تأكيد الحجز",
   "pl": "die Reisebestätigungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "der Reiseführer",
   "ar": "الدليل السياحي",
   "pl": "die Reiseführer",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Sehenswürdigkeit",
   "ar": "المعلم السياحي",
   "pl": "die Sehenswürdigkeiten",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "buchen",
   "ar": "يحجز",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Anschluss",
   "ar": "الربط (القطار الموالي)",
   "pl": "die Anschlüsse",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Reklamation",
   "ar": "الشكوى (من خدمة)",
   "pl": "die Reklamationen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "verloren gehen",
   "ar": "يضيع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Entschädigung",
   "ar": "التعويض",
   "pl": "die Entschädigungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "umbuchen",
   "ar": "يبدل الحجز",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Grenze",
   "ar": "الحدود",
   "pl": "die Grenzen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "der Kundenservice",
   "ar": "خدمة العملاء",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "السفر والرحلات"
  },
  {
   "de": "die Verbindung",
   "ar": "الاتصال",
   "pl": "die Verbindungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "der Tarif",
   "ar": "العرض / التسعيرة",
   "pl": "die Tarife",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "der Speicher",
   "ar": "الذاكرة (التخزين)",
   "pl": "die Speicher",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "das Gerät",
   "ar": "الجهاز",
   "pl": "die Geräte",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "herunterladen",
   "ar": "ينزّل (تحميل)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "die Störung",
   "ar": "العطل",
   "pl": "die Störungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "erreichbar",
   "ar": "يمكن الوصول إليه",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "die Nachricht",
   "ar": "الرسالة",
   "pl": "die Nachrichten",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "die Quelle",
   "ar": "المصدر",
   "pl": "die Quellen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "die Werbung",
   "ar": "الإعلان",
   "pl": "die Werbungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "veröffentlichen",
   "ar": "ينشر",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "die Sicherheit",
   "ar": "الأمان",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "das Profil",
   "ar": "الملف الشخصي",
   "pl": "die Profile",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "löschen",
   "ar": "يحذف",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الإعلام والتكنولوجيا"
  },
  {
   "de": "die Meinung",
   "ar": "الرأي",
   "pl": "die Meinungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Müll",
   "ar": "النفايات",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Mülltrennung",
   "ar": "فرز النفايات",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "die Verpackung",
   "ar": "التغليف",
   "pl": "die Verpackungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "die Energie",
   "ar": "الطاقة",
   "pl": "die Energien",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "der Verbrauch",
   "ar": "الاستهلاك",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "vermeiden",
   "ar": "يتجنب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "die Umwelt",
   "ar": "البيئة",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "recyceln",
   "ar": "يعيد التدوير",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "das Produkt",
   "ar": "المنتج",
   "pl": "die Produkte",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "regional",
   "ar": "محلي (من المنطقة)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "das Siegel",
   "ar": "علامة الجودة",
   "pl": "die Siegel",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "bio",
   "ar": "بيولوجي",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "die Qualität",
   "ar": "الجودة",
   "pl": "die Qualitäten",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "gebraucht",
   "ar": "مستعمل",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "verzichten auf",
   "ar": "يتخلى عن",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البيئة والاستهلاك"
  },
  {
   "de": "die Regel",
   "ar": "القاعدة",
   "pl": "die Regeln",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "erlaubt",
   "ar": "مسموح",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "verboten",
   "ar": "ممنوع",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "die Anmeldung",
   "ar": "التسجيل",
   "pl": "die Anmeldungen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Pflicht",
   "ar": "الواجب",
   "pl": "die Pflichten",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "die Frist",
   "ar": "الأجل",
   "pl": "die Fristen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "beachten",
   "ar": "يراعي / يحترم",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "das Fest",
   "ar": "العيد / الحفل",
   "pl": "die Feste",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "die Tradition",
   "ar": "التقليد",
   "pl": "die Traditionen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "feiern",
   "ar": "يحتفل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Brauch",
   "ar": "العرف",
   "pl": "die Bräuche",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "einladen",
   "ar": "يدعو",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "das Geschenk",
   "ar": "الهدية",
   "pl": "die Geschenke",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Feiertag",
   "ar": "العطلة الرسمية",
   "pl": "die Feiertage",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "teilnehmen an",
   "ar": "يشارك في",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المجتمع والتعايش"
  },
  {
   "de": "die Ansicht",
   "ar": "الرأي / النظرة",
   "pl": "die Ansichten",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "zustimmen",
   "ar": "يوافق",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "widersprechen",
   "ar": "يعارض",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "das Argument",
   "ar": "الحجة",
   "pl": "die Argumente",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Vorteil",
   "ar": "الميزة",
   "pl": "die Vorteile",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "der Nachteil",
   "ar": "العيب",
   "pl": "die Nachteile",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "überzeugt",
   "ar": "مقتنع",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "der Standpunkt",
   "ar": "الموقف",
   "pl": "die Standpunkte",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "einerseits",
   "ar": "من جهة",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "andererseits",
   "ar": "من جهة أخرى",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "der Kompromiss",
   "ar": "الحل الوسط",
   "pl": "die Kompromisse",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "die Diskussion",
   "ar": "النقاش",
   "pl": "die Diskussionen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "überzeugen",
   "ar": "يقنع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "der Vorschlag",
   "ar": "الاقتراح",
   "pl": "die Vorschläge",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "sachlich",
   "ar": "موضوعي",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "die Mehrheit",
   "ar": "الأغلبية",
   "pl": "die Mehrheiten",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والنقاش"
  },
  {
   "de": "das Konto",
   "ar": "الحساب البنكي",
   "pl": "die Konten",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "die Abbuchung",
   "ar": "الخصم",
   "pl": "die Abbuchungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "der Dauerauftrag",
   "ar": "أمر دفع دائم",
   "pl": "die Daueraufträge",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "die Gebühr",
   "ar": "الرسوم",
   "pl": "die Gebühren",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "abheben",
   "ar": "يسحب نقوداً",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "das Girokonto",
   "ar": "الحساب الجاري",
   "pl": "die Girokonten",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "sich informieren über",
   "ar": "يستفسر عن",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "der Kredit",
   "ar": "القرض",
   "pl": "die Kredite",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "fällig",
   "ar": "مستحق (للدفع)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "der Betrag",
   "ar": "المبلغ",
   "pl": "die Beträge",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "die Mahnung",
   "ar": "إنذار بالدفع",
   "pl": "die Mahnungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "die Versicherung",
   "ar": "التأمين",
   "pl": "die Versicherungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "der Schaden",
   "ar": "الضرر",
   "pl": "die Schäden",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "die Police",
   "ar": "وثيقة التأمين",
   "pl": "die Policen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "sich wenden an",
   "ar": "يتوجه إلى",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المال والبنك والتأمين"
  },
  {
   "de": "der Verein",
   "ar": "النادي / الجمعية",
   "pl": "die Vereine",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "das Mitglied",
   "ar": "العضو",
   "pl": "die Mitglieder",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "die Mitgliedschaft",
   "ar": "العضوية",
   "pl": "die Mitgliedschaften",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "die Freizeit",
   "ar": "وقت الفراغ",
   "pl": "",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "sich treffen",
   "ar": "يلتقون",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Veranstaltung",
   "ar": "النشاط / التظاهرة",
   "pl": "die Veranstaltungen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "der Trainer",
   "ar": "المدرب",
   "pl": "die Trainer",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "ausprobieren",
   "ar": "يجرب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "das Ehrenamt",
   "ar": "العمل التطوعي",
   "pl": "die Ehrenämter",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "ehrenamtlich",
   "ar": "تطوعي",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "der Freiwillige",
   "ar": "المتطوع",
   "pl": "die Freiwilligen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "die Hilfe",
   "ar": "المساعدة",
   "pl": "die Hilfen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "sich engagieren",
   "ar": "ينخرط / يلتزم",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "die Gemeinschaft",
   "ar": "المجتمع",
   "pl": "die Gemeinschaften",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "der Einsatz",
   "ar": "المشاركة / الجهد",
   "pl": "die Einsätze",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "sinnvoll",
   "ar": "مفيد / ذو معنى",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وقت الفراغ والعمل التطوعي"
  },
  {
   "de": "der Traum",
   "ar": "الحلم",
   "pl": "die Träume",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "verwirklichen",
   "ar": "يحقق",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "die Möglichkeit",
   "ar": "الإمكانية",
   "pl": "die Möglichkeiten",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "die Entscheidung",
   "ar": "القرار",
   "pl": "die Entscheidungen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "die Zukunft",
   "ar": "المستقبل",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "wahrscheinlich",
   "ar": "على الأرجح",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "hoffentlich",
   "ar": "آمل أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "die Chance",
   "ar": "الفرصة",
   "pl": "die Chancen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "der Prüfungsteil",
   "ar": "جزء الامتحان",
   "pl": "die Prüfungsteile",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "der Lesetext",
   "ar": "النص المقروء",
   "pl": "die Lesetexte",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "der Lösungsschlüssel",
   "ar": "مفتاح الإجابات",
   "pl": "die Lösungsschlüssel",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "bestehen",
   "ar": "ينجح",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Prüfungsangst",
   "ar": "الخوف من الامتحان",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المستقبل والتحضير للامتحان"
  },
  {
   "de": "die These",
   "ar": "الأطروحة، الفكرة التي تدافع عنها",
   "pl": "die Thesen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "die Begründung",
   "ar": "التعليل، السبب",
   "pl": "die Begründungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "der Beleg",
   "ar": "الدليل، الحجة المادية",
   "pl": "die Belege",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "der Widerspruch",
   "ar": "التناقض",
   "pl": "die Widersprüche",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "folglich",
   "ar": "وبالتالي، إذن",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "demzufolge",
   "ar": "بناءً على ذلك",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "der Einwand",
   "ar": "الاعتراض",
   "pl": "die Einwände",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "einwenden",
   "ar": "يعترض",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "zwar",
   "ar": "صحيح أن… (ولكن)",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "dennoch",
   "ar": "ومع ذلك",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "das Gegenargument",
   "ar": "الحجة المضادة",
   "pl": "die Gegenargumente",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "überzeugend",
   "ar": "مقنع",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "die Zusammenfassung",
   "ar": "التلخيص",
   "pl": "die Zusammenfassungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "zusammenfassen",
   "ar": "يلخّص",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "der Kernpunkt",
   "ar": "النقطة الأساسية",
   "pl": "die Kernpunkte",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "die Aussage",
   "ar": "المضمون، القول",
   "pl": "die Aussagen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "wesentlich",
   "ar": "أساسي، جوهري",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "knapp",
   "ar": "قصير، مختصر",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المناقشة المتقدمة"
  },
  {
   "de": "die Digitalisierung",
   "ar": "الرقمنة",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Datenschutz",
   "ar": "حماية المعطيات",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Schnittstelle",
   "ar": "الواجهة، نقطة الربط",
   "pl": "die Schnittstellen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "papierlos",
   "ar": "بدون ورق",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Effizienz",
   "ar": "الفعالية، الكفاءة",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "umstellen auf",
   "ar": "يحوّل إلى",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Fortbildung",
   "ar": "التكوين المستمر",
   "pl": "die Fortbildungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "entlasten",
   "ar": "يخفف العبء على",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Führungskraft",
   "ar": "المسؤول، الإطار",
   "pl": "die Führungskräfte",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Vertrauen",
   "ar": "الثقة",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "delegieren",
   "ar": "يفوّض",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "vereinbaren",
   "ar": "يتفق على",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Rückmeldung",
   "ar": "التغذية الراجعة، الملاحظة",
   "pl": "die Rückmeldungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Verantwortung",
   "ar": "المسؤولية",
   "pl": "die Verantwortungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "kritisieren",
   "ar": "ينتقد",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "entscheiden",
   "ar": "يقرر",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Belastung",
   "ar": "الضغط، الحمل",
   "pl": "die Belastungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Überstunde",
   "ar": "ساعة إضافية",
   "pl": "die Überstunden",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "abschalten",
   "ar": "يفصل، يرتاح تماماً",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Ausgleich",
   "ar": "التوازن، البديل",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Erholung",
   "ar": "الراحة، الاستجمام",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "flexibel",
   "ar": "مرن",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "ausbrennen",
   "ar": "يحترق مهنياً (burnout)",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Forschung",
   "ar": "البحث العلمي",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Studie",
   "ar": "الدراسة",
   "pl": "die Studien",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Hypothese",
   "ar": "الفرضية",
   "pl": "die Hypothesen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "beweisen",
   "ar": "يثبت",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Stichprobe",
   "ar": "العينة",
   "pl": "die Stichproben",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "der Versuch",
   "ar": "التجربة، المحاولة",
   "pl": "die Versuche",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die künstliche Intelligenz",
   "ar": "الذكاء الاصطناعي",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "der Algorithmus",
   "ar": "الخوارزمية",
   "pl": "die Algorithmen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Datenmenge",
   "ar": "حجم المعطيات",
   "pl": "die Datenmengen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "trainieren",
   "ar": "يدرّب",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Vorhersage",
   "ar": "التوقع",
   "pl": "die Vorhersagen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Verzerrung",
   "ar": "التحيز، التشويه",
   "pl": "die Verzerrungen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "ersetzen",
   "ar": "يعوّض",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Ethik",
   "ar": "الأخلاق، الأخلاقيات",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "der Eingriff",
   "ar": "التدخل",
   "pl": "die Eingriffe",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Folge",
   "ar": "العاقبة، النتيجة",
   "pl": "die Folgen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "abwägen",
   "ar": "يوازن بين",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Würde",
   "ar": "الكرامة",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "der Missbrauch",
   "ar": "سوء الاستعمال",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "vertretbar",
   "ar": "مقبول أخلاقياً",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "verbieten",
   "ar": "يمنع",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "العلم والتقنية"
  },
  {
   "de": "die Behörde",
   "ar": "الإدارة العمومية",
   "pl": "die Behörden",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "der Antrag",
   "ar": "الطلب",
   "pl": "die Anträge",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "zuständig",
   "ar": "مختص، مسؤول عن",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "einreichen",
   "ar": "يقدّم (طلب)",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "der Bescheid",
   "ar": "الجواب الرسمي",
   "pl": "die Bescheide",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "beantragen",
   "ar": "يطلب رسمياً",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Zuständigkeit",
   "ar": "الاختصاص",
   "pl": "",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Wahl",
   "ar": "الانتخابات",
   "pl": "die Wahlen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "wählen",
   "ar": "ينتخب",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Stimme",
   "ar": "الصوت الانتخابي",
   "pl": "die Stimmen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "der Kandidat",
   "ar": "المرشح",
   "pl": "die Kandidaten",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Regierung",
   "ar": "الحكومة",
   "pl": "die Regierungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Opposition",
   "ar": "المعارضة",
   "pl": "",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "sich enthalten",
   "ar": "يمتنع عن التصويت",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Debatte",
   "ar": "النقاش",
   "pl": "die Debatten",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Forderung",
   "ar": "المطلب",
   "pl": "die Forderungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Minderheit",
   "ar": "الأقلية",
   "pl": "die Minderheiten",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "durchsetzen",
   "ar": "يفرض، يمرر",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "der Widerstand",
   "ar": "المقاومة",
   "pl": "",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Maßnahme",
   "ar": "الإجراء",
   "pl": "die Maßnahmen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "umstritten",
   "ar": "مثير للجدل",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "المجتمع والسياسة"
  },
  {
   "de": "die Erzählung",
   "ar": "القصة",
   "pl": "die Erzählungen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Handlung",
   "ar": "الأحداث",
   "pl": "",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Erzähler",
   "ar": "الراوي",
   "pl": "die Erzähler",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Pointe",
   "ar": "المفارقة الأخيرة",
   "pl": "die Pointen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Metapher",
   "ar": "الاستعارة",
   "pl": "die Metaphern",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "andeuten",
   "ar": "يشير ضمنياً",
   "pl": "",
   "theme": "culture",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Deutung",
   "ar": "التأويل",
   "pl": "die Deutungen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Spannung",
   "ar": "التشويق",
   "pl": "",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "das Gedicht",
   "ar": "القصيدة",
   "pl": "die Gedichte",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Strophe",
   "ar": "المقطع",
   "pl": "die Strophen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Vers",
   "ar": "البيت الشعري",
   "pl": "die Verse",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Reim",
   "ar": "القافية",
   "pl": "die Reime",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "das Motiv",
   "ar": "الموتيف، الفكرة المتكررة",
   "pl": "die Motive",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Stimmung",
   "ar": "الجو النفسي",
   "pl": "die Stimmungen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "das lyrische Ich",
   "ar": "الأنا الشاعرة",
   "pl": "",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "verdichten",
   "ar": "يكثف",
   "pl": "",
   "theme": "culture",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Analyse",
   "ar": "التحليل",
   "pl": "die Analysen",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "interpretieren",
   "ar": "يؤول، يفسر",
   "pl": "",
   "theme": "culture",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Höhepunkt",
   "ar": "لحظة الذروة",
   "pl": "die Höhepunkte",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Symbolik",
   "ar": "الرمزية",
   "pl": "",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Botschaft",
   "ar": "الرسالة",
   "pl": "die Botschaften",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Aufbau",
   "ar": "البنية",
   "pl": "",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "belegen",
   "ar": "يدعم بالدليل",
   "pl": "",
   "theme": "culture",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "der Bezug",
   "ar": "العلاقة، الإحالة",
   "pl": "die Bezüge",
   "theme": "culture",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "die Nachfrage",
   "ar": "الطلب",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "der Wettbewerb",
   "ar": "المنافسة",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Konkurrenz",
   "ar": "المنافس، المنافسة",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "der Gewinn",
   "ar": "الربح",
   "pl": "die Gewinne",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Ware",
   "ar": "السلعة",
   "pl": "die Waren",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "sinken",
   "ar": "ينقص، يهبط",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Inflation",
   "ar": "التضخم",
   "pl": "die Inflationen",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Schulden",
   "ar": "الديون",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Zinsen",
   "ar": "الفوائد",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "die Währung",
   "ar": "العملة",
   "pl": "die Währungen",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "ausgeben",
   "ar": "يصرف",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "das Einkommen",
   "ar": "الدخل",
   "pl": "die Einkommen",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "sparen",
   "ar": "يوفر، يقتصد",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "der Konsum",
   "ar": "الاستهلاك",
   "pl": "",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "der Verbraucher",
   "ar": "المستهلك",
   "pl": "die Verbraucher",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "der Rabatt",
   "ar": "التخفيض",
   "pl": "die Rabatte",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "nachhaltig",
   "ar": "مستدام",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الاقتصاد"
  },
  {
   "de": "wegwerfen",
   "ar": "يرمي",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Modalpartikel",
   "ar": "أداة النبرة",
   "pl": "die Modalpartikeln",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "allerdings",
   "ar": "فعلاً / ولكن",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "sozusagen",
   "ar": "إذا جاز التعبير",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "gelten als",
   "ar": "يُعتبر",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Nuance",
   "ar": "الفرق الدقيق",
   "pl": "die Nuancen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "unterstreichen",
   "ar": "يشدد، يؤكد",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "umgangssprachlich",
   "ar": "عامي",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "verstärken",
   "ar": "يقوي",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "der Stil",
   "ar": "الأسلوب",
   "pl": "die Stile",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Wortbildung",
   "ar": "تكوين الكلمات",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Formulierung",
   "ar": "الصياغة",
   "pl": "die Formulierungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "präzise",
   "ar": "دقيق",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "verständlich",
   "ar": "مفهوم",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "gehoben",
   "ar": "راقي، فصيح",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Nominalisierung",
   "ar": "التحويل إلى اسم",
   "pl": "die Nominalisierungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "überarbeiten",
   "ar": "يراجع ويحسّن",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "entweder … oder",
   "ar": "إما… أو",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "weder … noch",
   "ar": "لا… ولا",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "sowohl … als auch",
   "ar": "سواء… أو أيضاً",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "der Gegensatz",
   "ar": "التناقض",
   "pl": "die Gegensätze",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Aufzählung",
   "ar": "التعداد",
   "pl": "die Aufzählungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Schlussfolgerung",
   "ar": "الاستنتاج",
   "pl": "die Schlussfolgerungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Bedingung",
   "ar": "الشرط",
   "pl": "die Bedingungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "je nachdem",
   "ar": "حسب، وفقاً لـ",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "الأسلوب والتعابير"
  },
  {
   "de": "die Textsorte",
   "ar": "نوع النص",
   "pl": "die Textsorten",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Überschrift",
   "ar": "العنوان",
   "pl": "die Überschriften",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "das Schlüsselwort",
   "ar": "الكلمة المفتاحية",
   "pl": "die Schlüsselwörter",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "überfliegen",
   "ar": "يمر بسرعة على النص",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "der Zusammenhang",
   "ar": "السياق، العلاقة",
   "pl": "die Zusammenhänge",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "ableiten",
   "ar": "يستنتج",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "eindeutig",
   "ar": "واضح، بدون لبس",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Textstelle",
   "ar": "المقطع من النص",
   "pl": "die Textstellen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Ansage",
   "ar": "الإعلان الصوتي",
   "pl": "die Ansagen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Durchsage",
   "ar": "إعلان عبر المكبر",
   "pl": "die Durchsagen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Hinweis",
   "ar": "الإشارة، التنبيه",
   "pl": "die Hinweise",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "sich notieren",
   "ar": "يدون",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "verpassen",
   "ar": "يفوت",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Abfahrt",
   "ar": "الانطلاق",
   "pl": "die Abfahrten",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "deutlich",
   "ar": "واضح",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Anrede",
   "ar": "التحية في بداية الرسالة",
   "pl": "die Anreden",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "der Betreff",
   "ar": "الموضوع",
   "pl": "die Betreffe",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Grußformel",
   "ar": "عبارة الختام",
   "pl": "die Grußformeln",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Leitpunkte",
   "ar": "النقط المطلوبة",
   "pl": "",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "Stellung nehmen",
   "ar": "يتخذ موقفاً",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "begründen",
   "ar": "يعلل",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "ansprechen",
   "ar": "يتناول، يخاطب",
   "pl": "",
   "theme": "exam",
-  "pos": "x"
+  "pos": "x",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "die Kenntnisse",
   "ar": "المعرفة / المهارات",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "die Arbeitszeit",
   "ar": "وقت العمل",
   "pl": "die Arbeitszeiten",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العمل والبريد الإلكتروني"
  },
  {
   "de": "die Kündigung",
   "ar": "الإلغاء (فسخ العقد)",
   "pl": "die Kündigungen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "kaputt",
   "ar": "معطوب / مكسور",
   "pl": "",
   "theme": "home",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "reparieren",
   "ar": "يصلّح",
   "pl": "",
   "theme": "home",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Husten",
   "ar": "السعال",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "untersuchen",
   "ar": "يفحص",
   "pl": "",
   "theme": "health",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "die Krankschreibung",
   "ar": "الشهادة الطبية (الراحة)",
   "pl": "die Krankschreibungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "der Hustensaft",
   "ar": "شراب السعال",
   "pl": "die Hustensäfte",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والمواعيد"
  },
  {
   "de": "das Gleis",
   "ar": "السكة الحديدية",
   "pl": "die Gleise",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "das Einzelzimmer",
   "ar": "غرفة فردية",
   "pl": "die Einzelzimmer",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Übernachtung",
   "ar": "المبيت (ليلة في الفندق)",
   "pl": "die Übernachtungen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Koffer",
   "ar": "الحقيبة",
   "pl": "die Koffer",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Ankunft",
   "ar": "الوصول",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "umsteigen",
   "ar": "يبدّل القطار",
   "pl": "",
   "theme": "travel",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "der Schaffner",
   "ar": "المراقب (في القطار)",
   "pl": "die Schaffner",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Bahnsteig",
   "ar": "الرصيف",
   "pl": "die Bahnsteige",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Fahrplan",
   "ar": "جدول المواعيد",
   "pl": "die Fahrpläne",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Garantie",
   "ar": "الضمان",
   "pl": "die Garantien",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Kassenbon",
   "ar": "إيصال الصندوق",
   "pl": "die Kassenbons",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Mangel",
   "ar": "العيب",
   "pl": "die Mängel",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "zurückgeben",
   "ar": "يُرجع",
   "pl": "",
   "theme": "shop",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Verkäufer",
   "ar": "البائع",
   "pl": "die Verkäufer",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Rückerstattung",
   "ar": "إعادة المال",
   "pl": "die Rückerstattungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Lieferung",
   "ar": "التوصيل",
   "pl": "die Lieferungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Bestellung",
   "ar": "الطلب",
   "pl": "die Bestellungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Lieferzeit",
   "ar": "مدة التوصيل",
   "pl": "die Lieferzeiten",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "das Paket",
   "ar": "الطرد",
   "pl": "die Pakete",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Adresse",
   "ar": "العنوان (البريدي)",
   "pl": "die Adressen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Versand",
   "ar": "الإرسال (الشحن)",
   "pl": "",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Rücksendung",
   "ar": "إرجاع الطلب",
   "pl": "die Rücksendungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "das Wochenende",
   "ar": "نهاية الأسبوع",
   "pl": "die Wochenenden",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Ausflug",
   "ar": "النزهة / الرحلة القصيرة",
   "pl": "die Ausflüge",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "besuchen",
   "ar": "يزور",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "die Kindheit",
   "ar": "الطفولة",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "früher",
   "ar": "قديماً / سابقاً",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Ort",
   "ar": "المكان",
   "pl": "die Orte",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "die Erinnerung",
   "ar": "الذكرى",
   "pl": "die Erinnerungen",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "damals",
   "ar": "آنذاك / في ذلك الوقت",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Spielplatz",
   "ar": "ملعب الأطفال",
   "pl": "die Spielplätze",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "planen",
   "ar": "يخطط",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "vorhaben",
   "ar": "ينوي أن يفعل",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "der Plan",
   "ar": "الخطة",
   "pl": "die Pläne",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "der Wunsch",
   "ar": "الرغبة / الأمنية",
   "pl": "die Wünsche",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "sich wünschen",
   "ar": "يتمنى",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "gern",
   "ar": "بكل سرور / أحب",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "lieber",
   "ar": "أكثر (تفضيل)",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "am liebsten",
   "ar": "أكثر شيء",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "die Bitte",
   "ar": "الطلب / الرجاء",
   "pl": "die Bitten",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "höflich",
   "ar": "مؤدب",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل والخطط"
  },
  {
   "de": "das Formular",
   "ar": "الاستمارة",
   "pl": "die Formulare",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "ausfüllen",
   "ar": "يملأ",
   "pl": "",
   "theme": "city",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "sich anmelden",
   "ar": "يسجل",
   "pl": "",
   "theme": "city",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "der Ausweis",
   "ar": "البطاقة الوطنية / جواز",
   "pl": "die Ausweise",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Geburtsdatum",
   "ar": "تاريخ الميلاد",
   "pl": "die Geburtsdaten",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Unterschrift",
   "ar": "التوقيع",
   "pl": "die Unterschriften",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Angaben",
   "ar": "المعلومات / المعطيات",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Schreiben",
   "ar": "الخطاب / المراسلة",
   "pl": "die Schreiben",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Bestätigung",
   "ar": "التأكيد",
   "pl": "die Bestätigungen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "mitteilen",
   "ar": "يبلّغ / يخبر",
   "pl": "",
   "theme": "city",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Kopie",
   "ar": "النسخة",
   "pl": "die Kopien",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "unterschreiben",
   "ar": "يوقّع",
   "pl": "",
   "theme": "city",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Zeitung",
   "ar": "الجريدة",
   "pl": "die Zeitungen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Bericht",
   "ar": "التقرير",
   "pl": "die Berichte",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "die Sendung",
   "ar": "البرنامج (في التلفزة/الراديو)",
   "pl": "die Sendungen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "aktuell",
   "ar": "حالي / راهن",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "informieren",
   "ar": "يخبر / يعلم",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "vergleichen",
   "ar": "يقارن",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Grund",
   "ar": "السبب",
   "pl": "die Gründe",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "stimmen",
   "ar": "يكون صحيح",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "eigentlich",
   "ar": "في الحقيقة / أصلاً",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "gratulieren",
   "ar": "يهنّئ",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "gehören",
   "ar": "يكون ملكاً لـ",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "gefallen",
   "ar": "يعجب",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Gast",
   "ar": "الضيف",
   "pl": "die Gäste",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Einladung",
   "ar": "الدعوة",
   "pl": "die Einladungen",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "sich freuen",
   "ar": "يفرح",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "zusagen",
   "ar": "يقبل الدعوة",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Feier",
   "ar": "الحفلة",
   "pl": "die Feiern",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Gastgeber",
   "ar": "المضيف",
   "pl": "die Gastgeber",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "mitbringen",
   "ar": "يجلب معه",
   "pl": "",
   "theme": "family",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "trennen",
   "ar": "يفرز / يفصل",
   "pl": "",
   "theme": "weather",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Flasche",
   "ar": "القارورة",
   "pl": "die Flaschen",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "das Papier",
   "ar": "الورق",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Abfall",
   "ar": "النفايات",
   "pl": "die Abfälle",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Tonne",
   "ar": "الحاوية",
   "pl": "die Tonnen",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "sich beeilen",
   "ar": "يعجل",
   "pl": "",
   "theme": "weather",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "sich waschen",
   "ar": "يغسل (نفسه)",
   "pl": "",
   "theme": "weather",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Alltag",
   "ar": "الحياة اليومية",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "sich anziehen",
   "ar": "يلبس",
   "pl": "",
   "theme": "weather",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Wecker",
   "ar": "المنبه",
   "pl": "die Wecker",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "der Teil",
   "ar": "الجزء",
   "pl": "die Teile",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "das Beispiel",
   "ar": "المثال",
   "pl": "die Beispiele",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "ankreuzen",
   "ar": "يعلّم (بـ X)",
   "pl": "",
   "theme": "study",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "zuordnen",
   "ar": "يطابق (يصل)",
   "pl": "",
   "theme": "study",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "der Brief",
   "ar": "الخطاب",
   "pl": "die Briefe",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "der Gruß",
   "ar": "التحية في الختام",
   "pl": "die Grüße",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "der Inhalt",
   "ar": "المحتوى",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Notiz",
   "ar": "الملاحظة",
   "pl": "die Notizen",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "verbinden",
   "ar": "يربط",
   "pl": "",
   "theme": "study",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "kommen aus",
   "ar": "يأتي من",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "die Postleitzahl",
   "ar": "الرمز البريدي",
   "pl": "die Postleitzahlen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "kosten",
   "ar": "يكلّف / الثمن",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "halb",
   "ar": "نصف",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "die Million",
   "ar": "المليون",
   "pl": "die Millionen",
   "theme": "numbers",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "verheiratet",
   "ar": "متزوج",
   "pl": "",
   "theme": "family",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "ledig",
   "ar": "عازب/غير متزوج",
   "pl": "",
   "theme": "family",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "jung",
   "ar": "صغير في السن",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "die Haare",
   "ar": "الشعر",
   "pl": "",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "die Augen",
   "ar": "العينان",
   "pl": "",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "möbliert",
   "ar": "مفروشة",
   "pl": "",
   "theme": "home",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "leise",
   "ar": "بهدوء",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "السكن والمنزل"
  },
  {
   "de": "frühstücken",
   "ar": "يتناول الفطور",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "die Entschuldigung",
   "ar": "الاعتذار",
   "pl": "die Entschuldigungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "satt",
   "ar": "شبعان",
   "pl": "",
   "theme": "food",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "möchten",
   "ar": "يريد (بأدب)",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Kellner",
   "ar": "النادل",
   "pl": "die Kellner",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "zu Fuß",
   "ar": "على قدميه",
   "pl": "",
   "theme": "travel",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "abbiegen",
   "ar": "يلف",
   "pl": "",
   "theme": "dir",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "der Kollege",
   "ar": "الزميل",
   "pl": "die Kollegen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "die Unterlagen",
   "ar": "الوثائق",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "dreimal täglich",
   "ar": "ثلاث مرات في اليوم",
   "pl": "",
   "theme": "health",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "letzte Woche",
   "ar": "الأسبوع الماضي",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "das Leseverstehen",
   "ar": "فهم المقروء",
   "pl": "",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "das Hörverstehen",
   "ar": "فهم المسموع",
   "pl": "",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Punkte",
   "ar": "النقاط",
   "pl": "",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "تدريب على امتحان A1"
  },
  {
   "de": "die Durchführung",
   "ar": "التنفيذ، الإجراء",
   "pl": "die Durchführungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Berücksichtigung",
   "ar": "المراعاة، الأخذ بعين الاعتبار",
   "pl": "die Berücksichtigungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Zunahme",
   "ar": "الزيادة، التزايد",
   "pl": "die Zunahmen",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Erhebung",
   "ar": "جمع البيانات، الاستقصاء",
   "pl": "die Erhebungen",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Senkung",
   "ar": "التخفيض",
   "pl": "die Senkungen",
   "theme": "economy",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Auseinandersetzung",
   "ar": "التعامل مع، النقاش، المواجهة",
   "pl": "die Auseinandersetzungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "das Bestreben",
   "ar": "السعي، المجهود",
   "pl": "die Bestrebungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "das Verfahren",
   "ar": "الإجراء، الطريقة",
   "pl": "die Verfahren",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "der Vorgang",
   "ar": "العملية، الواقعة",
   "pl": "die Vorgänge",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "erfolgen",
   "ar": "يتم، يقع",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "vorsehen",
   "ar": "ينص على، يخطط لـ",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Stellungnahme",
   "ar": "الرأي المكتوب، البيان",
   "pl": "die Stellungnahmen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "in Frage stellen",
   "ar": "يشكك في، يطرح للتساؤل",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "zur Anwendung kommen",
   "ar": "يُطبَّق، يُستعمل",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الأسلوب الاسمي والكتابة الرسمية"
  },
  {
   "de": "die Behauptung",
   "ar": "الادعاء",
   "pl": "die Behauptungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "behaupten",
   "ar": "يدّعي",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "angeben",
   "ar": "يصرّح، يذكر",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "widerlegen",
   "ar": "يفنّد، يبطل",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "einräumen",
   "ar": "يعترف بـ، يقرّ",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "das Protokoll",
   "ar": "المحضر",
   "pl": "die Protokolle",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "zitieren",
   "ar": "يقتبس",
   "pl": "",
   "theme": "science",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "wörtlich",
   "ar": "حرفياً",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "sinngemäß",
   "ar": "بالمعنى",
   "pl": "",
   "theme": "style",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "dementieren",
   "ar": "ينفي",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "bestätigen",
   "ar": "يؤكد",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "die Erklärung",
   "ar": "البيان، التوضيح",
   "pl": "die Erklärungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "der Befund",
   "ar": "النتيجة، المعطى العلمي",
   "pl": "die Befunde",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "der Vorwurf",
   "ar": "العتاب، اللوم",
   "pl": "die Vorwürfe",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "bereuen",
   "ar": "يندم على",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "versäumen",
   "ar": "يفوّت، يضيّع",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Unterlassung",
   "ar": "الإهمال، الامتناع",
   "pl": "die Unterlassungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "unterlassen",
   "ar": "يمتنع عن، يكف",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Konsequenz",
   "ar": "النتيجة، التبعة",
   "pl": "die Konsequenzen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "vermeidbar",
   "ar": "يمكن تجنبه",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Fahrlässigkeit",
   "ar": "الإهمال، التقصير",
   "pl": "die Fahrlässigkeiten",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Aufforderung",
   "ar": "الطلب الملزم، الدعوة",
   "pl": "die Aufforderungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "nahelegen",
   "ar": "يقترح بقوة، ينصح",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "angebracht",
   "ar": "مستحسن، مناسب",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Zurückhaltung",
   "ar": "التحفظ",
   "pl": "",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "der Vorbehalt",
   "ar": "التحفظ، الشرط",
   "pl": "die Vorbehalte",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "es sei denn",
   "ar": "إلا إذا",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "andernfalls",
   "ar": "وإلا، في الحالة الأخرى",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Rücksicht",
   "ar": "المراعاة، الاعتبار",
   "pl": "",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الافتراض والندم والأدب"
  },
  {
   "de": "die Genehmigung",
   "ar": "الترخيص، الموافقة الرسمية",
   "pl": "die Genehmigungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "bewilligen",
   "ar": "يوافق على، يمنح",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "vorlegen",
   "ar": "يقدم للمراجعة",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "die Auflage",
   "ar": "الشرط الملزم، التكليف",
   "pl": "die Auflagen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "nachvollziehbar",
   "ar": "قابل للفهم والتتبع",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "sich lassen",
   "ar": "يمكن، يُقبل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "es gilt",
   "ar": "يجب، يستوجب",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "erstattet bekommen",
   "ar": "يسترجع (المال)",
   "pl": "",
   "theme": "society",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "unvermeidbar",
   "ar": "لا مفر منه",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "die Überprüfung",
   "ar": "المراجعة، التدقيق",
   "pl": "die Überprüfungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "entfallen",
   "ar": "يسقط، يلغى",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "المبني للمجهول وبدائله"
  },
  {
   "de": "sofern",
   "ar": "بشرط أن، إذا",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "sobald",
   "ar": "بمجرد أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "wobei",
   "ar": "مع أن، حيث",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "insofern als",
   "ar": "من حيث أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "hinzukommt, dass",
   "ar": "ويضاف إلى ذلك أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "davon ausgehen",
   "ar": "ينطلق من، يعتبر",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "das Vorfeld",
   "ar": "الموضع الأول في الجملة",
   "pl": "die Vorfelder",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "das Mittelfeld",
   "ar": "وسط الجملة",
   "pl": "die Mittelfelder",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "die Ausklammerung",
   "ar": "الإخراج من الجملة (التأخير)",
   "pl": "die Ausklammerungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "die Hervorhebung",
   "ar": "الإبراز",
   "pl": "die Hervorhebungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "die Reihenfolge",
   "ar": "الترتيب",
   "pl": "die Reihenfolgen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "der Fokus",
   "ar": "التركيز",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "hervorheben",
   "ar": "يبرز",
   "pl": "",
   "theme": "style",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "die Satzglieder",
   "ar": "مكونات الجملة",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "الجمل المتداخلة وترتيب الكلام"
  },
  {
   "de": "die Regelung",
   "ar": "التنظيم، القرار التنظيمي",
   "pl": "die Regelungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "beschließen",
   "ar": "يقرر",
   "pl": "",
   "theme": "society",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "zunehmend",
   "ar": "بشكل متزايد",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "betroffen",
   "ar": "معني، متضرر",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "die Entwicklung",
   "ar": "التطور",
   "pl": "die Entwicklungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "die Gleichzeitigkeit",
   "ar": "التزامن",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "die Vorzeitigkeit",
   "ar": "الأسبقية الزمنية",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "missverständlich",
   "ar": "قابل لسوء الفهم",
   "pl": "",
   "theme": "style",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "die Konstruktion",
   "ar": "البنية، التركيب",
   "pl": "die Konstruktionen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "umformen",
   "ar": "يعيد الصياغة",
   "pl": "",
   "theme": "style",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "die Verkürzung",
   "ar": "الاختصار",
   "pl": "die Verkürzungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Partizip كصفة"
  },
  {
   "de": "gleichwohl",
   "ar": "ومع ذلك (رسمي)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "infolgedessen",
   "ar": "ونتيجة لذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "insofern",
   "ar": "من هذه الناحية، إلى هذا الحد",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "zumal",
   "ar": "خاصة أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "wenngleich",
   "ar": "ولو أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "somit",
   "ar": "وهكذا، بذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "die Abwägung",
   "ar": "الموازنة بين الخيارات",
   "pl": "die Abwägungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "ausschlaggebend",
   "ar": "حاسم، مرجّح",
   "pl": "",
   "theme": "argue",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "das Kriterium",
   "ar": "المعيار",
   "pl": "die Kriterien",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "روابط الحجة"
  },
  {
   "de": "das Register",
   "ar": "المستوى اللغوي",
   "pl": "die Register",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "die Ellipse",
   "ar": "الحذف (جملة ناقصة)",
   "pl": "die Ellipsen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "salopp",
   "ar": "غير متكلف، مرتخٍ",
   "pl": "",
   "theme": "style",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "distanziert",
   "ar": "متحفظ، بمسافة",
   "pl": "",
   "theme": "style",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "die Betreffzeile",
   "ar": "سطر الموضوع",
   "pl": "die Betreffzeilen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "das Anliegen",
   "ar": "الطلب، الشأن",
   "pl": "die Anliegen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "verbindlich",
   "ar": "ملزم، مؤكد",
   "pl": "",
   "theme": "society",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "die Fristsetzung",
   "ar": "تحديد الأجل",
   "pl": "die Fristsetzungen",
   "theme": "society",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "um Verständnis bitten",
   "ar": "يلتمس التفهم",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "mit freundlichen Grüßen",
   "ar": "مع تحياتي (ختام رسمي)",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "مستوى اللغة: كتابي وكلام"
  },
  {
   "de": "die Erörterung",
   "ar": "المقالة الحجاجية",
   "pl": "die Erörterungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "der Gesichtspunkt",
   "ar": "وجهة النظر، الجانب",
   "pl": "die Gesichtspunkte",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "der rote Faden",
   "ar": "الخط الناظم",
   "pl": "",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "das Argument entkräften",
   "ar": "يبطل الحجة",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "die Einleitung",
   "ar": "المقدمة",
   "pl": "die Einleitungen",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "der Schluss",
   "ar": "الخاتمة",
   "pl": "die Schlüsse",
   "theme": "style",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "der Kern",
   "ar": "الجوهر، اللب",
   "pl": "die Kerne",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "zuspitzen",
   "ar": "يشدد، يبالغ في التشديد",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "die Hauptaussage",
   "ar": "الفكرة الأساسية",
   "pl": "die Hauptaussagen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "weglassen",
   "ar": "يحذف، يتجاهل",
   "pl": "",
   "theme": "style",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "die Wertung",
   "ar": "التقييم",
   "pl": "die Wertungen",
   "theme": "argue",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "hervorgehen aus",
   "ar": "يتبين من",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "Erörterung وZusammenfassung"
  },
  {
   "de": "das Verlaufsprotokoll",
   "ar": "محضر سير الاجتماع",
   "pl": "die Verlaufsprotokolle",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "das Ergebnisprotokoll",
   "ar": "محضر النتائج",
   "pl": "die Ergebnisprotokolle",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "festhalten",
   "ar": "يثبت، يسجل",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "die Tagesordnung",
   "ar": "جدول الأعمال",
   "pl": "die Tagesordnungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "der Beschluss",
   "ar": "القرار",
   "pl": "die Beschlüsse",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "vertagen",
   "ar": "يؤجل",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "vermerken",
   "ar": "يدوّن، يلاحظ",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "der Leserbrief",
   "ar": "رسالة القارئ",
   "pl": "die Leserbriefe",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "Bezug nehmen auf",
   "ar": "يرجع إلى، يشير إلى",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "die Zuschrift",
   "ar": "الرسالة الواردة",
   "pl": "die Zuschriften",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "das Anschreiben",
   "ar": "رسالة التقديم",
   "pl": "die Anschreiben",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "die Anforderung",
   "ar": "المتطلب",
   "pl": "die Anforderungen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "nachweisen",
   "ar": "يثبت، يبرهن",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "die Stelle antreten",
   "ar": "يلتحق بالمنصب",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "entkräften",
   "ar": "يبطل، يفند",
   "pl": "",
   "theme": "argue",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "Bericht، Protokoll، Leserbrief"
  },
  {
   "de": "es lässt sich zeigen",
   "ar": "يمكن أن نبين",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "hindeuten auf",
   "ar": "يشير إلى، يدل على",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "gemäß",
   "ar": "وفقاً ل",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "zufolge",
   "ar": "حسب (بعد الاسم)",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "die Signifikanz",
   "ar": "الدلالة الإحصائية",
   "pl": "",
   "theme": "science",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "der Stand der Forschung",
   "ar": "حالة البحث",
   "pl": "",
   "theme": "science",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "auf den Punkt kommen",
   "ar": "يدخل في الموضوع مباشرة",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "der Spielraum",
   "ar": "هامش المناورة",
   "pl": "die Spielräume",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "entgegenkommen",
   "ar": "يتنازل، يلبي",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "die Zusage",
   "ar": "التعهد، الموافقة",
   "pl": "die Zusagen",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "unterbrechen",
   "ar": "يقاطع",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "C1",
+  "taughtIn": "لغة العلم والعمل"
  },
  {
   "de": "eine Entscheidung treffen",
   "ar": "يتخذ قراراً",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "Kritik üben an",
   "ar": "ينتقد",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "zur Verfügung stellen",
   "ar": "يضع تحت التصرف",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "in Kauf nehmen",
   "ar": "يتقبل التبعات",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "eine Rolle spielen",
   "ar": "يلعب دوراً",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "auf Widerstand stoßen",
   "ar": "يواجه مقاومة",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "den Rahmen sprengen",
   "ar": "يخرج عن الإطار",
   "pl": "",
   "theme": "argue",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "ins Gewicht fallen",
   "ar": "يكون له وزن",
   "pl": "",
   "theme": "economy",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Prüfungsordnung",
   "ar": "نظام الامتحان",
   "pl": "die Prüfungsordnungen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Aufgabenstellung",
   "ar": "صياغة المهمة",
   "pl": "die Aufgabenstellungen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "der Lösungsbogen",
   "ar": "ورقة الإجابات",
   "pl": "die Lösungsbögen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Gewichtung",
   "ar": "الترجيح، النقاط",
   "pl": "die Gewichtungen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Bestehensgrenze",
   "ar": "عتبة النجاح",
   "pl": "die Bestehensgrenzen",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Zeitvorgabe",
   "ar": "الوقت المحدد",
   "pl": "die Zeitvorgaben",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "die Sprachbausteine",
   "ar": "تمارين اللغة (قواعد ومفردات)",
   "pl": "",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "C1",
+  "taughtIn": "التعابير والامتحان"
  },
  {
   "de": "der Punkt",

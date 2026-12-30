@@ -272,9 +272,12 @@ html[data-theme="dark"] .dline .who{color:var(--gold-2)}
 .slot button{padding:.3rem .5rem;border-radius:5px;background:var(--line-2);border:1px solid var(--line);font-family:var(--f-lat);font-size:.82rem;direction:ltr}
 
 .quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:1.6rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid var(--line)}
-.score-ring{--p:0;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-lat);font-weight:600;font-size:.86rem;
+.score-ring{--p:0;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-lat);font-weight:600;font-size:.86rem;
   background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--line) 0)}
-.score-ring span{width:46px;height:46px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-variant-numeric:tabular-nums}
+/* the inner disc has to hold the widest true figure the page can show - «100.0%» -
+   without the font shrinking to fit */
+.score-ring span{width:62px;height:62px;border-radius:50%;background:var(--paper);display:grid;place-items:center;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
 
 .lesson-nav{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--line)}
 
@@ -293,14 +296,16 @@ html[data-theme="dark"] .dline .who{color:var(--gold-2)}
 .filters button:hover{color:var(--ink)}
 .filters button.on{background:var(--navy-900);color:#F7F4EC;border-color:var(--navy-900)}
 html[data-theme="dark"] .filters button.on{background:var(--gold);color:#16120A;border-color:var(--gold)}
-.dict-list{display:grid;gap:.4rem;margin-top:.8rem}
-@media(min-width:940px){.dict-list{grid-template-columns:1fr 1fr;gap:.4rem .6rem}}
+.dict-list{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem;margin-top:.8rem}
+@media(min-width:940px){.dict-list{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.4rem .6rem}}
 .dict-row{display:flex;align-items:center;gap:.55rem;padding:.55rem .7rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);transition:border-color .16s}
 .dict-row:hover{border-color:rgba(201,155,46,.45)}
-.dict-row .dw{display:flex;align-items:baseline;gap:.45rem;min-width:0;flex-wrap:wrap}
+.dict-row .dw{display:flex;flex-direction:column;gap:.15rem;min-width:0;flex:1 1 auto}
 .dict-row .w{font-family:var(--f-lat);font-weight:600;font-size:.95rem;direction:ltr;text-align:left;unicode-bidi:plaintext}
 .dict-row .ar{font-size:.84rem;color:var(--muted)}
-.dict-row .pl{font-family:var(--f-lat);font-size:.68rem;color:var(--muted-2);direction:ltr;margin-inline-start:auto;text-align:end;min-width:0;unicode-bidi:plaintext}
+.dict-row .sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .5rem;min-width:0}
+.dict-row .pl{font-family:var(--f-lat);font-size:.7rem;color:var(--muted-2);direction:ltr;text-align:start;unicode-bidi:plaintext;overflow-wrap:anywhere}
+.dict-row .acts{display:flex;align-items:center;gap:.4rem;flex:none}
 .dict-row .audio-btn,.dict-row .add-card{flex:none}
 .dict-empty{text-align:center;padding:2.4rem 1rem;color:var(--muted)}
 
@@ -559,3 +564,87 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .v-ex{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
 .v-ex-audio{width:26px;height:26px;min-height:0;padding:0;flex:0 0 auto}
 .v-ex-audio svg{width:14px;height:14px}
+
+/* ---------- dashboard (لوحة التحكم): today, level, tasks, calendar ---------- */
+.dash{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin-top:1rem}
+.dash-today{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem}
+.dash-goal{display:flex;gap:.9rem;align-items:center;min-width:0;flex:1 1 15rem}
+.ring{width:74px;height:74px;border-radius:50%;flex:0 0 auto;position:relative;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:conic-gradient(var(--gold) calc(var(--p,0)*1%),var(--line-2) 0)}
+.ring::before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--paper)}
+.ring b{position:relative;font-family:var(--f-disp);font-size:1.05rem;line-height:1}
+.ring b span{font-size:.66rem;color:var(--muted)}
+.ring i{position:relative;font-style:normal;font-size:.6rem;color:var(--muted);margin-top:.15rem}
+.dash-side{display:flex;gap:1.1rem;flex-wrap:wrap}
+.dash-side>div{display:flex;flex-direction:column;min-width:4.2rem}
+.dash-side b{font-family:var(--f-disp);font-size:1.15rem;line-height:1.1}
+.dash-side span{font-size:.68rem;color:var(--muted)}
+.dash-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+@media(min-width:820px){.dash-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.task-list{display:grid;gap:.4rem;margin-top:.6rem}
+.task{display:flex;gap:.6rem;align-items:center;padding:.55rem .7rem;border:1px solid var(--line-2);
+  border-radius:12px;text-decoration:none;color:inherit;transition:border-color .15s,background .15s}
+.task:hover,.task:focus-visible{border-color:var(--gold);background:var(--gold-soft)}
+.task .t-ic{flex:0 0 auto;display:grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;
+  background:var(--line-2);color:var(--ink)}
+.task .t-ic svg{width:13px;height:13px}
+.task .t-body{display:flex;flex-direction:column;min-width:0;flex:1}
+.task .t-body b{font-size:.85rem}
+.task .t-body span{font-size:.72rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.task .t-state{font-size:.66rem;color:var(--muted);flex:0 0 auto}
+.task.is-done{opacity:.6}
+.cal{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;margin-top:.6rem}
+.cal-c{display:block;aspect-ratio:1;border-radius:3px;background:var(--line-2)}
+.cal-c.l1{background:rgba(201,155,46,.32)}
+.cal-c.l2{background:rgba(201,155,46,.62)}
+.cal-c.l3{background:var(--gold)}
+.cal-c.today{outline:2px solid var(--ink);outline-offset:1px}
+.cal-key{display:inline-flex;gap:3px;align-items:center}
+.cal-key .cal-c{width:11px;height:11px;aspect-ratio:auto}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-top:.6rem}
+.mini-stats>div{display:flex;flex-direction:column;gap:.1rem;padding:.5rem .65rem;border-radius:10px;background:var(--line-2)}
+.mini-stats b{font-family:var(--f-disp);font-size:1.1rem;line-height:1.1}
+.mini-stats span{font-size:.67rem;color:var(--muted)}
+/* the level card carries the level's own modules, so it never reads as an empty box */
+.mod-mini{display:grid;gap:.15rem;margin-top:.7rem}
+.mod-row{display:flex;align-items:center;gap:.5rem;padding:.35rem .1rem;text-decoration:none;color:inherit;
+  border-top:1px solid var(--line-2)}
+.mod-row:first-child{border-top:0}
+.mod-row .mod-n{font-family:var(--f-lat);font-size:.68rem;color:var(--muted);flex:0 0 1.4rem}
+.mod-row .mod-t{display:flex;flex-direction:column;min-width:0;flex:1}
+.mod-row .mod-t b{font-size:.78rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mod-row .mod-t i{font-style:normal;font-size:.66rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mod-row .mod-p{display:flex;align-items:center;gap:.4rem;flex:0 0 6.4rem}
+.mod-row .mod-p .bar{flex:1}
+/* dictionary: favourites and the level tag */
+.fav-btn{border:0;background:transparent;font-size:1.05rem;line-height:1;color:var(--muted-2);cursor:pointer;padding:.1rem .25rem}
+.fav-btn.on{color:var(--gold)}
+.chip-tiny{font-size:.6rem;padding:.05rem .35rem;opacity:.8}
+/* the dictionary's filter rows wrap instead of scrolling sideways: a hidden filter is a filter nobody uses */
+.filters.wrap{flex-wrap:wrap;overflow:visible}
+.filters.wrap button{font-size:.74rem;padding:.28rem .6rem}
+.theme-fold{margin:.15rem 0 .1rem}
+.theme-fold>summary{cursor:pointer;font-size:.76rem;font-weight:600;color:var(--muted);padding:.3rem 0;list-style:none}
+.theme-fold>summary::-webkit-details-marker{display:none}
+.theme-fold>summary::before{content:"▾";margin-inline-end:.35rem;font-size:.7rem}
+.theme-fold[open]>summary::before{content:"▴"}
+/* very narrow phones: let the dashboard rows wrap instead of pushing the page sideways */
+@media(max-width:380px){
+  .task{flex-wrap:wrap}
+  .task .t-body{flex:1 1 9rem}
+  .task .t-body span{white-space:normal;overflow:visible;text-overflow:clip}
+  .task .t-state{flex:0 1 auto;max-width:40%;text-align:end}
+  .mod-row{flex-wrap:wrap}
+  .mod-row .mod-t b,.mod-row .mod-t i{white-space:normal;overflow:visible}
+  .mod-row .mod-p{flex:1 1 100%;padding-inline-start:1.9rem}
+  .dash-side{gap:.7rem}
+  .dash-side>div{min-width:3.2rem}
+}
+/* reference rows: licence notes and URLs are long unbroken strings and must wrap, not widen the page */
+.list-plain{min-width:0}
+.list-plain>div{min-width:0;overflow-wrap:anywhere}
+.list-plain a{overflow-wrap:anywhere}
+/* a download button carrying a long file name must wrap inside the card, not push the page */
+.list-plain .btn{max-width:100%;white-space:normal;text-align:start;overflow-wrap:anywhere;line-height:1.5}

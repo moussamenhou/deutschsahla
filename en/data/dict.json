@@ -4,1337 +4,1719 @@
   "ar": "أهلا / السلام",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "good morning",
   "ar": "صباح الخير",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "good evening",
   "ar": "مساء الخير",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "my name is",
   "ar": "اسمي هو",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "nice to meet you",
   "ar": "تشرفنا",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "how are you",
   "ar": "كيف حالك",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "fine, thanks",
   "ar": "بخير، شكرا",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "goodbye",
   "ar": "إلى اللقاء",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "country",
   "ar": "البلاد",
   "pl": "countries",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "city",
   "ar": "المدينة",
   "pl": "cities",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "from",
   "ar": "من",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "live",
   "ar": "يسكن / يعيش",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "speak",
   "ar": "يتحدث / يتحدث",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "language",
   "ar": "اللغة",
   "pl": "languages",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "student",
   "ar": "طالب",
   "pl": "students",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "teacher",
   "ar": "أستاذ",
   "pl": "teachers",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "one",
   "ar": "واحد",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "ten",
   "ar": "عشرة",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "twenty",
   "ar": "عشرين",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "hundred",
   "ar": "مئة",
   "pl": "hundreds",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "phone number",
   "ar": "رقم الهاتف",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "how old",
   "ar": "كم العمر",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "year",
   "ar": "عام / سنة",
   "pl": "years",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "number",
   "ar": "رقم",
   "pl": "numbers",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "o'clock",
   "ar": "بالضبط (في الساعة)",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "half past",
   "ar": "والنص (9:30)",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "quarter past",
   "ar": "وربع (9:15)",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "Monday",
   "ar": "الاثنين",
   "pl": "Mondays",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "week",
   "ar": "الأسبوع",
   "pl": "weeks",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "month",
   "ar": "الشهر",
   "pl": "months",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "today",
   "ar": "اليوم",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "appointment",
   "ar": "موعد",
   "pl": "appointments",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "family",
   "ar": "العائلة",
   "pl": "families",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "mother",
   "ar": "الأم",
   "pl": "mothers",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "father",
   "ar": "الأب",
   "pl": "fathers",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "brother",
   "ar": "الأخ",
   "pl": "brothers",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "sister",
   "ar": "الأخت",
   "pl": "sisters",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "son",
   "ar": "الابن",
   "pl": "sons",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "daughter",
   "ar": "البنت",
   "pl": "daughters",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "married",
   "ar": "متزوج",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "tall",
   "ar": "طويل",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "short",
   "ar": "قصير",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "young",
   "ar": "صغير السن",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "old",
   "ar": "كبير السن / قديم",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "kind",
   "ar": "طيب / لطيف",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "funny",
   "ar": "مضحك",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "friendly",
   "ar": "ودود / اجتماعي",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "quiet",
   "ar": "هادئ / ساكت",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "العائلة والناس"
  },
  {
   "de": "house",
   "ar": "منزل",
   "pl": "houses",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "flat",
   "ar": "شقة",
   "pl": "flats",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "kitchen",
   "ar": "المطبخ",
   "pl": "kitchens",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "bedroom",
   "ar": "غرفة النوم",
   "pl": "bedrooms",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "bathroom",
   "ar": "الحمام",
   "pl": "bathrooms",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "furniture",
   "ar": "الأثاث",
   "pl": "",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "rent",
   "ar": "الإيجار / يستأجر",
   "pl": "",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "address",
   "ar": "العنوان",
   "pl": "addresses",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "next to",
   "ar": "بجانب / أمام",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "between",
   "ar": "بين",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "under",
   "ar": "تحت",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "near",
   "ar": "قريب من",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "neighbour",
   "ar": "الجار",
   "pl": "neighbours",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "building",
   "ar": "العمارة",
   "pl": "buildings",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "floor",
   "ar": "الطابق",
   "pl": "floors",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "street",
   "ar": "الشارع",
   "pl": "streets",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "السكن والبيت"
  },
  {
   "de": "get up",
   "ar": "يستيقظ من النوم",
   "pl": "",
   "theme": "time",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "have breakfast",
   "ar": "يفطر",
   "pl": "",
   "theme": "time",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "go to work",
   "ar": "يمشي للخدمة",
   "pl": "",
   "theme": "time",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "start",
   "ar": "يبدا",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "finish",
   "ar": "ينتهي",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "always",
   "ar": "دائما",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "sometimes",
   "ar": "أحيانا",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "never",
   "ar": "أبدا / في حياته",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "meet",
   "ar": "يتلاقى",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "free",
   "ar": "متفرغ / عنده الوقت",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "busy",
   "ar": "مشغول",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "cancel",
   "ar": "يلغي",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "change",
   "ar": "يبدل",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "next week",
   "ar": "الأسبوع القادم",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "this afternoon",
   "ar": "هذا المساء",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "late",
   "ar": "متأخر",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "اليوم والمواعيد"
  },
  {
   "de": "bread",
   "ar": "الخبز",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "milk",
   "ar": "الحليب",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "water",
   "ar": "الماء",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "money",
   "ar": "النقود",
   "pl": "",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "cheap",
   "ar": "رخيص",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "expensive",
   "ar": "غالي",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "kilo",
   "ar": "كيلو",
   "pl": "kilos",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "pay",
   "ar": "يخلص",
   "pl": "",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "shirt",
   "ar": "قميص",
   "pl": "shirts",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "trousers",
   "ar": "بنطال",
   "pl": "trousers",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "shoes",
   "ar": "أحذية",
   "pl": "shoes",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "size",
   "ar": "المقاس",
   "pl": "sizes",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "try on",
   "ar": "يجرب (لبسة)",
   "pl": "",
   "theme": "clothes",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "colour",
   "ar": "اللون",
   "pl": "colours",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "black",
   "ar": "أسود",
   "pl": "",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "small",
   "ar": "صغير",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "breakfast",
   "ar": "الفطور",
   "pl": "breakfasts",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "lunch",
   "ar": "الغداء",
   "pl": "lunches",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "dinner",
   "ar": "العشاء",
   "pl": "dinners",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "chicken",
   "ar": "الدجاج",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "rice",
   "ar": "الأرز",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "salad",
   "ar": "السلطة",
   "pl": "salads",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "hungry",
   "ar": "جائع",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "thirsty",
   "ar": "عطشان",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "menu",
   "ar": "قائمة الطعام / القائمة",
   "pl": "menus",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "order",
   "ar": "يطلب / الطلب",
   "pl": "orders",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "bill",
   "ar": "الفاتورة",
   "pl": "bills",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "waiter",
   "ar": "النادل / الخادم",
   "pl": "waiters",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "table",
   "ar": "الطاولة",
   "pl": "tables",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "drink",
   "ar": "يشرب / مشروب",
   "pl": "drinks",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "tip",
   "ar": "البقشيش",
   "pl": "tips",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "delicious",
   "ar": "لذيذ",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الأكل والمطعم"
  },
  {
   "de": "ticket",
   "ar": "التذكرة",
   "pl": "tickets",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "train",
   "ar": "القطار",
   "pl": "trains",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "bus",
   "ar": "الحافلة",
   "pl": "buses",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "station",
   "ar": "المحطة",
   "pl": "stations",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "leave",
   "ar": "يخرج / يمشي",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "arrive",
   "ar": "يوصل",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "on foot",
   "ar": "المشي على قدمي",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "return",
   "ar": "الرجوع / يرجع",
   "pl": "returns",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "turn left",
   "ar": "انعطف إلى اليسار",
   "pl": "",
   "theme": "dir",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "turn right",
   "ar": "انعطف إلى اليمين",
   "pl": "",
   "theme": "dir",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "go straight",
   "ar": "امض مباشرة / تابع مستقيما",
   "pl": "",
   "theme": "dir",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "corner",
   "ar": "الركن / الزاوية",
   "pl": "corners",
   "theme": "dir",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "traffic lights",
   "ar": "النور / إشارة المرور",
   "pl": "",
   "theme": "dir",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "opposite",
   "ar": "مقابل",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "map",
   "ar": "الخريطة",
   "pl": "maps",
   "theme": "dir",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "far",
   "ar": "بعيد",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "job",
   "ar": "العمل / الوظيفة",
   "pl": "jobs",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "work",
   "ar": "يعمل / العمل",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "office",
   "ar": "المكتب",
   "pl": "offices",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "manager",
   "ar": "المدير",
   "pl": "managers",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "shop assistant",
   "ar": "البائع في المتجر",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "driver",
   "ar": "السائق",
   "pl": "drivers",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "engineer",
   "ar": "المهندس",
   "pl": "engineers",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "salary",
   "ar": "الراتب / السالير",
   "pl": "salaries",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "speak to",
   "ar": "يتحدث مع",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "call",
   "ar": "يتصل / اتصال",
   "pl": "calls",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "hold on",
   "ar": "انتظر قليلا",
   "pl": "",
   "theme": "work",
-  "pos": "v"
+  "pos": "v",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "message",
   "ar": "الرسالة",
   "pl": "messages",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "spell",
   "ar": "يتهجى",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "email",
   "ar": "البريد الإلكتروني",
   "pl": "emails",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "letter",
   "ar": "الرسالة الورقية",
   "pl": "letters",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "sorry",
   "ar": "عذرا / آسف",
   "pl": "",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "العمل والمهنة"
  },
  {
   "de": "headache",
   "ar": "ألم الرأس",
   "pl": "headaches",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "stomach",
   "ar": "المعدة / البطن",
   "pl": "stomachs",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "tooth",
   "ar": "السن",
   "pl": "teeth",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "back",
   "ar": "الظهر",
   "pl": "backs",
   "theme": "body",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "sick",
   "ar": "مريض",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "hurt",
   "ar": "يؤلم",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "medicine",
   "ar": "الدواء",
   "pl": "medicines",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "doctor",
   "ar": "الطبيب",
   "pl": "doctors",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "pharmacy",
   "ar": "الصيدلية",
   "pl": "pharmacies",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "prescription",
   "ar": "الوصفة الطبية",
   "pl": "prescriptions",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "twice a day",
   "ar": "مرتين في اليوم",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "after food",
   "ar": "بعد الطعام",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "pain",
   "ar": "الوجع",
   "pl": "pains",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "hospital",
   "ar": "المستشفى",
   "pl": "hospitals",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "open",
   "ar": "مفتوح / يفتح",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "yesterday",
   "ar": "أمس",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "last week",
   "ar": "الأسبوع الماضي",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "worked",
   "ar": "عملت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "visited",
   "ar": "زرت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "played",
   "ar": "لعبت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "was",
   "ar": "كنت / كان",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "were",
   "ar": "كنتم / كانوا",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "ago",
   "ar": "قبل",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "went",
   "ar": "ذهبت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "had",
   "ar": "كان عندي / فعلت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "saw",
   "ar": "رأيت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "ate",
   "ar": "أكلت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "bought",
   "ar": "اشتريت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "came",
   "ar": "جئت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "told",
   "ar": "قلت / أخبرت",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "night",
   "ar": "الليل",
   "pl": "nights",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الماضي"
  },
  {
   "de": "because",
   "ar": "لأن / بسبب",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "but",
   "ar": "ولكن",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "also",
   "ar": "حتى / أضف",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "very",
   "ar": "جدا",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "a lot of",
   "ar": "الكثير من",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "correct",
   "ar": "صحيح / يصحح",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "mistake",
   "ar": "الخطأ",
   "pl": "mistakes",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "practise",
   "ar": "يتمرن",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "check",
   "ar": "التقييم / التحقق",
   "pl": "checks",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "listen",
   "ar": "يسمع",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "read",
   "ar": "يقرأ",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "write",
   "ar": "يكتب",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "answer",
   "ar": "الجواب / يجوب",
   "pl": "answers",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "question",
   "ar": "السؤال",
   "pl": "questions",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "ready",
   "ar": "مستعد",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "slowly",
   "ar": "ببطء",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A1",
+  "taughtIn": "المراجعة والتقييم"
  },
  {
   "de": "yes",
@@ -1810,7 +2192,9 @@
   "ar": "مبكرا",
   "pl": "",
   "theme": "time",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "soon",
@@ -2020,7 +2404,9 @@
   "ar": "الكتاب",
   "pl": "books",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "pen",
@@ -2251,7 +2637,9 @@
   "ar": "متوسط (مقاس)",
   "pl": "",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "body",
@@ -2356,7 +2744,9 @@
   "ar": "الطقس",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "do",
@@ -2384,7 +2774,9 @@
   "ar": "يريد",
   "pl": "",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "need",
@@ -2503,14 +2895,18 @@
   "ar": "من",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "when",
   "ar": "متى",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "why",
@@ -2531,21 +2927,27 @@
   "ar": "كم",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "how many",
   "ar": "كم (للمعدود)",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "which",
   "ar": "أي",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "in",
@@ -2580,7 +2982,9 @@
   "ar": "إلى / على",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "with",
@@ -2601,7 +3005,9 @@
   "ar": "بـ (الوسيلة)",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "about",
@@ -2629,35 +3035,45 @@
   "ar": "إذن",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "then",
   "ar": "بعد ذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "first",
   "ar": "أولا",
   "pl": "",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "after",
   "ar": "بعد ذلك",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "before",
   "ar": "قبل",
   "pl": "",
   "theme": "prep",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "left",
@@ -2706,7 +3122,9 @@
   "ar": "ذاك",
   "pl": "",
   "theme": "q",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "these",
@@ -2727,2008 +3145,2582 @@
   "ar": "بقيت / بتّ",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "walked",
   "ar": "تمشيت على قدمي",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "cooked",
   "ar": "طبخت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "studied",
   "ar": "قرأت / درست",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "stopped",
   "ar": "وقف",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "watched",
   "ar": "شاهدت / رأيت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "did",
   "ar": "هل (أداة السؤال في الماضي)",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "didn't",
   "ar": "لم ... (نفي الماضي)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "last night",
   "ar": "أمس في الليل",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "two days ago",
   "ar": "قبل يومين",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "weekend",
   "ar": "عطلة نهاية الأسبوع",
   "pl": "",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ١"
  },
  {
   "de": "took",
   "ar": "أخذت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "met",
   "ar": "تلاقيت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "after that",
   "ar": "بعد ذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "finally",
   "ar": "أخيرا",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "suddenly",
   "ar": "فجأة",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "luckily",
   "ar": "لحسن الحظ / بالحظ",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "in the end",
   "ar": "في الآخر",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "happen",
   "ar": "وقع",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي البسيط ٢ والحكاية"
  },
  {
   "de": "was watching",
   "ar": "كنت أشاهد",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "were playing",
   "ar": "كانوا يلعبون",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "was raining",
   "ar": "كانت تمطر",
   "pl": "",
   "theme": "weather",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "was working",
   "ar": "كنت أعمل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "was sleeping",
   "ar": "كنت نائما",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "while",
   "ar": "بينما",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "all day",
   "ar": "اليوم كله",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "at that moment",
   "ar": "في ذلك الوقت",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "rang",
   "ar": "رن (الهاتف)",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "fell",
   "ar": "سقط",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "broke",
   "ar": "يحل / يخسر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "heard",
   "ar": "سمعت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "started",
   "ar": "بدا",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "came in",
   "ar": "دخل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "noise",
   "ar": "صوت / ضجة",
   "pl": "noises",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي المستمر"
  },
  {
   "de": "cheaper",
   "ar": "أرخص",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "more expensive",
   "ar": "أغلى",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "bigger",
   "ar": "أكبر",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "smaller",
   "ar": "أصغر",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "better",
   "ar": "أفضل",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "worse",
   "ar": "سيئ / أسوأ",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "than",
   "ar": "من (في المقارنة)",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "comfortable",
   "ar": "مريح",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "the best",
   "ar": "الأحسن",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "the worst",
   "ar": "الأسوأ",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "the biggest",
   "ar": "الأكبر",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "the most popular",
   "ar": "الأكثر شعبية",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "as ... as",
   "ar": "مثل / بقدر",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "not as ... as",
   "ar": "ليس مثل",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "too",
   "ar": "كثيرا (أكثر من اللازم)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "enough",
   "ar": "كفاية",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المقارنة والتفضيل"
  },
  {
   "de": "going to",
   "ar": "سوف (للخطة)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "plan",
   "ar": "خطة",
   "pl": "plans",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "tomorrow morning",
   "ar": "غدا في الصباح",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "visit",
   "ar": "يزور",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "invite",
   "ar": "يعرض / يدعو",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "travel",
   "ar": "يسافر",
   "pl": "",
   "theme": "travel",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "cloudy",
   "ar": "غيوم / غائم",
   "pl": "",
   "theme": "weather",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "will",
   "ar": "سوف (قرار الآن / تكهن)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "I'll help",
   "ar": "سأساعد",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "promise",
   "ar": "أعد / وعد",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "I think",
   "ar": "أظن",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "probably",
   "ar": "غالبًا",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "sure",
   "ar": "متأكد",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "Shall I ...?",
   "ar": "أساعدك؟ / أبدأ؟",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "tonight",
   "ar": "الليلة",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المستقبل: going to و will"
  },
  {
   "de": "have been",
   "ar": "زرت / كنت في (في حياتي)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "ever",
   "ar": "في حياتك (في السؤال)",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "twice",
   "ar": "مرتان",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "been to",
   "ar": "كنت في",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "lately",
   "ar": "هذه الأيام",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "just",
   "ar": "للتو / الآن فقط",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "already",
   "ar": "بالفعل",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "yet",
   "ar": "بعد (في السؤال والنفي)",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "not ... yet",
   "ar": "لم ... بعد",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "finished",
   "ar": "انتهى",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "arrived",
   "ar": "وصل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "homework",
   "ar": "واجب",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "المضارع التام ١"
  },
  {
   "de": "have to",
   "ar": "يلزمني / يجب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "has to",
   "ar": "يلزمه / يجب عليه",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "must",
   "ar": "يجب (قاعدة قوية)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "mustn't",
   "ar": "ممنوع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "rules",
   "ar": "قوانين",
   "pl": "",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "uniform",
   "ar": "زي موحد",
   "pl": "uniforms",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "permission",
   "ar": "إذن",
   "pl": "",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "should",
   "ar": "يلزمك / من الأفضل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "shouldn't",
   "ar": "لا يلزمك / من الأفضل ألا",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "don't have to",
   "ar": "لا يلزمك (ليس ضروريا)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "advice",
   "ar": "نصيحة",
   "pl": "",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "rest",
   "ar": "يرتاح",
   "pl": "",
   "theme": "health",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "tired",
   "ar": "متعب",
   "pl": "",
   "theme": "health",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "الإلزام والنصيحة"
  },
  {
   "de": "much",
   "ar": "كثيرا (مع غير المعدود)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "many",
   "ar": "كثيرا (مع المعدود)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "some",
   "ar": "بعض (في الإثبات)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "any",
   "ar": "أي (في السؤال والنفي)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a few",
   "ar": "قليل (معدود)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a little",
   "ar": "قليل (غير معدود)",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a bottle of",
   "ar": "قارورة من",
   "pl": "",
   "theme": "shop",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a packet of",
   "ar": "علبة من",
   "pl": "",
   "theme": "shop",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a kilo of",
   "ar": "كيلو من",
   "pl": "",
   "theme": "shop",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "a cup of",
   "ar": "كأس من",
   "pl": "",
   "theme": "shop",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "المعدود وغير المعدود"
  },
  {
   "de": "in the morning",
   "ar": "في الصباح",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "on Monday",
   "ar": "يوم الاثنين",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "at night",
   "ar": "في الليل",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "at the weekend",
   "ar": "في عطلة نهاية الأسبوع",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "in 2026",
   "ar": "في عام 2026",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "on Friday morning",
   "ar": "الجمعة في الصباح",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "during",
   "ar": "خلال",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "until",
   "ar": "حتى",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "in front of",
   "ar": "أمام",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "through",
   "ar": "من داخل / عبر",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "across",
   "ar": "عبر (لجهة أخرى)",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "along",
   "ar": "على طول",
   "pl": "",
   "theme": "prep",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "حروف الجر: الوقت والمكان"
  },
  {
   "de": "fitting room",
   "ar": "غرفة القياس",
   "pl": "fitting rooms",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "receipt",
   "ar": "الإيصال",
   "pl": "receipts",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "cash",
   "ar": "نقدا",
   "pl": "",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "discount",
   "ar": "تخفيض",
   "pl": "discounts",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "refund",
   "ar": "يرجع النقود",
   "pl": "refunds",
   "theme": "shop",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "exchange",
   "ar": "يبدل",
   "pl": "",
   "theme": "shop",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "broken",
   "ar": "مكسور",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "faulty",
   "ar": "فيه عيب",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "complain",
   "ar": "يشكي",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "guarantee",
   "ar": "الضمان",
   "pl": "guarantees",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "التسوق والخدمات"
  },
  {
   "de": "platform",
   "ar": "الرصيف",
   "pl": "platforms",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "single",
   "ar": "ذهاب فقط",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "return ticket",
   "ar": "تذكرة ذهاب وإياب",
   "pl": "return tickets",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "delayed",
   "ar": "متأخر",
   "pl": "",
   "theme": "travel",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "luggage",
   "ar": "الأمتعة",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "check-in",
   "ar": "التسجيل",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "boarding pass",
   "ar": "بطاقة الصعود",
   "pl": "boarding passes",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "go straight on",
   "ar": "امش مستقيما",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "crossroads",
   "ar": "ملتقى الطرق",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "roundabout",
   "ar": "الدوار",
   "pl": "roundabouts",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "landmark",
   "ar": "معلم",
   "pl": "landmarks",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والاتجاهات"
  },
  {
   "de": "sore throat",
   "ar": "حلق مؤلم",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "temperature",
   "ar": "حمى",
   "pl": "",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "cough",
   "ar": "كحة",
   "pl": "coughs",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "painkiller",
   "ar": "دواء ضد الألم",
   "pl": "painkillers",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "take a message",
   "ar": "يأخذ رسالة",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "call back",
   "ar": "يعاود الاتصال",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "meeting",
   "ar": "اجتماع",
   "pl": "meetings",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "available",
   "ar": "متوفر / فاضي",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "arrange",
   "ar": "يرتب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "confirm",
   "ar": "يأكد",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "A2",
+  "taughtIn": "الصحة والخدمة والهاتف"
  },
  {
   "de": "since",
   "ar": "من (وقت محدد)",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "how long",
   "ar": "منذ متى",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "recently",
   "ar": "مؤخرًا",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "so far",
   "ar": "حتى الآن",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "experience",
   "ar": "تجربة",
   "pl": "experiences",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "have been waiting",
   "ar": "كنت أنتظر (ومازال)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "all morning",
   "ar": "الصباح كله",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "for hours",
   "ar": "لساعات",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "since Monday",
   "ar": "من يوم الاثنين",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المضارع التام البسيط والمستمر"
  },
  {
   "de": "had left",
   "ar": "كان قد ذهب / خرج",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "had finished",
   "ar": "كان قد انتهى",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "by the time",
   "ar": "بحلول الوقت الذي",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "realise",
   "ar": "يدرك / ينتبه",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "had never seen",
   "ar": "لم أر (قبل تلك اللحظة)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "had been waiting",
   "ar": "كان ينتظر",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "nobody",
   "ar": "لا أحد",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "as soon as",
   "ar": "بمجرد أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الماضي التام"
  },
  {
   "de": "if",
   "ar": "إذا / إن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "unless",
   "ar": "إن لم",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "hurry",
   "ar": "يسرع",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "miss",
   "ar": "يفوت",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "depend on",
   "ar": "يتوقف على",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "would",
   "ar": "كنت سوف (شرط غير حقيقي)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "if I were",
   "ar": "لو كنت",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "could",
   "ar": "كنت أستطيع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "rich",
   "ar": "غني",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "imagine",
   "ar": "تخيل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "dream",
   "ar": "حلم",
   "pl": "dreams",
   "theme": "verb",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "instead",
   "ar": "بدلاً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشرط ١ و ٢"
  },
  {
   "de": "where",
   "ar": "أين (للمكان)",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "somebody",
   "ar": "شخص ما",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "something",
   "ar": "شيء ما",
   "pl": "",
   "theme": "people",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "colleague",
   "ar": "زميل",
   "pl": "colleagues",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "whose",
   "ar": "الذي له / التي لها",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "my brother, who ...",
   "ar": "أخي، الذي ...",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "which",
   "ar": "الذي (لجملة كاملة)",
   "pl": "",
   "theme": "q",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "commas",
   "ar": "الفاصلة",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "extra information",
   "ar": "معلومة زائدة",
   "pl": "",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "essential",
   "ar": "ضروري",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "identity",
   "ar": "هوية",
   "pl": "",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "pilot",
   "ar": "طيار",
   "pl": "pilots",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الجمل الوصلية"
  },
  {
   "de": "said",
   "ar": "قال",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "the day before",
   "ar": "اليوم السابق",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "the next day",
   "ar": "اليوم التالي",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "explain",
   "ar": "يشرح",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "warn",
   "ar": "يحذر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "asked",
   "ar": "اسأل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "wanted to know",
   "ar": "يريد أن يعرف",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "whether",
   "ar": "هل (بديل if)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "asked me to",
   "ar": "طلب مني أن أفعل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "told me to",
   "ar": "قال لي أن أفعل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "refused",
   "ar": "رفض",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "remind",
   "ar": "يفكر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "apologise",
   "ar": "يعتذر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الكلام المنقول"
  },
  {
   "de": "is made",
   "ar": "يُصنع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "was built",
   "ar": "بُني",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "was written",
   "ar": "تكتب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "produce",
   "ar": "ينتج",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "invent",
   "ar": "يخترع",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "grow",
   "ar": "يزرع / ينمو",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "factory",
   "ar": "المحل",
   "pl": "factories",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "must be",
   "ar": "يجب أن يكون",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "can be",
   "ar": "ربما يكون",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "should be",
   "ar": "من الأحسن يكون",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "has been",
   "ar": "بُني / عُمّر (حتى الآن)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "deliver",
   "ar": "يوصل",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "repair",
   "ar": "يصلح",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "fill in",
   "ar": "يملأ",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المبني للمجهول"
  },
  {
   "de": "enjoy",
   "ar": "يعشق / يتلذذ",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "decide",
   "ar": "يقرر",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "avoid",
   "ar": "يتجنب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "hope",
   "ar": "يتمنى",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "mind",
   "ar": "يزعج / يضايقه",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "to get",
   "ar": "لكي يحصل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "in order to",
   "ar": "لكي (رسمي)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "good at",
   "ar": "جيد في",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "interested in",
   "ar": "مهتم بـ",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "instead of",
   "ar": "بدلا من أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "make",
   "ar": "يجبر (بالقوة)",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "let",
   "ar": "يسمح (بالإذن)",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "afraid of",
   "ar": "خائف من",
   "pl": "",
   "theme": "adj",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "المصدر و ing"
  },
  {
   "de": "turn on",
   "ar": "يشعل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "turn off",
   "ar": "يطفى",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "pick up",
   "ar": "يفعل / يحضر",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "give up",
   "ar": "يتوقف / يستسلم",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "look after",
   "ar": "يعتني بـ",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "find out",
   "ar": "يكتشف / يعرف",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "put off",
   "ar": "يأجل",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "look for",
   "ar": "يقلب على",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "check in",
   "ar": "يسجل (في المطار / الفندق)",
   "pl": "",
   "theme": "travel",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "set off",
   "ar": "يقلع / يبدا الطريق",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "get on",
   "ar": "يركب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "take off",
   "ar": "تقلع (الطيارة)",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "deal with",
   "ar": "يتعامل مع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "get on with",
   "ar": "يتفاهم مع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "look forward to",
   "ar": "تتطلع إلى",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الأفعال المركبة"
  },
  {
   "de": "in my opinion",
   "ar": "في نظري",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "it seems to me",
   "ar": "يبدو لي",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "as far as I know",
   "ar": "على حد ما أعرف",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "I would say",
   "ar": "أقول",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "point",
   "ar": "نقطة / فكرة",
   "pl": "points",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "reason",
   "ar": "سبب",
   "pl": "reasons",
   "theme": "conn",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "I agree",
   "ar": "موافق",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "I see your point",
   "ar": "أفهم فكرتك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "I'm not sure I agree",
   "ar": "لست متأكدا أنني أوافق",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "exactly",
   "ar": "بالضبط",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "that's true",
   "ar": "هذا صحيح",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "however",
   "ar": "ولكن / مع ذلك",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "on the other hand",
   "ar": "من جهة أخرى",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "disagree",
   "ar": "يختلف",
   "pl": "",
   "theme": "conn",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "الرأي والاتفاق"
  },
  {
   "de": "I'm afraid",
   "ar": "عذرا (تلطيف)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "not acceptable",
   "ar": "غير مقبول",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "sort out",
   "ar": "يحل / يرتب",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "disappointed",
   "ar": "خائب",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "immediately",
   "ar": "فورا",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "would you consider",
   "ar": "هل تفكر في",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "if you ... , we could ...",
   "ar": "إذا فعلت ... ، يمكننا ...",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "deal",
   "ar": "اتفاق",
   "pl": "deals",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "compromise",
   "ar": "حل وسط",
   "pl": "compromises",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "deadline",
   "ar": "الموعد النهائي",
   "pl": "deadlines",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "agree on",
   "ar": "يتفقو على",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "meet halfway",
   "ar": "نلتقي في منتصف الطريق",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "الشكوى والتفاوض"
  },
  {
   "de": "Dear Sir or Madam",
   "ar": "إلى السيد أو السيدة (بدون اسم)",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "I am writing to",
   "ar": "أكتب لكي",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "enquiry",
   "ar": "استفسار",
   "pl": "enquiries",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "attach",
   "ar": "يلحق",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "regards",
   "ar": "تحياتي",
   "pl": "",
   "theme": "work",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "reply",
   "ar": "يجاوب",
   "pl": "",
   "theme": "verb",
-  "pos": "v"
+  "pos": "v",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "formal",
   "ar": "رسمي",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "interview",
   "ar": "مقابلة",
   "pl": "interviews",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "strength",
   "ar": "نقطة قوة",
   "pl": "strengths",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "weakness",
   "ar": "نقطة ضعف",
   "pl": "weaknesses",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "teamwork",
   "ar": "العمل الجماعي",
   "pl": "",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "challenge",
   "ar": "تحدي",
   "pl": "challenges",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "position",
   "ar": "المنصب",
   "pl": "positions",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "البريد والمقابلة"
  },
  {
   "de": "next",
   "ar": "بعد ذلك",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "once",
   "ar": "بمجرد أن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "process",
   "ar": "عملية",
   "pl": "processes",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "step",
   "ar": "خطوة",
   "pl": "steps",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "machine",
   "ar": "آلة",
   "pl": "machines",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "you won't believe",
   "ar": "لن تصدق",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "anyway",
   "ar": "على كل حال",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "embarrassed",
   "ar": "محرج",
   "pl": "",
   "theme": "adj",
-  "pos": "adj"
+  "pos": "adj",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  },
  {
   "de": "turn out",
   "ar": "يتبين / يطلع",
   "pl": "",
   "theme": "verb",
-  "pos": "x"
+  "pos": "x",
+  "level": "B1",
+  "taughtIn": "وصف العملية والحكاية"
  }
 ]

@@ -11,7 +11,7 @@ const NAV=[
   {href:'#/play',label:'الألعاب',icon:'target',id:'play'},
   {href:'#/listen',label:'السمع',icon:'ear',id:'listen'},
   {href:'#/speak',label:'النطق',icon:'mic',id:'speak'},
-  {href:'#/me',label:'تقدمي',icon:'chart',id:'me'}
+  {href:'#/me',label:'لوحة التحكم',icon:'chart',id:'me'}
 ];
 const TABS=[
   {href:'#/',label:'الرئيسية',icon:'home',id:'home'},
@@ -21,7 +21,7 @@ const TABS=[
   {href:'#/stories',label:'قصص',icon:'book',id:'stories'},
   {href:'#/play',label:'الألعاب',icon:'target',id:'play'},
   {href:'#/listen',label:'السمع',icon:'ear',id:'listen'},
-  {href:'#/me',label:'تقدمي',icon:'chart',id:'me'}
+  {href:'#/me',label:'لوحة التحكم',icon:'chart',id:'me'}
 ];
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
@@ -31,18 +31,31 @@ const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19
    Fusha, and points back to what does work in French. Nothing is removed from the nav.
    Cards, the games and the listening lab are French now, so they are not on this list:
    a notice stays here only while the section behind it is German-only. */
-const FR_DE_ONLY={
-  trainer:'التدريب على الامتحان ما زال بالألمانية: لا يوجد تدريب فرنسي حتى الآن.',
-  stories:'القصص والأفلام ما زالت بالألمانية: لا يوجد فيلم فرنسي حتى الآن.',
-  speak:'النطق ما زال بالجمل الألمانية: لا يوجد تمرين نطق فرنسي حتى الآن.',
-  exam:'الامتحانات التجريبية ما زالت بالألمانية (telc): لا يوجد نموذج فرنسي حتى الآن.'
+/* a section that only exists in German, on a site that is not German. Both non-German
+   sites get the notice: an English site showing German speech practice and German telc
+   papers without saying so is the one thing this site must never do.
+   Cards, the games and the listening lab are translated, so they are not on this list. */
+const DE_ONLY={
+  fr:{title:'هذا القسم ليس بالفرنسية بعد',avail:'المتوفر بالفرنسية الآن',items:{
+    trainer:'التدريب على الامتحان ما زال بالألمانية: لا يوجد تدريب فرنسي حتى الآن.',
+    stories:'القصص والأفلام ما زالت بالألمانية: لا يوجد فيلم فرنسي حتى الآن.',
+    speak:'النطق ما زال بالجمل الألمانية: لا يوجد تمرين نطق فرنسي حتى الآن.',
+    exam:'الامتحانات التجريبية ما زالت بالألمانية (telc): لا يوجد نموذج فرنسي حتى الآن.'
+  }},
+  en:{title:'هذا القسم ليس بالإنجليزية بعد',avail:'المتوفر بالإنجليزية الآن',items:{
+    trainer:'التدريب على الامتحان ما زال بالألمانية: لا يوجد تدريب إنجليزي حتى الآن.',
+    stories:'القصص والأفلام ما زالت بالألمانية: لا يوجد فيلم إنجليزي حتى الآن.',
+    speak:'النطق ما زال بالجمل الألمانية: لا يوجد تمرين نطق إنجليزي حتى الآن.',
+    exam:'الامتحانات التجريبية ما زالت بالألمانية (telc): لا يوجد نموذج إنجليزي حتى الآن.'
+  }}
 };
-function frNotice(active){
-  if(getLang()!=='fr'||!active||!FR_DE_ONLY[active])return '';
+function deOnlyNotice(active){
+  const l=getLang(),t=DE_ONLY[l];
+  if(!t||!active||!t.items[active])return '';
   return `<div class="page" style="padding-bottom:0"><div class="callout" style="display:block">
-    <div class="h4">هذا القسم ليس بالفرنسية بعد</div>
-    <p>${esc(FR_DE_ONLY[active])}</p>
-    <p>المتوفر بالفرنسية الآن: <a href="#/learn" style="color:#F0D9A0">الدروس</a> · <a href="#/dict" style="color:#F0D9A0">القاموس</a> · <a href="#/placement" style="color:#F0D9A0">اختبار المستوى</a></p>
+    <div class="h4">${esc(t.title)}</div>
+    <p>${esc(t.items[active])}</p>
+    <p>${esc(t.avail)}: <a href="#/learn" style="color:#F0D9A0">الدروس</a> · <a href="#/dict" style="color:#F0D9A0">القاموس</a> · <a href="#/placement" style="color:#F0D9A0">اختبار المستوى</a></p>
   </div></div>`;
 }
 const tabs=()=>{const l=getLang();
@@ -75,7 +88,7 @@ export function tabbar(active){
 }
 export function shell(html,{active='',bare=false}={}){
   if(bare)return `<main id="main">${html}</main>`;
-  return `${topbar(active)}<main id="main">${frNotice(active)}${html}</main>${tabbar(active)}`;
+  return `${topbar(active)}<main id="main">${deOnlyNotice(active)}${html}</main>${tabbar(active)}`;
 }
 export const badgePill=(t,cls='')=>`<span class="chip ${cls}">${t}</span>`;
 export function ring(pct,label=''){
@@ -87,4 +100,16 @@ export function barRow(label,val,max,cls=''){
 }
 export function emptyState(title,text,cta){
   return `<div class="dict-empty"><p style="font-family:var(--f-disp);font-weight:700;font-size:1.05rem;color:var(--ink)">${title}</p><p class="small">${text}</p>${cta||''}</div>`;
+}
+
+/* the four skills, named the way telc names them and numbered in exam order, so the
+   order survives any reading direction. `soon` marks a skill this site has no
+   material for yet, so the chip tells the truth before it is tapped. */
+export function skillStrip({schreibenSoon=false,onLight=false}={}){
+  return `<div class="skill-strip${onLight?' on-light':''}" aria-label="المهارات الأربع بالترتيب">
+    <a class="skill-chip" href="#/listen"><i class="n">1</i><b>Hören</b><span>مختبر السمع</span></a>
+    <a class="skill-chip" href="#/learn"><i class="n">2</i><b>Lesen</b><span>الدروس والقراءة</span></a>
+    <a class="skill-chip" href="#/exam"><i class="n">3</i><b>Schreiben</b><span>الكتابة في الامتحان${schreibenSoon?' <em class="soon">قريباً</em>':''}</span></a>
+    <a class="skill-chip" href="#/speak"><i class="n">4</i><b>Sprechen</b><span>النطق والمحادثة</span></a>
+  </div>`;
 }

@@ -240,7 +240,7 @@ export async function speakIndex(){
 
   const html=shell(`<div class="page">
     <div class="page-head">
-      <div class="kicker">النطق</div>
+      <div class="kicker">النطق · <span class="de">Sprechen</span></div>
       <h1 class="h2">قلها بصوتك، وانظر كم اقتربت</h1>
       <p class="lead" style="margin:0">استمع إلى الجملة بصوت ألماني حقيقي، أعدها بالميكروفون، ثم انظر كل كلمة — التي نطقتها والتي فاتتك. والكلمات التي تخطئ فيها تعود إليك.</p>
     </div>
@@ -334,7 +334,7 @@ function bindToggle(el){
 /* ============================================================ session */
 function emptyPage(title,text,cta){
   return shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">النطق</div><h1 class="h2">${esc(title)}</h1></div>
+    <div class="page-head"><div class="kicker">النطق · <span class="de">Sprechen</span></div><h1 class="h2">${esc(title)}</h1></div>
     <div class="sp-state"><b>${esc(title)}</b><span>${esc(text)}</span></div>
     <div class="row" style="gap:.5rem;margin-top:1rem">${cta||''}<a class="btn btn-ghost" href="#/speak">رجع للنطق</a></div>
   </div>`,{active:'speak'});

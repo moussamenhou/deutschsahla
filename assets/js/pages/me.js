@@ -1,4 +1,6 @@
-import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank} from '../core.js';
+import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
+  minutesOn,minutesBetween,dailyGoal,setDailyGoal} from '../core.js';
+import {nextLesson} from './learn.js';
 import * as D from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
@@ -11,6 +13,100 @@ function lvHref(id){const l=D.getLang();if(l==='de')return id;return new RegExp(
 const DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 const DAYS_SHORT=['أحد','اثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'];
 const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
+
+/* ---------- dashboard: today, the level, what to do next, and the calendar ---------- */
+function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods=[]}){
+  const t=todayStr();
+  const goalPct=Math.min(100,Math.round(todayMin/goal*100));
+  const doneToday=(store.s.days[t]||{}).lessons||0;
+  const itemsToday=(store.s.days[t]||{}).items||0;
+  const days=Array.from({length:56},(_,i)=>addDays(i-55));
+  const cell=d=>{const e=store.s.days[d]||{};const m=e.m||0;const lvl=m>=goal?3:m>=goal/2?2:m>0?1:0;
+    return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${d} · ${Math.round(m)} دقيقة${e.lessons?` · ${e.lessons} درس`:''}"></i>`};
+  const tasks=[
+    {href:`#/lesson/${(lastLes&&!doneToday?lastLes.lesson.id:nextLes.lesson.id)}`,
+     label:lastLes&&!doneToday?'كمّل الدرس الذي بدأته':'الدرس التالي',
+     sub:`${esc((lastLes&&!doneToday?lastLes.module:nextLes.module).title)} · ${esc((lastLes&&!doneToday?lastLes.lesson:nextLes.lesson).title)}`,
+     state:doneToday?`أنجزت ${doneToday} اليوم`:'لم تبدأ', done:false},
+    {href:'#/cards/review',label:'راجع الكلمات المستحقة',sub:cs.due?`${cs.due} بطاقة حان موعدها`:'لا شيء مستحق الآن',state:cs.due?'':'مؤجّل',done:!cs.due},
+    {href:'#/listen',label:'جلسة سمع قصيرة',sub:'خمس دقائق تكفي',state:itemsToday?`${itemsToday} عنصر اليوم`:'لم تبدأ',done:itemsToday>0},
+    {href:'#/exam',label:'نموذج امتحان',sub:lvPct>=40?'مستواك يسمح بتجربة نموذج':'بعد إتمام جزء أكبر من المستوى',state:exams.length?`${exams.length} نموذج سابق`:'لم تجرّب',done:exams.length>0}
+  ];
+  return `<div class="dash">
+    <div class="dash-today">
+      <div class="dash-goal">
+        <div class="ring" style="--p:${goalPct}"><b>${todayMin}<span>/${goal}</span></b><i>دقيقة</i></div>
+        <div style="min-width:0">
+          <div class="h4" style="margin:0">هدف اليوم</div>
+          <p class="small" style="margin:.15rem 0 .5rem">${goalPct>=100?'أتممت هدف اليوم.':'باقي '+Math.max(0,goal-todayMin)+' دقيقة للوصول إلى هدفك.'}</p>
+          <div class="row" style="gap:.3rem;flex-wrap:wrap">
+            ${[10,20,30,45].map(v=>`<button class="chip ${v===goal?'chip-gold':''}" data-goal="${v}" style="cursor:pointer">${v} د</button>`).join('')}
+          </div>
+        </div>
+      </div>
+      <div class="dash-side">
+        <div><b class="num">${store.s.streak.count}</b><span>أيام متتالية</span></div>
+        <div><b class="num">${(store.s.days[t]||{}).xp||0}</b><span>نقطة اليوم</span></div>
+        <div><b class="num">${cs.known}</b><span>كلمة متمكنة</span></div>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <div class="card card-pad">
+        <div class="row-between"><div class="kicker">مستواك</div><span class="chip chip-gold">${curLv?curLv.name:''}</span></div>
+        <div class="h3" style="margin:.3rem 0 .1rem">${curLv?esc(curLv.title):''}</div>
+        <div class="bar" style="margin:.5rem 0 .3rem"><i style="width:${lvPct}%"></i></div>
+        <div class="row-between tiny"><span>${lvDone} من ${lvLessons.length} درساً</span><span class="num">${lvPct}%</span></div>
+        <div class="row-between tiny" style="margin-top:.7rem;gap:.5rem;flex-wrap:wrap">
+          <span>${lastLes?`آخر درس: ${esc(lastLes.lesson.title)} · ${fmtDate(String((store.s.lessons[lastLes.lesson.id]||{}).at||''))}`:'لم تدرس درساً بعد'}</span>
+          <a class="btn btn-primary btn-sm" href="#/lesson/${lastLes?lastLes.lesson.id:nextLes.lesson.id}">${lastLes?'تابع':'ابدأ'}</a>
+        </div>
+        ${(()=>{const at=Math.max(0,lvMods.findIndex(m=>m.id===nextLes.module.id));
+          const near=lvMods.length?[...lvMods.slice(at,at+3),...lvMods.slice(0,Math.max(0,at+3-lvMods.length))]:[];
+          return near.length?`<div class="mod-mini">${near.map(m=>{
+          const done=m.lessons.filter(l=>store.s.lessons[l.id]).length;
+          const p=m.lessons.length?Math.round(done/m.lessons.length*100):0;
+          return `<a class="mod-row" href="#/lesson/${m.lessons[0].id}">
+            <span class="mod-n num">${String(m.n).padStart(2,'0')}</span>
+            <span class="mod-t"><b>${esc(m.title)}</b><i class="de">${esc(m.titleDe)}</i></span>
+            <span class="mod-p"><span class="bar"><i style="width:${p}%"></i></span><span class="tiny num">${done}/${m.lessons.length}</span></span>
+          </a>`}).join('')}</div>
+          ${lvMods.length>near.length?`<a class="tiny" href="#/learn/${curLv?curLv.id:''}" style="display:inline-block;margin-top:.4rem;color:var(--muted)">و ${lvMods.length-near.length} وحدات أخرى في هذا المستوى</a>`:''}`:''})()}
+        <a class="btn btn-ghost btn-sm" style="margin-top:.5rem" href="#/learn/${curLv?curLv.id:''}">افتح المستوى</a>
+      </div>
+
+      <div class="card card-pad">
+        <div class="kicker">ماذا أفعل الآن</div>
+        <div class="task-list">
+          ${tasks.map(k=>`<a class="task ${k.done?'is-done':''}" href="${k.href}">
+            <span class="t-ic">${k.done?ICON.check:ICON.arrow}</span>
+            <span class="t-body"><b>${k.label}</b><span>${k.sub}</span></span>
+            <span class="t-state">${k.state}</span></a>`).join('')}
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <div class="card card-pad">
+        <div class="row-between"><div class="kicker">آخر 8 أسابيع</div><span class="tiny">كل مربع يوم</span></div>
+        <div class="cal">${days.map(cell).join('')}</div>
+        <div class="row-between tiny" style="margin-top:.5rem"><span>أقل</span>
+          <span class="cal-key"><i class="cal-c l0"></i><i class="cal-c l1"></i><i class="cal-c l2"></i><i class="cal-c l3"></i></span>
+          <span>هدف اليوم</span></div>
+      </div>
+      <div class="card card-pad">
+        <div class="kicker">الوقت والتقدم</div>
+        <div class="mini-stats">
+          <div><b class="num">${weekStat.m}</b><span>دقيقة هذا الأسبوع</span></div>
+          <div><b class="num">${monthStat.m}</b><span>دقيقة هذا الشهر</span></div>
+          <div><b class="num">${weekStat.lessons}</b><span>درساً هذا الأسبوع</span></div>
+          <div><b class="num">${monthStat.lessons}</b><span>درساً هذا الشهر</span></div>
+        </div>
+        <p class="tiny" style="margin:.6rem 0 0">الوقت يُحسب من جلوسك فعلاً على الموقع: ثوانٍ حقيقية والتافذة مفتوحة، لا تقدير.</p>
+      </div>
+    </div>
+  </div>`;
+}
 
 export async function progressPage(){
   const c=await D.course();
@@ -33,16 +129,35 @@ export async function progressPage(){
   const earned=store.s.badges;
   const sp=SPK.summary();
 
-  return shell(`<div class="page">
+  /* ---- dashboard inputs: every one of these is read from the learner's own record ---- */
+  const goal=dailyGoal(), todayMin=minutesOn(todayStr());
+  const weekStat=minutesBetween(Array.from({length:7},(_,i)=>addDays(i-6)));
+  const monthStat=minutesBetween(Array.from({length:30},(_,i)=>addDays(i-29)));
+  const curLv=readyLv.find(l=>l.id===lvHref(store.s.profile.level))||readyLv[0]||null;
+  const lvLessons=curLv?c.modules.filter(m=>m.status==='ready'&&m.level===curLv.id).flatMap(m=>m.lessons):[];
+  const lvDone=lvLessons.filter(l=>store.s.lessons[l.id]).length;
+  const lvPct=lvLessons.length?Math.round(lvDone/lvLessons.length*100):0;
+  const allReady=c.modules.filter(m=>m.status==='ready');
+  const findLes=id=>{for(const m of allReady)for(const l of m.lessons)if(l.id===id)return {module:m,lesson:l};return null;};
+  const lastId=Object.entries(store.s.lessons).sort((a,b)=>String(b[1].at||'').localeCompare(String(a[1].at||'')))[0];
+  const lastLes=lastId?findLes(lastId[0]):null;
+  const nextLes=nextLesson(c);
+  const lvMods=curLv?c.modules.filter(m=>m.status==='ready'&&m.level===curLv.id):[];
+  const dash=dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods});
+
+  const shellHtml=shell(`<div class="page">
     <div class="page-head">
-      <div class="kicker">تقدمي</div>
+      <div class="kicker">لوحة التحكم</div>
       <h1 class="h2">${store.s.profile.name?`أهلاً ${esc(store.s.profile.name)}`:'تقدمك في الألمانية'}</h1>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip chip-gold">${ICON[r.icon]||ICON.star} ${r.name}</span>
         <span class="chip">${store.s.xp} نقطة</span>
         <span class="chip">${ICON.flame} ${store.s.streak.count} أيام متتالية</span>
+        <a class="chip" href="#/plan" style="text-decoration:none">${ICON.target||''} خطة الدراسة</a>
       </div>
     </div>
+
+    ${dash}
 
     <div class="stat-grid">
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
@@ -115,6 +230,17 @@ export async function progressPage(){
       <a class="btn btn-primary btn-sm" href="#/learn">كمّل المسار</a>
     </div>`}
   </div>`,{active:'me'});
+  return {html:shellHtml, mount:(el)=>{
+    el.querySelectorAll('[data-goal]').forEach(btn=>btn.addEventListener('click',()=>{
+      const g=Number(btn.dataset.goal);if(!g)return;
+      setDailyGoal(g);
+      const ring=el.querySelector('.dash-goal .ring');
+      if(ring){ring.querySelector('b').innerHTML=`${todayMin}<span>/${g}</span>`;
+        ring.style.setProperty('--p',Math.min(100,Math.round(todayMin/g*100)));}
+      el.querySelectorAll('[data-goal]').forEach(x=>x.classList.toggle('chip-gold',Number(x.dataset.goal)===g));
+      toast(`هدف اليوم: ${g} دقيقة`);
+    }));
+  }};
 }
 
 export async function planPage(){
@@ -140,7 +266,7 @@ export async function planPage(){
         <label class="field"><span>أيام في الأسبوع</span><select class="input" name="days">${[2,3,4,5,6,7].map(d=>`<option value="${d}" ${p.days==d?'selected':''}>${d} أيام</option>`).join('')}</select></label>
       </div>
       <label class="field"><span>تاريخ الهدف (امتحان ولا سفر)</span><input class="input" type="date" name="target" value="${p.targetDate||''}"></label>
-      <button class="btn btn-primary btn-block" type="submit">${plan?'حدّث الخطة':'صاوب ليا خطة'}</button>
+      <button class="btn btn-primary btn-block" type="submit">${plan?'حدّث الخطة':'أنشئ لي خطة'}</button>
     </form>
     <div id="planOut">${plan?renderPlan(plan,lessons):''}</div>
   </div>`,{active:'me'});
@@ -155,7 +281,7 @@ export async function planPage(){
       const plan=buildPlan(lessons,store.s.profile);
       store.s.plan=plan;store.save();
       el.querySelector('#planOut').innerHTML=renderPlan(plan,lessons);
-      toast('تصاوبت الخطة');
+      toast('أُنشئت الخطة');
       el.querySelector('#planOut').scrollIntoView({behavior:'smooth'});
     });
   }};
@@ -228,7 +354,7 @@ export async function placementPage(){
         <div class="ex-q" style="margin-top:.5rem;font-family:var(--f-lat);direction:ltr;text-align:left;font-size:1rem">${esc(q.q)}</div>
         <div class="ex-opts" style="margin-top:.7rem">${q.opts.map((o,j)=>`<button class="opt" data-p="${j}"><span class="k">${'ABC'[j]}</span><span style="font-family:var(--f-lat);direction:ltr">${esc(o)}</span></button>`).join('')}</div>
         <div class="row" style="justify-content:space-between;margin-top:.8rem">
-          <button class="btn btn-sm btn-ghost" id="skip">ما عرفتش</button>
+          <button class="btn btn-sm btn-ghost" id="skip">لا أعرف</button>
           <span class="tiny">${i+1}/${qs.length}</span>
         </div>
       </div>`;
@@ -268,7 +394,7 @@ export async function placementPage(){
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
           <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(target)}">${rec==='a1'?'ابدأ A1':'شاهد '+rec.toUpperCase()}</a>
           <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
-          <a class="btn btn-ghost btn-sm" href="#/plan">صاوب خطة</a>
+          <a class="btn btn-ghost btn-sm" href="#/plan">أنشئ خطة</a>
         </div>
         <hr class="divider">
         <div class="h4">مراجعة الأجوبة</div>
@@ -345,7 +471,12 @@ export async function certPage(level){
 
 export async function sourcesPage(){
   let data={sources:[]};
-  try{data=await (await fetch('data/sources.json')).json();}catch(e){}
+  try{data=await (await fetch('data/sources.json')).json();}
+  catch(e){
+    /* the references are the same on every site (the telc format documents), and only
+       the German site ships the file: fall back to it rather than show an empty list */
+    try{data=await (await fetch('../de/data/sources.json')).json();}catch(e2){}
+  }
   const items=(data.sources||[]);
   return shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/">الرئيسية</a><span class="sep">/</span><span>المصادر والتراخيص</span></div>

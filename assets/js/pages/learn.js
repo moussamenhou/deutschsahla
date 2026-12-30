@@ -1,6 +1,6 @@
 import {ICON,esc,mix,store,toast} from '../core.js';
 import * as D from '../data.js';
-import {shell,barRow} from '../ui.js';
+import {shell,barRow,skillStrip} from '../ui.js';
 
 function levelDone(level,modules){
   const want=Array.isArray(level)?level:[level];
@@ -15,8 +15,14 @@ export function nextLesson(course){
   return {module:m,lesson:m.lessons[m.lessons.length-1]};
 }
 
-export async function learnIndex(){
+export async function learnIndex(landing){
   const c=await D.course();
+  /* this site's own opening page: a visitor who has never seen the site needs to be
+     told what it is and where to press before the dashboard of zeroes appears */
+  const isLanding=landing==='home';
+  const site=isLanding?await D.site():null;
+  const wa=isLanding?`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`:'';
+  const NUM=isLanding?`+${site.whatsapp}`:'';
   const nl=nextLesson(c);
   const readyLv=c.levels.filter(l=>l.status==='ready');
   const all=levelDone(readyLv.map(l=>l.id),c.modules);
@@ -24,13 +30,28 @@ export async function learnIndex(){
   const readyMods=c.modules.filter(m=>m.status==='ready');
   const firstLv=readyLv[0]?readyLv[0].name:'';
   const lastLv=c.levels.length?c.levels[c.levels.length-1].name:'';
-  return shell(`
-  <div class="page">
-    <div class="page-head">
+  /* built only on the opening page: a page that is not the opening one has no site object */
+  const intro=!isLanding?'':`<div class="page-head">
+      <div class="kicker">منهج telc · ${c.levels.length>1?`${c.levels[0].name} → ${lastLv}`:`${c.levels[0].name}`} · بالعربية</div>
+      <h1 class="h2">${esc(site.tagline)}</h1>
+      <p class="lead" style="margin:0">دروس مكتوبة كاملة، وقاموس، وبطاقات مفردات، وتمارين سمع — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
+      <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">ابدأ مجاناً الآن ${ICON.arrow}</a>
+        <a class="btn btn-ghost" href="#/placement">اختبار تحديد المستوى</a>
+      </div>
+      <div class="small" style="display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.9rem">
+        <span>${ICON.check} بلا تسجيل</span><span>${ICON.check} بلا بطاقة بنكية</span><span>${ICON.check} كل المحتوى مفتوح الآن</span>
+      </div>
+      ${skillStrip({schreibenSoon:true,onLight:true})}
+    </div>`;
+  const head=`<div class="page-head">
       <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
       <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} إلى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
       <p class="lead" style="margin:0">اختر المستوى، وادخل إلى الوحدات. كل درس فيه مفردات، وقاعدة، وحوار، وتمارين تصحح نفسها.</p>
-    </div>
+    </div>`;
+  return shell(`
+  <div class="page">
+    ${isLanding?intro:head}
 
     <div class="hero-app">
       <div class="row-between" style="flex-wrap:wrap;gap:.8rem">
@@ -78,6 +99,7 @@ export async function learnIndex(){
             </div>`}).join('')}
         </div>
       </div>`}).join('')}
+    ${isLanding?`<p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>`:''}
   </div>`,{active:'learn'});
 }
 
