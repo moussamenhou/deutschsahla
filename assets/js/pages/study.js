@@ -84,7 +84,8 @@ export async function dictPage(){
       /* rows are built in chunks and their buttons are handled by one delegated
          listener: 400 rows with three listeners each was the slowest thing on the
          site (over 12s to the first row on a throttled phone) */
-      shown=Math.max(upto||0,Math.min(CHUNK,items.length));
+      const want=Number(upto);
+      shown=Math.max(Number.isFinite(want)&&want>0?want:0,Math.min(CHUNK,items.length));
       const rows=items.slice(0,Math.min(shown,MAX_ROWS)).map(w=>{
         const art=/^(der|die|das)\s/.exec(w.de);
         return `<div class="dict-row">
@@ -155,7 +156,9 @@ export async function dictPage(){
       store.save();toast(n?`أُضيفت ${n} كلمة إلى «${openList}»`:'لا كلمات جديدة');
       refreshListChips();draw();
     });
-    q.addEventListener('input',draw);
+    /* the listener must not hand the InputEvent to draw(): draw now takes a row
+       ceiling, and an event there became NaN and rendered nothing */
+    q.addEventListener('input',()=>draw());
     el.querySelector('#favOnly').addEventListener('click',e=>{
       favOnly=!favOnly;e.currentTarget.classList.toggle('chip-gold',favOnly);draw();
     });
