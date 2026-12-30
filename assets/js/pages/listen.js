@@ -15,6 +15,10 @@ const LV_AR={a1:'A1',a2:'A2',b1:'B1',b2:'B2',all:'كل المستويات','':'�
    course actually has: the course calls them fr-a1 / en-a1, the index stores a1. */
 const LANG=()=>D.getLang();
 const FR=()=>LANG()==='fr';
+/* three-way labels: an English learner must never be shown a German one */
+const SENT_LBL=()=>({fr:'الجملة الفرنسية',en:'الجملة الإنجليزية',de:'الجملة الألمانية'})[LANG()]||'الجملة الألمانية';
+const IN_LANG=()=>({fr:'بالفرنسية',en:'بالإنجليزية',de:'بالألمانية'})[LANG()]||'بالألمانية';
+const PH=()=>({fr:'Je …',en:'I …',de:'Ich habe …'})[LANG()]||'Ich habe …';
 const OWN=()=>LANG()!=='de';                 /* the site ships its own listening index */
 const VOICE=()=>({de:'ألماني',en:'إنجليزي',fr:'فرنسي'})[LANG()]||'ألماني';
 const SPELL=()=>LANG()==='fr'?'é / è / ê / à / ç / ù / œ'
@@ -73,7 +77,7 @@ export async function listenIndex(){
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div>
           <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${sessions?'كمّل من هنا':'ابدا من هنا'} · ${lvLabel(level)}</div>
-          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">جلسة ${LS.SESSION} عناصر، ومن بعد نتيجة قصيرة</div>
+          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">جلسة ${LS.SESSION} عناصر، ثم نتيجة قصيرة</div>
         </div>
         <div class="row" style="gap:.4rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/listen/dictate">إملاء ${ICON.arrow}</a>
@@ -306,7 +310,7 @@ function mountSession(el,{idx,mode,items,level}){
         </div>
       </div>
       <div class="ls-block">
-        <div class="ls-lbl">${FR()?'الجملة الفرنسية':'الجملة الألمانية'}</div>
+        <div class="ls-lbl">${SENT_LBL()}</div>
         <div class="ls-marked de" dir="ltr">${words.map(w=>`<span class="w ${w.hit?'hit':(w.gap?'gap':'miss')}">${esc(w.w)}</span>`).join(' ')}</div>
       </div>
       <div class="ls-ar">${esc(it.ar)}</div>
@@ -321,7 +325,7 @@ function mountSession(el,{idx,mode,items,level}){
       ${extra.length?`<div class="ls-note">أضفت كلمات ليست في الجملة: <span class="de">${extra.map(esc).join(' ')}</span></div>`:''}
       ${spell.length?`<div class="ls-note">الإملاء غير: <span class="de">${spell.map(esc).join(' ')}</span> — الأذن سمعتها، لكنها تحتاج ${SPELL()}.</div>`:''}
       <div class="row" style="justify-content:space-between;gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
-        <button class="btn btn-ghost btn-sm" data-lplay="${esc(it.de)}">${ICON.replay} عاود سمع</button>
+        <button class="btn btn-ghost btn-sm" data-lplay="${esc(it.de)}">${ICON.replay} أعد الاستماع</button>
         <button class="btn btn-primary" id="ls-next">${state.i>=items.length-1?'شاهد النتيجة':'الجملة التالية'} ${ICON.arrow}</button>
       </div>
     </div>`;
@@ -340,8 +344,8 @@ function mountSession(el,{idx,mode,items,level}){
       <div class="ls-hint" id="ls-hint">اضغط لتسمع الجملة. استماع أول + إعادة واحدة عاديين.</div>
       <div class="ls-speed"><span class="ls-lbl">السرعة</span>${speedChips(LS.pace(),{step:true})}</div>
       <label class="ls-field">
-        <span class="ls-lbl">اكتب ما سمعت (${FR()?'بالفرنسية':'بالألمانية'})</span>
-        <textarea id="ls-answer" class="input de" dir="ltr" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${FR()?'Je …':'Ich habe …'}"></textarea>
+        <span class="ls-lbl">اكتب ما سمعت (${IN_LANG()})</span>
+        <textarea id="ls-answer" class="input de" dir="ltr" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${PH()}"></textarea>
       </label>
       <div class="row" style="gap:.5rem;flex-wrap:wrap">
         <button class="btn btn-primary" id="ls-check">تحقق</button>
@@ -418,7 +422,7 @@ function mountSession(el,{idx,mode,items,level}){
         <div class="ls-verdict ${ok?'ok':'miss'}">
           <span class="ls-vic">${ok?ICON.check:'!'}</span>
           <div style="min-width:0"><b>${ok?'صحيح':'ليس هو'}</b>
-          <span>${ok?(state.plays>=3?'صحيح، لكن بعد 3 استماعات — ستعود للمراجعة.':'صحيح من أول مرة ولا بإعادة وحدة.'):'المعنى الصحيح محدّد بالأخضر فوق.'}</span></div>
+          <span>${ok?(state.plays>=3?'صحيح، لكن بعد 3 استماعات — ستعود للمراجعة.':'صحيح من أول مرة أو بإعادة واحدة.'):'المعنى الصحيح محدّد بالأخضر فوق.'}</span></div>
         </div>
         <div class="ls-block">
           <div class="ls-lbl">${it.mode==='w'?'الكلمة':'الجملة'}</div>
@@ -426,7 +430,7 @@ function mountSession(el,{idx,mode,items,level}){
         </div>
         <div class="ls-ar">${esc(it.ar)}</div>
         <div class="row" style="justify-content:space-between;gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
-          <button class="btn btn-ghost btn-sm" data-lplay="${esc(it.de)}">${ICON.replay} عاود سمع</button>
+          <button class="btn btn-ghost btn-sm" data-lplay="${esc(it.de)}">${ICON.replay} أعد الاستماع</button>
           <button class="btn btn-primary" id="ls-next">${state.i>=items.length-1?'شاهد النتيجة':'التالية'} ${ICON.arrow}</button>
         </div>
       </div>`;
@@ -469,11 +473,11 @@ export async function listenResult(){
     <div class="result-hero ls-result-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${MODE[res.mode]?MODE[res.mode].title:''} · ${lvLabel(res.level)}</div>
       <div class="big">${res.pct}<small>%</small></div>
-      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">شديتي ${res.caught} من ${res.total} · ${res.mode==='d'?'إملاء':'اختيار المعنى'}</p>
+      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">أصبت ${res.caught} من ${res.total} · ${res.mode==='d'?'إملاء':'اختيار المعنى'}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
-        <span class="chip">سمعتو مرة وحدة: ${oneListen}</span>
-        <span class="chip">بعد إعادة وحدة: ${afterReplay}</span>
-        ${slow.length?`<span class="chip chip-gold">بعد 3 تسميعات ولا أكثر: ${slow.length}</span>`:''}
+        <span class="chip">استمعت إليه مرة واحدة: ${oneListen}</span>
+        <span class="chip">بعد إعادة واحدة: ${afterReplay}</span>
+        ${slow.length?`<span class="chip chip-gold">بعد 3 مرات استماع أو أكثر: ${slow.length}</span>`:''}
         <span class="chip">السرعة ×${res.pace}</span>
         <span class="chip">${res.seconds}s</span>
       </div>
@@ -489,7 +493,7 @@ export async function listenResult(){
         ${missed.map(x=>`<div class="ls-rev-row">
           <div class="ls-rev-head">
             <button class="audio-btn" data-lplay="${esc(x.de)}" aria-label="اسمع">${ICON.speaker}</button>
-            <span class="chip">سمعتو ${x.plays}×</span>
+            <span class="chip">استمعت إليه ${x.plays}×</span>
             <span class="chip">${lvLabel(x.level)}</span>
             <span class="sp"></span>
             ${(x.missed||[]).slice(0,4).map(w=>`<span class="chip chip-err de">${esc(w)}</span>`).join('')}
@@ -508,7 +512,7 @@ export async function listenResult(){
       <div class="ls-review">${slow.map(x=>`<div class="ls-rev-row">
         <div class="ls-rev-head">
           <button class="audio-btn" data-lplay="${esc(x.de)}" aria-label="اسمع">${ICON.speaker}</button>
-          <span class="chip">سمعتو ${x.plays}×</span>
+          <span class="chip">استمعت إليه ${x.plays}×</span>
           <span class="sp"></span>
         </div>
         <div class="ls-marked de" dir="ltr">${esc(x.de)}</div>
@@ -525,7 +529,7 @@ export async function listenResult(){
     </div>`:''}
 
     <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:1.1rem">
-      <a class="btn btn-primary" href="${modeHref}">عاود جلسة</a>
+      <a class="btn btn-primary" href="${modeHref}">أعد الجلسة</a>
       <a class="btn btn-ghost" href="${modeHref}?w=1">جلسة على ما فاتك</a>
       <a class="btn btn-ghost" href="#/listen">مختبر السمع</a>
     </div>

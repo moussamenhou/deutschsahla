@@ -38,7 +38,7 @@ export async function learnIndex(){
           <div class="ar-kicker" style="color:rgba(247,244,236,.5)">${all.done?'واصل من هنا':'ابدا من هنا'}</div>
           <div class="h3" style="color:#F8F6EF;margin-top:.25rem">${esc(nl.module.title)} · ${esc(nl.lesson.title)}</div>
         </div>
-        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${all.done?'عاود الدرس':'افتح الدرس'} ${ICON.arrow}</a>
+        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${all.done?'أعد الدرس':'افتح الدرس'} ${ICON.arrow}</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس مفتوحة</span></div>
@@ -119,7 +119,7 @@ export async function levelPage(level){
           ${m.lessons.map(l=>`<div class="lesson-row ${store.s.lessons[l.id]?'done':''}">
             <span class="st">${store.s.lessons[l.id]?ICON.check:''}</span>
             <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)} · ${l.minutes} دقيقة</small></span>
-            <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'عاود':'دخل'}</a>
+            <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'أعد':'ادخل'}</a>
           </div>`).join('')}
         </div>
       </div>`:`<div class="module"><div class="module-head">

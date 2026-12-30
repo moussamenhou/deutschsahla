@@ -44,7 +44,7 @@ export async function examIndex(){
           </div>
           <div class="tiny">بنية telc الرسمية: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
-            <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'عاود الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
+            <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'أعد الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
             ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شاهد النتيجة</a>`:''}
           </div>
         </div>`}).join('')}
@@ -108,7 +108,7 @@ function mountExam(el,ex,run){
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
-          ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">سمع الجملة (تقدر تعاودها)</div></div>`:''}
+          ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
           <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
       }).join('');
     }else if(p.type==='write'||p.type==='speak'){
@@ -116,7 +116,7 @@ function mountExam(el,ex,run){
         <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} نقطة</span>`:''}</div>
         <p class="small">${mix(esc(t.prompt))}</p>
         ${p.type==='write'?`<textarea class="input" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
-          :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج، من بعد عاود بصوتك</div></div>`}
+          :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
         <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
           <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
           ${t.redemittel?`<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${t.redemittel.map(r=>`<span class="chip">${esc(r)}</span>`).join('')}</div>`:''}
@@ -214,7 +214,7 @@ export async function examResult(id){
         <li><span class="ic">3</span><span>شاهد نموذج الجواب في الكتابة والمحادثة، وقارن به ما كتبت أو قلت.</span></li>
       </ul>
       <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
-        <a class="btn btn-sm btn-primary" href="#/exam/${ex.id}">عاود الامتحان</a>
+        <a class="btn btn-sm btn-primary" href="#/exam/${ex.id}">أعد الامتحان</a>
         <a class="btn btn-sm btn-ghost" href="#/learn">ارجع للدروس</a>
         <a class="btn btn-sm btn-ghost" href="#/me">شاهد التقدم</a>
       </div>

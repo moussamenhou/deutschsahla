@@ -17,7 +17,7 @@ export const GAMES=[
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة ألمانية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'der / die / das',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
-   line:'صحيح ولا خطأ، بسرعة، على المفردات والأدوات.',meta:'جولة سريعة'}
+   line:'صحيح أم خطأ، بسرعة، على المفردات والأدوات.',meta:'جولة سريعة'}
 ];
 /* same four games, same rules, French vocabulary: the words and the sentences
    come from the French course, and the gender round asks un / une */
@@ -29,7 +29,7 @@ export const GAMES_FR=[
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة فرنسية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'un / une',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
-   line:'صحيح ولا خطأ، بسرعة، على المفردات والجنس.',meta:'جولة سريعة'}
+   line:'صحيح أم خطأ، بسرعة، على المفردات والجنس.',meta:'جولة سريعة'}
 ];
 export const games=()=>getLang()==='fr'?GAMES_FR:GAMES;
 
@@ -125,7 +125,7 @@ export function resultCard({id,score,right,total,seconds,missed=[],improved=fals
       :`<p class="small" style="margin:.2rem 0 0">ما فاتك شيء في هذه الجولة.</p>`}
     </div>
     <div class="gx-actions">
-      <button class="btn btn-primary" data-replay>عاود الجولة</button>
+      <button class="btn btn-primary" data-replay>أعد الجولة</button>
       <a class="btn btn-ghost" href="#/play">الألعاب</a>
     </div>
   </div>`;

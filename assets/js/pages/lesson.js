@@ -41,7 +41,7 @@ function exBlock(x,i){
       <div class="ex-q">${mix(esc(x.q))}</div>
       <div class="slot" data-slot></div>
       <div class="words">${words.map((w,j)=>`<button data-word="${j}">${w}</button>`).join('')}</div>
-      <div class="row" style="gap:.4rem"><button class="btn btn-sm btn-navy" data-check>تحقق</button><button class="btn btn-sm btn-ghost" data-reset>عاود</button></div>
+      <div class="row" style="gap:.4rem"><button class="btn btn-sm btn-navy" data-check>تحقق</button><button class="btn btn-sm btn-ghost" data-reset>إعادة</button></div>
       <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
     </div>`;
   }
@@ -74,7 +74,7 @@ export default async function lessonPage(id){
   const lvl=(mod.level||'a1');
 
   /* the example row gets a speaker only when the manifest really has that sentence:
-     a button that toasts "الملف الصوتي ما لقيناهش" is worse than no button */
+     a button that toasts "لم يُعثر على الملف الصوتي" is worse than no button */
   const man=await loadAudioManifest();
   const hasClip=t=>!!t&&!!man[norm(t)];
   const html=shell(`

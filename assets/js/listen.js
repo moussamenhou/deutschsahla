@@ -202,7 +202,7 @@ export async function playItem(text,btn,rate){
   a.playbackRate=rate||pace();
   if(btn){btn.classList.add('playing');playerBtn=btn;}
   a.onended=()=>{if(btn)btn.classList.remove('playing');};
-  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.');};
+  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('تعذّر تحميل الملف الصوتي. تحقّق من الاتصال ثم أعد المحاولة.');};
   try{await a.play();}
   catch(e){if(btn)btn.classList.remove('playing');return null;}
   player=a;

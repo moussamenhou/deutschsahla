@@ -183,7 +183,7 @@ export async function reviewPage(){
       metaEl.innerHTML=`<span class="chip">${esc(levelName(deck,(w.lv&&w.lv[0])||''))}</span>
         <span class="chip">${esc(themeName(deck,w.theme))}</span>
         ${rec&&rec.src?`<span class="chip">${esc(rec.src)}</span>`:''}
-        ${rec&&rec.l>=2?`<span class="chip chip-gold">عاودتيها ${num(rec.l)}</span>`:''}`;
+        ${rec&&rec.l>=2?`<span class="chip chip-gold">أعدتها ${num(rec.l)}</span>`:''}`;
       wordEl.innerHTML=esc(head(w.de));
       ansEl.hidden=true;acts.hidden=true;tapEl.hidden=false;
       card.classList.remove('open');
@@ -297,7 +297,7 @@ export async function vocabProgress(){
         <span><i class="l"></i> في التعلم ${num(cov.learning)}</span>
         <span><i class="f"></i> باقية ${num(cov.fresh)}</span>
       </div>
-      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة تضم ${num(deck.unique)} كلمة فريدة، والمكرر مدموج في بطاقة واحدة. «متقنة» = أجبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات أو أكثر.</p>
+      <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة تضم ${num(deck.unique)} كلمة فريدة، والمكرر مدمج في بطاقة واحدة. «متقنة» = أجبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات أو أكثر.</p>
     </div>
 
     <div class="rv-block">

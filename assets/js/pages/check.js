@@ -32,7 +32,7 @@ export async function checkPage(){
       <p class="tiny" style="margin-top:.6rem">${esc(c.intro||'')}</p>
     </div>
     <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
-      <button class="btn btn-primary" id="start">${rec?'عاود التقييم':'ابدأ التقييم'} ${ICON.arrow}</button>
+      <button class="btn btn-primary" id="start">${rec?'أعد التقييم':'ابدأ التقييم'} ${ICON.arrow}</button>
       <a class="btn btn-ghost" href="#/learn">ارجع للدروس</a>
     </div>
     <p class="tiny" style="margin-top:1rem">${esc(c.notice||'')}</p>
@@ -89,7 +89,7 @@ function mount(el,c,rec){
         <div class="row" style="gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
           <a class="btn btn-primary btn-sm" href="#/learn">كمّل الدروس</a>
           <a class="btn btn-ghost btn-sm" href="#/cards">راجع البطاقات</a>
-          <button class="btn btn-ghost btn-sm" id="again">عاود التقييم</button>
+          <button class="btn btn-ghost btn-sm" id="again">أعد التقييم</button>
         </div>
       </div>`;
     stage.querySelector('#again').addEventListener('click',()=>{
@@ -113,7 +113,7 @@ function mount(el,c,rec){
           <p class="small">${esc(t.prompt)}</p>
           ${p.type==='write'
             ?`<textarea class="input" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
-            :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج، من بعد عاود بصوتك</div></div>`}
+            :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
           <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
             <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
           </details>
@@ -163,5 +163,5 @@ function mount(el,c,rec){
     drawPart(0);
     stage.scrollIntoView({behavior:'smooth',block:'start'});
   });
-  if(rec)startBtn.textContent='عاود التقييم';
+  if(rec)startBtn.textContent='أعد التقييم';
 }

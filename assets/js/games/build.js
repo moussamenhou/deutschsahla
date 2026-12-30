@@ -103,7 +103,7 @@ export default function buildGame(){
               <div class="gx-chips" dir="ltr"></div>
               <div class="gx-row">
                 <button class="btn btn-sm btn-navy" data-check disabled>تحقق</button>
-                <button class="btn btn-sm btn-ghost" data-clear>عاود</button>
+                <button class="btn btn-sm btn-ghost" data-clear>إعادة</button>
                 <span class="tiny" data-tries></span>
               </div>
               <div data-feedback></div>

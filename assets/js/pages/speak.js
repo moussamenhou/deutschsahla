@@ -35,9 +35,9 @@ const MSG={
   norecorder:{t:'المتصفح لا يدعم التسجيل',d:'هذه النسخة لا تحتوي MediaRecorder. استمع إلى الجملة واقرأ الكلمات، أو جرّب من متصفح آخر.'},
   denied:{t:'الميكروفون مغلق',d:'رفضت الإذن. من أيقونة القفل بجانب العنوان، اسمح بالميكروفون وأعد المحاولة. الصوت الأصلي والكلمات يعملان بلا ميكروفون.'},
   nodevice:{t:'لم نجد ميكروفوناً',d:'المتصفح لم يرَ ميكروفوناً في هذا الجهاز. وصّل واحداً، أو جرّب من الهاتف.'},
-  busy:{t:'الميكرو مشغول',d:'شي تطبيق آخر كيستعمل الميكرو. سدّه وعاود جرّب.'},
+  busy:{t:'الميكروفون مشغول',d:'تطبيق آخر يستخدم الميكروفون. أغلقه ثم أعد المحاولة.'},
   silent:{t:'التسجيل فيه صمت',d:'وصلنا تسجيل بلا صوت. تحقق من أن الميكروفون غير مكتوم، واقترب قليلاً، وتحدّث بصوت عادي.'},
-  nospeech:{t:'المتصفح ما سمعش حتى كلمة',d:'التسجيل فيه صوت، ولكن التعرّف على الكلام ما لقا فيه حتى كلمة. عاود بالراحة، ولا قارن راسك بالصوت.'},
+  nospeech:{t:'لم يتعرّف المتصفح على أي كلمة',d:'التسجيل فيه صوت، لكن التعرّف على الكلام لم يلتقط كلمة. أعد المحاولة بهدوء، أو قارن تسجيلك بالصوت.'},
   off:{t:'التعرّف على الكلام مغلق',d:'أنت من أغلقه، وهكذا يبقى كل شيء في الجهاز. استمع إلى الأصل وإلى تسجيلك وقارن — والكلمات أدناه هي التي يجب أن تركّز عليها.'},
   norec:{t:'المتصفح لا يدعم التعرّف على الكلام',d:'لن نمنحك نقطة لأننا لم نقس. استمع إلى الأصل، ثم إلى تسجيلك، وقارن — والكلمات أدناه هي التي يجب أن تركّز عليها.'},
   neterr:{t:'التعرّف على الكلام لم يتصل',d:'يرسل المتصفح الصوت إلى خدمة التعرّف الخاصة به، ولم تصل. تسجيلك موجود — قارن نفسك بالصوت.'},
@@ -56,7 +56,7 @@ async function playRef(text,btn,rate=1){
   const a=new Audio(url);a.playbackRate=rate;
   if(btn)btn.classList.add('playing');
   a.onended=()=>{if(btn)btn.classList.remove('playing');};
-  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.');};
+  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('تعذّر تحميل الملف الصوتي. تحقّق من الاتصال ثم أعد المحاولة.');};
   try{await a.play();}catch(e){if(btn)btn.classList.remove('playing');return null;}
   ref=a;return a;
 }
@@ -251,7 +251,7 @@ export async function speakIndex(){
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div>
           <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${sp.attempts?'كمّل من هنا':'ابدا من هنا'} · ${lvLabel(lv)}</div>
-          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${SPK.SESSION} جمل، وحدة بوحدة</div>
+          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${SPK.SESSION} جمل، واحدة بعد الأخرى</div>
         </div>
         <div class="row" style="gap:.4rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/speak/run">${ICON.mic} ابدا التسجيل</a>
@@ -339,7 +339,7 @@ function emptyPage(title,text,cta){
     <div class="row" style="gap:.5rem;margin-top:1rem">${cta||''}<a class="btn btn-ghost" href="#/speak">رجع للنطق</a></div>
   </div>`,{active:'speak'});
 }
-const errPage=(t,d)=>emptyPage(t,d,`<a class="btn btn-primary" href="#/speak">عاود</a>`);
+const errPage=(t,d)=>emptyPage(t,d,`<a class="btn btn-primary" href="#/speak">إعادة</a>`);
 
 function sessionHtml({title,sub,back,backLabel,here='النطق',count}){
   return `<div class="page page-narrow">
@@ -375,7 +375,7 @@ export async function speakRun(){
 export async function speakLesson(lessonId){
   let idx=null,c=null;
   try{[idx,c]=await Promise.all([SPK.ready(),D.course()]);}
-  catch(e){return errPage('ما قدرناش نحمّلو الدرس','تحقّق من الإنترنت وعاود.');}
+  catch(e){return errPage('تعذّر تحميل الدرس','تحقّق من الاتصال ثم أعد المحاولة.');}
   let les=null,mod=null;
   for(const m of (c.modules||[])){
     const l=(m.lessons||[]).find(x=>x.id===lessonId);
@@ -457,7 +457,7 @@ function mountSession(el,items){
 
   const stateCard=k=>`<div class="sp-state ${k==='denied'||k==='nodevice'||k==='busy'?'err':'warn'}">
     <b>${esc(msg(k).t)}</b><span>${esc(msg(k).d)}</span>
-    ${k==='denied'||k==='busy'?`<button class="btn btn-sm btn-ghost" id="sp-again" style="margin-top:.6rem">${ICON.replay} عاود جرّب</button>`:''}
+    ${k==='denied'||k==='busy'?`<button class="btn btn-sm btn-ghost" id="sp-again" style="margin-top:.6rem">${ICON.replay} أعد المحاولة</button>`:''}
   </div>`;
 
   /* the choice comes before the first take, not after it */
@@ -630,7 +630,7 @@ function mountSession(el,items){
       </div>
 
       <div class="sp-actions">
-        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} عاود سجّل</button>
+        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} أعد التسجيل</button>
         <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شاهد الخلاصة':'الجملة التالية'} ${ICON.arrow}</button>
       </div>
       <p class="tiny sp-fine">النقطة من مقارنة الكلمات التي سمعها المتصفح مع الجملة — وليست قياساً صوتياً دقيقاً. وقد تظهر كلمة «فاتت» وهي غير مسموعة بطريقة مختلفة.</p>
@@ -670,14 +670,14 @@ function mountSession(el,items){
       <div class="sp-selfq">
         <div class="sp-lbl">قارن أنت: هل نطقتها مثل الأصل؟</div>
         <div class="row" style="gap:.5rem;flex-wrap:wrap">
-          <button class="btn btn-ghost btn-sm" data-self="ok">${ICON.check} بانت ليا مزيانة</button>
-          <button class="btn btn-ghost btn-sm" data-self="retry">باقي خاصني نعاود</button>
+          <button class="btn btn-ghost btn-sm" data-self="ok">${ICON.check} بدت جيدة</button>
+          <button class="btn btn-ghost btn-sm" data-self="retry">أحتاج محاولة أخرى</button>
         </div>
         <p class="tiny">لن نمنحك نقطة لأننا لم نقس. التقييم هنا لك أنت، وتُسجّله لترى التقدم في صفحتك.</p>
       </div>
 
       <div class="sp-actions">
-        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} عاود سجّل</button>
+        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} أعد التسجيل</button>
         <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شاهد الخلاصة':'الجملة التالية'} ${ICON.arrow}</button>
       </div>
     </div>`;
@@ -744,7 +744,7 @@ function mountSession(el,items){
       ${sp.weak.length?`<div class="sp-block"><div class="sp-lbl">كلمات كتغلط فيها</div>
         <div class="sp-words">${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}<b class="sp-num">×${w.miss}</b></span>`).join('')}</div></div>`:''}
       <div class="sp-actions">
-        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} عاود الجلسة</button>
+        <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} أعد الجلسة</button>
         <a class="btn btn-primary" href="#/speak">سالي ${ICON.arrow}</a>
       </div>
     </div>`;

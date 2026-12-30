@@ -60,13 +60,13 @@ export const BADGES=[
   {id:'cards50',name:'جامع الكلمات',desc:'50 كلمة في البطاقات',ic:'cards',check:s=>Object.keys(s.cards).length>=50},
   {id:'cards200',name:'قاموس متنقّل',desc:'200 كلمة في البطاقات',ic:'dict',check:s=>Object.keys(s.cards).length>=200},
   {id:'exam1',name:'يوم الامتحان',desc:'أول امتحان تجريبي',ic:'exam',check:s=>Object.keys(s.exams).length>=1},
-  {id:'exampass',name:'ناجح',desc:'60% ولا أكثر فامتحان',ic:'star',check:s=>Object.values(s.exams).some(e=>e.pct>=60)},
-  {id:'perfect',name:'بلا غلطة',desc:'درس بلا غلطة وحدة',ic:'check',check:s=>Object.values(s.lessons).some(l=>l.perfect)},
+  {id:'exampass',name:'ناجح',desc:'60% أو أكثر في الامتحان',ic:'star',check:s=>Object.values(s.exams).some(e=>e.pct>=60)},
+  {id:'perfect',name:'بلا غلطة',desc:'درساً بلا خطأ واحد',ic:'check',check:s=>Object.values(s.lessons).some(l=>l.perfect)},
   {id:'xp500',name:'500 نقطة',desc:'500 XP',ic:'star',check:s=>s.xp>=500},
   {id:'module',name:'وحدة كاملة',desc:'وحدة كاملة مكملة',ic:'lock',check:s=>s.seen.modules&&s.seen.modules.length>0},
-  {id:'listen1',name:'ودن مفتوحة',desc:'أول جلسة فمختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=1;}},
-  {id:'listen10',name:'عشر جلسات سمع',desc:'10 جلسات فمختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=10;}},
-  {id:'listenclean',name:'ودن حادة',desc:'جلسة سمع كاملة بلا غلطة',ic:'star',check:s=>{const l=s.listen;return !!l&&Math.max(l.best.dict||0,l.best.ear||0)===100;}}
+  {id:'listen1',name:'أذن مفتوحة',desc:'أول جلسة في مختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=1;}},
+  {id:'listen10',name:'عشر جلسات سمع',desc:'10 جلسات في مختبر السمع',ic:'ear',check:s=>{const l=s.listen;return !!l&&(l.stats.dict.n+l.stats.ear.n)>=10;}},
+  {id:'listenclean',name:'أذن حادة',desc:'جلسة سمع كاملة بلا غلطة',ic:'star',check:s=>{const l=s.listen;return !!l&&Math.max(l.best.dict||0,l.best.ear||0)===100;}}
 ];
 export function checkBadges(){const s=store.s;let gained=[];
   for(const b of BADGES){if(!s.badges.includes(b.id)&&b.check(s)){s.badges.push(b.id);gained.push(b);}}
@@ -104,13 +104,13 @@ export function norm(t){return String(t||'').toLowerCase().replace(/[.,!?;:„�
 export async function playText(text,btn){
   await loadAudioManifest();
   const url=audioUrl(text);
-  if(!url){toast('الملف الصوتي ما لقيناهش.');return;}
+  if(!url){toast('لم يُعثر على الملف الصوتي.');return;}
   if(curAudio){curAudio.pause();if(curBtn)curBtn.classList.remove('playing');}
   const a=new Audio(url);curAudio=a;curBtn=btn||null;
   if(btn)btn.classList.add('playing');
   a.onended=()=>{if(btn)btn.classList.remove('playing');};
-  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('الملف الصوتي ما تحمّلش. تحقّق من الإنترنت وعاود.');};
-  a.play().catch(()=>{if(btn)btn.classList.remove('playing');toast('ما قدرناش نشغّلو الصوت. عاود الضغط.');});
+  a.onerror=()=>{if(btn)btn.classList.remove('playing');toast('تعذّر تحميل الملف الصوتي. تحقّق من الاتصال ثم أعد المحاولة.');};
+  a.play().catch(()=>{if(btn)btn.classList.remove('playing');toast('تعذّر تشغيل الصوت. اضغط مرة أخرى.');});
   return a;
 }
 export const audioBtn=(text,size='')=>`<button class="audio-btn ${size}" data-say="${esc(text)}" aria-label="اسمع">${ICON.speaker}</button>`;

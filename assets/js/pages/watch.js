@@ -80,7 +80,7 @@ export async function watchPage(id){
           </video>
           <button class="w-bigplay" id="big" aria-label="شغّل الفيلم">${ICON.play}</button>
           <div class="w-off" id="off" hidden>
-            <b>ما قدرناش نحمّلو الفيلم</b>
+            <b>تعذّر تحميل الفيلم</b>
             <span>قد لا يكون هناك إنترنت الآن. السطر والكلمات يعملان — اضغط على جملة من اللائحة أدناه لتتصفّح الكلمات.</span>
           </div>
           <div class="w-track" id="track" role="slider" aria-label="وقت الفيلم" aria-valuemin="0" aria-valuemax="${Math.round(f.duration_s||0)}" aria-valuenow="0" tabindex="0">

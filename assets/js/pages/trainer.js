@@ -589,7 +589,7 @@ export async function trainerResult(lid, pt) {
         · ${dateStr}
       </p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
-        <span class="chip ${rec.pct >= 75 ? 'chip-ok' : ''}">${rec.pct >= 75 ? 'جيد، واصل' : rec.pct >= 50 ? 'متوسط، خاصو تدريب' : 'هاد الجزء خاصو خدمة'}</span>
+        <span class="chip ${rec.pct >= 75 ? 'chip-ok' : ''}">${rec.pct >= 75 ? 'جيد، واصل' : rec.pct >= 50 ? 'متوسط، يحتاج تدريباً' : 'هذا الجزء يحتاج عملاً'}</span>
         <span class="chip">${rec.selfAssessed ? `${Math.max(1, Math.round(rec.seconds / Math.max(1, rec.n) / 60))} دقيقة للمهمة · الإيقاع ${Math.round(pace / 60)} دقايق` : `${avgSec} ثانية للسؤال · الإيقاع ${pace} ثانية`}</span>
         ${rec.overCount ? `<span class="chip">${rec.overCount} ${rec.selfAssessed ? 'مهمة' : 'سؤال'} انتهى وقته</span>` : '<span class="chip">كل شيء في الوقت</span>'}
       </div>
@@ -637,7 +637,7 @@ export async function trainerResult(lid, pt) {
     </div>
 
     <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
-      <a class="btn btn-primary" href="#/trainer/${lid}/${pt}">عاود نفس الجزء</a>
+      <a class="btn btn-primary" href="#/trainer/${lid}/${pt}">أعد نفس الجزء</a>
       <a class="btn btn-ghost" href="#/trainer/${lid}">جزء آخر</a>
       <a class="btn btn-ghost" href="#/exam/${L.examId}">النموذج الكامل</a>
     </div>
