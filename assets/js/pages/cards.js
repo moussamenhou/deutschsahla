@@ -51,7 +51,7 @@ export async function cardsHub(){
   const rows=ses.q.slice(ses.i,ses.i+40).map((k,i)=>{
     const rec=wordState(k);
     const w=words.get(k)||{de:(rec&&rec.de)||k,theme:'other'};
-    const tag=!rec?'جديدة':(rec.l>=2?`عاودتيها ${num(rec.l)}`:rec.b>=3?'متقنة':rec.b>0?'فالتعلم':'مستحقة');
+    const tag=!rec?'جديدة':(rec.l>=2?`أعدتها ${num(rec.l)}`:rec.b>=3?'متقنة':rec.b>0?'في التعلم':'مستحقة');
     return `<li class="rv-li">
       <span class="rv-li-n num">${num(i+1)}</span>
       <span class="rv-li-w"><b class="de">${esc(head(w.de))}</b><span class="tiny">${esc(themeName(deck,w.theme))}</span></span>
@@ -63,7 +63,7 @@ export async function cardsHub(){
     <div class="page-head">
       <div class="kicker">البطاقات</div>
       <h1 class="h2">${left?'مراجعة اليوم':'ما بقا شي كلمة اليوم'}</h1>
-      <p class="lead" style="margin:0">${left?`${num(left)} كلمة فالطابور. كل كلمة كتجي فالوقت اللي كتحتاجو: اللي عرفتيها كتغبر، واللي نسيتيها كترجع قريب.`:'راجعتي كلشي اللي كان مستحق. عاود غدا، ولا زيد كلمات جديدة من القاموس.'}</p>
+      <p class="lead" style="margin:0">${left?`${num(left)} كلمة في الطابور. كل كلمة تأتي في الوقت الذي تحتاجه: ما عرفتَه يغيب، وما نسيته يعود قريباً.`:'راجعت كل ما كان مستحقاً. أعد غداً، أو أضف كلمات جديدة من القاموس.'}</p>
     </div>
 
     <div class="rv-quiet">
@@ -85,11 +85,11 @@ export async function cardsHub(){
 
     <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':num(ses.q.length)+' كلمة'}</span></div>
     <ol class="rv-list">${rows}</ol>
-    ${ses.q.length>40?`<p class="tiny center">باقي ${num(ses.q.length-40)} كلمة مورا هادو.</p>`:''}
+    ${ses.q.length>40?`<p class="tiny center">بقي ${num(ses.q.length-40)} كلمة بعد هذه.</p>`:''}
     `:`<div class="rv-start">
       <div class="quick" style="grid-template-columns:1fr 1fr">
         <a href="#/dict"><span>${ICON.dict}</span><b>افتح القاموس</b><span>${num((deck.levels.find(l=>l.id==='dict')||{}).entries||deck.unique)} كلمة</span></a>
-        <a href="#/cards/progress"><span>${ICON.chart}</span><b>شوف التقدم</b><span>شحال عرفتي</span></a>
+        <a href="#/cards/progress"><span>${ICON.chart}</span><b>شاهد التقدم</b><span>كم عرفت</span></a>
       </div>
     </div>
     <p class="tiny center" style="margin-top:1rem">غدا: ${num(tomorrowDue())} كلمة مستحقة</p>`}
@@ -125,7 +125,7 @@ export async function reviewPage(){
           <div class="rv-ar" id="ar"></div>
           <div class="rv-ex" id="ex"></div>
         </div>
-        <div class="rv-tap" id="tap">اضغط على البطاقة باش تشوف الجواب</div>
+        <div class="rv-tap" id="tap">اضغط على البطاقة لترى الجواب</div>
       </div>
       <div class="rv-actions" id="actions" hidden>
         <button class="rv-btn rv-knew" data-a="knew">عرفتها</button>
@@ -154,7 +154,7 @@ export async function reviewPage(){
       doneEl.innerHTML=`<div class="rv-sum">
         <div class="rv-sum-ic">${ICON.check}</div>
         <h2 class="h2">${empty?'ما بقا شي كلمة اليوم':'خلصت الجلسة'}</h2>
-        <p class="small">${empty?'راجعتي كلشي اللي كان مستحق. عاود غدا.':`${num(ses.knew||0)} عرفتيها · ${num(ses.again||0)} عاودتيها`}</p>
+        <p class="small">${empty?'راجعت كل ما كان مستحقاً. أعد غداً.':`${num(ses.knew||0)} عرفتها · ${num(ses.again||0)} أعدتها`}</p>
         <div class="rv-sum-grid">
           <div><b class="num">${num(day.done||0)}</b><span>اليوم</span></div>
           <div><b class="num">${num(store.s.streak.count||0)}</b><span>أيام متتالية</span></div>
@@ -164,7 +164,7 @@ export async function reviewPage(){
         <p class="tiny" style="margin-top:.4rem">الهدف: ${num(day.done||0)}/${num(c2.goal)} كلمة اليوم</p>
         <div class="row" style="gap:.5rem;justify-content:center;margin-top:1.1rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/cards">رجع للبطاقات</a>
-          <a class="btn btn-ghost" href="#/cards/progress">شوف التقدم</a>
+          <a class="btn btn-ghost" href="#/cards/progress">شاهد التقدم</a>
         </div>
       </div>`;
     };
@@ -199,7 +199,7 @@ export async function reviewPage(){
       exEl.innerHTML=hasEx?`<div class="rv-ex">
         <div class="rv-ex-de de">${esc(ex)}${exAudio?`<button class="audio-btn rv-ex-say" data-ex="${esc(ex)}" aria-label="اسمع المثال">${ICON.speaker}</button>`:''}</div>
         <div class="rv-ex-ar">${esc(exAr||'')}</div></div>`
-        :`<p class="rv-noex">بلا مثال: هاد الكلمة ما عندهاش جملة فالمحتوى دابا.</p>`;
+        :`<p class="rv-noex">بلا مثال: هذه الكلمة ليس لها جملة في المحتوى الآن.</p>`;
       if(cfg().audio)say(w.de,sayBtn);
     };
 
@@ -220,7 +220,7 @@ export async function reviewPage(){
       const res=answer(key,knew);
       const w=words.get(key)||{de:key};
       draw();
-      statusEl.innerHTML=`<b class="de">${esc(head(w.de))}</b> · ${knew?`ترجع بعد ${res.next===1?'غدا':num(res.next)+' أيام'}`:'ترجع ليك هاد الجلسة'}`;
+      statusEl.innerHTML=`<b class="de">${esc(head(w.de))}</b> · ${knew?`ترجع بعد ${res.next===1?'غدا':num(res.next)+' أيام'}`:'تعود إليك هذه الجلسة'}`;
     };
 
     card.addEventListener('click',e=>{
@@ -279,8 +279,8 @@ export async function vocabProgress(){
   const html=shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">تقدم المفردات</div>
-      <h1 class="h2">شحال عرفتي من الكلمات</h1>
-      <p class="lead" style="margin:0">هاد الصفحة كتوري ليك الكلمات كيتعمرو واحدة بواحدة، حسب المستوى وحسب الموضوع. الأرقام كلها من المراجعة ديالك، ومحفوظة فالتليفون.</p>
+      <h1 class="h2">كم عرفت من الكلمات</h1>
+      <p class="lead" style="margin:0">هذه الصفحة تُظهر لك الكلمات تُملأ واحدة بواحدة، حسب المستوى وحسب الموضوع. والأرقام كلها من مراجعتك، ومحفوظة في الهاتف.</p>
     </div>
 
     <div class="card card-pad rv-total">
@@ -294,7 +294,7 @@ export async function vocabProgress(){
       <div class="rv-seg">${seg(cov.known,'k')}${seg(cov.learning,'l')}${seg(cov.fresh,'f')}</div>
       <div class="rv-legend">
         <span><i class="k"></i> متقنة ${num(cov.known)}</span>
-        <span><i class="l"></i> فالتعلم ${num(cov.learning)}</span>
+        <span><i class="l"></i> في التعلم ${num(cov.learning)}</span>
         <span><i class="f"></i> باقية ${num(cov.fresh)}</span>
       </div>
       <p class="tiny rv-note">${num(cov.total)} مدخل = ${num(dictEntries)} كلمة من القاموس + ${num(lessonEntries)} مفردة من الدروس. المراجعة فيها ${num(deck.unique)} كلمة فريدة، المكرر مدموج فبطاقة وحدة. «متقنة» = جاوبت عليها «عرفتها» ${num(KNOWN_BOX)} مرات ولا أكثر.</p>
@@ -315,15 +315,15 @@ export async function vocabProgress(){
       ${hard.length?`<div class="rv-hard">${hard.map(c2=>{
         const w=words.get(c2.k)||{de:c2.k};
         return `<span class="chip rv-hardc"><b class="de">${esc(head(w.de))}</b><i>${num(c2.l)}</i></span>`;
-      }).join('')}</div>`:`<p class="small">ما كايناش كلمات كتعاود ليك بزاف. مزيان.</p>`}
+      }).join('')}</div>`:`<p class="small">لا توجد كلمات تعود إليك كثيراً. جيد.</p>`}
     </div>
 
     <div class="rv-block">
       <div class="h3">الهدف اليومي</div>
-      <p class="small" style="margin:.2rem 0 .6rem">${num(day.done||0)} من ${num(c.goal)} كلمة اليوم. الهدف كيتبدل وقتما بغيت، وما كاين حتى عقاب إلا ما كملتيهش.</p>
+      <p class="small" style="margin:.2rem 0 .6rem">${num(day.done||0)} من ${num(c.goal)} كلمة اليوم. والهدف يتغير وقتما تشاء، ولا عقاب إن لم تكمله.</p>
       <div class="filters" id="goals">${[10,20,30,50].map(g=>`<button class="${c.goal===g?'on':''}" data-g="${g}">${num(g)} كلمة</button>`).join('')}</div>
       <div class="filters" id="fresh">${[4,8,12,20].map(g=>`<button class="${c.fresh===g?'on':''}" data-f="${g}">${num(g)} جديدة</button>`).join('')}</div>
-      <p class="tiny">«جديدة» = شحال من كلمة جديدة كتدخل فالطابور كل نهار.</p>
+      <p class="tiny">«جديدة» = كم كلمة جديدة تدخل الطابور كل يوم.</p>
     </div>
   </div>`,{active:'cards'});
 

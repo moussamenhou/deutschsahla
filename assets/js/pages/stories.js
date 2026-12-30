@@ -28,7 +28,7 @@ export async function storiesShelf(){
         </span>
       </a>`).join('')}
     </div>
-    <p class="tiny" style="margin-top:1rem">القصص أصلية، مكتوبة ومصوّرة لألمانيتي. التراخيص فصفحة <a href="#/sources">المصادر</a>.</p>
+    <p class="tiny" style="margin-top:1rem">القصص أصلية، مكتوبة ومصوّرة لألمانيتي. والتراخيص في صفحة <a href="#/sources">المصادر</a>.</p>
   </div>`,{active:'stories'});
   return {html,mount:()=>{}};
 }
@@ -62,11 +62,11 @@ export async function storyPage(id){
       aria-label="${esc(f.title_ar)} — ${esc(f.title_de)}" aria-describedby="story-text">
       <source src="${esc(f.video)}" type="video/mp4">
     </video>
-    <a class="btn btn-primary btn-block" href="#/watch/${esc(f.id)}" style="margin-top:.9rem">شوف وقلّب الكلمات فالسطر</a>
-    <p class="tiny center" style="margin:.45rem 0 0">ضغط على أي كلمة فالسطر الألماني: المعنى، النطق، وكتتزاد فالبطاقات.</p>
+    <a class="btn btn-primary btn-block" href="#/watch/${esc(f.id)}" style="margin-top:.9rem">شاهد وتصفّح الكلمات في السطر</a>
+    <p class="tiny center" style="margin:.45rem 0 0">اضغط على أي كلمة في السطر الألماني: المعنى، والنطق، وتُضاف إلى البطاقات.</p>
     <div class="card card-pad" style="margin-top:1rem">
       <div class="h4">الترجمة</div>
-      <p class="tiny" style="margin:.1rem 0 .7rem">نفس الترجمة اللي مكتوبة فالقصة، جملة بجملة.</p>
+      <p class="tiny" style="margin:.1rem 0 .7rem">الترجمة نفسها المكتوبة في القصة، جملة بجملة.</p>
       ${beats}
     </div>
     <div class="card card-pad" style="margin-top:1rem">
@@ -79,7 +79,7 @@ export async function storyPage(id){
     </div>
     <a class="card card-pad" href="#/stories/${esc(next.id)}" style="display:flex;gap:.8rem;align-items:center;margin-top:1rem;text-decoration:none">
       <img src="${esc(next.cover)}" alt="" width="54" height="96" style="width:54px;height:96px;object-fit:cover;border-radius:10px">
-      <span><span class="tiny">القصة اللي من بعد</span><b class="h4" style="display:block">${esc(next.title_ar)}</b><i class="lat tiny" style="color:var(--muted)">${esc(next.title_de)}</i></span>
+      <span><span class="tiny">القصة التالية</span><b class="h4" style="display:block">${esc(next.title_ar)}</b><i class="lat tiny" style="color:var(--muted)">${esc(next.title_de)}</i></span>
     </a>
   </div>`,{active:'stories'});
   return {html,mount:(el)=>{

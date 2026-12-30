@@ -81,7 +81,7 @@ export async function watchPage(id){
           <button class="w-bigplay" id="big" aria-label="شغّل الفيلم">${ICON.play}</button>
           <div class="w-off" id="off" hidden>
             <b>ما قدرناش نحمّلو الفيلم</b>
-            <span>يمكن ما كاينش إنترنت دابا. السطر والكلمات خدامين — ضغط على جملة من اللائحة تحت باش تقلّب على الكلمات.</span>
+            <span>قد لا يكون هناك إنترنت الآن. السطر والكلمات يعملان — اضغط على جملة من اللائحة أدناه لتتصفّح الكلمات.</span>
           </div>
           <div class="w-track" id="track" role="slider" aria-label="وقت الفيلم" aria-valuemin="0" aria-valuemax="${Math.round(f.duration_s||0)}" aria-valuenow="0" tabindex="0">
             <i class="w-buf" id="buf"></i><i class="w-fill" id="fill"></i>
@@ -89,15 +89,15 @@ export async function watchPage(id){
         </div>
 
         <div class="w-subs" id="subs" aria-live="polite">
-          <button class="w-line-re" id="again" aria-label="عاود هاد الجملة" title="عاود هاد الجملة">${ICON.replay}</button>
+          <button class="w-line-re" id="again" aria-label="أعد هذه الجملة" title="أعد هذه الجملة">${ICON.replay}</button>
           <div class="w-line lat" id="line"></div>
           <div class="w-line-ar" id="lineAr" hidden></div>
         </div>
 
         <div class="w-ctrl">
-          <button class="w-btn" id="prev" aria-label="الجملة اللي قبل">${PREV}</button>
+          <button class="w-btn" id="prev" aria-label="الجملة السابقة">${PREV}</button>
           <button class="w-btn w-btn-play" id="play" aria-label="شغّل">${ICON.play}</button>
-          <button class="w-btn" id="next" aria-label="الجملة اللي من بعد">${NEXT}</button>
+          <button class="w-btn" id="next" aria-label="الجملة التالية">${NEXT}</button>
         </div>
 
         <div class="w-under">
@@ -108,7 +108,7 @@ export async function watchPage(id){
       </div>
 
       <aside class="w-side">
-        <p class="w-hint">ضغط على أي كلمة فالسطر اللي تحت الصورة: تشوف معناها بالعربية، تسمعها، وتزيدها للبطاقات. الكلمات اللي عندها معنى فالقاموس عندها خط تحت.</p>
+        <p class="w-hint">اضغط على أي كلمة في السطر تحت الصورة: ترى معناها بالعربية، وتسمعها، وتضيفها إلى البطاقات. والكلمات التي لها معنى في القاموس تحتها خط.</p>
         <div class="w-beats" id="beats">
           ${beats.map((b,k)=>`<button class="w-beat" data-b="${k}">
             <span class="w-beat-t num">${mmss(b.start)}</span>
@@ -117,9 +117,9 @@ export async function watchPage(id){
         </div>
         <a class="card w-next" href="#/watch/${esc(next.id)}">
           <img src="${esc(next.cover)}" alt="" width="48" height="86" loading="lazy">
-          <span><span class="tiny">الفيلم اللي من بعد</span><b>${esc(next.title_ar)}</b><i class="lat tiny">${esc(next.title_de)}</i></span>
+          <span><span class="tiny">الفيلم التالي</span><b>${esc(next.title_ar)}</b><i class="lat tiny">${esc(next.title_de)}</i></span>
         </a>
-        <p class="tiny w-credit">الفيلم والصوت والمفردات كاملين من ألمانيتي. بلا إنترنت من بعد ما تشوفو مرة.</p>
+        <p class="tiny w-credit">الفيلم والصوت والمفردات كلها من ألمانيتي. ويعمل بلا إنترنت بعد مشاهدته مرة.</p>
       </aside>
     </div>
   </div>
@@ -278,10 +278,10 @@ export async function watchPage(id){
       if(!r){
         sbody.innerHTML=`
           <div class="w-w-head"><h2 class="w-word lat" id="sw">${esc(w)}</h2></div>
-          <p class="w-none">هاد الكلمة ماشي فالقاموس.</p>
-          <p class="small w-none-p">ما لقيناش ليها معنى فالقاموس ديال ألمانيتي، وما بغيناش نخمّنو ليك شي معنى. الجملة اللي جات فيها تحت، ويمكن تقلّب عليها فالقاموس.</p>
+          <p class="w-none">هذه الكلمة ليست في القاموس.</p>
+          <p class="small w-none-p">لم نجد لها معنى في قاموس ألمانيتي، ولم نرغب في تخمين معنى لك. والجملة التي وردت فيها أدناه، ويمكنك البحث عنها في القاموس.</p>
           ${ctx}
-          <a class="btn btn-ghost btn-block" href="#/dict">قلّب فالقاموس</a>`;
+          <a class="btn btn-ghost btn-block" href="#/dict">ابحث في القاموس</a>`;
         return;
       }
       sbody.innerHTML=`
@@ -290,22 +290,22 @@ export async function watchPage(id){
           ${clip?`<button class="w-say" data-say="${esc(r.e.de)}" aria-label="اسمع الكلمة">${ICON.speaker}</button>`:''}
         </div>
         ${isName?`<span class="chip chip-gold w-from">اسم علم</span>`:''}
-        ${r.e.fromFilm&&!r.e.src?`<span class="chip chip-gold w-from">من مفردات هاد الفيلم</span>`:''}
+        ${r.e.fromFilm&&!r.e.src?`<span class="chip chip-gold w-from">من مفردات هذا الفيلم</span>`:''}
         <p class="w-ar">${esc(r.e.ar||'')}</p>
         ${r.e.pl?`<p class="w-pl"><span>الجمع</span><b class="lat">${esc(r.e.pl)}</b></p>`:''}
         ${ctx}
         <div class="w-add">
-          ${isName?`<p class="small w-none-p">هاد اسم علم، ماشي كلمة كتّتعلم. ما كتزادش فالبطاقات.</p>`:`
+          ${isName?`<p class="small w-none-p">هذا اسم علم، وليس كلمة تتعلمها. ولا يُضاف إلى البطاقات.</p>`:`
           <button class="btn ${on?'btn-ghost':'btn-primary'} btn-lg btn-block" id="add" data-de="${esc(r.e.de)}" ${on?'disabled':''}>
-            ${on?ICON.check+'<span>راه فالبطاقات</span>':ICON.plus+'<span>زيدها للبطاقات</span>'}
+            ${on?ICON.check+'<span>هي في البطاقات</span>':ICON.plus+'<span>أضفها إلى البطاقات</span>'}
           </button>
           ${on?`<button class="w-undo" id="undo">حيّدها من البطاقات</button>`:''}`}
         </div>
-        <p class="tiny w-note">${isName?'الجملة اللي جات فيها كتبان فوق، وما كتحفظش مع بطاقة.':(on?'كتبان ليك فمراجعة البطاقات، والجملة اللي جات فيها محفوظة معاها.':'الجملة اللي ضغطتي عليها كتحفظ مع الكلمة كمثال.')}</p>`;
+        <p class="tiny w-note">${isName?'الجملة التي وردت فيها تظهر أعلاه، ولا تُحفظ مع بطاقة.':(on?'تظهر لك في مراجعة البطاقات، والجملة التي وردت فيها محفوظة معها.':'الجملة التي ضغطت عليها تُحفظ مع الكلمة كمثال.')}</p>`;
       const add=$('#add');
       if(add&&!on)add.addEventListener('click',()=>{
         addCard({de:r.e.de,ar:r.e.ar||'',pl:r.e.pl||'',ex:beat.de,exAr:beat.ar||'',src:f.title_ar,fid:f.id});
-        toast('تزادت فالبطاقات');
+        toast('أُضيفت إلى البطاقات');
         savedEl.textContent=saved()+' كلمة مجمّعة';
         line.querySelectorAll('.w-w').forEach(paintWord);
         paintSheet(w);
@@ -363,14 +363,14 @@ export async function watchShelf(){
   const rows=Object.values(srs().w||{});
   const html=shell(`<div class="page">
     <div class="page-head">
-      <div class="kicker">شوف وقلّب</div>
-      <h1 class="h2">شوف فيلم، وضغط على الكلمات</h1>
-      <p class="lead" style="margin:0">كل فيلم عندو السطر الألماني تحت الصورة. ضغط على أي كلمة: تشوف معناها بالعربية، تسمع النطق، وتزيدها للبطاقات مع الجملة اللي جات فيها.</p>
+      <div class="kicker">شاهد وتصفّح</div>
+      <h1 class="h2">شاهد فيلماً، واضغط على الكلمات</h1>
+      <p class="lead" style="margin:0">كل فيلم له السطر الألماني تحت الصورة. اضغط على أي كلمة: ترى معناها بالعربية، وتسمع النطق، وتضيفها إلى البطاقات مع الجملة التي وردت فيها.</p>
     </div>
     <div class="story-grid">
       ${films.map(f=>{
         const n=rows.filter(r=>r&&r.fid===f.id).length;
-        return `<a class="story-tile" href="#/watch/${esc(f.id)}" aria-label="${esc(f.title_ar)} — شوف وقلّب الكلمات">
+        return `<a class="story-tile" href="#/watch/${esc(f.id)}" aria-label="${esc(f.title_ar)} — شاهد وتصفّح الكلمات">
           <img src="${esc(f.cover)}" alt="" loading="lazy" width="720" height="1280">
           <span class="story-chip">${esc(f.level||'')}</span>
           <span class="story-scrim"><b>${esc(f.title_ar)}</b><i class="lat">${esc(f.title_de)}</i>

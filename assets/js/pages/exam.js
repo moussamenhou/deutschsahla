@@ -22,12 +22,12 @@ export async function examIndex(){
   return shell(`<div class="page">
     <a class="callout" href="#/trainer" style="display:block;margin-bottom:1rem">
       <div class="h4">تدريب على جزء واحد</div>
-      <p>ماشي واجب تدوز الامتحان كامل باش تتدرب. اختار جزء واحد ودير دريل قصير بتصحيح فوري وسبب الجواب.</p>
+      <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p>
       <span class="btn btn-primary btn-sm">افتح التدريب ${ICON.arrow}</span>
     </a>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
-      <p class="lead" style="margin:0">بنفس بنية telc: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية كتصحح أوتوماتيكيا، والكتابة والمحادثة عندهم نموذج جواب كتقارن بيه.</p></div>
+      <p class="lead" style="margin:0">بنفس بنية telc: قراءة، سمع، قواعد، كتابة، ومحادثة. الأجزاء الموضوعية تُصحَّح آلياً، والكتابة والمحادثة لهما نموذج جواب تقارن به.</p></div>
     <div class="exam-grid">
       ${e.exams.map(x=>{
         const r=done[x.id];
@@ -45,11 +45,11 @@ export async function examIndex(){
           <div class="tiny">بنية telc الرسمية: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
             <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'عاود الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
-            ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شوف النتيجة</a>`:''}
+            ${r?`<a class="btn btn-sm btn-ghost" href="#/exam/${x.id}/result">شاهد النتيجة</a>`:''}
           </div>
         </div>`}).join('')}
-      ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' و ')}</h3><p>المستويات ديالهم مفتوحة، والنماذج ديال ${missing.map(l=>l.name).join(' و ')} فطريقهم. الأجزاء غادي يكونو بنفس الشكل، مع سمع أطول وكتابة بمقال.</p></div>`:''}
-      ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' و ')}</h3><p>هاد المستويات مازال ما تفتحوش، والنماذج ديالهم غادي تجي مع المحتوى.</p></div>`:''}
+      ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' و ')}</h3><p>مستوياتها مفتوحة، ونماذج ${missing.map(l=>l.name).join(' و ')} في الطريق. وستكون الأجزاء بالشكل نفسه، بسمع أطول وكتابة بمقال.</p></div>`:''}
+      ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' و ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
     </div>
     <p class="tiny" style="margin-top:1.2rem">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
@@ -58,7 +58,7 @@ export async function examIndex(){
 export async function examRun(id){
   const data=await D.exams();
   const ex=data.exams.find(x=>x.id===id);
-  if(!ex)return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد الامتحان</h1><a class="btn btn-navy" href="#/exam">ارجع</a></div>`,{active:'exam'});
+  if(!ex)return shell(`<div class="page"><h1 class="h2">لم نجد هذا الامتحان</h1><a class="btn btn-navy" href="#/exam">ارجع</a></div>`,{active:'exam'});
   const run=loadRun(id);
   const html=shell(`
   <div class="page page-narrow">
@@ -117,7 +117,7 @@ function mountExam(el,ex,run){
         <p class="small">${mix(esc(t.prompt))}</p>
         ${p.type==='write'?`<textarea class="input" data-write="${t.id}" placeholder="اكتب هنا…">${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج، من بعد عاود بصوتك</div></div>`}
-        <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شوف نموذج الجواب</summary>
+        <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
           <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
           ${t.redemittel?`<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${t.redemittel.map(r=>`<span class="chip">${esc(r)}</span>`).join('')}</div>`:''}
         </details>
@@ -141,7 +141,7 @@ function mountExam(el,ex,run){
   el.querySelector('#next').addEventListener('click',()=>{if(cur<ex.parts.length-1){cur++;draw();window.scrollTo({top:120,behavior:'smooth'});}});
   el.querySelector('#submit').addEventListener('click',()=>{
     const un=totalQ-answeredCount();
-    if(un>0&&!confirm(`باقي ${un} سؤال بلا جواب. واش بغيت تسلّم؟`))return;
+    if(un>0&&!confirm(`بقي ${un} سؤال بلا جواب. هل تريد التسليم؟`))return;
     finish(ex,answers);
   });
   const tick=()=>{
@@ -183,15 +183,15 @@ export async function examResult(id){
   const data=await D.exams();
   const ex=data.exams.find(x=>x.id===id);
   const rec=store.s.exams[id];
-  if(!ex||!rec)return shell(`<div class="page"><h1 class="h2">ما كاينش نتيجة</h1><a class="btn btn-navy" href="#/exam">ارجع</a></div>`,{active:'exam'});
+  if(!ex||!rec)return shell(`<div class="page"><h1 class="h2">لا توجد نتيجة</h1><a class="btn btn-navy" href="#/exam">ارجع</a></div>`,{active:'exam'});
   const run=loadRun(id)||{answers:{}};
   return shell(`<div class="page page-narrow">
     <div class="result-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${esc(ex.title)}</div>
       <div class="big">${rec.points!=null?rec.points:rec.pct}<small>${rec.points!=null?'/'+(rec.pointsMax||0):'%'}</small></div>
-      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح فالأجزاء الموضوعية${rec.passMark!=null?` · النجاح فهاد الجزء ${rec.passMark} نقطة`:''}</p>
+      <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} نقطة`:''}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
-        ${rec.passed!=null?`<span class="chip ${rec.passed?'chip-ok':''}">${rec.passed?'ناجح فالأجزاء الموضوعية':'مازال ما وصلتيش لمعدل النجاح'}</span>`:''}
+        ${rec.passed!=null?`<span class="chip ${rec.passed?'chip-ok':''}">${rec.passed?'ناجح في الأجزاء الموضوعية':'لم تصل بعد إلى معدل النجاح'}</span>`:''}
         ${rec.telcTotal?`<span class="chip">النموذج كامل: ${rec.telcTotal} نقطة · النجاح ${rec.telcPass}</span>`:''}
         <span class="chip">${esc(rec.at)}</span>
       </div>
@@ -205,23 +205,23 @@ export async function examResult(id){
             <div class="bar"><i style="width:${v.max?Math.round(v.right/v.max*100):0}%"></i></div>
             <span class="v num">${v.right}/${v.max}${v.pointsMax?` · ${v.points}/${v.pointsMax} ن`:''}</span></div>`).join('')}
       </div>
-      <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة ما كيتحسبوش أوتوماتيكيا: كتقارنهم بنموذج الجواب. النقط فوق كتحسب على الأجزاء الموضوعية بوحدها، والنسبة ديال النجاح 60% كي كيما فـ telc.</p>
+      <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً: تقارنهما بنموذج الجواب. والنقاط أعلاه تُحتسب على الأجزاء الموضوعية وحدها، ونسبة النجاح 60% كما في telc.</p>
       <hr class="divider">
-      <div class="h4">شنو دير دابا</div>
+      <div class="h4">ما تفعله الآن</div>
       <ul class="list-plain" style="margin-top:.4rem">
-        ${rec.pct<60?'<li><span class="ic">1</span><span>عاود الدروس ديال الوحدات اللي غلطتي فيهم، وخصوصاً القواعد.</span></li>':'<li><span class="ic">1</span><span>النتيجة مزيانة. دوز للنموذج الآخر باش تختبر راسك مرة أخرى.</span></li>'}
-        <li><span class="ic">2</span><span>زيد الكلمات الجديدة فالبطاقات، وراجعها كل نهار.</span></li>
-        <li><span class="ic">3</span><span>شوف نموذج الجواب ديال الكتابة والمحادثة، وقارن معاه اللي كتبتي/قلتي.</span></li>
+        ${rec.pct<60?'<li><span class="ic">1</span><span>أعد دروس الوحدات التي أخطأت فيها، وخصوصاً القواعد.</span></li>':'<li><span class="ic">1</span><span>النتيجة جيدة. انتقل إلى النموذج الآخر لتختبر نفسك مرة أخرى.</span></li>'}
+        <li><span class="ic">2</span><span>أضف الكلمات الجديدة إلى البطاقات، وراجعها كل يوم.</span></li>
+        <li><span class="ic">3</span><span>شاهد نموذج الجواب في الكتابة والمحادثة، وقارن به ما كتبت أو قلت.</span></li>
       </ul>
       <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">
         <a class="btn btn-sm btn-primary" href="#/exam/${ex.id}">عاود الامتحان</a>
         <a class="btn btn-sm btn-ghost" href="#/learn">ارجع للدروس</a>
-        <a class="btn btn-sm btn-ghost" href="#/me">شوف التقدم</a>
+        <a class="btn btn-sm btn-ghost" href="#/me">شاهد التقدم</a>
       </div>
     </div>
     <div class="card card-pad" style="margin-top:1rem">
       <div class="h4">مراجعة الأجوبة</div>
-      <p class="tiny" style="margin:.2rem 0 .6rem">النموذج ديال ألمانيتي على بنية telc الرسمية، ولكن ماشي ورقة امتحان من telc. الأسئلة كلها مكتوبة عندنا.</p>
+      <p class="tiny" style="margin:.2rem 0 .6rem">نموذج ألمانيتي على بنية telc الرسمية، لكنه ليس ورقة امتحان من telc. والأسئلة كلها مكتوبة عندنا.</p>
       ${ex.parts.filter(p=>p.type==='mcq'||p.type==='listen').map(p=>`<div style="margin-top:.9rem">
         <div class="tag">${esc(p.name)}</div>
         ${p.questions.map((q,qi)=>{

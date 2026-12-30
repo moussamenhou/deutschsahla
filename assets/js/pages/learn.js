@@ -29,7 +29,7 @@ export async function learnIndex(){
     <div class="page-head">
       <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
       <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} إلى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
-      <p class="lead" style="margin:0">اختر المستوى، ودخل للوحدات. كل درس فيه مفردات، قاعدة، حوار، وتمارين كتصحح راسها.</p>
+      <p class="lead" style="margin:0">اختر المستوى، وادخل إلى الوحدات. كل درس فيه مفردات، وقاعدة، وحوار، وتمارين تصحح نفسها.</p>
     </div>
 
     <div class="hero-app">
@@ -58,7 +58,7 @@ export async function learnIndex(){
           <div class="h4">${esc(lv.title)}</div>
           <p class="small" style="margin:0">${esc(lv.desc)}</p>
           <div class="bar" style="margin-top:.5rem"><i style="width:${p}%"></i></div>
-          <div class="lc-foot"><span class="tiny">${lv.lessons} درس · ${lv.hours} ساعة</span><span class="tiny" style="color:var(--ink);font-weight:700">شوف ${ICON.arrow}</span></div>
+          <div class="lc-foot"><span class="tiny">${lv.lessons} درس · ${lv.hours} ساعة</span><span class="tiny" style="color:var(--ink);font-weight:700">شاهد ${ICON.arrow}</span></div>
         </a>`}).join('')}
     </div>
 
@@ -84,7 +84,7 @@ export async function learnIndex(){
 export async function levelPage(level){
   const c=await D.course();
   const lv=c.levels.find(x=>x.id===level);
-  if(!lv)return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد المستوى</h1><a class="btn btn-navy" href="#/learn">ارجع</a></div>`,{active:'learn'});
+  if(!lv)return shell(`<div class="page"><h1 class="h2">لم نجد هذا المستوى</h1><a class="btn btn-navy" href="#/learn">ارجع</a></div>`,{active:'learn'});
   const mods=c.modules.filter(m=>m.level===level);
   const d=levelDone(level,c.modules);
   const pct=d.total?Math.round(d.done/d.total*100):0;
@@ -101,8 +101,8 @@ export async function levelPage(level){
       </div>
     </div>
     ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:1.2rem">
-      <h3>${ICON.lock} هاد المستوى قيد التحضير</h3>
-      <p>الوحدات والدروس مبنيين، ولكن المحتوى مازال ما كتبش. المستويات المفتوحة دابا: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
+      <h3>${ICON.lock} هذا المستوى قيد التحضير</h3>
+      <p>الوحدات والدروس مبنية، لكن المحتوى لم يُكتب بعد. والمستويات المفتوحة الآن: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
       ${c.levels.filter(x=>x.status==='ready').slice(0,1).map(x=>`<a class="btn btn-sm btn-primary" href="#/learn/${x.id}" style="margin-top:.7rem">دخل لـ ${x.name}</a>`).join('')}
     </div>`:''}
     <div class="module-list">

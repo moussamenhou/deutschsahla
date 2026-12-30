@@ -50,7 +50,7 @@ export default function blitzGame(){
           const {improved,xp}=recordRound('blitz',rec);
           stage.innerHTML=resultCard({id:'blitz',score,right,total,seconds:ROUND,improved,xp,missed:rec.missed,
             extra:bestStreak>=3?`<div class="gx-strip">أطول سلسلة: <b class="num">${bestStreak}</b> صحيح متتابع</div>`:'',
-            note:right>=20?'سرعة وحدة، ودقة. هاد المستوى كيبان فالمحادثة.':(right>=12?'مزيان. الأدوات هي اللي كتحتاج شوية ديال التركيز.':(latLang()==='fr'?'بالراحة شوية، وخلّي un/une هو الأول.':'بالراحة شوية، وخلّي der/die/das هو الأول.'))});
+            note:right>=20?'سرعة ودقة. هذا المستوى يظهر في المحادثة.':(right>=12?'جيد. الأدوات هي التي تحتاج قليلاً من التركيز.':(latLang()==='fr'?'على راحتك قليلاً، واجعل un/une هو الأول.':'على راحتك قليلاً، واجعل der/die/das هو الأول.'))});
         };
 
         const makeItem=()=>{
@@ -83,7 +83,7 @@ export default function blitzGame(){
           const it=current;
           const art=it.kind==='article'
             ? `<div class="gx-card-q"><span class="art ${artCls(it.shown)}">${it.shown}</span> <span class="de gx-word" lang="${latLang()}">${esc(bareOf(it.w))}</span></div>
-               <div class="gx-card-ask">واش الجنس صحيح؟</div>`
+               <div class="gx-card-ask">هل الجنس صحيح؟</div>`
             : it.kind==='plural'
             ? `<div class="gx-card-q"><span class="de gx-word" lang="${latLang()}">${esc(it.w.de)}</span></div>
                <div class="gx-card-ask">الجمع: <span class="de gx-pl" lang="${latLang()}">${esc(it.shown)}</span> — صحيح؟</div>`
@@ -120,7 +120,7 @@ export default function blitzGame(){
             btns.forEach(b=>{if(b!==picked)b.classList.add('right');});
             badEl.textContent=(+badEl.textContent)+1;
             missed.push({de:it.w.de,ar:it.w.ar,
-              note:it.kind==='article'?`الجنس الصحيح: ${it.fix}`:(it.kind==='plural'?`الجمع الصحيح: ${it.fix}`:'المعنى ماشي هاداك')});
+              note:it.kind==='article'?`الجنس الصحيح: ${it.fix}`:(it.kind==='plural'?`الجمع الصحيح: ${it.fix}`:'المعنى ليس ذلك')});
             setScore(stage,score);
           }
           stEl.innerHTML=streak>=2?`سلسلة <b class="num">${streak}</b>`:'';

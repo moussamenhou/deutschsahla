@@ -36,7 +36,7 @@ export async function progressPage(){
   return shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">تقدمي</div>
-      <h1 class="h2">${store.s.profile.name?`أهلاً ${esc(store.s.profile.name)}`:'تقدمك فالألمانية'}</h1>
+      <h1 class="h2">${store.s.profile.name?`أهلاً ${esc(store.s.profile.name)}`:'تقدمك في الألمانية'}</h1>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip chip-gold">${ICON[r.icon]||ICON.star} ${r.name}</span>
         <span class="chip">${store.s.xp} نقطة</span>
@@ -60,7 +60,7 @@ export async function progressPage(){
       ${last14.some(d=>((store.s.days[d]||{}).xp||0)>0)?`<div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-top:.6rem">
         ${last14.map(d=>{const x=(store.s.days[d]||{}).xp||0;const h=Math.max(3,Math.round(x/maxXp*84));
           return `<div title="${d}: ${x} نقطة" style="flex:1;height:${h}px;background:${x?'var(--gold)':'var(--line)'};border-radius:4px 4px 2px 2px"></div>`}).join('')}
-      </div>`:`<div class="tiny" style="margin-top:.5rem;padding:.9rem 0;border-top:1px solid var(--line-2)">مازال ما تسجلت حتى نقطة فهاد 14 يوم. دير درس ولا امتحان وغادي تبان هنا.</div>`}
+      </div>`:`<div class="tiny" style="margin-top:.5rem;padding:.9rem 0;border-top:1px solid var(--line-2)">لم تُسجَّل أي نقطة في هذه الأيام الـ14. أنجز درساً أو امتحاناً وستظهر هنا.</div>`}
       <div class="row-between tiny" style="margin-top:.3rem"><span>${fmtDate(last14[0])}</span><span>اليوم</span></div>
     </div>
 
@@ -73,8 +73,8 @@ export async function progressPage(){
             <span class="v num">${v===null?'—':v+'%'}</span></div>`).join('')}
           <div class="skill"><span>الكتابة</span><div class="bar"><i style="width:${Math.min(100,writing*25)}%"></i></div><span class="v num">${writing}</span></div>
         </div>
-        ${skills.every(([,v])=>v===null)&&!writing?`<p class="small" style="margin-top:.5rem;color:var(--muted)">هاد الأرقام كتعمر منين تبدا الدروس والامتحانات. دير درس ولا امتحان وتعال شوف.</p>`:''}
-        <p class="tiny" style="margin-top:.6rem">القراءة والسمع من نتائج الامتحانات. القواعد من تمارين الدروس. الكتابة = عدد النصوص اللي كتبتي.</p>
+        ${skills.every(([,v])=>v===null)&&!writing?`<p class="small" style="margin-top:.5rem;color:var(--muted)">هذه الأرقام تمتلئ عندما تبدأ الدروس والامتحانات. أنجز درساً أو امتحاناً ثم عُد لتنظر.</p>`:''}
+        <p class="tiny" style="margin-top:.6rem">القراءة والسمع من نتائج الامتحانات. والقواعد من تمارين الدروس. والكتابة = عدد النصوص التي كتبتها.</p>
       </div>
     </div>
 
@@ -86,8 +86,8 @@ export async function progressPage(){
         <div class="stat"><div class="k">أحسن نتيجة</div><b>${sp.scored?sp.best+'%':'—'}</b></div>
       </div>
       ${sp.weak.length?`<div class="row" style="gap:.3rem;flex-wrap:wrap;margin-top:.7rem"><span class="tiny">كلمات كتغلط فيها:</span>${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}</span>`).join('')}</div>`
-        :`<p class="tiny" style="margin:.5rem 0 0">${sp.scored?'ما كايناش كلمة واحدة كتغلط فيها بزاف.':'النتيجة كتظهر منين المتصفح كيدعم التعرّف على الكلام.'}</p>`}`
-      :`<p class="small" style="margin:.4rem 0 0">سمع الجملة، عاودها بصوتك، وشوف الكلمات اللي فاتوك — والتسجيل كيبقى فالجهاز.</p>`}
+        :`<p class="tiny" style="margin:.5rem 0 0">${sp.scored?'لا توجد كلمة واحدة تخطئ فيها كثيراً.':'تظهر النتيجة عندما يدعم المتصفح التعرّف على الكلام.'}</p>`}`
+      :`<p class="small" style="margin:.4rem 0 0">استمع إلى الجملة، أعدها بصوتك، وشاهد الكلمات التي فاتتك — والتسجيل يبقى في جهازك.</p>`}
     </div>
 
     <div style="margin-top:1.2rem">
@@ -107,11 +107,11 @@ export async function progressPage(){
 
     ${pct>=80?`<div class="callout" style="margin-top:1.4rem">
       <div class="h4" style="color:#F7F4EC">وصلتي لـ ${pct}% من ${readyLv.map(l=>l.name).join(' + ')}</div>
-      <p>تقدر تاخد شهادة الإتمام ديال ألمانيتي (ماشي شهادة telc رسمية).</p>
-      <a class="btn btn-primary btn-sm" href="#/cert/a1">شوف الشهادة</a>
+      <p>يمكنك الحصول على شهادة الإتمام من ألمانيتي (وليست شهادة telc رسمية).</p>
+      <a class="btn btn-primary btn-sm" href="#/cert/a1">شاهد الشهادة</a>
     </div>`:`<div class="callout" style="margin-top:1.4rem">
       <div class="h4" style="color:#F7F4EC">الخطوة الجاية</div>
-      <p>${nx?`باقي ليك ${nx.min- store.s.xp} نقطة باش توصل لرتبة «${nx.name}».`:'وصلتي لأعلى رتبة.'} كمّل درس ولا جوج كل نهار، وراجع البطاقات.</p>
+      <p>${nx?`باقي ليك ${nx.min- store.s.xp} نقطة للوصول إلى رتبة «${nx.name}».`:'وصلت إلى أعلى رتبة.'} أكمل درساً أو اثنين كل يوم، وراجع البطاقات.</p>
       <a class="btn btn-primary btn-sm" href="#/learn">كمّل المسار</a>
     </div>`}
   </div>`,{active:'me'});
@@ -124,10 +124,10 @@ export async function planPage(){
   const plan=store.s.plan;
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">خطة الدراسة</div><h1 class="h2">خطة على قد وقتك</h1>
-      <p class="lead" style="margin:0">دخل الهدف ديالك والوقت اللي عندك، والمنصة كتقسم ليك الدروس على الأيام حسب المستويات اللي مفتوحة.</p></div>
+      <p class="lead" style="margin:0">أدخل هدفك والوقت المتاح لديك، وتقسم المنصة الدروس على الأيام حسب المستويات المفتوحة.</p></div>
     <div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">مختبر السمع</div><a class="btn btn-sm btn-ghost" href="#/listen">افتح</a></div>
-      <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — السمع هنا ماشي من امتحان telc.</p>
+      <p class="tiny" style="margin:.3rem 0 0">إملاء واختيار المعنى على الصوت المسجل — والسمع هنا ليس من امتحان telc.</p>
     </div>
     <div class="card card-pad" style="margin-top:1rem">
       <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
@@ -136,8 +136,8 @@ export async function planPage(){
     <form class="card card-pad" id="planForm">
       <label class="field"><span>سميتك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">
-        <label class="field"><span>دقائق فالنهار</span><select class="input" name="minutes">${[10,15,20,30,45,60].map(m=>`<option value="${m}" ${p.minutes==m?'selected':''}>${m} دقيقة</option>`).join('')}</select></label>
-        <label class="field"><span>أيام فالأسبوع</span><select class="input" name="days">${[2,3,4,5,6,7].map(d=>`<option value="${d}" ${p.days==d?'selected':''}>${d} أيام</option>`).join('')}</select></label>
+        <label class="field"><span>دقائق في اليوم</span><select class="input" name="minutes">${[10,15,20,30,45,60].map(m=>`<option value="${m}" ${p.minutes==m?'selected':''}>${m} دقيقة</option>`).join('')}</select></label>
+        <label class="field"><span>أيام في الأسبوع</span><select class="input" name="days">${[2,3,4,5,6,7].map(d=>`<option value="${d}" ${p.days==d?'selected':''}>${d} أيام</option>`).join('')}</select></label>
       </div>
       <label class="field"><span>تاريخ الهدف (امتحان ولا سفر)</span><input class="input" type="date" name="target" value="${p.targetDate||''}"></label>
       <button class="btn btn-primary btn-block" type="submit">${plan?'حدّث الخطة':'صاوب ليا خطة'}</button>
@@ -187,7 +187,7 @@ function renderPlan(plan,lessons){
   const doneIds=new Set(Object.keys(store.s.lessons));
   return `<div class="card card-pad" style="margin-top:1rem">
     <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
-      <div class="h4">الخطة ديالك</div>
+      <div class="h4">خطتك</div>
       <div class="row" style="gap:.35rem"><span class="chip">${plan.days} أيام/أسبوع</span><span class="chip">${plan.minutes} د/نهار</span>
       ${plan.target?`<span class="chip chip-gold">الهدف ${fmtDate(plan.target)}</span>`:''}</div>
     </div>
@@ -213,7 +213,7 @@ export async function placementPage(){
   const qs=data.questions;
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">اختبار تحديد المستوى</div><h1 class="h2">${qs.length} سؤال، ${esc(data.range||'من A1 حتى B2')}</h1>
-      <p class="lead" style="margin:0">جاوب على اللي فاهم. ما كاينش وقت محدد، وما كاينش غش: النتيجة كتوريك منين تبدا.</p></div>
+      <p class="lead" style="margin:0">أجب بحسب ما تفهم. لا وقت محدد ولا غش: النتيجة تُظهر لك من أين تبدأ.</p></div>
     <div class="bar" style="margin-bottom:1rem"><i id="pbar" style="width:0%"></i></div>
     <div id="stage"></div>
   </div>`,{active:'me'});
@@ -264,9 +264,9 @@ export async function placementPage(){
         <div class="skill-list" style="margin-top:.5rem">
           ${lv.map(l=>`<div class="skill"><span>${l.toUpperCase()}</span><div class="bar"><i style="width:${sc[l].n?Math.round(sc[l].ok/sc[l].n*100):0}%"></i></div><span class="v num">${sc[l].ok}/${sc[l].n}</span></div>`).join('')}
         </div>
-        <p class="small" style="margin-top:.8rem">${rec==='a1'?'تبدا من A1: الأساسيات كاملة، ومن بعد كتطلع.':'المستوى اللي كتقدر تبدا منو هو '+rec.toUpperCase()+'. تقدر ديراً تبدا من A1 باش تسد الثغرات، ولا دوز ديركت للمستوى ديالك.'}</p>
+        <p class="small" style="margin-top:.8rem">${rec==='a1'?'ابدأ من A1: الأساسيات كاملة، ثم تتدرّج.':'المستوى الذي يمكنك البدء منه هو '+rec.toUpperCase()+'. ويمكنك أيضاً البدء من A1 لسدّ الثغرات، أو الانتقال مباشرة إلى مستواك.'}</p>
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
-          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(target)}">${rec==='a1'?'ابدأ A1':'شوف '+rec.toUpperCase()}</a>
+          <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(target)}">${rec==='a1'?'ابدأ A1':'شاهد '+rec.toUpperCase()}</a>
           <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
           <a class="btn btn-ghost btn-sm" href="#/plan">صاوب خطة</a>
         </div>
@@ -285,27 +285,27 @@ export async function premiumPage(){
   const soonLv=c.levels.filter(l=>l.status!=='ready');
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
   return shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">الثمن</div><h1 class="h2">شنو كاين، وشنو غادي يجي</h1>
-      <p class="lead" style="margin:0">بلا حيل: اللي كاين اليوم مفتوح ومجاني. النسخة الكاملة مازال ما طلقتش، وما غانطلبوش منك فلوس قبل ما تكون واجدة.</p></div>
+    <div class="page-head"><div class="kicker">الثمن</div><h1 class="h2">ما هو متوفر، وما هو قادم</h1>
+      <p class="lead" style="margin:0">بلا مواربة: ما هو موجود اليوم مفتوح ومجاني. النسخة الكاملة لم تُطلق بعد، ولن نطلب منك مالاً قبل أن تكون جاهزة.</p></div>
     <div class="plans" style="margin-top:0">
-      <div class="plan"><div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح دابا</span></div>
+      <div class="plan"><div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
         <div class="price">0 <small>درهم</small></div>
         <ul><li>${c.levels.filter(l=>l.status==='ready').map(l=>l.name).join(' · ')||'—'} كاملين</li><li>القاموس بالنطق</li><li>بطاقات المفردات</li><li>كل الامتحانات التجريبية</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
-        <a class="btn btn-navy btn-block" href="#/learn">ابدأ دابا</a></div>
+        <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a></div>
       <div class="plan hot"><div class="row-between"><div class="h3" style="color:#F7F4EC">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
         <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
         <ul>${soonLv.length?`<li>${soonLv.map(l=>l.name).join(' · ')} كاملين</li>`:`<li>كل المستويات ${c.levels[0].name} → ${c.levels[c.levels.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
         <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
-        <div class="note">بلا دفع دابا. منين تكون الخدمة واجدة، كنعيطو ليك ونتفقو.</div></div>
+        <div class="note">بلا دفع الآن. وحين تكون الخدمة جاهزة، نتواصل معك ونتفق.</div></div>
     </div>
     <div class="card card-pad" style="margin-top:1rem">
-      <div class="h4">علاش ${site.premium.price} درهم فالسنة؟</div>
-      <p class="small">معهد تقليدي كيكلف 3000-5000 درهم للمستوى الواحد. هنا عندك كل المستويات، بنماذج امتحانات، بثمن درس خصوصي واحد. الثمن مناسب حيت المحتوى مكتوب ومنظم، ماشي حيت كاين شي حاجة سحرية.</p>
-      <div class="h4" style="margin-top:.8rem">شنو ما غانقولوش</div>
+      <div class="h4">لماذا ${site.premium.price} درهم في السنة؟</div>
+      <p class="small">معهد تقليدي يكلّف 3000-5000 درهم للمستوى الواحد. هنا لديك كل المستويات، بنماذج امتحانات، بثمن درس خصوصي واحد. والسعر مناسب لأن المحتوى مكتوب ومنظم، لا لأن هناك شيئاً سحرياً.</p>
+      <div class="h4" style="margin-top:.8rem">ما لن نقوله</div>
       <ul class="list-plain" style="margin-top:.4rem">
-        <li><span class="ic">•</span><span>ما كاينش شهادة معتمدة من telc: هاديك كتاخدها غير من مركز امتحان رسمي.</span></li>
-        <li><span class="ic">•</span><span>ما كاينش أساتذة دابا: المحتوى مكتوب، والتصحيح ذاتي مقابل نموذج.</span></li>
-        <li><span class="ic">•</span><span>ما كاينش أرقام طلبة مخترعة: المنصة جديدة، والأرقام اللي كتشوف هي أرقام المحتوى.</span></li>
+        <li><span class="ic">•</span><span>لا شهادة معتمدة من telc: تلك لا تُؤخذ إلا من مركز امتحان رسمي.</span></li>
+        <li><span class="ic">•</span><span>لا يوجد أساتذة الآن: المحتوى مكتوب، والتصحيح ذاتي مقابل نموذج.</span></li>
+        <li><span class="ic">•</span><span>لا أرقام طلبة مخترعة: المنصة جديدة، والأرقام التي تراها هي أرقام المحتوى.</span></li>
       </ul>
     </div>
   </div>`,{active:'me'});
@@ -330,15 +330,15 @@ export async function certPage(level){
       <p class="small" style="margin:.6rem 0 0">أكمل ${done} من ${lessons.length} درساً فمستوى <b>${lv.name}</b> (${pct}%)</p>
       <p class="small">بتاريخ ${fmtDate(todayStr())}</p>
       <div class="foot">
-        <b>ملاحظة مهمة:</b> هادي شهادة إتمام داخلية من ألمانيتي، كتوري التقدم ديالك فالمنصة.<br>
-        ماشي شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، وما كتعوضش امتحان telc الرسمي.
+        <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من ألمانيتي، تُظهر تقدمك في المنصة.<br>
+        وليست شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، ولا تُغني عن امتحان telc الرسمي.
       </div>
     </div>
     <div class="row no-print" style="gap:.5rem;justify-content:center;margin-top:1rem;flex-wrap:wrap">
-      ${ok?`<button class="btn btn-navy" onclick="window.print()">طبع ولا صيفط PDF</button>`:`<a class="btn btn-primary" href="#/learn/${lv.id}">كمّل الدروس (${pct}% حتى دابا)</a>`}
+      ${ok?`<button class="btn btn-navy" onclick="window.print()">اطبع أو أرسل PDF</button>`:`<a class="btn btn-primary" href="#/learn/${lv.id}">أكمل الدروس (${pct}% حتى الآن)</a>`}
       <a class="btn btn-ghost" href="#/me">ارجع</a>
     </div>
-    ${ok?'':`<p class="tiny center" style="margin-top:.6rem">الشهادة كتتفتح منين تكمل 80% من الدروس.</p>`}
+    ${ok?'':`<p class="tiny center" style="margin-top:.6rem">تُفتح الشهادة حين تكمل 80% من الدروس.</p>`}
   </div>`,{active:'me'});
   return html;
 }
@@ -350,17 +350,17 @@ export async function sourcesPage(){
   return shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/">الرئيسية</a><span class="sep">/</span><span>المصادر والتراخيص</span></div>
     <div class="page-head"><div class="kicker">المصادر</div><h1 class="h2">المصادر والتراخيص</h1>
-      <p class="lead" style="margin:0">كل الدروس والحوارات والتمارين وأسئلة الامتحانات فـ ألمانيتي مكتوبة لينا. هنا شنو استعملنا كمرجع، وشنو الرخصة ديال كل شي.</p></div>
+      <p class="lead" style="margin:0">كل الدروس والحوارات والتمارين وأسئلة الامتحانات في ألمانيتي مكتوبة لدينا. وهنا ما استعملناه كمرجع، ورخصة كل عنصر.</p></div>
     <div class="card card-pad">
       <div class="h4">المحتوى التعليمي</div>
-      <p class="small">مكتوب كامل عند ألمانيتي، بلا نسخ ولا إعادة صياغة من كتاب ولا من موقع دورة. الصوت مولّد بصوت عصبي (de-DE) من النص ديالنا.</p>
+      <p class="small">مكتوب بالكامل لدى ألمانيتي، بلا نسخ ولا إعادة صياغة من كتاب أو من موقع دورة. والصوت مولّد بصوت اصطناعي (de-DE) من نصّنا.</p>
       <hr class="divider">
       <hr class="divider">
       <div class="h4">الفرنسية A1</div>
-      <p class="small">دروس الفرنسية (20 درس، قاموس من 426 كلمة، 766 تسجيل) مكتوبة من الصفر عند ألمانيتي: ما كاينش نص ولا حوار ولا تمرين منقول من شي كتاب ولا من شي موقع ديال دورات. القواعد مشروحة بالعربية بالكلام ديالنا، والصوت مولّد بصوت عصبي فرنسي (fr-FR) من النص ديالنا، بنفس الطريقة ديال الألمانية والإنجليزية. ما استعملناش حتى مرجع خارجي فالفرنسية، حيت ما كاينش شي حاجة منسوخة باش نذكر رخصتها.</p>
+      <p class="small">دروس الفرنسية (20 درساً، قاموس من 426 كلمة، 766 تسجيلاً) مكتوبة من الصفر لدى ألمانيتي: لا نص ولا حوار ولا تمرين منقول من كتاب أو من موقع دورات. والقواعد مشروحة بالعربية بكلامنا، والصوت مولّد بصوت اصطناعي فرنسي (fr-FR) من نصّنا، بالطريقة نفسها المتبعة في الألمانية والإنجليزية. ولم نستعمل أي مرجع خارجي في الفرنسية، لأنه لا يوجد شيء منسوخ لنذكر رخصته.</p>
       <hr class="divider">
       <div class="h4">بنية الامتحانات</div>
-      <p class="small">النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح)، والبنية ماشي محمية بحقوق المؤلف. ما كاينش حتى سؤال ولا نص ولا صوت من telc فهاد الموقع.</p>
+      <p class="small">النماذج مبنية على بنية امتحانات telc الرسمية (الأجزاء، وعدد الأسئلة، والوقت، والنقاط، ومعدل النجاح)، والبنية ليست محمية بحقوق المؤلف. ولا يوجد أي سؤال ولا نص ولا صوت من telc في هذا الموقع.</p>
       ${items.length?`<hr class="divider"><div class="h4">المراجع</div>
       <div class="list-plain" style="margin-top:.6rem">
         ${items.map(x=>`<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2);text-align:start">

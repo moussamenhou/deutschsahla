@@ -109,12 +109,12 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         '<meta property="og:image:type" content="image/png">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        '<meta property="og:image:alt" content="ألمانيتي — الألمانية من الصفر حتى C1 بالعربية، بمنهج telc">',
+        '<meta property="og:image:alt" content="ألمانيتي — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{esc(image)}">',
-        '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر حتى C1 بالعربية، بمنهج telc">',
+        '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
         f'<link rel="stylesheet" href="{esc(base)}assets/fonts/fonts.css">',
         f'<link rel="stylesheet" href="{esc(base)}assets/css/prerender.css">',
     ]
@@ -148,7 +148,7 @@ def chrome_bottom(base, SWBASE=None, flat=False):
     SWBASE = SWBASE or re.sub(r'(de|en|fr)/$', '', base)
     return f'''</main>
 <footer><div class="wrap">
-  <span>ألمانيتي — الألمانية من الصفر حتى C1، بالعربية وبمنهج telc.</span>
+  <span>ألمانيتي — الألمانية من الصفر إلى C1، بالعربية وبمنهج telc.</span>
   <a href="{esc(base)}{'#/learn' if flat else 'learn/'}">المسار</a>
   <a href="{esc(base)}{'#/exam' if flat else 'exam/'}">الامتحان</a>
   <a href="{esc(base)}#/sources">المصادر</a>
@@ -222,8 +222,8 @@ def learn_index(base, levels, course, exams, words):
     total_mods = sum(len(l['modules']) for l in levels)
     total_hours = round(sum(l['hours'] for l in levels))
     title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({total_lessons} درس) | ألمانيتي'
-    desc = (f'مسار ألمانيتي كامل: {total_lessons} درس ف{total_mods} وحدة من A1 حتى C1، بالعربية وعلى منهج telc — '
-            'مفردات بالنطق، قواعد مشروحة، حوارات، وتمارين كتصحح راسها. اختار المستوى اللي كتقلب عليه.')
+    desc = (f'مسار ألمانيتي كامل: {total_lessons} درساً في {total_mods} وحدة من A1 إلى C1، بالعربية وعلى منهج telc — '
+            'مفردات بالنطق، وقواعد مشروحة، وحوارات، وتمارين تصحح نفسها. اختر المستوى الذي تبحث عنه.')
     jsonld = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -252,11 +252,11 @@ def learn_index(base, levels, course, exams, words):
   <h2>{esc(lv['title'])}</h2>
   <p>{esc(lv['desc'])}</p>
   <span class="meta">{lv['lesson_count']} درس · {len(lv['modules'])} وحدة · {lv['hours']} ساعة</span>
-  <a class="more" href="{esc(base)}learn/{esc(lv['id'])}/">شوف دروس {esc(lv['name'])} ←</a>
+  <a class="more" href="{esc(base)}learn/{esc(lv['id'])}/">شاهد دروس {esc(lv['name'])} ←</a>
 </li>''')
     body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn')
     body += f'''
-  <h1>المسار الكامل: من A1 حتى C1</h1>
+  <h1>المسار الكامل: من A1 إلى C1</h1>
   <p class="lead">{esc(desc)}</p>
   <p class="de">Deutsch lernen auf Arabisch — A1 bis C1, telc-Vorbereitung, mit Wortschatz, Grammatik und Dialogen.</p>
   <ul class="facts">
@@ -269,9 +269,9 @@ def learn_index(base, levels, course, exams, words):
   </ul>
   <h2 class="sect">المستويات</h2>
   <ul class="levels">{''.join(cards)}</ul>
-  <h2 class="sect">كيفاش كتخدم</h2>
+  <h2 class="sect">كيف تعمل</h2>
   <div class="mod">
-    <p class="mdesc">كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار مسجّل، وتمارين كتصحح راسها.
+    <p class="mdesc">كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار مسجّل، وتمارين تصحح نفسها.
     التقدم كيتسجل فالتليفون ديالك وحدو، بلا تسجيل وبلا حساب. التطبيق كيثبّت على الشاشة الرئيسية وكيخدم بلا إنترنت،
     والدروس اللي فتحتي كتتسجل باش تلقاها أوفلاين.</p>
     <p><a href="{esc(base)}#/placement">اختبار تحديد المستوى</a> · <a href="{esc(base)}#/dict">القاموس</a> ·
@@ -287,7 +287,7 @@ def learn_index(base, levels, course, exams, words):
 def level_page(base, lv, course):
     name = lv['name']
     title = f"{name}: {lv['title']} — دروس الألمانية بالعربية ({lv['lesson_count']} درس) | ألمانيتي"
-    desc = (f"مستوى {name} من ألمانيتي: {lv['desc']} {lv['lesson_count']} درس ف{len(lv['modules'])} وحدة، "
+    desc = (f"مستوى {name} من ألمانيتي: {lv['desc']} {lv['lesson_count']} درساً في {len(lv['modules'])} وحدة، "
             'بمفردات بالنطق وقواعد مشروحة وحوارات وتمارين. تحضير telc ' + name + ' بالعربية.')
     mods_html = []
     for m in lv['modules']:
@@ -307,7 +307,7 @@ def level_page(base, lv, course):
     body = chrome_top(base, [('الرئيسية', base), ('المسار', base + 'learn/'), (name, None)], 'learn')
     body += f'''
   <h1><span class="lvl">{esc(name)}</span> — {esc(lv['title'])}</h1>
-  <p class="lead">{esc(lv['desc'])} كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار، وتمارين كتصحح راسها.</p>
+  <p class="lead">{esc(lv['desc'])} كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار، وتمارين تصحح نفسها.</p>
   <p class="de">{esc(LEVEL_DE.get(lv['id'], ''))}</p>
   <div class="cta">
     <a class="btn" href="{esc(base)}#/learn/{esc(lv['id'])}">افتح مستوى {esc(name)} فالتطبيق</a>
@@ -332,7 +332,7 @@ def exam_page(base, exams, levels):
     lv_names = ' '.join(l['name'] for l in levels)
     title = f"امتحانات telc تجريبية {lv_names} بمؤقت ({len(exams)} نماذج) | ألمانيتي"
     desc = (f'{len(exams)} نماذج امتحان telc تجريبية بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — '
-            'بنفس بنية الامتحان الرسمية: الأجزاء، عدد الأسئلة، الوقت، النقط، ومعدل النجاح.')
+            'بنفس بنية الامتحان الرسمية: الأجزاء، وعدد الأسئلة، والوقت، والنقاط، ومعدل النجاح.')
     items = []
     rows = []
     for i, ex in enumerate(exams, 1):
@@ -421,7 +421,7 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 'name': 'الألمانية من الصفر إلى C1 — بالعربية، بمنهج telc',
                 'alternateName': 'Deutsch A1 bis C1 für Arabischsprachige',
                 'description': (f'{lessons_total} درس مكتوب بالعربية من A1 إلى C1: مفردات بالنطق الألماني، قواعد مشروحة، '
-                                f'حوارات، تمارين كتصحح راسها، قاموس من {words} كلمة، وخمسة نماذج امتحان telc بمؤقت.'),
+                                f'حوارات، وتمارين تصحح نفسها، وقاموس من {words} كلمة، وخمسة نماذج امتحان telc بمؤقت.'),
                 'url': base,
                 'inLanguage': 'ar',
                 'teaches': [f'الألمانية {lv["name"]}' for lv in levels] +
@@ -455,8 +455,8 @@ def fr_home_page(base, course, words):
     lessons = [l for m in mods for l in m.get('lessons', [])]
     title = f"الفرنسية A1 — {len(lessons)} درس بالعربية من الصفر | ألمانيتي"
     desc = ('الفرنسية A1 كاملة بالعربية: التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، '
-            'النفي والسؤال، الوقت، العائلة، الماكلة، الاتجاهات، والتسوق — '
-            f'{len(lessons)} درس ف{len(mods)} وحدات، قاموس من {words} كلمة بالنطق الفرنسي.')
+            'النفي والسؤال، الوقت، العائلة، الطعام، الاتجاهات، والتسوق — '
+            f'{len(lessons)} درساً في {len(mods)} وحدات، وقاموس من {words} كلمة بالنطق الفرنسي.')
     jsonld = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -508,7 +508,7 @@ def fr_home_page(base, course, words):
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
   {cards}
-  <div class="note">الفرنسية مفتوحة دابا فمستوى A1. المفردات كلها بالنطق الفرنسي، والقواعد مشروحة بالدارجة،
+  <div class="note">الفرنسية مفتوحة الآن في مستوى A1. المفردات كلها بالنطق الفرنسي، والقواعد مشروحة بالعربية،
   والحوارات مسجلة. <a href="{esc(base)}#/sources">المصادر والتراخيص</a>.</div>
 '''
     body += chrome_bottom(base, flat=True)
@@ -521,7 +521,7 @@ def fr_level_page(base, course, words):
     lessons = [l for m in mods for l in m.get('lessons', [])]
     title = f"A1: البداية — دروس الفرنسية بالعربية ({len(lessons)} درس) | ألمانيتي"
     desc = (f"مستوى الفرنسية A1 من ألمانيتي: {len(lessons)} درس ف{len(mods)} وحدات، "
-            'بمفردات بالنطق الفرنسي وقواعد مشروحة بالدارجة وحوارات وتمارين كتصحح راسها.')
+            'بمفردات بالنطق الفرنسي وقواعد مشروحة بالعربية وحوارات وتمارين تصحح نفسها.')
     mods_html = ''.join(f"""<div class="mod">
   <h3><span class="n">{int(m.get('n', 0)):02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
   <p class="mdesc">{esc(m.get('desc', ''))}</p>
@@ -562,7 +562,7 @@ def fr_level_page(base, course, words):
     body = chrome_top(base, [('الرئيسية', base), ('الفرنسية A1', base + 'learn/'), ('A1', None)], 'learn', flat=True)
     body += f'''
   <h1><span class="lvl">A1</span> — الفرنسية · البداية</h1>
-  <p class="lead">{esc(lv.get('desc', ''))} كل درس فيه مفردات بالنطق الفرنسي، قاعدة مشروحة بالدارجة، حوار، وتمارين كتصحح راسها.</p>
+  <p class="lead">{esc(lv.get('desc', ''))} كل درس فيه مفردات بالنطق الفرنسي، قاعدة مشروحة بالعربية، حوار، وتمارين تصحح نفسها.</p>
   <p class="de">Français A1 — Wortschatz, Grammatik, Dialoge und Übungen mit Audio, auf Arabisch erklärt.</p>
   <div class="cta">
     <a class="btn" href="{esc(base)}#/learn/fr-a1">افتح مستوى A1 فالتطبيق</a>
@@ -576,7 +576,7 @@ def fr_level_page(base, course, words):
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
   {mods_html}
-  <div class="note">كتقلب على الألمانية؟ <a href="{esc(base)}learn/">المسار الكامل من A1 حتى C1</a>.</div>
+  <div class="note">هل تبحث عن الألمانية؟ <a href="{esc(base)}learn/">المسار الكامل من A1 إلى C1</a>.</div>
 '''
     body += chrome_bottom(base, flat=True)
     return head(base=base, title=title, desc=desc, path='learn/fr-a1/', jsonld=jsonld) + '\n<body>\n' + body

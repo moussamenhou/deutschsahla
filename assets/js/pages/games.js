@@ -26,7 +26,7 @@ function card(g){
     <b class="gx-card-title">${esc(g.title)}</b>
     <p class="gx-card-line">${esc(g.line)}</p>
     <div class="gx-card-foot">
-      <span class="tiny">${plays?`${plays} ${plays===1?'جولة':'جولات'}${last&&last.score===best?'':' · آخر نقطة '+fmt(last?last.score:0)}`:'مازال ما لعبتيهاش'}</span>
+      <span class="tiny">${plays?`${plays} ${plays===1?'جولة':'جولات'}${last&&last.score===best?'':' · آخر نقطة '+fmt(last?last.score:0)}`:'لم تلعبها بعد'}</span>
       <span class="gx-card-go">${plays?`أفضل <b class="num">${fmt(best)}</b>`:'اللعب'} ${ICON.arrow}</span>
     </div>
   </a>`;
@@ -41,7 +41,7 @@ export async function gamesIndex(){
     <div class="page-head">
       <div class="kicker">تدريب</div>
       <h1 class="h2">أربع ألعاب، كل واحدة فدقيقة</h1>
-      <p class="lead" style="margin:0">نفس الكلمات ونفس الجمل اللي فالدروس والقاموس، ولكن بشكل لعبة قصيرة. كل جولة بين 60 و90 ثانية، والنقطة كتبقى محفوظة فهاد الجهاز.</p>
+      <p class="lead" style="margin:0">الكلمات نفسها والجمل نفسها الموجودة في الدروس والقاموس، لكن في شكل لعبة قصيرة. كل جولة بين 60 و90 ثانية، والنقطة تبقى محفوظة في هذا الجهاز.</p>
       ${plays?`<div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.2rem">
         <span class="chip">${plays} جولة</span>
         <span class="chip chip-gold">مجموع أحسن النقط <b class="num">${fmt(bestTotal)}</b></span>
@@ -49,11 +49,11 @@ export async function gamesIndex(){
     </div>
     <div class="gx-grid">${list.map(card).join('')}</div>
     <div class="gx-note-card">
-      <div class="h4">كيفاش كتخدم</div>
+      <div class="h4">كيف تعمل</div>
       <ul class="list-plain" style="margin-top:.5rem">
-        <li><span class="ic">·</span><span>الكلمات من القاموس (${totalWords} كلمة) والجمل من الدروس. ما كاين حتى محتوى مصنوع للعبة بوحدها.</span></li>
-        <li><span class="ic">·</span><span>كل جولة كتسالا بنتيجة قصيرة وليستة باللي فاتك، باش تعرف على شنو ترجع.</span></li>
-        <li><span class="ic">·</span><span>النقط وXP كيتزادو فحسابك بحال أي تدريب آخر فالموقع.</span></li>
+        <li><span class="ic">·</span><span>الكلمات من القاموس (${totalWords} كلمة) والجمل من الدروس. ولا يوجد أي محتوى مصنوع للعبة وحدها.</span></li>
+        <li><span class="ic">·</span><span>كل جولة تنتهي بنتيجة قصيرة ولائحة بما فاتك، لتعرف إلى ماذا تعود.</span></li>
+        <li><span class="ic">·</span><span>النقاط وXP تُضاف إلى حسابك مثل أي تدريب آخر في الموقع.</span></li>
       </ul>
     </div>
   </div>`,{active:'play'});

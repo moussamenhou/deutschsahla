@@ -25,7 +25,7 @@ export async function checkPage(){
       </div>
     </div>
     <div class="card card-pad">
-      <div class="h4">شنو غادي يتسالى</div>
+      <div class="h4">ما الذي سيُسأل عنه</div>
       <ul class="list-plain" style="margin-top:.4rem">
         ${c.parts.map(p=>`<li><span class="ic">·</span><span><b>${esc(p.name)}</b> — ${esc(p.intro||'')}</span></li>`).join('')}
       </ul>
@@ -70,7 +70,7 @@ function mount(el,c,rec){
     const pctOf=k=>{const v=s.parts[k];return v&&v.max&&!v.self?Math.round(v.right/v.max*100):null;};
     const weak=Object.keys(s.parts).filter(k=>!s.parts[k].self&&pctOf(k)<60);
     stage.innerHTML=`<div class="result-hero">
-        <div class="ar-kicker" style="color:rgba(245,241,230,.6)">النتيجة فالأجزاء الموضوعية</div>
+        <div class="ar-kicker" style="color:rgba(245,241,230,.6)">النتيجة في الأجزاء الموضوعية</div>
         <div class="big">${s.pct}<small>%</small></div>
         <p style="color:rgba(245,241,230,.75);margin:.4rem 0 0">${s.right} من ${s.max} جواب صحيح · ${esc(band.label)}</p>
       </div>
@@ -84,8 +84,8 @@ function mount(el,c,rec){
           }).join('')}
         </div>
         <p class="small" style="margin-top:.7rem">${esc(band.text)}</p>
-        ${weak.length?`<p class="small">خاصك تمرين فـ: ${weak.map(k=>esc((c.parts.find(p=>p.id===k)||{}).name||k)).join(' · ')}</p>`:''}
-        <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة ما كيتحسبوش أوتوماتيكيا: قارنهم بنموذج الجواب اللي شفتيه. هاد التقييم داخلي ديال ألمانيتي، ماشي امتحان معتمد.</p>
+        ${weak.length?`<p class="small">تحتاج تمريناً في: ${weak.map(k=>esc((c.parts.find(p=>p.id===k)||{}).name||k)).join(' · ')}</p>`:''}
+        <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً: قارنهما بنموذج الجواب الذي رأيته. وهذا التقييم داخلي من ألمانيتي، وليس امتحاناً معتمداً.</p>
         <div class="row" style="gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
           <a class="btn btn-primary btn-sm" href="#/learn">كمّل الدروس</a>
           <a class="btn btn-ghost btn-sm" href="#/cards">راجع البطاقات</a>
@@ -114,11 +114,11 @@ function mount(el,c,rec){
           ${p.type==='write'
             ?`<textarea class="input" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
             :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج، من بعد عاود بصوتك</div></div>`}
-          <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شوف نموذج الجواب</summary>
+          <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
             <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
           </details>
         </div>`).join('')}
-        <button class="btn btn-navy" id="nextPart" style="margin-top:.6rem">${pi+1<c.parts.length?'الجزء الجاي':'شوف النتيجة'} ${ICON.arrow}</button>
+        <button class="btn btn-navy" id="nextPart" style="margin-top:.6rem">${pi+1<c.parts.length?'الجزء التالي':'شاهد النتيجة'} ${ICON.arrow}</button>
       </div>`;
       stage.querySelectorAll('[data-write]').forEach(t=>t.addEventListener('input',()=>{
         answers['w:'+t.dataset.write]=t.value;saveRun(c.id,{answers});
@@ -135,7 +135,7 @@ function mount(el,c,rec){
         <div class="row-between"><span class="q-num">سؤال ${qi+1} من ${p.questions.length}</span><span class="chip">${esc(p.name)}</span></div>
         ${q.text?`<div class="ex-why" style="margin:.5rem 0;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
         <div class="ex-q" style="margin-top:.4rem">${esc(q.q)}</div>
-        ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط باش تسمع (تقدر تعاود)</div></div>`:''}
+        ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط لتسمع (ويمكنك الإعادة)</div></div>`:''}
         <div class="ex-opts" style="margin-top:.6rem">${q.opts.map((o,j)=>`<button class="opt" data-p="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
         <div class="ex-why" id="why" hidden></div>
         <div class="row" style="justify-content:flex-end;margin-top:.6rem"><button class="btn btn-sm btn-navy" id="nextQ" hidden>${qi+1<p.questions.length?'التالي':'الجزء الجاي'} ${ICON.arrow}</button></div>

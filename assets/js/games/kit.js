@@ -11,9 +11,9 @@ const gkey=()=>getLang()==='fr'?'almaniti.games.fr.v1':GKEY;
 /* the four games, in menu order */
 export const GAMES=[
   {id:'pairs',title:'مطابقة',href:'#/play/pairs',icon:'cards',dur:'75 ثانية',
-   line:'كلمة ألمانية قدام معناها بالعربية. ضد الوقت.',meta:'6 أزواج فالجولة'},
+   line:'كلمة ألمانية أمام معناها بالعربية. ضد الوقت.',meta:'6 أزواج في الجولة'},
   {id:'listen',title:'سمع واختار',href:'#/play/listen',icon:'speaker',dur:'8 مقاطع',
-   line:'كلمة كتسمعها، وكتختار الكلمة ولا المعنى.',meta:'8 أسئلة بمؤقت'},
+   line:'كلمة تسمعها، وتختار الكلمة أو المعنى.',meta:'8 أسئلة بمؤقت'},
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة ألمانية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'der / die / das',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
@@ -23,9 +23,9 @@ export const GAMES=[
    come from the French course, and the gender round asks un / une */
 export const GAMES_FR=[
   {id:'pairs',title:'مطابقة',href:'#/play/pairs',icon:'cards',dur:'75 ثانية',
-   line:'كلمة فرنسية قدام معناها بالعربية. ضد الوقت.',meta:'6 أزواج فالجولة'},
+   line:'كلمة فرنسية أمام معناها بالعربية. ضد الوقت.',meta:'6 أزواج في الجولة'},
   {id:'listen',title:'سمع واختار',href:'#/play/listen',icon:'speaker',dur:'8 مقاطع',
-   line:'كلمة كتسمعها، وكتختار الكلمة ولا المعنى.',meta:'8 أسئلة بمؤقت'},
+   line:'كلمة تسمعها، وتختار الكلمة أو المعنى.',meta:'8 أسئلة بمؤقت'},
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة فرنسية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'un / une',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
@@ -116,13 +116,13 @@ export function resultCard({id,score,right,total,seconds,missed=[],improved=fals
     </div>
     ${extra}
     <div class="gx-miss">
-      <div class="gx-miss-h">اللي فاتك${missed.length?` <span class="num">${missed.length}</span>`:''}</div>
+      <div class="gx-miss-h">ما فاتك${missed.length?` <span class="num">${missed.length}</span>`:''}</div>
       ${missed.length?`<ul>${missed.map(m=>`<li>
         <span class="de">${esc(m.de)}</span>
         <span class="gx-miss-ar">${esc(m.ar)}</span>
         ${m.note?`<em>${esc(m.note)}</em>`:''}
       </li>`).join('')}</ul>`
-      :`<p class="small" style="margin:.2rem 0 0">ما فاتك والو فهاد الجولة.</p>`}
+      :`<p class="small" style="margin:.2rem 0 0">ما فاتك شيء في هذه الجولة.</p>`}
     </div>
     <div class="gx-actions">
       <button class="btn btn-primary" data-replay>عاود الجولة</button>

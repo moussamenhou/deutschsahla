@@ -41,8 +41,8 @@ export default async function home(){
     <div>
       <div class="flagline"></div>
       <div class="kicker">${mix(esc('منهج telc · A1 → C1 · بالعربية'))}</div>
-      <h1 class="disp">الألمانية من الصفر،<br><em>حتى C1</em>. بالعربية.</h1>
-      <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كلشي فبلاصة وحدة، وكيخدم فالتليفون حتى بلا إنترنت.</p>
+      <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em>. بالعربية.</h1>
+      <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#/learn">ابدأ مجاناً الآن ${ICON.arrow}</a>
         <a class="btn btn-ghost btn-lg" href="#/placement">اختبار تحديد المستوى</a>
@@ -50,7 +50,7 @@ export default async function home(){
       <div class="hero-note">
         <span>${ICON.check} بلا تسجيل</span>
         <span>${ICON.check} بلا بطاقة بنكية</span>
-        <span>${ICON.check} كل المحتوى مفتوح دابا</span>
+        <span>${ICON.check} كل المحتوى مفتوح الآن</span>
       </div>
     </div>
 
@@ -88,19 +88,19 @@ export default async function home(){
 </div></div>
 
 <section class="sect"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">كيف كتخدم</div><h2 class="h2">أربع خطوات، وبلا تعقيد</h2>
-    <p>ما كاينش تسجيل وما كاينش التزام. حدد مستواك، وتبع المسار، وتمرن كل نهار شي 15 دقيقة.</p></div>
+  <div class="sect-head rv"><div class="kicker">كيف يعمل</div><h2 class="h2">أربع خطوات، وبلا تعقيد</h2>
+    <p>لا تسجيل ولا التزام. حدّد مستواك، واتبع المسار، وتدرّب كل يوم نحو 15 دقيقة.</p></div>
   <div class="steps rv">
-    <div class="step"><div class="n">01</div><b>حدد مستواك</b><p>اختبار 34 سؤال من A1 حتى C1، وكيعطيك المستوى اللي تبدا منو.</p></div>
-    <div class="step"><div class="n">02</div><b>تبع المسار</b><p>وحدات مرتبة: مفردات، قاعدة، حوار، وتمارين فكل درس.</p></div>
-    <div class="step"><div class="n">03</div><b>تمرن كل نهار</b><p>بطاقات المفردات كتعاود ليك الكلمات فالوقت المناسب.</p></div>
+    <div class="step"><div class="n">01</div><b>حدد مستواك</b><p>اختبار من 34 سؤالاً من A1 إلى C1، يحدد لك المستوى الذي تبدأ منه.</p></div>
+    <div class="step"><div class="n">02</div><b>تبع المسار</b><p>وحدات مرتبة: مفردات، وقاعدة، وحوار، وتمارين في كل درس.</p></div>
+    <div class="step"><div class="n">03</div><b>تمرن كل نهار</b><p>بطاقات المفردات تعيد عليك الكلمات في الوقت المناسب.</p></div>
     <div class="step"><div class="n">04</div><b>جرب الامتحان</b><p>نماذج telc بمؤقت، وتصحيح مع شرح كل جواب.</p></div>
   </div>
 </div></section>
 
 <section class="sect sect-alt"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} حتى ${lv[lv.length-1].name}</h2>
-    <p>${ready.length?`${lvNames(ready)} مفتوحين دابا بمحتوى مكتوب كامل.`:'مازال ما فتحناش حتى مستوى.'}${soon.length?` ${lvNames(soon)} الوحدات ديالهم مبنية والدروس كتزاد.`:''}</p></div>
+  <div class="sect-head rv"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} إلى ${lv[lv.length-1].name}</h2>
+    <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
   <div class="levels rv">
     ${lv.map(x=>`<div class="lvl-cell">
       <div class="code">${x.name}<em>${x.status==='ready'?'مفتوح':'قريباً'}</em></div>
@@ -108,15 +108,15 @@ export default async function home(){
       <div class="ds">${esc(x.desc)}</div>
       <div class="mt">
         <span>${x.lessons} درس · ${x.hours} ساعة</span>
-        ${x.status==='ready'?`<a class="go" href="#/learn/${x.id}">دخل ${ICON.arrow}</a>`:`<span class="chip chip-soon">قيد التحضير</span>`}
+        ${x.status==='ready'?`<a class="go" href="#/learn/${x.id}">ادخل ${ICON.arrow}</a>`:`<span class="chip chip-soon">قيد التحضير</span>`}
       </div>
     </div>`).join('')}
   </div>
 </div></section>
 
 <section class="sect"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">جرّب دابا</div><h2 class="h2">سمع جملة من الدرس الأول</h2>
-    <p>هادي جمل حقيقية من الوحدة الأولى، بصوت ألماني مسجّل. اضغط على الزر وسمع.</p></div>
+  <div class="sect-head rv"><div class="kicker">جرّب الآن</div><h2 class="h2">سمع جملة من الدرس الأول</h2>
+    <p>هذه جمل حقيقية من الوحدة الأولى، بصوت ألماني مسجّل. اضغط على الزر واستمع.</p></div>
   <div class="demo rv">
     ${demo.map((d,i)=>`<div class="demo-row">
       <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
@@ -127,80 +127,80 @@ export default async function home(){
       <div class="r"><button class="btn btn-sm btn-ghost" data-reveal="${i}">الترجمة</button></div>
     </div>`).join('')}
     <div class="row-between" style="margin-top:1.2rem;flex-wrap:wrap;gap:.6rem">
-      <span class="tiny">هادو ${demo.length} جمل من ${st.lessons} درس. الباقي فالمسار.</span>
+      <span class="tiny">هذه ${demo.length} جمل من أصل ${st.lessons} درساً. والباقي في المسار.</span>
       <a class="btn btn-sm btn-primary" href="#/lesson/a1-m01-l1">افتح الدرس كامل ${ICON.arrow}</a>
     </div>
   </div>
 </div></section>
 
 <section class="sect sect-alt"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">داخل المنصة</div><h2 class="h2">كلشي محتاجو فبلاصة وحدة</h2></div>
+  <div class="sect-head rv"><div class="kicker">داخل المنصة</div><h2 class="h2">كل ما تحتاجه في مكان واحد</h2></div>
   <div class="features rv">
     ${[
-      ['book','دروس مكتوبة بالتفصيل','مفردات، قاعدة مشروحة بجدول، حوار، وتمارين كتصحح راسها.'],
-      ['dict','قاموس بالنطق','كل كلمة معاها الجنس (der/die/das)، الجمع، والترجمة، وصوت ألماني.'],
-      ['cards','بطاقات المفردات','مراجعة ذكية: الكلمة اللي غلطتي فيها كترجع ليك بكري.'],
+      ['book','دروس مكتوبة بالتفصيل','مفردات، وقاعدة مشروحة بجدول، وحوار، وتمارين تصحح نفسها.'],
+      ['dict','قاموس بالنطق','كل كلمة معها الجنس (der/die/das)، والجمع، والترجمة، وصوت ألماني.'],
+      ['cards','بطاقات المفردات','مراجعة ذكية: الكلمة التي أخطأت فيها تعود إليك أبكر.'],
       ['exam','امتحان بمؤقت','نماذج telc: قراءة، سمع، قواعد، كتابة، ومحادثة بنماذج جواب.'],
-      ['calendar','خطة دراسة','دخل الهدف ديالك ووقتك، والمنصة كتقسم ليك الوحدات على الأيام.'],
-      ['chart','تتبع التقدم','نقط، شارات، أيام متتالية، ونتائج الامتحانات فبلاصة وحدة.']
+      ['calendar','خطة دراسة','أدخل هدفك ووقتك، وتقسم المنصة الوحدات على الأيام.'],
+      ['chart','تتبع التقدم','نقاط، وشارات، وأيام متتالية، ونتائج الامتحانات في مكان واحد.']
     ].map(([ic,t,p])=>`<div class="feat"><div class="ic">${ICON[ic]||ICON.star}</div><b>${t}</b><p>${p}</p></div>`).join('')}
   </div>
 </div></section>
 
 <section class="sect"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">بصراحة</div><h2 class="h2">شنو كاين دابا، وشنو مازال</h2>
-    <p>ما غانبيعكش شي حاجة ماشي موجودة. هادا اللي كيخدم اليوم، وهاد اللي غادي يتزاد.</p></div>
+  <div class="sect-head rv"><div class="kicker">بصراحة</div><h2 class="h2">ما هو متوفر الآن، وما هو قادم</h2>
+    <p>لن نبيعك شيئاً غير موجود. هذا ما يعمل اليوم، وهذا ما سيُضاف.</p></div>
   <div class="honest rv">
-    <div class="honest-card now"><h3>${ICON.check} متوفر دابا، مجاناً</h3><ul>
-      <li>${st.lessons} درس كاملين فـ ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
+    <div class="honest-card now"><h3>${ICON.check} متوفر الآن، مجاناً</h3><ul>
+      <li>${st.lessons} درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
       <li>قاموس ${st.words} كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
       <li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')} بمؤقت${examLevels.length?` (${examLevels.join(' و ')})`:''} بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
-      <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، ماشي من telc)</li>
+      <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، وليست من telc)</li>
     </ul></div>
-    <div class="honest-card soon"><h3>${ICON.lock} مازال ما جاهزش</h3><ul>
-      ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} درس مخطط، الدروس كتزاد)</li>`:''}
-      <li>تصحيح الكتابة والمحادثة — دابا كتقارن راسك بنموذج جواب</li>
+    <div class="honest-card soon"><h3>${ICON.lock} ما زال غير جاهز</h3><ul>
+      ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} درساً مخططاً، والدروس تُضاف)</li>`:''}
+      <li>تصحيح الكتابة والمحادثة — الآن تقارن إجابتك بنموذج جواب</li>
       <li>تصحيح بشري من أستاذ</li>
       <li>جلسات مباشرة أسبوعية</li>
-      <li>شهادة معتمدة من telc (ما كاينش شي منصة كتعطيها بلا امتحان رسمي)</li>
+      <li>شهادة معتمدة من telc (لا توجد منصة تمنحها دون امتحان رسمي)</li>
       <li>الدفع أونلاين وتطبيق الموبايل</li>
     </ul></div>
   </div>
 </div></section>
 
 <section class="sect sect-alt" id="pricing"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">الثمن</div><h2 class="h2">مجاني دابا. والنسخة الكاملة قيد الإطلاق.</h2>
-    <p>ما كاينش بوابة دفع مفتوحة دابا، حيت النسخة الكاملة مازال ما كملاتش. اللي كاين اليوم مفتوح بلا فلوس.</p></div>
+  <div class="sect-head rv"><div class="kicker">الثمن</div><h2 class="h2">مجاني الآن. والنسخة الكاملة قيد الإطلاق.</h2>
+    <p>لا توجد بوابة دفع مفتوحة الآن، لأن النسخة الكاملة لم تكتمل بعد. وكل ما هو موجود اليوم مفتوح بلا مقابل.</p></div>
   <div class="plans rv">
     <div class="plan">
-      <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح دابا</span></div>
+      <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (${st.lessons} درس فـ ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' و ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
-      <a class="btn btn-navy btn-block" href="#/learn">ابدأ دابا</a>
-      <div class="note">بلا تسجيل: التقدم كيتسجل فالمتصفح ديالك.</div>
+      <ul><li>كل الدروس المتوفرة (${st.lessons} درساً في ${ready.length} مستويات)</li><li>القاموس كامل (${st.words} كلمة)</li><li>بطاقات المفردات بلا حدود</li><li>${st.exams} ${st.exams===1?'امتحان تجريبي':(st.exams===2?'امتحانين تجريبيين':'امتحانات تجريبية')}${examLevels.length?` (${examLevels.join(' و ')})`:''}</li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
+      <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
     </div>
     <div class="plan hot">
       <div class="row-between"><div class="h3" style="color:#F8F6EF">النسخة الكاملة</div><span class="chip chip-gold">قيد الإطلاق</span></div>
       <div class="price">${site.premium.price} <small>${site.premium.currency} / ${site.premium.period}</small></div>
       <ul>${soon.length?`<li>${lvNames(soon)} كاملين</li>`:`<li>كل المستويات ${lv[0].name} → ${lv[lv.length-1].name}</li>`}<li>تصحيح الكتابة بالذكاء الاصطناعي</li><li>محادثة صوتية للتمرين 24/7</li><li>جلسة مباشرة أسبوعية مع أستاذ</li><li>شهادة إتمام لكل مستوى</li><li>تحديثات شهرية</li></ul>
       <a class="btn btn-primary btn-block" href="${wa}" target="_blank" rel="noopener">سجّل اهتمامك على واتساب</a>
-      <div class="note">${site.premium.price} ${site.premium.currency} فالسنة. ما غانطلبوش منك فلوس قبل ما تكون الخدمة واجدة.</div>
+      <div class="note">${site.premium.price} ${site.premium.currency} في السنة. لن نطلب منك مالاً قبل أن تكون الخدمة جاهزة.</div>
     </div>
   </div>
 </div></section>
 
 <section class="sect"><div class="wrap" style="max-width:820px">
-  <div class="sect-head rv"><div class="kicker">أسئلة</div><h2 class="h2">أسئلة كيتسولو عليها الناس</h2></div>
+  <div class="sect-head rv"><div class="kicker">أسئلة</div><h2 class="h2">أسئلة يطرحها الناس</h2></div>
   <div class="faq rv">
     ${[
-      ['واش المحتوى كامل من A1 حتى C1؟',`${ready.length?`${lvNames(ready)} مكتوبين كاملين ودابا مفتوحين: ${ready.reduce((n,x)=>n+x.readyLessons,0)} درس فـ ${ready.reduce((n,x)=>n+x.readyModules,0)} وحدة.`:'مازال ما فتحناش محتوى.'}${soon.length?` ${lvNames(soon)} الوحدات ديالهم مبنية، ولكن الدروس مازال كتزاد.`:''} ما غانقولوش ليك عندنا 600 درس واحنا ما عندناش.`],
-      ['واش الشهادة معتمدة؟','لا. الشهادة اللي كتعطيها ألمانيتي هي شهادة إتمام داخلية كتوري التقدم ديالك، ماشي شهادة telc رسمية. الشهادة الرسمية كتاخدها غير من امتحان telc فمركز معتمد.'],
-      ['واش خاصني نخلص باش نبدا؟','لا. كل اللي كاين اليوم مفتوح ومجاني. النسخة الكاملة (A2-C1 + تصحيح + جلسات) مازال ما طلقتش، ووقتها غادي نعلنو على الثمن وطريقة الدفع.'],
-      ['واش كيخدم بلا إنترنت؟','إلا حملتي الصفحة مرة، كتخدم بلا إنترنت: الدروس والقواعد والتمارين محفوظين. الملفات الصوتية كتحفظ من بعد أول مرة كتسمعها.'],
-      ['واش كاين أستاذ كيصحح ليا؟','دابا لا. الكتابة والمحادثة عندهم نموذج جواب ومعايير تصحيح كتقارن بيهم راسك. التصحيح البشري داخل فالنسخة الكاملة.'],
-      ['شحال ديال الوقت خاصني؟','15 دقيقة فالنهار كافيين. 24 درس A1 كيتقسمو على 6 أسابيع إلا كنت كدير درس كل جوج أيام.']
+      ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} درساً في ${ready.reduce((n,x)=>n+x.readyModules,0)} وحدة.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
+      ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها ألمانيتي هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
+      ['هل يجب أن أدفع لأبدأ؟','لا. كل ما هو موجود اليوم مفتوح ومجاني. النسخة الكاملة (A2–C1 + التصحيح + الجلسات) لم تُطلق بعد، وحينها سنعلن السعر وطريقة الدفع.'],
+      ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],
+      ['هل يوجد أستاذ يصحح لي؟','الآن لا. الكتابة والمحادثة لهما نموذج جواب ومعايير تصحيح تقارن بها إجابتك. والتصحيح البشري ضمن النسخة الكاملة.'],
+      ['كم من الوقت أحتاج؟','15 دقيقة في اليوم كافية. و24 درساً في A1 تُوزَّع على 6 أسابيع إذا درست درساً كل يومين.']
     ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
   </div>
 </div></section>
@@ -210,7 +210,7 @@ export default async function home(){
     <div>
       <div class="brand">${MARK}<span style="color:#F8F6EF">ألمانيتي<small style="color:rgba(247,244,236,.45)">ALMANITI</small></span></div>
       <p style="max-width:34ch">${site.tagline}</p>
-      <p class="tiny" style="margin-top:.6rem">مبني على منهج CEFR وبنية امتحانات telc. ماشي تابع لـ telc.</p>
+      <p class="tiny" style="margin-top:.6rem">مبني على منهج CEFR وبنية امتحانات telc. وليس تابعاً لـ telc.</p>
     </div>
     <div><h4>المنصة</h4><ul>
       <li><a href="#/learn">المسار والدروس</a></li><li><a href="#/dict">القاموس</a></li>
@@ -224,7 +224,7 @@ export default async function home(){
       <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>
-  <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب فألمانيا</span></div>
+  <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب في ألمانيا</span></div>
 </div></footer>`;
 
   return {html:`<main id="main">${html}</main>`,mount:(el)=>{

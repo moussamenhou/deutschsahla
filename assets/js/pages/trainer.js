@@ -1,5 +1,5 @@
-/* Almaniti — تدريب على الأجزاء: جزء واحد، دريل قصير، وتصحيح فوري
-   البنية ديال telc، والأسئلة كلها ديالنا. */
+/* Almaniti — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
+   البنية بنية telc، والأسئلة كلها من عندنا. */
 import {ICON,esc,store,toast,addXp,checkBadges,playText} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
@@ -75,7 +75,7 @@ const paceLabel = (part) => {
 const examPaceLine = (part) => {
   const m = part.examMinutes;
   if (!m) return '';
-  return `فالامتحان: ${m} دقيقة ديال ${part.nameAr}`;
+  return `في الامتحان: ${m} دقيقة لـ ${part.nameAr}`;
 };
 const scoreChip = (st) => {
   if (!st) return '<span class="chip chip-soon">مازال</span>';
@@ -87,7 +87,7 @@ const scoreChip = (st) => {
 function playItem(it, btn) {
   if (it.hasAudio) { playText(it.say, btn); return; }
   const synth = window.speechSynthesis;
-  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { toast('الصوت ماشي متوفر فهاد المتصفح.'); return; }
+  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { toast('الصوت غير متوفر في هذا المتصفح.'); return; }
   try {
     synth.cancel();
     const u = new SpeechSynthesisUtterance(it.say);
@@ -98,7 +98,7 @@ function playItem(it, btn) {
     u.onend = () => btn.classList.remove('playing');
     u.onerror = () => btn.classList.remove('playing');
     synth.speak(u);
-  } catch (e) { toast('الصوت ماشي متوفر فهاد المحيط.'); }
+  } catch (e) { toast('الصوت غير متوفر في هذه البيئة.'); }
 }
 
 /* =========================================================
@@ -117,36 +117,36 @@ export async function trainerIndex() {
   return shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">تدريب على الأجزاء</div>
-      <h1 class="h2">جزء واحد فكل مرة، بوقت الامتحان</h1>
-      <p class="lead" style="margin:0">اختار المستوى، من بعد الجزء. كل دريل من 5 حتى 10 أسئلة، تصحيح فوري مع سبب الجواب بالعربية، والإيقاع قريب من الامتحان الحقيقي. بلا نجاح وبلا رسوب: الوقت كيمشي، والتدريب كيكمل.</p>
+      <h1 class="h2">جزء واحد في كل مرة، بوقت الامتحان</h1>
+      <p class="lead" style="margin:0">اختر المستوى، ثم الجزء. كل تدريب من 5 إلى 10 أسئلة، بتصحيح فوري مع سبب الجواب بالعربية، والإيقاع قريب من الامتحان الحقيقي. بلا نجاح وبلا رسوب: الوقت يمضي، والتدريب يكتمل.</p>
     </div>
 
     <div class="hero-app">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div style="min-width:0">
-          <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${last ? 'كمّل من فين وقفتي' : 'ابدا أول دريل'}</div>
-          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${last ? `${LEVEL_AR[last.level]} · ${PART_AR[last.part] || last.part}` : 'دريلات قصيرة على كل جزء'}</div>
+          <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${last ? 'أكمل من حيث توقفت' : 'ابدأ أول تدريب'}</div>
+          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${last ? `${LEVEL_AR[last.level]} · ${PART_AR[last.part] || last.part}` : 'تدريبات قصيرة على كل جزء'}</div>
         </div>
-        <a class="btn btn-primary" href="${last ? `#/trainer/${last.level}/${last.part}` : '#/trainer/a1'}">${last ? 'دريل جديد' : 'اختار المستوى'} ${ICON.arrow}</a>
+        <a class="btn btn-primary" href="${last ? `#/trainer/${last.level}/${last.part}` : '#/trainer/a1'}">${last ? 'تدريب جديد' : 'اختر المستوى'} ${ICON.arrow}</a>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><b>${done}</b><span>دريل مسالي</span></div>
-        <div class="hero-stat"><b>${avg === null ? '—' : avg + '%'}</b><span>المعدل فالأجزاء</span></div>
+        <div class="hero-stat"><b>${done}</b><span>تدريب مكتمل</span></div>
+        <div class="hero-stat"><b>${avg === null ? '—' : avg + '%'}</b><span>المعدل في الأجزاء</span></div>
         <div class="hero-stat"><b>${scores.length}</b><span>جزء تدربتي فيه</span></div>
         <div class="hero-stat"><b>${store.s.streak.count}</b><span>أيام متتالية</span></div>
       </div>
     </div>
 
     ${weakest.length ? `<div class="card card-pad" style="margin-top:1rem">
-      <div class="row-between"><div class="h4">${scores.length >= 3 ? 'أضعف الأجزاء عندك دابا' : 'آخر نتائجك'}</div><a class="tiny" href="#/me" style="color:var(--gold);font-weight:700">تقدمي</a></div>
+      <div class="row-between"><div class="h4">${scores.length >= 3 ? 'أضعف أجزائك الآن' : 'آخر نتائجك'}</div><a class="tiny" href="#/me" style="color:var(--gold);font-weight:700">تقدمي</a></div>
       <div class="skill-list" style="margin-top:.6rem">
         ${weakest.map(w => `<a class="skill tr-weak" href="#/trainer/${w.level}/${w.part}">
           <span>${LEVEL_AR[w.level]} · ${w.nameAr}</span>
           <div class="bar"><i style="width:${Math.round(w.pct)}%;background:${w.pct < 50 ? 'var(--err)' : w.pct < 75 ? 'var(--gold)' : 'var(--ok)'}"></i></div>
           <span class="v num">${Math.round(w.pct)}%</span></a>`).join('')}
       </div>
-      <p class="tiny" style="margin:.6rem 0 0">${scores.length >= 3 ? 'الترتيب على آخر نتيجة فكل جزء. ضغط على واحد وابدا دريل.' : 'دير دريلات على 3 أجزاء ولا أكثر، ومن بعد هاد البلاصة كتبين ليك أضعف واحد بالترتيب.'}</p>
-    </div>` : `<div class="soon-box" style="margin-top:1rem"><h3>${ICON.target} مازال ما درتي حتى دريل</h3><p>دير أول دريل على جزء واحد، ومن بعد هاد البلاصة كتعمر بالنتائج والأجزاء اللي خاصها تدريب.</p></div>`}
+      <p class="tiny" style="margin:.6rem 0 0">${scores.length >= 3 ? 'الترتيب على آخر نتيجة في كل جزء. اضغط على واحد وابدأ تدريباً.' : 'أنجز تدريبات على 3 أجزاء أو أكثر، ثم تُظهر لك هذه المساحة أضعفها بالترتيب.'}</p>
+    </div>` : `<div class="soon-box" style="margin-top:1rem"><h3>${ICON.target} لم تُنجز أي تدريب بعد</h3><p>أنجز أول تدريب على جزء واحد، ثم تمتلئ هذه المساحة بالنتائج وبالأجزاء التي تحتاج تدريباً.</p></div>`}
 
     <div class="level-ladder" style="margin-top:1.4rem">
       ${Object.entries(data.levels).map(([lid, L]) => {
@@ -162,7 +162,7 @@ export async function trainerIndex() {
           </div>
           <div class="lc-foot">
             <span class="tiny">${parts.reduce((n, p) => n + poolOf(p).length, 0)} سؤال ومهمة</span>
-            <span class="btn btn-sm btn-ghost">${weak ? `أضعف: ${weak.p.nameAr}` : 'شوف الأجزاء'}</span>
+            <span class="btn btn-sm btn-ghost">${weak ? `أضعف: ${weak.p.nameAr}` : 'شاهد الأجزاء'}</span>
           </div>
         </a>`;
       }).join('')}
@@ -178,7 +178,7 @@ export async function trainerIndex() {
 export async function trainerLevel(lid) {
   const data = await D.trainer();
   const L = data.levels[lid];
-  if (!L) return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد المستوى</h1><a class="btn btn-navy" href="#/trainer">ارجع</a></div>`, {active: 'exam'});
+  if (!L) return shell(`<div class="page"><h1 class="h2">لم نجد هذا المستوى</h1><a class="btn btn-navy" href="#/trainer">ارجع</a></div>`, {active: 'exam'});
   const rows = L.parts.map(p => ({p, st: partStat(lid, p.id)}));
   const weak = rows.filter(r => r.st).sort((a, b) => a.st.last - b.st.last)[0];
 
@@ -186,7 +186,7 @@ export async function trainerLevel(lid) {
     <div class="crumb"><a href="#/trainer">التدريب</a><span class="sep">/</span><span>${LEVEL_AR[lid]}</span></div>
     <div class="page-head">
       <div class="kicker">${LEVEL_AR[lid]} · ${esc(L.name)}</div>
-      <h1 class="h2">اختار الجزء اللي بغيتي تدريب عليه</h1>
+      <h1 class="h2">اختر الجزء الذي تريد التدريب عليه</h1>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         ${L.written ? `<span class="chip">كتابي ${L.written} دقيقة</span>` : ''}
         ${L.oral ? `<span class="chip">شفوي ${L.oral} دقيقة</span>` : ''}
@@ -205,26 +205,26 @@ export async function trainerLevel(lid) {
           ${p.extra ? '<span class="chip chip-soon">إضافي</span>' : scoreChip(st)}
         </div>
         <div class="exam-meta" style="margin-top:.5rem">
-          <span class="chip">${poolOf(p).length} ${p.type === 'write' || p.type === 'speak' ? 'مهمة' : 'سؤال'} فالبانك</span>
+          <span class="chip">${poolOf(p).length} ${p.type === 'write' || p.type === 'speak' ? 'مهمة' : 'سؤال'} في البنك</span>
           <span class="chip">${paceLabel(p)}</span>
-          ${p.examItems ? `<span class="chip">فالامتحان ${p.examItems} سؤال</span>` : ''}
-          ${st ? `<span class="chip">${st.runs} دريل</span><span class="chip">أحسن ${Math.round(st.best)}%</span>` : ''}
+          ${p.examItems ? `<span class="chip">في الامتحان ${p.examItems} سؤال</span>` : ''}
+          ${st ? `<span class="chip">${st.runs} تدريب</span><span class="chip">أحسن ${Math.round(st.best)}%</span>` : ''}
         </div>
-        ${p.extra ? '<p class="tiny" style="margin:.45rem 0 0">A1 و A2 ماعندهمش Sprachbausteine فبنية telc الرسمية. هاد التمارين إضافة باش تقوي القواعد، وماشي جزء من الامتحان.</p>' : ''}
+        ${p.extra ? '<p class="tiny" style="margin:.45rem 0 0">A1 و A2 ليس فيهما Sprachbausteine في بنية telc الرسمية. وهذه التمارين إضافة لتقوية القواعد، وليست جزءاً من الامتحان.</p>' : ''}
         <div class="row" style="gap:.5rem;margin-top:.6rem;justify-content:flex-start;flex-wrap:wrap">
-          <a class="btn btn-sm btn-primary" href="#/trainer/${lid}/${p.id}">${st ? 'دريل جديد' : 'ابدا'} ${ICON.arrow}</a>
+          <a class="btn btn-sm btn-primary" href="#/trainer/${lid}/${p.id}">${st ? 'تدريب جديد' : 'ابدأ'} ${ICON.arrow}</a>
           ${st ? `<a class="btn btn-sm btn-ghost" href="#/trainer/${lid}/${p.id}/result">آخر نتيجة</a>` : ''}
         </div>
       </div>`).join('')}
     </div>
 
     <div class="card card-pad" style="margin-top:1rem">
-      <div class="h4">كيفاش كيخدم الدريل</div>
+      <div class="h4">كيف يعمل التدريب</div>
       <ul class="list-plain" style="margin-top:.5rem">
-        <li><span class="ic">1</span><span>كل دريل من 5 حتى 10 أسئلة (ولا 1 حتى 3 مهام فالكتابة والمحادثة)، مختارين عشوائيا من البانك.</span></li>
-        <li><span class="ic">2</span><span>كل سؤال عندو مؤقت بالإيقاع ديال الامتحان. منين يسالي الوقت ما كيتوقفش الدريل: غير كيتسجل بلي فات الوقت.</span></li>
-        <li><span class="ic">3</span><span>منين تجاوب، كيبان ليك الجواب الصحيح وعلاش، بالعربية، فديك اللحظة.</span></li>
-        <li><span class="ic">4</span><span>فالنهاية: نقطة الجزء، شنو فاتك، وأشمن جزء خاصو تدريب عندك.</span></li>
+        <li><span class="ic">1</span><span>كل تدريب من 5 إلى 10 أسئلة (أو 1 إلى 3 مهام في الكتابة والمحادثة)، مختارة عشوائياً من البنك.</span></li>
+        <li><span class="ic">2</span><span>كل سؤال له مؤقت بإيقاع الامتحان. وحين ينتهي الوقت لا يتوقف التدريب: يُسجَّل فقط أن الوقت قد فات.</span></li>
+        <li><span class="ic">3</span><span>حين تجيب، يظهر لك الجواب الصحيح وسببه، بالعربية، فديك اللحظة.</span></li>
+        <li><span class="ic">4</span><span>في النهاية: درجة الجزء، وما فاتك، وأي جزء يحتاج منك تدريباً.</span></li>
       </ul>
     </div>
   </div>`, {active: 'exam'});
@@ -236,7 +236,7 @@ export async function trainerLevel(lid) {
 export async function trainerRun(lid, pt) {
   const data = await D.trainer();
   const part = findPart(data, lid, pt);
-  if (!part) return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد الجزء</h1><a class="btn btn-navy" href="#/trainer">ارجع</a></div>`, {active: 'exam'});
+  if (!part) return shell(`<div class="page"><h1 class="h2">لم نجد هذا الجزء</h1><a class="btn btn-navy" href="#/trainer">ارجع</a></div>`, {active: 'exam'});
   const L = data.levels[lid];
   const saved = loadState();
   const resume = saved && saved.level === lid && saved.part === pt && saved.ids && saved.i < saved.ids.length;
@@ -286,18 +286,18 @@ function mountRun(el, ctx) {
       </div>
       <p class="small" style="margin:.4rem 0 .2rem">${esc(part.intro)}</p>
       <div class="exam-meta" style="margin-top:.4rem">
-        <span class="chip">${pool.length} ${part.type === 'write' || part.type === 'speak' ? 'مهمة' : 'سؤال'} فالبانك</span>
+        <span class="chip">${pool.length} ${part.type === 'write' || part.type === 'speak' ? 'مهمة' : 'سؤال'} في البنك</span>
         ${examPaceLine(part) ? `<span class="chip">${esc(examPaceLine(part))}</span>` : ''}
         ${lastSt ? `<span class="chip">آخر نتيجة ${Math.round(lastSt.last)}%</span>` : ''}
       </div>
       <hr class="divider">
-      <div class="h4">شحال من ${part.type === 'write' || part.type === 'speak' ? 'مهمة' : 'سؤال'} فهاد الدريل؟</div>
+      <div class="h4">كم من ${part.type === 'write' || part.type === 'speak' ? 'مهمة' : 'سؤال'} في هذا التدريب؟</div>
       <div class="row" style="gap:.4rem;margin-top:.5rem;flex-wrap:wrap">
         ${sizes.map(n => `<button class="btn btn-sm ${n === chosen ? 'btn-navy' : 'btn-ghost'}" data-size="${n}">${n}</button>`).join('')}
       </div>
-      <p class="tiny" style="margin-top:.6rem">الوقت كيمشي بالإيقاع ديال الامتحان (${paceLabel(part)}). منين يسالي، ما كيتوقفش الدريل: كمّل عادي وكيتسجل بلي فات الوقت.</p>
+      <p class="tiny" style="margin-top:.6rem">الوقت يمضي بإيقاع الامتحان (${paceLabel(part)}). وحين ينتهي لا يتوقف التدريب: أكمل عادياً ويُسجَّل أن الوقت قد فات.</p>
       <div class="row" style="gap:.5rem;margin-top:.8rem">
-        <button class="btn btn-primary" id="tr-go">ابدا الدريل ${ICON.arrow}</button>
+        <button class="btn btn-primary" id="tr-go">ابدأ التدريب ${ICON.arrow}</button>
         <a class="btn btn-ghost" href="#/trainer/${lid}">ارجع للأجزاء</a>
       </div>
     </div>`;
@@ -406,9 +406,9 @@ function mountRun(el, ctx) {
         }).join('')}
       </div>
       <div id="tr-fb">${answered ? feedbackHTML(it, a) : ''}</div>
-      <p class="tiny tr-over" id="tr-over" ${state.over[it.id] ? '' : 'hidden'}>الوقت المقترح لهاد السؤال سالا. كمّل عادي: التدريب ما كيوقفش وما كيحسبش رسوب.</p>
+      <p class="tiny tr-over" id="tr-over" ${state.over[it.id] ? '' : 'hidden'}>الوقت المقترح لهذا السؤال سالا. كمّل عادي: التدريب ما كيوقفش وما كيحسبش رسوب.</p>
       <div class="row" style="gap:.5rem;margin-top:.8rem;justify-content:flex-start;flex-wrap:wrap">
-        ${answered ? `<button class="btn btn-primary btn-sm" id="tr-next">${state.i + 1 < n ? 'التالي' : 'شوف النتيجة'} ${ICON.arrow}</button>` : `<button class="btn btn-ghost btn-sm" id="tr-skip">فوت بلا جواب</button>`}
+        ${answered ? `<button class="btn btn-primary btn-sm" id="tr-next">${state.i + 1 < n ? 'التالي' : 'شاهد النتيجة'} ${ICON.arrow}</button>` : `<button class="btn btn-ghost btn-sm" id="tr-skip">تجاوز بلا جواب</button>`}
       </div>
     </div>`;
   };
@@ -438,7 +438,7 @@ function mountRun(el, ctx) {
     if (foot) {
       const nb = document.createElement('button');
       nb.className = 'btn btn-primary btn-sm'; nb.id = 'tr-next';
-      nb.innerHTML = `${state.i + 1 < state.ids.length ? 'التالي' : 'شوف النتيجة'} ${ICON.arrow}`;
+      nb.innerHTML = `${state.i + 1 < state.ids.length ? 'التالي' : 'شاهد النتيجة'} ${ICON.arrow}`;
       nb.addEventListener('click', goNext);
       foot.replaceWith(nb);
     }
@@ -465,18 +465,18 @@ function mountRun(el, ctx) {
       ${isWrite ? `<textarea class="input tr-write" data-write="${it.id}" placeholder="اكتب هنا… (${it.points ? it.points + ' نقطة' : ''})">${esc(val)}</textarea>
         <div class="tiny" style="margin-top:.3rem">الكلمات: <b class="num" id="tr-wc">${words}</b></div>`
       : `<div class="listen-box" style="margin-top:.6rem"><button class="audio-btn" data-play-model="${it.id}" aria-label="اسمع النموذج">${ICON.speaker}</button>
-          <div class="txt">سجل راسك فالتيليفون، من بعد سمع النموذج وقارن.</div></div>`}
+          <div class="txt">سجّل صوتك في الهاتف، ثم استمع إلى النموذج وقارن.</div></div>`}
       ${shown ? `<div class="tr-model" style="margin-top:.7rem">
           <div class="tag">نموذج الجواب</div>
           <div class="de" style="white-space:pre-line;margin-top:.3rem">${esc(it.model)}</div>
           ${(it.checklist && it.checklist.length) ? `<hr class="divider">
-          <div class="row-between"><div class="h4">قيّم راسك</div><span class="tiny">غطيتي <b class="num" id="tr-self">${done}/${it.checklist.length}</b></span></div>
+          <div class="row-between"><div class="h4">قيّم نفسك</div><span class="tiny">غطّيت <b class="num" id="tr-self">${done}/${it.checklist.length}</b></span></div>
           <ul class="tr-checks">${it.checklist.map((c, i) => `<li><label><input type="checkbox" data-check="${i}" ${checks[i] ? 'checked' : ''}><span>${esc(c)}</span></label></li>`).join('')}</ul>` : ''}
         </div>`
-      : `<button class="btn btn-navy btn-sm" id="tr-reveal" style="margin-top:.6rem">شوف النموذج وقارن</button>`}
-      <p class="tiny tr-over" id="tr-over" ${state.over[it.id] ? '' : 'hidden'}>الوقت المقترح لهاد المهمة سالا. كمّل عادي: التدريب ما كيوقفش.</p>
+      : `<button class="btn btn-navy btn-sm" id="tr-reveal" style="margin-top:.6rem">شاهد النموذج وقارن</button>`}
+      <p class="tiny tr-over" id="tr-over" ${state.over[it.id] ? '' : 'hidden'}>الوقت المقترح لهذه المهمة سالا. كمّل عادي: التدريب ما كيوقفش.</p>
       <div class="row" style="gap:.5rem;margin-top:.8rem;justify-content:flex-start;flex-wrap:wrap">
-        ${shown ? `<button class="btn btn-primary btn-sm" id="tr-next">${state.i + 1 < n ? 'التالي' : 'شوف النتيجة'} ${ICON.arrow}</button>` : `<button class="btn btn-ghost btn-sm" id="tr-skip">فوت</button>`}
+        ${shown ? `<button class="btn btn-primary btn-sm" id="tr-next">${state.i + 1 < n ? 'التالي' : 'شاهد النتيجة'} ${ICON.arrow}</button>` : `<button class="btn btn-ghost btn-sm" id="tr-skip">تجاوز</button>`}
       </div>
     </div>`;
   };
@@ -501,7 +501,7 @@ function mountRun(el, ctx) {
 
   const restart = el.querySelector('#tr-restart');
   if (restart) restart.addEventListener('click', () => {
-    if (!confirm('واش بغيتي تبدا دريل جديد؟ هاد اللي فالمسار كيتلغى.')) return;
+    if (!confirm('هل تريد بدء تدريب جديد؟ ما هو جارٍ سيُلغى.')) return;
     if (tick) { clearInterval(tick); tick = null; }
     clearState(); state = null; restart.hidden = true; startCard();
   });
@@ -562,7 +562,7 @@ export async function trainerResult(lid, pt) {
   const data = await D.trainer();
   const part = findPart(data, lid, pt);
   const rec = lastRun(lid, pt);
-  if (!part || !rec) return shell(`<div class="page"><h1 class="h2">ما كاينش نتيجة</h1><a class="btn btn-navy" href="#/trainer/${lid}">ارجع</a></div>`, {active: 'exam'});
+  if (!part || !rec) return shell(`<div class="page"><h1 class="h2">لا توجد نتيجة</h1><a class="btn btn-navy" href="#/trainer/${lid}">ارجع</a></div>`, {active: 'exam'});
   const L = data.levels[lid];
   const pool = poolOf(part);
   const byId = id => pool.find(x => x.id === id);
@@ -589,15 +589,15 @@ export async function trainerResult(lid, pt) {
         · ${dateStr}
       </p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
-        <span class="chip ${rec.pct >= 75 ? 'chip-ok' : ''}">${rec.pct >= 75 ? 'مزيان، واصل' : rec.pct >= 50 ? 'متوسط، خاصو تدريب' : 'هاد الجزء خاصو خدمة'}</span>
+        <span class="chip ${rec.pct >= 75 ? 'chip-ok' : ''}">${rec.pct >= 75 ? 'جيد، واصل' : rec.pct >= 50 ? 'متوسط، خاصو تدريب' : 'هاد الجزء خاصو خدمة'}</span>
         <span class="chip">${rec.selfAssessed ? `${Math.max(1, Math.round(rec.seconds / Math.max(1, rec.n) / 60))} دقيقة للمهمة · الإيقاع ${Math.round(pace / 60)} دقايق` : `${avgSec} ثانية للسؤال · الإيقاع ${pace} ثانية`}</span>
-        ${rec.overCount ? `<span class="chip">${rec.overCount} ${rec.selfAssessed ? 'مهمة' : 'سؤال'} سالا وقتو</span>` : '<span class="chip">كلشي فالوقت</span>'}
+        ${rec.overCount ? `<span class="chip">${rec.overCount} ${rec.selfAssessed ? 'مهمة' : 'سؤال'} انتهى وقته</span>` : '<span class="chip">كل شيء في الوقت</span>'}
       </div>
     </div>
 
     <div class="card card-pad" style="margin-top:1rem">
       <div class="row-between" style="flex-wrap:wrap;gap:.4rem">
-        <div class="h4">شنو فاتك</div>
+        <div class="h4">ما فاتك</div>
         <span class="tiny">${missed.length ? `${missed.length} من ${rec.n}` : 'ولا واحد'}</span>
       </div>
       ${missed.length ? missed.map(m => {
@@ -605,7 +605,7 @@ export async function trainerResult(lid, pt) {
         if (rec.selfAssessed) {
           return `<div class="tr-miss">
             <div class="small" style="font-weight:600;color:var(--ink)">${esc(m.title || 'مهمة')}</div>
-            <div class="tiny">تصحيح ذاتي: ${m.self || 0}% من النقط اللي غطيتي. عاود قرا النموذج وقارن.</div>
+            <div class="tiny">تصحيح ذاتي: ${m.self || 0}% من النقاط التي غطّيتها. أعد قراءة النموذج وقارن.</div>
           </div>`;
         }
         return `<div class="tr-miss">
@@ -614,8 +614,8 @@ export async function trainerResult(lid, pt) {
             · الصحيح: <b style="color:var(--ok)"><bdi>${esc((it.opts || [])[it.a] || '')}</bdi></b></div>
           <div class="tiny" style="margin-top:.15rem">${esc(it.why || '')}</div>
         </div>`;
-      }).join('') : `<p class="small" style="margin:.4rem 0 0">بلا غلطة فهاد الدريل. زيد الطول ديال الدريل ولا بدل الجزء باش تبقى تحت الضغط.</p>`}
-      ${missed.length ? `<p class="tiny" style="margin:.6rem 0 0">الأسئلة اللي فاتوك كترجع فدريلات أخرى، حيت البانك كيتخلط فكل مرة.</p>` : ''}
+      }).join('') : `<p class="small" style="margin:.4rem 0 0">بلا خطأ في هذا التدريب. زد طول التدريب أو غيّر الجزء لتبقى تحت الضغط.</p>`}
+      ${missed.length ? `<p class="tiny" style="margin:.6rem 0 0">الأسئلة التي فاتتك تعود في تدريبات أخرى، لأن البنك يُخلط في كل مرة.</p>` : ''}
     </div>
 
     <div class="card card-pad" style="margin-top:1rem">
@@ -631,9 +631,9 @@ export async function trainerResult(lid, pt) {
             <span class="v num">${v === null ? '—' : v + '%'}</span></a>`;
         }).join('')}
       </div>
-      ${weakest && scoredHere >= 2 ? `<p class="small" style="margin:.7rem 0 0">أضعف جزء عندك فـ${LEVEL_AR[lid]} دابا هو <b>${esc(weakest.p.nameAr)}</b> بـ${Math.round(weakest.st.last)}%.${globalWeak ? ' وهو حتى أضعف جزء فكل المستويات.' : ''}</p>
-        <a class="btn btn-sm btn-primary" href="#/trainer/${lid}/${weakest.p.id}" style="margin-top:.6rem">دريل على ${esc(weakest.p.nameAr)}</a>`
-      : `<p class="small" style="margin:.7rem 0 0">دربتي حتى دابا غير ${scoredHere === 1 ? 'جزء واحد' : 'هاد الجزء'} فـ${LEVEL_AR[lid]}. دير دريل على جزء آخر باش تبان ليك المقارنة وأشمن جزء خاصو خدمة.</p>`}
+      ${weakest && scoredHere >= 2 ? `<p class="small" style="margin:.7rem 0 0">أضعف جزء عندك في ${LEVEL_AR[lid]} الآن هو <b>${esc(weakest.p.nameAr)}</b> بـ${Math.round(weakest.st.last)}%.${globalWeak ? ' وهو أيضاً أضعف جزء في كل المستويات.' : ''}</p>
+        <a class="btn btn-sm btn-primary" href="#/trainer/${lid}/${weakest.p.id}" style="margin-top:.6rem">تدريب على ${esc(weakest.p.nameAr)}</a>`
+      : `<p class="small" style="margin:.7rem 0 0">تدرّبت حتى الآن على ${scoredHere === 1 ? 'جزء واحد فقط' : 'هذا الجزء فقط'} في ${LEVEL_AR[lid]}. أنجز تدريباً على جزء آخر لتظهر لك المقارنة، ولتعرف أي جزء يحتاج عملاً.</p>`}
     </div>
 
     <div class="row" style="gap:.5rem;margin-top:1rem;flex-wrap:wrap">

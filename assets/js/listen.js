@@ -8,7 +8,7 @@ import {audioUrl,loadAudioManifest} from './core.js';
 /* ---------- pace ---------- */
 export const PACES=[
   {r:0.75,label:'مشيّ'},
-  {r:0.9,label:'شوية مشيّ'},
+  {r:0.9,label:'بطيء قليلاً'},
   {r:1,label:'عادي'},
   {r:1.15,label:'سريع'}
 ];
@@ -194,7 +194,7 @@ export function stopAudio(){
 export async function playItem(text,btn,rate){
   await loadAudioManifest();
   const url=audioUrl(text);
-  if(!url){toast('ما لقيناش الصوت ديال هاد الجملة.');return null;}
+  if(!url){toast('لم نجد صوت هذه الجملة.');return null;}
   stopAudio();
   const a=new Audio(url);
   a.playbackRate=rate||pace();

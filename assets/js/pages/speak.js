@@ -30,18 +30,18 @@ const MIC_ERR={
   NotReadableError:'busy',TrackStartError:'busy',AbortError:'busy'
 };
 const MSG={
-  insecure:{t:'التسجيل كيحتاج اتصال آمن',d:'هاد الصفحة محلولة بلا https، والمتصفح كيعطي الميكرو غير على https ولا localhost. الصوت الأصلي والكلمات كيخدمو عادي — غير التسجيل ما غاديش يخدم هنا.'},
-  unsupported:{t:'هاد المتصفح ما كيعطيش الميكرو للصفحات',d:'جرّب Chrome ولا Safari فآخر نسخة. وتقدر دابا تسمع الجملة وتقرا الكلمات.'},
-  norecorder:{t:'المتصفح ما كيدعمش التسجيل',d:'هاد النسخة ما فيهاش MediaRecorder. سمع الجملة وقرا الكلمات، ولا جرّب من متصفح آخر.'},
-  denied:{t:'الميكرو مسدود',d:'سديتي الإذن. من أيقونة القفل فجنب العنوان، سمح بالميكرو وعاود جرّب. الصوت الأصلي والكلمات كيخدمو بلا ميكرو.'},
-  nodevice:{t:'ما لقيناش ميكرو',d:'المتصفح ما شافش ميكرو فهاد الجهاز. وصّل واحد، ولا جرّب من التليفون.'},
+  insecure:{t:'التسجيل يحتاج اتصالاً آمناً',d:'هذه الصفحة مفتوحة بلا https، والمتصفح لا يمنح الميكروفون إلا على https أو localhost. الصوت الأصلي والكلمات يعملان عادياً — لكن التسجيل لن يعمل هنا.'},
+  unsupported:{t:'هذا المتصفح لا يمنح الميكروفون للصفحات',d:'جرّب Chrome أو Safari في آخر نسخة. ويمكنك الآن الاستماع إلى الجملة وقراءة الكلمات.'},
+  norecorder:{t:'المتصفح لا يدعم التسجيل',d:'هذه النسخة لا تحتوي MediaRecorder. استمع إلى الجملة واقرأ الكلمات، أو جرّب من متصفح آخر.'},
+  denied:{t:'الميكروفون مغلق',d:'رفضت الإذن. من أيقونة القفل بجانب العنوان، اسمح بالميكروفون وأعد المحاولة. الصوت الأصلي والكلمات يعملان بلا ميكروفون.'},
+  nodevice:{t:'لم نجد ميكروفوناً',d:'المتصفح لم يرَ ميكروفوناً في هذا الجهاز. وصّل واحداً، أو جرّب من الهاتف.'},
   busy:{t:'الميكرو مشغول',d:'شي تطبيق آخر كيستعمل الميكرو. سدّه وعاود جرّب.'},
-  silent:{t:'التسجيل فيه سكوت',d:'وصلنا تسجيل بلا صوت. تحقّق واش الميكرو ماشي مكتوم، قرّب شوية، وهضر بصوت عادي.'},
+  silent:{t:'التسجيل فيه صمت',d:'وصلنا تسجيل بلا صوت. تحقق من أن الميكروفون غير مكتوم، واقترب قليلاً، وتحدّث بصوت عادي.'},
   nospeech:{t:'المتصفح ما سمعش حتى كلمة',d:'التسجيل فيه صوت، ولكن التعرّف على الكلام ما لقا فيه حتى كلمة. عاود بالراحة، ولا قارن راسك بالصوت.'},
-  off:{t:'التعرّف على الكلام مطفي',d:'نتا اللي طفّيتيه، وهاكا كلشي كيبقى فالجهاز. سمع الأصلية والتسجيل ديالك وقارن — والكلمات اللي تحت هي اللي خاصك تركز عليها.'},
-  norec:{t:'المتصفح ما عندوش التعرّف على الكلام',d:'ما غانعطيوكش نقطة حيت ما قسناش. سمع الأصلية، سمع التسجيل ديالك، وقارن — والكلمات اللي تحت هي اللي خاصك تركز عليها.'},
-  neterr:{t:'التعرّف على الكلام ما وصلش',d:'المتصفح كيصيفط الصوت لخدمة التعرّف ديالو، وما وصلش ليها. التسجيل ديالك كاين — قارن راسك بالصوت.'},
-  recfail:{t:'التعرّف على الكلام توقّف',d:'ما قدرناش ناخدو النص. التسجيل ديالك كاين — قارن راسك بالصوت.'}
+  off:{t:'التعرّف على الكلام مغلق',d:'أنت من أغلقه، وهكذا يبقى كل شيء في الجهاز. استمع إلى الأصل وإلى تسجيلك وقارن — والكلمات أدناه هي التي يجب أن تركّز عليها.'},
+  norec:{t:'المتصفح لا يدعم التعرّف على الكلام',d:'لن نمنحك نقطة لأننا لم نقس. استمع إلى الأصل، ثم إلى تسجيلك، وقارن — والكلمات أدناه هي التي يجب أن تركّز عليها.'},
+  neterr:{t:'التعرّف على الكلام لم يتصل',d:'يرسل المتصفح الصوت إلى خدمة التعرّف الخاصة به، ولم تصل. تسجيلك موجود — قارن نفسك بالصوت.'},
+  recfail:{t:'التعرّف على الكلام توقف',d:'لم نتمكن من أخذ النص. تسجيلك موجود — قارن نفسك بالصوت.'}
 };
 const msg=k=>MSG[k]||MSG.recfail;
 
@@ -51,7 +51,7 @@ function stopRef(){if(ref){try{ref.pause();}catch(e){}ref=null;}}
 async function playRef(text,btn,rate=1){
   await loadAudioManifest();
   const url=audioUrl(text);
-  if(!url){toast('ما لقيناش الصوت ديال هاد الجملة.');return null;}
+  if(!url){toast('لم نجد صوت هذه الجملة.');return null;}
   stopRef();
   const a=new Audio(url);a.playbackRate=rate;
   if(btn)btn.classList.add('playing');
@@ -194,12 +194,12 @@ const recReason=r=>r==='nospeech'?'nospeech':(r&&r!=='off'&&r!=='start')?'neterr
 /* ---------- shared bits ---------- */
 const lvLabel=SPK.levelLabel;
 const SRC_AR={dlg:'من حوار',gra:'من القاعدة',vex:'من المفردات'};
-const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل كيبقى فالجهاز: ألمانيتي ما كترفع حتى حاجة.</span></div>`;
+const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع شيئاً.</span></div>`;
 const recLine=()=>{
   const has=!!SR();
-  if(!has)return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام ما كاينش فهاد المتصفح، إدن غادي تقارن راسك بالصوت — بلا نقطة مزوّرة.</span></div>`;
-  if(!SPK.recEnabled())return `<div class="sp-note">${ICON.ear}<span>طفتي التعرّف على الكلام. كلشي غادي يبقى فالجهاز، والتقييم ديالك نتا اللي كتديرو.</span></div>`;
-  return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام كيديرو المتصفح (Chrome كيصيفط الصوت لخدمة Google). التسجيل ديالك ما كيتصيفطش من عند ألمانيتي.</span></div>`;
+  if(!has)return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام غير متوفر في هذا المتصفح، إذن ستقارن نفسك بالصوت — بلا نقطة مزيفة.</span></div>`;
+  if(!SPK.recEnabled())return `<div class="sp-note">${ICON.ear}<span>أغلقتَ التعرّف على الكلام. كل شيء سيبقى في الجهاز، والتقييم تقوم به أنت.</span></div>`;
+  return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام يقوم به المتصفح (Chrome يرسل الصوت إلى خدمة Google). وتسجيلك لا يُرسَل من عند ألمانيتي.</span></div>`;
 };
 const scoreChip=s=>s===null||s===undefined?'<span class="chip">بلا نقطة</span>'
   :`<span class="chip ${s>=85?'chip-ok':(s>=60?'chip-gold':'chip-err')}">${s}%</span>`;
@@ -207,13 +207,13 @@ const scoreChip=s=>s===null||s===undefined?'<span class="chip">بلا نقطة</
 /* The choice, asked once per device before recognition can ever run. */
 function consentCard(){
   return `<div class="card card-pad sp-consent" id="sp-consent" style="margin-top:1rem">
-    <div class="h4">قبل ما تبدا: واش المتصفح يسمعك؟</div>
-    <p class="small" style="margin:.35rem 0 0">إلا شعّلتي التعرّف على الكلام، المتصفح (Chrome) كيصيفط الصوت لخدمة Google باش يقارن نطقك بالجملة. إلا طفّيتيه، كلشي كيبقى فالجهاز والتقييم كتديرو نتا.</p>
+    <div class="h4">قبل أن تبدأ: هل يسمعك المتصفح؟</div>
+    <p class="small" style="margin:.35rem 0 0">إذا شغّلت التعرّف على الكلام، يرسل المتصفح (Chrome) الصوت إلى خدمة Google لمقارنة نطقك بالجملة. وإذا أغلقتَه، يبقى كل شيء في الجهاز والتقييم تقوم به أنت.</p>
     <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.7rem">
       <button class="btn btn-primary btn-sm" data-consent="on">شعّل التعرّف</button>
       <button class="btn btn-ghost btn-sm" data-consent="off">خليه مطفي</button>
     </div>
-    <p class="tiny" style="margin:.5rem 0 0">الاختيار كيتسجل فهاد الجهاز، وكتقدر تبدلو من بعد.</p>
+    <p class="tiny" style="margin:.5rem 0 0">الاختيار يُسجَّل في هذا الجهاز، ويمكنك تغييره بعد ذلك.</p>
   </div>`;
 }
 function statusCard(){
@@ -222,7 +222,7 @@ function statusCard(){
     <div class="row-between">
       <div class="h4">التعرّف على الكلام</div>
       <button class="btn btn-sm ${has&&SPK.recEnabled()?'btn-ghost':'btn-soft'}" data-rec-toggle ${has?'':'disabled'}>
-        ${has?(SPK.recEnabled()?'طفي':'شعّل'):'ما كاينش'}
+        ${has?(SPK.recEnabled()?'أغلق':'شغّل'):'غير متوفر'}
       </button>
     </div>
     ${recLine()}
@@ -241,11 +241,11 @@ export async function speakIndex(){
   const html=shell(`<div class="page">
     <div class="page-head">
       <div class="kicker">النطق</div>
-      <h1 class="h2">قولها بصوتك، وشوف شحال قربتي</h1>
-      <p class="lead" style="margin:0">سمع الجملة بصوت ألماني حقيقي، عاودها بالميكرو ديالك، ومن بعد شوف كل كلمة — اللي وقعات واللي فاتت. الكلمات اللي كتغلط فيها كترجع ليك.</p>
+      <h1 class="h2">قلها بصوتك، وانظر كم اقتربت</h1>
+      <p class="lead" style="margin:0">استمع إلى الجملة بصوت ألماني حقيقي، أعدها بالميكروفون، ثم انظر كل كلمة — التي نطقتها والتي فاتتك. والكلمات التي تخطئ فيها تعود إليك.</p>
     </div>
 
-    ${err?`<div class="sp-state err"><b>ما قدرناش نحمّلو لائحة الجمل</b><span>${esc(err)} — تحقّق من الإنترنت وعاود. باقي الصفحات كيخدمو عادي.</span></div>`:''}
+    ${err?`<div class="sp-state err"><b>لم نتمكن من تحميل لائحة الجمل</b><span>${esc(err)} — تحقق من الإنترنت وأعد المحاولة. وبقية الصفحات تعمل عادياً.</span></div>`:''}
 
     <div class="hero-app">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
@@ -258,7 +258,7 @@ export async function speakIndex(){
         </div>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><b class="num">${c.sent}</b><span>جملة فهاد المستوى</span></div>
+        <div class="hero-stat"><b class="num">${c.sent}</b><span>جملة في هذا المستوى</span></div>
         <div class="hero-stat"><b class="num">${sp.sentences}</b><span>جملة جرّبتيها</span></div>
         <div class="hero-stat"><b class="num">${sp.avg===null?'—':sp.avg+'%'}</b><span>متوسط النتيجة</span></div>
         <div class="hero-stat"><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أحسن نتيجة</span></div>
@@ -274,12 +274,12 @@ export async function speakIndex(){
       <div class="sp-chips" data-lv>
         ${SPK.LEVELS.map(x=>`<button type="button" data-set-lv="${x.id}" class="${x.id===lv?'on':''}">${x.name}</button>`).join('')}
       </div>
-      <p class="tiny" style="margin:.6rem 0 0">الجمل كلها من الدروس ديالك: أمثلة المفردات، أمثلة القاعدة، وحوارات الدروس — بصوتها المسجل.</p>
+      <p class="tiny" style="margin:.6rem 0 0">الجمل كلها من دروسك: أمثلة المفردات، وأمثلة القاعدة، وحوارات الدروس — بصوتها المسجّل.</p>
     </div>
 
 
     ${sp.recent.length?`<div class="card card-pad" style="margin-top:1rem">
-      <div class="row-between"><div class="h4">آخر المحاولات</div><a class="btn btn-sm btn-ghost" href="#/me">فالتقدم</a></div>
+      <div class="row-between"><div class="h4">آخر المحاولات</div><a class="btn btn-sm btn-ghost" href="#/me">في التقدم</a></div>
       <div class="sp-hist">
         ${sp.recent.map(h=>`<div class="sp-hist-row">
           <span class="de">${esc(h.de)}</span>
@@ -292,11 +292,11 @@ export async function speakIndex(){
     <div class="card card-pad" style="margin-top:1rem">
       <div class="h4">كلمات كتغلط فيها</div>
       ${sp.weak.length?`<div class="sp-weak">${sp.weak.map(w=>`<span class="chip chip-err de">${esc(w.w)}<b class="sp-num">×${w.miss}</b></span>`).join('')}</div>
-        <p class="tiny" style="margin:.6rem 0 0">هادو الكلمات اللي فاتوك كثر من اللي وقعتي فيهم. الجلسة الجاية كتبدا بيهم.</p>`
-      :`<p class="small" style="margin:.35rem 0 0">مازال ما تجمعات شي كلمات ناقصة. سجّل شي جملة، وغادي تبان هنا بالضبط شنو خاصك تعاود.</p>`}
+        <p class="tiny" style="margin:.6rem 0 0">هذه الكلمات فاتتك أكثر مما نطقت. والجلسة التالية تبدأ بها.</p>`
+      :`<p class="small" style="margin:.35rem 0 0">لم تُجمع بعد أي كلمات ناقصة. سجّل جملة، وستظهر هنا بالضبط ما يجب أن تعيده.</p>`}
     </div>
 
-    <p class="tiny" style="margin-top:1rem">كلشي كيخدم بلا إنترنت غير التعرّف على الكلام. فكل درس كاين زر «تمرّن على النطق» كيجيب جمل الدرس بوحدهم.</p>
+    <p class="tiny" style="margin-top:1rem">كل شيء يعمل بلا إنترنت إلا التعرّف على الكلام. وفي كل درس زر «تمرّن على النطق» يجلب جمل الدرس وحدها.</p>
   </div>`,{active:'speak'});
   return {html,mount:el=>mountSpeakIndex(el)};
 }
@@ -313,7 +313,7 @@ export function mountSpeakIndex(el){
     const card=el.querySelector('#sp-consent');
     if(card)card.outerHTML=statusCard();
     bindToggle(el);
-    toast(on?'التعرّف مشعّل — المتصفح كيصيفط الصوت لخدمة التعرّف':'التعرّف مطفي — كلشي كيبقى فالجهاز');
+    toast(on?'التعرّف مشغّل — المتصفح يرسل الصوت إلى خدمة التعرّف':'التعرّف مغلق — كل شيء يبقى في الجهاز');
   }));
   bindToggle(el);
 }
@@ -327,7 +327,7 @@ function bindToggle(el){
     t.className='btn btn-sm '+(on?'btn-ghost':'btn-soft');
     const note=el.querySelector('.sp-note');
     if(note)note.outerHTML=recLine();
-    toast(on?'التعرّف على الكلام مشعّل':'التعرّف على الكلام مطفي — كلشي كيبقى فالجهاز');
+    toast(on?'التعرّف على الكلام مشغّل':'التعرّف على الكلام مغلق — كل شيء يبقى في الجهاز');
   });
 }
 
@@ -362,12 +362,12 @@ function sessionHtml({title,sub,back,backLabel,here='النطق',count}){
 export async function speakRun(){
   let idx=null;
   try{idx=await SPK.ready();}
-  catch(e){return errPage('ما قدرناش نحمّلو الجمل','تحقّق من الإنترنت وعاود. باقي المنصة كتخدم عادي.');}
+  catch(e){return errPage('لم نتمكن من تحميل الجمل','تحقق من الإنترنت وأعد المحاولة. باقي المنصة كتخدم عادي.');}
   const lv=SPK.level();
   const items=SPK.buildSession(SPK.pool(idx,lv),{n:SPK.SESSION});
-  if(!items.length)return errPage('ما كايناش جمل فهاد المستوى','بدّل المستوى ولا اختار «كلشي» باش تبدا.');
+  if(!items.length)return errPage('لا توجد جمل في هذا المستوى','غيّر المستوى أو اختر «كل شيء» لتبدأ.');
   const html=sessionHtml({title:'جلسة نطق · '+lvLabel(lv),
-    sub:'سمع الجملة، عاودها بصوتك، وشوف كل كلمة. ما كاينش وقت — خود راحتك.',
+    sub:'استمع إلى الجملة، أعدها بصوتك، وانظر كل كلمة. لا وقت — خذ راحتك.',
     back:'#/speak',backLabel:'النطق',here:'جلسة',count:items.length});
   return {html:shell(html,{active:'speak'}),mount:el=>mountSession(el,items)};
 }
@@ -381,14 +381,14 @@ export async function speakLesson(lessonId){
     const l=(m.lessons||[]).find(x=>x.id===lessonId);
     if(l){les=l;mod=m;break;}
   }
-  if(!les)return errPage('ما لقيناش هاد الدرس','يمكن الرابط قديم. ارجع للمسار واختار الدرس من جديد.');
+  if(!les)return errPage('لم نجد هذا الدرس','قد يكون الرابط قديماً. ارجع إلى المسار واختر الدرس من جديد.');
   const items=SPK.lessonPool(idx,lessonId).slice(0,10);
-  if(!items.length)return emptyPage('هاد الدرس ما عندوش جمل بصوت',
-    'الدروس اللي فيهم حوارات وأمثلة بصوتها هي اللي كتعطي جمل للنطق. جرّب جلسة من المستوى كامل.',
+  if(!items.length)return emptyPage('هذا الدرس ليس فيه جمل بصوت',
+    'الدروس التي فيها حوارات وأمثلة بصوتها هي التي تعطي جملاً للنطق. جرّب جلسة من المستوى كامل.',
     `<a class="btn btn-primary" href="#/speak/run">جلسة ${lvLabel(SPK.level())}</a>`);
   const lv=String(mod.level||'').toUpperCase();
   const html=sessionHtml({title:'نطق · '+les.title,
-    sub:`${items.length} جمل من هاد الدرس (${lv}) — الحوار والأمثلة، بصوتها المسجل.`,
+    sub:`${items.length} جمل من هذا الدرس (${lv}) — الحوار والأمثلة، بصوتها المسجل.`,
     back:'#/lesson/'+lessonId,backLabel:'الدرس',here:'النطق',count:items.length});
   return {html:shell(html,{active:'speak'}),mount:el=>mountSession(el,items)};
 }
@@ -438,7 +438,7 @@ function mountSession(el,items){
     progress();
     stage.querySelector('#sp-play').addEventListener('click',async()=>{
       const a=await playRef(it.de,stage.querySelector('#sp-play'),1);
-      if(a)stage.querySelector('#sp-hint').textContent='دابا سجّل بصوتك — بلا ما تستعجل.';
+      if(a)stage.querySelector('#sp-hint').textContent='الآن سجّل صوتك — بلا استعجال.';
     });
     stage.querySelector('#sp-slow').addEventListener('click',()=>playRef(it.de,null,.7));
     drawZone();
@@ -464,13 +464,13 @@ function mountSession(el,items){
   const drawChoice=()=>{
     const zone=stage.querySelector('#sp-zone');
     zone.innerHTML=`<div class="sp-consent">
-      <div class="sp-consent-t">قبل ما تسجّل: واش المتصفح يسمعك؟</div>
-      <p>إلا شعّلتي التعرّف على الكلام، المتصفح (Chrome) كيصيفط الصوت لخدمة Google باش يقارن نطقك بالجملة. إلا طفّيتيه، كلشي كيبقى فالجهاز والتقييم كتديرو نتا.</p>
+      <div class="sp-consent-t">قبل أن تسجّل: هل يسمعك المتصفح؟</div>
+      <p>إذا شغّلت التعرّف على الكلام، يرسل المتصفح (Chrome) الصوت إلى خدمة Google لمقارنة نطقك بالجملة. وإذا أغلقتَه، يبقى كل شيء في الجهاز والتقييم تقوم به أنت.</p>
       <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.7rem">
         <button class="btn btn-primary btn-sm" data-consent="on">شعّل التعرّف</button>
         <button class="btn btn-ghost btn-sm" data-consent="off">خليه مطفي</button>
       </div>
-      <p class="tiny" style="margin:.5rem 0 0">الاختيار كيتسجل فهاد الجهاز، وكتقدر تبدلو من صفحة النطق.</p>
+      <p class="tiny" style="margin:.5rem 0 0">الاختيار يُسجَّل في هذا الجهاز، ويمكنك تغييره من صفحة النطق.</p>
     </div>`;
     zone.querySelectorAll('[data-consent]').forEach(b=>b.addEventListener('click',()=>{
       SPK.setRec(b.dataset.consent==='on');
@@ -523,7 +523,7 @@ function mountSession(el,items){
           <div class="sp-live" id="sp-live">كيسمع…</div>
         </div>
       </div>
-      <div class="sp-rec-hint">هضر بصوت عادي. اضغط ✓ باش تحبس.</div>
+      <div class="sp-rec-hint">تحدّث بصوت عادي. اضغط ✓ لتتوقف.</div>
     </div>`;
     zone.querySelector('#sp-stop').addEventListener('click',()=>stopRec(false));
     if(st.timer)clearInterval(st.timer);
@@ -605,35 +605,35 @@ function mountSession(el,items){
       </div>
 
       <div class="sp-block">
-        <div class="sp-lbl">اللي سمعو المتصفح</div>
+        <div class="sp-lbl">ما سمعه المتصفح</div>
         <div class="sp-marked de" dir="ltr">${m.typedWords.length
           ? m.typedWords.map(w=>`<span class="w ${w.hit?'hit':(w.gap?'gap':'extra')}">${esc(w.w)}</span>`).join(' ')
           : '<span class="w gap">—</span>'}</div>
       </div>
 
       ${m.missedWords.length?`<div class="sp-block">
-        <div class="sp-lbl">الكلمات اللي فاتت (${m.missedWords.length})</div>
+        <div class="sp-lbl">الكلمات التي فاتت (${m.missedWords.length})</div>
         <div class="sp-words">${m.missedWords.map(w=>`<span class="chip chip-err de">${esc(w)}</span>`).join('')}</div>
         ${pairs.length?`<ul class="sp-pairs">${pairs.slice(0,4).map(p=>`<li>سمعوها <b class="de">${esc(p.heard)}</b> — والأصل <b class="de">${esc(p.target)}</b></li>`).join('')}</ul>`:''}
       </div>`:`<div class="sp-block"><div class="sp-oknote">${ICON.check} كل كلمة وقعات</div></div>`}
 
       ${fix?`<div class="sp-fix">
         <span class="sp-fix-w de">${esc(fix.word)}</span>
-        <span>${esc(fix.tip||'عاود هاد الكلمة وحدها بالراحة، ومن بعد دخلها فالجملة.')}</span>
+        <span>${esc(fix.tip||'أعد هذه الكلمة وحدها على راحتك، ثم أدخلها في الجملة.')}</span>
       </div>`:''}
 
       <div class="sp-players">
         <button class="btn btn-sm btn-ghost" id="sp-ref">${ICON.speaker} الأصلية</button>
         <button class="btn btn-sm btn-ghost" id="sp-ref-slow">×0.7</button>
-        <span class="sp-mine-lbl">التسجيل ديالك</span>
+        <span class="sp-mine-lbl">تسجيلك</span>
         <audio class="sp-audio" id="sp-mine" controls preload="metadata" src="${take.url}"></audio>
       </div>
 
       <div class="sp-actions">
         <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} عاود سجّل</button>
-        <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شوف الخلاصة':'الجملة الجاية'} ${ICON.arrow}</button>
+        <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شاهد الخلاصة':'الجملة التالية'} ${ICON.arrow}</button>
       </div>
-      <p class="tiny sp-fine">النقطة من مقارنة الكلمات اللي سمعها المتصفح مع الجملة — ماشي قياس صوتي دقيق. كلمة ممكن تبان «فاتت» وهي غير مسموعة بطريقة مختلفة.</p>
+      <p class="tiny sp-fine">النقطة من مقارنة الكلمات التي سمعها المتصفح مع الجملة — وليست قياساً صوتياً دقيقاً. وقد تظهر كلمة «فاتت» وهي غير مسموعة بطريقة مختلفة.</p>
     </div>`;
     wire(it,take,{});
   };
@@ -648,37 +648,37 @@ function mountSession(el,items){
     out.innerHTML=`<div class="sp-result">
       <div class="sp-state ${kind}">
         <b>${esc(msg(reason).t)}</b><span>${esc(msg(reason).d)}</span>
-        ${opt.auto?'<span class="sp-sub">حبسنا التسجيل بوحدنا حيت طال.</span>':''}
+        ${opt.auto?'<span class="sp-sub">أوقفنا التسجيل تلقائياً لأنه طال.</span>':''}
       </div>
 
       <div class="sp-block">
-        <div class="sp-lbl">سمع الأصلية، ومن بعد التسجيل ديالك</div>
+        <div class="sp-lbl">سمع الأصلية، ومن بعد تسجيلك</div>
         <div class="sp-players">
           <button class="btn btn-sm btn-ghost" id="sp-ref">${ICON.speaker} الأصلية</button>
           <button class="btn btn-sm btn-ghost" id="sp-ref-slow">×0.7</button>
         </div>
-        ${take&&take.url?`<div class="sp-mine"><span class="sp-mine-lbl">التسجيل ديالك</span>
+        ${take&&take.url?`<div class="sp-mine"><span class="sp-mine-lbl">تسجيلك</span>
           <audio class="sp-audio" id="sp-mine" controls preload="metadata" src="${take.url}"></audio></div>`:''}
       </div>
 
       <div class="sp-block">
-        <div class="sp-lbl">الكلمات اللي خاصك تسمع</div>
+        <div class="sp-lbl">الكلمات التي يجب أن تسمعها</div>
         <div class="sp-words">${words.map(w=>`<span class="chip ${(SPK.tipsFor(w)||[]).length?'chip-gold':''} de">${esc(w)}</span>`).join('')}</div>
         ${tricky.length?`<ul class="sp-tips">${tricky.slice(0,4).map(x=>`<li><b class="de">${esc(x.w)}</b><span>${esc(x.tip)}</span></li>`).join('')}</ul>`:''}
       </div>
 
       <div class="sp-selfq">
-        <div class="sp-lbl">قارن نتا: واش نطقتها بحال الأصل؟</div>
+        <div class="sp-lbl">قارن أنت: هل نطقتها مثل الأصل؟</div>
         <div class="row" style="gap:.5rem;flex-wrap:wrap">
           <button class="btn btn-ghost btn-sm" data-self="ok">${ICON.check} بانت ليا مزيانة</button>
           <button class="btn btn-ghost btn-sm" data-self="retry">باقي خاصني نعاود</button>
         </div>
-        <p class="tiny">ما غانعطيوكش نقطة حيت ما قسناش. التقييم هنا ديالك نتا، وكتسجلو باش تشوف التقدم فالتقدم ديالك.</p>
+        <p class="tiny">لن نمنحك نقطة لأننا لم نقس. التقييم هنا لك أنت، وتُسجّله لترى التقدم في صفحتك.</p>
       </div>
 
       <div class="sp-actions">
         <button class="btn btn-ghost btn-sm" id="sp-again">${ICON.replay} عاود سجّل</button>
-        <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شوف الخلاصة':'الجملة الجاية'} ${ICON.arrow}</button>
+        <button class="btn btn-primary" id="sp-next">${st.i>=items.length-1?'شاهد الخلاصة':'الجملة التالية'} ${ICON.arrow}</button>
       </div>
     </div>`;
     let committed=false;
@@ -692,7 +692,7 @@ function mountSession(el,items){
     out.querySelectorAll('[data-self]').forEach(b=>b.addEventListener('click',()=>{
       commit(b.dataset.self);
       out.querySelectorAll('[data-self]').forEach(x=>x.classList.toggle('on',x===b));
-      toast(b.dataset.self==='ok'?'تسجلت: بانت ليا مزيانة':'تسجلت: باقي خاصك تعاود');
+      toast(b.dataset.self==='ok'?'سُجّل: بدت لي جيدة':'سُجّل: ما زلت تحتاج إعادة');
     }));
     wire(it,take,{beforeNext:()=>commit('')});
   };
@@ -735,9 +735,9 @@ function mountSession(el,items){
     stage.innerHTML=`<div class="sp-card sp-summary">
       <div class="sp-meta"><span class="chip">${st.out.length} محاولة</span><span class="chip">${scored.length} مصححة</span></div>
       <div class="sp-big">${avg===null?'<span class="de">—</span>':`<span class="num">${avg}</span><small>%</small>`}</div>
-      <div class="sp-sub">${avg===null?'هاد الجلسة كانت بلا نقطة (مقارنة ذاتية). واخا هاكا، المحاولات تسجلو.':(avg>=85?'نطق نقي. كمّل للجمل الأطول.':'شوف الكلمات اللي تحت، وعاود الجلسة بيهم.')}</div>
+      <div class="sp-sub">${avg===null?'هذه الجلسة كانت بلا نقطة (مقارنة ذاتية). ومع ذلك، سُجّلت المحاولات.':(avg>=85?'نطق نقي. أكمل إلى الجمل الأطول.':'انظر الكلمات أدناه، وأعد الجلسة بها.')}</div>
       <div class="sp-stats">
-        <div><b class="num">${st.out.length}</b><span>جمل فالجلسة</span></div>
+        <div><b class="num">${st.out.length}</b><span>جمل في الجلسة</span></div>
         <div><b class="num">${sp.avg===null?'—':sp.avg+'%'}</b><span>متوسطك كامل</span></div>
         <div><b class="num">${sp.scored?sp.best+'%':'—'}</b><span>أحسن نتيجة</span></div>
       </div>

@@ -7,7 +7,7 @@ const art=w=>{const m=/^(der|die|das)\s/.exec(w||'');return m?`<span class="art 
 const bare=w=>(w||'').replace(/^(der|die|das)\s+/,'');
 
 const SECTIONS=[
-  {id:'s1',n:'01',t:'شنو غادي تتعلم'},
+  {id:'s1',n:'01',t:'ما الذي ستتعلمه'},
   {id:'s2',n:'02',t:'المفردات'},
   {id:'s3',n:'03',t:'القاعدة'},
   {id:'s4',n:'04',t:'الحوار'},
@@ -21,7 +21,7 @@ function exBlock(x,i){
     return `<div class="ex" data-ex="${i}" data-type="${x.type}" data-a="${x.a}">
       <div class="q-num">${x.type==='listen'?'سمع':'سؤال'} ${n}</div>
       <div class="ex-q">${mix(esc(x.q))}</div>
-      ${x.type==='listen'?`<div class="listen-box"><button class="audio-btn" data-say="${esc(x.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط باش تسمع الجملة، وتقدر تعاود.</div></div>`:''}
+      ${x.type==='listen'?`<div class="listen-box"><button class="audio-btn" data-say="${esc(x.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط لتسمع الجملة، ويمكنك الإعادة.</div></div>`:''}
       <div class="ex-opts">${x.opts.map((o,j)=>`<button class="opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
       <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
     </div>`;
@@ -65,7 +65,7 @@ export default async function lessonPage(id){
   }
   const data=await D.lessons(mod.id);
   les=data.lessons.find(l=>l.id===id);
-  if(!les)return shell(`<div class="page"><h1 class="h2">ما لقيناش هاد الدرس</h1><a class="btn btn-navy" href="#/learn">ارجع للمسار</a></div>`,{active:'learn'});
+  if(!les)return shell(`<div class="page"><h1 class="h2">لم نجد هذا الدرس</h1><a class="btn btn-navy" href="#/learn">ارجع للمسار</a></div>`,{active:'learn'});
   const idx=mod.lessons.findIndex(l=>l.id===id);
   const next=mod.lessons[idx+1]?{mod,lesson:mod.lessons[idx+1]}:null;
   const prev=idx>0?mod.lessons[idx-1]:null;
@@ -90,7 +90,7 @@ export default async function lessonPage(id){
 
   <article class="lesson-wrap">
     <aside class="lesson-toc" aria-label="أقسام الدرس">
-      <div class="toc-t">في هاد الدرس</div>
+      <div class="toc-t">في هذا الدرس</div>
       <ol>${SECTIONS.map(s=>`<li><a href="#${s.id}" data-scroll="#${s.id}" data-toc="${s.id}"><span class="num">${s.n}</span>${s.t}</a></li>`).join('')}</ol>
     </aside>
 
@@ -104,12 +104,12 @@ export default async function lessonPage(id){
           <span>${les.minutes} دقيقة</span><span class="dot"></span>
           <span>${les.vocab.length} كلمة</span><span class="dot"></span>
           <span>${total} تمرين</span>
-          ${done?`<span class="chip chip-ok">✓ مكمّل — عاود منين بغيت</span>`:''}
+          ${done?`<span class="chip chip-ok">✓ مكتمل — أعد من حيث تشاء</span>`:''}
         </div>
       </header>
 
       <section class="block" id="s1">
-        <div class="block-h"><span class="n">01</span><h2>شنو غادي تتعلم</h2></div>
+        <div class="block-h"><span class="n">01</span><h2>ما الذي ستتعلمه</h2></div>
         <ul class="goals">${les.goals.map(g=>`<li>${mix(esc(g))}</li>`).join('')}</ul>
       </section>
 
@@ -177,7 +177,7 @@ export default async function lessonPage(id){
         <div class="quiz-foot">
           <div class="row" style="gap:.85rem">
             <div class="score-ring" id="ring" style="--p:0"><span id="ringtxt">0%</span></div>
-            <div><div class="h4">النتيجة ديالك</div><div class="tiny" id="scoretxt">جاوب على التمارين باش تشوف النتيجة</div></div>
+            <div><div class="h4">نتيجتك</div><div class="tiny" id="scoretxt">أجب على التمارين لترى النتيجة</div></div>
           </div>
           <button class="btn btn-primary" id="finishBtn">${done?'سجّل مراجعة':'أنهِ الدرس'} ${ICON.arrow}</button>
         </div>
@@ -204,7 +204,7 @@ function mountLesson(el,les,total,next){
     const pct=n?Math.round(state.correct/n*100):0;
     el.querySelector('#ring').style.setProperty('--p',pct);
     el.querySelector('#ringtxt').textContent=pct+'%';
-    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${n} صحيح`:'جاوب على التمارين باش تشوف النتيجة';
+    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${n} صحيح`:'أجب على التمارين لترى النتيجة';
   };
   const mark=(box,ok,chosen)=>{
     if(box.dataset.done)return;
@@ -266,7 +266,7 @@ function mountLesson(el,les,total,next){
   el.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{
     const de=b.dataset.card;
     if(hasCard(de)){removeCard(keyOf(de));b.classList.remove('on');b.innerHTML=ICON.plus;toast('تحيدت من البطاقات');}
-    else{addCard({de,ar:b.dataset.ar,pl:b.dataset.pl});b.classList.add('on');b.innerHTML=ICON.check;toast('تزادت فالبطاقات');}
+    else{addCard({de,ar:b.dataset.ar,pl:b.dataset.pl});b.classList.add('on');b.innerHTML=ICON.check;toast('أُضيفت إلى البطاقات');}
   }));
 
   /* ---- dialogue: play the whole scene, highlight the line being spoken ---- */
@@ -327,8 +327,8 @@ function mountLesson(el,les,total,next){
     box.hidden=false;
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
-        <div><div class="h4" style="color:#F8F6EF">${pct>=80?'مزيان بزاف!':'مكمّل، ولكن باقي خاصك تمرين'}</div>
-        <p style="margin:.2rem 0 0">${state.correct} من ${n} صحيح (${pct}%). ${pct<80?'عاود التمارين اللي غلطتي فيهم، ولا استعمل البطاقات على الكلمات الجديدة.':'دوز للدرس الجاي، ولا راجع البطاقات.'}</p></div>
+        <div><div class="h4" style="color:#F8F6EF">${pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً'}</div>
+        <p style="margin:.2rem 0 0">${state.correct} من ${n} صحيح (${pct}%). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}
           <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F7F4EC;border-color:rgba(247,244,236,.3)">البطاقات</a>

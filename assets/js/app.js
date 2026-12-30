@@ -149,7 +149,7 @@ document.addEventListener('click',async e=>{
   const th=e.target.closest('[data-theme-toggle]');
   if(th){toggleTheme();render();return;}
   const rev=e.target.closest('[data-reveal]');
-  if(rev){const row=rev.closest('.demo-row');row.classList.toggle('open');rev.textContent=row.classList.contains('open')?'خفي':'الترجمة';return;}
+  if(rev){const row=rev.closest('.demo-row');row.classList.toggle('open');rev.textContent=row.classList.contains('open')?'إخفاء':'الترجمة';return;}
   const ar=e.target.closest('[data-toggle-ar]');
   if(ar){const p=ar.closest('.dline')||ar.closest('[data-ar-block]');if(p)p.classList.toggle('show-ar');return;}
 });

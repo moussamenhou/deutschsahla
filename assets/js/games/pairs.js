@@ -37,7 +37,7 @@ export default function pairsGame(){
             <button class="gx-tile" data-j="${j}" data-p="${t.p}">
               ${t.side==='de'?`<span class="de" lang="${latLang()}">${esc(t.text)}</span>`:`<span class="gx-ar">${esc(t.text)}</span>`}
             </button>`).join('')}</div>
-          <p class="gx-hint">اضغط على الكلمة ${latLang()==='fr'?'الفرنسية':'الألمانية'} ومعناها. الزوج الصحيح كيبقى محلول.</p>`;
+          <p class="gx-hint">اضغط على الكلمة ${latLang()==='fr'?'الفرنسية':'الألمانية'} ومعناها. الزوج الصحيح يبقى محلولاً.</p>`;
 
         const tilesEl=[...stage.querySelectorAll('.gx-tile')];
         const pairN=stage.querySelector('[data-pairs]');

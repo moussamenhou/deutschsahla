@@ -40,10 +40,10 @@ export default function buildGame(){
           const {improved,xp}=recordRound('build',rec);
           const fr=latLang()==='fr';
           const note=right>=5
-            ? (fr?'الجملة الفرنسية كتتكوّن عندك بلا تفكير.':'الجملة الألمانية كتتكوّن عندك بلا تفكير.')
+            ? (fr?'الجملة الفرنسية تتكوّن عندك بلا تفكير.':'الجملة الألمانية تتكوّن عندك بلا تفكير.')
             : right>=3
-              ? 'مزيان. عاود وشوف فين كيجي الفعل.'
-              : (fr?'رتّب بالراحة: الفاعل أولا، ومن بعد الفعل. الكلمات اللي كتقلب (ne… pas) عندها بلاصتها.':'رتّب بالراحة: الفعل كيجي فالبلد الثاني.');
+              ? 'جيد. أعد وانظر أين يأتي الفعل.'
+              : (fr?'رتّب على راحتك: الفاعل أولاً، ثم الفعل. والكلمات التي تنقلب (ne… pas) لها مكانها.':'رتّب على راحتك: الفعل يأتي في الموضع الثاني.');
           stage.innerHTML=resultCard({id:'build',score,right,total:ITEMS,seconds,improved,xp,missed:rec.missed,note});
         };
 
@@ -146,12 +146,12 @@ export default function buildGame(){
             S.tries++;
             const got=S.slot.map(x=>x.text);
             S.fb.innerHTML=`<div class="gx-wrong">
-              <span>${latLang()==='fr'?'مازال ماشي هي. شوف فين كاين الفاعل والفعل.':'مازال ماشي هي. شوف فين كاين الفعل.'}</span>
+              <span>${latLang()==='fr'?'ليست هي بعد. انظر أين الفاعل والفعل.':'ليست هي بعد. انظر أين الفعل.'}</span>
               <span class="gx-diff" dir="ltr">${S.tokens.map((t,i)=>{
                 const g=got[i]||'';
                 return `<span class="${g===t?'y':'n'}">${esc(t)}</span>`;
               }).join(' ')}</span>
-              <span class="tiny">الكلمات اللي تحتها خط ماشي فبلاصتها.</span>
+              <span class="tiny">الكلمات التي تحتها خط ليست في مكانها.</span>
             </div>`;
             if(S.tries>=3){settle(false,'3 محاولات');return;}
             sync();

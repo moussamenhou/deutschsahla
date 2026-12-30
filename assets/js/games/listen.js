@@ -28,7 +28,7 @@ export default function listenGame(){
           <div class="gx-bar-row"><span class="tiny">سؤال <b class="num" data-n>1/${ITEMS}</b></span>
             <span class="tiny">صحيح <span class="num" data-ok>0</span></span></div>
           <div id="q" class="gx-stage"></div>
-          <p class="gx-hint">كل سؤال عندو ${PER_ITEM} ثانية. تقدر تعاود السمع بلا حدود.</p>`;
+          <p class="gx-hint">كل سؤال له ${PER_ITEM} ثانية. ويمكنك إعادة الاستماع بلا حدود.</p>`;
 
         const qBox=stage.querySelector('#q');
         const nEl=stage.querySelector('[data-n]'),okEl=stage.querySelector('[data-ok]');
@@ -41,7 +41,7 @@ export default function listenGame(){
           const rec={score,right,total:ITEMS,seconds:Math.round(seconds),missed:missed.slice(0,ITEMS)};
           const {improved,xp}=recordRound('listen',rec);
           stage.innerHTML=resultCard({id:'listen',score,right,total:ITEMS,seconds,improved,xp,missed:rec.missed,
-            note:right>=8?'ودنك ولات كتسمع الفرق بين الكلمات.':(right>=5?'مزيان، ولكن بعض الحروف مازال كتخلط عليك.':'عاود الجولة، وسمع الكلمة مرتين قبل ما تختار.')});
+            note:right>=8?'أذنك صارت تسمع الفرق بين الكلمات.':(right>=5?'جيد، لكن بعض الحروف ما زالت تختلط عليك.':'أعد الجولة، واستمع إلى الكلمة مرتين قبل أن تختار.')});
         };
 
         const ask=()=>{
@@ -62,7 +62,7 @@ export default function listenGame(){
               <div class="q-num">كلمة ${idx+1} من ${ITEMS}</div>
               <div class="gx-listen">
                 <button class="gx-play" data-clip="${esc(w.de)}" aria-label="اسمع الكلمة">${ICON.speaker}</button>
-                <div class="gx-listen-txt"><b>${askWord?'شنو الكلمة اللي سمعت؟':'شنو معناها؟'}</b><span class="tiny">اضغط باش تعاود السمع</span></div>
+                <div class="gx-listen-txt"><b>${askWord?'ما الكلمة التي سمعت؟':'ما معناها؟'}</b><span class="tiny">اضغط لإعادة الاستماع</span></div>
               </div>
               <div class="gx-opts">${opts.map((o,j)=>`
                 <button class="gx-opt" data-j="${j}" data-ok="${o.de===w.de?1:0}">
