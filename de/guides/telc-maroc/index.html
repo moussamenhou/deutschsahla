@@ -89,7 +89,7 @@ var run=function(){var ctl=new AbortController();var t=setTimeout(function(){ctl
 fetch('https://abacus.jasoncameron.dev/'+(c?'get':'hit')+'/almaniti/visits',{cache:'no-store',credentials:'omit',signal:ctl.signal})
 .then(function(r){return r.ok?r.json():null;})
 .then(function(j){if(!j||typeof j.value!=='number')return;try{sessionStorage.setItem(F,'1');}catch(e){}
-var n=String(j.value).replace(/\B(?=(\d{3})+(?!\d))/g,' ');el.textContent='زيارات: '+n;el.hidden=false;})
+var n=String(j.value).replace(/\B(?=(\d{3})+(?!\d))/g,'.');el.textContent='زيارات: '+n;el.hidden=false;})
 .catch(function(){}).then(function(){clearTimeout(t);});};
 if('requestIdleCallback' in window)requestIdleCallback(run,{timeout:3000});else setTimeout(run,1200);})();
 </script>

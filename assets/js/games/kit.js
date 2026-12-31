@@ -63,7 +63,7 @@ export function recordRound(id,res){
 }
 
 /* ---------- numbers & time ---------- */
-export const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+export const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 export const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 
 /* countdown in seconds; onTick(leftSeconds, fraction) fires ~8x a second.

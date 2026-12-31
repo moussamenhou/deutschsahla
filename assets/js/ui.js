@@ -149,7 +149,7 @@ export function skillCards({skills=null,level=null,byLevel=null}={}){
   const n = k => skills && typeof skills[k] === 'number' ? skills[k] : null;
   /* a count of five digits read as 1917 is a wall; the games kit already formats this
      way, so the section cards do the same */
-  const grp = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+  const grp = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
   const one=(href,icon,de,ar,note,count)=>{
     const off = count === 0;
     /* an off card says one thing only: no promise, then the reason */

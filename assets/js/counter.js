@@ -42,7 +42,7 @@ export function paintVisits(root = document){
   if (!nodes.length) return;
   const run = () => visitCount().then(n => {
     if (n === null) return;
-    const txt = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    const txt = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
     nodes.forEach(el => { el.textContent = 'زيارات: ' + txt; el.hidden = false; });
   });
   if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 3000 });

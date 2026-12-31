@@ -50,6 +50,16 @@ LOGO = ('<svg viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/20
         'stroke-linejoin="round" stroke-linecap="round"/>'
         '<path d="M23 46h18" stroke="#F5F1E6" stroke-width="4.5" stroke-linecap="round"/></svg>')
 
+def fmtn(n):
+    """A quantity as text, grouped with dots: 1307 -> 1.307.
+
+    A plain space between digit groups is a bidi trap in an RTL line: the two
+    groups can render in the wrong order. The dot has no direction, so it holds.
+    """
+    if isinstance(n, str):
+        return n
+    return f'{int(n):,}'.replace(',', '.')
+
 
 def esc(s):
     return html.escape(str(s if s is not None else ''), quote=True)
@@ -230,8 +240,8 @@ def learn_index(base, levels, course, exams, words):
     total_lessons = sum(l['lesson_count'] for l in levels)
     total_mods = sum(len(l['modules']) for l in levels)
     total_hours = round(sum(l['hours'] for l in levels))
-    title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({total_lessons} درس) | ألمانيتي'
-    desc = (f'مسار ألمانيتي كامل: {total_lessons} درساً في {total_mods} وحدة من A1 إلى C1، بالعربية وعلى منهج telc — '
+    title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({fmtn(total_lessons)} درس) | ألمانيتي'
+    desc = (f'مسار ألمانيتي كامل: {fmtn(total_lessons)} درساً في {fmtn(total_mods)} وحدة من A1 إلى C1، بالعربية وعلى منهج telc — '
             'مفردات بالنطق، وقواعد مشروحة، وحوارات، وتمارين تصحح نفسها. اختر المستوى الذي تبحث عنه.')
     jsonld = {
         '@context': 'https://schema.org',
@@ -260,7 +270,7 @@ def learn_index(base, levels, course, exams, words):
   <span class="tag">{esc(lv['name'])}</span>
   <h2>{esc(lv['title'])}</h2>
   <p>{esc(lv['desc'])}</p>
-  <span class="meta">{lv['lesson_count']} درس · {len(lv['modules'])} وحدة · {lv['hours']} ساعة</span>
+  <span class="meta">{fmtn(lv['lesson_count'])} درس · {len(lv['modules'])} وحدة · {lv['hours']} ساعة</span>
   <a class="more" href="{esc(base)}learn/{esc(lv['id'])}/">شاهد دروس {esc(lv['name'])} ←</a>
 </li>''')
     body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn')
@@ -269,20 +279,20 @@ def learn_index(base, levels, course, exams, words):
   <p class="lead">{esc(desc)}</p>
   <p class="de">Deutsch lernen auf Arabisch — A1 bis C1, telc-Vorbereitung, mit Wortschatz, Grammatik und Dialogen.</p>
   <ul class="facts">
-    <li><b>{total_lessons}</b><span>درس مكتوب</span></li>
-    <li><b>{total_mods}</b><span>وحدة</span></li>
+    <li><b>{fmtn(total_lessons)}</b><span>درس مكتوب</span></li>
+    <li><b>{fmtn(total_mods)}</b><span>وحدة</span></li>
     <li><b>{len(levels)}</b><span>مستويات</span></li>
     <li><b>{len(exams)}</b><span>نماذج امتحان</span></li>
-    <li><b>{words}</b><span>كلمة في القاموس</span></li>
-    <li><b>{total_hours}</b><span>ساعة تقديرية</span></li>
+    <li><b>{fmtn(words)}</b><span>كلمة في القاموس</span></li>
+    <li><b>{fmtn(total_hours)}</b><span>ساعة تقديرية</span></li>
   </ul>
   <h2 class="sect">المستويات</h2>
   <ul class="levels">{''.join(cards)}</ul>
   <h2 class="sect">كيف تعمل</h2>
   <div class="mod">
     <p class="mdesc">كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار مسجّل، وتمارين تصحح نفسها.
-    التقدم كيتسجل فالتليفون ديالك وحدو، بلا تسجيل وبلا حساب. التطبيق كيثبّت على الشاشة الرئيسية وكيخدم بلا إنترنت،
-    والدروس اللي فتحتي كتتسجل باش تلقاها أوفلاين.</p>
+    التقدم يُسجل في هاتفك وحده، بلا تسجيل وبلا حساب. التطبيق يُثبَّت على الشاشة الرئيسية ويعمل بلا إنترنت،
+    والدروس التي فتحتها تُسجل لتجدها أوفلاين.</p>
     <p><a href="{esc(base)}#/placement">اختبار تحديد المستوى</a> · <a href="{esc(base)}#/dict">القاموس</a> ·
     <a href="{esc(base)}#/exam">الامتحانات التجريبية</a></p>
   </div>
@@ -295,8 +305,8 @@ def learn_index(base, levels, course, exams, words):
 
 def level_page(base, lv, course):
     name = lv['name']
-    title = f"{name}: {lv['title']} — دروس الألمانية بالعربية ({lv['lesson_count']} درس) | ألمانيتي"
-    desc = (f"مستوى {name} من ألمانيتي: {lv['desc']} {lv['lesson_count']} درساً في {len(lv['modules'])} وحدة، "
+    title = f"{name}: {lv['title']} — دروس الألمانية بالعربية ({fmtn(lv['lesson_count'])} درس) | ألمانيتي"
+    desc = (f"مستوى {name} من ألمانيتي: {lv['desc']} {fmtn(lv['lesson_count'])} درساً في {len(lv['modules'])} وحدة، "
             'بمفردات بالنطق وقواعد مشروحة وحوارات وتمارين. تحضير telc ' + name + ' بالعربية.')
     mods_html = []
     for m in lv['modules']:
@@ -323,7 +333,7 @@ def level_page(base, lv, course):
     {f'<a class="btn alt" href="{esc(base)}#/lesson/{esc(first)}">جرّب أول درس</a>' if first else ''}
   </div>
   <ul class="facts">
-    <li><b>{lv['lesson_count']}</b><span>درس</span></li>
+    <li><b>{fmtn(lv['lesson_count'])}</b><span>درس</span></li>
     <li><b>{len(lv['modules'])}</b><span>وحدة</span></li>
     <li><b>{lv['hours']}</b><span>ساعة تقديرية</span></li>
     <li><b>{esc(name)}</b><span>المستوى (CEFR)</span></li>
@@ -429,8 +439,8 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 '@id': base + '#course',
                 'name': 'الألمانية من الصفر إلى C1 — بالعربية، بمنهج telc',
                 'alternateName': 'Deutsch A1 bis C1 für Arabischsprachige',
-                'description': (f'{lessons_total} درس مكتوب بالعربية من A1 إلى C1: مفردات بالنطق الألماني، قواعد مشروحة، '
-                                f'حوارات، وتمارين تصحح نفسها، وقاموس من {words} كلمة، وخمسة نماذج امتحان telc بمؤقت.'),
+                'description': (f'{fmtn(lessons_total)} درس مكتوب بالعربية من A1 إلى C1: مفردات بالنطق الألماني، قواعد مشروحة، '
+                                f'حوارات، وتمارين تصحح نفسها، وقاموس من {fmtn(words)} كلمة، وخمسة نماذج امتحان telc بمؤقت.'),
                 'url': base,
                 'inLanguage': 'ar',
                 'teaches': [f'الألمانية {lv["name"]}' for lv in levels] +
@@ -461,10 +471,10 @@ def en_home_page(base, course, words):
     lessons_total = sum(len(m.get('lessons', [])) for m in mods)
     first_name = levels[0]['name'] if levels else 'A1'
     last_name = levels[-1]['name'] if levels else 'B1'
-    title = f"مسار الإنجليزية — {lessons_total} درساً بالعربية من {first_name} إلى {last_name} | ألمانيتي"
-    desc = (f"مسار الإنجليزية من {first_name} إلى {last_name}: {lessons_total} درساً في {len(mods)} وحدة، "
+    title = f"مسار الإنجليزية — {fmtn(lessons_total)} درساً بالعربية من {first_name} إلى {last_name} | ألمانيتي"
+    desc = (f"مسار الإنجليزية من {first_name} إلى {last_name}: {fmtn(lessons_total)} درساً في {fmtn(len(mods))} وحدة، "
             'بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، وحوارات، وتمارين تصحح نفسها. '
-            f'وقاموس من {words} كلمة. مجاناً وبلا تسجيل.')
+            f'وقاموس من {fmtn(words)} كلمة. مجاناً وبلا تسجيل.')
     jsonld = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -507,9 +517,9 @@ def en_home_page(base, course, words):
     <a class="btn" href="{esc(base)}#/learn">افتح الإنجليزية في التطبيق</a>
   </div>
   <ul class="facts">
-    <li><b>{lessons_total}</b><span>درس</span></li>
-    <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{fmtn(lessons_total)}</b><span>درس</span></li>
+    <li><b>{fmtn(len(mods))}</b><span>وحدة</span></li>
+    <li><b>{fmtn(words)}</b><span>كلمة في القاموس</span></li>
     <li><b>{len(levels)}</b><span>مستويات</span></li>
   </ul>
   <h2 class="sect">المستويات</h2>
@@ -524,9 +534,9 @@ def en_level_page(base, course, words, lv):
     # each level owns its modules: en-a1 has its own twelve, and so on
     mods = [m for m in course['modules'] if m.get('level') == lv['id']] or course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"{name}: {lv.get('title', '')} — دروس الإنجليزية بالعربية ({len(lessons)} درس) | ألمانيتي"
+    title = f"{name}: {lv.get('title', '')} — دروس الإنجليزية بالعربية ({fmtn(len(lessons))} درس) | ألمانيتي"
     desc = (f"مستوى الإنجليزية {name} من ألمانيتي: {esc(lv.get('desc', ''))} "
-            f"{len(lessons)} درساً في {len(mods)} وحدة، بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، "
+            f"{fmtn(len(lessons))} درساً في {fmtn(len(mods))} وحدة، بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، "
             'وحوارات، وتمارين تصحح نفسها.')
     mods_html = ''.join(f"""<div class="mod">
   <h3><span class="n">{i:02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
@@ -577,9 +587,9 @@ def en_level_page(base, course, words, lv):
     {f'<a class="btn alt" href="{esc(base)}#/lesson/{esc(first)}">جرّب أول درس</a>' if first else ''}
   </div>
   <ul class="facts">
-    <li><b>{len(lessons)}</b><span>درس</span></li>
-    <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{fmtn(len(lessons))}</b><span>درس</span></li>
+    <li><b>{fmtn(len(mods))}</b><span>وحدة</span></li>
+    <li><b>{fmtn(words)}</b><span>كلمة في القاموس</span></li>
     <li><b>{esc(name)}</b><span>المستوى (CEFR)</span></li>
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
@@ -609,10 +619,10 @@ def fr_home_page(base, course, words):
     lv = course['levels'][0]
     mods = course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"الفرنسية A1 — {len(lessons)} درس بالعربية من الصفر | ألمانيتي"
+    title = f"الفرنسية A1 — {fmtn(len(lessons))} درس بالعربية من الصفر | ألمانيتي"
     desc = ('الفرنسية A1 كاملة بالعربية: التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، '
             'النفي والسؤال، الوقت، العائلة، الطعام، الاتجاهات، والتسوق — '
-            f'{len(lessons)} درساً في {len(mods)} وحدات، وقاموس من {words} كلمة بالنطق الفرنسي.')
+            f'{fmtn(len(lessons))} درساً في {fmtn(len(mods))} وحدات، وقاموس من {fmtn(words)} كلمة بالنطق الفرنسي.')
     jsonld = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -657,9 +667,9 @@ def fr_home_page(base, course, words):
     <a class="btn alt" href="{esc(base)}#/lesson/fr-a1-m01-l1">جرّب أول درس</a>
   </div>
   <ul class="facts">
-    <li><b>{len(lessons)}</b><span>درس</span></li>
-    <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{fmtn(len(lessons))}</b><span>درس</span></li>
+    <li><b>{fmtn(len(mods))}</b><span>وحدة</span></li>
+    <li><b>{fmtn(words)}</b><span>كلمة في القاموس</span></li>
     <li><b>{lv.get('hours', '')}</b><span>ساعة تقديرية</span></li>
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
@@ -675,8 +685,8 @@ def fr_level_page(base, course, words):
     lv = course['levels'][0]
     mods = course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"A1: البداية — دروس الفرنسية بالعربية ({len(lessons)} درس) | ألمانيتي"
-    desc = (f"مستوى الفرنسية A1 من ألمانيتي: {len(lessons)} درس ف{len(mods)} وحدات، "
+    title = f"A1: البداية — دروس الفرنسية بالعربية ({fmtn(len(lessons))} درس) | ألمانيتي"
+    desc = (f"مستوى الفرنسية A1 من ألمانيتي: {fmtn(len(lessons))} درس ف{fmtn(len(mods))} وحدات، "
             'بمفردات بالنطق الفرنسي وقواعد مشروحة بالعربية وحوارات وتمارين تصحح نفسها.')
     mods_html = ''.join(f"""<div class="mod">
   <h3><span class="n">{int(m.get('n', 0)):02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
@@ -725,9 +735,9 @@ def fr_level_page(base, course, words):
     {f'<a class="btn alt" href="{esc(base)}#/lesson/{esc(first)}">جرّب أول درس</a>' if first else ''}
   </div>
   <ul class="facts">
-    <li><b>{len(lessons)}</b><span>درس</span></li>
-    <li><b>{len(mods)}</b><span>وحدة</span></li>
-    <li><b>{words}</b><span>كلمة في القاموس</span></li>
+    <li><b>{fmtn(len(lessons))}</b><span>درس</span></li>
+    <li><b>{fmtn(len(mods))}</b><span>وحدة</span></li>
+    <li><b>{fmtn(words)}</b><span>كلمة في القاموس</span></li>
     <li><b>A1</b><span>المستوى (CEFR)</span></li>
   </ul>
   <h2 class="sect">الوحدات والدروس</h2>
@@ -819,6 +829,15 @@ def stamp_sw(out_root):
     for pat in ('de/data/lessons/*.json', 'de/data/course.json', 'de/data/dict.json'):
         for p in sorted(_glob.glob(os.path.join(out_root, pat))):
             h.update(os.path.basename(p).encode())
+            with open(p, 'rb') as f:
+                h.update(f.read())
+    # the generated static pages: a returning visitor has the same page cached, so a
+    # change to one of them has to move the stamp too
+    for pat in ('de/index.html', 'en/index.html', 'fr/index.html',
+                'learn/index.html', 'learn/*/index.html', 'learn/*/*/index.html',
+                'exam/index.html', 'exam/*/index.html'):
+        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
+            h.update(os.path.relpath(p, out_root).encode())
             with open(p, 'rb') as f:
                 h.update(f.read())
     digest = h.hexdigest()[:10]
