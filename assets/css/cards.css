@@ -5,7 +5,7 @@
 .rv-q{display:inline-flex;align-items:center;gap:.3rem;font-weight:600}
 .rv-q b{font-family:var(--f-lat);font-weight:700;color:var(--ink-2)}
 .rv-q-ic svg{width:15px;height:15px;stroke:var(--gold)}
-.rv-q-link{margin-inline-start:auto;font-weight:700;color:var(--gold);font-size:.78rem}
+.rv-q-link{margin-inline-start:auto;font-weight:700;color:var(--gold-text);font-size:.78rem}
 .rv-goalbar{height:5px;border-radius:var(--r-pill);background:var(--line);overflow:hidden;margin-bottom:var(--sp-5)}
 .rv-goalbar>i{display:block;height:100%;background:var(--gold);border-radius:var(--r-pill);transition:width .4s var(--ease)}
 .rv-start{margin-bottom:var(--sp-6)}
@@ -28,7 +28,7 @@
 .rv-count{font-size:.78rem;color:var(--muted-2);flex:none;min-width:3.2rem;text-align:center}
 .rv-snd{width:34px;height:34px;border-radius:var(--r);display:grid;place-items:center;border:1px solid var(--line);
   background:var(--card);color:var(--muted-2);flex:none}
-.rv-snd.on{color:var(--gold);border-color:rgba(216,166,43,.45);background:var(--gold-soft)}
+.rv-snd.on{color:var(--gold-text);border-color:rgba(216,166,43,.45);background:var(--gold-soft)}
 .rv-snd svg{width:15px;height:15px}
 
 .rv-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r-xl);
@@ -42,7 +42,7 @@
   line-height:1.15;word-break:break-word;color:var(--ink)}
 .rv-say{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--paper)}
 .rv-say svg{width:20px;height:20px}
-.rv-say.playing{background:var(--gold-soft);border-color:var(--gold);color:#7A5706}
+.rv-say.playing{background:var(--gold-soft);border-color:var(--gold-text);color:#7A5706}
 
 .rv-answer{border-top:1px dashed var(--line);padding-top:.85rem;display:flex;flex-direction:column;gap:.6rem;
   animation:rvIn .28s var(--ease) both}

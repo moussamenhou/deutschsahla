@@ -214,7 +214,15 @@ export default async function lessonPage(idIn){
 }
 
 function mountLesson(el,les,total,next){
-  const state={answered:new Set(),correct:0};
+  /* a learner who stops halfway keeps the halfway: the answered exercises are stored per
+     lesson and come back on the next open (lesson completion is still a separate step) */
+  const saved=(store.s.exProgress&&store.s.exProgress[les.id])||null;
+  const state={answered:new Set(saved?saved.ids:[]),correct:saved?saved.correct:0};
+  const saveEx=()=>{
+    store.s.exProgress=store.s.exProgress||{};
+    store.s.exProgress[les.id]={ids:[...state.answered],correct:state.correct};
+    store.save();
+  };
   const bar=el.querySelector('#lbar'),count=el.querySelector('#lcount');
   const upd=()=>{
     const n=state.answered.size;
@@ -228,8 +236,10 @@ function mountLesson(el,les,total,next){
   const mark=(box,ok,chosen)=>{
     if(box.dataset.done)return;
     box.dataset.done='1';
+    if(state.answered.has(box.dataset.ex)){const w=box.querySelector('.ex-why');if(w)w.hidden=false;upd();return;}
     state.answered.add(box.dataset.ex);
     if(ok)state.correct++;
+    saveEx();
     const why=box.querySelector('.ex-why');if(why)why.hidden=false;
     if(ok)addXp(10);
     upd();
@@ -334,6 +344,12 @@ function mountLesson(el,les,total,next){
 
   const finish=el.querySelector('#finishBtn'),box=el.querySelector('#doneBox');
   finish.addEventListener('click',()=>{
+    /* a lesson is not finished by scrolling to the bottom of it */
+    if(state.answered.size===0){
+      toast('أجب على تمرين واحد على الأقل قبل أن تسجّل الدرس');
+      el.querySelector('.ex')?.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
     const n=state.answered.size,pct=n?Math.round(state.correct/n*100):0;
     const perfect=n>0&&state.correct===n;
     const prev=store.s.lessons[les.id];
@@ -347,7 +363,7 @@ function mountLesson(el,les,total,next){
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div><div class="h4" style="color:#F8F6EF">${pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً'}</div>
-        <p style="margin:.2rem 0 0">${state.correct} من ${n} صحيح (${pct}%). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
+        <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}% على ${n} ${arN(n,'exercise')} أجبت عنها). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}
           <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F7F4EC;border-color:rgba(247,244,236,.3)">البطاقات</a>

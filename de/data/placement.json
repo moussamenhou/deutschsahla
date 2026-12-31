@@ -37,22 +37,22 @@
    "level": "a1",
    "q": "Das ist ___ Bruder.",
    "opts": [
-    "meine",
+    "mein",
     "meinen",
-    "mein"
+    "meine"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Bruder مذكر → mein."
   },
   {
    "level": "a1",
    "q": "Ich kaufe ___ Brot.",
    "opts": [
-    "ein",
     "eine",
+    "ein",
     "einen"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Brot حيادي → ein."
   },
   {
@@ -70,22 +70,22 @@
    "level": "a2",
    "q": "Ich habe ___ zwei Jahren Erfahrung.",
    "opts": [
-    "für",
     "seit",
+    "für",
     "vor"
    ],
-   "a": 1,
+   "a": 0,
    "why": "seit + مدة مستمرة."
   },
   {
    "level": "a2",
    "q": "Wenn ich Zeit ___ , komme ich mit.",
    "opts": [
-    "habe",
     "haben",
+    "habe",
     "hat"
    ],
-   "a": 0,
+   "a": 1,
    "why": "ich habe."
   },
   {
@@ -93,10 +93,10 @@
    "q": "Ich freue mich ___ deinen Besuch.",
    "opts": [
     "an",
-    "auf",
-    "über"
+    "über",
+    "auf"
    ],
-   "a": 1,
+   "a": 2,
    "why": "sich freuen auf."
   },
   {
@@ -114,11 +114,11 @@
    "level": "a2",
    "q": "Sie sollten ___ Arzt gehen.",
    "opts": [
-    "zum",
     "zur",
+    "zum",
     "im"
    ],
-   "a": 0,
+   "a": 1,
    "why": "der Arzt → zum."
   },
   {
@@ -136,11 +136,11 @@
    "level": "b1",
    "q": "___ ich das gewusst hätte, wäre ich früher gekommen.",
    "opts": [
-    "Als",
+    "Wenn",
     "Dass",
-    "Wenn"
+    "Als"
    ],
-   "a": 2,
+   "a": 0,
    "why": "شرط غير واقعي: Wenn + Konjunktiv II."
   },
   {
@@ -159,21 +159,21 @@
    "q": "Er hat sich ___ die Stelle beworben.",
    "opts": [
     "auf",
-    "um",
-    "für"
+    "für",
+    "um"
    ],
-   "a": 1,
+   "a": 2,
    "why": "sich bewerben um."
   },
   {
    "level": "b1",
    "q": "Das Projekt wurde letztes Jahr ___ .",
    "opts": [
-    "abschließen",
     "abgeschlossen",
+    "abschließen",
     "abgeschlossen wurde"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Passiv Vergangenheit: wurde + Partizip."
   },
   {
@@ -192,21 +192,21 @@
    "q": "Trotz ___ Regens sind wir gewandert.",
    "opts": [
     "dem",
-    "des",
-    "der"
+    "der",
+    "des"
    ],
-   "a": 1,
+   "a": 2,
    "why": "trotz + Genitiv: des Regens."
   },
   {
    "level": "b2",
    "q": "Es wäre sinnvoll, die Ergebnisse ___ zu präsentieren.",
    "opts": [
-    "klaren",
+    "klar",
     "klare",
-    "klar"
+    "klaren"
    ],
-   "a": 2,
+   "a": 0,
    "why": "الصفة قبل المصدر بدون نهاية."
   },
   {
@@ -214,10 +214,10 @@
    "q": "Die Maßnahme stieß auf breite ___ .",
    "opts": [
     "Ablehnens",
-    "Ablehnungen",
-    "Ablehnung"
+    "Ablehnung",
+    "Ablehnungen"
    ],
-   "a": 2,
+   "a": 1,
    "why": "auf Ablehnung stoßen = يلقى رفض."
   },
   {
@@ -279,22 +279,22 @@
    "level": "c1",
    "q": "«Das Verfahren kam zur Anwendung.» heißt:",
    "opts": [
-    "Das Verfahren wurde angewendet.",
     "Das Verfahren kam zur Sprache.",
+    "Das Verfahren wurde angewendet.",
     "Das Verfahren kam zustande."
    ],
-   "a": 0,
+   "a": 1,
    "why": "zur Anwendung kommen = Funktionsverbgefüge، ومعناها «تستعمل» → wurde angewendet. zur Sprache kommen (تطرق ليه) وzustande kommen (تحقق) معاني أخرى."
   },
   {
    "level": "c1",
    "q": "Konjunktiv I von «können», 3. Person Singular:",
    "opts": [
-    "könne",
+    "konnte",
     "könnte",
-    "konnte"
+    "könne"
    ],
-   "a": 0,
+   "a": 2,
    "why": "könne = Konjunktiv I (نقل الكلام). könnte = Konjunktiv II، وkonnte = الماضي البسيط."
   },
   {
@@ -312,22 +312,22 @@
    "level": "c1",
    "q": "«Der Antrag ist bis Freitag zu prüfen» bedeutet:",
    "opts": [
-    "Der Antrag muss bis Freitag geprüft werden.",
     "Der Antrag wird bis Freitag geprüft.",
+    "Der Antrag muss bis Freitag geprüft werden.",
     "Der Antrag ist bis Freitag geprüft."
    ],
-   "a": 0,
+   "a": 1,
    "why": "sein + zu + Infinitiv = بديل الـPassiv بمعنى «يجب أن يُفعل». الخيار 2 مجرد وعد بالمستقبل، والخيار 3 يقول إنه انتهى."
   },
   {
    "level": "c1",
    "q": "«Sie bekommt die Kosten erstattet.» bedeutet:",
    "opts": [
-    "Sie erhält das Geld zurück.",
+    "Die Kosten werden ihr gekürzt.",
     "Sie erstattet die Kosten.",
-    "Die Kosten werden ihr gekürzt."
+    "Sie erhält das Geld zurück."
    ],
-   "a": 0,
+   "a": 2,
    "why": "bekommen-Passiv: الفاعل يتلقّى، لا يفعل. «bekommt erstattet» = يستعيد المال. الخيار 2 يقلب الأدوار."
   },
   {
@@ -345,22 +345,22 @@
    "level": "c1",
    "q": "Die Kosten sind deutlich gestiegen. ___ bleibt die Nachfrage stabil.",
    "opts": [
-    "Dennoch",
     "Deshalb",
+    "Dennoch",
     "Infolgedessen"
    ],
-   "a": 0,
+   "a": 1,
    "why": "الجملة الثانية تعارض الأولى: رغم الزيادة، الطلب ما زال ثابتاً → dennoch. deshalb وinfolgedessen تعنيان «بسبب ذلك»، وتقلبان المعنى."
   },
   {
    "level": "c1",
    "q": "Wir sollten mit der Entscheidung warten, ___ die Daten noch fehlen.",
    "opts": [
-    "zumal",
+    "deshalb",
     "trotzdem",
-    "deshalb"
+    "zumal"
    ],
-   "a": 0,
+   "a": 2,
    "why": "zumal تضيف سبباً أقوى، وتُدخل جملة فرعية بالفعل في الآخر. trotzdem وdeshalb حرفا حال (الموضع الأول والفعل بعدهما)، فلا يمكنهما أن يأخذا «die Daten noch fehlen» بالفعل في الآخر."
   },
   {

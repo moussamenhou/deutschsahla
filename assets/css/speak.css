@@ -39,7 +39,7 @@ html[data-theme="dark"] .sp-consent{background:rgba(201,155,46,.1)}
   font-family:var(--f-lat);font-size:.76rem;font-weight:600;color:var(--muted);letter-spacing:.02em;transition:.15s}
 .sp-chips button:hover{border-color:var(--muted-2);color:var(--ink)}
 .sp-chips button.on{background:var(--navy-900);color:#F5F1E6;border-color:var(--navy-900)}
-html[data-theme="dark"] .sp-chips button.on{background:var(--gold);color:#1A1204;border-color:var(--gold)}
+html[data-theme="dark"] .sp-chips button.on{background:var(--gold);color:#1A1204;border-color:var(--gold-text)}
 
 /* ---------- session head ---------- */
 .sp-top{display:flex;align-items:center;gap:.7rem;margin:.2rem 0 1rem}
@@ -59,7 +59,7 @@ html[data-theme="dark"] .sp-chips button.on{background:var(--gold);color:#1A1204
 .sp-play{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .9rem;border-radius:var(--r);
   border:1px solid var(--line);background:transparent;font-family:var(--f-disp);font-weight:700;font-size:.86rem;color:var(--ink-2);transition:.16s}
 .sp-play svg{width:16px;height:16px}
-.sp-play:hover{border-color:var(--gold);color:var(--gold-ink)}
+.sp-play:hover{border-color:var(--gold-text);color:var(--gold-ink)}
 .sp-play.playing{background:var(--gold-soft);border-color:rgba(201,155,46,.55);color:var(--gold-ink)}
 .sp-listen .tiny{margin-inline-start:auto}
 

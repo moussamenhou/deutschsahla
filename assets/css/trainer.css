@@ -36,7 +36,7 @@ html[data-theme="dark"] .tr-over{color:#E8C87A}
 .tr-model .de{font-size:.86rem;line-height:1.65}
 .tr-checks{display:grid;gap:.35rem;margin-top:.5rem}
 .tr-checks li label{display:flex;gap:.55rem;align-items:flex-start;font-size:.86rem;color:var(--ink-2);line-height:1.55;cursor:pointer}
-.tr-checks input{width:18px;height:18px;margin-top:.15rem;flex:none;accent-color:var(--gold)}
+.tr-checks input{width:18px;height:18px;margin-top:.15rem;flex:none;accent-color:var(--gold-text)}
 .tr-checks input:checked+span{color:var(--ink);font-weight:600}
 
 /* --- results --- */
@@ -57,7 +57,7 @@ html[data-theme="dark"] .tr-over{color:#E8C87A}
 
 /* restart control while a drill is in progress */
 .tr-restart{cursor:pointer;background:var(--card);color:var(--muted)}
-.tr-restart:hover{border-color:var(--gold);color:var(--ink)}
+.tr-restart:hover{border-color:var(--gold-text);color:var(--ink)}
 
 /* the drill view keeps its heading for screen readers only */
 .tr-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

@@ -76,7 +76,7 @@ export function topbar(active){
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">${NAV.map(n=>`<a href="${n.href}" class="${n.id===active?'on':''}"${n.id===active?' aria-current="page"':''}>${n.label}</a>`).join('')}</nav>
     <div class="topbar-actions">
-      <span class="hud hud-gold" title="نقاطك"><b>${s.xp}</b> XP</span>
+      <span class="hud hud-gold" title="نقاطك"><b data-xp>${s.xp}</b> XP</span>
       ${s.streak.count?`<span class="hud" title="أيام متتالية">${ICON.flame}<b>${s.streak.count}</b></span>`:''}
       <button class="icon-btn" data-theme-toggle aria-label="${dark?'الوضع النهاري':'الوضع الليلي'}" aria-pressed="${dark}">${dark?ICON.sun:ICON.moon}</button>
     </div>

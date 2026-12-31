@@ -171,11 +171,33 @@ export async function examRun(id){
 
 function mountExam(el,ex,run){
   let cur=0;
-  const answers=run&&run.answers?run.answers:{};
-  const endsAt=run&&run.endsAt?run.endsAt:Date.now()+ex.duration*60000;
-  const partEnds=(run&&run.partEnds)||{};
-  const locked=new Set((run&&run.locked)||[]);
-  const persist=()=>saveRun(ex.id,{answers,endsAt,partEnds,locked:[...locked],startedAt:run?run.startedAt:Date.now()});
+  /* the clock does not start because the page opened. Opening a paper to look at its
+     shape is not sitting it, so nothing is timed until the learner presses start. */
+  if(!run){
+    const stage0=el.querySelector('#stage');
+    el.querySelector('#timer').textContent='--:--';
+    el.querySelector('#ttimer').textContent='الامتحان كله: '+ex.duration+' دقيقة';
+    el.querySelector('#tlabel').textContent='لم يبدأ بعد';
+    stage0.innerHTML=`<div class="card card-pad" style="margin-top:var(--sp-5)">
+      <div class="h4">${esc(ex.title)}</div>
+      <p class="small" style="margin:.4rem 0 .6rem">هذه الورقة ${ex.duration} دقيقة. المؤقّت لا يعمل حتى تضغط «ابدأ الآن»، ويتوقّف إن خرجت من الصفحة ويرجع كما كان عندما تعود. وما تسجّله محفوظ.</p>
+      <button class="btn btn-primary" id="startExam">ابدأ الآن</button></div>`;
+    let cleanup=()=>{};
+    stage0.querySelector('#startExam').addEventListener('click',()=>{
+      saveRun(ex.id,{answers:{},endsAt:Date.now()+ex.duration*60000,partEnds:{},locked:[],startedAt:Date.now(),seenAt:Date.now()});
+      cleanup=mountExam(el,ex,loadRun(ex.id));
+    });
+    return ()=>cleanup();
+  }
+  /* time spent away from the page is not time spent on the paper: the deadlines move
+     forward by exactly the length of the absence */
+  const away=run.seenAt?Math.max(0,Date.now()-run.seenAt):0;
+  const answers=run.answers?run.answers:{};
+  const endsAt=(run.endsAt?run.endsAt:Date.now()+ex.duration*60000)+away;
+  const partEnds={};
+  for(const k of Object.keys(run.partEnds||{})) partEnds[k]=run.partEnds[k]+away;
+  const locked=new Set(run.locked||[]);
+  const persist=()=>saveRun(ex.id,{answers,endsAt,partEnds,locked:[...locked],startedAt:run.startedAt||Date.now(),seenAt:Date.now()});
   persist();
   const stage=el.querySelector('#stage'),timer=el.querySelector('#timer'),ttimer=el.querySelector('#ttimer'),
         tlabel=el.querySelector('#tlabel'),pbar=el.querySelector('#pbar'),prog=el.querySelector('#prog'),partName=el.querySelector('#partName');
@@ -272,7 +294,7 @@ function mountExam(el,ex,run){
   };
   const iv=setInterval(tick,1000);tick();
   draw();
-  return ()=>clearInterval(iv);
+  return ()=>{clearInterval(iv);persist();};
 }
 
 /* the run before this one, so the result can say what changed instead of standing alone */

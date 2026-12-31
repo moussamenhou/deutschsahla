@@ -168,7 +168,7 @@ export async function progressPage(){
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
       <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أفضل نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
-      <div class="stat"><div class="k">الهدف</div><b class="tx">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
+      <div class="stat"><div class="k">الهدف</div><b class="tx">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold-text);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
     </div>
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
@@ -222,7 +222,7 @@ export async function progressPage(){
       ${exams.length?`<div class="list-plain" style="margin-top:.6rem">${exams.map(([id,v])=>`<div class="row-between card card-pad" style="padding:.7rem .9rem">
         <div><b style="font-family:var(--f-lat)">${id}</b><div class="tiny">${fmtDate(v.at)} · ${v.right}/${v.max}</div></div>
         <div class="row"><span class="chip ${v.pct>=60?'chip-ok':''}">${v.pct}%</span><a class="btn btn-sm btn-ghost" href="#/exam/${id}/result">التفصيل</a></div>
-      </div>`).join('')}</div>`:`<p class="small">لم تجرّب أي امتحان بعد. <a href="#/exam" style="color:var(--gold);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
+      </div>`).join('')}</div>`:`<p class="small">لم تجرّب أي امتحان بعد. <a href="#/exam" style="color:var(--gold-text);font-weight:700">ابدأ بأول نموذج</a>.</p>`}
     </div>
 
     ${pct>=80?`<div class="callout" style="margin-top:var(--sp-6)">
@@ -358,6 +358,13 @@ export async function placementPage(){
   </div>`,{active:'me'});
   return {html,mount:(el)=>{
     let i=0;const ans=[];const stage=el.querySelector('#stage'),pbar=el.querySelector('#pbar');
+    /* the options are drawn in a fresh order every session: the key in the data is spread
+       across A/B/C, and this makes the drawn position independent of it either way */
+    const orders=qs.map(q=>{
+      const idx=q.opts.map((_,k)=>k);
+      for(let k=idx.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));const t=idx[k];idx[k]=idx[j];idx[j]=t;}
+      return idx;
+    });
     const draw=()=>{
       if(i>=qs.length)return result();
       const q=qs[i];
@@ -365,7 +372,7 @@ export async function placementPage(){
       stage.innerHTML=`<div class="card card-pad">
         <div class="row-between"><span class="q-num">سؤال ${i+1} من ${qs.length}</span><span class="chip">${q.level.toUpperCase()}</span></div>
         <div class="ex-q" style="margin-top:.5rem;font-family:var(--f-lat);direction:ltr;text-align:left;font-size:1rem">${esc(q.q)}</div>
-        <div class="ex-opts" style="margin-top:.7rem">${q.opts.map((o,j)=>`<button class="opt" data-p="${j}"><span class="k">${'ABC'[j]}</span><span style="font-family:var(--f-lat);direction:ltr">${esc(o)}</span></button>`).join('')}</div>
+        <div class="ex-opts" style="margin-top:.7rem">${orders[i].map((j,pos)=>`<button class="opt" data-p="${j}"><span class="k">${'ABC'[pos]}</span><span style="font-family:var(--f-lat);direction:ltr">${esc(q.opts[j])}</span></button>`).join('')}</div>
         <div class="row" style="justify-content:space-between;margin-top:.8rem">
           <button class="btn btn-sm btn-ghost" id="skip">لا أعرف</button>
           <span class="tiny">${i+1}/${qs.length}</span>
@@ -406,7 +413,7 @@ export async function placementPage(){
         <p class="small" style="margin-top:.8rem">${rec==='a1'?'ابدأ من A1: الأساسيات كاملة، ثم تتدرّج.':'المستوى الذي يمكنك البدء منه هو '+rec.toUpperCase()+'. ويمكنك أيضاً البدء من A1 لسدّ الثغرات، أو الانتقال مباشرة إلى مستواك.'}</p>
         <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
           <a class="btn btn-primary btn-sm" href="#/learn/${lvHref(target)}">${rec==='a1'?'ابدأ A1':'شاهد '+rec.toUpperCase()}</a>
-          <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">دخل A1 على كل حال</a>
+          <a class="btn btn-ghost btn-sm" href="#/learn/${lvHref('a1')}">ابدأ A1 على كل حال</a>
           <a class="btn btn-ghost btn-sm" href="#/plan">أنشئ خطة</a>
         </div>
         <hr class="divider">
@@ -547,7 +554,7 @@ export async function sourcesPage(){
         ${items.map(x=>`<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2);text-align:start">
           <div style="font-weight:600;font-size:.9rem">${esc(x.title||x.id||'')}</div>
           ${x.author?`<div class="tiny">${esc(x.author)}</div>`:''}
-          ${x.licence?`<div class="tiny" style="color:var(--gold)">${esc(x.licence)}</div>`:''}
+          ${x.licence?`<div class="tiny" style="color:var(--gold-text)">${esc(x.licence)}</div>`:''}
           ${x.url?`<a class="tiny" href="${esc(x.url)}" target="_blank" rel="noopener" style="word-break:break-all">${esc(x.url)}</a>`:''}
           ${x.file?`<a class="btn btn-sm btn-ghost" href="${esc(x.file)}" download style="margin-top:.35rem">تحميل ملف التراخيص (${esc(String(x.file).split('/').pop())})</a>`:''}
           ${x.note&&!x.file?`<div class="tiny" style="white-space:pre-line;margin-top:.3rem">${esc(String(x.note).slice(0,600))}</div>`:''}

@@ -81,6 +81,8 @@ export function addXp(n,{lesson=false}={}){
   const d=store.s.days[todayStr()]||(store.s.days[todayStr()]={xp:0,lessons:0,items:0});
   d.xp+=n; if(lesson)d.lessons+=1;
   store.save();checkBadges();
+  /* the chip in the top bar is the visible reward: move it now, not after a reload */
+  document.querySelectorAll('[data-xp]').forEach(n=>{n.textContent=store.s.xp;});
 }
 
 /* ---------- time on task ----------

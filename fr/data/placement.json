@@ -49,10 +49,10 @@
    "q": "Nous ___ à Meknès.",
    "opts": [
     "habite",
-    "habitons",
-    "habitez"
+    "habitez",
+    "habitons"
    ],
-   "a": 1,
+   "a": 2,
    "why": "nous + -ons: habitons."
   },
   {
@@ -70,22 +70,22 @@
    "level": "a1",
    "q": "___ est la gare ?",
    "opts": [
-    "Où",
     "Quand",
+    "Où",
     "Qui"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Où = أين، وهذا سؤال عن المكان."
   },
   {
    "level": "a1",
    "q": "Je ne parle ___ français.",
    "opts": [
-    "pas",
+    "ne",
     "de",
-    "ne"
+    "pas"
    ],
-   "a": 0,
+   "a": 2,
    "why": "النفي: ne + فعل + pas."
   },
   {
@@ -103,33 +103,33 @@
    "level": "a1+",
    "q": "Je bois ___ eau.",
    "opts": [
-    "de la",
     "de l'",
+    "de la",
     "du"
    ],
-   "a": 1,
+   "a": 0,
    "why": "eau تبدأ بحرف صوتي → de l'."
   },
   {
    "level": "a1+",
    "q": "Elle ___ une sœur.",
    "opts": [
-    "a",
     "as",
+    "a",
     "est"
    ],
-   "a": 0,
+   "a": 1,
    "why": "elle + avoir = a، والمعنى لديها إخوة."
   },
   {
    "level": "a1+",
    "q": "Je vais ___ ce soir.",
    "opts": [
-    "étudier",
+    "étudié",
     "étudie",
-    "étudié"
+    "étudier"
    ],
-   "a": 0,
+   "a": 2,
    "why": "aller + الفعل فالمصدر = المستقبل القريب."
   },
   {
@@ -147,11 +147,11 @@
    "level": "a1+",
    "q": "Il est neuf heures et ___ .",
    "opts": [
-    "demie",
     "demi",
+    "demie",
     "demies"
    ],
-   "a": 0,
+   "a": 1,
    "why": "مع الساعة: et demie (بالمؤنث، لأن heure مؤنث)."
   }
  ]

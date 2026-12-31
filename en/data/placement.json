@@ -4,11 +4,11 @@
    "level": "a1",
    "q": "They ___ from Spain.",
    "opts": [
-    "am",
+    "are",
     "is",
-    "are"
+    "am"
    ],
-   "a": 2,
+   "a": 0,
    "why": "they دائما معها are. و am فقط مع I، وis مع he/she/it."
   },
   {
@@ -27,10 +27,10 @@
    "q": "There ___ two bedrooms and a kitchen.",
    "opts": [
     "is",
-    "are",
-    "be"
+    "be",
+    "are"
    ],
-   "a": 1,
+   "a": 2,
    "why": "two bedrooms جمع → there are."
   },
   {
@@ -49,32 +49,32 @@
    "q": "I ___ to the market yesterday.",
    "opts": [
     "go",
-    "goed",
-    "went"
+    "went",
+    "goed"
    ],
-   "a": 2,
+   "a": 1,
    "why": "yesterday = الماضي، وgo فعل غير منتظم: go → went. و«goed» غير موجودة."
   },
   {
    "level": "a1",
    "q": "How ___ money do you need?",
    "opts": [
-    "much",
+    "some",
     "many",
-    "some"
+    "much"
    ],
-   "a": 0,
+   "a": 2,
    "why": "money غير معدود → how much. how many غير مع المعدود."
   },
   {
    "level": "a2",
    "q": "I ___ TV when the phone rang.",
    "opts": [
-    "watched",
     "was watching",
+    "watched",
     "watch"
    ],
-   "a": 1,
+   "a": 0,
    "why": "حدث طويل كان جاريا (كنت أفعل) وحدث قصير قطعه (rang) → was watching."
   },
   {
@@ -114,11 +114,11 @@
    "level": "a2",
    "q": "___ you open the window, please?",
    "opts": [
-    "Could",
     "Should",
+    "Could",
     "Must"
    ],
-   "a": 0,
+   "a": 1,
    "why": "الطلب المؤدب يبدأ بـCould: Could you …? و Should تعطي نصيحة، وMust تعطي إلزاما، ولا تصلح مع طلب بـplease."
   },
   {
@@ -126,21 +126,21 @@
    "q": "The meeting is ___ Monday morning.",
    "opts": [
     "in",
-    "on",
-    "at"
+    "at",
+    "on"
    ],
-   "a": 1,
+   "a": 2,
    "why": "الأيام والتواريخ → on: on Monday morning. in مع الشهر والسنة، وat مع الساعة."
   },
   {
    "level": "b1",
    "q": "If I ___ more time, I would learn Spanish.",
    "opts": [
-    "have",
     "had",
+    "have",
     "would have"
    ],
-   "a": 1,
+   "a": 0,
    "why": "الشرط الثاني (غير واقعي الآن): if + الماضي البسيط، وwould + الفعل."
   },
   {
@@ -148,10 +148,10 @@
    "q": "The man ___ car was stolen called the police.",
    "opts": [
     "who",
-    "which",
-    "whose"
+    "whose",
+    "which"
    ],
-   "a": 2,
+   "a": 1,
    "why": "whose = لمن: سيارته سُرقت. who للفاعل وwhich للأشياء."
   },
   {
@@ -159,21 +159,21 @@
    "q": "He told me he ___ finished the report the day before.",
    "opts": [
     "has",
-    "had",
-    "have"
+    "have",
+    "had"
    ],
-   "a": 1,
+   "a": 2,
    "why": "الكلام المنقول يعيد الزمن إلى الوراء: has finished → had finished، و«the day before» تؤكدها."
   },
   {
    "level": "b1",
    "q": "This bridge ___ in 1998.",
    "opts": [
-    "built",
     "was built",
+    "built",
     "is built"
    ],
-   "a": 1,
+   "a": 0,
    "why": "الجسر بُني (وليس هو من بنى) وفي 1998 → المجهول في الماضي: was built."
   },
   {
@@ -191,11 +191,11 @@
    "level": "b1",
    "q": "The meeting was ___ because of the storm.",
    "opts": [
-    "called off",
+    "called up",
     "called on",
-    "called up"
+    "called off"
    ],
-   "a": 0,
+   "a": 2,
    "why": "call off = ألغى. call on = زار أو طلب من شخص، وcall up = اتصل بالهاتف."
   }
  ],

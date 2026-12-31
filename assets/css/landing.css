@@ -67,7 +67,7 @@
 .dp-sentence .ar{font-size:.79rem;color:#5C6679;margin-top:.15rem}
 .dp-sentence .audio-btn{background:#0A1730;border-color:#0A1730;color:#EBCB74;width:36px;height:36px;flex:none;border-radius:9px}
 .dp-sentence .audio-btn:hover{background:#12224A;color:#fff}
-.dp-sentence .audio-btn.playing{background:var(--gold);border-color:var(--gold);color:#16120A}
+.dp-sentence .audio-btn.playing{background:var(--gold);border-color:var(--gold-text);color:#16120A}
 .dp-q{padding-top:.8rem}
 .demo-panel .chip{color:#242E41;border-color:rgba(12,21,38,.18)}
 .dp-q .q{font-size:.8rem;font-weight:700;margin-bottom:.5rem;color:#2A3448;unicode-bidi:plaintext}
@@ -132,7 +132,7 @@
   .step:first-child{border-inline-start:0;padding-inline-start:0}
 }
 .step .n{font-family:var(--f-lat);font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--gold-ink);margin-bottom:.35rem}
-html[data-theme="dark"] .step .n{color:var(--gold)}
+html[data-theme="dark"] .step .n{color:var(--gold-text)}
 .step b{font-family:var(--f-disp);font-size:1rem;display:block;line-height:1.4}
 .step p{font-size:.84rem;color:var(--muted);margin:.25rem 0 0;line-height:1.75;max-width:34ch}
 
@@ -185,7 +185,7 @@ html[data-theme="dark"] .lvl-cell .go{color:var(--gold-2)}
 .honest-card{padding:1.5rem 0;border-bottom:1px solid var(--line)}
 @media(min-width:760px){.honest-card{padding:1.6rem 1.6rem 1.6rem 0}.honest-card+.honest-card{padding:1.6rem 0 1.6rem 1.6rem;border-inline-start:1px solid var(--line)}}
 .honest-card h3{font-family:var(--f-disp);font-size:1rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.8rem}
-.honest-card h3 svg{width:17px;height:17px;color:var(--gold)}
+.honest-card h3 svg{width:17px;height:17px;color:var(--gold-text)}
 .honest-card li{display:flex;gap:.55rem;font-size:.87rem;color:var(--ink-2);padding:.32rem 0;line-height:1.7}
 .honest-card.now li::before{content:"✓";color:var(--ok);font-weight:700;flex:none}
 .honest-card.soon li::before{content:"–";color:var(--muted-2);font-weight:700;flex:none}
@@ -202,7 +202,7 @@ html[data-theme="dark"] .lvl-cell .go{color:var(--gold-2)}
 .plan.hot .price small{color:rgba(247,244,236,.6)}
 .plan ul{display:grid;gap:.4rem;font-size:.87rem;margin:.5rem 0;position:relative;z-index:1}
 .plan li{display:flex;gap:.55rem;line-height:1.65}
-.plan li::before{content:"✓";color:var(--gold);font-weight:700;flex:none}
+.plan li::before{content:"✓";color:var(--gold-text);font-weight:700;flex:none}
 .plan.hot li::before{color:var(--gold-2)}
 .plan .note{font-size:.74rem;color:var(--muted-2);line-height:1.7}
 .plan.hot .note{color:rgba(247,244,236,.55)}
@@ -215,7 +215,7 @@ html[data-theme="dark"] .lvl-cell .go{color:var(--gold-2)}
 .faq summary:hover{color:var(--gold-ink)}
 html[data-theme="dark"] .faq summary:hover{color:var(--gold-2)}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";margin-inline-start:auto;font-family:var(--f-lat);font-size:1.1rem;color:var(--gold);font-weight:400;line-height:1}
+.faq summary::after{content:"+";margin-inline-start:auto;font-family:var(--f-lat);font-size:1.1rem;color:var(--gold-text);font-weight:400;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq p{font-size:.88rem;color:var(--muted);padding:0 .1rem 1.1rem;line-height:1.85;margin:0;max-width:68ch}
 
@@ -248,7 +248,7 @@ html[data-theme="dark"] .faq summary:hover{color:var(--gold-2)}
 .skill-chip:hover,.skill-chip:focus-visible{border-color:rgba(242,193,78,.6);background:rgba(245,241,230,.1)}
 /* the exam order is the point: numbered, so it reads 1-2-3-4 whichever way the row is scanned */
 .skill-chip .n{font-style:normal;font-weight:700;font-size:.72rem;color:#F2C14E;opacity:.9;min-width:.9rem;font-variant-numeric:tabular-nums}
-.skill-chip em.soon{font-style:normal;font-weight:700;color:var(--gold)}
+.skill-chip em.soon{font-style:normal;font-weight:700;color:var(--gold-text)}
 /* the same strip on a light app page, where the hero colours would vanish */
 .skill-strip.on-light .skill-chip{border-color:rgba(24,32,48,.14);background:#fff}
 .skill-strip.on-light .skill-chip .n{color:#9A7418}
