@@ -2,6 +2,7 @@ import {ICON,esc,mix,store} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
+import {paintVisits} from '../counter.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
@@ -241,12 +242,16 @@ export default async function home(){
     </ul></div>
   </div>
   <p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>
-  <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span><span>صُنع للمتعلمين العرب في ألمانيا</span></div>
+  <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span>
+    <span class="visits" data-visits hidden></span>
+    <span>صُنع للمتعلمين العرب في ألمانيا</span></div>
 </div></footer>`;
 
   /* the landing page is the screen he opens first, so it carries the same bar:
      without it the entry screen has no navigation at all */
   return {html:`<main id="main">${html}</main>${tabbar('home')}`,mount:(el)=>{
+    /* the count is the last thing on the page and the last thing fetched */
+    paintVisits(el);
     /* the numbers the first screen does not need are fetched after it is painted:
        dictionary, exam papers, audio manifest - about 800KB that used to sit in
        front of the hero */

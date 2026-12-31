@@ -9,13 +9,17 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-4a88595504'; /* seo:stamp */
+const VERSION = 'v2-21db7d1eea'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
+/* en and fr are still served if someone has an old link, but they are unlinked and
+   noindexed, so their shells are not precached any more: that was en's 445KB
+   course.json on every install for pages nobody can reach. */
 const LANGS = ['de', 'en', 'fr'];
+const PRECACHE_LANGS = ['de'];
 const shellName = lang => 'almaniti-shell-' + lang + '-' + VERSION;
 const AUDIO = 'almaniti-audio-v2';
 const MEDIA = 'almaniti-media-v2';
-const KEEP = [AUDIO, MEDIA, shellName('root'), ...LANGS.map(shellName)];
+const KEEP = [AUDIO, MEDIA, shellName('root'), ...PRECACHE_LANGS.map(shellName)];
 
 /* which site a request belongs to, taken from its own path */
 function siteOf(pathname) {
@@ -84,7 +88,7 @@ const PRECACHE = [
   './',
   './index.html',
   ...SHARED,
-  ...LANGS.flatMap(l => PER_SITE.map(f => './' + l + '/' + f))
+  ...PRECACHE_LANGS.flatMap(l => PER_SITE.map(f => './' + l + '/' + f))
 ];
 
 

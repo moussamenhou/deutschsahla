@@ -78,11 +78,6 @@ export function topbar(active){
     <div class="topbar-actions">
       <span class="hud hud-gold" title="نقاطك"><b>${s.xp}</b> XP</span>
       ${s.streak.count?`<span class="hud" title="أيام متتالية">${ICON.flame}<b>${s.streak.count}</b></span>`:''}
-      ${getSite()?'':`<span class="lang-switch" style="display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)">
-        <button data-lang="de" aria-label="Deutsch" style="border:0;cursor:pointer;font:700 .72rem var(--f-lat);padding:.3rem .55rem;background:${getLang()==='de'?'var(--navy-900)':'transparent'};color:${getLang()==='de'?'#F5F1E6':'var(--muted)'}">DE</button>
-        <button data-lang="en" aria-label="English" style="border:0;cursor:pointer;font:700 .72rem var(--f-lat);padding:.3rem .55rem;background:${getLang()==='en'?'var(--navy-900)':'transparent'};color:${getLang()==='en'?'#F5F1E6':'var(--muted)'}">EN</button>
-        <button data-lang="fr" aria-label="Français" style="border:0;cursor:pointer;font:700 .72rem var(--f-lat);padding:.3rem .55rem;background:${getLang()==='fr'?'var(--navy-900)':'transparent'};color:${getLang()==='fr'?'#F5F1E6':'var(--muted)'}">FR</button>
-      </span>`}
       <button class="icon-btn" data-theme-toggle aria-label="${dark?'الوضع النهاري':'الوضع الليلي'}" aria-pressed="${dark}">${dark?ICON.sun:ICON.moon}</button>
     </div>
   </div></header>`;

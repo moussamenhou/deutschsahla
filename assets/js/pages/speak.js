@@ -194,7 +194,7 @@ const recReason=r=>r==='nospeech'?'nospeech':(r&&r!=='off'&&r!=='start')?'neterr
 /* ---------- shared bits ---------- */
 const lvLabel=SPK.levelLabel;
 const SRC_AR={dlg:'من حوار',gra:'من القاعدة',vex:'من المفردات'};
-const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع شيئاً.</span></div>`;
+const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع تسجيلاتك ولا شيئاً عنك. والخارج الوحيد عدّاد زيارات مجهول، بلا كوكيز ولا هوية.</span></div>`;
 const recLine=()=>{
   const has=!!SR();
   if(!has)return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام غير متوفر في هذا المتصفح، إذن ستقارن نفسك بالصوت — بلا نقطة مزيفة.</span></div>`;

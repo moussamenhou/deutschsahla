@@ -151,7 +151,7 @@ def chrome_top(base, crumb, current, flat=False):
   <nav class="crumb" aria-label="مسار التصفح">{trail}</nav>'''
 
 
-def chrome_bottom(base, SWBASE=None, flat=False):
+def chrome_bottom(base, SWBASE=None, flat=False, visits=''):
     # the one worker sits at the Pages root; each site's pages point up at it
     SWBASE = SWBASE or re.sub(r'(de|en|fr)/$', '', base)
     return f'''</main>
@@ -160,6 +160,7 @@ def chrome_bottom(base, SWBASE=None, flat=False):
   <a href="{esc(base)}{'#/learn' if flat else 'learn/'}">المسار</a>
   <a href="{esc(base)}{'#/exam' if flat else 'exam/'}">الامتحان</a>
   <a href="{esc(base)}#/sources">المصادر</a>
+  {visits}
 </div></footer>
 <script>
 if ('serviceWorker' in navigator) {{
@@ -865,12 +866,12 @@ def main():
     for lv in en_course['levels']:
         files[f"en/learn/{lv['id']}/index.html"] = en_level_page(en_base, en_course, en_words, lv)
 
+    # only the German site is public: en and fr stay in the repo, unlinked and
+    # noindexed, so they are not advertised to a crawler
     paths = [('de/', '1.0'), ('de/learn/', '0.9')]
     paths += [(f"de/learn/{lv['id']}/", '0.9') for lv in levels]
-    paths += [('fr/', '0.8'), ('fr/learn/', '0.8'), ('fr/learn/fr-a1/', '0.8')]
-    paths += [('en/', '0.9'), ('en/learn/', '0.9')]
-    paths += [(f"en/learn/{lv['id']}/", '0.9') for lv in en_course['levels']]
     paths += [('de/exam/', '0.8')]
+    paths += [('de/guides/sprachniveau-visum/', '0.8'), ('de/guides/telc-maroc/', '0.8')]
     files['sitemap.xml'] = sitemap(base, paths, lastmod)
     files['robots.txt'] = robots(base)
 

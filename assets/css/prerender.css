@@ -360,3 +360,39 @@ footer a { color: var(--muted) }
   .lessons a:hover { background: #0C1729 }
   .note { background: #241E0C; color: #F0C862; border-color: rgba(240, 200, 98, .3) }
 }
+
+/* ---------- the guide pages (/de/guides/…) ----------
+   Long Darija articles: a readable measure, a callout for the "we checked this on"
+   line, and tables that stay inside the phone instead of pushing the page sideways.
+   Scoped to .prose so the existing learn/exam pages are untouched. */
+.prose{max-width:44rem}
+.prose h1.h1{font-family:var(--f-disp);font-weight:800;font-size:clamp(1.5rem,6.4vw,2.05rem);line-height:1.3;margin:0 0 1rem}
+.prose h2{font-family:var(--f-disp);font-weight:700;font-size:1.22rem;line-height:1.4;margin:2rem 0 .6rem}
+.prose h3{font-weight:700;font-size:1rem;margin:1.3rem 0 .4rem}
+.prose p{font-size:1rem;line-height:1.85;margin:.75rem 0;color:var(--ink-2)}
+.prose ul,.prose ol{padding-inline-start:1.25rem;margin:.6rem 0;font-size:1rem;line-height:1.85;color:var(--ink-2)}
+.prose li{margin:.35rem 0}
+.prose a{color:var(--gold-ink);text-decoration:underline;text-underline-offset:3px}
+.prose hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.prose .callout{background:var(--gold-soft);border:1px solid rgba(201,155,46,.4);border-radius:14px;padding:.9rem 1rem;margin:1.2rem 0}
+.prose .callout p{margin:0;font-size:.95rem;line-height:1.8;color:var(--ink)}
+.prose .tbl{overflow-x:auto;margin:1rem 0;-webkit-overflow-scrolling:touch}
+.prose table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:0}
+.prose th,.prose td{text-align:start;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+.prose th{background:var(--paper-2);font-weight:700;white-space:nowrap}
+.prose td{color:var(--ink-2)}
+html[data-theme="dark"] .prose th{background:rgba(247,244,236,.06)}
+@media(max-width:400px){.prose th,.prose td{padding:.5rem .5rem;font-size:.86rem}.prose th{white-space:normal}}
+/* Under 360px three columns cannot be read at body size without shrinking the type,
+   which is not allowed. So each row becomes its own labelled block: the column header
+   is printed above its value from data-label, and the table stops being a table. */
+@media(max-width:359px){
+  .prose .tbl{overflow-x:visible}
+  .prose table,.prose thead,.prose tbody,.prose tr,.prose th,.prose td{display:block;width:auto}
+  .prose thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .prose tr{border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;margin:0 0 .6rem;background:var(--card)}
+  .prose td{border:0;padding:.28rem 0;display:grid;grid-template-columns:minmax(0,1fr);gap:.1rem;font-size:1rem}
+  .prose td[data-label]::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:700;color:var(--muted)}
+  .prose td:first-child{padding-top:0;font-weight:700;color:var(--ink)}
+  html[data-theme="dark"] .prose tr{background:rgba(247,244,236,.04)}
+}

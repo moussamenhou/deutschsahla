@@ -481,3 +481,33 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - Verified at 390 and 320, light and dark: 2 tables + 1 callout + 7 h2 on the visa guide, 1 table + 1 callout + 5 h2 on the telc guide, JSON-LD parses as FAQPage+BreadcrumbList on both, zero horizontal overflow, no page errors. `.prose`, `.callout` and `.tbl` styles added to prerender.css, scoped so learn/ and exam/ are untouched.
 - Section cards on #/learn/<level> now say what is actually behind each skill on that site, from the build-time counts: de Hören 1 917 / Lesen 20 / Schreiben 30 / Sprechen 1 917; en and fr Hören+Sprechen only, with Lesen and Schreiben rendered as non-links saying «غير متوفر بعد» instead of promising a lab that opens on an empty shelf. The Schreiben card no longer claims «تمارين تصحح نفسها» (the writing workshop says itself that no machine reads your German), and the landing strip stops marking writing «قريباً» wherever the site really has writing tasks.
 - build_stats.py also writes `skills` into each data/stats.json (listen/speak from listening.json sentences, read from stories with a transcript, write from the trainer's write parts).
+
+## Round 31 Dec (2): root forwards to /de/, en+fr hidden, guide table fixed, hreflang dropped
+
+- Root index.html is now a door: meta refresh 0 to ./de/, `location.replace('./de/' + location.hash)` so a deep link like /#/learn/a1 lands on /de/#/learn/a1, canonical to /de/, robots noindex, and a plain visible link that works with JS off. The language picker is gone. The manifest link and the service worker registration are kept, and sw.js VERSION was bumped to v2-6c5cc707df so returning visitors do not keep the old root shell in the precache.
+- The DE/EN/FR switcher is removed from the app's topbar (it was the only place in the app that linked the three sites).
+- /en/ and /fr/ stay in the repo, unlinked and now `noindex,follow`. The stale shim at /learn/fr-a1/ that forwards into /fr/ is noindexed too. Sitemap dropped from 18 to 10 URLs: no en/, no fr/, no hash routes; the two guides are in it.
+- hreflang removed from all three index.html files, as asked: these are not translations of one page. Each page keeps its own canonical.
+- Guide table at narrow widths: under 360px the table stops being a table. Each row becomes a card and each cell prints its column header above the value from data-label. Type stays at body size (16px, not shrunk). At 390 the table is a table, and .tbl still scrolls inside itself if a future table is wider. Verified at 320 and 390, light and dark: zero horizontal overflow on the page, the callout renders with its gold ground.
+- Breadcrumb: the middle crumb «الأدلة» is a label, not a link, because there is no /guides/ index page and a 404 in a breadcrumb is worse than a label.
+- Verified: root lands on /de/ with title «ألمانيتي | تعلّم الألمانية…», zero `[data-lang]` nodes and zero links to /en/ or /fr/ in the rendered page; /almaniti/#/learn/a1 lands on /de/#/learn/a1 and renders the level page.
+
+### Counter + service worker weight (same round)
+
+- assets/js/counter.js: abacus.jasoncameron.dev, no account, no key, no cookie. One count per session via a sessionStorage flag, so a refresh or a back-navigation does not inflate it; the flag never leaves the browser. Fetched on requestIdleCallback after the page has painted, with a 4s AbortController; on any failure (down, slow, bad JSON, private mode with no sessionStorage) the element stays hidden and nothing renders. Nothing is shown that was not just received: no cached number, no placeholder.
+- Placed in the footer line that already existed on /de/ («© … ألمانيتي · Almaniti · زيارات: 4 · صُنع للمتعلمين العرب في ألمانيا»). Nothing new on the page.
+- Verified: the endpoint answers 200 `{"value":n}` with `access-control-allow-origin: *`; in the rendered page the footer reads «زيارات: 4» and the wrapper unhides only after the number arrives.
+- sw.js: en and fr shells are no longer precached (PRECACHE_LANGS = ['de']); site detection still knows all three so an old /en/ link still works. That removes en's 445,339 B course.json plus its site/stats/index from every install. VERSION v2-133acf4c21.
+- Door proof, served the way Pages serves it (repo root at /almaniti/): /almaniti/ lands on /almaniti/de/ with the German home's title and h1; /almaniti/#/learn/a1 lands on /almaniti/de/#/learn/a1 and renders the level page with its four section cards. The earlier 404 screenshot was taken against a preview server whose root did not contain the repo — my error, not the forwarder's.
+
+### Guide footers carry the same count; generator sitemap fixed
+
+- The two guide pages now carry the same quiet «زيارات: n» in the footer line that already held the links: same service, same sessionStorage gate, same fail-silent rule, inline so a static page needs no module. Verified in the rendered page: «زيارات: 5», no page errors.
+- build/seo_pages.py would have put en/ and fr/ back in the sitemap on its next run; its path list now emits the German pages and the two guides only.
+- SEO sweep of the 19 built pages: every indexable page has one h1 and its own title; the eight legacy shims (/learn/, /exam/, /learn/a1…c1/, /learn/fr-a1/) already carry noindex,follow and a canonical to the /de/ page, so their repeated title cannot compete in search. The app shell /de/index.html has no static h1 — the h1 is rendered by the app; every crawlable counterpart under /de/learn/ and /de/exam/ has one.
+
+### Shell title and description
+
+- /de/index.html carried a generic `<title>ألمانيتي — تعلّم الألمانية</title>` while its own og:title was specific. Title is now «ألمانيتي — تعلّم الألمانية بالعربية من A1 إلى C1 (120 درساً)» (60 chars) and the description names the real numbers: 120 lessons, a 1 279-word dictionary with pronunciation, 5 timed mock exams, free, no signup, works offline. og: and twitter: descriptions follow the same text. The app still overwrites title/description per route at runtime; this is what a crawler and a no-JS visitor get.
+- No static h1 was added to the shell (main's call: the app draws its own h1, a second one would be worse than none).
+- Hero backdrop: I built the slot, then reverted it. `.hero` already owns `::before` (two radial gold/blue glows) and `::after` (an overlay) in landing.css, and appending a second set silently replaced the glow — a regression I caught by reading computed styles before shipping. The picture will go in as its own element next round, not by overriding those pseudo-elements. app.css is back to byte-identical with the live file. assets/js/heroart.js is in the tree as the data slot, not yet shipped.
