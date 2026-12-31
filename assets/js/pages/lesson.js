@@ -228,10 +228,13 @@ function mountLesson(el,les,total,next){
     const n=state.answered.size;
     bar.style.width=Math.round(n/total*100)+'%';
     count.textContent=`${n}/${total}`;
-    const pct=n?Math.round(state.correct/n*100):0;
+    /* the ring is the first number a learner reads, so it is measured the same way the
+       completion card is: right answers over the lesson's whole exercise count. How many
+       were actually answered is said separately, not folded into the percentage. */
+    const pct=total?Math.round(state.correct/total*100):0;
     el.querySelector('#ring').style.setProperty('--p',pct);
     el.querySelector('#ringtxt').textContent=pct+'%';
-    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${n} صحيح`:'أجب على التمارين لترى النتيجة';
+    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${total} صحيح · أجبت عن ${n}`:'أجب على التمارين لترى النتيجة';
   };
   const mark=(box,ok,chosen)=>{
     if(box.dataset.done)return;
