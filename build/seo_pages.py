@@ -784,80 +784,19 @@ def patch_index_jsonld(out_root, jsonld):
     return False
 
 
-SHELL_FILES = [
-    'index.html', 'manifest.webmanifest', 'assets/css/base.css', 'assets/css/app.css',
-    'assets/css/landing.css', 'assets/css/prerender.css', 'assets/fonts/fonts.css',
-    'assets/js/app.js', 'assets/js/core.js', 'assets/js/ui.js', 'assets/js/data.js',
-    'assets/js/meta.js', 'assets/js/srs.js', 'assets/js/pages/home.js', 'assets/js/pages/learn.js',
-    'assets/js/pages/lesson.js', 'assets/js/pages/study.js', 'assets/js/pages/exam.js',
-    'assets/js/pages/me.js',
-    # pages and modules added by the workshop wave: without them a change to one of these
-    # would not move the stamp, and a deploy would sit in the old cache
-    'assets/js/pages/cards.js', 'assets/js/pages/trainer.js', 'assets/js/pages/games.js',
-    'assets/js/pages/listen.js', 'assets/js/pages/stories.js', 'assets/js/pages/check.js',
-    'assets/js/games/kit.js', 'assets/js/games/bank.js', 'assets/js/games/pairs.js',
-    'assets/js/games/listen.js', 'assets/js/games/build.js', 'assets/js/games/blitz.js',
-    # the four rounds the games workshop added: without them here a deploy that only
-    # touches one of these files would leave the old cache in place
-    'assets/js/games/spell.js', 'assets/js/games/cloze.js',
-    'assets/js/games/memory.js', 'assets/js/games/dialog.js',
-    'assets/js/listen.js',
-    'assets/css/cards.css', 'assets/css/trainer.css', 'assets/css/games.css',
-    # the three modules added after the shell list was first written: without them a deploy
-    # that only changes one of these would not move the stamp
-    'assets/js/words.js', 'assets/js/pages/watch.js', 'assets/js/pages/speak.js',
-    # the work section: its page module and its stylesheet were never added here, so a
-    # deploy that changed only those two sat in the old cache
-    'assets/js/pages/work.js', 'assets/css/work.css',
-    # the reading lab and the writing workshop: both changed with the reading/writing
-    # corpus, and neither was in this list, so a deploy of only those files kept the old cache
-    'assets/js/pages/read.js', 'assets/js/pages/write.js',
-    # the corpus those two pages read: cached on first open, so a change to it has to
-    # move the stamp or a returning visitor keeps the old texts
-    'de/data/reading.json', 'de/data/writing.json',
-    'en/data/reading.json', 'en/data/writing.json',
-    'fr/data/reading.json', 'fr/data/writing.json',
-]
+# The shell list lives in build/shell/*.json, one file per workshop, and sw.js carries
+# the union of them as a plain static array (build/stamp_sw.py writes it). A workshop
+# adds a file to its own manifest and never touches this list or sw.js.
+import stamp_sw as shell_manifests  # noqa: E402  (build/ is on the path when this runs)
+SHELL_FILES = shell_manifests.shell_paths() + shell_manifests.STAMP_EXTRA
 
 
 def stamp_sw(out_root):
-    """sw.js carries a short hash of the shell files, so a deploy lands in a fresh cache."""
-    h = hashlib.sha256()
-    for rel in SHELL_FILES:
-        p = os.path.join(out_root, rel)
-        if os.path.exists(p):
-            h.update(rel.encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    # the course itself: a lesson file or the dictionary changes what a returning
-    # visitor sees, and both are cached on first open, so they move the stamp too
-    import glob as _glob
-    for pat in ('de/data/lessons/*.json', 'de/data/course.json', 'de/data/dict.json'):
-        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
-            h.update(os.path.basename(p).encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    # the generated static pages: a returning visitor has the same page cached, so a
-    # change to one of them has to move the stamp too
-    for pat in ('de/index.html', 'en/index.html', 'fr/index.html',
-                'learn/index.html', 'learn/*/index.html', 'learn/*/*/index.html',
-                'exam/index.html', 'exam/*/index.html'):
-        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
-            h.update(os.path.relpath(p, out_root).encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    digest = h.hexdigest()[:10]
-    path = os.path.join(out_root, 'sw.js')
-    if not os.path.exists(path):
-        return digest
-    with open(path, encoding='utf-8') as f:
-        src = f.read()
-    new = re.sub(r"const VERSION = '[^']*'; /\* seo:stamp \*/",
-                 f"const VERSION = 'v2-{digest}'; /* seo:stamp */", src)
-    if new != src:
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write(new)
-    return digest
+    """sw.js carries a short hash of the shell files, so a deploy lands in a fresh cache.
+    The shell list itself comes from build/shell/*.json; both halves are done in one place."""
+    shell_manifests.write_shell(out_root)
+    shell_manifests.stamp(out_root)
+    return shell_manifests.digest(out_root)
 
 
 def write(out_root, rel, content):

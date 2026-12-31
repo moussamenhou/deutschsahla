@@ -1,0 +1,18 @@
+{
+ "owner": "games",
+ "note": "the practice games: their index, the round modules and their stylesheet. A new game adds its module here, never to sw.js",
+ "paths": [
+  "assets/css/games.css",
+  "assets/js/pages/games.js",
+  "assets/js/games/kit.js",
+  "assets/js/games/bank.js",
+  "assets/js/games/pairs.js",
+  "assets/js/games/listen.js",
+  "assets/js/games/build.js",
+  "assets/js/games/blitz.js",
+  "assets/js/games/spell.js",
+  "assets/js/games/cloze.js",
+  "assets/js/games/memory.js",
+  "assets/js/games/dialog.js"
+ ]
+}
