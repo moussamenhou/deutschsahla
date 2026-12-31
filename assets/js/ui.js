@@ -102,9 +102,9 @@ export function channelFloat(){
   </a>`;
 }
 
-export function shell(html,{active='',bare=false}={}){
+export function shell(html,{active='',bare=false,channel=true}={}){
   if(bare)return `<main id="main">${html}</main>`;
-  return `${topbar(active)}<main id="main">${deOnlyNotice(active)}${html}</main>${tabbar(active)}${channelFloat()}`;
+  return `${topbar(active)}<main id="main">${deOnlyNotice(active)}${html}</main>${tabbar(active)}${channel?channelFloat():''}`;
 }
 export const badgePill=(t,cls='')=>`<span class="chip ${cls}">${t}</span>`;
 export function ring(pct,label=''){

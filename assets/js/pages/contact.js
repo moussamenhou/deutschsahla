@@ -91,7 +91,7 @@ export async function contactPage(){
       </ul>
       <p class="tiny" style="margin:.7rem 0 0">هذه الصفحة لا تطلب بريدك ولا رقمك، ولا تحتفظ بما تكتبه: النص يبقى في جهازك حتى ترسله بنفسك.</p>
     </div>
-  </div>`,{active:'contact'});
+  </div>`,{active:'contact',channel:false});   /* the card below already carries the channel, and a floating one would sit over the message box */
 
   return {html,mount(el){
     const msg=el.querySelector('#ct-msg');
