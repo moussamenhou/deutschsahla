@@ -79,3 +79,49 @@
 .wk-del:hover{color:var(--err)}
 .wk-del svg{width:14px;height:14px}
 .wk-empty{padding:var(--sp-3) 0}
+
+/* ── كيفاش تخدم: the explainer films on the writing page ────────────────────────
+   A quiet band above the tasks: one poster, a gold play badge, the title in the
+   site's display face. It must read as part of the page, not as a video bolted on,
+   so it borrows the card, the chip and the gold of everything around it and stays
+   below the page head in weight. */
+.how-band{margin:var(--sp-6) 0 var(--sp-4)}
+.how-head{margin-bottom:var(--sp-3)}
+.how-head .small{max-width:56ch;line-height:1.85;color:var(--muted)}
+.how-strip{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
+.how-card{display:flex;flex-direction:row;align-items:stretch;gap:0;max-width:640px;text-align:start;padding:0;border:1px solid var(--line);
+  border-radius:var(--r-lg);background:var(--card);overflow:hidden;cursor:pointer;font:inherit;color:var(--ink);
+  transition:border-color .18s var(--ease),transform .18s var(--ease)}
+.how-card:hover,.how-card:focus-visible{border-color:var(--gold-text);transform:translateY(-1px)}
+.how-thumb{position:relative;display:block;flex:0 0 46%;aspect-ratio:16/9;align-self:center;background:var(--navy-800);overflow:hidden}
+.how-body{display:flex;flex-direction:column;justify-content:center;gap:.15rem;padding:.5rem .9rem}
+.how-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.how-dur{position:absolute;inset-inline-start:.5rem;bottom:.5rem;font-style:normal;font-size:.7rem;font-weight:700;
+  padding:.12rem .45rem;border-radius:var(--r-pill);background:rgba(6,14,30,.72);color:#F5F1E6;letter-spacing:.02em}
+.how-play{position:absolute;inset-inline-end:.5rem;bottom:.5rem;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;background:var(--gold);color:#0A1730;box-shadow:0 2px 10px rgba(6,14,30,.35)}
+.how-t{display:block;font-family:var(--f-disp);font-weight:700;font-size:1.02rem;line-height:1.4}
+.how-k{display:block;font-size:.82rem;line-height:1.75;color:var(--muted)}
+html.how-open{overflow:hidden}
+.how-lb{position:fixed;inset:0;z-index:1200;background:rgba(6,14,30,.86);display:grid;place-items:center;padding:var(--sp-3)}
+.how-lb[hidden]{display:none}
+.how-lb-box{position:relative;width:min(100%,1000px);border-radius:var(--r-lg);overflow:hidden;background:#0A1730;
+  box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.how-lb-v{display:block;width:100%;height:auto;background:#0A1730}
+.how-ctl{display:flex;align-items:center;gap:.6rem;padding:.5rem .8rem;background:#0A1730;border-top:1px solid rgba(245,241,230,.12)}
+.how-btn{flex:none;width:32px;height:32px;font-size:.85rem;border-radius:50%;border:1px solid rgba(245,241,230,.28);
+  background:transparent;color:#F5F1E6;font-size:.8rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.how-btn:hover,.how-btn:focus-visible{border-color:var(--gold);color:var(--gold)}
+.how-bar{flex:1;height:6px;border-radius:var(--r-pill);background:rgba(245,241,230,.18);cursor:pointer;position:relative}
+.how-bar i{display:block;height:100%;width:0;border-radius:inherit;background:var(--gold);transition:width .12s linear}
+.how-time{flex:none;font-size:.72rem;color:#C9D3E4;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.how-lb-x{position:absolute;top:.5rem;inset-inline-end:.5rem;z-index:2;width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(245,241,230,.35);background:rgba(6,14,30,.6);color:#F5F1E6;font-size:1rem;cursor:pointer}
+.how-lb-t{padding:.55rem .85rem;font-size:.85rem;color:#F5F1E6;background:#0A1730}
+@media(max-width:560px){
+  .how-card{flex-direction:column;max-width:none}
+  .how-thumb{flex:none;width:100%;align-self:stretch}
+  .how-body{padding:.7rem .85rem .85rem}
+  .how-lb{padding:0}
+  .how-lb-box{border-radius:0;width:100%}
+}
