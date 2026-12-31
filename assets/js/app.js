@@ -19,6 +19,7 @@ import {readShelf,readText} from './pages/read.js';
 import {writeShelf} from './pages/write.js';
 import {morePage} from './pages/more.js';
 import {contactPage} from './pages/contact.js';
+import {syncChannelFloat} from './wafloat.js';
 import {workHub,workAusbildung,workWege,workFirmen,workLeben,workAraa2} from './pages/work.js';
 import {downloadPage} from './pages/download.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
@@ -153,6 +154,10 @@ function syncLang(path){
 export async function render(){
   const hash=location.hash.replace(/^#/,'')||'/';
   let path=hash.split('?')[0];
+  /* the channel pill belongs to the home page and nowhere else: leaving home it
+     blows apart, arriving home it comes together out of dust. It lives outside
+     #app, so the route change never cuts its animation short. */
+  syncChannelFloat(path==='/'||path==='');
   syncLang(path);
   applyMeta(path);
   /* a site serves one language only: a level or lesson that belongs to another
@@ -184,9 +189,6 @@ export async function render(){
     const out=await page(...params);
     const html=typeof out==='string'?out:out.html;
     app.innerHTML=html;
-    /* the floating channel pill is part of the shell; the page reserves its height
-       here, once, so no page can forget to and nothing is read behind it */
-    document.body.classList.toggle('has-wa',!!app.querySelector('.wa-float'));
     app.classList.remove('fade-in');void app.offsetWidth;app.classList.add('fade-in');
     /* the class is applied right here, so the cleanup belongs here too: a guard on
        a fixed timer can fire before a slow render and never look at it again */

@@ -3,7 +3,6 @@ import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
 import {ICON,store,rank,todayStr,esc,arCount, arN, grp} from './core.js';
 import {getLang,getSite} from './data.js';
-import {CHANNEL_URL} from './support.js';
 
 const NAV=[
   {href:'#/',label:'الرئيسية',icon:'home',id:'home'},
@@ -87,24 +86,9 @@ export function tabbar(active){
   const on=tabFor(active);
   return `<nav class="tabbar" aria-label="التنقل">${tabs().map(t=>`<a href="${t.href}" class="${t.id===on?'on':''}"${t.id===on?' aria-current="page"':''}>${ICON[t.icon]||ICON.more}<span>${t.label}</span></a>`).join('')}</nav>`;
 }
-/* ---------- the channel, floating ----------
-   One pill, pinned above the bottom bar on every page: the owner's WhatsApp channel,
-   green but glass (translucent + blurred), with an up chevron. It is part of the
-   shell so it is there the moment a page opens and stays put while the page scrolls;
-   the room it takes is reserved in CSS, so nothing is ever read behind it. */
-const WA_MARK='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.22.84.86-3.14-.2-.32a8.2 8.2 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23s-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.65.81-.8.98-.15.16-.29.18-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.67-1.25-1.49-1.4-1.74-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.83-.2-.48-.4-.42-.56-.42-.14 0-.31-.02-.47-.02s-.43.06-.66.31c-.23.25-.86.85-.86 2.06 0 1.21.88 2.38 1 2.55.12.17 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.51.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>';
-const UP_CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>';
-export function channelFloat(){
-  return `<a class="wa-float" href="${CHANNEL_URL}" target="_blank" rel="noopener" aria-label="تابع قناة ألمانيتي على واتساب">
-    <span class="wa-float-ic">${WA_MARK}</span>
-    <span class="wa-float-tx">قناة ألمانيتي على واتساب</span>
-    <span class="wa-float-up">${UP_CHEV}</span>
-  </a>`;
-}
-
-export function shell(html,{active='',bare=false,channel=true}={}){
+export function shell(html,{active='',bare=false}={}){
   if(bare)return `<main id="main">${html}</main>`;
-  return `${topbar(active)}<main id="main">${deOnlyNotice(active)}${html}</main>${tabbar(active)}${channel?channelFloat():''}`;
+  return `${topbar(active)}<main id="main">${deOnlyNotice(active)}${html}</main>${tabbar(active)}`;
 }
 export const badgePill=(t,cls='')=>`<span class="chip ${cls}">${t}</span>`;
 export function ring(pct,label=''){

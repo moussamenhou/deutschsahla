@@ -1,5 +1,5 @@
 import {ICON,esc,mix,store, arN, arNP, grp} from '../core.js';
-import {skillStrip,tabbar,levelCards,channelFloat} from '../ui.js';
+import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
@@ -251,7 +251,7 @@ export default async function home(){
 
   /* the landing page is the screen he opens first, so it carries the same bar:
      without it the entry screen has no navigation at all */
-  return {html:`<main id="main">${html}</main>${tabbar('home')}${channelFloat()}`,mount:(el)=>{
+  return {html:`<main id="main">${html}</main>${tabbar('home')}`,mount:(el)=>{
     /* the count is the last thing on the page and the last thing fetched */
     paintVisits(el);
     /* the numbers the first screen does not need are fetched after it is painted:

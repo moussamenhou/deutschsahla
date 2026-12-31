@@ -952,8 +952,7 @@ html[data-theme="dark"] .ct-type[aria-pressed="true"]{background:var(--gold);col
   border:1px solid rgba(37,211,102,.45);
   color:#0A3B22;font-size:.8rem;font-weight:700;line-height:1.25;
   box-shadow:0 12px 30px -16px rgba(11,20,36,.45),inset 0 1px 0 rgba(255,255,255,.42);
-  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .2s ease;
-  animation:waIn .55s var(--ease-out) both}
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .2s ease}
 .wa-float:hover{transform:translateY(-2px)}
 .wa-float.is-scrolled{box-shadow:0 18px 40px -18px rgba(11,20,36,.6),inset 0 1px 0 rgba(255,255,255,.42)}
 .wa-float-ic{display:grid;place-items:center;color:#0F7A42;flex:0 0 auto}
@@ -966,7 +965,6 @@ html[data-theme="dark"] .wa-float{background:linear-gradient(rgba(37,211,102,.18
   color:#DFF7E6;box-shadow:0 14px 34px -16px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.09)}
 html[data-theme="dark"] .wa-float.is-scrolled{box-shadow:0 20px 44px -18px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.09)}
 html[data-theme="dark"] .wa-float-ic{color:#5AE79B}
-@keyframes waIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 /* the room it takes, so a page's last line is never under it */
 body.has-wa main{padding-bottom:calc(var(--tab) + 62px)}
 body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
@@ -975,4 +973,4 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
   body.has-wa main{padding-bottom:calc(3rem + 58px)}
   body.has-wa .toast{bottom:68px}
 }
-@media(prefers-reduced-motion:reduce){.wa-float{animation:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.wa-float{transition:none}}
