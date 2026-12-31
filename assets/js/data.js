@@ -69,6 +69,9 @@ export const stories=()=>getJSON('data/stories.json');
    tasks. Both are German content shared by de/en/fr, like stories.json. */
 export const reading=()=>getJSON('data/reading.json');
 export const writing=()=>getJSON('data/writing.json');
+/* the explainer films: short Darija videos that sit on the writing page and teach how
+   to work with the site. Same shape as stories.json - content, not progress. */
+export const how=()=>getJSON('data/how.json');
 export const site=()=>getJSON(root()+'site.json');
 export const check=()=>getJSON(root()+'check.json');
 /* the work-and-Germany section: news, stories and the firm list, each item carrying
