@@ -771,20 +771,25 @@ background:#fff;color:#0F2142;text-decoration:none;font-weight:700;font-size:.97
 #seo-home .lvl{{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0}}
 #seo-home .lvl a{{padding:.35rem .7rem;border:1px solid rgba(216,166,43,.5);border-radius:999px;
 color:#0F2142;text-decoration:none;font-size:.9rem;font-weight:700;background:#FBF1D6}}
+#seo-home .more{{font-size:.88rem;color:#5C6679;margin:1rem 0 0;line-height:2.1}}
+#seo-home .more a{{color:#0F2142;text-decoration:underline;text-underline-offset:2px}}
 </style>
-<h1>تعلّم الألمانية بالعربية: {n} درساً من A1 إلى C1، مجاناً وبلا تسجيل</h1>
-<p>دروس مكتوبة كاملة بالعربية، ومفردات بالنطق الألماني، وقواعد مشروحة، وحوارات، وامتحانات telc
-تجريبية بمؤقت. كل شيء مفتوح، ويعمل على الهاتف حتى بلا إنترنت.</p>
+<h1>تعلّم الألمانية بالعربية، والطريق كامل حتى العمل في ألمانيا</h1>
+<p>هذا ماشي غير كورس ألمانية. {n} درساً من A1 إلى C1، ثم امتحان تجريبي، ثم سيرة ورسالة بالألمانية،
+ثم تحضير المقابلة، ثم الوصول والعمل: خمس مراحل، كل واحدة كتقول ليك شنو كتعرف دير فيها وشنو كتفتح ليك
+اللي من بعدها. كل شيء مفتوح، ويعمل على الهاتف حتى بلا إنترنت.</p>
 <ul>
-<li><a href="start/">ابدأ من الصفر: خطة {a1} يوماً<span>درس واحد كل يوم، 15 دقيقة</span></a></li>
-<li><a href="lessons/">كل الدروس ({n})<span>عنوان كل درس، ومستواه، ووقته</span></a></li>
-<li><a href="grammatik/">القواعد ({g})<span>من A1 إلى C1، كل قاعدة في درسها</span></a></li>
-<li><a href="wortschatz/">القاموس ({w} كلمة)<span>المعنى العربي، الجمع، والنطق</span></a></li>
-<li><a href="stories/">القصص والأفلام ({f})<span>قصة ألمانية قصيرة بترجمة عربية</span></a></li>
-<li><a href="exam/">امتحانات telc التجريبية<span>بنية رسمية، مؤقت، وتصحيح مع الشرح</span></a></li>
+<li><a href="learn/">01 · تعلّم الألمانية ({n} درساً)<span>مفردات بالنطق، قواعد مشروحة، حوارات، وتمارين</span></a></li>
+<li><a href="exam/">02 · أثبت المستوى<span>امتحانات telc تجريبية بمؤقت، وتصحيح مع الشرح</span></a></li>
+<li><a href="https://moussamenhou.github.io/bewerbung-sahla/">03 · ابنِ الملف بالألمانية<span>سيرة مجانية، ورسالة على قياس الإعلان</span></a></li>
+<li><a href="https://moussamenhou.github.io/sahla/">04 · تحضّر المقابلة<span>33 سؤالاً بجواب ألماني، وتمرين بصوتك</span></a></li>
+<li><a href="guides/sprachniveau-visum/">05 · توصل وتخدم<span>شحال من الألمانية كتطلب الفيزا، وشنو كيتسنى منك</span></a></li>
 </ul>
 <div class="lvl"><a href="learn/a1/">A1</a><a href="learn/a2/">A2</a><a href="learn/b1/">B1</a>
 <a href="learn/b2/">B2</a><a href="learn/c1/">C1</a></div>
+<p class="more"><a href="start/">خطة {a1} يوماً</a> · <a href="lessons/">كل الدروس ({n})</a> ·
+<a href="grammatik/">القواعد ({g})</a> · <a href="wortschatz/">القاموس ({w} كلمة)</a> ·
+<a href="stories/">القصص والأفلام ({f})</a></p>
 </section>'''
 
 

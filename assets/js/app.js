@@ -10,6 +10,8 @@ import {shell} from './ui.js';
 
 const P={
   home:      ()=>import('./pages/home.js').then(m=>m.default),
+  roadIndex: ()=>import('./pages/road.js').then(m=>m.roadIndex),
+  stagePage: ()=>import('./pages/road.js').then(m=>m.stagePage),
   learnIndex:()=>import('./pages/learn.js').then(m=>m.learnIndex),
   levelPage: ()=>import('./pages/learn.js').then(m=>m.levelPage),
   lessonPage:()=>import('./pages/lesson.js').then(m=>m.default),
@@ -112,6 +114,8 @@ const notFound=()=>shell(`<div class="page page-narrow">
 
 const routes=[
   [/^\/?$/,'home'],
+  [/^\/road\/?$/,'roadIndex'],
+  [/^\/road\/([a-z0-9-]+)\/?$/,'stagePage'],
   [/^\/learn\/?$/,'learnIndex'],
   [/^\/learn\/([a-z0-9-]+)\/?$/,'levelPage'],
   [/^\/lesson\/([a-z0-9-]+)\/?$/,'lessonPage'],

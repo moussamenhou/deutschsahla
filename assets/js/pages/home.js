@@ -3,6 +3,8 @@ import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
+import {STAGES} from '../spine.js';
+import {roadRows, levelReasons} from './road.js';
 import {nextLesson} from '../progress.js';
 import {quickStartHTML,mountQuickStart} from '../quickstart.js';
 
@@ -48,44 +50,7 @@ export default async function home(){
   const heroLine=les.dialog[0];
   const mod=c.modules.find(m=>m.id==='a1-m01')||{};
 
-  const html=`
-<header class="lp-nav"><div class="wrap">
-  <a href="#/" class="brand brand-dark" aria-label="DeutschSahla">
-    ${MARK}
-    <span class="brand-name">DeutschSahla</span>
-  </a>
-  <nav class="lp-links" aria-label="أقسام الصفحة">
-    <a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
-    <a href="#pricing" data-scroll="#pricing">الدعم</a>
-  </nav>
-  <div class="lp-nav-cta">
-    <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
-    <a class="btn btn-sm btn-primary" href="${startHref}">${anyDone?'واصل':'ابدأ الدرس'}</a>
-  </div>
-</div></header>
-
-<section class="hero">
-  <div class="wrap hero-in">
-    <div>
-      <div class="flagline"></div>
-      <div class="kicker">${mix(esc('منهج '))}<span class="k-brand">telc</span>${mix(esc(' · A1 → C1 · بالعربية'))}</div>
-      <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em> بالعربية.</h1>
-      <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
-      ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
-        id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
-        solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length
-      }:null})}
-      <div class="hero-note">
-        <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
-        <span>${ICON.check} بلا تسجيل</span>
-        <span>${ICON.check} بلا بطاقة بنكية</span>
-        <span>${ICON.check} كل المحتوى مفتوح الآن</span>
-      </div>
-      <!-- the four skills named the way telc names them, each one a direct way in -->
-      ${skillStrip()}
-    </div>
-
-    <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
+  const demoPanel=`    <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
       <div class="dp-top">
         <div class="t">الوحدة 1 · الدرس 1<span>${esc(mod.titleDe||'A1')}</span></div>
         <span class="chip">${arNP(les.minutes,'minute')}</span>
@@ -107,6 +72,61 @@ export default async function home(){
         <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${grp(audioCount)}</span> ملف صوتي</span>
         <a class="go" href="#/lesson/a1-m01-l1">افتح الدرس ${ICON.arrow}</a>
       </div>
+    </div>`;
+
+  const html=`
+<header class="lp-nav"><div class="wrap">
+  <a href="#/" class="brand brand-dark" aria-label="DeutschSahla">
+    ${MARK}
+    <span class="brand-name">DeutschSahla</span>
+  </a>
+  <nav class="lp-links" aria-label="أقسام الصفحة">
+    <a href="#/road">الطريق</a><a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
+    <a href="#pricing" data-scroll="#pricing">الدعم</a>
+  </nav>
+  <div class="lp-nav-cta">
+    <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
+    <a class="btn btn-sm btn-primary" href="${startHref}">${anyDone?'واصل':'ابدأ الدرس'}</a>
+  </div>
+</div></header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="flagline"></div>
+      <div class="kicker">${mix(esc('الطريق إلى ألمانيا · خمس مراحل'))}</div>
+      <h1 class="disp">من «بغيت نتعلم الألمانية»<br><em>حتى «وصلت لألمانيا وخدمت»</em></h1>
+      <p class="lead">ماشي غير كورس ألمانية: تتعلم اللغة، تثبت المستوى، تبني الملف، تحضّر المقابلة، وتوصل وتخدم. الألمانية مرحلة وحدة من خمس، وهي اللي كتفتح الباقي.</p>
+      ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
+        id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
+        solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length
+      }:null})}
+      <div class="hero-note">
+        <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
+        <span>${ICON.check} بلا تسجيل</span>
+        <span>${ICON.check} بلا بطاقة بنكية</span>
+        <span>${ICON.check} كل المحتوى مفتوح الآن</span>
+      </div>
+      <!-- the road is the second door out of the first screen: the quick start opens
+           the lesson you are on, this opens the whole path -->
+      <div class="hero-cta" style="margin-top:1.15rem">
+        <a class="btn btn-ghost btn-lg" href="#/road">شوف الطريق كامل · خمس مراحل ${ICON.arrow}</a>
+      </div>
+      <!-- the four skills stay, named the way telc names them and in exam order: they were
+           asked for by name, and a launch is the wrong place to quietly drop them -->
+      ${skillStrip()}
+    </div>
+
+    <div class="rd-panel" aria-label="مراحل الطريق الخمس">
+      <div class="rd-panel-h">
+        <div class="t">الطريق إلى ألمانيا<span>THE ROAD</span></div>
+        <div class="c">05 · مراحل</div>
+      </div>
+      ${STAGES.map(s=>`<a class="rd-item" href="#/road/${s.id}">
+        <span class="n">${s.n}</span>
+        <span class="t"><b>${esc(s.title)}</b><i>${esc(s.oneline)}</i></span>
+        <span class="go">${ICON.arrow}</span>
+      </a>`).join('')}
     </div>
   </div>
 </section>
@@ -118,14 +138,13 @@ export default async function home(){
   <div><b class="num" data-st="hours">${grp(Math.floor(st.minutes/60))}</b><span>ساعة دروس مكتوبة</span></div>
 </div></div>
 
-<section class="sect"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">كيف يعمل</div><h2 class="h2">أربع خطوات، وبلا تعقيد</h2>
-    <p>لا تسجيل ولا التزام. حدّد مستواك، واتبع المسار، وتدرّب كل يوم نحو 15 دقيقة.</p></div>
-  <div class="steps rv">
-    <div class="step"><div class="n">01</div><b>حدد مستواك</b><p>اختبار من 34 سؤالاً من A1 إلى C1، يحدد لك المستوى الذي تبدأ منه.</p></div>
-    <div class="step"><div class="n">02</div><b>تبع المسار</b><p>وحدات مرتبة: مفردات، وقاعدة، وحوار، وتمارين في كل درس.</p></div>
-    <div class="step"><div class="n">03</div><b>تمرن كل نهار</b><p>بطاقات المفردات تعيد عليك الكلمات في الوقت المناسب.</p></div>
-    <div class="step"><div class="n">04</div><b>جرب الامتحان</b><p>نماذج telc بمؤقت، وتصحيح مع شرح كل جواب.</p></div>
+<section class="sect" id="road"><div class="wrap">
+  <div class="sect-head rv"><div class="kicker">الطريق</div><h2 class="h2">خمس مراحل، من أول درس حتى الخدمة</h2>
+    <p>هنا الفرق. المواقع الأخرى كتوقف عند الامتحان. هنا كتكمل معاك حتى الملف والمقابلة والوصول. وكل مرحلة كتقول ليك شنو غادي تعرف دير فيها، وشنو كتفتح ليك اللي من بعدها.</p></div>
+  <div class="rv">${roadRows()}</div>
+  <div class="row rv" style="margin-top:1.3rem;gap:.5rem;flex-wrap:wrap">
+    <a class="btn btn-navy" href="#/road">شوف الطريق كامل ${ICON.arrow}</a>
+    <a class="btn btn-ghost" href="#/road/learn">ابدا من المرحلة 01</a>
   </div>
 </div></section>
 
@@ -135,12 +154,20 @@ export default async function home(){
   <div class="rv">
     ${levelCards(lv,homeProg)}
   </div>
+  <div class="rd-sec rv">
+    <div class="kicker">وعلاش هاد المستويات</div>
+    <h3 class="h3">كل مستوى، وشنو كتسوى بيه ف الملف</h3>
+    <p class="small">المستوى ماشي غير رقم كتزيدو. كل مستوى كيسدّ حاجة معينة ف الطريق، وهاد الجدول كيقول شنو كيسدّ بالضبط، ومنين جبنا الخبر.</p>
+    ${levelReasons()}
+  </div>
 </div></section>
 
 <section class="sect"><div class="wrap">
   <div class="sect-head rv"><div class="kicker">جرّب الآن</div><h2 class="h2">سمع جملة من الدرس الأول</h2>
     <p>هذه جمل حقيقية من الوحدة الأولى، بصوت ألماني مسجّل. اضغط على الزر واستمع.</p></div>
-  <div class="demo rv">
+  <div class="rd-try rv">
+    ${demoPanel}
+    <div class="demo">
     ${demo.map((d,i)=>`<div class="demo-row">
       <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
       <div class="say">
@@ -152,6 +179,7 @@ export default async function home(){
     <div class="row-between" style="margin-top:var(--sp-5);flex-wrap:wrap;gap:.6rem">
       <span class="tiny">هذه ${demo.length} ${arN(demo.length,'sentence')} من أصل <span data-st="lessons">${st.lessons}</span> درساً. والباقي في المسار.</span>
       <a class="btn btn-sm btn-primary" href="#/lesson/a1-m01-l1">افتح الدرس كامل ${ICON.arrow}</a>
+    </div>
     </div>
   </div>
 </div></section>
@@ -239,7 +267,7 @@ export default async function home(){
       <p class="tiny" style="margin-top:.6rem">مبني على منهج CEFR وبنية امتحانات telc. وليس تابعاً لـ telc.</p>
     </div>
     <div><h4>المنصة</h4><ul>
-      <li><a href="#/learn">المسار والدروس</a></li><li><a href="#/dict">القاموس</a></li>
+      <li><a href="#/road">الطريق إلى ألمانيا</a></li><li><a href="#/learn">المسار والدروس</a></li><li><a href="#/dict">القاموس</a></li>
       <li><a href="#/cards">البطاقات</a></li><li><a href="#/exam">الامتحانات</a></li>
     </ul></div>
     <div><h4>تواصل</h4><ul>
