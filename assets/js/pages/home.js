@@ -59,7 +59,7 @@ export default async function home(){
     <div>
       <div class="flagline"></div>
       <div class="kicker">${mix(esc('منهج telc · A1 → C1 · بالعربية'))}</div>
-      <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em>. بالعربية.</h1>
+      <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em> بالعربية.</h1>
       <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#/learn">ابدأ مجاناً الآن ${ICON.arrow}</a>
