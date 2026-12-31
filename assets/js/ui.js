@@ -1,7 +1,7 @@
 /* Almaniti — shell + shared UI */
 import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
-import {ICON,store,rank,todayStr,esc,arCount, arN} from './core.js';
+import {ICON,store,rank,todayStr,esc,arCount, arN, grp} from './core.js';
 import {getLang,getSite} from './data.js';
 
 const NAV=[
@@ -147,9 +147,7 @@ export function skillCards({skills=null,level=null,byLevel=null}={}){
      The writing card never claims automatic correction — the writing workshop says
      itself that no machine reads your German, so the card must not promise it. */
   const n = k => skills && typeof skills[k] === 'number' ? skills[k] : null;
-  /* a count of five digits read as 1917 is a wall; the games kit already formats this
-     way, so the section cards do the same */
-  const grp = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+  /* counts are grouped by the shared helper in core.js */
   const one=(href,icon,de,ar,note,count)=>{
     const off = count === 0;
     /* an off card says one thing only: no promise, then the reason */

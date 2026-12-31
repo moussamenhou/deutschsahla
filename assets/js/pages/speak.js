@@ -9,7 +9,7 @@
    Every failure below (no mic, blocked mic, insecure origin, silence, no
    recognition, recognition that failed) leaves the page working and says what
    happened in Darija — never an English error. */
-import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest, arN} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import * as SPK from '../speak.js';
@@ -270,7 +270,7 @@ export async function speakIndex(){
     ${has&&!SPK.asked()?consentCard():statusCard()}
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="row-between"><div class="h4">المستوى</div><span class="tiny">${c.all} ${arN(c.all,'sentence')} فكل المستويات</span></div>
+      <div class="row-between"><div class="h4">المستوى</div><span class="tiny">${grp(c.all)} ${arN(c.all,'sentence')} فكل المستويات</span></div>
       <div class="sp-chips" data-lv>
         ${SPK.LEVELS.map(x=>`<button type="button" data-set-lv="${x.id}" class="${x.id===lv?'on':''}">${x.name}</button>`).join('')}
       </div>

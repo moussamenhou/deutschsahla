@@ -1,5 +1,5 @@
 /* Almaniti — games index (#/play) and the four round routes */
-import {ICON,esc, arN} from '../core.js';
+import {ICON,esc, arN, grp} from '../core.js';
 import {shell} from '../ui.js';
 import {games,bestOf,lastOf,playsOf,fmt} from '../games/kit.js';
 import * as D from '../data.js';
@@ -51,7 +51,7 @@ export async function gamesIndex(){
     <div class="gx-note-card">
       <div class="h4">كيف تعمل</div>
       <ul class="list-plain" style="margin-top:.5rem">
-        <li><span class="ic">·</span><span>الكلمات من القاموس (${totalWords} ${arN(totalWords,'word')}) والجمل من الدروس. ولا يوجد أي محتوى مصنوع للعبة وحدها.</span></li>
+        <li><span class="ic">·</span><span>الكلمات من القاموس (${grp(totalWords)} ${arN(totalWords,'word')}) والجمل من الدروس. ولا يوجد أي محتوى مصنوع للعبة وحدها.</span></li>
         <li><span class="ic">·</span><span>كل جولة تنتهي بنتيجة قصيرة ولائحة بما فاتك، لتعرف إلى ماذا تعود.</span></li>
         <li><span class="ic">·</span><span>النقاط وXP تُضاف إلى حسابك مثل أي تدريب آخر في الموقع.</span></li>
       </ul>

@@ -1,6 +1,6 @@
 /* Almaniti — reading lab: the site's own story texts, read paragraph by
    paragraph, with the Arabic translation opened one paragraph at a time. */
-import {ICON,esc,store,audioUrl,arCount, arN} from '../core.js';
+import {ICON,esc,store,audioUrl,arCount, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -42,7 +42,7 @@ export async function readShelf(){
       <p class="lead" style="margin:0">${[written?`${written} ${arCount(written,{one:'نص مكتوب',two:'نصان مكتوبان',few:'نصوص مكتوبة',many:'نصاً مكتوباً'})} لهذا الموقع (${lvls.join(' · ')})`:'',(films.length-written)?`${films.length-written} ${arCount(films.length-written,{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'})} من قصص الموقع`:''].filter(Boolean).join('، ')}. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
     <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">نصوص</div><b>${films.length}</b><div class="sub">${done} منها قرأتها</div></div>
-      <div class="stat"><div class="k">كلمات</div><b>${words}</b><div class="sub">في كل النصوص</div></div>
+      <div class="stat"><div class="k">كلمات</div><b>${grp(words)}</b><div class="sub">في كل النصوص</div></div>
       <div class="stat"><div class="k">الوقت</div><b>${mins(words)}</b><div class="sub">دقيقة لقراءتها كلها</div></div>
     </div>
     <div class="rd-grid">

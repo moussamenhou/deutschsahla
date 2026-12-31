@@ -1,4 +1,4 @@
-import {ICON,esc,store,toast,norm, arN} from '../core.js';
+import {ICON,esc,store,toast,norm, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -22,7 +22,6 @@ const MAX_ROWS=400;
 
 /* a four-digit count gets dot groups: 1307 -> 1.307. A space between digit
    groups is a bidi trap in an RTL line, the dot has no direction. */
-const grpn=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 
 export async function dictPage(){
   const d=await D.dict();
@@ -31,7 +30,7 @@ export async function dictPage(){
   <div class="page">
     <div class="page-head">
       <div class="kicker">القاموس</div>
-      <h1 class="h2">${grpn(d.length)} ${arN(d.length,'word')}${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
+      <h1 class="h2">${grp(d.length)} ${arN(d.length,'word')}${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
       <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 لتسمع.':D.getLang()==='fr'?'كل كلمة معها جنسها (le / la)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.':'كل كلمة معها جنسها (der/die/das)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.'}</p>
       <div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.6rem">
         <a class="btn btn-sm btn-ghost" href="#/match">${ICON.cards||ICON.target||''} مطابقة الكلمات</a>
@@ -44,14 +43,14 @@ export async function dictPage(){
     <div class="filters wrap" id="flv">${LEVELS.map((l,i)=>{
         const n=l==='all'?d.length:lvCount(l);
         return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}
-      <button data-lv="none">بلا مستوى <span class="tiny">${grpn(d.filter(w=>!w.level).length)}</span></button></div>
-    <p class="tiny" style="margin:.35rem 0 0">${grpn(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} تحمل وسم «لا يدرّسها درس»: موجودة في القاموس ولم تُدرَّس في أي درس بعد، وهي خارج كل عدد للدروس. ومعها تُكمل العدد ${grpn(d.length)}.</p>
+      <button data-lv="none">بلا مستوى <span class="tiny">${grp(d.filter(w=>!w.level).length)}</span></button></div>
+    <p class="tiny" style="margin:.35rem 0 0">${grp(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grp(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} تحمل وسم «لا يدرّسها درس»: موجودة في القاموس ولم تُدرَّس في أي درس بعد، وهي خارج كل عدد للدروس. ومعها تُكمل العدد ${grp(d.length)}.</p>
     <div class="filters wrap" id="fpos">${POS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-pos="${k}">${l}</button>`).join('')}</div>
     <details class="theme-fold"><summary>حسب الموضوع <span class="tiny">(اختياري)</span></summary>
       <div class="filters wrap" id="fth">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
     </details>
     <div class="row-between" style="margin-top:.6rem;gap:.5rem;flex-wrap:wrap">
-      <span class="tiny" id="count">${grpn(d.length)} ${arN(d.length,'word')}</span>
+      <span class="tiny" id="count">${grp(d.length)} ${arN(d.length,'word')}</span>
       <button class="chip" id="favOnly" style="cursor:pointer">${ICON.star||''} المفضلة فقط (${Object.keys(store.s.favs).length})</button>
     </div>
     <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.5rem" id="lists">
@@ -65,7 +64,7 @@ export async function dictPage(){
       <span class="tiny" id="listNote"></span>
     </div>
     <div class="dict-list" id="list"></div>
-    <p class="tiny" style="margin-top:var(--sp-5)">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${grp(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
   </div>`,{active:'dict'});
   return {html,mount:(el)=>{
     const list=el.querySelector('#list'),q=el.querySelector('#q'),cnt=el.querySelector('#count');
@@ -84,7 +83,7 @@ export async function dictPage(){
       const listFilter=w=>!openList||!onlyList||inList(w);
       const items=d.filter(w=>(lv==='all'||(lv==='none'?!w.level:w.level===lv))&&(pos==='all'||w.pos===pos)&&(theme==='all'||w.theme===theme)
         &&(!favOnly||isFav(w.de))&&listFilter(w)&&(!term||norm(w.de).includes(term)||String(w.ar).includes(q.value.trim())));
-      cnt.textContent=`${grpn(items.length)} ${arN(items.length,'word')}`;
+      cnt.textContent=`${grp(items.length)} ${arN(items.length,'word')}`;
       /* rows are built in chunks and their buttons are handled by one delegated
          listener: 400 rows with three listeners each was the slowest thing on the
          site (over 12s to the first row on a throttled phone) */
@@ -105,7 +104,7 @@ export async function dictPage(){
           </div>
         </div>`}).join('');
       const more=items.length>shown?`<button class="btn btn-ghost btn-block" id="moreRows" style="margin-top:.7rem">اعرض ${Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown)} ${arN(Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown),'word')} أخرى (${Math.min(shown,MAX_ROWS)}/${Math.min(items.length,MAX_ROWS)})</button>`:'';
-      const cap=items.length>MAX_ROWS?`<div class="tiny" style="padding:.7rem 0">تظهر أول ${grpn(MAX_ROWS)} ${arN(MAX_ROWS,'word')} من ${grpn(items.length)}. ضيّق البحث بالمستوى أو النوع.</div>`:'';
+      const cap=items.length>MAX_ROWS?`<div class="tiny" style="padding:.7rem 0">تظهر أول ${grp(MAX_ROWS)} ${arN(MAX_ROWS,'word')} من ${grp(items.length)}. ضيّق البحث بالمستوى أو النوع.</div>`:'';
       list.innerHTML=items.length?(rows+more+cap):`<div class="dict-empty">${onlyList&&openList?'لا شيء في هذه القائمة بعد. أطفئ «القائمة فقط»، ثم اختر مستوى أو ابحث، ثم اضغط «أضف الكلمات الظاهرة».':'لم نجد أي كلمة في هذا البحث. جرّب كلمة أخرى.'}</div>`;
       const mb=list.querySelector('#moreRows');
       if(mb)mb.addEventListener('click',()=>draw(shown+CHUNK));

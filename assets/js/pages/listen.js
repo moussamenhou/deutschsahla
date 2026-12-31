@@ -3,7 +3,7 @@
    Everything is built from audio that already exists: sentences and words are
    indexed in data/listening.json (build/listening.py) and played through the
    app's data/audio.json map. No new recordings. */
-import {ICON,esc,store,toast,addXp,checkBadges,todayStr,fmtDate, arN} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,todayStr,fmtDate, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import * as LS from '../listen.js';
@@ -70,7 +70,7 @@ export async function listenIndex(){
     <div class="page-head">
       <div class="kicker">مختبر السمع · <span class="de">Hören</span></div>
       <h1 class="h2">استمع، واكتب، وانظر ما فاتك</h1>
-      <p class="lead" style="margin:0">كل شيء هنا مبني على الصوت الموجود في المنصة: <b>${idx.counts.sent}</b> جملة و<b>${idx.counts.words}</b> كلمة مسجّلة بصوت ${VOICE()}. ولم نضف أي تسجيل جديد — رتّبناها فقط لتتدرّب على السمع.</p>
+      <p class="lead" style="margin:0">كل شيء هنا مبني على الصوت الموجود في المنصة: <b>${grp(idx.counts.sent)}</b> جملة و<b>${grp(idx.counts.words)}</b> كلمة مسجّلة بصوت ${VOICE()}. ولم نضف أي تسجيل جديد — رتّبناها فقط لتتدرّب على السمع.</p>
     </div>
 
     <div class="hero-app">

@@ -1,6 +1,6 @@
 /* Almaniti — shared scaffolding for the practice games
    Storage, timers, round header and result card. No dependencies on a single game. */
-import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest} from '../core.js';
+import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest,grp} from '../core.js';
 import {getLang} from '../data.js';
 
 export const GKEY='almaniti.games.v1';
@@ -63,7 +63,7 @@ export function recordRound(id,res){
 }
 
 /* ---------- numbers & time ---------- */
-export const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+export const fmt=n=>grp(n);
 export const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 
 /* countdown in seconds; onTick(leftSeconds, fraction) fires ~8x a second.

@@ -11,6 +11,7 @@
 
    Service: abacus.jasoncameron.dev, free, no account, no key, returns {"value":n}.
    /hit increments once per call, /get only reads. */
+import {grp} from './core.js';
 const FLAG = 'almaniti.counted';
 const BASE = 'https://abacus.jasoncameron.dev';
 const NS = 'almaniti';
@@ -42,7 +43,7 @@ export function paintVisits(root = document){
   if (!nodes.length) return;
   const run = () => visitCount().then(n => {
     if (n === null) return;
-    const txt = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    const txt = grp(n);
     nodes.forEach(el => { el.textContent = 'زيارات: ' + txt; el.hidden = false; });
   });
   if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 3000 });
