@@ -842,3 +842,11 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .secx-ic.has-art{width:56px;height:56px;margin-bottom:.45rem}
 .more-ic.has-art{width:44px;height:44px;border-radius:var(--r)}
 .ic-art{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+/* the rows that have no picture yet: the same navy ground and the same gold line glyph
+   as the illustrated tiles, at the same size, so one list never shows two materials.
+   Reversible: delete these five rules and the gold tile is back. */
+.secx-ic:not(.has-art),.more-ic:not(.has-art){background:#0A1730;color:var(--gold)}
+.more-ic:not(.has-art){width:44px;height:44px}
+.secx-ic:not(.has-art){width:56px;height:56px;margin-bottom:.45rem}
+.more-ic:not(.has-art) svg{width:20px;height:20px}
+.secx-ic:not(.has-art) svg{width:24px;height:24px}
