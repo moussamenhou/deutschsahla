@@ -110,7 +110,7 @@ export async function examIndex(){
             ${x.total?`<span class="chip">${x.total} ${arN(x.total,'point')} · النجاح ${x.pass}</span>`:''}
           </div>
           <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span>
-            ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} ${arN(c.objective,'question')}اً من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
+            ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} ${arN(c.objective,'question')} من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
           </div>
           <div class="tiny" style="margin-top:.3rem">الأجزاء وأوقاتها: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
@@ -148,7 +148,7 @@ export async function examRun(id){
   const html=shell(`
   <div class="page page-narrow">
     <div class="crumb"><a href="#/exam">الامتحانات</a><span class="sep">/</span><span>${titleHtml(ex.title)}</span></div>
-    ${(()=>{const c=ex.content||null;if(!c)return '';return `<div class="ex-prov">${c.fromTrainer?`هذه الورقة ${c.objective} ${arN(c.objective,'question')}اً موضوعياً، ${c.fromTrainer} منها مأخوذة من بنك التدريب في الموقع و${c.fresh?`${c.fresh} جديدة`:'لا سؤال جديد فيها'}. أبقيناها كاملة بدل أن نقصّها، لتكون أقرب إلى ورقة حقيقية في الحجم والوقت. والأسئلة كلها من كتابتنا وليست من telc.`:`هذه الورقة ${c.objective} ${arN(c.objective,'question')}اً موضوعياً، كلها مكتوبة لهذه الورقة ولا تظهر في بنك التدريب.`}</div>`;})()}
+    ${(()=>{const c=ex.content||null;if(!c)return '';return `<div class="ex-prov">${c.fromTrainer?`هذه الورقة ${c.objective} ${arN(c.objective,'question')} موضوعياً، ${c.fromTrainer} منها مأخوذة من بنك التدريب في الموقع و${c.fresh?`${c.fresh} جديدة`:'لا سؤال جديد فيها'}. أبقيناها كاملة بدل أن نقصّها، لتكون أقرب إلى ورقة حقيقية في الحجم والوقت. والأسئلة كلها من كتابتنا وليست من telc.`:`هذه الورقة ${c.objective} ${arN(c.objective,'question')} موضوعياً، كلها مكتوبة لهذه الورقة ولا تظهر في بنك التدريب.`}</div>`;})()}
     <div class="exam-run-head"><div class="wrap" style="max-width:none">
       <div style="flex:1"><div class="tiny" style="color:rgba(245,241,230,.6)" id="partName">${esc(ex.parts[0].name)}</div>
       <div class="bar" style="background:rgba(245,241,230,.15);margin-top:.35rem"><i id="pbar" style="width:0%"></i></div>

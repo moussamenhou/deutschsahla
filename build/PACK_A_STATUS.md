@@ -685,3 +685,16 @@ confused with a letter, and the rendered line must be read in a screenshot, not 
   «تقول ما يؤلمك بجملة كاملة: Mir tut der Kopf weh.»
 - Build order matters and is now recorded here: build/lessons.py rewrites lesson files from the drafts,
   so build/dictmap.py must run AFTER it, or the mapped vocabulary disappears from the lessons.
+
+## 05:59 UTC - count suffixes and the double tanwin
+- exam.js appended a second tanwin after arN(...,'question'): «30 سؤالاًاً» in three places (the shelf chip
+  and both branches of the provenance line). The noun table was right; the templates were not. Fixed.
+- home.js had the case the parent predicted, twice: `${arN(lvNames(soon),'module')}ها` in the status line
+  and again in the FAQ answer. Two faults in one: the argument was a string of level names, not a number,
+  and the noun took a ـها suffix («وحدةها» at 11 and up). Both sentences now say «…: وحداتها مبنية» with
+  no count at all, which is what they meant.
+- Audited every other place a count noun could take a suffix: no remaining arN call followed by ـها/ـه/ـهم,
+  and no template expression followed by an Arabic possessive. The one «وحدها» on /listen and /speak is the
+  ordinary word for "alone", not a count.
+- build/audit_counts.mjs is the rendered check, now covering the whole family: «اًاً», «ةها», «ةه», and any
+  count in the 3-to-10 range whose noun stayed singular. Ran it over 16 routes at 390: clean.

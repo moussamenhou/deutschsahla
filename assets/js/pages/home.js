@@ -121,7 +121,7 @@ export default async function home(){
 
 <section class="sect sect-alt"><div class="wrap">
   <div class="sect-head rv"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} إلى ${lv[lv.length-1].name}</h2>
-    <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)} ${arN(lvNames(soon),'module')}ها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
+    <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)}: وحداتها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
   <div class="rv">
     ${levelCards(lv,homeProg)}
   </div>
@@ -211,7 +211,7 @@ export default async function home(){
   <div class="sect-head rv"><div class="kicker">أسئلة</div><h2 class="h2">أسئلة يطرحها الناس</h2></div>
   <div class="faq rv">
     ${[
-      ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} ${arN(ready.reduce((n,x)=>n+x.readyLessons,0),'lesson')}اً في ${ready.reduce((n,x)=>n+x.readyModules,0)} ${arN(ready.reduce((n,x)=>n+x.readyModules,0),'module')}.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)} ${arN(lvNames(soon),'module')}ها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
+      ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} ${arN(ready.reduce((n,x)=>n+x.readyLessons,0),'lesson')}اً في ${ready.reduce((n,x)=>n+x.readyModules,0)} ${arN(ready.reduce((n,x)=>n+x.readyModules,0),'module')}.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)}: وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
       ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها ألمانيتي هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
       ['هل يجب أن أدفع لأبدأ؟','لا. كل ما على الموقع مفتوح ومجاني: الدروس، القاموس، البطاقات، والامتحانات التجريبية. ولا يوجد اشتراك ولا محتوى مقفل.'],
       ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],
