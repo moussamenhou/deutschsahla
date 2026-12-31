@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-2873a40833'; /* seo:stamp */
+const VERSION = 'v2-152f9f230c'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 /* en and fr are still served if someone has an old link, but they are unlinked and
    noindexed, so their shells are not precached any more: that was en's 445KB
@@ -98,6 +98,14 @@ const SHARED = [
   './assets/js/games/dialog.js',
   /* stories · build/shell/30-stories.json */
   './assets/css/stories.css',
+  /* build · build/shell/build.json */
+  './assets/js/metrics.js',
+  './assets/js/exercise.js',
+  './assets/js/quickstart.js',
+  './assets/js/keep.js',
+  './assets/js/progress.js',
+  './assets/js/pages/quick.js',
+  './assets/js/pages/restore.js',
   /* seo.json · build/shell/seo.json */
   './de/start/index.html',
   './de/lessons/index.html',

@@ -3,6 +3,21 @@ import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
 import {addCard,hasCard,keyOf,removeCard} from '../srs.js';
+import {count as metric} from '../metrics.js';
+import {exBlock,wireExercises} from '../exercise.js';
+/* From module 6 on the lesson asks for one thing it never asked for in modules 1-5:
+   write a line of German yourself. The line comes from the lesson's own dialogue, so it
+   is content the learner has just read — no new material, one step up in demand. The
+   shortest line is chosen so the first attempt is winnable. */
+function productionItem(les,mod){
+  if((Number(mod&&mod.n)||1)<6)return null;
+  const lines=(les.dialog||[]).filter(l=>l&&l.de&&l.ar&&l.de.split(' ').length>=3);
+  if(!lines.length)return null;
+  const line=lines.slice().sort((a,b)=>a.de.length-b.de.length)[0];
+  return {type:'produce',q:line.ar,a:line.de,
+    why:'من حوار هذا الدرس نفسه. الكلمات كلها مرّت في الأعلى، والمطلوب تكتبها أنت.'};
+}
+import {keepHTML,mountKeep} from '../keep.js';
 
 const art=w=>{const m=/^(der|die|das)\s/.exec(w||'');return m?`<span class="art ${m[1]}">${m[1]}</span>`:'';};
 const bare=w=>(w||'').replace(/^(der|die|das)\s+/,'');
@@ -15,39 +30,6 @@ const SECTIONS=[
   {id:'s5',n:'05',t:'تمارين'},
   {id:'s6',n:'06',t:'اختبار قصير'}
 ];
-
-function exBlock(x,i){
-  const n=i+1;
-  if(x.type==='mcq'||x.type==='listen'){
-    return `<div class="ex" data-ex="${i}" data-type="${x.type}" data-a="${x.a}">
-      <div class="q-num">${x.type==='listen'?'سمع':'سؤال'} ${n}</div>
-      <div class="ex-q">${mix(esc(x.q))}</div>
-      ${x.type==='listen'?`<div class="listen-box"><button class="audio-btn" data-say="${esc(x.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط لتسمع الجملة، ويمكنك الإعادة.</div></div>`:''}
-      <div class="ex-opts">${x.opts.map((o,j)=>`<button class="opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
-      <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
-    </div>`;
-  }
-  if(x.type==='fill'){
-    return `<div class="ex" data-ex="${i}" data-type="fill" data-a="${esc(x.a)}">
-      <div class="q-num">عمّر الفراغ ${n}</div>
-      <div class="ex-q">${mix(esc(x.q))}</div>
-      <div class="ex-fill"><input class="input" dir="ltr" placeholder="اكتب الكلمة" aria-label="الجواب"><button class="btn btn-sm btn-navy" data-check>تحقق</button></div>
-      <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
-    </div>`;
-  }
-  if(x.type==='order'){
-    const words=esc(x.a).replace(/[.!?]$/,'').split(/\s+/).sort(()=>Math.random()-.5);
-    return `<div class="ex" data-ex="${i}" data-type="order" data-a="${esc(x.a)}">
-      <div class="q-num">رتّب الجملة ${n}</div>
-      <div class="ex-q">${mix(esc(x.q))}</div>
-      <div class="slot" data-slot></div>
-      <div class="words">${words.map((w,j)=>`<button data-word="${j}">${w}</button>`).join('')}</div>
-      <div class="row" style="gap:.4rem"><button class="btn btn-sm btn-navy" data-check>تحقق</button><button class="btn btn-sm btn-ghost" data-reset>إعادة</button></div>
-      <div class="ex-why" hidden>${x.why?`<b>${esc(x.why)}</b>`:''}</div>
-    </div>`;
-  }
-  return '';
-}
 
 function lvLabel(id){const m=/^(?:en-|fr-)?([a-z]\d)$/.exec(id||'');const code=(m?m[1]:id||'').toUpperCase();
   if(/^en-/.test(id||''))return code+' · الإنجليزية';
@@ -79,7 +61,8 @@ export default async function lessonPage(idIn){
   const next=mod.lessons[idx+1]?{mod,lesson:mod.lessons[idx+1]}:null;
   const prev=idx>0?mod.lessons[idx-1]:null;
   const done=store.s.lessons[les.id];
-  const total=les.exercises.length+les.quiz.length;
+  const produce=productionItem(les,mod);
+  const total=les.exercises.length+les.quiz.length+(produce?1:0);
   const lvl=(mod.level||'a1');
 
   /* the example row gets a speaker only when the manifest really has that sentence:
@@ -180,6 +163,7 @@ export default async function lessonPage(idIn){
       <section class="block" id="s6">
         <div class="block-h"><span class="n">06</span><h2>اختبار قصير</h2><span class="tiny">${les.quiz.length} ${arN(les.quiz.length,'question')}</span></div>
         ${les.quiz.map((q,i)=>exBlock({...q,type:q.type||'mcq'},les.exercises.length+i)).join('')}
+        ${produce?exBlock(produce,les.exercises.length+les.quiz.length):''}
       </section>
 
       <section class="block" id="finish">
@@ -214,13 +198,14 @@ export default async function lessonPage(idIn){
 }
 
 function mountLesson(el,les,total,next){
+  metric('lesson');
   /* a learner who stops halfway keeps the halfway: the answered exercises are stored per
      lesson and come back on the next open (lesson completion is still a separate step) */
   const saved=(store.s.exProgress&&store.s.exProgress[les.id])||null;
-  const state={answered:new Set(saved?saved.ids:[]),correct:saved?saved.correct:0};
+  const state={answered:new Set(saved?saved.ids:[]),correct:saved?saved.correct:0,revealed:new Set(saved&&saved.rev?saved.rev:[])};
   const saveEx=()=>{
     store.s.exProgress=store.s.exProgress||{};
-    store.s.exProgress[les.id]={ids:[...state.answered],correct:state.correct};
+    store.s.exProgress[les.id]={ids:[...state.answered],correct:state.correct,rev:[...state.revealed]};
     store.save();
   };
   const bar=el.querySelector('#lbar'),count=el.querySelector('#lcount');
@@ -234,67 +219,26 @@ function mountLesson(el,les,total,next){
     const pct=total?Math.round(state.correct/total*100):0;
     el.querySelector('#ring').style.setProperty('--p',pct);
     el.querySelector('#ringtxt').textContent=pct+'%';
-    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${total} صحيح · أجبت عن ${n}`:'أجب على التمارين لترى النتيجة';
+    const rev=state.revealed.size;
+    el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${total} صحيح${rev?` · ${rev===1?'وتمرين واحد شفت جوابه':`و${rev} ${arN(rev,'exercise')} شفت جوابها`}`:''} · أجبت عن ${n}`:'أجب على التمارين لترى النتيجة';
   };
-  const mark=(box,ok,chosen)=>{
+  /* one sentence under a wrong answer: what the learner picked, and what the answer is */
+  const say=(box,text)=>{const n=box.querySelector('.ex-say');if(n){n.textContent=text;n.hidden=false;}};
+  const mark=(box,ok,how)=>{
     if(box.dataset.done)return;
     box.dataset.done='1';
     if(state.answered.has(box.dataset.ex)){const w=box.querySelector('.ex-why');if(w)w.hidden=false;upd();return;}
     state.answered.add(box.dataset.ex);
+    if(how==='revealed')state.revealed.add(box.dataset.ex);
     if(ok)state.correct++;
     saveEx();
     const why=box.querySelector('.ex-why');if(why)why.hidden=false;
     if(ok)addXp(10);
     upd();
   };
-  el.querySelectorAll('[data-ex]').forEach(box=>{
-    const type=box.dataset.type;
-    if(type==='mcq'||type==='listen'){
-      const a=+box.dataset.a;
-      box.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{
-        if(box.dataset.done)return;
-        const j=+b.dataset.pick;
-        box.querySelectorAll('[data-pick]').forEach(x=>x.disabled=true);
-        b.classList.add(j===a?'right':'wrong');
-        if(j!==a)box.querySelector(`[data-pick="${a}"]`).classList.add('right');
-        mark(box,j===a,j);
-      }));
-    }
-    if(type==='fill'){
-      const inp=box.querySelector('input'),btn=box.querySelector('[data-check]');
-      const check=()=>{
-        if(box.dataset.done)return;
-        const ok=inp.value.trim().toLowerCase()===box.dataset.a.trim().toLowerCase();
-        inp.style.borderColor=ok?'var(--ok)':'var(--err)';
-        inp.disabled=true;btn.disabled=true;
-        mark(box,ok);
-      };
-      btn.addEventListener('click',check);
-      inp.addEventListener('keydown',e=>{if(e.key==='Enter')check();});
-    }
-    if(type==='order'){
-      const slot=box.querySelector('[data-slot]');
-      let seq=[];
-      box.querySelectorAll('[data-word]').forEach(w=>w.addEventListener('click',()=>{
-        if(box.dataset.done)return;
-        w.disabled=true;seq.push(w);
-        const chip=document.createElement('button');chip.textContent=w.textContent;
-        chip.addEventListener('click',()=>{if(box.dataset.done)return;chip.remove();w.disabled=false;seq=seq.filter(x=>x!==w);});
-        slot.appendChild(chip);
-      }));
-      box.querySelector('[data-check]').addEventListener('click',()=>{
-        if(box.dataset.done)return;
-        const said=seq.map(x=>x.textContent).join(' ');
-        const ok=said.replace(/\s+/g,' ').trim().toLowerCase()===box.dataset.a.replace(/[.!?]$/,'').replace(/\s+/g,' ').trim().toLowerCase();
-        mark(box,ok);
-        if(!ok){const w=box.querySelector('.ex-why');if(w)w.hidden=false;}
-      });
-      box.querySelector('[data-reset]').addEventListener('click',()=>{
-        if(box.dataset.done)return;
-        slot.innerHTML='';seq.forEach(w=>w.disabled=false);seq=[];
-      });
-    }
-  });
+  /* the exercises themselves are wired in one shared place: the same blocks, the same
+     sentences under a wrong answer, on this page and in the quick start */
+  wireExercises(el, mark);
   el.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{
     const de=b.dataset.card;
     if(hasCard(de)){removeCard(keyOf(de));b.classList.remove('on');b.innerHTML=ICON.plus;toast('تحيدت من البطاقات');}
@@ -347,10 +291,15 @@ function mountLesson(el,les,total,next){
 
   const finish=el.querySelector('#finishBtn'),box=el.querySelector('#doneBox');
   finish.addEventListener('click',()=>{
-    /* a lesson is not finished by scrolling to the bottom of it */
-    if(state.answered.size===0){
-      toast('أجب على تمرين واحد على الأقل قبل أن تسجّل الدرس');
-      el.querySelector('.ex')?.scrollIntoView({behavior:'smooth',block:'center'});
+    /* a lesson is finished when its exercises are answered — all of them. Recording a
+       lesson after one answer and paying 60 XP for it is the same lie as a "perfect"
+       lesson measured on one exercise: the number was honest, the completion was not. */
+    if(state.answered.size<total){
+      const left=total-state.answered.size;
+      toast(`بقي ${left} ${arNGen(left,'exercise')} — أجب على التمارين كلها قبل أن تسجّل الدرس`);
+      for(const b of el.querySelectorAll('[data-ex]')){
+        if(!state.answered.has(b.dataset.ex)){b.scrollIntoView({behavior:'smooth',block:'center'});break;}
+      }
       return;
     }
     const n=state.answered.size;
@@ -363,6 +312,7 @@ function mountLesson(el,les,total,next){
     const first=!prev;
     store.s.lessons[les.id]={done:true,at:todayStr(),pct,perfect:!!(prev&&prev.perfect||perfect)};
     store.save();
+    metric('lesson_done');
     if(first){addXp(60+(perfect?20:0),{lesson:true});toast(perfect?'درس كامل بلا غلطة! +80 نقطة':'درس مكمّل! +60 نقطة');}
     else toast('تسجلت المراجعة');
     checkBadges();
@@ -370,13 +320,17 @@ function mountLesson(el,les,total,next){
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div><div class="h4" style="color:#F8F6EF">${perfect?'درس كامل بلا غلطة':(pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً')}</div>
-        <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}% على ${n} ${arNGen(n,'exercise')} أجبت عنها). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
+        <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}%)${state.revealed.size?` · ${state.revealed.size===1?'وتمرين واحد شفت جوابه':`و${state.revealed.size} ${arN(state.revealed.size,'exercise')} شفت جوابها`}`:''}. ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}
           <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F7F4EC;border-color:rgba(247,244,236,.3)">البطاقات</a>
         </div>
       </div></div>`;
     finish.textContent='تسجل ✓';finish.disabled=true;
+    /* the two things that make a lesson stick: a reminder the phone keeps, and a link
+       that carries the progress if the browser is cleared or the phone changes */
+    box.insertAdjacentHTML('beforeend',keepHTML(les.id,les.title));
+    mountKeep(box,les.id,les.title);
     el.querySelector('#ring').scrollIntoView({behavior:'smooth',block:'center'});
   });
   upd();

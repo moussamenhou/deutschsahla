@@ -1,6 +1,6 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
   minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP} from '../core.js';
-import {nextLesson} from './learn.js';
+import {nextLesson} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';

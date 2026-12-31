@@ -4,10 +4,11 @@
  "vocab": 1307,
  "exercises": 1460,
  "words": 1307,
+ "examMinutes": 645,
  "examItems": 254,
  "exams": 5,
  "questions": 288,
- "minutes": 2519,
+ "minutes": 2316,
  "levels": 5,
  "readyLevels": [
   "A1",
@@ -28,26 +29,26 @@
  "skills": {
   "listen": 1917,
   "speak": 1917,
-  "read": 44,
+  "read": 49,
   "write": 50
  },
  "byLevel": {
   "A1": {
-   "listen": 376,
-   "speak": 376,
-   "read": 9,
+   "listen": 377,
+   "speak": 377,
+   "read": 10,
    "write": 10
   },
   "A2": {
-   "listen": 379,
-   "speak": 379,
-   "read": 17,
+   "listen": 380,
+   "speak": 380,
+   "read": 19,
    "write": 10
   },
   "B1": {
-   "listen": 371,
-   "speak": 371,
-   "read": 14,
+   "listen": 369,
+   "speak": 369,
+   "read": 16,
    "write": 10
   },
   "B2": {
