@@ -65,6 +65,10 @@ export const trainer=()=>getJSON('data/trainer.json');
 export const listeningFor=l=>getJSON(SITE?'data/listening.json':(l==='fr'?'data/fr/listening.json':'data/listening.json'));
 export const listening=()=>listeningFor(getLang());
 export const stories=()=>getJSON('data/stories.json');
+/* written for this site: reading texts per level, and the writing workshop's own
+   tasks. Both are German content shared by de/en/fr, like stories.json. */
+export const reading=()=>getJSON('data/reading.json');
+export const writing=()=>getJSON('data/writing.json');
 export const site=()=>getJSON(root()+'site.json');
 export const check=()=>getJSON(root()+'check.json');
 

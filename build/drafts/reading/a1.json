@@ -1,0 +1,482 @@
+[
+ {
+  "id": "a1-mein-morgen",
+  "level": "A1",
+  "title_de": "Mein Morgen",
+  "title_ar": "صباحي",
+  "beats": [
+   {
+    "de": "Ich heiße Samira und wohne in Kassel. Ich stehe um sechs Uhr auf. Zuerst dusche ich, dann frühstücke ich. Ich esse Brot mit Käse und trinke einen Kaffee.",
+    "ar": "اسمي سميرة وأسكن في كاسل. أستيقظ في السادسة. أولاً أستحم، ثم أتناول الفطور. آكل خبزاً مع الجبن وأشرب قهوة."
+   },
+   {
+    "de": "Um halb acht gehe ich aus dem Haus. Ich fahre mit dem Bus zur Arbeit. Die Fahrt dauert zwanzig Minuten. Im Bus lese ich oder ich höre Musik.",
+    "ar": "في السابعة والنصف أخرج من البيت. أذهب إلى العمل بالباص. الرحلة تستغرق عشرين دقيقة. في الباص أقرأ أو أستمع إلى الموسيقى."
+   },
+   {
+    "de": "Ich arbeite in einem Büro. Ich mache eine Pause um zehn Uhr und eine Pause um ein Uhr. In der Pause esse ich einen Apfel und trinke Wasser.",
+    "ar": "أعمل في مكتب. آخذ استراحة في العاشرة واستراحة في الواحدة. في الاستراحة آكل تفاحة وأشرب ماء."
+   },
+   {
+    "de": "Um fünf Uhr komme ich nach Hause. Am Abend koche ich und sehe ein bisschen Fernsehen. Um zehn Uhr gehe ich ins Bett. Dann bin ich müde und schlafe schnell.",
+    "ar": "في الخامسة أعود إلى البيت. في المساء أطبخ وأشاهد التلفاز قليلاً. في العاشرة أذهب إلى النوم. عندها أكون متعبة وأنام بسرعة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "aufstehen",
+    "ar": "يستيقظ",
+    "ex": "Ich stehe um sechs Uhr auf.",
+    "exAr": "أستيقظ في السادسة."
+   },
+   {
+    "de": "frühstücken",
+    "ar": "يتناول الفطور",
+    "ex": "Dann frühstücke ich.",
+    "exAr": "ثم أتناول الفطور."
+   },
+   {
+    "de": "die Arbeit",
+    "ar": "العمل",
+    "ex": "Ich fahre mit dem Bus zur Arbeit.",
+    "exAr": "أذهب إلى العمل بالباص."
+   },
+   {
+    "de": "die Fahrt",
+    "ar": "الرحلة، المشوار",
+    "ex": "Die Fahrt dauert zwanzig Minuten.",
+    "exAr": "الرحلة تستغرق عشرين دقيقة."
+   },
+   {
+    "de": "dauern",
+    "ar": "يستغرق",
+    "ex": "Die Fahrt dauert zwanzig Minuten.",
+    "exAr": "الرحلة تستغرق عشرين دقيقة."
+   },
+   {
+    "de": "die Pause",
+    "ar": "الاستراحة",
+    "ex": "In der Pause esse ich einen Apfel.",
+    "exAr": "في الاستراحة آكل تفاحة."
+   },
+   {
+    "de": "nach Hause",
+    "ar": "إلى البيت",
+    "ex": "Um fünf Uhr komme ich nach Hause.",
+    "exAr": "في الخامسة أعود إلى البيت."
+   },
+   {
+    "de": "ins Bett gehen",
+    "ar": "يذهب إلى النوم",
+    "ex": "Um zehn Uhr gehe ich ins Bett.",
+    "exAr": "في العاشرة أذهب إلى النوم."
+   },
+   {
+    "de": "müde",
+    "ar": "متعب",
+    "ex": "Dann bin ich müde.",
+    "exAr": "عندها أكون متعبة."
+   }
+  ]
+ },
+ {
+  "id": "a1-supermarkt",
+  "level": "A1",
+  "title_de": "Der Supermarkt um die Ecke",
+  "title_ar": "السوق قرب البيت",
+  "beats": [
+   {
+    "de": "Neben meinem Haus, direkt um die Ecke, ist ein kleiner Supermarkt. Ich gehe jeden Tag dorthin. Der Supermarkt ist von acht bis zwanzig Uhr offen.",
+    "ar": "بجانب بيتي، عند الزاوية تماماً، سوق صغير. أذهب إليه كل يوم. السوق مفتوح من الثامنة إلى الثامنة مساءً."
+   },
+   {
+    "de": "Heute brauche ich Milch, Eier, Tomaten und Brot. Die Milch kostet einen Euro, die Eier kosten zwei Euro. Die Tomaten sind heute billig.",
+    "ar": "اليوم أحتاج حليباً وبيضاً وطماطم وخبزاً. الحليب يكلّف يورو واحداً، والبيض يكلّف يوروين. الطماطم رخيصة اليوم."
+   },
+   {
+    "de": "Der Verkäufer ist freundlich. Er fragt: Brauchen Sie noch etwas? Ich sage: Nein, danke, das ist alles. Ich bezahle an der Kasse mit Bargeld.",
+    "ar": "البائع لطيف. يسأل: هل تحتاج شيئاً آخر؟ أقول: لا، شكراً، هذا كل شيء. أدفع عند الصندوق نقداً."
+   },
+   {
+    "de": "Zu Hause packe ich die Sachen in den Kühlschrank. Dann mache ich ein Omelett mit Tomaten. Das Essen ist einfach, aber es schmeckt gut.",
+    "ar": "في البيت أضع الأشياء في الثلاجة. ثم أصنع أومليت بالطماطم. الأكل بسيط، لكن طعمه جيد."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "um die Ecke",
+    "ar": "قرب الزاوية، قريب جداً",
+    "ex": "Der Supermarkt ist um die Ecke.",
+    "exAr": "السوق قريب جداً."
+   },
+   {
+    "de": "offen",
+    "ar": "مفتوح",
+    "ex": "Der Supermarkt ist von acht bis zwanzig Uhr offen.",
+    "exAr": "السوق مفتوح من الثامنة إلى الثامنة مساءً."
+   },
+   {
+    "de": "brauchen",
+    "ar": "يحتاج",
+    "ex": "Heute brauche ich Milch und Eier.",
+    "exAr": "اليوم أحتاج حليباً وبيضاً."
+   },
+   {
+    "de": "kosten",
+    "ar": "يكلّف، ثمنه",
+    "ex": "Die Milch kostet einen Euro.",
+    "exAr": "الحليب يكلّف يورو واحداً."
+   },
+   {
+    "de": "billig",
+    "ar": "رخيص",
+    "ex": "Die Tomaten sind heute billig.",
+    "exAr": "الطماطم رخيصة اليوم."
+   },
+   {
+    "de": "der Verkäufer",
+    "ar": "البائع",
+    "ex": "Der Verkäufer ist freundlich.",
+    "exAr": "البائع لطيف."
+   },
+   {
+    "de": "die Kasse",
+    "ar": "الصندوق (مكان الدفع)",
+    "ex": "Ich bezahle an der Kasse.",
+    "exAr": "أدفع عند الصندوق."
+   },
+   {
+    "de": "der Kühlschrank",
+    "ar": "الثلاجة",
+    "ex": "Ich packe die Sachen in den Kühlschrank.",
+    "exAr": "أضع الأشياء في الثلاجة."
+   },
+   {
+    "de": "schmecken",
+    "ar": "يكون طعمه",
+    "ex": "Es schmeckt gut.",
+    "exAr": "طعمه جيد."
+   }
+  ]
+ },
+ {
+  "id": "a1-ein-tag-in-der-stadt",
+  "level": "A1",
+  "title_de": "Ein Tag in der Stadt",
+  "title_ar": "يوم في المدينة",
+  "beats": [
+   {
+    "de": "Am Samstag fahre ich in die Stadt. Ich wohne in einem Dorf, und der Zug fährt jede Stunde. Die Fahrkarte kostet sechs Euro.",
+    "ar": "يوم السبت أذهب إلى المدينة. أسكن في قرية، والقطار يمرّ كل ساعة. التذكرة تكلّف ستة يورو."
+   },
+   {
+    "de": "Zuerst gehe ich in die Apotheke. Dann kaufe ich in der Buchhandlung ein Buch. Ich möchte auch ein Geschenk für meine Schwester kaufen.",
+    "ar": "أولاً أذهب إلى الصيدلية. ثم أشتري كتاباً من المكتبة. أريد أيضاً أن أشتري هدية لأختي."
+   },
+   {
+    "de": "Am Mittag esse ich in einem kleinen Restaurant. Ich nehme Suppe und Fisch. Der Kellner bringt mir die Speisekarte und später die Rechnung.",
+    "ar": "في الظهر آكل في مطعم صغير. آخذ شوربة وسمكاً. النادل يحضر لي قائمة الطعام وبعدها الفاتورة."
+   },
+   {
+    "de": "Am Nachmittag bin ich müde. Ich sitze im Park und trinke einen Tee. Um sechs Uhr fahre ich mit dem Zug zurück. Der Tag war schön, aber lang.",
+    "ar": "بعد الظهر أكون متعباً. أجلس في الحديقة وأشرب شاياً. في السادسة أعود بالقطار. كان اليوم جميلاً، لكنه طويل."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "die Fahrkarte",
+    "ar": "التذكرة",
+    "ex": "Die Fahrkarte kostet sechs Euro.",
+    "exAr": "التذكرة تكلّف ستة يورو."
+   },
+   {
+    "de": "die Apotheke",
+    "ar": "الصيدلية",
+    "ex": "Zuerst gehe ich in die Apotheke.",
+    "exAr": "أولاً أذهب إلى الصيدلية."
+   },
+   {
+    "de": "die Buchhandlung",
+    "ar": "المكتبة (محل الكتب)",
+    "ex": "Ich kaufe in der Buchhandlung ein Buch.",
+    "exAr": "أشتري كتاباً من المكتبة."
+   },
+   {
+    "de": "das Geschenk",
+    "ar": "الهدية",
+    "ex": "Ich möchte ein Geschenk kaufen.",
+    "exAr": "أريد أن أشتري هدية."
+   },
+   {
+    "de": "der Kellner",
+    "ar": "النادل",
+    "ex": "Der Kellner bringt die Speisekarte.",
+    "exAr": "النادل يحضر قائمة الطعام."
+   },
+   {
+    "de": "die Speisekarte",
+    "ar": "قائمة الطعام",
+    "ex": "Der Kellner bringt mir die Speisekarte.",
+    "exAr": "النادل يحضر لي قائمة الطعام."
+   },
+   {
+    "de": "die Rechnung",
+    "ar": "الفاتورة",
+    "ex": "Später bringt er die Rechnung.",
+    "exAr": "بعدها يحضر الفاتورة."
+   },
+   {
+    "de": "zurückfahren",
+    "ar": "يعود (بالمركبة)",
+    "ex": "Um sechs Uhr fahre ich zurück.",
+    "exAr": "في السادسة أعود."
+   },
+   {
+    "de": "jede Stunde",
+    "ar": "كل ساعة",
+    "ex": "Der Zug fährt jede Stunde.",
+    "exAr": "القطار يمرّ كل ساعة."
+   }
+  ]
+ },
+ {
+  "id": "a1-meine-familie",
+  "level": "A1",
+  "title_de": "Meine Familie",
+  "title_ar": "عائلتي",
+  "beats": [
+   {
+    "de": "Meine Familie ist nicht groß. Mein Vater heißt Ahmed, meine Mutter heißt Nadia. Ich habe einen Bruder und eine Schwester. Mein Bruder ist neunzehn, meine Schwester ist fünfzehn.",
+    "ar": "عائلتي ليست كبيرة. والدي اسمه أحمد، ووالدتي اسمها نادية. لي أخ وأخت. أخي عمره تسعة عشر عاماً، وأختي خمسة عشر."
+   },
+   {
+    "de": "Wir wohnen in einer Wohnung mit vier Zimmern. Meine Großmutter wohnt auch bei uns. Sie ist siebzig Jahre alt und kocht sehr gut.",
+    "ar": "نسكن في شقة من أربعة غرف. جدتي تسكن معنا أيضاً. عمرها سبعون سنة، وهي تطبخ جيداً جداً."
+   },
+   {
+    "de": "Am Sonntag essen wir zusammen. Meine Mutter macht Tajine, und mein Vater kauft Brot und Obst. Nach dem Essen trinken wir Tee und sprechen über die Woche.",
+    "ar": "يوم الأحد نأكل معاً. أمي تصنع طاجين، وأبي يشتري الخبز والفاكهة. بعد الأكل نشرب الشاي ونتحدث عن الأسبوع."
+   },
+   {
+    "de": "Meine Schwester lernt noch in der Schule. Mein Bruder arbeitet in einer Werkstatt. Ich lerne Deutsch, denn ich möchte in Deutschland studieren.",
+    "ar": "أختي ما زالت تدرس في المدرسة. أخي يعمل في ورشة. أنا أتعلم الألمانية، لأنني أريد أن أدرس في ألمانيا."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "die Wohnung",
+    "ar": "الشقة",
+    "ex": "Wir wohnen in einer Wohnung mit vier Zimmern.",
+    "exAr": "نسكن في شقة من أربعة غرف."
+   },
+   {
+    "de": "das Zimmer",
+    "ar": "الغرفة",
+    "ex": "Die Wohnung hat vier Zimmer.",
+    "exAr": "الشقة فيها أربع غرف."
+   },
+   {
+    "de": "die Großmutter",
+    "ar": "الجدة",
+    "ex": "Meine Großmutter wohnt bei uns.",
+    "exAr": "جدتي تسكن معنا."
+   },
+   {
+    "de": "zusammen",
+    "ar": "معاً",
+    "ex": "Am Sonntag essen wir zusammen.",
+    "exAr": "يوم الأحد نأكل معاً."
+   },
+   {
+    "de": "das Obst",
+    "ar": "الفاكهة",
+    "ex": "Mein Vater kauft Brot und Obst.",
+    "exAr": "أبي يشتري الخبز والفاكهة."
+   },
+   {
+    "de": "die Werkstatt",
+    "ar": "الورشة",
+    "ex": "Mein Bruder arbeitet in einer Werkstatt.",
+    "exAr": "أخي يعمل في ورشة."
+   },
+   {
+    "de": "studieren",
+    "ar": "يدرس (في الجامعة)",
+    "ex": "Ich möchte in Deutschland studieren.",
+    "exAr": "أريد أن أدرس في ألمانيا."
+   },
+   {
+    "de": "denn",
+    "ar": "لأن",
+    "ex": "Ich lerne Deutsch, denn ich möchte studieren.",
+    "exAr": "أتعلم الألمانية لأنني أريد أن أدرس."
+   },
+   {
+    "de": "siebzig",
+    "ar": "سبعون",
+    "ex": "Sie ist siebzig Jahre alt.",
+    "exAr": "عمرها سبعون سنة."
+   }
+  ]
+ },
+ {
+  "id": "a1-im-cafe",
+  "level": "A1",
+  "title_de": "Im Café",
+  "title_ar": "في المقهى",
+  "beats": [
+   {
+    "de": "Es ist kalt draußen. Ich gehe in ein Café in der Nähe. Im Café ist es warm, und es riecht nach Kaffee und Kuchen.",
+    "ar": "الجو بارد في الخارج. أدخل مقهى قريباً. في المقهى الدفء، والرائحة رائحة قهوة وكعك."
+   },
+   {
+    "de": "Die Kellnerin kommt und fragt: Was möchten Sie? Ich möchte einen Kaffee mit Milch und ein Stück Kuchen. Der Kuchen ist mit Äpfeln.",
+    "ar": "تأتي النادلة وتسأل: ماذا تريد؟ أريد قهوة بالحليب وقطعة كعك. الكعك بالتفاح."
+   },
+   {
+    "de": "Neben mir sitzt ein älterer Mann. Er liest eine Zeitung und trinkt Tee. Wir sprechen ein bisschen. Er sagt, das Wetter wird morgen besser.",
+    "ar": "بجانبي يجلس رجل مسنّ. يقرأ صحيفة ويشرب شاياً. نتحدث قليلاً. يقول إن الطقس سيكون أفضل غداً."
+   },
+   {
+    "de": "Ich bezahle vier Euro und gebe ein Trinkgeld. Dann gehe ich nach Hause. Der Kaffee war gut, und ich komme gern wieder.",
+    "ar": "أدفع أربعة يورو وأترك بقشيشاً. ثم أعود إلى البيت. كانت القهوة جيدة، وسأعود بسرور."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "draußen",
+    "ar": "في الخارج",
+    "ex": "Es ist kalt draußen.",
+    "exAr": "الجو بارد في الخارج."
+   },
+   {
+    "de": "in der Nähe",
+    "ar": "قريباً، في الجوار",
+    "ex": "Ich gehe in ein Café in der Nähe.",
+    "exAr": "أدخل مقهى قريباً."
+   },
+   {
+    "de": "riechen nach",
+    "ar": "تكون رائحته مثل",
+    "ex": "Es riecht nach Kaffee.",
+    "exAr": "الرائحة رائحة قهوة."
+   },
+   {
+    "de": "die Kellnerin",
+    "ar": "النادلة",
+    "ex": "Die Kellnerin kommt und fragt.",
+    "exAr": "تأتي النادلة وتسأل."
+   },
+   {
+    "de": "möchten",
+    "ar": "يريد (بأدب)",
+    "ex": "Was möchten Sie?",
+    "exAr": "ماذا تريد؟"
+   },
+   {
+    "de": "das Stück",
+    "ar": "القطعة",
+    "ex": "Ein Stück Kuchen, bitte.",
+    "exAr": "قطعة كعك، من فضلك."
+   },
+   {
+    "de": "der Kuchen",
+    "ar": "الكعك",
+    "ex": "Der Kuchen ist mit Äpfeln.",
+    "exAr": "الكعك بالتفاح."
+   },
+   {
+    "de": "die Zeitung",
+    "ar": "الصحيفة",
+    "ex": "Er liest eine Zeitung.",
+    "exAr": "يقرأ صحيفة."
+   },
+   {
+    "de": "das Trinkgeld",
+    "ar": "البقشيش",
+    "ex": "Ich gebe ein Trinkgeld.",
+    "exAr": "أترك بقشيشاً."
+   }
+  ]
+ },
+ {
+  "id": "a1-das-neue-zimmer",
+  "level": "A1",
+  "title_de": "Das neue Zimmer",
+  "title_ar": "الغرفة الجديدة",
+  "beats": [
+   {
+    "de": "Ich habe ein neues Zimmer. Es ist klein, aber hell. Das Fenster ist groß, und am Morgen kommt die Sonne herein.",
+    "ar": "عندي غرفة جديدة. إنها صغيرة، لكنها مضيئة. النافذة كبيرة، وفي الصباح تدخل الشمس."
+   },
+   {
+    "de": "In dem Zimmer stehen ein Bett, ein Tisch und ein Stuhl. Auf dem Tisch liegt eine Lampe. An der Wand hängt ein Bild von meiner Stadt.",
+    "ar": "في الغرفة سرير وطاولة وكرسي. على الطاولة مصباح. على الحائط صورة لمدينتي."
+   },
+   {
+    "de": "Neben dem Bett ist ein Regal. Im Regal stehen meine Bücher und ein Karton. In dem Karton sind meine Papiere.",
+    "ar": "بجانب السرير رف. على الرف كتبي وصندوق كرتوني. في الصندوق أوراقي."
+   },
+   {
+    "de": "Ich brauche noch einen Teppich und eine Gardine. Am Wochenende gehe ich in ein Geschäft und kaufe beides. Dann ist das Zimmer fertig.",
+    "ar": "ما زلت أحتاج سجادة وستارة. في نهاية الأسبوع أذهب إلى محل وأشتري الاثنين. عندها تكون الغرفة جاهزة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "hell",
+    "ar": "مضيء",
+    "ex": "Das Zimmer ist klein, aber hell.",
+    "exAr": "الغرفة صغيرة لكنها مضيئة."
+   },
+   {
+    "de": "hereinkommen",
+    "ar": "يدخل إلى الداخل",
+    "ex": "Am Morgen kommt die Sonne herein.",
+    "exAr": "في الصباح تدخل الشمس."
+   },
+   {
+    "de": "das Regal",
+    "ar": "الرف",
+    "ex": "Neben dem Bett ist ein Regal.",
+    "exAr": "بجانب السرير رف."
+   },
+   {
+    "de": "der Karton",
+    "ar": "الصندوق الكرتوني",
+    "ex": "Im Karton sind meine Papiere.",
+    "exAr": "في الصندوق أوراقي."
+   },
+   {
+    "de": "die Wand",
+    "ar": "الحائط",
+    "ex": "An der Wand hängt ein Bild.",
+    "exAr": "على الحائط صورة."
+   },
+   {
+    "de": "hängen",
+    "ar": "يكون معلقاً",
+    "ex": "Das Bild hängt an der Wand.",
+    "exAr": "الصورة معلقة على الحائط."
+   },
+   {
+    "de": "der Teppich",
+    "ar": "السجادة",
+    "ex": "Ich brauche noch einen Teppich.",
+    "exAr": "ما زلت أحتاج سجادة."
+   },
+   {
+    "de": "die Gardine",
+    "ar": "الستارة",
+    "ex": "Ich kaufe einen Teppich und eine Gardine.",
+    "exAr": "أشتري سجادة وستارة."
+   },
+   {
+    "de": "fertig",
+    "ar": "جاهز، منتهٍ",
+    "ex": "Dann ist das Zimmer fertig.",
+    "exAr": "عندها تكون الغرفة جاهزة."
+   }
+  ]
+ }
+]

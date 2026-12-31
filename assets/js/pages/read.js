@@ -1,6 +1,6 @@
 /* Almaniti — reading lab: the site's own story texts, read paragraph by
    paragraph, with the Arabic translation opened one paragraph at a time. */
-import {ICON,esc,store,audioUrl} from '../core.js';
+import {ICON,esc,store,audioUrl,arCount} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -12,20 +12,34 @@ function rot(a,k){const n=a.length;if(!n)return a;const j=((k%n)+n)%n;return a.s
 
 const noTexts=()=>shell(`<div class="page page-narrow"><div class="card card-pad center">
     <h1 class="h2">لا نصوص قراءة على هذا الموقع بعد</h1>
-    <p class="small">نصوص القراءة هي قصص الموقع، وهي بالألمانية حتى الآن. ولن نضع هنا نصاً بلغة أخرى لم نكتبه.</p>
+    <p class="small">لا يوجد نص قراءة على هذا الموقع الآن. ولن نضع هنا نصاً بلغة أخرى لم نكتبه.</p>
     <a class="btn btn-navy" href="#/learn">ارجع للدروس</a></div></div>`,{active:'learn'});
 
-export async function readShelf(){
-  let d=null;
+/* two sources, one shelf: the reading texts written for this site
+   (data/reading.json) and the story transcripts that were already readable here.
+   Both carry beats, a translation and their own glossary, so the page below does
+   not need to know which one it is showing. */
+async function allTexts(){
+  let d=null,rd=null;
   try{d=await D.stories();}catch(e){d=null;}
-  const films=((d&&d.films)||[]).filter(f=>f.transcript_de);
+  try{rd=await D.reading();}catch(e){rd=null;}
+  const written=((rd&&rd.texts)||[]).filter(t=>t&&t.transcript_de&&(t.beats||[]).length).map(t=>({...t,kind:'text'}));
+  const films=((d&&d.films)||[]).filter(f=>f.transcript_de).map(f=>({...f,kind:'film'}));
+  return [...written,...films];
+}
+
+export async function readShelf(){
+  const films=await allTexts();
   if(!films.length)return noTexts();
   const st=R();
+  const written=films.filter(f=>f.kind==='text').length;
+  /* the levels actually on the shelf, not the range we hope to have one day */
+  const lvls=[...new Set(films.filter(f=>f.kind==='text').map(f=>f.level))].filter(Boolean).sort();
   const done=films.filter(f=>(st.texts[f.id]||{}).done).length;
   const words=films.reduce((n,f)=>n+wc(f.transcript_de),0);
   return shell(`<div class="page">
     <div class="page-head"><div class="kicker">القراءة</div><h1 class="h2">نصوص للقراءة</h1>
-      <p class="lead" style="margin:0">${films.length} نصاً من قصص الموقع نفسه. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
+      <p class="lead" style="margin:0">${[written?`${written} ${arCount(written,{one:'نص مكتوب',two:'نصان مكتوبان',few:'نصوص مكتوبة',many:'نصاً مكتوباً'})} لهذا الموقع (${lvls.join(' و')})`:'',(films.length-written)?`${films.length-written} ${arCount(films.length-written,{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'})} من قصص الموقع`:''].filter(Boolean).join('، ')}. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
     <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">نصوص</div><b>${films.length}</b><div class="sub">${done} منها قرأتها</div></div>
       <div class="stat"><div class="k">كلمات</div><b>${words}</b><div class="sub">في كل النصوص</div></div>
@@ -34,20 +48,18 @@ export async function readShelf(){
     <div class="rd-grid">
       ${films.map(f=>{const t=st.texts[f.id]||{};const w=wc(f.transcript_de);
         return `<a class="rd-card" href="#/read/${esc(f.id)}">
-          <div class="row-between"><span class="chip">${esc(f.level||'')}</span>${t.done?`<span class="chip chip-ok">قُرئ${t.score!=null?` · ${t.score}/${t.total}`:''}</span>`:''}</div>
+          <div class="row-between"><span class="row" style="gap:.3rem;flex-wrap:wrap"><span class="chip">${esc(f.level||'')}</span><span class="chip">${f.kind==='text'?'نص مكتوب':'قصة'}</span></span>${t.done?`<span class="chip chip-ok">قُرئ${t.score!=null?` · ${t.score}/${t.total}`:''}</span>`:''}</div>
           <div class="h4" style="margin:.5rem 0 .2rem">${esc(f.title_ar||f.id)}</div>
           <div class="tiny de" dir="ltr">${esc(f.title_de||'')}</div>
-          <div class="tiny" style="margin-top:.45rem">${w} كلمة · ${mins(w)} دقيقة · ${(f.vocab||[]).length} مفردة</div>
+          <div class="tiny" style="margin-top:.45rem">${w} كلمة · ${mins(w)} دقيقة · ${(f.vocab||[]).length} ${arCount((f.vocab||[]).length,{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'})}</div>
         </a>`;}).join('')}
     </div>
-    <p class="tiny" style="margin-top:var(--sp-5)">هذه نصوص القصص التي على الموقع، لا نصوص امتحان. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">لا نص هنا ورقة امتحان، ولا واحد منها منقول من كتاب. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
   </div>`,{active:'learn'});
 }
 
 export async function readText(id){
-  let d=null;
-  try{d=await D.stories();}catch(e){d=null;}
-  const films=((d&&d.films)||[]).filter(f=>f.transcript_de);
+  const films=await allTexts();
   if(!films.length)return noTexts();
   const f=films.find(x=>x.id===id)||films[0];
   if(!f)return shell(`<div class="page page-narrow"><div class="card card-pad center"><div class="h3">لا يوجد نص</div><a class="btn btn-navy" href="#/read">ارجع للنصوص</a></div></div>`,{active:'learn'});
@@ -107,7 +119,7 @@ export async function readText(id){
     </div>`:`<div class="card card-pad" style="margin-top:var(--sp-5)"><p class="small" style="margin:0">هذا النص لا يحمل مفردات كافية لبناء أسئلة عليه، فلا نضع أسئلة من خارج النص.</p></div>`}
     <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-5)">
       <a class="btn btn-primary" href="#/read">نص آخر</a>
-      <a class="btn btn-ghost" href="#/stories/${esc(f.id)}">شاهد القصة</a>
+      ${f.video?`<a class="btn btn-ghost" href="#/stories/${esc(f.id)}">شاهد القصة</a>`:''}
     </div>
   </div>`,{active:'learn'});
 

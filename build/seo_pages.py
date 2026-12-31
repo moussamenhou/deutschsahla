@@ -793,6 +793,9 @@ SHELL_FILES = [
     # the three modules added after the shell list was first written: without them a deploy
     # that only changes one of these would not move the stamp
     'assets/js/words.js', 'assets/js/pages/watch.js', 'assets/js/pages/speak.js',
+    # the reading lab and the writing workshop: both changed with the reading/writing
+    # corpus, and neither was in this list, so a deploy of only those files kept the old cache
+    'assets/js/pages/read.js', 'assets/js/pages/write.js',
 ]
 
 

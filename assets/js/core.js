@@ -8,6 +8,16 @@ export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
    Input must already be escaped plain text, never markup. */
 const LATIN_RUN=/[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+(?:[ \u00A0]+[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+)*/g;
 export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.test(m)?`<bdi>${m}</bdi>`:m);
+/* Arabic counts change the noun: 1 (one), 2 (two), 3-10 (few), 11+ (many).
+   A card that says «9 مفردة» is simply wrong to an Arabic reader, so every
+   dynamic count on the site goes through this. */
+export function arCount(n,{one,two,few,many}){
+  const v=Math.abs(Math.round(Number(n)||0));
+  if(v===1)return one;
+  if(v===2)return two;
+  if(v>=3&&v<=10)return few;
+  return many;
+}
 export const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 export const uid=()=>Math.random().toString(36).slice(2,9);
 

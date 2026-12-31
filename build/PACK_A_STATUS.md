@@ -511,3 +511,79 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - /de/index.html carried a generic `<title>ألمانيتي — تعلّم الألمانية</title>` while its own og:title was specific. Title is now «ألمانيتي — تعلّم الألمانية بالعربية من A1 إلى C1 (120 درساً)» (60 chars) and the description names the real numbers: 120 lessons, a 1 279-word dictionary with pronunciation, 5 timed mock exams, free, no signup, works offline. og: and twitter: descriptions follow the same text. The app still overwrites title/description per route at runtime; this is what a crawler and a no-JS visitor get.
 - No static h1 was added to the shell (main's call: the app draws its own h1, a second one would be worse than none).
 - Hero backdrop: I built the slot, then reverted it. `.hero` already owns `::before` (two radial gold/blue glows) and `::after` (an overlay) in landing.css, and appending a second set silently replaced the glow — a regression I caught by reading computed styles before shipping. The picture will go in as its own element next round, not by overriding those pseudo-elements. app.css is back to byte-identical with the live file. assets/js/heroart.js is in the tree as the data slot, not yet shipped.
+
+## 04:34 UTC - hero h1 stop (investigated, NOT shipped)
+- Report from main: h1 line 2 renders «إلى C1. بالعربية.» with the stop between C1 and بالعربية.
+- Cause: not a bidi bug. That stop is sentence 1's own full stop; in RTL a stop after a Latin run
+  renders to the left of the run = end of sentence 1. It only looks stranded because sentence 2
+  continues on the same line. <bdi> around C1 changes nothing (per-character rects identical).
+- Two fixes measured, both element shots DPR3 at 320 + 390 in /downloads/lv/:
+  B «إلى C1 بالعربية.» (delete the one stop): box 353x77 / 283x67, identical to current, colours unchanged.
+  C <br> before بالعربية: correct stop, but hero grows to 3 lines (116 at 390, 101 at 320).
+- Decision with main. Tree left at the live markup; no delta cut.
+
+## 04:39 UTC - hero h1 stop: B shipped as delta (almaniti-delta-h1stop.zip)
+- assets/js/pages/home.js: `<em>إلى C1</em>. بالعربية.` -> `<em>إلى C1</em> بالعربية.` (one char removed).
+- Real page /de/ measured: line 2 glyph order left->right ". ةيبرعلاب C1 ىلإ" = «إلى C1 بالعربية.» with the single
+  stop at the line end. h1 box 353x77 at 390, 283x67 at 320 (unchanged), scrollWidth-clientWidth = 0 both.
+- Delta: /downloads/almaniti-delta-h1stop.zip sha256 709fd79490bae1003e46e5d3f2e8d92e53248981deb6ed7f98363485a206e6f8
+  gate_delta.py: 1 js parsed, 0 failures. zip content diffed clean against the tree.
+
+## 04:39 UTC - bidi sweep (static + rendered), no other instance of the h1 defect
+- Static: 75 built .html + .js/.md app strings, pattern Latin|digit + optional closing tags + . ، ! ؟ + Arabic
+  => 96 matches: 12 period-after-latin, 69 comma-midclause, 15 numeral-heading. Full list:
+  /downloads/almaniti-bidi-sweep.md
+- Rendered at 390 on de/, de/learn/, de/learn/a1/, de/exam/, both guides, fr/learn/: 35 of them on screen,
+  0 where the punctuation is separated from its Latin run by a line break, 3 commas landing at a line end
+  (ordinary line breaking, not bidi).
+- Nothing fixed: in all 12 period cases the stop is a real sentence boundary, so the one-character deletion
+  would merge two sentences. Only the h1 was a two-word tagline where the merge was unambiguous.
+
+## 05:16 UTC - cut 1 of the Lesen/Schreiben round: 12 reading texts + 14 writing tasks
+- New data (de/en/fr, same German corpus like stories.json):
+  data/reading.json  12 texts (A1 6, A2 6), each 91-173 words, 4-5 paragraphs with the Arabic
+                     translation per paragraph and a 9-10 term glossary with example sentences.
+  data/writing.json  14 tasks (A1 2, A2 2, C1 10), each prompt + Redemittel + model answer + 5-7 line self-check.
+- Builders: build/reading.py and build/writing.py validate before writing (id shape, level band,
+  every paragraph in both languages, glossary >= 8 and term present in the text, model inside the
+  level's word band, no telc/certificate/correction claim, no invented audio or video).
+  Sources: build/drafts/reading/*.json, build/drafts/writing/*.json.
+- Wiring: data.js gains reading()/writing(); read.js merges the written texts with the story
+  transcripts into the shelf it already had (same rendering: paragraph translation + glossary check)
+  and only shows "شاهد القصة" when the entry actually has a video; write.js appends the workshop's
+  own tasks after the trainer's mock-exam ones, deduped by id.
+- stats.json recomputed by build_stats.py, which now counts both sources:
+  de read 20 -> 32, write 30 -> 44. en read 0 -> 12, write 0 -> 14. fr read 0 -> 12, write 0 -> 14.
+- sw.js: read.js and write.js were missing from SHELL_FILES in build/seo_pages.py, so a deploy that
+  only touched them would not have moved the cache stamp. Added, stamp now v2-c68b478c0c.
+- Verified in the browser at 390 and 320: shelf 32 cards with نص مكتوب/قصة chips, a written A1 text
+  opens with 4 paragraphs, 9 glossary terms, 3 self-check questions and no story button, a story text
+  still offers شاهد القصة, writing shelf 44 tasks with an A1..C1 group each, C1 model + 7 checks
+  render, scrollWidth-clientWidth = 0 on #/read, #/read/a1-mein-morgen, #/write at both widths.
+
+## Ratio, recorded here at the parent's request (31 Dec)
+50 reading texts and 50 writing tasks will sit beside 1917 listening items once cut 2 lands. That is
+not parity by item count and must never be presented as if it were: listening items are single
+sentences, a reading text is 90-430 words, a writing task is a graded piece of work. Parity by count
+would mean thousands of texts, which would be padding rather than depth. What must not be faked is
+readiness: a level will not read as ready for reading or writing until it has its own texts and tasks.
+
+## Known gap, next round's first item
+The four section cards on a level page (#/learn/<level>) show SITE-WIDE counts from stats.json, so
+/de/learn/c1 says "32 نصاً" although none of the 32 is a C1 text. The shelf itself is honest (it
+names the levels that exist), but the card is not level-specific yet. Fix in cut 2: per-level counts
+in stats.json and skillCards().
+
+## 05:19 UTC - three corrections folded into the same cut (parent's call, not deferred)
+1. Per-level counts. stats.json gains byLevel: {A1..C1: {listen, speak, read, write}} and
+   skillCards({skills, level, byLevel}) now counts THAT level. Verified: /de/learn/a1 reads
+   «9 نصوص · 10 مهام · 376 جملة بالصوت», /de/learn/b2 and /de/learn/c1 read «غير متوفر بعد» on
+   Lesen (non-link, no promise) and «7 مهام» / «10 مهام» on Schreiben. A story labelled A2-B1
+   counts in both A2 and B1, so the per-level read column sums to more than the site total; the
+   code says so where it splits the label.
+2. Arabic count forms. core.js gains arCount(n,{one,two,few,many}) and every dynamic count uses it:
+   «9 مفردات» (was «9 مفردة»), «10 مهام», «9 نصوص», «12 نصاً», «0 كلمة · 0 جملة» in the draft counter.
+3. Language: a1-das-neue-zimmer now uses der Karton (text + glossary), w-c1-kuendigung says
+   «Falls Sie einen Nachweis benötigen, lege ich eine Kopie meiner Meldebescheinigung gern bei.»
+   instead of presenting it as a rule.
+Stamp moved to v2-fd4a8e8b6d. Overflow still 0 on #/read, #/write, #/learn/* at 390 and 320.

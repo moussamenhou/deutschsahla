@@ -1,7 +1,7 @@
 /* Almaniti — shell + shared UI */
 import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
-import {ICON,store,rank,todayStr,esc} from './core.js';
+import {ICON,store,rank,todayStr,esc,arCount} from './core.js';
 import {getLang,getSite} from './data.js';
 
 const NAV=[
@@ -140,7 +140,7 @@ export function levelCards(levels, prog={}){
 /* ---------- the four sections inside one level ----------
    Smaller than the level cards on purpose: the level was the choice, these are
    the doors inside it. Each one opens the lab that exists for it. */
-export function skillCards({skills=null}={}){
+export function skillCards({skills=null,level=null,byLevel=null}={}){
   /* Each card says what is actually behind it on THIS site, from the build-time
      counts (data/stats.json). A skill with nothing behind it is not a link: a door
      that opens on an empty shelf is worse than a card that says so.
@@ -161,12 +161,16 @@ export function skillCards({skills=null}={}){
       ? `<div class="secx-card is-off" aria-disabled="true">${body}</div>`
       : `<a class="secx-card" href="${href}">${body}</a>`;
   };
-  const say = (k,unit) => { const v=n(k); return v===null ? null : (v? `${grp(v)} ${unit}` : 0); };
+  /* a level page must count THAT level, not the whole site: /de/learn/c1 saying
+     "32 نصاً" when none of the 32 is a C1 text is the same lie in a smaller shape */
+  const per = (level && byLevel && byLevel[level]) ? byLevel[level] : null;
+  const n2 = k => { if(per && typeof per[k] === 'number') return per[k]; return n(k); };
+  const say = (k,forms) => { const v=n2(k); return v===null ? null : (v? `${grp(v)} ${arCount(v,forms)}` : 0); };
   return `<div class="secx">
-    ${one('#/listen','ear','Hören','مختبر السمع: جملة تسمعها وتكتبها', say('listen','جملة بالصوت'), n('listen'))}
-    ${one('#/read','book','Lesen','نصوص الموقع فقرة فقرة، والترجمة عند الحاجة', say('read','نصاً'), n('read'))}
-    ${one('#/write','pen','Schreiben','مهمة، ونموذج جواب، وقائمة تحقق بيدك', say('write','مهمة'), n('write'))}
-    ${one('#/speak','mic','Sprechen','جملة تقولها وتسمع نفسك', say('speak','جملة'), n('speak'))}
+    ${one('#/listen','ear','Hören','مختبر السمع: جملة تسمعها وتكتبها', say('listen',{one:'جملة بالصوت',two:'جملتان بالصوت',few:'جمل بالصوت',many:'جملة بالصوت'}), n2('listen'))}
+    ${one('#/read','book','Lesen','نصوص الموقع فقرة فقرة، والترجمة عند الحاجة', say('read',{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'}), n2('read'))}
+    ${one('#/write','pen','Schreiben','مهمة، ونموذج جواب، وقائمة تحقق بيدك', say('write',{one:'مهمة',two:'مهمتان',few:'مهام',many:'مهمة'}), n2('write'))}
+    ${one('#/speak','mic','Sprechen','جملة تقولها وتسمع نفسك', say('speak',{one:'جملة',two:'جملتان',few:'جمل',many:'جملة'}), n2('speak'))}
   </div>`;
 }
 

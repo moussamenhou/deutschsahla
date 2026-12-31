@@ -1,0 +1,70 @@
+[
+ {
+  "id": "w-a1-postkarte",
+  "level": "a1",
+  "title": "بطاقة بريدية من مدينتك",
+  "points": 10,
+  "prompt": "اكتب بطاقة بريدية لصديقك من المدينة التي تسكن فيها. اكتب 4 أو 5 جمل: من أين تكتب، ماذا تفعل هناك، كيف الطقس، ومتى تعود. ابدأ بالتحية وانتهِ بـ Viele Grüße.",
+  "model": "Liebe Amina,\n\nich schreibe dir aus Meknès. Ich bin seit drei Tagen hier und wohne bei meiner Tante. Am Morgen gehe ich auf den Markt, am Nachmittag lerne ich Deutsch. Das Wetter ist warm, und die Sonne scheint jeden Tag. Am Sonntag fahre ich wieder nach Hause.\n\nViele Grüße\nYoussef",
+  "redemittel": "Liebe / Lieber …,\nich schreibe dir aus …\nIch bin seit … hier.\nAm Morgen … / Am Nachmittag …\nDas Wetter ist …\nAm Sonntag fahre ich zurück.\nViele Grüße",
+  "checklist": [
+   "كتبت من أين أكتب (اسم المدينة)",
+   "ذكرت ماذا أفعل هناك",
+   "ذكرت الطقس بجملة كاملة",
+   "ذكرت متى أعود",
+   "بدأت بتحية وختمت بـ Viele Grüße واسمي",
+   "كل جملة فيها فعل، والفعل في المكان الثاني"
+  ]
+ },
+ {
+  "id": "w-a1-nachricht",
+  "level": "a1",
+  "title": "رسالة قصيرة: سأتأخر",
+  "points": 5,
+  "prompt": "أنت في الطريق إلى صديقك، لكن الباص متأخر. اكتب رسالة قصيرة من 3 أو 4 جمل: أين أنت الآن، لماذا تأخرت، ومتى تصل. خاطب صديقك بـ du.",
+  "model": "Hallo Samir,\n\nich bin noch im Bus. Der Bus hat zwanzig Minuten Verspätung. Ich komme um halb acht. Tut mir leid!\n\nBis gleich\nYoussef",
+  "redemittel": "Hallo …,\nich bin noch im …\nDer Bus hat Verspätung.\nIch komme um …\nTut mir leid!\nBis gleich",
+  "checklist": [
+   "قلت أين أنت الآن",
+   "قلت لماذا تأخرت",
+   "ذكرت الساعة التي تصل فيها",
+   "اعتذرت بجملة واحدة",
+   "خاطبت صديقك بـ du وليس Sie"
+  ]
+ },
+ {
+  "id": "w-a2-email-vermieter",
+  "level": "a2",
+  "title": "رسالة إلى صاحب البيت: التدفئة لا تعمل",
+  "points": 15,
+  "prompt": "التدفئة في شقتك لا تعمل منذ يومين، والجو بارد. اكتب رسالة إلى صاحب البيت من 60 إلى 80 كلمة: ما المشكلة، منذ متى، ماذا جرّبت، وماذا تطلب منه. خاطبه بـ Sie واختم بـ Mit freundlichen Grüßen.",
+  "model": "Sehr geehrter Herr Berger,\n\nseit zwei Tagen funktioniert die Heizung in meiner Wohnung nicht mehr. Es ist sehr kalt, besonders am Abend und am Morgen. Ich habe schon versucht, die Heizung neu zu starten, aber es hat nicht geholfen.\n\nKönnten Sie bitte einen Techniker schicken? Ich bin jeden Tag nach 17 Uhr zu Hause und kann ihm die Wohnung zeigen. Meine Nummer haben Sie ja.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+  "redemittel": "Sehr geehrte/r Frau / Herr …,\nseit … funktioniert … nicht mehr.\nEs ist sehr kalt.\nIch habe schon versucht, …\nKönnten Sie bitte …?\nIch bin nach … Uhr zu Hause.\nMit freundlichen Grüßen",
+  "checklist": [
+   "ذكرت المشكلة في الجملة الأولى",
+   "قلت منذ متى المشكلة",
+   "قلت ماذا جرّبت بنفسك",
+   "طلبت شيئاً محدداً (تقني، موعد)",
+   "ذكرت متى تكون في البيت",
+   "خاطبته بـ Sie في كل الرسالة",
+   "ختمت بـ Mit freundlichen Grüßen واسمك الكامل"
+  ]
+ },
+ {
+  "id": "w-a2-einladung",
+  "level": "a2",
+  "title": "دعوة إلى عيد ميلادك",
+  "points": 15,
+  "prompt": "عيد ميلادك يوم السبت القادم وتريد أن تحتفل مع أصدقائك. اكتب رسالة من 60 إلى 80 كلمة: المناسبة، المكان، الوقت، ماذا يحضرون معهم، ومتى يخبرونك بأنهم سيأتون. خاطبهم بـ ihr.",
+  "model": "Hallo zusammen,\n\nam Samstag werde ich fünfundzwanzig Jahre alt, und ich möchte mit euch feiern. Die Party ist bei mir zu Hause, in der Gartenstraße 12. Wir fangen um 19 Uhr an.\n\nIch mache Salat und einen Kuchen. Bringt bitte etwas zu trinken mit. Schreibt mir bis Donnerstag, ob ihr kommt, damit ich genug Essen kaufe.\n\nLiebe Grüße\nSamira",
+  "redemittel": "Hallo zusammen,\nam … werde ich … Jahre alt.\nDie Party ist bei mir zu Hause, in der …straße …\nWir fangen um … Uhr an.\nBringt bitte … mit.\nSchreibt mir bis …, ob ihr kommt.\nLiebe Grüße",
+  "checklist": [
+   "ذكرت المناسبة واليوم",
+   "ذكرت المكان بالتفصيل (شارع ورقم)",
+   "ذكرت ساعة البداية",
+   "قلت ماذا يحضرون",
+   "طلبت جواباً قبل موعد محدد",
+   "خاطبتهم بـ ihr في كل الرسالة"
+  ]
+ }
+]

@@ -1,0 +1,266 @@
+{
+ "version": 1,
+ "kind": "writing-tasks",
+ "note": "مهام كتابة من المنصة: مهمة، عبارات مساعدة، نموذج جواب، وقائمة تحقق. بلا تصحيح آلي وبلا وعد بتصحيح.",
+ "count": 14,
+ "tasks": [
+  {
+   "id": "w-a1-nachricht",
+   "level": "a1",
+   "title": "رسالة قصيرة: سأتأخر",
+   "points": 5,
+   "prompt": "أنت في الطريق إلى صديقك، لكن الباص متأخر. اكتب رسالة قصيرة من 3 أو 4 جمل: أين أنت الآن، لماذا تأخرت، ومتى تصل. خاطب صديقك بـ du.",
+   "model": "Hallo Samir,\n\nich bin noch im Bus. Der Bus hat zwanzig Minuten Verspätung. Ich komme um halb acht. Tut mir leid!\n\nBis gleich\nYoussef",
+   "redemittel": "Hallo …,\nich bin noch im …\nDer Bus hat Verspätung.\nIch komme um …\nTut mir leid!\nBis gleich",
+   "checklist": [
+    "قلت أين أنت الآن",
+    "قلت لماذا تأخرت",
+    "ذكرت الساعة التي تصل فيها",
+    "اعتذرت بجملة واحدة",
+    "خاطبت صديقك بـ du وليس Sie"
+   ],
+   "words": 24
+  },
+  {
+   "id": "w-a1-postkarte",
+   "level": "a1",
+   "title": "بطاقة بريدية من مدينتك",
+   "points": 10,
+   "prompt": "اكتب بطاقة بريدية لصديقك من المدينة التي تسكن فيها. اكتب 4 أو 5 جمل: من أين تكتب، ماذا تفعل هناك، كيف الطقس، ومتى تعود. ابدأ بالتحية وانتهِ بـ Viele Grüße.",
+   "model": "Liebe Amina,\n\nich schreibe dir aus Meknès. Ich bin seit drei Tagen hier und wohne bei meiner Tante. Am Morgen gehe ich auf den Markt, am Nachmittag lerne ich Deutsch. Das Wetter ist warm, und die Sonne scheint jeden Tag. Am Sonntag fahre ich wieder nach Hause.\n\nViele Grüße\nYoussef",
+   "redemittel": "Liebe / Lieber …,\nich schreibe dir aus …\nIch bin seit … hier.\nAm Morgen … / Am Nachmittag …\nDas Wetter ist …\nAm Sonntag fahre ich zurück.\nViele Grüße",
+   "checklist": [
+    "كتبت من أين أكتب (اسم المدينة)",
+    "ذكرت ماذا أفعل هناك",
+    "ذكرت الطقس بجملة كاملة",
+    "ذكرت متى أعود",
+    "بدأت بتحية وختمت بـ Viele Grüße واسمي",
+    "كل جملة فيها فعل، والفعل في المكان الثاني"
+   ],
+   "words": 50
+  },
+  {
+   "id": "w-a2-einladung",
+   "level": "a2",
+   "title": "دعوة إلى عيد ميلادك",
+   "points": 15,
+   "prompt": "عيد ميلادك يوم السبت القادم وتريد أن تحتفل مع أصدقائك. اكتب رسالة من 60 إلى 80 كلمة: المناسبة، المكان، الوقت، ماذا يحضرون معهم، ومتى يخبرونك بأنهم سيأتون. خاطبهم بـ ihr.",
+   "model": "Hallo zusammen,\n\nam Samstag werde ich fünfundzwanzig Jahre alt, und ich möchte mit euch feiern. Die Party ist bei mir zu Hause, in der Gartenstraße 12. Wir fangen um 19 Uhr an.\n\nIch mache Salat und einen Kuchen. Bringt bitte etwas zu trinken mit. Schreibt mir bis Donnerstag, ob ihr kommt, damit ich genug Essen kaufe.\n\nLiebe Grüße\nSamira",
+   "redemittel": "Hallo zusammen,\nam … werde ich … Jahre alt.\nDie Party ist bei mir zu Hause, in der …straße …\nWir fangen um … Uhr an.\nBringt bitte … mit.\nSchreibt mir bis …, ob ihr kommt.\nLiebe Grüße",
+   "checklist": [
+    "ذكرت المناسبة واليوم",
+    "ذكرت المكان بالتفصيل (شارع ورقم)",
+    "ذكرت ساعة البداية",
+    "قلت ماذا يحضرون",
+    "طلبت جواباً قبل موعد محدد",
+    "خاطبتهم بـ ihr في كل الرسالة"
+   ],
+   "words": 59
+  },
+  {
+   "id": "w-a2-email-vermieter",
+   "level": "a2",
+   "title": "رسالة إلى صاحب البيت: التدفئة لا تعمل",
+   "points": 15,
+   "prompt": "التدفئة في شقتك لا تعمل منذ يومين، والجو بارد. اكتب رسالة إلى صاحب البيت من 60 إلى 80 كلمة: ما المشكلة، منذ متى، ماذا جرّبت، وماذا تطلب منه. خاطبه بـ Sie واختم بـ Mit freundlichen Grüßen.",
+   "model": "Sehr geehrter Herr Berger,\n\nseit zwei Tagen funktioniert die Heizung in meiner Wohnung nicht mehr. Es ist sehr kalt, besonders am Abend und am Morgen. Ich habe schon versucht, die Heizung neu zu starten, aber es hat nicht geholfen.\n\nKönnten Sie bitte einen Techniker schicken? Ich bin jeden Tag nach 17 Uhr zu Hause und kann ihm die Wohnung zeigen. Meine Nummer haben Sie ja.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+   "redemittel": "Sehr geehrte/r Frau / Herr …,\nseit … funktioniert … nicht mehr.\nEs ist sehr kalt.\nIch habe schon versucht, …\nKönnten Sie bitte …?\nIch bin nach … Uhr zu Hause.\nMit freundlichen Grüßen",
+   "checklist": [
+    "ذكرت المشكلة في الجملة الأولى",
+    "قلت منذ متى المشكلة",
+    "قلت ماذا جرّبت بنفسك",
+    "طلبت شيئاً محدداً (تقني، موعد)",
+    "ذكرت متى تكون في البيت",
+    "خاطبته بـ Sie في كل الرسالة",
+    "ختمت بـ Mit freundlichen Grüßen واسمك الكامل"
+   ],
+   "words": 71
+  },
+  {
+   "id": "w-c1-bericht",
+   "level": "c1",
+   "title": "تقرير عن يوم تطوعي",
+   "points": 20,
+   "prompt": "اكتب تقريراً لنشرة نادٍ رياضية عن يوم عمل تطوعي جرى السبت. من 150 إلى 190 كلمة: متى ومن حضر، ماذا عملت المجموعات، ما المفاجئ الجيد، وما الخطوة القادمة. التقرير بلا رأي شخصي قوي.",
+   "model": "Bericht: Arbeitseinsatz am 14. Oktober\n\nAm vergangenen Samstag fand der diesjährige Arbeitseinsatz unseres Vereins statt. Rund dreißig Mitglieder trafen sich um neun Uhr am Vereinsheim, um den Platz für die Wintersaison vorzubereiten.\n\nNach einer kurzen Einweisung durch den Vorstand wurden drei Gruppen gebildet. Die erste reparierte die Zäune und strich die Tore neu. Die zweite befreite den Platz von Laub und schnitt die Hecken zurück. Die dritte kümmerte sich um das Vereinsheim: Sie reinigte die Umkleidekabinen, prüfte die Heizung und ordnete die Materialien im Geräteraum.\n\nBesonders erfreulich war die Beteiligung der Jugendmannschaft. Zehn Spielerinnen und Spieler zwischen zwölf und sechzehn Jahren halfen den ganzen Tag mit.\n\nGegen sechzehn Uhr war die Arbeit beendet. Der Vorstand bedankte sich bei allen Helferinnen und Helfern mit Suppe und Brot. Ohne dieses Engagement könnte der Verein den Spielbetrieb nicht so günstig anbieten.\n\nDer nächste Einsatz ist für das Frühjahr geplant; der Termin wird rechtzeitig bekannt gegeben.",
+   "redemittel": "Bericht: … am …\nAm vergangenen Samstag fand … statt.\nRund … Mitglieder trafen sich um … Uhr.\nNach einer kurzen Einweisung wurden … Gruppen gebildet.\nBesonders erfreulich war …\nGegen … Uhr war die Arbeit beendet.\nDer nächste Termin ist für … geplant.",
+   "checklist": [
+    "كتبت عنواناً للتقرير وتاريخاً",
+    "ذكرت عدد الحاضرين وساعة البداية",
+    "وزّعت الأعمال على مجموعات بشكل واضح",
+    "ذكرت حدثاً واحداً إيجابياً بلا مبالغة",
+    "ختمت بالخطوة القادمة",
+    "لم تحوّل التقرير إلى رأي شخصي أو شكر مطوّل"
+   ],
+   "words": 152
+  },
+  {
+   "id": "w-c1-beschwerde",
+   "level": "c1",
+   "title": "شكوى رسمية: طرد وصل تالفاً",
+   "points": 25,
+   "prompt": "وصلك جهاز باهظ الثمن تالفاً، وأرسلت شكوى أولى بلا جواب. اكتب شكوى رسمية من 160 إلى 200 كلمة: ما حدث وبالتاريخ، ماذا فعلت، ماذا تطلب، وموعد نهائي للجواب. خاطبهم بـ Sie واختم بـ Mit freundlichen Grüßen.",
+   "model": "Sehr geehrte Damen und Herren,\n\nam 12. November habe ich bei Ihnen die Bestellung Nr. 48-2291 aufgegeben, die laut Sendungsverfolgung am 15. November zugestellt wurde. Beim Öffnen des Pakets musste ich feststellen, dass der Bildschirm des Geräts einen Riss aufweist. Die Verpackung war äußerlich unbeschädigt, was darauf hindeutet, dass der Schaden vor dem Versand entstanden ist.\n\nIch habe den Vorfall umgehend per E-Mail gemeldet und Fotos beigefügt. Eine Antwort habe ich bis heute nicht erhalten. Das ist umso ärgerlicher, als ich das Gerät für meine Arbeit dringend benötige.\n\nIch fordere Sie daher auf, mir bis zum 30. November ein Ersatzgerät zu liefern oder den Kaufpreis vollständig zu erstatten. Sollte ich bis dahin nichts von Ihnen hören, werde ich vom Vertrag zurücktreten und mich an die Verbraucherzentrale wenden.\n\nIch gehe davon aus, dass sich die Angelegenheit unkompliziert lösen lässt, und erwarte Ihre Rückmeldung bis zum genannten Termin. Für Rückfragen erreichen Sie mich tagsüber unter der oben angegebenen Nummer.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+   "redemittel": "Sehr geehrte Damen und Herren,\nam … habe ich bei Ihnen … bestellt.\nBeim Öffnen musste ich feststellen, dass …\nIch habe den Vorfall umgehend gemeldet.\nIch fordere Sie daher auf, …\nSollte ich bis … nichts hören, werde ich …\nIch erwarte Ihre Rückmeldung.\nMit freundlichen Grüßen",
+   "checklist": [
+    "ذكرت رقم الطلب والتواريخ بدقة",
+    "وصفت الضرر بجملة واحدة واضحة",
+    "قلت ماذا فعلت أنت بعد ذلك (رسالة، صور)",
+    "ذكرت ما تطلبه بدقة (جهاز بديل أو استرجاع المال)",
+    "حدّدت موعداً نهائياً وأضفت نتيجة واضحة إن لم يردّوا",
+    "بقيت رسمياً في كل السطور ولم تكتب جملة غاضبة واحدة",
+    "ختمت بالتحية الرسمية واسمك الكامل"
+   ],
+   "words": 163
+  },
+  {
+   "id": "w-c1-bewerbung",
+   "level": "c1",
+   "title": "خطاب ترشح لتدريب",
+   "points": 25,
+   "prompt": "وجدت إعلاناً عن تدريب في شركة. اكتب خطاب ترشح من 160 إلى 200 كلمة: لماذا هذه الشركة، ماذا درست، ما خبرتك العملية، ما لغاتك ومهاراتك، ومتى تستطيع البدء.",
+   "model": "Sehr geehrte Frau Dr. Neumann,\n\nmit großem Interesse habe ich Ihre Ausschreibung für ein Praktikum im Bereich Logistik gelesen. Ich studiere im fünften Semester Betriebswirtschaftslehre und suche ein Praktikum, in dem ich theoretische Kenntnisse in der Praxis erproben kann.\n\nIm Studium habe ich mich vor allem mit Prozessoptimierung und Supply-Chain-Management beschäftigt. Darüber hinaus habe ich zwei Jahre in einem Lager gearbeitet und war dort für die Wareneingangskontrolle zuständig. Diese Erfahrung hat mir gezeigt, wie entscheidend klare Abläufe und eine gute Kommunikation im Team sind.\n\nIch spreche Arabisch, Französisch und Deutsch und arbeite sicher mit Excel sowie mit gängigen ERP-Systemen. Ich bin flexibel, belastbar und eigne mir neue Aufgaben schnell an.\n\nÜber die Möglichkeit, mich in einem persönlichen Gespräch vorzustellen, würde ich mich sehr freuen. Das Praktikum könnte ich ab dem 1. März beginnen; eine Immatrikulationsbescheinigung und Zeugnisse lege ich auf Wunsch gern vor. Für ein Vorstellungsgespräch stehe ich Ihnen ab sofort zur Verfügung.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+   "redemittel": "Sehr geehrte Frau …,\nmit großem Interesse habe ich Ihre Ausschreibung gelesen.\nIch studiere im … Semester …\nIm Studium habe ich mich vor allem mit … beschäftigt.\nDarüber hinaus habe ich … Erfahrung gesammelt.\nIch spreche … und arbeite sicher mit …\nÜber ein Gespräch würde ich mich freuen.\nMit freundlichen Grüßen",
+   "checklist": [
+    "قلت لماذا هذه الشركة بالذات، لا أي شركة",
+    "ربطت ما درسته بالمهام المطلوبة",
+    "ذكرت خبرة عملية واحدة على الأقل بمثال",
+    "ذكرت اللغات والمهارات التقنية بلا مبالغة",
+    "ذكرت تاريخ البدء المتاح",
+    "لا توجد جملة عامة واحدة مثل «أنا شخص مجتهد» بلا دليل",
+    "ختمت بالتحية الرسمية واسمك الكامل"
+   ],
+   "words": 159
+  },
+  {
+   "id": "w-c1-einladung-firma",
+   "level": "c1",
+   "title": "دعوة رسمية إلى يوم مفتوح",
+   "points": 20,
+   "prompt": "شركتك تفتح أبوابها ليوم تعريفي. اكتب دعوة رسمية من 150 إلى 190 كلمة: المناسبة والمكان والوقت، ماذا سيرى الحاضرون، الضيافة، وطريقة التسجيل وموعده.",
+   "model": "Sehr geehrte Damen und Herren,\n\nwir freuen uns, Sie zum Tag der offenen Tür unseres neuen Logistikzentrums einzuladen. Die Veranstaltung findet am Freitag, 8. März, von 14 bis 18 Uhr in der Industriestraße 24 in Köln statt.\n\nAn diesem Nachmittag möchten wir Ihnen unsere neuen Lager- und Sortieranlagen vorstellen und Ihnen einen Einblick in unsere tägliche Arbeit geben. Mitarbeitende aus allen Abteilungen führen Kurzführungen durch und stehen für Fragen zur Verfügung. In einem kurzen Vortrag zeigen wir zudem, wie wir unsere Lieferketten künftig effizienter und umweltfreundlicher gestalten wollen.\n\nFür das leibliche Wohl ist gesorgt; im Anschluss laden wir zu einem informellen Austausch bei Kaffee und Gebäck ein.\n\nWir bitten um Anmeldung bis zum 1. März unter der Adresse anmeldung@beispiel-logistik.de. Sollten Sie verhindert sein, können Sie gern eine Kollegin oder einen Kollegen schicken.\n\nWir würden uns freuen, Sie an diesem Tag begrüßen zu dürfen, und stehen für Rückfragen jederzeit zur Verfügung.\n\nMit freundlichen Grüßen\nLea Hoffmann\nLeitung Kommunikation",
+   "redemittel": "Sehr geehrte Damen und Herren,\nwir freuen uns, Sie zu … einzuladen.\nDie Veranstaltung findet am …, von … bis … Uhr, in … statt.\nAn diesem Nachmittag möchten wir Ihnen … vorstellen.\nFührungen / Vortrag / Austausch\nFür das leibliche Wohl ist gesorgt.\nWir bitten um Anmeldung bis zum … unter …\nMit freundlichen Grüßen",
+   "checklist": [
+    "ذكرت المناسبة والمكان والوقت كاملاً",
+    "قلت ماذا سيرى الحاضرون بالتفصيل (جولات، عرض)",
+    "ذكرت الضيافة بجملة واحدة",
+    "طلبت تسجيلاً قبل موعد محدد وبعنوان واضح",
+    "أضفت بديلاً لمن لا يستطيع الحضور",
+    "ختمت بتحية رسمية واسم ووظيفة المرسل"
+   ],
+   "words": 157
+  },
+  {
+   "id": "w-c1-email-studium",
+   "level": "c1",
+   "title": "رسالة إلى أستاذة الجامعة: تمديد موعد",
+   "points": 20,
+   "prompt": "لديك عمل جامعي يجب تسليمه، وحدث ظرف عائلي. اكتب رسالة إلى الأستاذة من 150 إلى 190 كلمة: الموضوع، السبب بلا مبالغة، حالة العمل الآن، ما تطلبه بالضبط، واستعدادك لتقديم إثبات.",
+   "model": "Sehr geehrte Frau Professor Weber,\n\nich schreibe Ihnen bezüglich der Hausarbeit im Seminar „Wirtschaftsgeschichte des 20. Jahrhunderts“. Leider muss ich Sie um eine Verlängerung der Abgabefrist bitten.\n\nDer Grund ist eine unerwartete Situation in meiner Familie: Mein Vater ist vor zwei Wochen erkrankt, und ich musste kurzfristig nach Marokko fliegen, um ihn zu unterstützen. In dieser Zeit konnte ich kaum arbeiten. Seit meiner Rückkehr vor wenigen Tagen komme ich zwar wieder regelmäßig zum Schreiben, der Rückstand lässt sich bis zum ursprünglichen Termin jedoch nicht aufholen.\n\nDer aktuelle Stand umfasst etwa zwei Drittel des geplanten Umfangs; die Gliederung steht, und die Quellen sind ausgewertet. Wenn Sie mir zwei zusätzliche Wochen einräumen könnten, wäre ich in der Lage, die Arbeit in der Qualität abzugeben, die ich mir vorgenommen habe.\n\nSelbstverständlich kann ich die Situation belegen, sofern Sie das wünschen. Die Abgabe per E-Mail wäre für mich kein Problem. Vielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+   "redemittel": "Sehr geehrte Frau Professor …,\nich schreibe Ihnen bezüglich …\nLeider muss ich Sie um … bitten.\nDer Grund ist …\nDer aktuelle Stand umfasst …\nWenn Sie mir … einräumen könnten, wäre ich in der Lage, …\nSelbstverständlich kann ich … belegen.\nVielen Dank für Ihr Verständnis.",
+   "checklist": [
+    "ذكرت اسم المادة والموضوع في أول سطرين",
+    "شرحت السبب بلا تفاصيل زائدة وبلا مبالغة",
+    "ذكرت حالة العمل الآن بالأرقام (الثلثان، المصادر)",
+    "طلبت شيئاً محدداً: أسبوعان مثلاً",
+    "عرضت إثباتاً دون أن تفرضه",
+    "لم تلُمْ أحداً ولم تبرر بجمل طويلة",
+    "بقيت في النبرة الرسمية من البداية إلى التوقيع"
+   ],
+   "words": 157
+  },
+  {
+   "id": "w-c1-eroerterung",
+   "level": "c1",
+   "title": "مقال: وسائل التواصل لمن هم تحت 16",
+   "points": 25,
+   "prompt": "اكتب مقالاً من 180 إلى 220 كلمة عن سؤال: هل يجب منع من هم تحت 16 من وسائل التواصل؟ قدّم حجة مع وحجة ضد، ثم موقفك ومبررك.",
+   "model": "Die Frage, ob Jugendliche unter sechzehn Jahren Zugang zu sozialen Medien haben sollten, wird derzeit kontrovers diskutiert. Bevor man ein Verbot fordert, lohnt ein Blick auf die Argumente beider Seiten.\n\nFür eine Altersgrenze spricht, dass junge Menschen besonders verletzlich sind. Studien deuten darauf hin, dass ständige Vergleiche mit perfekten Bildern das Selbstwertgefühl beeinträchtigen können. Zudem fehlt vielen Jugendlichen die Erfahrung, um Werbung, Falschnachrichten und die Folgen dauerhafter Veröffentlichungen einzuschätzen.\n\nGegen ein striktes Verbot lässt sich einwenden, dass es in der Praxis kaum kontrollierbar wäre. Wer gesperrt wird, findet schnell Wege daran vorbei - und verliert dabei die Begleitung durch Erwachsene. Außerdem sind soziale Medien für viele Jugendliche ein wichtiger Teil ihres Alltags; ein vollständiger Ausschluss könnte sie eher isolieren.\n\nMeines Erachtens ist nicht das Alter allein entscheidend, sondern die Begleitung. Sinnvoll wären verpflichtende Sicherheitseinstellungen für Minderjährige, klare Regeln für Werbung und mehr Medienkompetenz in der Schule. Ein Verbot ersetzt diese Aufgaben nur scheinbar.\n\nKurz gesagt: Eine Altersgrenze halte ich für vertretbar, sofern sie mit Aufklärung und technischen Schutzmaßnahmen einhergeht.",
+   "redemittel": "Die Frage, ob …, wird kontrovers diskutiert.\nFür … spricht, dass …\nStudien deuten darauf hin, dass …\nGegen … lässt sich einwenden, dass …\nMeines Erachtens ist nicht … entscheidend, sondern …\nKurz gesagt: …",
+   "checklist": [
+    "قدّمت السؤال في المقدمة بلا رأي مبكر",
+    "أعطيت حجتين مؤيدتين مع سبب أو دليل",
+    "أعطيت حجتين معارضتين بنفس القوة",
+    "قلت موقفك في فقرة مستقلة",
+    "ربطت الموقف بشرط واضح (sofern …)",
+    "ختمت بجملة خلاصة واحدة لا بثلاث",
+    "لا توجد جملة واحدة منقولة بلا معنى"
+   ],
+   "words": 169
+  },
+  {
+   "id": "w-c1-forum",
+   "level": "c1",
+   "title": "منتدى: العمل من البيت أم من المكتب؟",
+   "points": 20,
+   "prompt": "شارك في نقاش على منتدى مهني: هل يعمل الناس أفضل من البيت أم من المكتب؟ اكتب مداخلة من 160 إلى 200 كلمة: رأيك، حجتان معه، اعتراض واحد تعترف به، وخلاصة عملية.",
+   "model": "Liebe Community,\n\ndie Diskussion über Homeoffice wird meiner Meinung nach oft zu pauschal geführt. Einerseits ist unbestreitbar, dass viele Beschäftigte zu Hause konzentrierter arbeiten, zumal sie den Arbeitsweg sparen und ihren Tag besser einteilen können. Andererseits darf man die Nachteile nicht unterschätzen: Wer ausschließlich von zu Hause arbeitet, verliert leicht den Kontakt zum Team, und gerade jüngere Mitarbeitende lernen viel durch Beobachtung und spontane Gespräche.\n\nMeiner Erfahrung nach funktioniert ein hybrides Modell am besten: zwei oder drei Tage im Büro, der Rest zu Hause. So bleiben die Vorteile beider Varianten erhalten. Entscheidend ist allerdings, dass die Regeln für alle im Team gleich gelten. Wenn die einen ständig präsent sein müssen und die anderen nie, entsteht schnell Frust.\n\nWas mich an der Debatte stört, ist die Annahme, es gebe eine Lösung für alle. Ein großes Unternehmen hat andere Möglichkeiten als ein kleines Start-up. Insofern plädiere ich dafür, dass jede Firma ihre eigene Regelung findet - und sie offen begründet.\n\nWie seht ihr das? Ich bin gespannt auf eure Erfahrungen.",
+   "redemittel": "Meiner Meinung nach …\nEinerseits ist unbestreitbar, dass …\nAndererseits darf man nicht unterschätzen, dass …\nMeiner Erfahrung nach …\nEntscheidend ist allerdings, dass …\nInsofern plädiere ich dafür, dass …\nWie seht ihr das?",
+   "checklist": [
+    "قلت رأيك بوضوح في أول ثلاث جمل",
+    "أعطيت حجتين على الأقل مع سبب",
+    "ذكرت اعتراضاً معقولاً على رأيك ورددت عليه",
+    "استعملت روابط منطقية (einerseits, allerdings, insofern)",
+    "ختمت بسؤال أو دعوة إلى النقاش",
+    "بقيت في نبرة محترمة حتى مع الرأي المخالف",
+    "لم تكرر الجملة نفسها بصيغتين"
+   ],
+   "words": 168
+  },
+  {
+   "id": "w-c1-kuendigung",
+   "level": "c1",
+   "title": "إلغاء عضوية نادٍ رياضي",
+   "points": 20,
+   "prompt": "انتقلت إلى مدينة أخرى وتريد إلغاء عضويتك في نادٍ رياضي. اكتب رسالة من 150 إلى 190 كلمة: رقم العضوية، الموعد الذي تلغي عنده، السبب، ما دفعته مقدماً، وما تطلبه من تأكيد.",
+   "model": "Sehr geehrte Damen und Herren,\n\nhiermit kündige ich meine Mitgliedschaft in Ihrem Fitnessstudio, Mitgliedsnummer 78341, fristgerecht zum 31. Januar.\n\nIch habe die vertraglich vereinbarte Kündigungsfrist von drei Monaten eingehalten und gehe davon aus, dass die Mitgliedschaft zum genannten Termin endet. Bitte bestätigen Sie mir die Kündigung schriftlich unter der oben angegebenen Adresse.\n\nDer Grund für meine Kündigung ist ein Umzug: Ich verlege meinen Wohnsitz im Februar nach Köln, sodass eine weitere Nutzung des Studios für mich nicht möglich ist. Falls Sie einen Nachweis benötigen, lege ich eine Kopie meiner Meldebescheinigung gern bei.\n\nDarüber hinaus möchte ich darauf hinweisen, dass ich die Beiträge für Januar und Februar bereits bezahlt habe. Sofern eine Rückzahlung nicht vorgesehen ist, bitte ich um eine kurze Bestätigung, damit ich die Angelegenheit abschließen kann.\n\nFalls Sie für die Kündigung ein Formular benötigen, senden Sie es mir bitte zu. Ich danke Ihnen für die gute Betreuung in den vergangenen zwei Jahren.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+   "redemittel": "Sehr geehrte Damen und Herren,\nhiermit kündige ich meine Mitgliedschaft, Mitgliedsnummer …, zum …\nIch habe die Kündigungsfrist eingehalten.\nBitte bestätigen Sie mir die Kündigung schriftlich.\nDer Grund ist …\nIch möchte darauf hinweisen, dass …\nSofern …, bitte ich um …\nMit freundlichen Grüßen",
+   "checklist": [
+    "ذكرت رقم العضوية والتاريخ المطلوب",
+    "قلت إنك التزمت بمدة الإلغاء",
+    "طلبت تأكيداً كتابياً",
+    "شرحت السبب بجملة واحدة (الانتقال)",
+    "تحدثت عن المبالغ المدفوعة مقدماً بوضوح",
+    "بقيت مهذباً في السطر الأخير بلا تذلل",
+    "لا توجد مطالبة قانونية بلا أساس"
+   ],
+   "words": 159
+  },
+  {
+   "id": "w-c1-leserbrief",
+   "level": "c1",
+   "title": "رسالة قارئ: التغليف البلاستيكي",
+   "points": 20,
+   "prompt": "قرأت مقالاً عن البلاستيك في المتاجر. اكتب رسالة إلى المحرر من 160 إلى 200 كلمة: ما يعجبك في المقال، ما ينقصه، رأيك، ومقترح عملي واحد. ابدأ بـ Sehr geehrte Redaktion.",
+   "model": "Sehr geehrte Redaktion,\n\nmit Interesse habe ich den Artikel über Plastikverpackungen im Supermarkt gelesen. Der Beitrag beschreibt das Problem treffend, greift meines Erachtens aber zu kurz.\n\nDass Obst und Gemüse in Folie verpackt wird, obwohl es von Natur aus eine Schale hat, ist schwer nachvollziehbar. Allerdings wäre es zu einfach, die Schuld allein bei den Händlern zu suchen. Verpackungen sind oft das Ergebnis von Transportwegen, Hygienevorschriften und nicht zuletzt von Kundenwünschen: Wer drei Sorten Tomaten in einer Schale verlangt, bekommt sie auch.\n\nSinnvoller als Verbote wären klare Anreize. Unverpackte Waren könnten dauerhaft günstiger sein als verpackte, und Mehrwegbehälter müssten in allen Filialen zurückgenommen werden, nicht nur in einigen Modellprojekten.\n\nZudem fehlt im Artikel die Frage, wer die Kosten für Mehrweg trägt. Ich kaufe seit zwei Jahren möglichst unverpackt ein und weiß, wie umständlich das bis heute ist. Solange es schwieriger ist, umweltfreundlich einzukaufen als bequem, wird sich wenig ändern.\n\nMit freundlichen Grüßen\nSamira Benali",
+   "redemittel": "Sehr geehrte Redaktion,\nmit Interesse habe ich … gelesen.\nDer Beitrag beschreibt … treffend, greift aber zu kurz.\nAllerdings wäre es zu einfach, …\nSinnvoller als … wären …\nMeines Erachtens …\nMit freundlichen Grüßen",
+   "checklist": [
+    "ذكرت ما في المقال من فكرة جيدة أولاً",
+    "قلت بدقة ما ينقص المقال",
+    "قدّمت حجة مضادة لرأي بسيط (اللوم على المتاجر وحدها)",
+    "اقترحت حلاً عملياً واحداً على الأقل",
+    "ربطت الرأي بتجربتك الشخصية بجملة واحدة",
+    "بقيت في حدود 160 إلى 200 كلمة"
+   ],
+   "words": 154
+  },
+  {
+   "id": "w-c1-stellungnahme",
+   "level": "c1",
+   "title": "رأي في استبيان المدينة: مركز بلا سيارات",
+   "points": 20,
+   "prompt": "تشارك في استبيان بلدي حول خطة لجعل مركز المدينة خالياً من السيارات. اكتب رأياً من 150 إلى 190 كلمة: موقفك، ما تدعمه، ما تنتقده، واقتراحك بخطوات قابلة للتنفيذ.",
+   "model": "Sehr geehrte Damen und Herren,\n\nhiermit nehme ich an der Bürgerbefragung zur Verkehrsplanung der Innenstadt teil. Ich unterstütze das Ziel, den Autoverkehr im Zentrum zu reduzieren, halte den vorgelegten Plan jedoch für verbesserungsbedürftig.\n\nFür eine autofreie Zone spricht vieles: Die Luftqualität würde sich verbessern, und der Aufenthalt in der Innenstadt wäre angenehmer. Insofern begrüße ich die Grundidee ausdrücklich. Allerdings fehlt dem Konzept ein überzeugendes Angebot für diejenigen, die auf ihr Auto angewiesen sind - etwa Handwerksbetriebe, Pflegedienste oder Menschen mit Behinderung. Auch die Anbindung der Randbezirke ist bislang ungeklärt.\n\nDie Erfahrungen anderer Städte zeigen, dass eine schrittweise Einführung die Akzeptanz erhöht. Ich schlage daher vor, die Zone in zwei Schritten einzuführen und die Erfahrungen nach einem Jahr auszuwerten. Zusätzlich sollten ausreichend Parkplätze am Rand sowie ein dichter Busverkehr sichergestellt werden, bevor weitere Straßen gesperrt werden.\n\nWenn diese Punkte berücksichtigt werden, kann das Projekt ein Gewinn für die ganze Stadt werden.\n\nMit freundlichen Grüßen\nSamira Benali",
+   "redemittel": "Sehr geehrte Damen und Herren,\nhiermit nehme ich an … teil.\nIch unterstütze das Ziel, … halte den Plan jedoch für …\nFür … spricht vieles: …\nInsofern begrüße ich … ausdrücklich.\nAllerdings fehlt …\nIch schlage daher vor, …\nMit freundlichen Grüßen",
+   "checklist": [
+    "قلت بوضوح هل تؤيد الفكرة أم لا",
+    "فصلت بين الهدف (تأييده) والخطة (انتقادها)",
+    "ذكرت من يتضرر من الخطة بأمثلة محددة",
+    "اقترحت خطوات قابلة للتنفيذ لا شعارات",
+    "طلبت تقييماً بعد سنة (خطوة قابلة للقياس)",
+    "لم تستعمل جملة عاطفية واحدة بلا دليل"
+   ],
+   "words": 155
+  }
+ ]
+}

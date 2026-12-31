@@ -103,7 +103,7 @@ export async function levelPage(level){
       </div>
     </div>
     <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>
-    ${skillCards({skills})}
+    ${skillCards({skills,level:lv.name,byLevel:(st&&st.byLevel)||null})}
     ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:var(--sp-5)">
       <h3>${ICON.lock} هذا المستوى قيد التحضير</h3>
       <p>الوحدات والدروس مبنية، لكن المحتوى لم يُكتب بعد. والمستويات المفتوحة الآن: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
