@@ -115,3 +115,43 @@ python3 -m http.server 8137          # from the repo root
 
 Checked at 390 and 1440: the road page, a stage page, and the existing landing, level
 page and exam centre (no regression from the route, nav or stylesheet edits).
+
+---
+
+# The static road page (`de/road/`)
+
+`#/road` is a hash route, so the page that makes the argument was the one page a crawler
+could not see. `de/road/index.html` is the same road, server-rendered.
+
+| path | what |
+|---|---|
+| `build/road_data.py` | reads the five stages, the levels, the sources and the check date out of `assets/js/spine.js`. Strict: it raises rather than returning a partial list. |
+| `build/seo_pages.py` | `road_page()` builds the page from that data with the same `head()`/`chrome_top()`/`chrome_bottom()` the other generated pages use; `main()` writes `de/road/index.html`. |
+| `build/seo_lessons.py` | one line: `de/road/` in the sitemap paths. `seo_lessons` owns the final sitemap, so the path belongs there. |
+| `build/check_road.py` | the drift guard. |
+| `build/shell/40-road.json` | `de/road/index.html` added, so the worker carries it. |
+
+## The guard is not optional
+
+```bash
+python3 build/check_road.py
+```
+
+It fails when the page and `spine.js` disagree about the five stage ids, their order, their
+titles, their numbers, the first thing each unlocks, any cited source, the check date, or
+when the page carries a certificate or visa claim the app does not make. Two copies of the
+same five stages that disagree is worse than no static page, because the wrong one is the
+one a stranger reads first.
+
+## Regenerating
+
+```bash
+python3 build/seo_pages.py       # writes de/road/index.html with the other generated pages
+python3 build/seo_lessons.py     # sitemap + the section nav on every generated page
+python3 build/check_road.py      # must pass before this goes anywhere
+python3 build/stamp_sw.py        # the worker: 264 shell files, 6 manifests
+```
+
+`seo_pages.py` alone does not reproduce the tree: `seo_lessons.py` runs after it and adds
+the section nav and repoints the lesson links. That was measured, not assumed — running
+both stages against the tip reproduces all 13 of `seo_pages.py`'s HTML pages byte for byte.

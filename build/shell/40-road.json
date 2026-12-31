@@ -4,6 +4,7 @@
  "paths": [
   "assets/css/road.css",
   "assets/js/spine.js",
-  "assets/js/pages/road.js"
+  "assets/js/pages/road.js",
+  "de/road/index.html"
  ]
 }

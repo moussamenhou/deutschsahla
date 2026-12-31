@@ -807,6 +807,103 @@ def write(out_root, rel, content):
     return rel
 
 
+def road_page(base):
+    """The road, as a page a crawler and a no-JS visitor can read.
+
+    Same five stages as assets/js/spine.js, read through build/road_data.py so the copy
+    exists once. It says what the app says and nothing more: the stage names, what each
+    one unlocks, the sourced facts with the day they were checked, and the note that the
+    lessons issue no certificate. build/check_road.py fails if this page and spine.js
+    disagree, which is the failure that would matter: two versions of the same five
+    stages, and the wrong one is the one a stranger reads first.
+    """
+    import road_data as R
+    st, lv, src, chk = R.stages(), R.levels(), R.sources(), R.checked()
+
+    title = 'الطريق إلى ألمانيا: خمس مراحل من تعلّم الألمانية حتى العمل | DeutschSahla'
+    desc = ('خمس مراحل من أول درس ألمانية حتى العمل في ألمانيا: تعلّم اللغة، أثبت المستوى، '
+            'ابنِ الملف، تحضّر المقابلة، وتوصل وتخدم. كل شرط بمصدره الرسمي وتاريخ تحققه، '
+            'وما لم نتحقق منه لا نكتبه.')
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {'@type': 'CollectionPage', '@id': base + 'road/#page', 'name': title,
+             'description': desc, 'url': base + 'road/', 'inLanguage': 'ar',
+             'isPartOf': {'@id': base + '#website'}},
+            {'@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                {'@type': 'ListItem', 'position': 2, 'name': 'الطريق', 'item': base + 'road/'}]},
+        ],
+    }
+
+    def absu(href):
+        return href if href.startswith('http') else base + href
+
+    def srcline(key):
+        d = src.get(key)
+        if not d:
+            return ''
+        return ('<br><small>المصدر: <a href="%s" rel="noopener">%s</a> · تحقق %s</small>'
+                % (esc(d['url']), esc(d['label']), esc(chk)))
+
+    parts = ['<article class="prose">']
+    parts.append('<h1 class="h1">الطريق إلى ألمانيا: خمس مراحل من أول درس حتى الخدمة</h1>')
+    parts.append('<p>هذا ماشي غير كورس ألمانية. المواقع الأخرى كتوقف عند الامتحان؛ هنا '
+                 'الطريق كامل، وكل مرحلة كتقول ليك شنو غادي تعرف دير فيها وشنو كتفتح ليك '
+                 'اللي من بعدها. الألمانية مرحلة وحدة من خمس، وهي اللي كتفتح الباقي.</p>')
+    parts.append('<div class="callout"><p>كل شرط وكل رقم فهاد الصفحة معاه المصدر الرسمي '
+                 'ديالو وتاريخ التحقق (%s). شنو ما لقيناش ليه مصدر، ما كتبناهش.</p></div>' % esc(chk))
+
+    for x in st:
+        parts.append('<h2 id="rd-%s" data-stage="%s">%s · %s <span class="more">%s</span></h2>'
+                     % (esc(x['id']), esc(x['id']), esc(x['n']), esc(x['title']), esc(x['range'])))
+        parts.append('<p>%s</p>' % esc(x['lead']))
+        parts.append('<h3>شنو كتعرف دير هنا</h3><ul>%s</ul>'
+                     % ''.join('<li>%s</li>' % esc(i) for i in x['can']))
+        parts.append('<h3>شنو كتفتح ليك</h3><ul>%s</ul>'
+                     % ''.join('<li>%s</li>' % esc(i) for i in x['opens']))
+        if x['facts']:
+            parts.append('<div class="tbl"><table><tbody>%s</tbody></table></div>'
+                         % ''.join('<tr><th>%s</th><td>%s%s</td></tr>'
+                                   % (esc(f['k']), esc(f['v']), srcline(f['src'])) for f in x['facts']))
+        if x['links']:
+            first, rest = x['links'][0], x['links'][1:]
+            parts.append('<p><a class="btn" href="%s"%s>%s</a></p>'
+                         % (esc(absu(first['href'])),
+                            ' target="_blank" rel="noopener"' if first['ext'] else '',
+                            esc(first['label'])))
+            if rest:
+                parts.append('<p><small>%s</small></p>'
+                             % ' · '.join('<a href="%s"%s>%s</a>'
+                                          % (esc(absu(l['href'])),
+                                             ' target="_blank" rel="noopener"' if l['ext'] else '',
+                                             esc(l['label'])) for l in rest))
+        if x['note']:
+            parts.append('<p><small>%s</small></p>' % esc(x['note']))
+
+    parts.append('<h2>المستويات، وشنو كتسوى بيه كل واحد</h2>')
+    parts.append('<p>المستوى ماشي غير رقم كتزيدو: كل مستوى كيسدّ حاجة معينة ف الملف. '
+                 'وهاد الجدول كيقول شنو كيسدّ بالضبط، ومنين جبنا الخبر.</p>')
+    parts.append('<div class="tbl"><table><thead><tr><th>المستوى</th><th>شنو كتعرف دير</th>'
+                 '<th>شنو كتسوى بيه</th></tr></thead><tbody>%s</tbody></table></div>'
+                 % ''.join('<tr><td>%s</td><td>%s</td><td>%s%s</td></tr>'
+                           % (esc(l['code']), esc(l['can']), esc(l['buys']), srcline(l['src']))
+                           for l in lv))
+    parts.append('<h2>كيف كنكتبو</h2><ul>'
+                 '<li>كل شرط وكل رقم معاه المصدر الرسمي ديالو والتاريخ اللي تحققنا فيه.</li>'
+                 '<li>ما كاينش هنا وعد بفيزا ولا ضمان بعقد: القرار ديال السفارة والمشغّل.</li>'
+                 '<li>ما كاينش شهادة معتمدة كندّعيوها، ولا أرقام طلبة، ولا شهادات مزيفة.</li>'
+                 '<li>اللي ما لقيناش ليه مصدر، كنقولو إننا ما لقيناهش، وكنسكتو عليه.</li></ul>')
+    parts.append('<p><a class="btn" href="%s#/road">افتح الطريق فالتطبيق</a> '
+                 '<a class="btn" href="%slearn/">ابدا من المرحلة 01</a></p>' % (esc(base), esc(base)))
+    parts.append('</article>')
+
+    return (head(base=base, title=title, desc=desc, path='road/', jsonld=jsonld)
+            + chrome_top(base, [('الرئيسية', base), ('الطريق', '')], '')
+            + '\n'.join(parts)
+            + chrome_bottom(base))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--base', default=PROD_BASE, help='absolute base URL, ending with /')
@@ -834,6 +931,7 @@ def main():
     for lv in levels:
         files[f"de/learn/{lv['id']}/index.html"] = level_page(de_base, lv, course)
     files['de/exam/index.html'] = exam_page(de_base, exams, levels)
+    files['de/road/index.html'] = road_page(de_base)
 
     fr_course, fr_words = load_fr()
     fr_base = base + 'fr/'

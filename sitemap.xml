@@ -55,6 +55,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://moussamenhou.github.io/deutschsahla/de/road/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://moussamenhou.github.io/deutschsahla/de/grammatik/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>

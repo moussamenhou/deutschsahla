@@ -975,6 +975,7 @@ def main():
     lastmod = datetime.now(timezone.utc).strftime('%Y-%m-%d')
     paths = [('de/', '1.0'), ('de/start/', '0.9'), ('de/lessons/', '0.9'), ('de/learn/', '0.9')]
     paths += [(f'de/learn/{lv}/', '0.9') for lv in LEVEL_ORDER]
+    paths += [('de/road/', '0.9')]
     paths += [('de/grammatik/', '0.8'), ('de/wortschatz/', '0.8'), ('de/stories/', '0.8'),
               ('de/exam/', '0.8'),
               ('de/guides/sprachniveau-visum/', '0.8'), ('de/guides/telc-maroc/', '0.8')]
