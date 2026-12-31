@@ -7,6 +7,10 @@
   .wk-strip .stat{padding:var(--sp-3) var(--sp-2)}
   .wk-strip .stat b{font-size:1.02rem}
   .wk-strip .stat .sub{font-size:.62rem;line-height:1.5}
+  /* a dated figure that changes on a known day carries both values, each with its
+     date: the next one is set in ink so a reader arriving after the change sees it */
+  .wk-strip .stat .wk-next{margin-top:.25rem;color:var(--muted-2)}
+  .wk-strip .stat .wk-rate{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 }
 .wk-fine{font-size:.72rem;line-height:1.7;color:var(--muted);margin:var(--sp-2) 0 var(--sp-5)}
 

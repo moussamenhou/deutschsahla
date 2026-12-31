@@ -69,11 +69,11 @@ export async function workHub(){
       <p class="lead" style="margin:0">أخبار سوق العمل والتدريب، مسارات الوصول، المشغلون، وأحوال العمل. كل خبر وكل رقم معه مصدره وتاريخه، وكل قصة هي قصة شخص حقيقي نشرتها جهة معروفة باسمها.</p></div>
 
     <div class="stat-grid wk-strip">
-      <div class="stat"><div class="k">الحد الأدنى للأجر</div><b class="num">13,90 €</b><div class="sub">في الساعة، من 1 يناير 2026</div></div>
+      <div class="stat"><div class="k">الحد الأدنى للأجر في الساعة</div><b class="num">13,90 €</b><div class="sub">حتى 31 ديسمبر 2026</div><div class="sub wk-next"><span class="wk-rate">14,60 €</span> من 1 يناير 2027</div></div>
       <div class="stat"><div class="k">متوسط أجر التدريب</div><b class="num">1.209 €</b><div class="sub">في الشهر، بروتو، 2025</div></div>
       <div class="stat"><div class="k">Chancenkarte</div><b class="num">1.091 €</b><div class="sub">في الشهر، إثبات المعيشة 2026</div></div>
     </div>
-    <div class="wk-fine">الأرقام أعلاه: الحد الأدنى من وزارة العمل (29.10.2025)، متوسط أجر التدريب من BIBB (بيانات 2025)، وإثبات المعيشة من Make it in Germany (2026). التفاصيل والمصادر في صفحتي «أحوال ألمانيا» و«طرق الوصول».</div>
+    <div class="wk-fine">الأرقام أعلاه: الحد الأدنى من وزارة العمل (قرار 29.10.2025، والزيادة الثانية في بيان 29.12.2026)، متوسط أجر التدريب من BIBB (بيانات 2025)، وإثبات المعيشة من Make it in Germany (2026). التفاصيل والمصادر في صفحتي «أحوال ألمانيا» و«طرق الوصول».</div>
 
     ${cardGrid()}
 
@@ -307,6 +307,7 @@ export async function workLeben(){
       <h2 class="h4">الأجر الأدنى</h2>
       <p>الحد الأدنى القانوني للأجر: <b>13,90 يورو في الساعة</b> من 1 يناير 2026، ويصل <b>14,60 يورو</b> من 1 يناير 2027. هذه زيادة إجمالية بـ13,88% على مرحلتين.</p>
       ${REF('وزارة العمل والشؤون الاجتماعية (BMAS)، 29.10.2025','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/mindestlohn-steigt-zum-ersten-januar-2026.html','2025-10-29')}
+      ${REF('BMAS، بيان 29.12.2026: 14,60 يورو من 1 يناير 2027','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html','2026-12-29')}
     </div>
 
     <div class="wk-box">
