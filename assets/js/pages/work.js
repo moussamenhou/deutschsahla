@@ -151,7 +151,7 @@ export async function workAusbildung(){
     <div class="wk-box">
       <h2 class="h4">من أين تبحث</h2>
       <ul class="wk-ul">
-        <li><a href="https://www.arbeitsagentur.de/bildung/ausbildung" target="_blank" rel="noopener">سوق التدريب لدى الوكالة الفدرالية للعمل</a> — أكبر قاعدة مقاعد تدريب.</li>
+        <li><a href="https://www.arbeitsagentur.de/bildung/ausbildung" target="_blank" rel="noopener">سوق التدريب لدى الوكالة الفدرالية للعمل</a>: أكبر قاعدة مقاعد تدريب.</li>
         <li><a href="https://www.make-it-in-germany.com/de/jobs" target="_blank" rel="noopener">Make it in Germany — عروض للمترشحين من خارج أوروبا</a>.</li>
         <li>مواقع الشركات مباشرة، خصوصاً في الحرف والبناء والتمريض والطبخ واللوجستيك.</li>
       </ul>
@@ -206,8 +206,8 @@ export async function workWege(){
       <h2 class="h4">الاعتراف بالشهادة (Anerkennung)</h2>
       <p>قبل أن تفكر في الفيزا، اعرف هل شهادتك معترف بها في ألمانيا. أداتان رسميتان:</p>
       <ul class="wk-ul">
-        <li><a href="https://anabin.kmk.org/" target="_blank" rel="noopener">anabin</a> — قاعدة بيانات الشهادات الأجنبية عند مؤتمر وزراء التعليم.</li>
-        <li><a href="https://www.anerkennung-in-deutschland.de/html/de/" target="_blank" rel="noopener">anerkennung-in-deutschland.de</a> — المسطرة حسب المهنة والولاية.</li>
+        <li><a href="https://anabin.kmk.org/" target="_blank" rel="noopener">anabin</a>: قاعدة بيانات الشهادات الأجنبية عند مؤتمر وزراء التعليم.</li>
+        <li><a href="https://www.anerkennung-in-deutschland.de/html/de/" target="_blank" rel="noopener">anerkennung-in-deutschland.de</a>: المسطرة حسب المهنة والولاية.</li>
       </ul>
       <p>والمغرب من البلدان التي يتعامل معها BIBB مباشرة: في 2026 زار المغرب مع برنامج THAMM Plus التابع لـGIZ والتقى مع OFPPT وANAPEC ووزارة الإدماج الاقتصادي، لتوضيح مسارات الهجرة والاعتراف.</p>
       ${REF('BIBB — Marokko: Faire Migration durch Anerkennung der Qualifikation','https://www.bibb.de/de/218897.php','2026-02-24')}

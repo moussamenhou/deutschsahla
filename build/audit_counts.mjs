@@ -41,9 +41,7 @@ try {
       try {
         await page.goto(url,{waitUntil:'domcontentloaded'});
         await new Promise(x=>setTimeout(x,1400));
-        /* the two guide pages are written in Darija today and are excluded from the
-           register rule until that is decided; the numeric rules still apply to them */
-        const registerHere = !GUIDES.includes(r);
+        const registerHere = true;
         const found = await page.evaluate((FEWs,MANYs,DARIJA,registerHere)=>{
           const FEW=new RegExp(FEWs), MANY=new RegExp(MANYs);
           const t=document.body.innerText;
@@ -51,7 +49,7 @@ try {
           for(const pat of [/اًاً/g,/ةها/g,/ةه\b/g,/(?<![\w.])\d{1,3} \d{3}(?![\d])/g]){
             let m; while((m=pat.exec(t))) out.push({kind:'pattern',hit:m[0],ctx:t.slice(Math.max(0,m.index-25),m.index+15).replace(/\s+/g,' ')});
           }
-          for(const d of (registerHere?DARIJA:[])){
+          for(const d of DARIJA){
             const re=new RegExp('(^|[^\\u0600-\\u06FF])'+d+'([^\\u0600-\\u06FF]|$)');
             if(re.test(t)) out.push({kind:'register',hit:d,ctx:''});
           }

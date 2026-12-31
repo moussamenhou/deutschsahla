@@ -45,7 +45,7 @@ export async function dictPage(){
         const n=l==='all'?d.length:lvCount(l);
         return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}
       <button data-lv="none">بلا مستوى <span class="tiny">${grpn(d.filter(w=>!w.level).length)}</span></button></div>
-    <p class="tiny" style="margin:.35rem 0 0">${grpn(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} في القاموس لم تُدرَّس في مستوى بعد — وهي التي تُكمل العدد ${grpn(d.length)}.</p>
+    <p class="tiny" style="margin:.35rem 0 0">${grpn(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} في القاموس لم تُدرَّس في مستوى بعد. وهي التي تُكمل العدد ${grpn(d.length)}.</p>
     <div class="filters wrap" id="fpos">${POS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-pos="${k}">${l}</button>`).join('')}</div>
     <details class="theme-fold"><summary>حسب الموضوع <span class="tiny">(اختياري)</span></summary>
       <div class="filters wrap" id="fth">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
