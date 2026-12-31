@@ -145,20 +145,33 @@ export function levelCards(levels, prog={}){
 /* ---------- the four sections inside one level ----------
    Smaller than the level cards on purpose: the level was the choice, these are
    the doors inside it. Each one opens the lab that exists for it. */
-export function skillCards({schreibenSoon=false}={}){
-  /* the picture is the tile when one exists for the section; the svg stays as the
-     fallback so a missing file never leaves a hole in the card */
-  const one=(href,icon,de,ar,note)=>`<a class="secx-card" href="${href}">
-    <span class="secx-ic${iconArt(href)?" has-art":""}">${iconImg(href)||ICON[icon]||ICON.book}</span>
+export function skillCards({skills=null}={}){
+  /* Each card says what is actually behind it on THIS site, from the build-time
+     counts (data/stats.json). A skill with nothing behind it is not a link: a door
+     that opens on an empty shelf is worse than a card that says so.
+     The writing card never claims automatic correction — the writing workshop says
+     itself that no machine reads your German, so the card must not promise it. */
+  const n = k => skills && typeof skills[k] === 'number' ? skills[k] : null;
+  /* a count of five digits read as 1917 is a wall; the games kit already formats this
+     way, so the section cards do the same */
+  const grp = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+  const one=(href,icon,de,ar,note,count)=>{
+    const off = count === 0;
+    /* an off card says one thing only: no promise, then the reason */
+    const body = `<span class="secx-ic${iconArt(href)?" has-art":""}">${iconImg(href)||ICON[icon]||ICON.book}</span>
     <b class="secx-de">${de}</b>
-    <span class="secx-ar">${ar}</span>
-    <span class="secx-go">${note||'افتح'} ${ICON.arrow}</span>
-  </a>`;
+    ${off ? '' : `<span class="secx-ar">${ar}</span>`}
+    <span class="secx-go">${off ? 'غير متوفر بعد' : (note||'افتح')}${off?'':` ${ICON.arrow}`}</span>`;
+    return off
+      ? `<div class="secx-card is-off" aria-disabled="true">${body}</div>`
+      : `<a class="secx-card" href="${href}">${body}</a>`;
+  };
+  const say = (k,unit) => { const v=n(k); return v===null ? null : (v? `${grp(v)} ${unit}` : 0); };
   return `<div class="secx">
-    ${one('#/listen','ear','Hören','مختبر السمع: مقاطع وكلمات بالنطق')}
-    ${one('#/read','book','Lesen','القراءة: نصوص ودروس مقروءة')}
-    ${one('#/write','pen','Schreiben','الكتابة: تمارين تصحح نفسها',schreibenSoon?'قريباً':'اكتب')}
-    ${one('#/speak','mic','Sprechen','النطق: جمل تقولها وتسمع نفسك')}
+    ${one('#/listen','ear','Hören','مختبر السمع: جملة تسمعها وتكتبها', say('listen','جملة بالصوت'), n('listen'))}
+    ${one('#/read','book','Lesen','نصوص الموقع فقرة فقرة، والترجمة عند الحاجة', say('read','نصاً'), n('read'))}
+    ${one('#/write','pen','Schreiben','مهمة، ونموذج جواب، وقائمة تحقق بيدك', say('write','مهمة'), n('write'))}
+    ${one('#/speak','mic','Sprechen','جملة تقولها وتسمع نفسك', say('speak','جملة'), n('speak'))}
   </div>`;
 }
 

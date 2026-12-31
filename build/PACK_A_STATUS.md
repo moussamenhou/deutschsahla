@@ -472,3 +472,12 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - Shown at 56px on the four section cards (#/learn/<level>) and 44px in the #/more rows. Nothing added to the SW precache, nothing in the splash or the hero.
 - Verified at 320 and 390, light and dark: 4/4 section images and 10/10 #/more images decode, zero horizontal overflow, no page errors.
 - Still flat gold svg tiles: لوحة التحكم (#/me), الدعم والشكر (#/premium), المصادر والتراخيص (#/sources) — the allowance is spent; they need three more pictures tomorrow.
+
+## Round 31 Dec (1): two Darija guide pages + hreflang + sitemap; section cards tell the truth
+
+- Guides: `build/guides.py` turns the two approved drafts (copied into build/drafts/) into static pages at de/guides/sprachniveau-visum/ and de/guides/telc-maroc/, in the site's own static shell (same header, footer, fonts, prerender.css). Every table, the callout, the internal links and the sources block are the drafts' own; nothing was rewritten. FAQPage + BreadcrumbList JSON-LD on both (3 and 4 questions), canonical, OG/Twitter tags.
+- hreflang: added to de/, en/ and fr/ index.html between the three sites with x-default on /de/, marker-guarded so a rebuild replaces it. Note: the page language is Arabic on all three; the hreflang codes follow the URL segment (/de/ = the German course), which is what was asked.
+- Sitemap: both guide URLs added.
+- Verified at 390 and 320, light and dark: 2 tables + 1 callout + 7 h2 on the visa guide, 1 table + 1 callout + 5 h2 on the telc guide, JSON-LD parses as FAQPage+BreadcrumbList on both, zero horizontal overflow, no page errors. `.prose`, `.callout` and `.tbl` styles added to prerender.css, scoped so learn/ and exam/ are untouched.
+- Section cards on #/learn/<level> now say what is actually behind each skill on that site, from the build-time counts: de Hören 1 917 / Lesen 20 / Schreiben 30 / Sprechen 1 917; en and fr Hören+Sprechen only, with Lesen and Schreiben rendered as non-links saying «غير متوفر بعد» instead of promising a lab that opens on an empty shelf. The Schreiben card no longer claims «تمارين تصحح نفسها» (the writing workshop says itself that no machine reads your German), and the landing strip stops marking writing «قريباً» wherever the site really has writing tasks.
+- build_stats.py also writes `skills` into each data/stats.json (listen/speak from listening.json sentences, read from stories with a transcript, write from the trainer's write parts).

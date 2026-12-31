@@ -850,3 +850,8 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .secx-ic:not(.has-art){width:56px;height:56px;margin-bottom:.45rem}
 .more-ic:not(.has-art) svg{width:20px;height:20px}
 .secx-ic:not(.has-art) svg{width:24px;height:24px}
+
+/* a section card with nothing behind it on this site: same card, no door.
+   It keeps its shape so the four stay a row of four, and says why it is off. */
+.secx-card.is-off{cursor:default;opacity:.62;border-style:dashed}
+.secx-card.is-off .secx-go{color:var(--muted)}

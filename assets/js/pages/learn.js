@@ -16,7 +16,8 @@ export function nextLesson(course){
 }
 
 export async function learnIndex(landing){
-  const c=await D.course();
+  const [c,st]=await Promise.all([D.course(),D.statsFile().catch(()=>null)]);
+  const skills=(st&&st.skills)||null;
   /* this site's own opening page: a visitor who has never seen the site needs to be
      told what it is and where to press before the dashboard of zeroes appears */
   const isLanding=landing==='home';
@@ -46,7 +47,7 @@ export async function learnIndex(landing){
       <div class="small" style="display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.9rem">
         <span>${ICON.check} بلا تسجيل</span><span>${ICON.check} بلا بطاقة بنكية</span><span>${ICON.check} كل المحتوى مفتوح الآن</span>
       </div>
-      ${skillStrip({schreibenSoon:true,onLight:true})}
+      ${skillStrip({schreibenSoon:!(skills&&skills.write),onLight:true})}
     </div>`;
   const head=`<div class="page-head">
       <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
@@ -82,7 +83,8 @@ export async function learnIndex(landing){
 }
 
 export async function levelPage(level){
-  const c=await D.course();
+  const [c,st]=await Promise.all([D.course(),D.statsFile().catch(()=>null)]);
+  const skills=(st&&st.skills)||null;
   const lv=c.levels.find(x=>x.id===level);
   if(!lv)return shell(`<div class="page"><h1 class="h2">لم نجد هذا المستوى</h1><a class="btn btn-navy" href="#/learn">ارجع</a></div>`,{active:'learn'});
   const mods=c.modules.filter(m=>m.level===level);
@@ -101,7 +103,7 @@ export async function levelPage(level){
       </div>
     </div>
     <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>
-    ${skillCards()}
+    ${skillCards({skills})}
     ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:var(--sp-5)">
       <h3>${ICON.lock} هذا المستوى قيد التحضير</h3>
       <p>الوحدات والدروس مبنية، لكن المحتوى لم يُكتب بعد. والمستويات المفتوحة الآن: ${c.levels.filter(x=>x.status==='ready').map(x=>x.name).join(' · ')||'—'}.</p>
