@@ -620,3 +620,22 @@ Stamp moved to v2-fd4a8e8b6d. Overflow still 0 on #/read, #/write, #/learn/* at 
 - Draft proof retaken as an element shot of the task itself after a reload: typed German text,
   «24 كلمة · 3 جمل» and «محفوظ» in one frame (/downloads/lv/write-draft-proof.png). The earlier
   screenshot was a viewport shot that had scrolled away from the task, which proved nothing.
+
+## Rule added 05:38 - never join Latin codes with an Arabic waw
+An Arabic waw (و) between two Latin runs renders as an isolated glyph that reads as a "g" at 390px.
+«(A1 وA2 وB1)» shipped on /read and looked like «(A1g A2g B1g)» while the source string was correct.
+Join Latin codes with « · » (or a spaced word like «و» inside prose, never between codes).
+Any new list of level codes, exam part codes or language codes must use a separator that cannot be
+confused with a letter, and the rendered line must be read in a screenshot, not only compared as a string.
+
+## 05:44 UTC - exam provenance (ids, honest labels, lighter band)
+- build/exams.py writes an id (telc-a1-hoeren-t1-1), src ('trainer'|'exam') and srcId on every objective
+  item: 254 items, 180 from the trainer bank, 74 fresh (all C1). Nothing was dropped.
+- exam.js shows it twice: a chip on the shelf card («30 من 30 سؤالاً من بنك التدريب» / «أسئلتها خاصة بها»)
+  and a line above the first question in the paper itself.
+- The navy .callout at the top of #/exam is replaced by .ex-trainer-link, a gold-soft card with a ghost
+  button: same words, far less weight.
+- Correction recorded: the Teil splits were already correct. telc's own tables say B1 and B2 are
+  Lesen 3 / Sprachbausteine 2 / Hören 3 / Schreiben 1 / Sprechen 3, and C1 Hochschule is
+  Lesen 3 / Sprachbausteine 1 / Hören 3 / Schreiben 1 / Sprechen 2 - all three match our papers.
+  My earlier claim that B1/B2 compress five Lesen Teile was recall, not a source, and was wrong.

@@ -372,6 +372,15 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .list-plain{display:grid;gap:.6rem}
 .list-plain li{display:flex;gap:.65rem;font-size:.89rem;color:var(--ink-2);line-height:1.75}
 .list-plain li .ic{flex:none;width:18px;color:var(--gold);font-weight:700}
+/* the exam page's way into the trainer: same words as before, but a quiet card
+   instead of a navy slab that outweighed every paper under it */
+.ex-trainer-link{display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  margin-bottom:var(--sp-5);padding:.85rem 1rem;border:1px solid rgba(201,155,46,.35);
+  border-radius:var(--r);background:var(--gold-soft);color:var(--ink);text-decoration:none}
+.ex-trainer-link b{font-size:.95rem}
+.ex-trainer-link p{margin:.2rem 0 0;font-size:.85rem;color:var(--muted);max-width:60ch}
+.ex-prov{margin:0 0 var(--sp-4);padding:.7rem .85rem;border:1px solid var(--line-2);border-radius:var(--r);
+  background:var(--card);font-size:.82rem;line-height:1.75;color:var(--muted)}
 .callout{background:var(--navy-900);color:#F7F4EC;border-radius:var(--r-lg);padding:1.15rem 1.25rem;position:relative;overflow:hidden;border:1px solid rgba(247,244,236,.08)}
 .callout p{color:rgba(247,244,236,.72);font-size:.88rem;margin:.25rem 0 .5rem}
 .callout .btn{margin-top:.6rem}

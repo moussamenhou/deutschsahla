@@ -71,10 +71,10 @@ export async function examIndex(){
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   return shell(`<div class="page">
-    <a class="callout" href="#/trainer" style="display:block;margin-bottom:var(--sp-5)">
-      <div class="h4">تدريب على جزء واحد</div>
-      <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p>
-      <span class="btn btn-primary btn-sm">افتح التدريب ${ICON.arrow}</span>
+    <a class="ex-trainer-link" href="#/trainer">
+      <div style="min-width:0"><b>تدريب على جزء واحد</b>
+      <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p></div>
+      <span class="btn btn-sm btn-ghost">افتح التدريب ${ICON.arrow}</span>
     </a>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
@@ -101,7 +101,9 @@ export async function examIndex(){
             <span class="chip">${x.items} سؤال موضوعي</span>
             ${x.total?`<span class="chip">${x.total} نقطة · النجاح ${x.pass}</span>`:''}
           </div>
-          <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span></div>
+          <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span>
+            ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} سؤالاً من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
+          </div>
           <div class="tiny" style="margin-top:.3rem">الأجزاء وأوقاتها: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
             <a class="btn btn-sm btn-primary" href="#/exam/${x.id}">${r?'أعد الامتحان':'ابدأ الامتحان'} ${ICON.arrow}</a>
@@ -124,6 +126,7 @@ export async function examRun(id){
   const html=shell(`
   <div class="page page-narrow">
     <div class="crumb"><a href="#/exam">الامتحانات</a><span class="sep">/</span><span>${titleHtml(ex.title)}</span></div>
+    ${(()=>{const c=ex.content||null;if(!c)return '';return `<div class="ex-prov">${c.fromTrainer?`هذه الورقة ${c.objective} سؤالاً موضوعياً، ${c.fromTrainer} منها مأخوذة من بنك التدريب في الموقع و${c.fresh?`${c.fresh} جديدة`:'لا سؤال جديد فيها'}. أبقيناها كاملة بدل أن نقصّها، لتكون أقرب إلى ورقة حقيقية في الحجم والوقت — والأسئلة كلها من كتابتنا وليست من telc.`:`هذه الورقة ${c.objective} سؤالاً موضوعياً، كلها مكتوبة لهذه الورقة ولا تظهر في بنك التدريب.`}</div>`;})()}
     <div class="exam-run-head"><div class="wrap" style="max-width:none">
       <div style="flex:1"><div class="tiny" style="color:rgba(245,241,230,.6)" id="partName">${esc(ex.parts[0].name)}</div>
       <div class="bar" style="background:rgba(245,241,230,.15);margin-top:.35rem"><i id="pbar" style="width:0%"></i></div>
