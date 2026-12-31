@@ -931,3 +931,48 @@ html[data-theme="dark"] .ct-type[aria-pressed="true"]{background:var(--gold);col
 .ct-channels{display:grid;gap:.55rem}
 @media(min-width:560px){.ct-channels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ct-channels .btn{min-width:0}
+
+
+/* ---------- the channel, floating ----------
+   Glass, not a block: the green is a tint over a blur, so the page keeps showing
+   through and the pill stays quiet next to the bottom bar. Its own height is
+   reserved on every page (body.has-wa), so it never sits over something to read,
+   and it clears the bar and the phone's safe area by sitting on top of --tab. */
+.wa-float{position:fixed;inset-inline:0;bottom:calc(var(--tab) + 10px);margin-inline:auto;
+  width:max-content;max-width:calc(100vw - 1.6rem);z-index:240;
+  display:flex;align-items:center;gap:.45rem;
+  padding-block:.4rem;padding-inline-start:.8rem;padding-inline-end:.45rem;
+  border-radius:var(--r-pill);
+  /* two layers: the theme's own surface at 72% keeps the pill readable whatever
+     scrolls behind it (a dark hero, a white card), and the green tint over it is
+     what makes it green. The blur still shows the page through the remaining 28%. */
+  background:linear-gradient(rgba(37,211,102,.22),rgba(37,211,102,.22)),rgba(250,248,242,.72);
+  -webkit-backdrop-filter:blur(16px) saturate(160%);
+  backdrop-filter:blur(16px) saturate(160%);
+  border:1px solid rgba(37,211,102,.45);
+  color:#0A3B22;font-size:.8rem;font-weight:700;line-height:1.25;
+  box-shadow:0 12px 30px -16px rgba(11,20,36,.45),inset 0 1px 0 rgba(255,255,255,.42);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .2s ease;
+  animation:waIn .55s var(--ease-out) both}
+.wa-float:hover{transform:translateY(-2px)}
+.wa-float.is-scrolled{box-shadow:0 18px 40px -18px rgba(11,20,36,.6),inset 0 1px 0 rgba(255,255,255,.42)}
+.wa-float-ic{display:grid;place-items:center;color:#0F7A42;flex:0 0 auto}
+.wa-float-ic svg{width:19px;height:19px}
+.wa-float-tx{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa-float-up{display:grid;place-items:center;width:21px;height:21px;flex:0 0 auto;
+  border-radius:var(--r-pill);background:rgba(37,211,102,.34);color:inherit}
+.wa-float-up svg{width:12px;height:12px}
+html[data-theme="dark"] .wa-float{background:linear-gradient(rgba(37,211,102,.18),rgba(37,211,102,.18)),rgba(10,20,37,.74);border-color:rgba(37,211,102,.4);
+  color:#DFF7E6;box-shadow:0 14px 34px -16px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.09)}
+html[data-theme="dark"] .wa-float.is-scrolled{box-shadow:0 20px 44px -18px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.09)}
+html[data-theme="dark"] .wa-float-ic{color:#5AE79B}
+@keyframes waIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+/* the room it takes, so a page's last line is never under it */
+body.has-wa main{padding-bottom:calc(var(--tab) + 62px)}
+body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
+@media(min-width:920px){
+  .wa-float{bottom:16px}
+  body.has-wa main{padding-bottom:calc(3rem + 58px)}
+  body.has-wa .toast{bottom:68px}
+}
+@media(prefers-reduced-motion:reduce){.wa-float{animation:none;transition:none}}

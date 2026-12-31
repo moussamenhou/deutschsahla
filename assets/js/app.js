@@ -138,6 +138,8 @@ function syncScroll(){
   const y=window.scrollY||document.documentElement.scrollTop||0;
   const tb=document.querySelector('.topbar');
   if(tb)tb.classList.toggle('is-scrolled',y>4);
+  const wf=document.querySelector('.wa-float');
+  if(wf)wf.classList.toggle('is-scrolled',y>4);
   const lp=document.querySelector('.lp-nav');
   if(lp)lp.classList.toggle('is-scrolled',y>28);
 }
@@ -182,6 +184,9 @@ export async function render(){
     const out=await page(...params);
     const html=typeof out==='string'?out:out.html;
     app.innerHTML=html;
+    /* the floating channel pill is part of the shell; the page reserves its height
+       here, once, so no page can forget to and nothing is read behind it */
+    document.body.classList.toggle('has-wa',!!app.querySelector('.wa-float'));
     app.classList.remove('fade-in');void app.offsetWidth;app.classList.add('fade-in');
     /* the class is applied right here, so the cleanup belongs here too: a guard on
        a fixed timer can fire before a slow render and never look at it again */
