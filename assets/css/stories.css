@@ -1,0 +1,12 @@
+/* DeutschSahla — stories section styles.
+   Owner: the story workshop (stories data, covers, films, and how a story
+   appears on the shelf and on its own page). No other workshop adds rules here
+   and this workshop adds none anywhere else, so two patches can never fight
+   over one file. Loaded after app.css by de/, en/ and fr/index.html. */
+
+/* a story added in the last two weeks carries this mark, top-inline-end */
+.story-chip.is-new{inset-inline-start:auto;inset-inline-end:.5rem;background:var(--gold-2);color:#3A2A05}
+
+/* the poster a story without a film shows in place of the player */
+.story-cover{display:block;margin:0 auto;width:min(100%,320px);height:auto;max-height:62vh;
+  object-fit:contain;border-radius:var(--r-lg);background:var(--navy-950)}
