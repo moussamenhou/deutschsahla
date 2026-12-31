@@ -49,14 +49,18 @@
   "ar": "المرأة/السيدة",
   "pl": "die Frauen",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "der Mann",
   "ar": "الرجل",
   "pl": "die Männer",
   "theme": "greet",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "das Kind",
@@ -81,7 +85,9 @@
   "ar": "الصديقة",
   "pl": "die Freundinnen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Nachbar",
@@ -97,14 +103,18 @@
   "ar": "الإنسان",
   "pl": "die Menschen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "die Familie",
   "ar": "العائلة",
   "pl": "die Familien",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Mutter",
@@ -156,63 +166,81 @@
   "ar": "الابن",
   "pl": "die Söhne",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Tochter",
   "ar": "الابنة",
   "pl": "die Töchter",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Großmutter",
   "ar": "الجدة",
   "pl": "die Großmütter",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Großvater",
   "ar": "الجد",
   "pl": "die Großväter",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Onkel",
   "ar": "العم/الخال",
   "pl": "die Onkel",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "die Tante",
   "ar": "العمة/الخالة",
   "pl": "die Tanten",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "das Baby",
   "ar": "الرضيع",
   "pl": "die Babys",
   "theme": "family",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Junge",
   "ar": "الولد",
   "pl": "die Jungen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "das Mädchen",
   "ar": "الفتاة",
   "pl": "die Mädchen",
   "theme": "people",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "die Zahl",
@@ -264,14 +292,18 @@
   "ar": "الأسبوع",
   "pl": "die Wochen",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Monat",
   "ar": "الشهر",
   "pl": "die Monate",
   "theme": "time",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "das Jahr",
@@ -368,14 +400,18 @@
   "ar": "الجبن",
   "pl": "die Käse",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Ei",
   "ar": "البيضة",
   "pl": "die Eier",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Fleisch",
@@ -391,7 +427,9 @@
   "ar": "السمك",
   "pl": "die Fische",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Obst",
@@ -416,49 +454,63 @@
   "ar": "التفاحة",
   "pl": "die Äpfel",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Kartoffel",
   "ar": "البطاطس",
   "pl": "die Kartoffeln",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Reis",
   "ar": "الأرز",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Suppe",
   "ar": "الحساء",
   "pl": "die Suppen",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Salat",
   "ar": "السلطة",
   "pl": "die Salate",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Zucker",
   "ar": "السكر",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Salz",
   "ar": "الملح",
   "pl": "",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "der Kaffee",
@@ -474,7 +526,9 @@
   "ar": "الشاي",
   "pl": "die Tees",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Wasser",
@@ -490,21 +544,27 @@
   "ar": "العصير",
   "pl": "die Säfte",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Bier",
   "ar": "البيرة",
   "pl": "die Biere",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "das Restaurant",
   "ar": "المطعم",
   "pl": "die Restaurants",
   "theme": "food",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Speisekarte",
@@ -538,7 +598,9 @@
   "ar": "السوبرماركت",
   "pl": "die Supermärkte",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Markt",
@@ -554,7 +616,9 @@
   "ar": "المتجر",
   "pl": "die Geschäfte",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Preis",
@@ -570,7 +634,9 @@
   "ar": "المال",
   "pl": "",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Euro",
@@ -604,7 +670,9 @@
   "ar": "الإيصال",
   "pl": "die Quittungen",
   "theme": "shop",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "das Angebot",
@@ -656,14 +724,18 @@
   "ar": "السترة",
   "pl": "die Jacken",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Schuh",
   "ar": "الحذاء",
   "pl": "die Schuhe",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Schuhe",
@@ -679,35 +751,45 @@
   "ar": "المعطف",
   "pl": "die Mäntel",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "der Pullover",
   "ar": "الكنزة",
   "pl": "die Pullover",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Mütze",
   "ar": "القبعة",
   "pl": "die Mützen",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "das T-Shirt",
   "ar": "التي شيرت",
   "pl": "die T-Shirts",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Farbe",
   "ar": "اللون",
   "pl": "die Farben",
   "theme": "clothes",
-  "pos": "n"
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "التسوق"
  },
  {
   "de": "die Wohnung",
@@ -723,7 +805,9 @@
   "ar": "المنزل",
   "pl": "die Häuser",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Zimmer",
@@ -757,7 +841,9 @@
   "ar": "غرفة النوم",
   "pl": "die Schlafzimmer",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Balkon",
@@ -809,49 +895,63 @@
   "ar": "الطاولة",
   "pl": "die Tische",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Stuhl",
   "ar": "الكرسي",
   "pl": "die Stühle",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Bett",
   "ar": "السرير",
   "pl": "die Betten",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Tür",
   "ar": "الباب",
   "pl": "die Türen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Fenster",
   "ar": "النافذة",
   "pl": "die Fenster",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Treppe",
   "ar": "الدرج",
   "pl": "die Treppen",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Aufzug",
   "ar": "المصعد",
   "pl": "die Aufzüge",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Heizung",
@@ -867,7 +967,9 @@
   "ar": "المفتاح",
   "pl": "die Schlüssel",
   "theme": "home",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "die Arbeit",
@@ -991,7 +1093,9 @@
   "ar": "الإجازة",
   "pl": "die Urlaube",
   "theme": "work",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Pause",
@@ -1043,28 +1147,36 @@
   "ar": "الترام",
   "pl": "die Straßenbahnen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "das Flugzeug",
   "ar": "الطائرة",
   "pl": "die Flugzeuge",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "das Auto",
   "ar": "السيارة",
   "pl": "die Autos",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "das Fahrrad",
   "ar": "الدراجة",
   "pl": "die Fahrräder",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Fahrkarte",
@@ -1089,7 +1201,9 @@
   "ar": "المطار",
   "pl": "die Flughäfen",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Reise",
@@ -1105,14 +1219,18 @@
   "ar": "الفندق",
   "pl": "die Hotels",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Weg",
   "ar": "الطريق",
   "pl": "die Wege",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Straße",
@@ -1146,14 +1264,18 @@
   "ar": "جواز السفر",
   "pl": "die Pässe",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "das Gepäck",
   "ar": "الأمتعة",
   "pl": "",
   "theme": "travel",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Verspätung",
@@ -1178,7 +1300,9 @@
   "ar": "الطبيبة",
   "pl": "die Ärztinnen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Praxis",
@@ -1194,7 +1318,9 @@
   "ar": "المستشفى",
   "pl": "die Krankenhäuser",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Apotheke",
@@ -1246,7 +1372,9 @@
   "ar": "الزكام",
   "pl": "die Erkältungen",
   "theme": "health",
-  "pos": "n"
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Krankenkasse",
@@ -1370,7 +1498,9 @@
   "ar": "الأستاذ",
   "pl": "die Lehrer",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Lehrerin",
@@ -1386,28 +1516,36 @@
   "ar": "التلميذ",
   "pl": "die Schüler",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "das Buch",
   "ar": "الكتاب",
   "pl": "die Bücher",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "das Heft",
   "ar": "الدفتر",
   "pl": "die Hefte",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "der Stift",
   "ar": "القلم",
   "pl": "die Stifte",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Prüfung",
@@ -1495,7 +1633,9 @@
   "ar": "الخطأ",
   "pl": "die Fehler",
   "theme": "study",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "die Stadt",
@@ -1538,119 +1678,153 @@
   "ar": "البريد",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Bank",
   "ar": "البنك؛ المقعد الطويل",
   "pl": "die Banken / die Bänke",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Kirche",
   "ar": "الكنيسة",
   "pl": "die Kirchen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "der Park",
   "ar": "الحديقة العامة",
   "pl": "die Parks",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Kino",
   "ar": "السينما",
   "pl": "die Kinos",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Bibliothek",
   "ar": "المكتبة",
   "pl": "die Bibliotheken",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Museum",
   "ar": "المتحف",
   "pl": "die Museen",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Rathaus",
   "ar": "البلدية",
   "pl": "die Rathäuser",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Feuerwehr",
   "ar": "الدفاع المدني",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Polizei",
   "ar": "الشرطة",
   "pl": "",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "der Platz",
   "ar": "الساحة",
   "pl": "die Plätze",
   "theme": "city",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "das Wetter",
   "ar": "الطقس",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Sonne",
   "ar": "الشمس",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Regen",
   "ar": "المطر",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Schnee",
   "ar": "الثلج",
   "pl": "",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Wind",
   "ar": "الريح",
   "pl": "die Winde",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Wolke",
   "ar": "السحابة",
   "pl": "die Wolken",
   "theme": "weather",
-  "pos": "n"
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "warm",
@@ -2598,56 +2772,72 @@
   "ar": "و",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "aber",
   "ar": "ولكن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "oder",
   "ar": "أو",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "denn",
   "ar": "لأن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "weil",
   "ar": "لأن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "dass",
   "ar": "بأن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "wenn",
   "ar": "إذا/متى",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "dann",
   "ar": "ثم/إذن",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "zuerst",
@@ -2672,56 +2862,72 @@
   "ar": "أيضاً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "nicht",
   "ar": "ليس",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "kein",
   "ar": "لا (نفي)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "sehr",
   "ar": "جداً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "immer",
   "ar": "دائما",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "oft",
   "ar": "كثيراً (مرات)",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "manchmal",
   "ar": "أحياناً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "nie",
   "ar": "أبداً",
   "pl": "",
   "theme": "conn",
-  "pos": "x"
+  "pos": "x",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  },
  {
   "de": "heute",
@@ -2755,28 +2961,36 @@
   "ar": "الآن",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "bald",
   "ar": "قريباً",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "früh",
   "ar": "باكراً",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "عند الطبيب وكم الساعة"
  },
  {
   "de": "spät",
   "ar": "متأخراً",
   "pl": "",
   "theme": "time",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "عند الطبيب وكم الساعة"
  },
  {
   "de": "pünktlich",
@@ -2837,28 +3051,36 @@
   "ar": "فوق",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "unten",
   "ar": "تحت",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "hier",
   "ar": "هنا",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "dort",
   "ar": "هناك",
   "pl": "",
   "theme": "dir",
-  "pos": "x"
+  "pos": "x",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "mit",
@@ -8536,7 +8758,9 @@
   "ar": "النقطة",
   "pl": "die Punkte",
   "theme": "exam",
-  "pos": "n"
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "تدريب B2"
  },
  {
   "de": "der",
@@ -9039,7 +9263,9 @@
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
   "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "her",
@@ -9050,7 +9276,9 @@
   "ex": "Halt, rief eine Frau. Sie lief hinter der Karte her und fing sie auf.",
   "exAr": "صرخت امرأة: قف! وجرت خلف البطاقة والتقطتها.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "hin",
@@ -9061,7 +9289,9 @@
   "ex": "Und wo willst du morgen hin, fragte sie.",
   "exAr": "وسألته: وإلى أين ستذهب غداً؟",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "herein",
@@ -9072,7 +9302,9 @@
   "ex": "Am nächsten Tag saß Karim im Büro. Die Tür ging auf. Nina kam herein.",
   "exAr": "في اليوم التالي كان كريم جالساً في المكتب. انفتح الباب. دخلت نينا.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "hinunter",
@@ -9083,7 +9315,9 @@
   "ex": "Er ging die Straße hinunter. Endlich fand er ihn. Der Hund saß vor einem alten Haus und bellte.",
   "exAr": "سار في الشارع إلى الأسفل. وأخيراً وجده. كان الكلب جالساً أمام بيت قديم وينبح.",
   "film": "der-hund",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "rein",
@@ -9094,7 +9328,9 @@
   "ex": "Nadia ruft: Kommen Sie rein! Sie werden ganz nass!",
   "exAr": "تنادي نادية: تفضلوا بالدخول! ستبتلون تماماً!",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "wieder",
@@ -9116,7 +9352,9 @@
   "ex": "Jeden Morgen geht er zur Schule und winkt nach oben. Sie winkt zurück.",
   "exAr": "كل صباح يذهب إلى المدرسة ويلوّح إلى الأعلى. وهي ترد التحية.",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "endlich",
@@ -9347,7 +9585,9 @@
   "ex": "Die Suppe schmeckt wie immer. Tim schreibt ins Heft: Von Tim. Für Oma. Seite einundvierzig.",
   "exAr": "الحساء لذيذ كما في كل مرة. كتب تيم في الدفتر: من تيم. إلى الجدة. الصفحة واحد وأربعين.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التنقل والمواصلات"
  },
  {
   "de": "zum",
@@ -9391,7 +9631,9 @@
   "ex": "Sie fielen in ihre Sitze. Danke, sagte Karim. Sie haben mein Leben gerettet.",
   "exAr": "سقطا في مقعديهما. قال كريم: شكراً. لقد أنقذت حياتي.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "willkommen",
@@ -9402,7 +9644,9 @@
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
   "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "التحيات والتعريف بالنفس"
  },
  {
   "de": "leid",
@@ -9424,7 +9668,9 @@
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
   "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "drei",
@@ -9435,7 +9681,9 @@
   "ex": "Dieser Schlüssel gehört meinem Mann, sagte sie. Er ist vor drei Jahren gestorben. Der Mantel war seiner.",
   "exAr": "قالت: هذا المفتاح لزوجي. مات قبل ثلاث سنوات. وكان المعطف له.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "vier",
@@ -9446,7 +9694,9 @@
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
   "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "fünf",
@@ -9457,7 +9707,9 @@
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
   "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "sechs",
@@ -9468,7 +9720,9 @@
   "ex": "Um sechs kommt die Familie. Onkel Peter sagt: Das ist keine Kartoffelsuppe!",
   "exAr": "في السادسة تصل العائلة. قال العم بيتر: هذا ليس حساء بطاطس!",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "sieben",
@@ -9479,7 +9733,9 @@
   "ex": "Jeden Morgen um Viertel nach sieben saß ein brauner Hund vor der Bäckerei.",
   "exAr": "كل صباح في السابعة والربع كان كلب بني يجلس أمام المخبز.",
   "film": "der-hund",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "acht",
@@ -9490,7 +9746,9 @@
   "ex": "Um acht Uhr schloss er die Bäckerei früher. Wo bist du, fragte er leise.",
   "exAr": "في الثامنة أغلق المخبز باكراً. سأل بصوت خفيض: أين أنت؟",
   "film": "der-hund",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "neun",
@@ -9501,7 +9759,9 @@
   "ex": "Im Haus wohnt eine neue Familie. Der kleine Emre ist neun Jahre alt.",
   "exAr": "في البيت تسكن أسرة جديدة. عمر إمره الصغير تسع سنوات.",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "zehn",
@@ -9512,7 +9772,9 @@
   "ex": "Am nächsten Tag steht der Becher zehn Minuten in der Sonne.",
   "exAr": "في اليوم التالي بقي الكأس عشر دقائق في الشمس.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "zwölf",
@@ -9523,7 +9785,9 @@
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
   "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "zwanzig",
@@ -9534,7 +9798,9 @@
   "ex": "Tim kauft zwanzig Karotten. Die Suppe ist orange und süß.",
   "exAr": "اشترى تيم عشرين جزرة. صار الحساء برتقالياً وحلواً.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "vierzig",
@@ -9545,7 +9811,9 @@
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
   "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "sechzig",
@@ -9556,7 +9824,9 @@
   "ex": "Zwanzig Minuten später riecht es verbrannt. Sechzig Brötchen sind schwarz.",
   "exAr": "بعد عشرين دقيقة صارت الرائحة رائحة احتراق. ستون كعكة صارت سوداء.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "achtzig",
@@ -9567,7 +9837,9 @@
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
   "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "neunzig",
@@ -9578,7 +9850,9 @@
   "ex": "Sie haben meinen Koffer! Meine Mutter wartet auf die Marmelade. Sie ist neunzig.",
   "exAr": "قالت: لقد أخذتم حقيبتي! أمي تنتظر المربى. عمرها تسعون.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "dreiundzwanzig",
@@ -9589,7 +9863,9 @@
   "ex": "Es war dreiundzwanzig Uhr fünfunddreißig. Karim rannte zum Bahnhof. Der letzte Zug nach Hamburg fuhr in fünf Minuten.",
   "exAr": "كانت الساعة 23:35. ركض كريم إلى المحطة. آخر قطار إلى هامبورغ ينطلق بعد خمس دقائق.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الأرقام والوقت"
  },
  {
   "de": "fünfunddreißig",
@@ -9677,7 +9953,9 @@
   "ex": "Er wartete ruhig. Der Bäcker gab ihm ein Stück Brot, und der Hund ging wieder.",
   "exAr": "انتظر بهدوء. أعطاه الخباز قطعة خبز، وذهب الكلب مرة أخرى.",
   "film": "der-hund",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Eis",
@@ -9688,7 +9966,9 @@
   "ex": "Jeden Tag um drei kommt ein Mann. Er sagt: Einen Eistee, bitte. Ohne Eis.",
   "exAr": "كل يوم في الثالثة يأتي رجل. يقول: شاي مثلج، من فضلك. بدون ثلج.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Tasche",
@@ -9699,7 +9979,9 @@
   "ex": "Zu Hause fand er in der Tasche einen kleinen Schlüssel. Daran hing ein Zettel: Lindenstraße zwölf, Wohnung vier B.",
   "exAr": "في البيت وجد في الجيب مفتاحاً صغيراً. كان معلقاً به ورقة: ليندنشتراسه 12، الشقة 4B.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Oma",
@@ -9710,7 +9992,9 @@
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
   "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "العائلة والعلاقات"
  },
  {
   "de": "der Herr",
@@ -9721,7 +10005,9 @@
   "ex": "Herr Sahli wohnte im dritten Stock. Über ihm wohnte Frau Weber.",
   "exAr": "كان السيد سحلي يسكن في الطابق الثالث. وفوقه كانت تسكن السيدة فيبر.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "der Ofen",
@@ -9732,7 +10018,9 @@
   "ex": "Sie zeigt ihm den Teig, den Ofen und die Bleche. Sie erklärt alles schnell.",
   "exAr": "أرته العجين والفرن والصواني. وشرحت كل شيء بسرعة.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Glas",
@@ -9743,7 +10031,9 @@
   "ex": "Darin sind ein roter Mantel, drei Bücher und ein Glas Marmelade.",
   "exAr": "فيه معطف أحمر وثلاثة كتب وبرطمان مربى.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A1",
+  "taughtIn": "الطعام والمطعم"
  },
  {
   "de": "die Dame",
@@ -9754,7 +10044,9 @@
   "ex": "Er ruft den Flughafen an. Eine Dame sucht Ihren Koffer. Sie ist sehr wütend.",
   "exAr": "اتصل بالمطار. قالوا له: سيدة تبحث عن حقيبتك. هي غاضبة جداً.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الإعلام والرأي"
  },
  {
   "de": "die Konditorei",
@@ -9776,7 +10068,9 @@
   "ex": "Er rennt zwei Haltestellen hinter der Bahn her und ruft: Halt!",
   "exAr": "ركض محطتين خلف الترام وهو يصيح: قف!",
   "film": "die-torte",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die U-Bahn",
@@ -9787,7 +10081,9 @@
   "ex": "Am nächsten Tag fuhr Ali mit der U-Bahn dorthin.",
   "exAr": "في اليوم التالي ذهب علي بالمترو إلى هناك.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "der Flohmarkt",
@@ -9798,7 +10094,9 @@
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
   "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "der Zettel",
@@ -9820,7 +10118,9 @@
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
   "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Bleistift",
@@ -9831,7 +10131,9 @@
   "ex": "Auf dem Tisch lag eine kleine Bank, halb fertig. Daneben ein Hobel und ein Bleistift.",
   "exAr": "على الطاولة كان مقعد صغير، نصف منجَز. وبجانبه مسحجة وقلم رصاص.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "das Wohnzimmer",
@@ -9842,7 +10144,9 @@
   "ex": "Zwei Wochen später stand die Bank in ihrem Wohnzimmer. Frau Berger machte Tee, und sie redeten bis spät.",
   "exAr": "بعد أسبوعين كان المقعد في غرفة معيشتها. أعدّت السيدة بيرغر الشاي، وتحدثا حتى وقت متأخر.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Eingang",
@@ -9853,7 +10157,9 @@
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
   "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Uniform",
@@ -9864,7 +10170,9 @@
   "ex": "Dann sah ein Mann in Uniform sie und öffnete die Tür noch einmal.",
   "exAr": "ثم رآهما رجل بالزي الرسمي وفتح الباب مرة أخرى.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Automat",
@@ -9875,7 +10183,9 @@
   "ex": "Die Frau lachte. Sie hieß Nina, und sie tranken Kaffee aus dem Automaten.",
   "exAr": "ضحكت المرأة. كان اسمها نينا، وشربا قهوة من الآلة.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
  },
  {
   "de": "das Licht",
@@ -9886,7 +10196,9 @@
   "ex": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
   "exAr": "في المساء لم يكن في شقة السيدة فيبر أي ضوء. ولا يوم الثلاثاء أيضاً.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Geräusch",
@@ -9908,7 +10220,9 @@
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
   "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الإدارة والاستمارات"
  },
  {
   "de": "die Pflanze",
@@ -9919,7 +10233,9 @@
   "ex": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
   "exAr": "في أغسطس جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "das Geheimnis",
@@ -9963,7 +10279,9 @@
   "ex": "Um sieben stehen die neuen Brötchen warm im Regal. Die erste Kundin ist eine alte Frau.",
   "exAr": "في السابعة تكون الكعكات الجديدة ساخنة على الرف. أول زبونة امرأة مسنة.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Flug",
@@ -9974,7 +10292,9 @@
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
   "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السفر والعطلة"
  },
  {
   "de": "die Müdigkeit",
@@ -9985,7 +10305,9 @@
   "ex": "Herr Petrov entschuldigt sich und erklärt alles: der Flug, die Müdigkeit, die gleiche Farbe.",
   "exAr": "يعتذر السيد بيتروف ويشرح كل شيء: الطائرة، التعب، اللون نفسه.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B1",
+  "taughtIn": "الصحة والطبيب"
  },
  {
   "de": "die Schüssel",
@@ -10007,7 +10329,9 @@
   "ex": "Am Samstag kommt Emres Vater mit einer Werkzeugkiste. Er arbeitet zwei Stunden. Dann sagt er: Probieren Sie es.",
   "exAr": "يوم السبت يأتي والد إمره بصندوق أدوات. يعمل ساعتين. ثم يقول: جرّبوه.",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Mehl",
@@ -10051,7 +10375,9 @@
   "ex": "Frau Albrecht öffnet das Fenster. Frische Luft kommt ins Zimmer. Sie hört die Autos und die Vögel.",
   "exAr": "فتحت السيدة ألبرخت النافذة. دخل الهواء النقي الغرفة. سمعت السيارات والطيور.",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "die Ahnung",
@@ -10084,7 +10410,9 @@
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
   "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Staub",
@@ -10095,7 +10423,9 @@
   "ex": "Sie gingen zusammen nach unten. Frau Berger öffnete die Tür. Es roch nach Holz und Staub.",
   "exAr": "نزلا معاً إلى الأسفل. فتحت السيدة بيرغر الباب. كانت الرائحة رائحة الخشب والغبار.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "السكن والعقد"
  },
  {
   "de": "der Hof",
@@ -10147,7 +10477,9 @@
   "ex": "Dann klingelt eine Kundin an der Tür und er vergisst den Wecker.",
   "exAr": "ثم قرعت عميلة الباب فنسي المنبه.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الشراء والاستهلاك"
  },
  {
   "de": "die Party",
@@ -10158,7 +10490,9 @@
   "ex": "Oma Rosa wird achtzig. Die Familie macht eine Party in Leipzig.",
   "exAr": "ستبلغ الجدة روزا الثمانين. الأسرة تقيم حفلة في لايبزيغ.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "الثقافة والأدب"
  },
  {
   "de": "das Team",
@@ -10169,7 +10503,9 @@
   "ex": "Ich habe gesagt, wir sehen uns morgen, sagte sie. Willkommen im Team.",
   "exAr": "قالت: قلت إننا سنلتقي غداً. مرحباً بك في الفريق.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "der Job",
@@ -10180,7 +10516,9 @@
   "ex": "Mert ist zweiundzwanzig und hat einen neuen Job in einer Bäckerei in Dresden.",
   "exAr": "عمر ميرت اثنان وعشرون سنة ولديه عمل جديد في مخبز في دريسدن.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Design",
@@ -10191,7 +10529,9 @@
   "ex": "Zu Nordlicht Design. Ich habe ein Gespräch. Ich will diese Stelle so sehr.",
   "exAr": "إلى نورتليخت ديزاين. عندي مقابلة. أريد هذه الوظيفة كثيراً.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Foto",
@@ -10213,7 +10553,9 @@
   "ex": "Die Bäckermeisterin heißt Frau Ott. Sie sagt nur: Hände waschen. Dann anfangen.",
   "exAr": "رئيسة المخبز اسمها السيدة أوت. قالت فقط: اغسل يديك. ثم ابدأ.",
   "film": "die-erste-schicht",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "die Konditorin",
@@ -10224,7 +10566,9 @@
   "ex": "Da klingelt die Nachbarin. Frau Kowalski ist neunzig und war vierzig Jahre Konditorin.",
   "exAr": "عندها قرعت الجارة. السيدة كوفالسكي عمرها تسعون سنة وعملت أربعين سنة في صناعة الحلويات.",
   "film": "die-torte",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Stück",
@@ -10246,7 +10590,9 @@
   "ex": "Am Eingang fiel seine Fahrkarte aus der Tasche. Ein Windstoß nahm sie mit.",
   "exAr": "عند المدخل سقطت تذكرته من الجيب. حملتها هبة ريح.",
   "film": "der-letzte-zug",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "stehen",
@@ -11235,7 +11581,9 @@
   "ex": "Sie schaut in den Topf und lacht: Mein Karottensuppen-Rezept! Seite vierzig!",
   "exAr": "نظرت في القدر وضحكت: وصفتي لحساء الجزر! الصفحة أربعين!",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "تدريب A2"
  },
  {
   "de": "der Montag",
@@ -11246,7 +11594,9 @@
   "ex": "Am Montag klingelte der Bote. Ein Paket für Frau Weber. Niemand öffnete.",
   "exAr": "يوم الاثنين قرع عامل التوصيل الجرس. طرد للسيدة فيبر. لم يفتح أحد.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Dienstag",
@@ -11257,7 +11607,9 @@
   "ex": "Am Abend brannte in Frau Webers Wohnung kein Licht. Auch am Dienstag nicht.",
   "exAr": "في المساء لم يكن في شقة السيدة فيبر أي ضوء. ولا يوم الثلاثاء أيضاً.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Samstag",
@@ -11268,7 +11620,9 @@
   "ex": "Am Samstag findet Tim ein Heft in der Küche: Rosa. Suppen und Kuchen.",
   "exAr": "يوم السبت وجد تيم دفتراً في المطبخ: روزا. حساء وكعك.",
   "film": "omas-rezept",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Sonntag",
@@ -11279,7 +11633,9 @@
   "ex": "Am Sonntag sitzt er in ihrer Küche. Die alte Dame sagt: Sie sehen aus wie mein Mann.",
   "exAr": "يوم الأحد يجلس في مطبخها. قالت السيدة المسنة: أنت تشبه زوجي.",
   "film": "der-falsche-koffer",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Dezember",
@@ -11290,7 +11646,9 @@
   "ex": "Dezember in Berlin. Ali fror. Auf dem Flohmarkt kaufte er einen alten Mantel für zwölf Euro.",
   "exAr": "ديسمبر في برلين. كان علي يرتجف من البرد. في سوق المستعمل اشترى معطفاً قديماً باثني عشر يورو.",
   "film": "der-schluessel",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Juli",
@@ -11301,7 +11659,9 @@
   "ex": "Juli in Köln. Am Kanal ist es heiß. Nadia arbeitet in einem kleinen Kiosk.",
   "exAr": "يوليو في كولونيا. الجو حار عند القناة. تعمل نادية في كشك صغير.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der August",
@@ -11312,7 +11672,9 @@
   "ex": "Im August bringt er ihr eine kleine Pflanze für den Kiosk. Jetzt kennt sie seinen Namen. Und er ihren.",
   "exAr": "في أغسطس جلب لها نبتة صغيرة للكشك. الآن تعرف اسمه. وهو يعرف اسمها.",
   "film": "der-eistee",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Nachmittag",
@@ -11323,7 +11685,9 @@
   "ex": "Am Nachmittag verteilte Herr Sahli die Vögel. Jedes Zimmer bekam einen.",
   "exAr": "بعد الظهر وزّع السيد سحلي الطيور. كل غرفة أخذت واحداً.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "الماضي والحكايات"
  },
  {
   "de": "der Winter",
@@ -11334,7 +11698,9 @@
   "ex": "Im Winter ist Frau Albrecht krank. Drei Tage ist das Fenster leer.",
   "exAr": "في الشتاء مرضت السيدة ألبرخت. ثلاثة أيام والنافذة فارغة.",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "der Sommer",
@@ -11345,7 +11711,9 @@
   "ex": "Im Sommer sagt sie laut: Guten Morgen, Emre! Und er ruft: Guten Morgen, Frau Albrecht!",
   "exAr": "في الصيف قالت بصوت عالٍ: صباح الخير، إمره! وهو نادى: صباح الخير، السيدة ألبرخت!",
   "film": "das-fenster",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "A2",
+  "taughtIn": "البيئة واليوم"
  },
  {
   "de": "das Band",
@@ -11612,7 +11980,9 @@
   "ex": "Sie öffnete den Karton langsam. Darin lagen viele kleine Holzvögel.",
   "exAr": "فتحت الكرتون ببطء. كان فيه كثير من العصافير الخشبية الصغيرة.",
   "film": "das-paket",
-  "src": "almaniti-films-2026-12"
+  "src": "almaniti-films-2026-12",
+  "level": "B2",
+  "taughtIn": "عالم العمل"
  },
  {
   "de": "das Karottensuppen-Rezept",
@@ -11657,5 +12027,257 @@
   "pos": "form",
   "form": "sein",
   "src": "almaniti-films-2026-12"
+ },
+ {
+  "de": "das Viertel",
+  "ar": "الربع",
+  "pl": "die Viertel",
+  "theme": "time",
+  "pos": "n",
+  "level": "A1",
+  "taughtIn": "عند الطبيب وكم الساعة"
+ },
+ {
+  "de": "einzahlen",
+  "ar": "يودع (نقوداً)",
+  "pl": "",
+  "theme": "economy",
+  "pos": "other",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "die Briefmarke",
+  "ar": "الطابع البريدي",
+  "pl": "die Briefmarken",
+  "theme": "city",
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "der Schalter",
+  "ar": "الشباك",
+  "pl": "die Schalter",
+  "theme": "city",
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "wiegen",
+  "ar": "يزن",
+  "pl": "",
+  "theme": "city",
+  "pos": "other",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "der Absender",
+  "ar": "المرسل",
+  "pl": "die Absender",
+  "theme": "city",
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "der Empfänger",
+  "ar": "المرسل إليه",
+  "pl": "die Empfänger",
+  "theme": "city",
+  "pos": "n",
+  "level": "A2",
+  "taughtIn": "في البنك ومكتب البريد"
+ },
+ {
+  "de": "der Anruf",
+  "ar": "المكالمة (الاتصال)",
+  "pl": "die Anrufe",
+  "theme": "work",
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "annehmen",
+  "ar": "يرد على (الهاتف)",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "weiterleiten",
+  "ar": "يحوّل (المكالمة)",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "zurückrufen",
+  "ar": "يعاود الاتصال",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "die Durchwahl",
+  "ar": "الرقم الداخلي",
+  "pl": "die Durchwahlen",
+  "theme": "work",
+  "pos": "n",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "besetzt",
+  "ar": "مشغول (الخط)",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B1",
+  "taughtIn": "مقابلة العمل والمكالمات"
+ },
+ {
+  "de": "die Besprechung",
+  "ar": "الاجتماع",
+  "pl": "die Besprechungen",
+  "theme": "work",
+  "pos": "n",
+  "level": "B2",
+  "taughtIn": "الاجتماعات وإبداء الرأي"
+ },
+ {
+  "de": "sich melden",
+  "ar": "يطلب الكلام / يبدي استعداده",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B2",
+  "taughtIn": "الاجتماعات وإبداء الرأي"
+ },
+ {
+  "de": "abstimmen",
+  "ar": "يصوّت / ينسّق",
+  "pl": "",
+  "theme": "work",
+  "pos": "other",
+  "level": "B2",
+  "taughtIn": "الاجتماعات وإبداء الرأي"
+ },
+ {
+  "de": "meines Erachtens",
+  "ar": "في رأيي",
+  "pl": "",
+  "theme": "argue",
+  "pos": "other",
+  "level": "B2",
+  "taughtIn": "الاجتماعات وإبداء الرأي"
+ },
+ {
+  "de": "hinsichtlich",
+  "ar": "بخصوص",
+  "pl": "",
+  "theme": "science",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "nichtsdestotrotz",
+  "ar": "ومع ذلك (فصيحة)",
+  "pl": "",
+  "theme": "science",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "einerseits … andererseits",
+  "ar": "من جهة … ومن جهة أخرى",
+  "pl": "",
+  "theme": "science",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "vermutlich",
+  "ar": "على الأرجح",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "offenbar",
+  "ar": "على ما يبدو",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "es deutet darauf hin",
+  "ar": "هذا يشير إلى",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "tendenziell",
+  "ar": "من حيث الاتجاه العام",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "keineswegs",
+  "ar": "ليس بأي حال",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "durchaus",
+  "ar": "إلى حد كبير / فعلاً",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "möglicherweise",
+  "ar": "من الممكن أن",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
+ },
+ {
+  "de": "in gewissem Maße",
+  "ar": "إلى حد ما",
+  "pl": "",
+  "theme": "conn",
+  "pos": "other",
+  "level": "C1",
+  "taughtIn": "الكتابة الأكاديمية: الربط والتحفّظ"
  }
 ]

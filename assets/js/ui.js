@@ -1,7 +1,7 @@
 /* Almaniti — shell + shared UI */
 import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
-import {ICON,store,rank,todayStr,esc,arCount} from './core.js';
+import {ICON,store,rank,todayStr,esc,arCount, arN} from './core.js';
 import {getLang,getSite} from './data.js';
 
 const NAV=[
@@ -128,7 +128,7 @@ export function levelCards(levels, prog={}){
         <span class="lvx-body">
           <b class="lvx-title">${esc(lv.title)}</b>
           <span class="lvx-line">${esc(lv.desc)}</span>
-          <span class="lvx-meta"><span>${lv.lessons} درس</span><span>${lv.hours} ساعة</span>${ready?`<span class="lvx-go">ادخل ${ICON.arrow}</span>`:''}</span>
+          <span class="lvx-meta"><span>${lv.lessons} ${arN(lv.lessons,'lesson')}</span><span>${lv.hours} ${arN(lv.hours,'hour')}</span>${ready?`<span class="lvx-go">ادخل ${ICON.arrow}</span>`:''}</span>
         </span>`;
       return ready
         ? `<a class="lvx-card" href="#/learn/${lv.id}" aria-label="مستوى ${esc(lv.name)}: ${esc(lv.title)}">${inner}</a>`

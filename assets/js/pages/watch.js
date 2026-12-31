@@ -7,7 +7,7 @@
    (data/stories.json), the headwords (data/vocab.json + each film's own
    vocabulary rows) and the clips (data/audio.json). words.js does the matching
    and says plainly when a form has no entry. */
-import {ICON,esc,loadAudioManifest,audioUrl,toast} from '../core.js';
+import {ICON,esc,loadAudioManifest,audioUrl,toast, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {srs,addCard,hasCard,removeCard,keyOf,setSrsLang} from '../srs.js';
@@ -103,7 +103,7 @@ export async function watchPage(id){
         <div class="w-under">
           <button class="w-toggle" id="tr" aria-pressed="false">الترجمة</button>
           <span class="w-count num" id="bcount">1 / ${beats.length}</span>
-          <span class="w-saved num" id="saved">${saved()} كلمة مجمّعة</span>
+          <span class="w-saved num" id="saved">${saved()} ${arN(saved(),'word')} مجمّعة</span>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 {
- "id": "a1-m01",
+ "module": "a1-m01",
  "lessons": [
   {
    "id": "a1-m01-l1",
@@ -67,6 +67,16 @@
      "pl": "",
      "ex": "Ich wohne in Köln.",
      "exAr": "أسكن في كولونيا."
+    },
+    {
+     "de": "die Frau",
+     "ar": "المرأة/السيدة",
+     "pl": "die Frauen"
+    },
+    {
+     "de": "der Mann",
+     "ar": "الرجل",
+     "pl": "die Männer"
     }
    ],
    "grammar": {
@@ -311,6 +321,16 @@
      "pl": "die Freunde",
      "ex": "Mein Freund wohnt in Hamburg.",
      "exAr": "صديقي يسكن في هامبورغ."
+    },
+    {
+     "de": "danke",
+     "ar": "شكراً",
+     "pl": ""
+    },
+    {
+     "de": "willkommen",
+     "ar": "مرحبا",
+     "pl": ""
     }
    ],
    "grammar": {

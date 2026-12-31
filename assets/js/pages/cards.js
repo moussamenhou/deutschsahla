@@ -1,5 +1,5 @@
 /* Almaniti — vocabulary trainer: today's queue, the review card, progress */
-import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest} from '../core.js';
+import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang,allCards} from '../srs.js';
@@ -63,7 +63,7 @@ export async function cardsHub(){
     <div class="page-head">
       <div class="kicker">البطاقات</div>
       <h1 class="h2">${left?'مراجعة اليوم':'ما بقا شي كلمة اليوم'}</h1>
-      <p class="lead" style="margin:0">${left?`${num(left)} كلمة في الطابور. كل كلمة تأتي في الوقت الذي تحتاجه: ما عرفتَه يغيب، وما نسيته يعود قريباً.`:'راجعت كل ما كان مستحقاً. أعد غداً، أو أضف كلمات جديدة من القاموس.'}</p>
+      <p class="lead" style="margin:0">${left?`${num(left)} ${arN(num(left),'word')} في الطابور. كل كلمة تأتي في الوقت الذي تحتاجه: ما عرفتَه يغيب، وما نسيته يعود قريباً.`:'راجعت كل ما كان مستحقاً. أعد غداً، أو أضف كلمات جديدة من القاموس.'}</p>
     </div>
 
     <div class="rv-quiet">
@@ -76,7 +76,7 @@ export async function cardsHub(){
     ${left?`<div class="card card-pad rv-start">
       <div class="row-between" style="gap:var(--sp-5);flex-wrap:wrap">
         <div>
-          <div class="h3">${num(left)} كلمة</div>
+          <div class="h3">${num(left)} ${arN(num(left),'word')}</div>
           <div class="tiny">${num(dueLeft)} مستحقة · ${num(newLeft)} جديدة · ${num(st.known)} متقنة من ${num(st.total)}</div>
         </div>
         <a class="btn btn-primary btn-lg" href="#/cards/review">${ses.i?'كمّل الجلسة':'ابدأ المراجعة'}</a>
@@ -85,14 +85,14 @@ export async function cardsHub(){
 
     <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':num(ses.q.length)+' كلمة'}</span></div>
     <ol class="rv-list">${rows}</ol>
-    ${ses.q.length>40?`<p class="tiny center">بقي ${num(ses.q.length-40)} كلمة بعد هذه.</p>`:''}
+    ${ses.q.length>40?`<p class="tiny center">بقي ${num(ses.q.length-40)} ${arN(num(ses.q.length-40),'word')} بعد هذه.</p>`:''}
     `:`<div class="rv-start">
       <div class="quick" style="grid-template-columns:1fr 1fr">
         <a href="#/dict"><span>${ICON.dict}</span><b>افتح القاموس</b><span>${num((deck.levels.find(l=>l.id==='dict')||{}).entries||deck.unique)} كلمة</span></a>
         <a href="#/cards/progress"><span>${ICON.chart}</span><b>شاهد التقدم</b><span>كم عرفت</span></a>
       </div>
     </div>
-    <p class="tiny center" style="margin-top:var(--sp-5)">غدا: ${num(tomorrowDue())} كلمة مستحقة</p>`}
+    <p class="tiny center" style="margin-top:var(--sp-5)">غدا: ${num(tomorrowDue())} ${arN(num(tomorrowDue()),'word')} مستحقة</p>`}
   </div>`,{active:'cards'});
   return html;
 }
@@ -161,7 +161,7 @@ export async function reviewPage(){
           <div><b class="num">${num(dueTmr)}</b><span>غدا</span></div>
         </div>
         <div class="rv-goalbar" style="margin-top:var(--sp-5)"><i style="width:${pct}%"></i></div>
-        <p class="tiny" style="margin-top:.4rem">الهدف: ${num(day.done||0)}/${num(c2.goal)} كلمة اليوم</p>
+        <p class="tiny" style="margin-top:.4rem">الهدف: ${num(day.done||0)}/${num(c2.goal)} ${arN(num(c2.goal),'word')} اليوم</p>
         <div class="row" style="gap:.5rem;justify-content:center;margin-top:1.1rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/cards">رجع للبطاقات</a>
           <a class="btn btn-ghost" href="#/cards/progress">شاهد التقدم</a>
@@ -319,7 +319,7 @@ export async function vocabProgress(){
     <div class="card card-pad rv-total">
       <div class="row-between" style="gap:var(--sp-5)">
         <div>
-          <div class="rv-big"><b class="num">${num(mastered)}</b><span class="tiny"> / ${num(deck.unique)} كلمة</span></div>
+          <div class="rv-big"><b class="num">${num(mastered)}</b><span class="tiny"> / ${num(deck.unique)} ${arN(num(deck.unique),'word')}</span></div>
           <div class="tiny">كلمة متقنة من أصل ${num(deck.unique)} في القاموس والدروس · ${num(day.done||0)} جواب اليوم</div>
         </div>
         <div class="score-ring" style="--p:${pct}"><span>${pctLabel}</span></div>
@@ -336,7 +336,7 @@ export async function vocabProgress(){
         <span><i class="l"></i> في التعلم ${num(learning)}</span>
         <span><i class="f"></i> باقية ${num(untouched)}</span>
       </div>
-      <p class="tiny rv-note">«متقنة» = كلمة أجبت فيها «عرفتها» حتى وصلت الصندوق ${num(KNOWN_BOX)}. وكل الأرقام هنا كلمات فريدة: الكلمة نفسها في القاموس وفي درس تُحسب مرة واحدة، وتُنسَب إلى أول مستوى يُدرّسها. ومجموع صفوف المستويات يساوي العدد الكلي: ${num(levelSum)} كلمة.</p>
+      <p class="tiny rv-note">«متقنة» = كلمة أجبت فيها «عرفتها» حتى وصلت الصندوق ${num(KNOWN_BOX)}. وكل الأرقام هنا كلمات فريدة: الكلمة نفسها في القاموس وفي درس تُحسب مرة واحدة، وتُنسَب إلى أول مستوى يُدرّسها. ومجموع صفوف المستويات يساوي العدد الكلي: ${num(levelSum)} ${arN(num(levelSum),'word')}.</p>
     </div>
 
     <div class="rv-block">
@@ -359,8 +359,8 @@ export async function vocabProgress(){
 
     <div class="rv-block">
       <div class="h3">الهدف اليومي</div>
-      <p class="small" style="margin:.2rem 0 .6rem">${num(day.done||0)} من ${num(c.goal)} كلمة اليوم. والهدف يتغير وقتما تشاء، ولا عقاب إن لم تكمله.</p>
-      <div class="filters" id="goals">${[10,20,30,50].map(g=>`<button class="${c.goal===g?'on':''}" data-g="${g}">${num(g)} كلمة</button>`).join('')}</div>
+      <p class="small" style="margin:.2rem 0 .6rem">${num(day.done||0)} من ${num(c.goal)} ${arN(num(c.goal),'word')} اليوم. والهدف يتغير وقتما تشاء، ولا عقاب إن لم تكمله.</p>
+      <div class="filters" id="goals">${[10,20,30,50].map(g=>`<button class="${c.goal===g?'on':''}" data-g="${g}">${num(g)} ${arN(num(g),'word')}</button>`).join('')}</div>
       <div class="filters" id="fresh">${[4,8,12,20].map(g=>`<button class="${c.fresh===g?'on':''}" data-f="${g}">${num(g)} جديدة</button>`).join('')}</div>
       <p class="tiny">«جديدة» = كم كلمة جديدة تدخل الطابور كل يوم.</p>
     </div>

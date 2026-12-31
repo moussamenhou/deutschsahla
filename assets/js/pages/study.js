@@ -1,4 +1,4 @@
-import {ICON,esc,store,toast,norm} from '../core.js';
+import {ICON,esc,store,toast,norm, arN} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -27,7 +27,7 @@ export async function dictPage(){
   <div class="page">
     <div class="page-head">
       <div class="kicker">القاموس</div>
-      <h1 class="h2">${d.length} كلمة${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
+      <h1 class="h2">${d.length} ${arN(d.length,'word')}${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
       <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 لتسمع.':D.getLang()==='fr'?'كل كلمة معها جنسها (le / la)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.':'كل كلمة معها جنسها (der/die/das)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.'}</p>
       <div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.6rem">
         <a class="btn btn-sm btn-ghost" href="#/match">${ICON.cards||ICON.target||''} مطابقة الكلمات</a>
@@ -41,13 +41,13 @@ export async function dictPage(){
         const n=l==='all'?d.length:lvCount(l);
         return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}
       <button data-lv="none">بلا مستوى <span class="tiny">${d.filter(w=>!w.level).length}</span></button></div>
-    <p class="tiny" style="margin:.35rem 0 0">${d.filter(w=>w.level).length} كلمة مرتبطة بالمستوى الذي تُدرَّس فيه، و${d.filter(w=>!w.level).length} كلمة في القاموس لم تُدرَّس في مستوى بعد — وهي التي تُكمل العدد ${d.length}.</p>
+    <p class="tiny" style="margin:.35rem 0 0">${d.filter(w=>w.level).length} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${d.filter(w=>!w.level).length} ${arN(d.filter(w=>!w.level).length,'word')} في القاموس لم تُدرَّس في مستوى بعد — وهي التي تُكمل العدد ${d.length}.</p>
     <div class="filters wrap" id="fpos">${POS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-pos="${k}">${l}</button>`).join('')}</div>
     <details class="theme-fold"><summary>حسب الموضوع <span class="tiny">(اختياري)</span></summary>
       <div class="filters wrap" id="fth">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
     </details>
     <div class="row-between" style="margin-top:.6rem;gap:.5rem;flex-wrap:wrap">
-      <span class="tiny" id="count">${d.length} كلمة</span>
+      <span class="tiny" id="count">${d.length} ${arN(d.length,'word')}</span>
       <button class="chip" id="favOnly" style="cursor:pointer">${ICON.star||''} المفضلة فقط (${Object.keys(store.s.favs).length})</button>
     </div>
     <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.5rem" id="lists">
@@ -61,7 +61,7 @@ export async function dictPage(){
       <span class="tiny" id="listNote"></span>
     </div>
     <div class="dict-list" id="list"></div>
-    <p class="tiny" style="margin-top:var(--sp-5)">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${d.filter(w=>!w.level).length} كلمة من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">المستوى المذكور بجانب كل كلمة هو المستوى الذي تُدرَّس فيه فعلاً. ${d.filter(w=>!w.level).length} ${arN(d.filter(w=>!w.level).length,'word')} من القاموس لا تظهر في دروس المستويات بعد، وتظهر هنا في «كل المستويات» فقط.</p>
   </div>`,{active:'dict'});
   return {html,mount:(el)=>{
     const list=el.querySelector('#list'),q=el.querySelector('#q'),cnt=el.querySelector('#count');
@@ -80,7 +80,7 @@ export async function dictPage(){
       const listFilter=w=>!openList||!onlyList||inList(w);
       const items=d.filter(w=>(lv==='all'||(lv==='none'?!w.level:w.level===lv))&&(pos==='all'||w.pos===pos)&&(theme==='all'||w.theme===theme)
         &&(!favOnly||isFav(w.de))&&listFilter(w)&&(!term||norm(w.de).includes(term)||String(w.ar).includes(q.value.trim())));
-      cnt.textContent=`${items.length} كلمة`;
+      cnt.textContent=`${items.length} ${arN(items.length,'word')}`;
       /* rows are built in chunks and their buttons are handled by one delegated
          listener: 400 rows with three listeners each was the slowest thing on the
          site (over 12s to the first row on a throttled phone) */
@@ -100,8 +100,8 @@ export async function dictPage(){
             <button class="add-card ${hasCard(w.de)?'on':''}" data-card="${esc(w.de)}" data-ar="${esc(w.ar)}" data-pl="${esc(w.pl||'')}" aria-label="أضف إلى البطاقات">${hasCard(w.de)?ICON.check:ICON.plus}</button>
           </div>
         </div>`}).join('');
-      const more=items.length>shown?`<button class="btn btn-ghost btn-block" id="moreRows" style="margin-top:.7rem">اعرض ${Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown)} كلمة أخرى (${Math.min(shown,MAX_ROWS)}/${Math.min(items.length,MAX_ROWS)})</button>`:'';
-      const cap=items.length>MAX_ROWS?`<div class="tiny" style="padding:.7rem 0">تظهر أول ${MAX_ROWS} كلمة من ${items.length}. ضيّق البحث بالمستوى أو النوع.</div>`:'';
+      const more=items.length>shown?`<button class="btn btn-ghost btn-block" id="moreRows" style="margin-top:.7rem">اعرض ${Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown)} ${arN(Math.min(CHUNK,Math.min(items.length,MAX_ROWS)-shown),'word')} أخرى (${Math.min(shown,MAX_ROWS)}/${Math.min(items.length,MAX_ROWS)})</button>`:'';
+      const cap=items.length>MAX_ROWS?`<div class="tiny" style="padding:.7rem 0">تظهر أول ${MAX_ROWS} ${arN(MAX_ROWS,'word')} من ${items.length}. ضيّق البحث بالمستوى أو النوع.</div>`:'';
       list.innerHTML=items.length?(rows+more+cap):`<div class="dict-empty">${onlyList&&openList?'لا شيء في هذه القائمة بعد. أطفئ «القائمة فقط»، ثم اختر مستوى أو ابحث، ثم اضغط «أضف الكلمات الظاهرة».':'لم نجد أي كلمة في هذا البحث. جرّب كلمة أخرى.'}</div>`;
       const mb=list.querySelector('#moreRows');
       if(mb)mb.addEventListener('click',()=>draw(shown+CHUNK));
@@ -153,7 +153,7 @@ export async function dictPage(){
       const L=store.s.lists[openList]||(store.s.lists[openList]={created:new Date().toLocaleDateString('sv-SE'),words:{}});
       const shown=[...list.querySelectorAll('[data-card]')].map(b=>b.dataset.card);
       let n=0;shown.forEach(de=>{if(!L.words[de]){L.words[de]=1;n++;}});
-      store.save();toast(n?`أُضيفت ${n} كلمة إلى «${openList}»`:'لا كلمات جديدة');
+      store.save();toast(n?`أُضيفت ${n} ${arN(n,'word')} إلى «${openList}»`:'لا كلمات جديدة');
       refreshListChips();draw();
     });
     /* the listener must not hand the InputEvent to draw(): draw now takes a row
@@ -187,7 +187,7 @@ export async function dictQuiz(){
     <div class="crumb"><a href="#/dict">القاموس</a><span class="sep">/</span><span>اختبار المفردات</span></div>
     <div class="page-head"><div class="kicker">اختبار</div>
       <h1 class="h2">${pool.length!==d.length?'من مفرداتك المفضلة':'من القاموس'}</h1>
-      <p class="lead" style="margin:0">${qs.length} أسئلة، نصفها من العربية إلى ${langAr()} ونصفها بالعكس. كل جواب يظهر صحيحاً أو خاطئاً فوراً.</p></div>
+      <p class="lead" style="margin:0">${qs.length} ${arN(qs.length,'question')}، نصفها من العربية إلى ${langAr()} ونصفها بالعكس. كل جواب يظهر صحيحاً أو خاطئاً فوراً.</p></div>
     <div id="qz"></div>
   </div>`,{active:'dict'});
   return {html,mount:(el)=>{

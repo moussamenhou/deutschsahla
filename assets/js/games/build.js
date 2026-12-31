@@ -1,5 +1,5 @@
 /* Almaniti — game 3: word building (assemble the German sentence, with its grammar) */
-import {esc} from '../core.js';
+import {esc, arN} from '../core.js';
 import {shell} from '../ui.js';
 import {sentences,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,mmss,byId} from './kit.js';
@@ -99,7 +99,7 @@ export default function buildGame(){
           S={s,tokens,chips:shuffle(tokens.map((t,i)=>({id:'c'+i,text:t}))),slot:[],tries:0,leftSec:LIMIT,settled:false};
           qBox.innerHTML=`
             <div class="gx-q">
-              <div class="q-num">جملة ${idx+1} · ${tokens.length} كلمات</div>
+              <div class="q-num">جملة ${idx+1} · ${tokens.length} ${arN(tokens.length,'word')}</div>
               <p class="gx-prompt">${esc(s.ar)}</p>
               <div class="gx-slot empty" dir="ltr" data-slot></div>
               <div class="gx-chips" dir="ltr"></div>

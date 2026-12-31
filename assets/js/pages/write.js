@@ -1,7 +1,7 @@
 /* Almaniti — writing workshop: the site's own Schreiben tasks, with a draft you
    keep, word and sentence counters, the model answer to compare against, and a
    checklist you work through yourself. Nothing here corrects your German. */
-import {ICON,esc,store,toast,arCount} from '../core.js';
+import {ICON,esc,store,toast,arCount, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -71,7 +71,7 @@ export async function writeShelf(){
           return `<article class="card card-pad wr-task" data-task="${esc(t.id)}">
             <div class="row-between" style="gap:.4rem;flex-wrap:wrap">
               <span class="chip">${esc(t.title||'مهمة')}</span>
-              ${t.points?`<span class="chip chip-gold">${t.points} نقطة</span>`:''}
+              ${t.points?`<span class="chip chip-gold">${t.points} ${arN(t.points,'point')}</span>`:''}
             </div>
             <p class="small" style="margin:.55rem 0 .6rem">${esc(t.prompt)}</p>
             ${t.redemittel?`<details class="wr-red"><summary>عبارات تساعدك</summary><div class="small" style="margin-top:.4rem;white-space:pre-line">${esc(t.redemittel)}</div></details>`:''}

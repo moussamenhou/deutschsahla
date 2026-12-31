@@ -639,3 +639,49 @@ confused with a letter, and the rendered line must be read in a screenshot, not 
   Lesen 3 / Sprachbausteine 2 / Hören 3 / Schreiben 1 / Sprechen 3, and C1 Hochschule is
   Lesen 3 / Sprachbausteine 1 / Hören 3 / Schreiben 1 / Sprechen 2 - all three match our papers.
   My earlier claim that B1/B2 compress five Lesen Teile was recall, not a source, and was wrong.
+
+## 05:46 UTC - 10 new lessons (2 per level) and the floating vocabulary
+- New modules, one per level, written to the same depth as the existing ones: a1-m13 (عند الطبيب وكم
+  الساعة), a2-m13 (في البنك ومكتب البريد), b1-m13 (مقابلة العمل والمكالمات), b2-m13 (الاجتماعات وإبداء
+  الرأي), c1-m13 (الكتابة الأكاديمية: الربط والتحفّظ). Each module: 2 lessons, 3 goals, 8 vocabulary
+  items with plural/example/Arabic, a grammar block with a table, a 6-line dialogue, 6 exercises with a
+  reason each, 3 quiz items. Lessons per level: 24 -> 26. Modules 56 -> 61.
+- build/lessons.py validates all of that before writing, and puts every new word into dict.json with its
+  level and its taughtIn module. It also adopts an existing floating entry instead of adding a twin.
+- build/dictmap.py attacks the 492: a floating word whose theme has a clear home (a module already
+  teaching >=3 words of that theme) is appended to that module's lesson list and gets a level and a
+  module. 182 words mapped that way. The 307 that remain are verbs (91), adjectives (50), the 'other'
+  bucket (100), prepositions (25), question words (12) and 29 thematic leftovers: these have no
+  thematic home, and pushing 91 verbs into whichever module teaches most verbs would invent a level
+  for each of them. They stay in the dictionary, visible and filterable, until there is a per-word
+  decision. That decision is with the parent.
+- dict: 1279 -> 1307 entries, of which 1000 now carry a level and a module (was 787).
+- sw.js: course.json, dict.json and the lesson files now move the cache stamp (they are cached on first
+  open, so a content change would otherwise leave returning visitors on the old course). Stamp v2-745c7559f9.
+- Verified in the browser at 390: /de/learn/a1 reads «26 درس», the new B1 lesson renders with its goals,
+  8 vocabulary items, grammar table, dialogue and exercises, overflow 0.
+
+## 05:50 UTC - Arabic count forms swept site-wide, honesty card compressed
+- core.js gains NOUN (14 nouns, each with one/two/few/many forms) and arN(n,key). Every hand-built
+  «number + noun» string in the app now goes through it: 21 files changed by the sweep, plus manual
+  fixes in meta.js, listen.js (عنصر), me.js (نقطة), study.js (two filter counts).
+  Lesson facts now read «15 دقيقة · 8 كلمات · 9 تمارين» and the section heads «8 كلمات», «6 تمارين»,
+  «3 أسئلة». A rendered-page check flagged every count in the 3-10 range whose noun stayed singular.
+- #/exam honesty card: the three lines stay, the long form sits behind a «المزيد» toggle that opens in
+  place (aria-expanded wired, label flips to «أقل»). Height 284 -> 165 at 390 and 138 at 320; with the
+  trainer link and page head tightened below 380px, the first paper card starts at 651 at 390 (was 774)
+  and at 546 at 320, so it is on the first screen at both widths. Overflow 0.
+- Copy: A1 subtitle is «Start Deutsch 1 · بنية telc، لا ورقة رسمية · نموذج ألمانيتي» and the other four
+  subtitles gained «· نموذج ألمانيتي»; the dash above the first question is a full stop.
+
+## 05:51 UTC - three fixes after the first live look
+- The «المزيد» toggle now swaps: collapsed shows the three short lines, expanded hides them and shows
+  the three long ones, and the label flips back to «المزيد». Verified by clicking it twice in the browser.
+- The exam subtitle no longer gets uppercased: .tag carries text-transform:uppercase, so the brand came
+  out as TELC. The subtitle has its own class (.ex-sub, text-transform:none) and the A1 name is written
+  in natural case («Start Deutsch 1»), brand lowercase everywhere.
+- a1-m13-l1 goal 2 was «تقول ما يؤلمك بصيغة mir tut … weh» - a German construction split into two Latin
+  runs inside Arabic, the same class as the waw. It is now a whole sentence in one run:
+  «تقول ما يؤلمك بجملة كاملة: Mir tut der Kopf weh.»
+- Build order matters and is now recorded here: build/lessons.py rewrites lesson files from the drafts,
+  so build/dictmap.py must run AFTER it, or the mapped vocabulary disappears from the lessons.

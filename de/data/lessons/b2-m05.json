@@ -1,5 +1,5 @@
 {
- "id": "b2-m05",
+ "module": "b2-m05",
  "lessons": [
   {
    "id": "b2-m05-l1",
@@ -67,6 +67,11 @@
      "pl": "",
      "ex": "Die Spannung entsteht durch die kurzen Sätze.",
      "exAr": "ينشأ التشويق من الجمل القصيرة."
+    },
+    {
+     "de": "die Party",
+     "ar": "الحفلة",
+     "pl": "die Partys"
     }
    ],
    "grammar": {

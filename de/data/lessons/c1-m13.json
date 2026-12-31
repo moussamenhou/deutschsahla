@@ -1,0 +1,561 @@
+{
+ "module": "c1-m13",
+ "lessons": [
+  {
+   "id": "c1-m13-l1",
+   "title": "روابط تحمل الحجة",
+   "de": "insofern, zumal, demzufolge",
+   "minutes": 20,
+   "goals": [
+    "تربط السبب والنتيجة والشرط بأدوات لا تُخلط",
+    "تفرق بين allerdings (تقييد) و demzufolge (نتيجة)",
+    "تعرف أي رابط يناسب النص المكتوب وأيها يبقى للكلام"
+   ],
+   "vocab": [
+    {
+     "de": "insofern",
+     "ar": "من هذه الناحية / بقدر ما",
+     "pl": "",
+     "ex": "Insofern ist die Kritik berechtigt, als die Frist zu kurz war.",
+     "exAr": "من هذه الناحية النقد مشروع، بقدر ما كانت المدة قصيرة."
+    },
+    {
+     "de": "zumal",
+     "ar": "خاصة أن",
+     "pl": "",
+     "ex": "Der Aufwand lohnt nicht, zumal die Nachfrage sinkt.",
+     "exAr": "الجهد لا يستحق، خاصة أن الطلب ينخفض."
+    },
+    {
+     "de": "demzufolge",
+     "ar": "وبناءً على ذلك",
+     "pl": "",
+     "ex": "Die Zahlen fehlen; demzufolge ist keine Bewertung möglich.",
+     "exAr": "الأرقام ناقصة؛ وبناءً على ذلك لا يمكن التقييم."
+    },
+    {
+     "de": "sofern",
+     "ar": "بشرط أن",
+     "pl": "",
+     "ex": "Sofern die Mittel reichen, beginnt das Projekt im Mai.",
+     "exAr": "بشرط أن تكفي الموارد، يبدأ المشروع في مايو."
+    },
+    {
+     "de": "hinsichtlich",
+     "ar": "بخصوص",
+     "pl": "",
+     "ex": "Hinsichtlich der Kosten gibt es noch Fragen.",
+     "exAr": "بخصوص الكلفة ما زالت هناك أسئلة."
+    },
+    {
+     "de": "nichtsdestotrotz",
+     "ar": "ومع ذلك (فصيحة)",
+     "pl": "",
+     "ex": "Die Lage ist schwierig; nichtsdestotrotz bleiben wir beim Plan.",
+     "exAr": "الوضع صعب؛ ومع ذلك نبقى على الخطة."
+    },
+    {
+     "de": "einerseits … andererseits",
+     "ar": "من جهة … ومن جهة أخرى",
+     "pl": "",
+     "ex": "Einerseits spart es Zeit, andererseits erhöht es das Risiko.",
+     "exAr": "من جهة يوفر الوقت، ومن جهة أخرى يرفع المخاطرة."
+    },
+    {
+     "de": "folglich",
+     "ar": "وبالتالي",
+     "pl": "",
+     "ex": "Die Frist war zu kurz; folglich fehlen Ergebnisse.",
+     "exAr": "كانت المدة قصيرة؛ وبالتالي تنقص النتائج."
+    },
+    {
+     "de": "und",
+     "ar": "و",
+     "pl": ""
+    },
+    {
+     "de": "aber",
+     "ar": "ولكن",
+     "pl": ""
+    },
+    {
+     "de": "weil",
+     "ar": "لأن",
+     "pl": ""
+    },
+    {
+     "de": "dass",
+     "ar": "بأن",
+     "pl": ""
+    },
+    {
+     "de": "wenn",
+     "ar": "إذا/متى",
+     "pl": ""
+    },
+    {
+     "de": "dann",
+     "ar": "ثم/إذن",
+     "pl": ""
+    },
+    {
+     "de": "auch",
+     "ar": "أيضاً",
+     "pl": ""
+    },
+    {
+     "de": "nicht",
+     "ar": "ليس",
+     "pl": ""
+    }
+   ],
+   "grammar": {
+    "title": "أربع وظائف لا تُخلط",
+    "body": "الخطأ الشائع في C1 ليس في الكلمة النادرة بل في الوظيفة: وضع رابط نتيجة مكان رابط تقييد يقلب المعنى. احفظ الوظيفة أولاً: السبب، النتيجة، التقييد، الشرط. وبعض هذه الروابط يبدأ الجملة ويقلب ترتيبها (sofern, insofern) وبعضها لا يقبل ذلك.",
+    "table": {
+     "cols": [
+      "الوظيفة",
+      "الروابط",
+      "أثرها على ترتيب الجملة"
+     ],
+     "rows": [
+      [
+       "السبب",
+       "zumal, da",
+       "جملة تابعة: الفعل في آخرها"
+      ],
+      [
+       "النتيجة",
+       "folglich, demzufolge",
+       "تأتي في أول الجملة ثم الفعل مباشرة"
+      ],
+      [
+       "التقييد",
+       "allerdings, nichtsdestotrotz",
+       "ظرف عادي: الفعل في المكان الثاني"
+      ],
+      [
+       "الشرط",
+       "sofern",
+       "جملة تابعة: الفعل في آخرها"
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Dozentin",
+     "de": "Ihr Absatz springt von der Ursache direkt zur Bewertung. Was fehlt?",
+     "ar": "فقرتك تقفز من السبب إلى التقييم مباشرة. ما الناقص؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Die Zwischenstufe: die Folge.",
+     "ar": "المرحلة الوسطى: النتيجة."
+    },
+    {
+     "who": "Dozentin",
+     "de": "Genau. Formulieren Sie sie mit demzufolge.",
+     "ar": "بالضبط. صِغها باستعمال demzufolge."
+    },
+    {
+     "who": "Youssef",
+     "de": "Die Daten wurden nur teilweise erhoben; demzufolge lässt sich die Frage nicht abschließend beantworten.",
+     "ar": "جُمعت البيانات جزئياً فقط؛ وبناءً على ذلك لا يمكن الإجابة عن السؤال نهائياً."
+    },
+    {
+     "who": "Dozentin",
+     "de": "Besser. Und wenn Sie die Gegenposition einbauen wollen?",
+     "ar": "أفضل. وإن أردت إدخال الموقف المقابل؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Allerdings wäre zu prüfen, ob die fehlenden Daten das Ergebnis verzerren.",
+     "ar": "لكن يجب التحقق مما إذا كانت البيانات الناقصة تشوّه النتيجة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Die Frist war zu kurz; ___ fehlen Ergebnisse.“ (نتيجة)",
+     "opts": [
+      "folglich",
+      "zumal",
+      "allerdings"
+     ],
+     "a": 0,
+     "why": "folglich تنقل إلى النتيجة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Aufwand lohnt nicht, ___ die Nachfrage sinkt.“ (سبب إضافي)",
+     "opts": [
+      "zumal",
+      "demzufolge",
+      "sofern"
+     ],
+     "a": 0,
+     "why": "zumal تضيف سبباً يقوّي الحكم."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ die Mittel reichen, beginnt das Projekt im Mai.“",
+     "opts": [
+      "Sofern",
+      "Insofern",
+      "Demzufolge"
+     ],
+     "a": 0,
+     "why": "sofern = بشرط أن، وتفتح جملة تابعة."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ der Kosten gibt es noch Fragen.“",
+     "opts": [
+      "Hinsichtlich",
+      "Folglich",
+      "Zumal"
+     ],
+     "a": 0,
+     "why": "hinsichtlich + المضاف إليه = بخصوص."
+    },
+    {
+     "type": "mcq",
+     "q": "أي رابط يقيّد الحكم ولا ينقله إلى نتيجة؟",
+     "opts": [
+      "allerdings",
+      "demzufolge",
+      "folglich"
+     ],
+     "a": 0,
+     "why": "allerdings تقيّد؛ والاثنان الآخران ينقلان إلى نتيجة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Einerseits spart es Zeit, ___ erhöht es das Risiko.“",
+     "opts": [
+      "andererseits",
+      "demzufolge",
+      "zumal"
+     ],
+     "a": 0,
+     "why": "الزوج الثابت: einerseits … andererseits."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Die Lage ist schwierig; ___ bleiben wir beim Plan.“",
+     "opts": [
+      "nichtsdestotrotz",
+      "folglich",
+      "sofern"
+     ],
+     "a": 0,
+     "why": "nichtsdestotrotz = ومع ذلك."
+    },
+    {
+     "type": "mcq",
+     "q": "أي رابط يبدأ جملة تابعة ويضع الفعل في آخرها؟",
+     "opts": [
+      "sofern",
+      "folglich",
+      "allerdings"
+     ],
+     "a": 0,
+     "why": "sofern من روابط الجملة التابعة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Insofern ist die Kritik berechtigt, ___ die Frist zu kurz war.“",
+     "opts": [
+      "als",
+      "dass",
+      "weil"
+     ],
+     "a": 0,
+     "why": "الصيغة الثابتة: insofern …, als …"
+    }
+   ],
+   "theme": "science"
+  },
+  {
+   "id": "c1-m13-l2",
+   "title": "التحفّظ: درجة الجزم",
+   "de": "Es deutet darauf hin, dass …",
+   "minutes": 19,
+   "goals": [
+    "تخفف الدعوى بحسب قوة الدليل",
+    "تفرق بين vermutlich و offenbar و erwiesen",
+    "تعترف بحدود ما تقوله بدل أن تبالغ"
+   ],
+   "vocab": [
+    {
+     "de": "vermutlich",
+     "ar": "على الأرجح",
+     "pl": "",
+     "ex": "Die Ursache ist vermutlich ein Messfehler.",
+     "exAr": "السبب على الأرجح خطأ في القياس."
+    },
+    {
+     "de": "offenbar",
+     "ar": "على ما يبدو",
+     "pl": "",
+     "ex": "Offenbar wurde die Frist nicht geprüft.",
+     "exAr": "على ما يبدو لم تُفحص المدة."
+    },
+    {
+     "de": "es deutet darauf hin",
+     "ar": "هذا يشير إلى",
+     "pl": "",
+     "ex": "Es deutet darauf hin, dass die Daten unvollständig sind.",
+     "exAr": "هذا يشير إلى أن البيانات غير كاملة."
+    },
+    {
+     "de": "tendenziell",
+     "ar": "من حيث الاتجاه العام",
+     "pl": "",
+     "ex": "Die Zahlen steigen tendenziell, schwanken aber stark.",
+     "exAr": "الأرقام ترتفع من حيث الاتجاه العام، لكنها تتقلب بشدة."
+    },
+    {
+     "de": "keineswegs",
+     "ar": "ليس بأي حال",
+     "pl": "",
+     "ex": "Das ist keineswegs bewiesen.",
+     "exAr": "هذا ليس مُثبتاً بأي حال."
+    },
+    {
+     "de": "durchaus",
+     "ar": "إلى حد كبير / فعلاً",
+     "pl": "",
+     "ex": "Die Kritik ist durchaus berechtigt.",
+     "exAr": "النقد مشروع فعلاً."
+    },
+    {
+     "de": "möglicherweise",
+     "ar": "من الممكن أن",
+     "pl": "",
+     "ex": "Möglicherweise fehlt ein Teil der Daten.",
+     "exAr": "من الممكن أن جزءاً من البيانات ناقص."
+    },
+    {
+     "de": "in gewissem Maße",
+     "ar": "إلى حد ما",
+     "pl": "",
+     "ex": "Das trifft in gewissem Maße zu.",
+     "exAr": "هذا صحيح إلى حد ما."
+    },
+    {
+     "de": "oder",
+     "ar": "أو",
+     "pl": ""
+    },
+    {
+     "de": "denn",
+     "ar": "لأن",
+     "pl": ""
+    },
+    {
+     "de": "kein",
+     "ar": "لا (نفي)",
+     "pl": ""
+    },
+    {
+     "de": "sehr",
+     "ar": "جداً",
+     "pl": ""
+    },
+    {
+     "de": "immer",
+     "ar": "دائما",
+     "pl": ""
+    },
+    {
+     "de": "oft",
+     "ar": "كثيراً (مرات)",
+     "pl": ""
+    },
+    {
+     "de": "manchmal",
+     "ar": "أحياناً",
+     "pl": ""
+    },
+    {
+     "de": "nie",
+     "ar": "أبداً",
+     "pl": ""
+    }
+   ],
+   "grammar": {
+    "title": "سلم الجزم",
+    "body": "الدعوى في النص الأكاديمي تُقاس بقوة الدليل: من «مُثبت» إلى «يشير إلى» إلى «ربما». الخطأ ليس في التحفظ بل في تجاوز الدليل. وإذا كان الدليل ضعيفاً وكتبت «bewiesen»، فأنت لا تُقنع بل تُفتضح.",
+    "table": {
+     "cols": [
+      "درجة الجزم",
+      "الصيغة",
+      "متى تُستعمل"
+     ],
+     "rows": [
+      [
+       "مُثبت",
+       "Es ist erwiesen, dass …",
+       "حين يوجد دليل قاطع"
+      ],
+      [
+       "يشير",
+       "Es deutet darauf hin, dass …",
+       "دليل جزئي أو غير مباشر"
+      ],
+      [
+       "محتمل",
+       "Vermutlich / möglicherweise …",
+       "استنتاج بلا دليل مباشر"
+      ],
+      [
+       "حدّي",
+       "In gewissem Maße / tendenziell …",
+       "حين يصح الأمر في بعض الحالات فقط"
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Betreuer",
+     "de": "Sie schreiben: „Die Maßnahme hat nicht funktioniert.“ Woher wissen Sie das?",
+     "ar": "تكتب: «الإجراء لم ينجح». من أين تعرف ذلك؟"
+    },
+    {
+     "who": "Samira",
+     "de": "Aus zwei Gesprächen. Das ist zu wenig für diese Formulierung.",
+     "ar": "من مقابلتين. هذا قليل جداً لهذه الصيغة."
+    },
+    {
+     "who": "Betreuer",
+     "de": "Also?",
+     "ar": "إذن؟"
+    },
+    {
+     "who": "Samira",
+     "de": "Es deutet darauf hin, dass die Maßnahme in den ersten Monaten wenig bewirkt hat, zumal die Teilnehmerzahl gesunken ist.",
+     "ar": "هذا يشير إلى أن الإجراء أحدث أثراً ضعيفاً في الأشهر الأولى، خاصة أن عدد المشاركين انخفض."
+    },
+    {
+     "who": "Betreuer",
+     "de": "Besser. Und die Gegenposition?",
+     "ar": "أفضل. والموقف المقابل؟"
+    },
+    {
+     "who": "Samira",
+     "de": "Die Kritik ist durchaus berechtigt, allerdings fehlen Daten aus dem zweiten Halbjahr; insofern bleibt die Aussage vorläufig.",
+     "ar": "النقد مشروع فعلاً، لكن بيانات النصف الثاني ناقصة؛ ومن هذه الناحية يبقى الحكم مؤقتاً."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "أي صيغة تناسب دليلاً جزئياً؟",
+     "opts": [
+      "Es deutet darauf hin, dass …",
+      "Es ist erwiesen, dass …",
+      "Es steht fest, dass …"
+     ],
+     "a": 0,
+     "why": "الدليل الجزئي يحتاج «يشير إلى»."
+    },
+    {
+     "type": "mcq",
+     "q": "„Das ist ___ bewiesen.“ (نفي قوي)",
+     "opts": [
+      "keineswegs",
+      "durchaus",
+      "tendenziell"
+     ],
+     "a": 0,
+     "why": "keineswegs = ليس بأي حال."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die Kritik ist ___ berechtigt.“ (إقرار)",
+     "opts": [
+      "durchaus",
+      "keineswegs",
+      "möglicherweise"
+     ],
+     "a": 0,
+     "why": "durchaus تُقرّ بقوة معتدلة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Das trifft in gewissem ___ zu.“",
+     "opts": [
+      "Maße",
+      "Maß",
+      "Masse"
+     ],
+     "a": 0,
+     "why": "الصيغة الثابتة: in gewissem Maße."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die Zahlen steigen ___, schwanken aber stark.“",
+     "opts": [
+      "tendenziell",
+      "erwiesen",
+      "keineswegs"
+     ],
+     "a": 0,
+     "why": "tendenziell = في الاتجاه العام، مع تقلب."
+    },
+    {
+     "type": "mcq",
+     "q": "ما الخطأ الأكبر في نص أكاديمي؟",
+     "opts": [
+      "دعوى أقوى من دليلها",
+      "التحفظ الزائد",
+      "الاستشهاد بمصدر"
+     ],
+     "a": 0,
+     "why": "تجاوز الدليل يُسقط النص كله، لا يزيده قوة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„___ fehlt ein Teil der Daten.“ (احتمال)",
+     "opts": [
+      "Möglicherweise",
+      "Erwiesen",
+      "Keineswegs"
+     ],
+     "a": 0,
+     "why": "möglicherweise تعبّر عن الاحتمال."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ wurde die Frist nicht geprüft.“ (على ما يبدو)",
+     "opts": [
+      "Offenbar",
+      "Erwiesen",
+      "Zweifellos"
+     ],
+     "a": 0,
+     "why": "offenbar = على ما يبدو من القرائن."
+    },
+    {
+     "type": "mcq",
+     "q": "أي جملة تحترم حدود الدليل؟",
+     "opts": [
+      "Es deutet darauf hin, dass die Maßnahme wenig bewirkt hat.",
+      "Die Maßnahme ist gescheitert.",
+      "Alle wissen, dass es nicht funktioniert."
+     ],
+     "a": 0,
+     "why": "الصيغة الأولى تقول ما يحتمله الدليل فقط."
+    }
+   ],
+   "theme": "conn"
+  }
+ ]
+}

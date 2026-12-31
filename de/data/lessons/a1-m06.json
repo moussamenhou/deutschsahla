@@ -1,5 +1,5 @@
 {
- "id": "a1-m06",
+ "module": "a1-m06",
  "lessons": [
   {
    "id": "a1-m06-l1",
@@ -67,6 +67,31 @@
      "pl": "die Tüten",
      "ex": "Möchten Sie eine Tüte?",
      "exAr": "هل تريد كيساً؟"
+    },
+    {
+     "de": "die Jacke",
+     "ar": "السترة",
+     "pl": "die Jacken"
+    },
+    {
+     "de": "der Schuh",
+     "ar": "الحذاء",
+     "pl": "die Schuhe"
+    },
+    {
+     "de": "die Mütze",
+     "ar": "القبعة",
+     "pl": "die Mützen"
+    },
+    {
+     "de": "das T-Shirt",
+     "ar": "التي شيرت",
+     "pl": "die T-Shirts"
+    },
+    {
+     "de": "die Farbe",
+     "ar": "اللون",
+     "pl": "die Farben"
     }
    ],
    "grammar": {
@@ -301,6 +326,16 @@
      "pl": "",
      "ex": "Kann ich es umtauschen?",
      "exAr": "هل يمكنني تبديله؟"
+    },
+    {
+     "de": "der Mantel",
+     "ar": "المعطف",
+     "pl": "die Mäntel"
+    },
+    {
+     "de": "der Pullover",
+     "ar": "الكنزة",
+     "pl": "die Pullover"
     }
    ],
    "grammar": {

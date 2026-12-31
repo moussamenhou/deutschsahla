@@ -1,5 +1,5 @@
 {
- "id": "a2-m02",
+ "module": "a2-m02",
  "lessons": [
   {
    "id": "a2-m02-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Wir ziehen im Juli um.",
      "exAr": "سننتقل في شهر يوليو."
+    },
+    {
+     "de": "das Haus",
+     "ar": "المنزل",
+     "pl": "die Häuser"
+    },
+    {
+     "de": "das Schlafzimmer",
+     "ar": "غرفة النوم",
+     "pl": "die Schlafzimmer"
+    },
+    {
+     "de": "das Bett",
+     "ar": "السرير",
+     "pl": "die Betten"
+    },
+    {
+     "de": "die Tür",
+     "ar": "الباب",
+     "pl": "die Türen"
+    },
+    {
+     "de": "das Fenster",
+     "ar": "النافذة",
+     "pl": "die Fenster"
+    },
+    {
+     "de": "die Treppe",
+     "ar": "الدرج",
+     "pl": "die Treppen"
+    },
+    {
+     "de": "der Aufzug",
+     "ar": "المصعد",
+     "pl": "die Aufzüge"
+    },
+    {
+     "de": "der Schlüssel",
+     "ar": "المفتاح",
+     "pl": "die Schlüssel"
     }
    ],
    "grammar": {
@@ -301,6 +341,46 @@
      "pl": "",
      "ex": "Ich beschwere mich beim Vermieter.",
      "exAr": "أشكو عند المالك."
+    },
+    {
+     "de": "der Tisch",
+     "ar": "الطاولة",
+     "pl": "die Tische"
+    },
+    {
+     "de": "der Stuhl",
+     "ar": "الكرسي",
+     "pl": "die Stühle"
+    },
+    {
+     "de": "der Ofen",
+     "ar": "الفرن",
+     "pl": "die Öfen"
+    },
+    {
+     "de": "das Wohnzimmer",
+     "ar": "غرفة المعيشة",
+     "pl": "die Wohnzimmer"
+    },
+    {
+     "de": "das Licht",
+     "ar": "الضوء",
+     "pl": "die Lichter"
+    },
+    {
+     "de": "die Pflanze",
+     "ar": "النبتة",
+     "pl": "die Pflanzen"
+    },
+    {
+     "de": "das Regal",
+     "ar": "الرف",
+     "pl": "die Regale"
+    },
+    {
+     "de": "der Staub",
+     "ar": "الغبار",
+     "pl": ""
     }
    ],
    "grammar": {

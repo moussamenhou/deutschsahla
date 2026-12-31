@@ -11,6 +11,26 @@ export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.t
 /* Arabic counts change the noun: 1 (one), 2 (two), 3-10 (few), 11+ (many).
    A card that says «9 مفردة» is simply wrong to an Arabic reader, so every
    dynamic count on the site goes through this. */
+/* the nouns that follow a count on this site. Every one of them changes form at
+   2 and again at 11, so a hand-built «8 كلمة» is a bug wherever it appears. */
+export const NOUN={
+  word:{one:'كلمة',two:'كلمتان',few:'كلمات',many:'كلمة'},
+  lesson:{one:'درس',two:'درسان',few:'دروس',many:'درس'},
+  module:{one:'وحدة',two:'وحدتان',few:'وحدات',many:'وحدة'},
+  exercise:{one:'تمرين',two:'تمرينان',few:'تمارين',many:'تمرين'},
+  question:{one:'سؤال',two:'سؤالان',few:'أسئلة',many:'سؤالاً'},
+  sentence:{one:'جملة',two:'جملتان',few:'جمل',many:'جملة'},
+  minute:{one:'دقيقة',two:'دقيقتان',few:'دقائق',many:'دقيقة'},
+  hour:{one:'ساعة',two:'ساعتان',few:'ساعات',many:'ساعة'},
+  point:{one:'نقطة',two:'نقطتان',few:'نقاط',many:'نقطة'},
+  card:{one:'بطاقة',two:'بطاقتان',few:'بطاقات',many:'بطاقة'},
+  attempt:{one:'محاولة',two:'محاولتان',few:'محاولات',many:'محاولة'},
+  text:{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'},
+  task:{one:'مهمة',two:'مهمتان',few:'مهام',many:'مهمة'},
+  item:{one:'عنصر',two:'عنصران',few:'عناصر',many:'عنصراً'},
+  term:{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'}
+};
+export const arN=(n,key)=>arCount(n,NOUN[key]||NOUN.word);
 export function arCount(n,{one,two,few,many}){
   const v=Math.abs(Math.round(Number(n)||0));
   if(v===1)return one;

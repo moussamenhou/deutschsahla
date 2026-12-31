@@ -1,5 +1,5 @@
 {
- "id": "b2-m08",
+ "module": "b2-m08",
  "lessons": [
   {
    "id": "b2-m08-l1",
@@ -67,6 +67,11 @@
      "pl": "die Textstellen",
      "ex": "Markiere die Textstelle, die deine Antwort belegt.",
      "exAr": "علّم على المقطع الذي يدعم جوابك."
+    },
+    {
+     "de": "der Punkt",
+     "ar": "النقطة",
+     "pl": "die Punkte"
     }
    ],
    "grammar": {

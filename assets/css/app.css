@@ -372,6 +372,17 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .list-plain{display:grid;gap:.6rem}
 .list-plain li{display:flex;gap:.65rem;font-size:.89rem;color:var(--ink-2);line-height:1.75}
 .list-plain li .ic{flex:none;width:18px;color:var(--gold);font-weight:700}
+/* the honesty card on #/exam: three short lines, the long form behind one tap */
+.ex-honest{margin-bottom:var(--sp-4);padding:.7rem .85rem;border-color:rgba(216,166,43,.4)}
+.ex-honest-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.ex-honest-top b{font-size:.9rem}
+.ex-more{background:none;border:1px solid var(--line-2);border-radius:999px;padding:.2rem .6rem;
+  font:inherit;font-size:.72rem;color:var(--gold);cursor:pointer}
+.ex-honest-lines{list-style:none;margin:.35rem 0 0;padding:0;display:grid;gap:.2rem}
+.ex-honest-lines li{font-size:.78rem;line-height:1.6;color:var(--muted);position:relative;padding-inline-start:.8rem}
+.ex-honest-lines li::before{content:'•';position:absolute;inset-inline-start:0;color:var(--gold)}
+.ex-honest-full{margin-top:.5rem;border-top:1px solid var(--line-2);padding-top:.5rem}
+.ex-honest-full p{margin:.4rem 0;font-size:.78rem;line-height:1.7;color:var(--muted)}
 /* the exam page's way into the trainer: same words as before, but a quiet card
    instead of a navy slab that outweighed every paper under it */
 .ex-trainer-link{display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
@@ -864,3 +875,22 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
    It keeps its shape so the four stay a row of four, and says why it is off. */
 .secx-card.is-off{cursor:default;opacity:.62;border-style:dashed}
 .secx-card.is-off .secx-go{color:var(--muted)}
+
+/* the exam shelf on a small phone: the first paper has to be on the first screen,
+   so the three cards above it lose padding and line-height rather than words */
+@media (max-width:380px){
+  .ex-trainer-link{padding:.55rem .65rem;gap:.4rem;margin-bottom:var(--sp-3)}
+  .ex-trainer-link b{font-size:.86rem}
+  .ex-trainer-link p{font-size:.76rem;line-height:1.5;margin-top:.1rem}
+  .ex-trainer-link .btn{padding:.3rem .6rem;font-size:.74rem}
+  .ex-honest{padding:.5rem .65rem;margin-bottom:var(--sp-3)}
+  .ex-honest-top b{font-size:.82rem}
+  .ex-honest-lines li{font-size:.71rem;line-height:1.45}
+  .ex-more{font-size:.66rem;padding:.15rem .5rem}
+  .ex-honest + .exam-grid{margin-top:0}
+  .page-head .lead{font-size:.85rem;line-height:1.65}
+}
+
+/* the exam subtitle keeps its own case: the brand writes itself lowercase (telc),
+   and uppercasing the whole line made it TELC */
+.ex-sub{text-transform:none;letter-spacing:.02em;font-size:.72rem}

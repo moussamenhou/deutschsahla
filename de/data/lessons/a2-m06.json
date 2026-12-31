@@ -1,5 +1,5 @@
 {
- "id": "a2-m06",
+ "module": "a2-m06",
  "lessons": [
   {
    "id": "a2-m06-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Danach sind wir nach Hause gefahren.",
      "exAr": "من بعد مشينا للدار."
+    },
+    {
+     "de": "die Woche",
+     "ar": "الأسبوع",
+     "pl": "die Wochen"
+    },
+    {
+     "de": "der Monat",
+     "ar": "الشهر",
+     "pl": "die Monate"
+    },
+    {
+     "de": "der Montag",
+     "ar": "الاثنين",
+     "pl": "die Montage"
+    },
+    {
+     "de": "der Dienstag",
+     "ar": "الثلاثاء",
+     "pl": "die Dienstage"
+    },
+    {
+     "de": "der Samstag",
+     "ar": "السبت",
+     "pl": "die Samstage"
+    },
+    {
+     "de": "der Sonntag",
+     "ar": "الأحد",
+     "pl": "die Sonntage"
+    },
+    {
+     "de": "der Dezember",
+     "ar": "ديسمبر",
+     "pl": "die Dezember"
+    },
+    {
+     "de": "der Juli",
+     "ar": "يوليو",
+     "pl": "die Juli"
     }
    ],
    "grammar": {
@@ -306,6 +346,26 @@
      "pl": "die Spielplätze",
      "ex": "Es gab einen großen Spielplatz.",
      "exAr": "كان هناك ملعب كبير."
+    },
+    {
+     "de": "jetzt",
+     "ar": "الآن",
+     "pl": ""
+    },
+    {
+     "de": "bald",
+     "ar": "قريباً",
+     "pl": ""
+    },
+    {
+     "de": "der August",
+     "ar": "أغسطس",
+     "pl": "die August"
+    },
+    {
+     "de": "der Nachmittag",
+     "ar": "بعد الظهر",
+     "pl": "die Nachmittage"
     }
    ],
    "grammar": {

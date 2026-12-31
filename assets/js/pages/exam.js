@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -70,7 +70,7 @@ export async function examIndex(){
   const have=new Set((e.exams||[]).map(x=>x.level));
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
-  return shell(`<div class="page">
+  const html=shell(`<div class="page">
     <a class="ex-trainer-link" href="#/trainer">
       <div style="min-width:0"><b>تدريب على جزء واحد</b>
       <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p></div>
@@ -79,30 +79,38 @@ export async function examIndex(){
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
-    <div class="card card-pad" style="margin-bottom:var(--sp-5);border-color:rgba(216,166,43,.4)">
-      <div class="h4">ما هذه الصفحة وما ليست</div>
-      <ul class="list-plain" style="margin-top:.45rem">
-        <li><span class="ic">•</span><span>هذه نماذج كتبناها بأنفسنا على بنية امتحانات telc: الأجزاء، والوقت، والنقاط. وليست أوراق امتحان رسمية، ولا تُشترى من telc ولا تُنسب إليها.</span></li>
-        <li><span class="ic">•</span><span>لا شهادة هنا: النتيجة رقم لك وحدك في متصفحك، ولا مصحح بشري يراها، ولا جهة تعتمدها.</span></li>
-        <li><span class="ic">•</span><span>الأجزاء الموضوعية (السمع، القراءة، القواعد) تُصحَّح آلياً بنقاط. والكتابة والمحادثة لا يُعطى لهما رقم، لأن إعطاء رقم بلا مصحح كذب.</span></li>
+    <div class="card ex-honest">
+      <div class="ex-honest-top">
+        <b>ما هذه الصفحة وما ليست</b>
+        <button class="ex-more" id="ex-more" aria-expanded="false" aria-controls="ex-honest-full">المزيد</button>
+      </div>
+      <ul class="ex-honest-lines">
+        <li>نماذج كتبناها بأنفسنا على بنية telc، وليست أوراقاً رسمية ولا تُنسب إليها.</li>
+        <li>لا شهادة هنا: النتيجة لك وحدك في متصفحك، ولا جهة تعتمدها.</li>
+        <li>الموضوعي يُصحَّح بنقاط، والكتابة والمحادثة بلا رقم.</li>
       </ul>
+      <div class="ex-honest-full" id="ex-honest-full" hidden>
+        <p>هذه نماذج كتبناها بأنفسنا على بنية امتحانات telc: الأجزاء، والوقت، والنقاط. وليست أوراق امتحان رسمية، ولا تُشترى من telc ولا تُنسب إليها.</p>
+        <p>لا شهادة هنا: النتيجة رقم لك وحدك في متصفحك، ولا مصحح بشري يراها، ولا جهة تعتمدها.</p>
+        <p>الأجزاء الموضوعية (السمع، القراءة، القواعد) تُصحَّح آلياً بنقاط. والكتابة والمحادثة لا يُعطى لهما رقم، لأن إعطاء رقم بلا مصحح كذب.</p>
+      </div>
     </div>
     <div class="exam-grid">
       ${e.exams.map(x=>{
         const r=done[x.id];
         return `<div class="exam-card ready">
           <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
-            <div style="min-width:0"><div class="h3">${titleHtml(x.title)}</div><div class="tag" style="margin-top:.15rem">${esc(x.sub)}</div></div>
+            <div style="min-width:0"><div class="h3">${titleHtml(x.title)}</div><div class="tag ex-sub" style="margin-top:.15rem">${esc(x.sub)}</div></div>
             ${r?`<span class="chip ${r.pct>=60?'chip-ok':''}">آخر نتيجة ${r.pct}%</span>`:'<span class="chip chip-gold">جديد</span>'}
           </div>
           <p class="small" style="margin:.2rem 0 0;max-width:66ch">${mix(esc(x.desc))}</p>
           <div class="exam-meta">
-            <span class="chip">${x.duration} دقيقة</span>
-            <span class="chip">${x.items} سؤال موضوعي</span>
-            ${x.total?`<span class="chip">${x.total} نقطة · النجاح ${x.pass}</span>`:''}
+            <span class="chip">${x.duration} ${arN(x.duration,'minute')}</span>
+            <span class="chip">${x.items} ${arN(x.items,'question')} موضوعي</span>
+            ${x.total?`<span class="chip">${x.total} ${arN(x.total,'point')} · النجاح ${x.pass}</span>`:''}
           </div>
           <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span>
-            ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} سؤالاً من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
+            ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} ${arN(c.objective,'question')}اً من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
           </div>
           <div class="tiny" style="margin-top:.3rem">الأجزاء وأوقاتها: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
           <div class="row" style="gap:.5rem;padding-top:.85rem;border-top:1px solid var(--line-2);margin-top:auto">
@@ -116,6 +124,20 @@ export async function examIndex(){
     ${histCard(e.exams)}
     <p class="tiny" style="margin-top:var(--sp-5)">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
+  /* the honesty card keeps its three lines and puts the long form behind one tap,
+     so the first paper is on the first screen instead of below the fold */
+  return {html,mount:(el)=>{
+    const btn=el.querySelector('#ex-more'), full=el.querySelector('#ex-honest-full');
+    if(!btn||!full)return;
+    const short=el.querySelector('.ex-honest-lines');
+    btn.addEventListener('click',()=>{
+      const open=full.hidden;
+      full.hidden=!open;
+      if(short) short.hidden=open;      /* one or the other, never both */
+      btn.setAttribute('aria-expanded',String(open));
+      btn.textContent=open?'أقل':'المزيد';
+    });
+  }};
 }
 
 export async function examRun(id){
@@ -126,7 +148,7 @@ export async function examRun(id){
   const html=shell(`
   <div class="page page-narrow">
     <div class="crumb"><a href="#/exam">الامتحانات</a><span class="sep">/</span><span>${titleHtml(ex.title)}</span></div>
-    ${(()=>{const c=ex.content||null;if(!c)return '';return `<div class="ex-prov">${c.fromTrainer?`هذه الورقة ${c.objective} سؤالاً موضوعياً، ${c.fromTrainer} منها مأخوذة من بنك التدريب في الموقع و${c.fresh?`${c.fresh} جديدة`:'لا سؤال جديد فيها'}. أبقيناها كاملة بدل أن نقصّها، لتكون أقرب إلى ورقة حقيقية في الحجم والوقت — والأسئلة كلها من كتابتنا وليست من telc.`:`هذه الورقة ${c.objective} سؤالاً موضوعياً، كلها مكتوبة لهذه الورقة ولا تظهر في بنك التدريب.`}</div>`;})()}
+    ${(()=>{const c=ex.content||null;if(!c)return '';return `<div class="ex-prov">${c.fromTrainer?`هذه الورقة ${c.objective} ${arN(c.objective,'question')}اً موضوعياً، ${c.fromTrainer} منها مأخوذة من بنك التدريب في الموقع و${c.fresh?`${c.fresh} جديدة`:'لا سؤال جديد فيها'}. أبقيناها كاملة بدل أن نقصّها، لتكون أقرب إلى ورقة حقيقية في الحجم والوقت. والأسئلة كلها من كتابتنا وليست من telc.`:`هذه الورقة ${c.objective} ${arN(c.objective,'question')}اً موضوعياً، كلها مكتوبة لهذه الورقة ولا تظهر في بنك التدريب.`}</div>`;})()}
     <div class="exam-run-head"><div class="wrap" style="max-width:none">
       <div style="flex:1"><div class="tiny" style="color:rgba(245,241,230,.6)" id="partName">${esc(ex.parts[0].name)}</div>
       <div class="bar" style="background:rgba(245,241,230,.15);margin-top:.35rem"><i id="pbar" style="width:0%"></i></div>
@@ -172,8 +194,8 @@ function mountExam(el,ex,run){
     el.querySelectorAll('#pnav button').forEach((b,i)=>{b.classList.toggle('on',i===cur);});
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
-    let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} نقطة</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} دقيقة لهذا الجزء`:''}</p>`;
+    let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} ${arN(p.points,'point')}</span>`:''}</div>
+      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} ${arN(p.minutes,'minute')} لهذا الجزء`:''}</p>`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
     }
@@ -191,7 +213,7 @@ function mountExam(el,ex,run){
     }else if(p.type==='write'||p.type==='speak'){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">هذا الجزء لا يُصحَّح آلياً ولا يراه مصحح بشري: تقارنه بنموذج الجواب بنفسك.</div>`;
       h+=p.tasks.map(t=>`<div class="q-block">
-        <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} نقطة</span>`:''}</div>
+        <div class="row-between"><div class="h4">${esc(t.title)}</div>${t.points?`<span class="chip">${t.points} ${arN(t.points,'point')}</span>`:''}</div>
         <p class="small">${mix(esc(t.prompt))}</p>
         ${p.type==='write'?`<textarea class="input" dir="ltr" data-write="${t.id}" placeholder="اكتب هنا…" ${isLocked?'disabled':''}>${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
@@ -221,7 +243,7 @@ function mountExam(el,ex,run){
   el.querySelector('#next').addEventListener('click',()=>{if(cur<ex.parts.length-1){cur++;draw();window.scrollTo({top:120,behavior:'smooth'});}});
   el.querySelector('#submit').addEventListener('click',()=>{
     const un=totalQ-answeredCount();
-    if(un>0&&!confirm(`بقي ${un} سؤال بلا جواب. هل تريد التسليم؟`))return;
+    if(un>0&&!confirm(`بقي ${un} ${arN(un,'question')} بلا جواب. هل تريد التسليم؟`))return;
     finish(ex,answers,[...locked],partEnds);
   });
   const lockPart=i=>{
@@ -309,10 +331,10 @@ export async function examResult(id){
     <div class="result-hero">
       <div class="ar-kicker" style="color:rgba(245,241,230,.6)">${titleHtml(ex.title)}</div>
       <div class="big">${rec.points!=null?rec.points:rec.pct}<small>${rec.points!=null?'/'+(rec.pointsMax||0):'%'}</small></div>
-      <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} نقطة`:''}</p>
+      <p style="color:rgba(247,244,236,.94);margin:.4rem 0 0">${rec.right} من ${rec.max} جواب صحيح في الأجزاء الموضوعية${rec.passMark!=null?` · النجاح في هذا الجزء ${rec.passMark} ${arN(rec.passMark,'point')}`:''}</p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
         ${rec.passed!=null?`<span class="chip ${rec.passed?'chip-ok':''}">${rec.passed?'ناجح في الأجزاء الموضوعية':'لم تصل بعد إلى معدل النجاح'}</span>`:''}
-        ${rec.telcTotal?`<span class="chip">مقياس النموذج كله (بالكتابة والمحادثة): ${rec.telcTotal} نقطة · العتبة ${rec.telcPass} — وليس حكماً على محاولتك</span>`:''}
+        ${rec.telcTotal?`<span class="chip">مقياس النموذج كله (بالكتابة والمحادثة): ${rec.telcTotal} ${arN(rec.telcTotal,'point')} · العتبة ${rec.telcPass} — وليس حكماً على محاولتك</span>`:''}
         <span class="chip">${esc(rec.at)}</span>
       </div>
     </div>

@@ -1,5 +1,5 @@
 {
- "id": "b1-m03",
+ "module": "b1-m03",
  "lessons": [
   {
    "id": "b1-m03-l1",
@@ -67,6 +67,16 @@
      "pl": "die Nebenwirkungen",
      "ex": "Diese Tabletten haben wenige Nebenwirkungen.",
      "exAr": "لهذه الحبوب أعراض جانبية قليلة."
+    },
+    {
+     "de": "die Ärztin",
+     "ar": "الطبيبة",
+     "pl": "die Ärztinnen"
+    },
+    {
+     "de": "das Krankenhaus",
+     "ar": "المستشفى",
+     "pl": "die Krankenhäuser"
     }
    ],
    "grammar": {
@@ -315,6 +325,16 @@
      "pl": "",
      "ex": "Zu viel Stress macht krank.",
      "exAr": "التوتر الزائد يسبب المرض."
+    },
+    {
+     "de": "die Erkältung",
+     "ar": "الزكام",
+     "pl": "die Erkältungen"
+    },
+    {
+     "de": "die Müdigkeit",
+     "ar": "التعب",
+     "pl": ""
     }
    ],
    "grammar": {

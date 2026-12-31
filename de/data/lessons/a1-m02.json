@@ -1,5 +1,5 @@
 {
- "id": "a1-m02",
+ "module": "a1-m02",
  "lessons": [
   {
    "id": "a1-m02-l1",
@@ -67,6 +67,46 @@
      "pl": "die Millionen",
      "ex": "Köln hat eine Million Einwohner.",
      "exAr": "كولونيا فيها مليون ساكن."
+    },
+    {
+     "de": "zwei",
+     "ar": "اثنان",
+     "pl": ""
+    },
+    {
+     "de": "drei",
+     "ar": "ثلاثة",
+     "pl": ""
+    },
+    {
+     "de": "sechs",
+     "ar": "ستة",
+     "pl": ""
+    },
+    {
+     "de": "sieben",
+     "ar": "سبعة",
+     "pl": ""
+    },
+    {
+     "de": "acht",
+     "ar": "ثمانية",
+     "pl": ""
+    },
+    {
+     "de": "neun",
+     "ar": "تسعة",
+     "pl": ""
+    },
+    {
+     "de": "zehn",
+     "ar": "عشرة",
+     "pl": ""
+    },
+    {
+     "de": "zwölf",
+     "ar": "اثنا عشر",
+     "pl": ""
     }
    ],
    "grammar": {
@@ -318,6 +358,46 @@
      "pl": "",
      "ex": "Bitte kommen Sie pünktlich.",
      "exAr": "من فضلك تعال في الموعد."
+    },
+    {
+     "de": "vier",
+     "ar": "أربعة",
+     "pl": ""
+    },
+    {
+     "de": "fünf",
+     "ar": "خمسة",
+     "pl": ""
+    },
+    {
+     "de": "zwanzig",
+     "ar": "عشرين",
+     "pl": ""
+    },
+    {
+     "de": "vierzig",
+     "ar": "أربعين",
+     "pl": ""
+    },
+    {
+     "de": "sechzig",
+     "ar": "ستين",
+     "pl": ""
+    },
+    {
+     "de": "achtzig",
+     "ar": "ثمانون",
+     "pl": ""
+    },
+    {
+     "de": "neunzig",
+     "ar": "تسعين",
+     "pl": ""
+    },
+    {
+     "de": "dreiundzwanzig",
+     "ar": "ثلاثة وعشرون",
+     "pl": ""
     }
    ],
    "grammar": {

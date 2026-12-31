@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store} from '../core.js';
+import {ICON,esc,mix,store, arN} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
@@ -78,7 +78,7 @@ export default async function home(){
     <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
       <div class="dp-top">
         <div class="t">الوحدة 1 · الدرس 1<span>${esc(mod.titleDe||'A1')}</span></div>
-        <span class="chip">${les.minutes} دقيقة</span>
+        <span class="chip">${les.minutes} ${arN(les.minutes,'minute')}</span>
       </div>
       <div class="dp-sentence">
         <div class="say">
@@ -121,7 +121,7 @@ export default async function home(){
 
 <section class="sect sect-alt"><div class="wrap">
   <div class="sect-head rv"><div class="kicker">المسار</div><h2 class="h2">${lv.length} مستويات، من ${lv[0].name} إلى ${lv[lv.length-1].name}</h2>
-    <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
+    <p>${ready.length?`${lvNames(ready)} مفتوحة الآن بمحتوى مكتوب كامل.`:'لم نفتح أي مستوى بعد.'}${soon.length?` ${lvNames(soon)} ${arN(lvNames(soon),'module')}ها مبنية ودروسها تُضاف تدريجياً.`:''}</p></div>
   <div class="rv">
     ${levelCards(lv,homeProg)}
   </div>
@@ -140,7 +140,7 @@ export default async function home(){
       <div class="r"><button class="btn btn-sm btn-ghost" data-reveal="${i}">الترجمة</button></div>
     </div>`).join('')}
     <div class="row-between" style="margin-top:var(--sp-5);flex-wrap:wrap;gap:.6rem">
-      <span class="tiny">هذه ${demo.length} جمل من أصل <span data-st="lessons">${st.lessons}</span> درساً. والباقي في المسار.</span>
+      <span class="tiny">هذه ${demo.length} ${arN(demo.length,'sentence')} من أصل <span data-st="lessons">${st.lessons}</span> درساً. والباقي في المسار.</span>
       <a class="btn btn-sm btn-primary" href="#/lesson/a1-m01-l1">افتح الدرس كامل ${ICON.arrow}</a>
     </div>
   </div>
@@ -173,7 +173,7 @@ export default async function home(){
       <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، وليست من telc)</li>
     </ul></div>
     <div class="honest-card soon"><h3>${ICON.lock} ما زال غير جاهز</h3><ul>
-      ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} درساً مخططاً، والدروس تُضاف)</li>`:''}
+      ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} ${arN(soon.reduce((n,x)=>n+x.lessons,0),'lesson')}اً مخططاً، والدروس تُضاف)</li>`:''}
       <li>تصحيح الكتابة والمحادثة — الآن تقارن إجابتك بنموذج جواب</li>
       <li>تصحيح بشري من أستاذ</li>
       <li>جلسات مباشرة أسبوعية</li>
@@ -211,7 +211,7 @@ export default async function home(){
   <div class="sect-head rv"><div class="kicker">أسئلة</div><h2 class="h2">أسئلة يطرحها الناس</h2></div>
   <div class="faq rv">
     ${[
-      ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} درساً في ${ready.reduce((n,x)=>n+x.readyModules,0)} وحدة.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)} وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
+      ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} ${arN(ready.reduce((n,x)=>n+x.readyLessons,0),'lesson')}اً في ${ready.reduce((n,x)=>n+x.readyModules,0)} ${arN(ready.reduce((n,x)=>n+x.readyModules,0),'module')}.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)} ${arN(lvNames(soon),'module')}ها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
       ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها ألمانيتي هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
       ['هل يجب أن أدفع لأبدأ؟','لا. كل ما على الموقع مفتوح ومجاني: الدروس، القاموس، البطاقات، والامتحانات التجريبية. ولا يوجد اشتراك ولا محتوى مقفل.'],
       ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],

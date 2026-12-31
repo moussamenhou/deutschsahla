@@ -1,5 +1,5 @@
 {
- "id": "a2-m04",
+ "module": "a2-m04",
  "lessons": [
   {
    "id": "a2-m04-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Die Ankunft ist um achtzehn Uhr.",
      "exAr": "الوصول في السادسة مساءً."
+    },
+    {
+     "de": "die Straßenbahn",
+     "ar": "الترام",
+     "pl": "die Straßenbahnen"
+    },
+    {
+     "de": "das Flugzeug",
+     "ar": "الطائرة",
+     "pl": "die Flugzeuge"
+    },
+    {
+     "de": "der Flughafen",
+     "ar": "المطار",
+     "pl": "die Flughäfen"
+    },
+    {
+     "de": "das Hotel",
+     "ar": "الفندق",
+     "pl": "die Hotels"
+    },
+    {
+     "de": "der Weg",
+     "ar": "الطريق",
+     "pl": "die Wege"
+    },
+    {
+     "de": "der Pass",
+     "ar": "جواز السفر",
+     "pl": "die Pässe"
+    },
+    {
+     "de": "das Gepäck",
+     "ar": "الأمتعة",
+     "pl": ""
+    },
+    {
+     "de": "die Bahn",
+     "ar": "الترام / القطار",
+     "pl": "die Bahnen"
     }
    ],
    "grammar": {
@@ -301,6 +341,26 @@
      "pl": "die Fahrpläne",
      "ex": "Der Fahrplan hängt am Eingang.",
      "exAr": "جدول المواعيد معلق على الباب."
+    },
+    {
+     "de": "das Auto",
+     "ar": "السيارة",
+     "pl": "die Autos"
+    },
+    {
+     "de": "das Fahrrad",
+     "ar": "الدراجة",
+     "pl": "die Fahrräder"
+    },
+    {
+     "de": "die U-Bahn",
+     "ar": "المترو",
+     "pl": "die U-Bahnen"
+    },
+    {
+     "de": "der Flug",
+     "ar": "الرحلة (بالطائرة)",
+     "pl": "die Flüge"
     }
    ],
    "grammar": {

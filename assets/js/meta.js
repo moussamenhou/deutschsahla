@@ -5,6 +5,7 @@
    The URLs a crawler can index are the generated pages in /learn/ and /exam/ (see build/seo_pages.py).
 */
 import * as D from './data.js';
+import {arN} from './core.js';
 
 const SITE = 'https://moussamenhou.github.io/almaniti/';
 const HOME = SITE;
@@ -120,7 +121,7 @@ function apply({ title, desc, url }) {
 
 function levelLine(lv) {
   if (!lv) return '';
-  return ` ${lv.readyLessons || lv.lessons} درس ف${lv.modules} وحدة.`;
+  return ` ${lv.readyLessons || lv.lessons} ${arN(lv.readyLessons || lv.lessons,'lesson')} ف${lv.modules} ${arN(lv.modules,'module')}.`;
 }
 
 async function levelView(id) {

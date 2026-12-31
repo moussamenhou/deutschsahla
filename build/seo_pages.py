@@ -813,6 +813,14 @@ def stamp_sw(out_root):
             h.update(rel.encode())
             with open(p, 'rb') as f:
                 h.update(f.read())
+    # the course itself: a lesson file or the dictionary changes what a returning
+    # visitor sees, and both are cached on first open, so they move the stamp too
+    import glob as _glob
+    for pat in ('de/data/lessons/*.json', 'de/data/course.json', 'de/data/dict.json'):
+        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
+            h.update(os.path.basename(p).encode())
+            with open(p, 'rb') as f:
+                h.update(f.read())
     digest = h.hexdigest()[:10]
     path = os.path.join(out_root, 'sw.js')
     if not os.path.exists(path):

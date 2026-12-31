@@ -1,7 +1,7 @@
 /* Almaniti — الترجمة: من العربية إلى لغة الموقع، بجمل من حوار الدرس نفسه.
    التصحيح مطابقة مع الجملة كما كُتبت في الدرس (بعد تجاهل التشكيل وعلامات الوقف
    وحالة الأحرف)، وليس حكماً على صياغة حرة: لهذا يُعرض الجواب الصحيح دائماً. */
-import {ICON,esc,store,toast,addXp} from '../core.js';
+import {ICON,esc,store,toast,addXp, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {langAr, langIn} from '../data.js';
@@ -36,7 +36,7 @@ export default async function translatePage(lessonId){
       <a href="#/lesson/${esc(lessonId)}">${esc(les.title)}</a><span class="sep">/</span><span>ترجمة</span></div>
     <div class="page-head"><div class="kicker">ترجمة</div>
       <h1 class="h2">اكتب ${langAr()}</h1>
-      <p class="lead" style="margin:0">${lines.length} جمل من حوار «${esc(les.title)}». تُقبل الجملة إذا طابقت ما في الدرس، مع تجاهل الأحرف الكبيرة وعلامات الوقف. والجواب الصحيح يظهر دائماً بعد المحاولة.</p></div>
+      <p class="lead" style="margin:0">${lines.length} ${arN(lines.length,'sentence')} من حوار «${esc(les.title)}». تُقبل الجملة إذا طابقت ما في الدرس، مع تجاهل الأحرف الكبيرة وعلامات الوقف. والجواب الصحيح يظهر دائماً بعد المحاولة.</p></div>
     <div id="tr-list"></div>
   </div>`,{active:'learn'});
   return {html,mount:(el)=>{
@@ -92,7 +92,7 @@ export async function mistakesPage(){
       <h1 class="h2">قائمة الأخطاء</h1>
       <p class="lead" style="margin:0">كل جملة لم تطابقها في تمرين الترجمة تُحفظ هنا مع تاريخها، وتبقى في جهازك.</p></div>
     ${m.length?`<div class="card card-pad">
-      <div class="row-between"><span class="tiny">${m.length} جملة</span>
+      <div class="row-between"><span class="tiny">${m.length} ${arN(m.length,'sentence')}</span>
         <button class="btn btn-sm btn-ghost" id="clear">أفرغ القائمة</button></div>
       <div style="margin-top:.6rem">
         ${m.map(([k,v])=>`<div style="padding:.55rem 0;border-bottom:1px solid var(--line-2)" data-m="${esc(k)}">

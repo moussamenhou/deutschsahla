@@ -3,7 +3,7 @@
    Everything is built from audio that already exists: sentences and words are
    indexed in data/listening.json (build/listening.py) and played through the
    app's data/audio.json map. No new recordings. */
-import {ICON,esc,store,toast,addXp,checkBadges,todayStr,fmtDate} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,todayStr,fmtDate, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import * as LS from '../listen.js';
@@ -109,20 +109,20 @@ export async function listenIndex(){
         <span class="ls-mode-ic">${ICON.pen}</span>
         <div class="ls-mode-h"><b>${MODE.d.title}</b><span class="tag">DICTATION</span></div>
         <p>تسمع جملة وتكتبها بلا أن تراها. والتصحيح يُظهر كل كلمة وحدها: هل سمعتها أم فاتتك، مع الترجمة العربية.</p>
-        <div class="ls-mode-foot"><span class="chip" data-cnt-sent2>${cnt.sent} جملة</span><span class="btn btn-sm btn-navy">ابدا ${ICON.arrow}</span></div>
+        <div class="ls-mode-foot"><span class="chip" data-cnt-sent2>${cnt.sent} ${arN(cnt.sent,'sentence')}</span><span class="btn btn-sm btn-navy">ابدا ${ICON.arrow}</span></div>
       </a>
       <a class="ls-mode" href="#/listen/ear">
         <span class="ls-mode-ic">${ICON.ear}</span>
         <div class="ls-mode-h"><b>${MODE.w.title}</b><span class="tag">EAR TRAINING</span></div>
         <p>تسمع كلمة أو جملة، وتختار المعنى من 4 اختيارات. لا ترجمة قبل أن تجيب، وكل اختيار من المستوى نفسه.</p>
-        <div class="ls-mode-foot"><span class="chip" data-cnt-words2>${cnt.words} كلمة</span><span class="btn btn-sm btn-navy">ابدا ${ICON.arrow}</span></div>
+        <div class="ls-mode-foot"><span class="chip" data-cnt-words2>${cnt.words} ${arN(cnt.words,'word')}</span><span class="btn btn-sm btn-navy">ابدا ${ICON.arrow}</span></div>
       </a>
     </div>
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
         <div class="h4">ما فاتك</div>
-        <span class="chip ${weak.length?'chip-gold':''}">${weak.length} عنصر · ${ww.length} كلمة</span>
+        <span class="chip ${weak.length?'chip-gold':''}">${weak.length} ${arN(weak.length,'item')} · ${ww.length} ${arN(ww.length,'word')}</span>
       </div>
       <p class="small" style="margin:.3rem 0 .6rem">الكلمات التي فاتتك في الجلسات السابقة تظهر هنا، وتعود وحدها في الجلسات التالية. ويمكنك أن تجري عليها جلسة خاصة.</p>
       ${weak.length?`<div class="ls-weak">
@@ -225,7 +225,7 @@ async function sessionPage(mode){
     return {html:sessionShell(mode,title,emptyCard(mode)),mount:()=>{}};
   }
   const html=sessionShell(mode,title,`<div class="skeleton" style="height:320px;border-radius:20px"></div>`,
-    only?`<div class="chip chip-gold" style="margin-bottom:.6rem">جلسة على ما فاتك · ${items.length} عنصر</div>`:'');
+    only?`<div class="chip chip-gold" style="margin-bottom:.6rem">جلسة على ما فاتك · ${items.length} ${arN(items.length,'item')}</div>`:'');
   return {html,mount:(el)=>mountSession(el,{idx,mode,items,level})};
 }
 
@@ -322,7 +322,7 @@ function mountSession(el,{idx,mode,items,level}){
         <span class="ls-vic">${caught?ICON.check:'!'}</span>
         <div style="min-width:0">
           <b>${caught?'سمعتها كاملة':(revealed?'قرأتها لا سمعتها':'لم تسمع كل الكلمات')}</b>
-          <span>${revealed?'فتحت النص قبل الجواب، فلا تُحتسب هذه الجملة في السماع. أعد الجلسة بلا فتح النص لتكون النتيجة عن أذنك.':(caught?(slow?'صحيحة، لكن بعد 3 استماعات أو أكثر — ستعود للمراجعة.':'صحيحة من أول مرة أو بإعادة واحدة.'):`${missed.length} كلمة فاتوك من ${words.filter(w=>!w.gap).length}`)}</span>
+          <span>${revealed?'فتحت النص قبل الجواب، فلا تُحتسب هذه الجملة في السماع. أعد الجلسة بلا فتح النص لتكون النتيجة عن أذنك.':(caught?(slow?'صحيحة، لكن بعد 3 استماعات أو أكثر — ستعود للمراجعة.':'صحيحة من أول مرة أو بإعادة واحدة.'):`${missed.length} ${arN(missed.length,'word')} فاتوك من ${words.filter(w=>!w.gap).length}`)}</span>
         </div>
       </div>
       <div class="ls-block">
@@ -526,7 +526,7 @@ export async function listenResult(){
     <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
         <div class="h4">${missed.length?'ما فاتك الآن':'ولا حتى جملة ما فاتتك'}</div>
-        ${missed.length?`<span class="chip chip-gold">${missed.length} عنصر · ${words.length} كلمة</span>`:`<span class="chip chip-ok">كلشي تسمع</span>`}
+        ${missed.length?`<span class="chip chip-gold">${missed.length} ${arN(missed.length,'item')} · ${words.length} ${arN(words.length,'word')}</span>`:`<span class="chip chip-ok">كلشي تسمع</span>`}
       </div>
       ${missed.length?`<p class="small" style="margin:.3rem 0 .7rem">سُجّلت في قائمة المراجعة، وستعود وحدها في الجلسات التالية. والكلمة التي لم تسمعها بعد تعود.</p>
       <div class="ls-review">
@@ -561,7 +561,7 @@ export async function listenResult(){
     </div>`:''}
 
     ${revealed.length?`<div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="row-between"><div class="h4">قرأتها لا سمعتها</div><span class="chip chip-err">${revealed.length} عنصر</span></div>
+      <div class="row-between"><div class="h4">قرأتها لا سمعتها</div><span class="chip chip-err">${revealed.length} ${arN(revealed.length,'item')}</span></div>
       <p class="small" style="margin:.3rem 0 .6rem">فتحت النص قبل أن تجيب في هذه العناصر، فلم تُحتسب في السماع. والقراءة مع الصوت طريقة صحيحة للتعلّم، لكنها ليست قياساً للأذن.</p>
       <div class="ls-words">${revealed.slice(0,8).map(x=>`<button class="chip de" data-lplay="${esc(x.de)}">${ICON.speaker} ${esc(x.de)}</button>`).join('')}</div>
     </div>`:''}

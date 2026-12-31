@@ -1,6 +1,6 @@
 /* Almaniti — المطابقة: كلمة بلغة الموقع ومعناها العربي، من القاموس نفسه.
    لا شيء مُخترع هنا: الكلمات ومعانيها كما في القاموس، والزوج الصحيح يبقى ظاهراً. */
-import {ICON,esc,store,toast,addXp} from '../core.js';
+import {ICON,esc,store,toast,addXp, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {langAr} from '../data.js';
@@ -56,7 +56,7 @@ export default async function matchPage(){
           if(matched===N){
             round++;right+=matched===tries?1:0;
             board.insertAdjacentHTML('beforeend',`<div class="card card-pad" id="mt-sum" style="margin-top:.8rem;margin-bottom:6rem">
-              <div class="h4">الدور كامل: ${matched} أزواج في ${tries} محاولة</div>
+              <div class="h4">الدور كامل: ${matched} أزواج في ${tries} ${arN(tries,'attempt')}</div>
               <div class="row" style="gap:.4rem;margin-top:.6rem;flex-wrap:wrap">
                 <button class="btn btn-primary btn-sm" id="mt-next">دور آخر</button>
                 <a class="btn btn-ghost btn-sm" href="#/dict">إلى القاموس</a>

@@ -1,0 +1,481 @@
+{
+ "module": "a2-m13",
+ "lessons": [
+  {
+   "id": "a2-m13-l1",
+   "title": "فتح حساب وسحب نقود",
+   "de": "Ich möchte ein Konto eröffnen.",
+   "minutes": 16,
+   "goals": [
+    "تفتح حساباً وتسأل عن الرسوم",
+    "تسحب وتودع نقوداً في الآلة",
+    "تفهم الفرق بين Karte و Konto في الجملة"
+   ],
+   "vocab": [
+    {
+     "de": "das Konto",
+     "ar": "الحساب البنكي",
+     "pl": "die Konten",
+     "ex": "Ich möchte ein Konto eröffnen.",
+     "exAr": "أريد أن أفتح حساباً."
+    },
+    {
+     "de": "die Karte",
+     "ar": "البطاقة",
+     "pl": "die Karten",
+     "ex": "Meine Karte funktioniert nicht.",
+     "exAr": "بطاقتي لا تعمل."
+    },
+    {
+     "de": "abheben",
+     "ar": "يسحب (نقوداً)",
+     "pl": "",
+     "ex": "Ich hebe am Automaten Geld ab.",
+     "exAr": "أسحب نقوداً من الآلة."
+    },
+    {
+     "de": "einzahlen",
+     "ar": "يودع (نقوداً)",
+     "pl": "",
+     "ex": "Ich möchte hundert Euro einzahlen.",
+     "exAr": "أريد أن أودع مئة يورو."
+    },
+    {
+     "de": "der Automat",
+     "ar": "الآلة (الصراف)",
+     "pl": "die Automaten",
+     "ex": "Der Automat ist außer Betrieb.",
+     "exAr": "الآلة خارج الخدمة."
+    },
+    {
+     "de": "die Gebühr",
+     "ar": "الرسم",
+     "pl": "die Gebühren",
+     "ex": "Die Gebühr beträgt drei Euro im Monat.",
+     "exAr": "الرسم ثلاثة يورو في الشهر."
+    },
+    {
+     "de": "der Ausweis",
+     "ar": "بطاقة الهوية",
+     "pl": "die Ausweise",
+     "ex": "Bitte zeigen Sie Ihren Ausweis.",
+     "exAr": "من فضلك أرِني بطاقتك."
+    },
+    {
+     "de": "unterschreiben",
+     "ar": "يوقّع",
+     "pl": "",
+     "ex": "Bitte unterschreiben Sie hier.",
+     "exAr": "من فضلك وقّع هنا."
+    }
+   ],
+   "grammar": {
+    "title": "أفعال تنفصل: abheben, einzahlen",
+    "body": "بعض الأفعال تنفصل في الجملة العادية: المقطع الأول يذهب إلى آخر الجملة. abheben ← Ich hebe Geld ab. einzahlen ← Ich zahle Geld ein. أما في الماضي التام فتبقى كلمة واحدة: Ich habe Geld abgehoben.",
+    "table": {
+     "cols": [
+      "الفعل",
+      "في الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "abheben",
+       "Ich hebe Geld ab.",
+       "أسحب نقوداً."
+      ],
+      [
+       "einzahlen",
+       "Ich zahle Geld ein.",
+       "أودع نقوداً."
+      ],
+      [
+       "ausfüllen",
+       "Ich fülle das Formular aus.",
+       "أملأ الاستمارة."
+      ],
+      [
+       "anrufen",
+       "Ich rufe die Bank an.",
+       "أتصل بالبنك."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Guten Tag. Ich möchte ein Konto eröffnen.",
+     "ar": "نهارك سعيد. أريد أن أفتح حساباً."
+    },
+    {
+     "who": "Berater",
+     "de": "Gern. Haben Sie einen Ausweis dabei?",
+     "ar": "بكل سرور. هل معك بطاقة هوية؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja. Kostet das Konto etwas?",
+     "ar": "نعم. هل الحساب يكلف شيئاً؟"
+    },
+    {
+     "who": "Berater",
+     "de": "Drei Euro Gebühr im Monat. Die Karte ist kostenlos.",
+     "ar": "ثلاثة يورو رسم في الشهر. البطاقة مجانية."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und wo kann ich Geld abheben?",
+     "ar": "وأين أستطيع سحب النقود؟"
+    },
+    {
+     "who": "Berater",
+     "de": "An jedem Automaten mit dem Zeichen Ihrer Bank. Bitte unterschreiben Sie hier.",
+     "ar": "من أي آلة تحمل شعار بنكك. من فضلك وقّع هنا."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich ___ Geld ___.“ (أسحب)",
+     "opts": [
+      "hebe … ab",
+      "ziehe … an",
+      "mache … auf"
+     ],
+     "a": 0,
+     "why": "abheben فعل ينفصل: hebe … ab."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich möchte ein Konto ___ .“",
+     "opts": [
+      "eröffnen",
+      "öffnen",
+      "aufmachen"
+     ],
+     "a": 0,
+     "why": "التعبير الثابت في البنك: ein Konto eröffnen."
+    },
+    {
+     "type": "mcq",
+     "q": "ماذا تحتاج لفتح حساب؟",
+     "opts": [
+      "einen Ausweis",
+      "ein Paket",
+      "eine Briefmarke"
+     ],
+     "a": 0,
+     "why": "البنك يطلب بطاقة الهوية."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die ___ beträgt drei Euro im Monat.“",
+     "opts": [
+      "Gebühr",
+      "Karte",
+      "Konto"
+     ],
+     "a": 0,
+     "why": "الرسم هو die Gebühr."
+    },
+    {
+     "type": "mcq",
+     "q": "„Bitte ___ Sie hier.“ (وقّع)",
+     "opts": [
+      "unterschreiben",
+      "schreiben",
+      "aufschreiben"
+     ],
+     "a": 0,
+     "why": "التوقيع هو unterschreiben."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Automat ist außer ___ .“",
+     "opts": [
+      "Betrieb",
+      "Geld",
+      "Karte"
+     ],
+     "a": 0,
+     "why": "التعبير: außer Betrieb = خارج الخدمة."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Ich zahle hundert Euro ___ .“",
+     "opts": [
+      "ein",
+      "ab",
+      "auf"
+     ],
+     "a": 0,
+     "why": "einzahlen: zahle … ein."
+    },
+    {
+     "type": "mcq",
+     "q": "أين تسحب النقود؟",
+     "opts": [
+      "am Automaten",
+      "am Schalter für Pakete",
+      "in der Apotheke"
+     ],
+     "a": 0,
+     "why": "السحب من الآلة (der Automat)."
+    },
+    {
+     "type": "mcq",
+     "q": "„Haben Sie einen ___ dabei?“",
+     "opts": [
+      "Ausweis",
+      "Termin",
+      "Kurs"
+     ],
+     "a": 0,
+     "why": "البنك يسأل عن بطاقة الهوية."
+    }
+   ],
+   "theme": "economy"
+  },
+  {
+   "id": "a2-m13-l2",
+   "title": "إرسال طرد أو رسالة",
+   "de": "Ich möchte ein Paket schicken.",
+   "minutes": 15,
+   "goals": [
+    "ترسل طرداً أو رسالة مسجّلة",
+    "تسأل عن الثمن والمدة",
+    "تفرق بين Absender و Empfänger"
+   ],
+   "vocab": [
+    {
+     "de": "das Paket",
+     "ar": "الطرد",
+     "pl": "die Pakete",
+     "ex": "Ich möchte dieses Paket nach Marokko schicken.",
+     "exAr": "أريد إرسال هذا الطرد إلى المغرب."
+    },
+    {
+     "de": "der Brief",
+     "ar": "الرسالة (الورقية)",
+     "pl": "die Briefe",
+     "ex": "Der Brief wiegt zwanzig Gramm.",
+     "exAr": "الرسالة تزن عشرين غراماً."
+    },
+    {
+     "de": "die Briefmarke",
+     "ar": "الطابع البريدي",
+     "pl": "die Briefmarken",
+     "ex": "Ich brauche drei Briefmarken.",
+     "exAr": "أحتاج ثلاثة طوابع."
+    },
+    {
+     "de": "der Schalter",
+     "ar": "الشباك",
+     "pl": "die Schalter",
+     "ex": "Bitte gehen Sie zu Schalter zwei.",
+     "exAr": "من فضلك اذهب إلى الشباك الثاني."
+    },
+    {
+     "de": "wiegen",
+     "ar": "يزن",
+     "pl": "",
+     "ex": "Wie viel wiegt das Paket?",
+     "exAr": "كم يزن الطرد؟"
+    },
+    {
+     "de": "der Absender",
+     "ar": "المرسل",
+     "pl": "die Absender",
+     "ex": "Der Absender steht oben links.",
+     "exAr": "اسم المرسل مكتوب أعلى اليسار."
+    },
+    {
+     "de": "der Empfänger",
+     "ar": "المرسل إليه",
+     "pl": "die Empfänger",
+     "ex": "Der Empfänger wohnt in Rabat.",
+     "exAr": "المرسل إليه يسكن في الرباط."
+    },
+    {
+     "de": "die Sendung",
+     "ar": "الإرسالية",
+     "pl": "die Sendungen",
+     "ex": "Die Sendung kommt in zehn Tagen an.",
+     "exAr": "الإرسالية تصل بعد عشرة أيام."
+    }
+   ],
+   "grammar": {
+    "title": "zu + الداتيف: zur Post, zum Schalter",
+    "body": "للذهاب إلى مكان نستعمل zu مع الداتيف: zu der Post ← zur Post، و zu dem Schalter ← zum Schalter. وفي البنك: zur Bank. أما الأماكن العامة مثل السوق والمدرسة فتُستعمل مع in: in die Stadt.",
+    "table": {
+     "cols": [
+      "الأصل",
+      "المختصر",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "zu der Post",
+       "zur Post",
+       "Ich gehe zur Post."
+      ],
+      [
+       "zu dem Schalter",
+       "zum Schalter",
+       "Gehen Sie zum Schalter zwei."
+      ],
+      [
+       "zu der Bank",
+       "zur Bank",
+       "Ich muss noch zur Bank."
+      ],
+      [
+       "zu dem Arzt",
+       "zum Arzt",
+       "Ich gehe zum Arzt."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Fatima",
+     "de": "Guten Tag. Ich möchte dieses Paket schicken.",
+     "ar": "نهارك سعيد. أريد إرسال هذا الطرد."
+    },
+    {
+     "who": "Post",
+     "de": "Wohin soll es gehen?",
+     "ar": "إلى أين؟"
+    },
+    {
+     "who": "Fatima",
+     "de": "Nach Marokko. Wie viel kostet das?",
+     "ar": "إلى المغرب. كم يكلف ذلك؟"
+    },
+    {
+     "who": "Post",
+     "de": "Das hängt vom Gewicht ab. Wie viel wiegt es?",
+     "ar": "هذا يتوقف على الوزن. كم يزن؟"
+    },
+    {
+     "who": "Fatima",
+     "de": "Zwei Kilo, glaube ich.",
+     "ar": "كيلوغرامان، على ما أظن."
+    },
+    {
+     "who": "Post",
+     "de": "Dann vierzehn Euro. Die Sendung braucht etwa zehn Tage.",
+     "ar": "إذن أربعة عشر يورو. الإرسالية تحتاج نحو عشرة أيام."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Ich gehe ___ Post.“",
+     "opts": [
+      "zur",
+      "zum",
+      "zu der Post hin"
+     ],
+     "a": 0,
+     "why": "zu + der = zur."
+    },
+    {
+     "type": "mcq",
+     "q": "„Bitte gehen Sie ___ Schalter zwei.“",
+     "opts": [
+      "zum",
+      "zur",
+      "zu"
+     ],
+     "a": 0,
+     "why": "Schalter مذكر: zu + dem = zum."
+    },
+    {
+     "type": "mcq",
+     "q": "من يرسل الطرد؟",
+     "opts": [
+      "der Absender",
+      "der Empfänger",
+      "der Schalter"
+     ],
+     "a": 0,
+     "why": "المرسل هو der Absender."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wie viel ___ das Paket?“",
+     "opts": [
+      "wiegt",
+      "kostet",
+      "dauert"
+     ],
+     "a": 0,
+     "why": "الوزن يُسأل عنه بـ wiegen: wiegt."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich brauche drei ___ .“",
+     "opts": [
+      "Briefmarken",
+      "Briefe",
+      "Pakete"
+     ],
+     "a": 0,
+     "why": "الطوابع: Briefmarken."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die ___ kommt in zehn Tagen an.“",
+     "opts": [
+      "Sendung",
+      "Gebühr",
+      "Karte"
+     ],
+     "a": 0,
+     "why": "الإرسالية هي die Sendung."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Das Paket ___ zwei Kilo.“",
+     "opts": [
+      "wiegt",
+      "kostet",
+      "braucht"
+     ],
+     "a": 0,
+     "why": "wiegen = يزن."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich gehe ___ Arzt.“",
+     "opts": [
+      "zum",
+      "zur",
+      "zu"
+     ],
+     "a": 0,
+     "why": "Arzt مذكر: zum Arzt."
+    },
+    {
+     "type": "mcq",
+     "q": "من يستلم الطرد؟",
+     "opts": [
+      "der Empfänger",
+      "der Absender",
+      "die Briefmarke"
+     ],
+     "a": 0,
+     "why": "المرسل إليه هو der Empfänger."
+    }
+   ],
+   "theme": "city"
+  }
+ ]
+}

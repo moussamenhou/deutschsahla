@@ -1,0 +1,481 @@
+{
+ "module": "a1-m13",
+ "lessons": [
+  {
+   "id": "a1-m13-l1",
+   "title": "في عيادة الطبيب",
+   "de": "Ich habe einen Termin.",
+   "minutes": 15,
+   "goals": [
+    "تحجز موعداً في العيادة بجملة واحدة",
+    "تقول ما يؤلمك بجملة كاملة: Mir tut der Kopf weh.",
+    "تفهم جواب الاستقبال: انتظر، الطبيب يأتي"
+   ],
+   "vocab": [
+    {
+     "de": "der Termin",
+     "ar": "الموعد",
+     "pl": "die Termine",
+     "ex": "Ich habe einen Termin um zehn Uhr.",
+     "exAr": "عندي موعد في العاشرة."
+    },
+    {
+     "de": "die Praxis",
+     "ar": "العيادة",
+     "pl": "die Praxen",
+     "ex": "Die Praxis ist heute geschlossen.",
+     "exAr": "العيادة مغلقة اليوم."
+    },
+    {
+     "de": "krank",
+     "ar": "مريض",
+     "pl": "",
+     "ex": "Ich bin krank, ich kann nicht kommen.",
+     "exAr": "أنا مريض، لا أستطيع أن آتي."
+    },
+    {
+     "de": "der Kopf",
+     "ar": "الرأس",
+     "pl": "die Köpfe",
+     "ex": "Mein Kopf tut weh.",
+     "exAr": "رأسي يؤلمني."
+    },
+    {
+     "de": "der Bauch",
+     "ar": "البطن",
+     "pl": "die Bäuche",
+     "ex": "Seit gestern tut mir der Bauch weh.",
+     "exAr": "منذ أمس يؤلمني بطني."
+    },
+    {
+     "de": "die Tablette",
+     "ar": "القرص (الدواء)",
+     "pl": "die Tabletten",
+     "ex": "Nehmen Sie zwei Tabletten am Tag.",
+     "exAr": "تناول قرصين في اليوم."
+    },
+    {
+     "de": "das Rezept",
+     "ar": "الوصفة الطبية",
+     "pl": "die Rezepte",
+     "ex": "Hier ist Ihr Rezept für die Apotheke.",
+     "exAr": "هذه وصفتك للصيدلية."
+    },
+    {
+     "de": "warten",
+     "ar": "ينتظر",
+     "pl": "",
+     "ex": "Bitte warten Sie im Wartezimmer.",
+     "exAr": "من فضلك انتظر في غرفة الانتظار."
+    }
+   ],
+   "grammar": {
+    "title": "الألم: mir / Ihnen tut … weh",
+    "body": "للسؤال عن الألم نستعمل: Was tut Ihnen weh? وللجواب: Mir tut der Kopf weh. أو Mein Kopf tut weh. الضمير في حالة الداتيف (mir, dir, ihm, ihr) ثم الجزء المؤلم ثم tut … weh في آخر الجملة.",
+    "table": {
+     "cols": [
+      "الضمير",
+      "المثال",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "mir",
+       "Mir tut der Kopf weh.",
+       "رأسي يؤلمني."
+      ],
+      [
+       "dir",
+       "Tut dir der Bauch weh?",
+       "هل يؤلمك بطنك؟"
+      ],
+      [
+       "ihm / ihr",
+       "Ihm tut der Rücken weh.",
+       "ظهره يؤلمه."
+      ],
+      [
+       "Ihnen",
+       "Was tut Ihnen weh?",
+       "ما الذي يؤلمك؟ (رسمي)"
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Sara",
+     "de": "Guten Morgen. Ich habe einen Termin um zehn Uhr.",
+     "ar": "صباح الخير. عندي موعد في العاشرة."
+    },
+    {
+     "who": "Rezeption",
+     "de": "Ihr Name, bitte?",
+     "ar": "اسمك، من فضلك؟"
+    },
+    {
+     "who": "Sara",
+     "de": "Sara Benali. Ich bin krank und mein Kopf tut weh.",
+     "ar": "سارة بنعلي. أنا مريضة ورأسي يؤلمني."
+    },
+    {
+     "who": "Rezeption",
+     "de": "Seit wann haben Sie die Schmerzen?",
+     "ar": "منذ متى عندك الألم؟"
+    },
+    {
+     "who": "Sara",
+     "de": "Seit zwei Tagen. Ich kann nicht schlafen.",
+     "ar": "منذ يومين. لا أستطيع النوم."
+    },
+    {
+     "who": "Rezeption",
+     "de": "Bitte warten Sie im Wartezimmer. Der Arzt kommt gleich.",
+     "ar": "انتظر في غرفة الانتظار، الطبيب يأتي حالاً."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "كيف تقول: رأسي يؤلمني؟",
+     "opts": [
+      "Mir tut der Kopf weh.",
+      "Ich bin der Kopf.",
+      "Der Kopf ist mir."
+     ],
+     "a": 0,
+     "why": "الصيغة الثابتة: mir + tut + الجزء المؤلم + weh."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich habe ___ Termin um zehn Uhr.“",
+     "opts": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "a": 1,
+     "why": "Termin مذكر، وفي حالة النصب بعد haben نستعمل einen."
+    },
+    {
+     "type": "mcq",
+     "q": "أين تنتظر في العيادة؟",
+     "opts": [
+      "im Wartezimmer",
+      "in der Apotheke",
+      "im Büro"
+     ],
+     "a": 0,
+     "why": "Wartezimmer هي غرفة الانتظار في العيادة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Seit ___ Tagen habe ich Schmerzen.“",
+     "opts": [
+      "zwei",
+      "zweite",
+      "zweiten"
+     ],
+     "a": 0,
+     "why": "بعد seit يأتي الزمن في حالة الداتيف، وهنا نقول seit zwei Tagen كما في النص."
+    },
+    {
+     "type": "mcq",
+     "q": "ماذا تأخذ معك إلى الصيدلية؟",
+     "opts": [
+      "das Rezept",
+      "den Termin",
+      "die Praxis"
+     ],
+     "a": 0,
+     "why": "الوصفة (das Rezept) هي ما تأخذه إلى الصيدلية."
+    },
+    {
+     "type": "mcq",
+     "q": "„Bitte ___ Sie im Wartezimmer.“",
+     "opts": [
+      "warte",
+      "warten",
+      "wartet"
+     ],
+     "a": 1,
+     "why": "مع Sie الرسمية يأخذ الفعل النهاية -en: warten Sie."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Was tut ___ weh?“ (رسمي)",
+     "opts": [
+      "Ihnen",
+      "dir",
+      "mir"
+     ],
+     "a": 0,
+     "why": "مع المخاطب الرسمي نستعمل Ihnen."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ tut der Bauch weh.“",
+     "opts": [
+      "Mir",
+      "Ich",
+      "Mein"
+     ],
+     "a": 0,
+     "why": "بعد tut نستعمل ضمير الداتيف: mir."
+    },
+    {
+     "type": "mcq",
+     "q": "„Nehmen Sie zwei ___ am Tag.“",
+     "opts": [
+      "Tabletten",
+      "Tablette",
+      "Tabletten Sie"
+     ],
+     "a": 0,
+     "why": "بعد zwei يأتي الجمع: Tabletten."
+    }
+   ],
+   "theme": "health"
+  },
+  {
+   "id": "a1-m13-l2",
+   "title": "كم الساعة؟",
+   "de": "Wie spät ist es?",
+   "minutes": 14,
+   "goals": [
+    "تسأل عن الوقت وتفهم الجواب",
+    "تقول الساعة بالساعات والدقائق والنصف",
+    "تحدد موعداً: um … Uhr و von … bis …"
+   ],
+   "vocab": [
+    {
+     "de": "die Uhr",
+     "ar": "الساعة (الجهاز والوقت)",
+     "pl": "die Uhren",
+     "ex": "Wie viel Uhr ist es?",
+     "exAr": "كم الساعة؟"
+    },
+    {
+     "de": "die Stunde",
+     "ar": "الساعة (مدة)",
+     "pl": "die Stunden",
+     "ex": "Der Kurs dauert zwei Stunden.",
+     "exAr": "الدورة تستغرق ساعتين."
+    },
+    {
+     "de": "die Minute",
+     "ar": "الدقيقة",
+     "pl": "die Minuten",
+     "ex": "In zehn Minuten bin ich da.",
+     "exAr": "سأكون هناك بعد عشر دقائق."
+    },
+    {
+     "de": "halb",
+     "ar": "والنصف (قبل الساعة التالية)",
+     "pl": "",
+     "ex": "Es ist halb acht.",
+     "exAr": "الساعة السابعة والنصف."
+    },
+    {
+     "de": "das Viertel",
+     "ar": "الربع",
+     "pl": "die Viertel",
+     "ex": "Es ist Viertel nach sieben.",
+     "exAr": "السابعة والربع."
+    },
+    {
+     "de": "früh",
+     "ar": "مبكر",
+     "pl": "",
+     "ex": "Ich stehe früh auf.",
+     "exAr": "أستيقظ مبكراً."
+    },
+    {
+     "de": "spät",
+     "ar": "متأخر",
+     "pl": "",
+     "ex": "Es ist schon spät.",
+     "exAr": "الوقت متأخر بالفعل."
+    },
+    {
+     "de": "pünktlich",
+     "ar": "في الموعد تماماً",
+     "pl": "",
+     "ex": "Der Zug kommt pünktlich.",
+     "exAr": "القطار يأتي في موعده."
+    }
+   ],
+   "grammar": {
+    "title": "الساعة: halb تعني قبل النصف",
+    "body": "الألمانية تقول halb acht أي السابعة والنصف (نصف ساعة قبل الثامنة)، وليس الثامنة والنصف. وللوقت المحدد نستعمل um: um acht Uhr. وللمدة من … إلى: von acht bis zehn Uhr.",
+    "table": {
+     "cols": [
+      "الساعة",
+      "بالألمانية",
+      "المعنى الحرفي"
+     ],
+     "rows": [
+      [
+       "7:00",
+       "Es ist sieben Uhr.",
+       "السابعة"
+      ],
+      [
+       "7:15",
+       "Es ist Viertel nach sieben.",
+       "ربع بعد السابعة"
+      ],
+      [
+       "7:30",
+       "Es ist halb acht.",
+       "نصف قبل الثامنة"
+      ],
+      [
+       "7:45",
+       "Es ist Viertel vor acht.",
+       "ربع قبل الثامنة"
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Entschuldigung, wie spät ist es?",
+     "ar": "عذراً، كم الساعة؟"
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Es ist halb neun.",
+     "ar": "الساعة الثامنة والنصف."
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Wann beginnt der Kurs?",
+     "ar": "شكراً. متى تبدأ الدورة؟"
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Der Kurs beginnt um neun Uhr und endet um elf.",
+     "ar": "تبدأ الدورة في التاسعة وتنتهي في الحادية عشرة."
+    },
+    {
+     "who": "Youssef",
+     "de": "Und wie lange dauert die Pause?",
+     "ar": "وكم تستغرق الاستراحة؟"
+    },
+    {
+     "who": "Frau Klein",
+     "de": "Fünfzehn Minuten. Bitte seien Sie pünktlich.",
+     "ar": "خمس عشرة دقيقة. كن في الموعد من فضلك."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "كم الساعة إذا قال أحدهم: „Es ist halb acht“؟",
+     "opts": [
+      "7:30",
+      "8:30",
+      "8:00"
+     ],
+     "a": 0,
+     "why": "halb acht = نصف ساعة قبل الثامنة، أي 7:30."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Kurs beginnt ___ neun Uhr.“",
+     "opts": [
+      "um",
+      "in",
+      "auf"
+     ],
+     "a": 0,
+     "why": "للوقت المحدد نستعمل um."
+    },
+    {
+     "type": "mcq",
+     "q": "„Es ist Viertel ___ acht.“ (7:45)",
+     "opts": [
+      "vor",
+      "nach",
+      "halb"
+     ],
+     "a": 0,
+     "why": "7:45 ربع قبل الثامنة: Viertel vor acht."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich arbeite ___ acht ___ vier Uhr.“",
+     "opts": [
+      "von … bis",
+      "um … um",
+      "in … in"
+     ],
+     "a": 0,
+     "why": "للمدة من … إلى نستعمل von … bis."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Zug kommt ___“, أي في موعده تماماً.",
+     "opts": [
+      "pünktlich",
+      "spät",
+      "früh"
+     ],
+     "a": 0,
+     "why": "pünktlich تعني في الموعد تماماً."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der Film dauert zwei ___ .“",
+     "opts": [
+      "Stunden",
+      "Uhren",
+      "Minute"
+     ],
+     "a": 0,
+     "why": "المدة تُقال بالساعات Stunden، لا Uhren."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Wie viel ___ ist es?“",
+     "opts": [
+      "Uhr",
+      "Zeit",
+      "Stunde"
+     ],
+     "a": 0,
+     "why": "السؤال الثابت: Wie viel Uhr ist es?"
+    },
+    {
+     "type": "mcq",
+     "q": "„Es ist Viertel ___ sieben.“ (7:15)",
+     "opts": [
+      "nach",
+      "vor",
+      "halb"
+     ],
+     "a": 0,
+     "why": "7:15 ربع بعد السابعة: Viertel nach sieben."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich stehe ___ auf.“ أي مبكراً.",
+     "opts": [
+      "früh",
+      "spät",
+      "halb"
+     ],
+     "a": 0,
+     "why": "früh = مبكراً."
+    }
+   ],
+   "theme": "time"
+  }
+ ]
+}

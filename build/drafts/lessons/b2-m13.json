@@ -1,0 +1,486 @@
+{
+ "id": "b2-m13",
+ "level": "b2",
+ "n": 13,
+ "title": "الاجتماعات وإبداء الرأي",
+ "titleDe": "Besprechungen und die eigene Meinung",
+ "desc": "كيف تُدار الجملة في اجتماع عمل بالألمانية: تقاطع بأدب، تلخّص ما قاله غيرك، تعترض بحجة، وتصل إلى قرار مكتوب.",
+ "lessons": [
+  {
+   "id": "b2-m13-l1",
+   "title": "في الاجتماع",
+   "de": "Darf ich dazu etwas sagen?",
+   "minutes": 18,
+   "goals": [
+    "تطلب الكلام في الاجتماع بلا مقاطعة فجة",
+    "تلخّص ما قاله غيرك قبل أن تعترض",
+    "تفهم القرار ومن المسؤول عن تنفيذه"
+   ],
+   "vocab": [
+    {
+     "de": "die Besprechung",
+     "ar": "الاجتماع",
+     "pl": "die Besprechungen",
+     "ex": "Die Besprechung dauert eine Stunde.",
+     "exAr": "الاجتماع يستغرق ساعة."
+    },
+    {
+     "de": "die Tagesordnung",
+     "ar": "جدول الأعمال",
+     "pl": "die Tagesordnungen",
+     "ex": "Der letzte Punkt auf der Tagesordnung ist die Planung.",
+     "exAr": "البند الأخير في جدول الأعمال هو التخطيط."
+    },
+    {
+     "de": "der Vorschlag",
+     "ar": "الاقتراح",
+     "pl": "die Vorschläge",
+     "ex": "Ich habe einen Vorschlag zur Lieferzeit.",
+     "exAr": "عندي اقتراح بخصوص وقت التوصيل."
+    },
+    {
+     "de": "sich melden",
+     "ar": "يطلب الكلام / يبدي استعداده",
+     "pl": "",
+     "ex": "Bitte melden Sie sich, wenn Sie etwas sagen möchten.",
+     "exAr": "من فضلك اطلب الكلام إذا أردت أن تقول شيئاً."
+    },
+    {
+     "de": "zusammenfassen",
+     "ar": "يلخّص",
+     "pl": "",
+     "ex": "Darf ich kurz zusammenfassen?",
+     "exAr": "أيمكنني أن ألخّص بإيجاز؟"
+    },
+    {
+     "de": "der Beschluss",
+     "ar": "القرار (الرسمي)",
+     "pl": "die Beschlüsse",
+     "ex": "Der Beschluss wird heute nicht gefasst.",
+     "exAr": "لن يُتخذ القرار اليوم."
+    },
+    {
+     "de": "die Frist",
+     "ar": "المدة المحددة",
+     "pl": "die Fristen",
+     "ex": "Die Frist für die Angebote ist Freitag.",
+     "exAr": "آخر موعد للعروض هو الجمعة."
+    },
+    {
+     "de": "abstimmen",
+     "ar": "يصوّت / ينسّق",
+     "pl": "",
+     "ex": "Wir stimmen am Ende ab.",
+     "exAr": "نصوّت في النهاية."
+    }
+   ],
+   "grammar": {
+    "title": "الاعتراض المهني: erstens …, allerdings …",
+    "body": "الاعتراض في الاجتماع لا يبدأ بـ aber. يبدأ بتلخيص كلام الطرف الآخر ثم كلمة ربط: allerdings (لكن)، vielmehr (بل بالأحرى)، insofern (من هذه الناحية)، zumal (خاصة أن). الفرق بين «أرفض» و«أرى الأمر مختلفاً» هو كل الفرق في العمل.",
+    "table": {
+     "cols": [
+      "الوظيفة",
+      "الكلمة",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "تلخيص",
+       "zusammengefasst",
+       "Zusammengefasst: Die Lieferung ist zu spät."
+      ],
+      [
+       "اعتراض مهذب",
+       "allerdings",
+       "Das stimmt, allerdings nur für Montag."
+      ],
+      [
+       "تصحيح بديل",
+       "vielmehr",
+       "Nicht der Preis, vielmehr die Zeit ist das Problem."
+      ],
+      [
+       "تقييد",
+       "insofern",
+       "Insofern haben Sie recht, als die Frist knapp ist."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Leitung",
+     "de": "Der nächste Punkt ist die Lieferzeit. Herr El Amrani?",
+     "ar": "البند التالي هو وقت التوصيل. سيد العمراني؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Danke. Darf ich dazu etwas sagen?",
+     "ar": "شكراً. أيمكنني أن أقول شيئاً في هذا؟"
+    },
+    {
+     "who": "Leitung",
+     "de": "Bitte.",
+     "ar": "تفضل."
+    },
+    {
+     "who": "Youssef",
+     "de": "Zusammengefasst: Wir liefern seit zwei Wochen einen Tag zu spät. Das stimmt, allerdings nur für die Bestellungen aus dem Norden.",
+     "ar": "خلاصة القول: نتأخر يوماً منذ أسبوعين. هذا صحيح، لكن فقط للطلبات القادمة من الشمال."
+    },
+    {
+     "who": "Leitung",
+     "de": "Was schlagen Sie vor?",
+     "ar": "ماذا تقترح؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich schlage vor, dass wir die Frist für den Norden um einen Tag verlängern und die Zahlen nächste Woche prüfen.",
+     "ar": "أقترح أن نمدّ المدة للشمال يوماً واحداً وأن نراجع الأرقام الأسبوع القادم."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Das stimmt, ___ nur für Montag.“",
+     "opts": [
+      "allerdings",
+      "aber",
+      "trotzdem"
+     ],
+     "a": 0,
+     "why": "allerdings تعترض بتهذيب وتقيّد الكلام السابق."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ ich dazu etwas sagen?“",
+     "opts": [
+      "Darf",
+      "Kann ich mal",
+      "Dürfte ich mal so"
+     ],
+     "a": 0,
+     "why": "الصيغة المهنية الثابتة: Darf ich dazu etwas sagen?"
+    },
+    {
+     "type": "mcq",
+     "q": "ماذا تفعل قبل أن تعترض في اجتماع؟",
+     "opts": [
+      "تلخّص كلام الآخر",
+      "ترفع صوتك",
+      "تسكت حتى ينتهي الاجتماع"
+     ],
+     "a": 0,
+     "why": "التلخيص أولاً يجعل الاعتراض مسموعاً لا هجوماً."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der ___ wird heute nicht gefasst.“",
+     "opts": [
+      "Beschluss",
+      "Vorschlag",
+      "Frist"
+     ],
+     "a": 0,
+     "why": "القرار الرسمي هو der Beschluss، ويُقال عنه gefasst."
+    },
+    {
+     "type": "mcq",
+     "q": "„Nicht der Preis, ___ die Zeit ist das Problem.“",
+     "opts": [
+      "vielmehr",
+      "sondern auch",
+      "allerdings"
+     ],
+     "a": 0,
+     "why": "vielmehr تصحّح وتقدّم البديل."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wir ___ am Ende ab.“",
+     "opts": [
+      "stimmen",
+      "wählen",
+      "entscheiden"
+     ],
+     "a": 0,
+     "why": "abstimmen = يصوّت: wir stimmen ab."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Die ___ für die Angebote ist Freitag.“",
+     "opts": [
+      "Frist",
+      "Frage",
+      "Folge"
+     ],
+     "a": 0,
+     "why": "المدة المحددة هي die Frist."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ haben Sie recht, als die Frist knapp ist.“",
+     "opts": [
+      "Insofern",
+      "Trotzdem",
+      "Damit"
+     ],
+     "a": 0,
+     "why": "insofern = من هذه الناحية، وتُستخدم للتقييد."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich ___ vor, die Frist zu verlängern.“",
+     "opts": [
+      "schlage",
+      "mache",
+      "gebe"
+     ],
+     "a": 0,
+     "why": "vorschlagen: ich schlage … vor."
+    }
+   ],
+   "theme": "work"
+  },
+  {
+   "id": "b2-m13-l2",
+   "title": "رأي مع حجة",
+   "de": "Meines Erachtens überzeugt das nicht.",
+   "minutes": 17,
+   "goals": [
+    "تبني حجة من أربع خطوات: ادعاء، سبب، مثال، تقييد",
+    "تعترض على فكرة لا على شخص",
+    "تصل إلى حل وسط مكتوب"
+   ],
+   "vocab": [
+    {
+     "de": "die Begründung",
+     "ar": "التعليل",
+     "pl": "die Begründungen",
+     "ex": "Ohne Begründung ist die Meinung nur ein Gefühl.",
+     "exAr": "بلا تعليل يبقى الرأي مجرد شعور."
+    },
+    {
+     "de": "der Einwand",
+     "ar": "الاعتراض",
+     "pl": "die Einwände",
+     "ex": "Ich habe einen Einwand gegen den Plan.",
+     "exAr": "عندي اعتراض على الخطة."
+    },
+    {
+     "de": "überzeugen",
+     "ar": "يقنع",
+     "pl": "",
+     "ex": "Das Argument überzeugt mich nicht.",
+     "exAr": "هذه الحجة لا تقنعني."
+    },
+    {
+     "de": "abwägen",
+     "ar": "يوازن بين",
+     "pl": "",
+     "ex": "Wir müssen Kosten und Zeit abwägen.",
+     "exAr": "علينا أن نوازن بين الكلفة والوقت."
+    },
+    {
+     "de": "der Kompromiss",
+     "ar": "الحل الوسط",
+     "pl": "die Kompromisse",
+     "ex": "Der Kompromiss ist besser als kein Ergebnis.",
+     "exAr": "الحل الوسط أفضل من عدم الوصول إلى نتيجة."
+    },
+    {
+     "de": "die Folge",
+     "ar": "النتيجة / التبعية",
+     "pl": "die Folgen",
+     "ex": "Die Folge wäre ein längerer Weg für die Kunden.",
+     "exAr": "النتيجة ستكون طريقاً أطول للعملاء."
+    },
+    {
+     "de": "allerdings",
+     "ar": "لكن (مع تقييد)",
+     "pl": "",
+     "ex": "Das ist sinnvoll, allerdings teuer.",
+     "exAr": "هذا معقول، لكنه مكلف."
+    },
+    {
+     "de": "meines Erachtens",
+     "ar": "في رأيي",
+     "pl": "",
+     "ex": "Meines Erachtens ist der Plan zu riskant.",
+     "exAr": "في رأيي الخطة محفوفة بالمخاطر أكثر من اللازم."
+    }
+   ],
+   "grammar": {
+    "title": "بناء الحجة في أربع خطوات",
+    "body": "الحجة التي تُقنع في الألمانية لها شكل: ادعاء واضح، ثم سبب بـ weil/denn/deshalb، ثم مثال ملموس، ثم تقييد يعترف بالطرف الآخر. الجملة الطويلة بلا هذه الخطوات تُسمع كرأي شخصي لا كحجة.",
+    "table": {
+     "cols": [
+      "الخطوة",
+      "الصيغة",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "ادعاء",
+       "Meines Erachtens …",
+       "Meines Erachtens ist die Frist zu knapp."
+      ],
+      [
+       "سبب",
+       "… , weil / denn …",
+       "…, weil zwei Kollegen krank sind."
+      ],
+      [
+       "مثال",
+       "Zum Beispiel …",
+       "Zum Beispiel fehlt seit Montag ein Fahrer."
+      ],
+      [
+       "تقييد",
+       "Allerdings …",
+       "Allerdings könnten wir die Route kürzen."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Kollege",
+     "de": "Ich finde, wir sollten alle Bestellungen streichen, die zu spät kommen.",
+     "ar": "أرى أننا يجب أن نلغي كل الطلبات المتأخرة."
+    },
+    {
+     "who": "Fatima",
+     "de": "Meines Erachtens überzeugt das nicht.",
+     "ar": "في رأيي هذا لا يقنع."
+    },
+    {
+     "who": "Kollege",
+     "de": "Warum nicht?",
+     "ar": "ولماذا؟"
+    },
+    {
+     "who": "Fatima",
+     "de": "Weil die Kunden dann ganz weg sind, nicht nur eine Woche. Zum Beispiel hat Herr Sahin letzte Woche zweimal nachgefragt.",
+     "ar": "لأن العملاء سيذهبون نهائياً، لا لأسبوع فقط. مثلاً السيد شاهين سأل مرتين الأسبوع الماضي."
+    },
+    {
+     "who": "Kollege",
+     "de": "Das stimmt, allerdings kostet jede Verspätung Geld.",
+     "ar": "هذا صحيح، لكن كل تأخير يكلف مالاً."
+    },
+    {
+     "who": "Fatima",
+     "de": "Einverstanden. Dann schlage ich einen Kompromiss vor: Wir rufen jeden Kunden an, bevor er selbst fragt.",
+     "ar": "موافقة. إذن أقترح حلاً وسطاً: نتصل بكل عميل قبل أن يسأل هو."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "أي جملة حجة كاملة لا مجرد رأي؟",
+     "opts": [
+      "Meines Erachtens ist die Frist zu knapp, weil zwei Kollegen krank sind.",
+      "Ich finde das doof.",
+      "Das ist halt so."
+     ],
+     "a": 0,
+     "why": "الحجة تحتاج سبباً مربوطاً بالادعاء."
+    },
+    {
+     "type": "mcq",
+     "q": "„Das Argument ___ mich nicht.“",
+     "opts": [
+      "überzeugt",
+      "glaubt",
+      "meint"
+     ],
+     "a": 0,
+     "why": "überzeugen = يقنع: das überzeugt mich."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wir müssen Kosten und Zeit ___ .“",
+     "opts": [
+      "abwägen",
+      "wiegen",
+      "zählen"
+     ],
+     "a": 0,
+     "why": "abwägen = يوازن بين اعتبارين."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich habe einen ___ gegen den Plan.“",
+     "opts": [
+      "Einwand",
+      "Einwand dagegen",
+      "Widerstand"
+     ],
+     "a": 0,
+     "why": "الاعتراض المنطقي هو der Einwand."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die ___ wäre ein längerer Weg für die Kunden.“",
+     "opts": [
+      "Folge",
+      "Frist",
+      "Frage"
+     ],
+     "a": 0,
+     "why": "التبعة أو النتيجة هي die Folge."
+    },
+    {
+     "type": "mcq",
+     "q": "ما وظيفة الجملة «Allerdings …» في الحجة؟",
+     "opts": [
+      "تعترف بالطرف الآخر وتقيّد موقفك",
+      "تنهي النقاش",
+      "تعيد كلام المتحدث السابق حرفياً"
+     ],
+     "a": 0,
+     "why": "التقييد يجعل الحجة مسموعة ويثبت أنك سمعت الطرف الآخر."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Das ist sinnvoll, ___ teuer.“",
+     "opts": [
+      "allerdings",
+      "deshalb",
+      "damit"
+     ],
+     "a": 0,
+     "why": "allerdings تصلح للتقييد بعد الإقرار."
+    },
+    {
+     "type": "mcq",
+     "q": "„Der ___ ist besser als kein Ergebnis.“",
+     "opts": [
+      "Kompromiss",
+      "Einwand",
+      "Beschluss"
+     ],
+     "a": 0,
+     "why": "الحل الوسط هو der Kompromiss."
+    },
+    {
+     "type": "mcq",
+     "q": "أي كلمة تفتح رأياً مهنياً؟",
+     "opts": [
+      "Meines Erachtens",
+      "Ich sage mal",
+      "Hör mal"
+     ],
+     "a": 0,
+     "why": "Meines Erachtens صيغة مكتوبة ومهنية."
+    }
+   ],
+   "theme": "argue"
+  }
+ ]
+}

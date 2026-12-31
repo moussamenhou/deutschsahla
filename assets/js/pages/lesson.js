@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm, arN} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -110,9 +110,9 @@ export default async function lessonPage(idIn){
         <h1 class="lesson-h1">${esc(les.title)}</h1>
         <div class="lesson-de"><span class="de" style="display:inline">${esc(les.de)}</span></div>
         <div class="lesson-facts">
-          <span>${les.minutes} دقيقة</span><span class="dot"></span>
-          <span>${les.vocab.length} كلمة</span><span class="dot"></span>
-          <span>${total} تمرين</span>
+          <span>${les.minutes} ${arN(les.minutes,'minute')}</span><span class="dot"></span>
+          <span>${les.vocab.length} ${arN(les.vocab.length,'word')}</span><span class="dot"></span>
+          <span>${total} ${arN(total,'exercise')}</span>
           ${done?`<span class="chip chip-ok">✓ مكتمل — أعد من حيث تشاء</span>`:''}
         </div>
       </header>
@@ -123,7 +123,7 @@ export default async function lessonPage(idIn){
       </section>
 
       <section class="block" id="s2">
-        <div class="block-h"><span class="n">02</span><h2>المفردات</h2><span class="tiny">${les.vocab.length} كلمة</span></div>
+        <div class="block-h"><span class="n">02</span><h2>المفردات</h2><span class="tiny">${les.vocab.length} ${arN(les.vocab.length,'word')}</span></div>
         <div class="vocab">
           ${les.vocab.map(v=>`<div class="v-item">
             <div class="v-top">
@@ -168,17 +168,17 @@ export default async function lessonPage(idIn){
           <button class="btn btn-sm btn-ghost" data-toggle-ar>خفي الترجمة</button>
           <a class="btn btn-sm btn-ghost" href="#/listen/dictate">تمرّن على السمع ${ICON.arrow}</a>
           <a class="btn btn-sm btn-ghost" href="#/speak/lesson/${les.id}">${ICON.mic} تمرّن على النطق</a>
-          <span class="tiny">${les.dialog.length} جمل · كل جملة بصوتها</span>
+          <span class="tiny">${les.dialog.length} ${arN(les.dialog.length,'sentence')} · كل جملة بصوتها</span>
         </div>
       </section>
 
       <section class="block" id="s5">
-        <div class="block-h"><span class="n">05</span><h2>تمارين</h2><span class="tiny">${les.exercises.length} تمارين</span></div>
+        <div class="block-h"><span class="n">05</span><h2>تمارين</h2><span class="tiny">${les.exercises.length} ${arN(les.exercises.length,'exercise')}</span></div>
         ${les.exercises.map(exBlock).join('')}
       </section>
 
       <section class="block" id="s6">
-        <div class="block-h"><span class="n">06</span><h2>اختبار قصير</h2><span class="tiny">${les.quiz.length} أسئلة</span></div>
+        <div class="block-h"><span class="n">06</span><h2>اختبار قصير</h2><span class="tiny">${les.quiz.length} ${arN(les.quiz.length,'question')}</span></div>
         ${les.quiz.map((q,i)=>exBlock({...q,type:q.type||'mcq'},les.exercises.length+i)).join('')}
       </section>
 

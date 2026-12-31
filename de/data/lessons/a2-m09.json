@@ -1,5 +1,5 @@
 {
- "id": "a2-m09",
+ "module": "a2-m09",
  "lessons": [
   {
    "id": "a2-m09-l1",
@@ -67,6 +67,26 @@
      "pl": "",
      "ex": "Man sollte die Preise vergleichen.",
      "exAr": "خاص الواحد يقارن الأثمنة."
+    },
+    {
+     "de": "die Freundin",
+     "ar": "الصديقة",
+     "pl": "die Freundinnen"
+    },
+    {
+     "de": "der Mensch",
+     "ar": "الإنسان",
+     "pl": "die Menschen"
+    },
+    {
+     "de": "der Herr",
+     "ar": "السيد",
+     "pl": "die Herren"
+    },
+    {
+     "de": "die Dame",
+     "ar": "السيدة",
+     "pl": "die Damen"
     }
    ],
    "grammar": {
@@ -306,6 +326,16 @@
      "pl": "die Vorschläge",
      "ex": "Ich habe einen Vorschlag.",
      "exAr": "عندي اقتراح."
+    },
+    {
+     "de": "der Junge",
+     "ar": "الولد",
+     "pl": "die Jungen"
+    },
+    {
+     "de": "das Mädchen",
+     "ar": "الفتاة",
+     "pl": "die Mädchen"
     }
    ],
    "grammar": {

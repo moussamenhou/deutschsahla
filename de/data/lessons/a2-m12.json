@@ -1,5 +1,5 @@
 {
- "id": "a2-m12",
+ "module": "a2-m12",
  "lessons": [
   {
    "id": "a2-m12-l1",
@@ -67,6 +67,36 @@
      "pl": "",
      "ex": "Ordnen Sie die Anzeigen zu.",
      "exAr": "طابق الإعلانات."
+    },
+    {
+     "de": "der Lehrer",
+     "ar": "الأستاذ",
+     "pl": "die Lehrer"
+    },
+    {
+     "de": "der Schüler",
+     "ar": "التلميذ",
+     "pl": "die Schüler"
+    },
+    {
+     "de": "der Stift",
+     "ar": "القلم",
+     "pl": "die Stifte"
+    },
+    {
+     "de": "der Fehler",
+     "ar": "الخطأ",
+     "pl": "die Fehler"
+    },
+    {
+     "de": "der Bleistift",
+     "ar": "القلم الرصاص",
+     "pl": "die Bleistifte"
+    },
+    {
+     "de": "die Seite",
+     "ar": "الصفحة",
+     "pl": "die Seiten"
     }
    ],
    "grammar": {
@@ -306,6 +336,16 @@
      "pl": "die Wörter",
      "ex": "Schreiben Sie circa vierzig Wörter.",
      "exAr": "كتب تقريباً ربعين كلمة."
+    },
+    {
+     "de": "das Buch",
+     "ar": "الكتاب",
+     "pl": "die Bücher"
+    },
+    {
+     "de": "das Heft",
+     "ar": "الدفتر",
+     "pl": "die Hefte"
     }
    ],
    "grammar": {

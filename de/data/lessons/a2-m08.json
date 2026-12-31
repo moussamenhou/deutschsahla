@@ -1,5 +1,5 @@
 {
- "id": "a2-m08",
+ "module": "a2-m08",
  "lessons": [
   {
    "id": "a2-m08-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Bitte machen Sie genaue Angaben.",
      "exAr": "أعط معلومات دقيقة من فضلك."
+    },
+    {
+     "de": "die Post",
+     "ar": "البريد",
+     "pl": ""
+    },
+    {
+     "de": "die Bank",
+     "ar": "البنك؛ المقعد الطويل",
+     "pl": "die Banken / die Bänke"
+    },
+    {
+     "de": "das Kino",
+     "ar": "السينما",
+     "pl": "die Kinos"
+    },
+    {
+     "de": "die Bibliothek",
+     "ar": "المكتبة",
+     "pl": "die Bibliotheken"
+    },
+    {
+     "de": "das Museum",
+     "ar": "المتحف",
+     "pl": "die Museen"
+    },
+    {
+     "de": "das Rathaus",
+     "ar": "البلدية",
+     "pl": "die Rathäuser"
+    },
+    {
+     "de": "die Feuerwehr",
+     "ar": "الدفاع المدني",
+     "pl": ""
+    },
+    {
+     "de": "die Polizei",
+     "ar": "الشرطة",
+     "pl": ""
     }
    ],
    "grammar": {
@@ -301,6 +341,31 @@
      "pl": "",
      "ex": "Bitte unterschreiben Sie den Antrag.",
      "exAr": "وقّع الطلب من فضلك."
+    },
+    {
+     "de": "die Kirche",
+     "ar": "الكنيسة",
+     "pl": "die Kirchen"
+    },
+    {
+     "de": "der Park",
+     "ar": "الحديقة العامة",
+     "pl": "die Parks"
+    },
+    {
+     "de": "der Platz",
+     "ar": "الساحة",
+     "pl": "die Plätze"
+    },
+    {
+     "de": "der Eingang",
+     "ar": "المدخل",
+     "pl": "die Eingänge"
+    },
+    {
+     "de": "der Kanal",
+     "ar": "القناة",
+     "pl": "die Kanäle"
     }
    ],
    "grammar": {

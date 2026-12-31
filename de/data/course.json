@@ -329,6 +329,29 @@
    ]
   },
   {
+   "id": "a1-m13",
+   "level": "a1",
+   "n": 13,
+   "title": "عند الطبيب وكم الساعة",
+   "titleDe": "Beim Arzt und wie spät ist es?",
+   "desc": "كلمتان تحتاجهما في أول أسبوع: كيف تحجز موعداً عند الطبيب وتقول ما يؤلمك، وكيف تسأل عن الوقت وتفهم الجواب.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a1-m13-l1",
+     "title": "في عيادة الطبيب",
+     "de": "Ich habe einen Termin.",
+     "minutes": 15
+    },
+    {
+     "id": "a1-m13-l2",
+     "title": "كم الساعة؟",
+     "de": "Wie spät ist es?",
+     "minutes": 14
+    }
+   ]
+  },
+  {
    "id": "a2-m01",
    "level": "a2",
    "n": 1,
@@ -601,6 +624,29 @@
      "title": "تدريب: الخطاب والمحادثة",
      "de": "Prüfungstraining: Schreiben und Sprechen",
      "minutes": 18
+    }
+   ]
+  },
+  {
+   "id": "a2-m13",
+   "level": "a2",
+   "n": 13,
+   "title": "في البنك ومكتب البريد",
+   "titleDe": "Bei der Bank und auf der Post",
+   "desc": "المكانان اللذان يذهبان إليهما أول شهر في ألمانيا: فتح حساب وسحب نقود، وإرسال طرد أو رسالة مسجّلة. الكلمات والصيغ التي تُقال هناك فعلاً.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "a2-m13-l1",
+     "title": "فتح حساب وسحب نقود",
+     "de": "Ich möchte ein Konto eröffnen.",
+     "minutes": 16
+    },
+    {
+     "id": "a2-m13-l2",
+     "title": "إرسال طرد أو رسالة",
+     "de": "Ich möchte ein Paket schicken.",
+     "minutes": 15
     }
    ]
   },
@@ -881,6 +927,29 @@
    ]
   },
   {
+   "id": "b1-m13",
+   "level": "b1",
+   "n": 13,
+   "title": "مقابلة العمل والمكالمات",
+   "titleDe": "Vorstellungsgespräch und Telefon",
+   "desc": "الموقفان اللذان يُقاس فيهما مستواك الحقيقي: مقابلة عمل تسأل فيها وتجيب بلا حفظ، ومكالمة في العمل تفهم فيها وتنقل رسالة بدقة.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "b1-m13-l1",
+     "title": "في مقابلة العمل",
+     "de": "Warum möchten Sie bei uns arbeiten?",
+     "minutes": 18
+    },
+    {
+     "id": "b1-m13-l2",
+     "title": "مكالمة في العمل",
+     "de": "Kann ich bitte eine Nachricht hinterlassen?",
+     "minutes": 17
+    }
+   ]
+  },
+  {
    "id": "b2-m01",
    "level": "b2",
    "n": 1,
@@ -1109,6 +1178,29 @@
      "title": "الكتابة والمحادثة: قالب الامتحان",
      "de": "Schreiben und Sprechen",
      "minutes": 18
+    }
+   ]
+  },
+  {
+   "id": "b2-m13",
+   "level": "b2",
+   "n": 13,
+   "title": "الاجتماعات وإبداء الرأي",
+   "titleDe": "Besprechungen und die eigene Meinung",
+   "desc": "كيف تُدار الجملة في اجتماع عمل بالألمانية: تقاطع بأدب، تلخّص ما قاله غيرك، تعترض بحجة، وتصل إلى قرار مكتوب.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "b2-m13-l1",
+     "title": "في الاجتماع",
+     "de": "Darf ich dazu etwas sagen?",
+     "minutes": 18
+    },
+    {
+     "id": "b2-m13-l2",
+     "title": "رأي مع حجة",
+     "de": "Meines Erachtens überzeugt das nicht.",
+     "minutes": 17
     }
    ]
   },
@@ -1385,6 +1477,29 @@
      "title": "Prüfungstraining C1: الاستراتيجية والنموذج",
      "de": "Prüfungstraining C1 Hochschule",
      "minutes": 25
+    }
+   ]
+  },
+  {
+   "id": "c1-m13",
+   "level": "c1",
+   "n": 13,
+   "title": "الكتابة الأكاديمية: الربط والتحفّظ",
+   "titleDe": "Wissenschaftliches Schreiben: Verknüpfen und Abschwächen",
+   "desc": "ما يفرق نصاً C1 عن نص B2 ليس المفردات النادرة، بل دقة الربط ودرجة الجزم. درسان في الروابط التي تحمل الحجة، وفي التخفيف الذي يجعل الدعوى قابلة للدفاع.",
+   "status": "ready",
+   "lessons": [
+    {
+     "id": "c1-m13-l1",
+     "title": "روابط تحمل الحجة",
+     "de": "insofern, zumal, demzufolge",
+     "minutes": 20
+    },
+    {
+     "id": "c1-m13-l2",
+     "title": "التحفّظ: درجة الجزم",
+     "de": "Es deutet darauf hin, dass …",
+     "minutes": 19
     }
    ]
   }

@@ -1,5 +1,5 @@
 /* Almaniti — game 1: matching pairs (German word vs Arabic meaning, against the clock) */
-import {esc} from '../core.js';
+import {esc, arN} from '../core.js';
 import {shell} from '../ui.js';
 import {words,pairPool,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,fmt,mmss,byId} from './kit.js';
@@ -57,7 +57,7 @@ export default function pairsGame(){
           const {improved,xp}=recordRound('pairs',rec);
           stage.innerHTML=resultCard({
             id:'pairs',score,right:matched,total:PAIRS,seconds,improved,xp,missed:rec.missed,
-            note:cleared?`كمّلت قبل الوقت، وبونوس ${fmt(bonus)} نقطة.`:'سالا الوقت قبل ما تكمل كل الأزواج.'
+            note:cleared?`كمّلت قبل الوقت، وبونوس ${fmt(bonus)} ${arN(fmt(bonus),'point')}.`:'سالا الوقت قبل ما تكمل كل الأزواج.'
           });
         };
 

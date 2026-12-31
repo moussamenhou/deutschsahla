@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast} from '../core.js';
+import {ICON,esc,mix,store,toast, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
 
@@ -94,10 +94,10 @@ export async function levelPage(level){
   <div class="page">
     <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><span>${lv.name}</span></div>
     <div class="page-head">
-      <div class="kicker">${mix(esc(`${lv.name} · ${lv.modules} وحدة`))}</div>
+      <div class="kicker">${mix(esc(`${lv.name} · ${lv.modules} ${arN(lv.modules,'module')}`))}</div>
       <h1 class="h2">${esc(lv.title)} — ${esc(lv.desc)}</h1>
       <div class="row" style="flex-wrap:wrap;gap:.4rem">
-        <span class="chip">${lv.lessons} درس</span><span class="chip">${lv.hours} ساعة تقديرية</span>
+        <span class="chip">${lv.lessons} ${arN(lv.lessons,'lesson')}</span><span class="chip">${lv.hours} ${arN(lv.hours,'hour')} تقديرية</span>
         <span class="chip ${d.done===d.total&&d.total?'chip-ok':''}">${d.done}/${d.total} مكمل</span>
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
@@ -122,7 +122,7 @@ export async function levelPage(level){
           <p class="small" style="margin:.7rem 0">${esc(m.desc)}</p>
           ${m.lessons.map(l=>`<div class="lesson-row ${store.s.lessons[l.id]?'done':''}">
             <span class="st">${store.s.lessons[l.id]?ICON.check:''}</span>
-            <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)} · ${l.minutes} دقيقة</small></span>
+            <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)} · ${l.minutes} ${arN(l.minutes,'minute')}</small></span>
             <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'أعد':'ادخل'}</a>
           </div>`).join('')}
         </div>

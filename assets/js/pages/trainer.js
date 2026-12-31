@@ -1,6 +1,6 @@
 /* Almaniti — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
    البنية بنية telc، والأسئلة كلها من عندنا. */
-import {ICON,esc,store,toast,addXp,checkBadges,playText} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,playText, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -75,7 +75,7 @@ const paceLabel = (part) => {
 const examPaceLine = (part) => {
   const m = part.examMinutes;
   if (!m) return '';
-  return `في الامتحان: ${m} دقيقة لـ ${part.nameAr}`;
+  return `في الامتحان: ${m} ${arN(m,'minute')} لـ ${part.nameAr}`;
 };
 const scoreChip = (st) => {
   if (!st) return '<span class="chip chip-soon">مازال</span>';
@@ -161,7 +161,7 @@ export async function trainerIndex() {
             ${parts.map(p => `<span class="chip">${p.nameAr}${p.extra ? ' +' : ''}</span>`).join('')}
           </div>
           <div class="lc-foot">
-            <span class="tiny">${parts.reduce((n, p) => n + poolOf(p).length, 0)} سؤال ومهمة</span>
+            <span class="tiny">${parts.reduce((n, p) => n + poolOf(p).length, 0)} ${arN(parts.reduce((n, p) => n + poolOf(p).length, 0),'question')} ومهمة</span>
             <span class="btn btn-sm btn-ghost">${weak ? `أضعف: ${weak.p.nameAr}` : 'شاهد الأجزاء'}</span>
           </div>
         </a>`;
@@ -188,9 +188,9 @@ export async function trainerLevel(lid) {
       <div class="kicker">${LEVEL_AR[lid]} · ${esc(L.name)}</div>
       <h1 class="h2">اختر الجزء الذي تريد التدريب عليه</h1>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
-        ${L.written ? `<span class="chip">كتابي ${L.written} دقيقة</span>` : ''}
-        ${L.oral ? `<span class="chip">شفوي ${L.oral} دقيقة</span>` : ''}
-        ${L.total ? `<span class="chip chip-gold">${L.total} نقطة · النجاح ${L.pass}</span>` : ''}
+        ${L.written ? `<span class="chip">كتابي ${L.written} ${arN(L.written,'minute')}</span>` : ''}
+        ${L.oral ? `<span class="chip">شفوي ${L.oral} ${arN(L.oral,'minute')}</span>` : ''}
+        ${L.total ? `<span class="chip chip-gold">${L.total} ${arN(L.total,'point')} · النجاح ${L.pass}</span>` : ''}
         <a class="chip" href="#/exam/${L.examId}">النموذج الكامل</a>
       </div>
     </div>
@@ -207,7 +207,7 @@ export async function trainerLevel(lid) {
         <div class="exam-meta" style="margin-top:.5rem">
           <span class="chip">${poolOf(p).length} ${p.type === 'write' || p.type === 'speak' ? 'مهمة' : 'سؤال'} في البنك</span>
           <span class="chip">${paceLabel(p)}</span>
-          ${p.examItems ? `<span class="chip">في الامتحان ${p.examItems} سؤال</span>` : ''}
+          ${p.examItems ? `<span class="chip">في الامتحان ${p.examItems} ${arN(p.examItems,'question')}</span>` : ''}
           ${st ? `<span class="chip">${st.runs} تدريب</span><span class="chip">أفضل ${Math.round(st.best)}%</span>` : ''}
         </div>
         ${p.extra ? '<p class="tiny" style="margin:.45rem 0 0">A1 و A2 ليس فيهما Sprachbausteine في بنية telc الرسمية. وهذه التمارين إضافة لتقوية القواعد، وليست جزءاً من الامتحان.</p>' : ''}
@@ -500,7 +500,7 @@ function mountRun(el, ctx) {
       <div class="row-between" style="gap:.4rem;flex-wrap:wrap">
         <div class="row" style="gap:.4rem">
           ${it.teil ? `<span class="chip">Teil ${it.teil}</span>` : ''}
-          ${it.points ? `<span class="chip chip-gold">${it.points} نقطة</span>` : ''}
+          ${it.points ? `<span class="chip chip-gold">${it.points} ${arN(it.points,'point')}</span>` : ''}
           ${it.src === 'new' ? '<span class="chip chip-soon">مهمة جديدة</span>' : ''}
         </div>
         <span class="tiny num">${state.i + 1}/${n}</span>
@@ -652,7 +652,7 @@ export async function trainerResult(lid, pt) {
       </p>
       <div class="row" style="justify-content:center;gap:.4rem;margin-top:.8rem;flex-wrap:wrap">
         <span class="chip ${rec.pct >= 75 ? 'chip-ok' : ''}">${rec.pct >= 75 ? 'جيد، واصل' : rec.pct >= 50 ? 'متوسط، يحتاج تدريباً' : 'هذا الجزء يحتاج عملاً'}</span>
-        <span class="chip">${rec.selfAssessed ? `${Math.max(1, Math.round(rec.seconds / Math.max(1, rec.n) / 60))} دقيقة للمهمة · الإيقاع ${Math.round(pace / 60)} دقايق` : `${avgSec} ثانية للسؤال · الإيقاع ${pace} ثانية`}</span>
+        <span class="chip">${rec.selfAssessed ? `${Math.max(1, Math.round(rec.seconds / Math.max(1, rec.n) / 60))} ${arN(Math.max(1, Math.round(rec.seconds / Math.max(1, rec.n) / 60)),'minute')} للمهمة · الإيقاع ${Math.round(pace / 60)} دقايق` : `${avgSec} ثانية للسؤال · الإيقاع ${pace} ثانية`}</span>
         ${rec.overCount ? `<span class="chip">${rec.overCount} ${rec.selfAssessed ? 'مهمة' : 'سؤال'} انتهى وقته</span>` : '<span class="chip">كل شيء في الوقت</span>'}
       </div>
     </div>

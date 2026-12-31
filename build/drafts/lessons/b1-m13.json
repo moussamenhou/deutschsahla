@@ -1,0 +1,486 @@
+{
+ "id": "b1-m13",
+ "level": "b1",
+ "n": 13,
+ "title": "مقابلة العمل والمكالمات",
+ "titleDe": "Vorstellungsgespräch und Telefon",
+ "desc": "الموقفان اللذان يُقاس فيهما مستواك الحقيقي: مقابلة عمل تسأل فيها وتجيب بلا حفظ، ومكالمة في العمل تفهم فيها وتنقل رسالة بدقة.",
+ "lessons": [
+  {
+   "id": "b1-m13-l1",
+   "title": "في مقابلة العمل",
+   "de": "Warum möchten Sie bei uns arbeiten?",
+   "minutes": 18,
+   "goals": [
+    "تقدم نفسك في دقيقة واحدة بلا قراءة",
+    "تجيب عن سؤال القوة والضعف بصدق وذكاء",
+    "تسأل سؤالين عن الوظيفة في النهاية"
+   ],
+   "vocab": [
+    {
+     "de": "die Bewerbung",
+     "ar": "طلب التوظيف",
+     "pl": "die Bewerbungen",
+     "ex": "Ich habe meine Bewerbung per E-Mail geschickt.",
+     "exAr": "أرسلت طلب التوظيف بالبريد الإلكتروني."
+    },
+    {
+     "de": "das Vorstellungsgespräch",
+     "ar": "مقابلة العمل",
+     "pl": "die Vorstellungsgespräche",
+     "ex": "Das Vorstellungsgespräch ist am Montag.",
+     "exAr": "المقابلة يوم الاثنين."
+    },
+    {
+     "de": "die Erfahrung",
+     "ar": "الخبرة",
+     "pl": "die Erfahrungen",
+     "ex": "Ich habe zwei Jahre Erfahrung im Lager.",
+     "exAr": "عندي سنتان من الخبرة في المخزن."
+    },
+    {
+     "de": "die Stärke",
+     "ar": "نقطة القوة",
+     "pl": "die Stärken",
+     "ex": "Meine Stärke ist, dass ich ruhig bleibe.",
+     "exAr": "نقطة قوتي أنني أبقى هادئاً."
+    },
+    {
+     "de": "die Schwäche",
+     "ar": "نقطة الضعف",
+     "pl": "die Schwächen",
+     "ex": "Eine Schwäche ist mein Akzent, daran arbeite ich.",
+     "exAr": "من نقاط ضعفي لهجتي، وأنا أعمل عليها."
+    },
+    {
+     "de": "die Stelle",
+     "ar": "الوظيفة (الشاغرة)",
+     "pl": "die Stellen",
+     "ex": "Die Stelle ist ab März frei.",
+     "exAr": "الوظيفة شاغرة من مارس."
+    },
+    {
+     "de": "der Lebenslauf",
+     "ar": "السيرة الذاتية",
+     "pl": "die Lebensläufe",
+     "ex": "Mein Lebenslauf liegt bei.",
+     "exAr": "سيرتي الذاتية مرفقة."
+    },
+    {
+     "de": "sich bewerben",
+     "ar": "يتقدم لوظيفة",
+     "pl": "",
+     "ex": "Ich bewerbe mich um die Stelle als Lagerhelfer.",
+     "exAr": "أتقدم لوظيفة مساعد مخزن."
+    }
+   ],
+   "grammar": {
+    "title": "Konjunktiv II للتهذيب: könnte, würde, hätte",
+    "body": "في المقابلة لا نطلب بصيغة الأمر. نستعمل könnte (أيمكن)، würde (كنت سـ…)، hätte (لو كان عندي). هذه الصيغ تجعل الطلب مهذباً وتترك مجالاً للطرف الآخر، وهي علامة مستوى في الألمانية.",
+    "table": {
+     "cols": [
+      "الصيغة",
+      "المثال",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "könnte",
+       "Könnten Sie mir mehr über die Aufgaben erzählen?",
+       "أيمكنك أن تحكي لي أكثر عن المهام؟"
+      ],
+      [
+       "würde",
+       "Ich würde gern im Team arbeiten.",
+       "أود أن أعمل في الفريق."
+      ],
+      [
+       "hätte",
+       "Hätte die Stelle feste Arbeitszeiten?",
+       "هل للوظيفة أوقات عمل ثابتة؟"
+      ],
+      [
+       "wäre",
+       "Es wäre gut, wenn ich im Februar anfangen könnte.",
+       "سيكون جيداً لو أستطيع البدء في فبراير."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Chefin",
+     "de": "Guten Tag, Herr El Amrani. Erzählen Sie kurz von sich.",
+     "ar": "نهارك سعيد يا سيد العمراني. احكِ لي عن نفسك بإيجاز."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich komme aus Marokko und lebe seit zwei Jahren in Köln. Ich habe zwei Jahre im Lager gearbeitet und dabei gelernt, genau und schnell zu arbeiten.",
+     "ar": "أنا من المغرب وأعيش في كولونيا منذ سنتين. عملت سنتين في مخزن وتعلمت هناك أن أعمل بدقة وسرعة."
+    },
+    {
+     "who": "Chefin",
+     "de": "Was ist Ihre größte Schwäche?",
+     "ar": "ما أكبر نقطة ضعف عندك؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Mein Akzent ist noch deutlich. Ich spreche jeden Tag mit Kollegen und besuche einen Abendkurs, damit das besser wird.",
+     "ar": "لهجتي ما زالت واضحة. أتحدث كل يوم مع الزملاء وأحضر دورة مسائية ليصبح ذلك أفضل."
+    },
+    {
+     "who": "Chefin",
+     "de": "Hätten Sie im Februar Zeit?",
+     "ar": "هل ستكون متفرغاً في فبراير؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Ja. Könnten Sie mir noch sagen, wie die Arbeitszeiten sind?",
+     "ar": "نعم. أيمكنك أن تخبرني أيضاً بأوقات العمل؟"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„___ Sie mir mehr über die Aufgaben erzählen?“ (تهذيب)",
+     "opts": [
+      "Könnten",
+      "Können Sie mal",
+      "Kannst"
+     ],
+     "a": 0,
+     "why": "الصيغة المهذبة هي Könnten."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich habe zwei Jahre ___ im Lager.“",
+     "opts": [
+      "Erfahrung",
+      "Stelle",
+      "Bewerbung"
+     ],
+     "a": 0,
+     "why": "الخبرة هي Erfahrung."
+    },
+    {
+     "type": "mcq",
+     "q": "ما الذي لا يُقال في مقابلة عن نقطة الضعف؟",
+     "opts": [
+      "„Ich habe keine Schwäche.“",
+      "„Mein Akzent ist noch deutlich.“",
+      "„Ich brauche bei neuen Aufgaben etwas Zeit.“"
+     ],
+     "a": 0,
+     "why": "إنكار الضعف كله يُفهم كعدم صدق؛ الجواب الصادق مع خطة أفضل."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich ___ mich um die Stelle als Lagerhelfer.“",
+     "opts": [
+      "bewerbe",
+      "bewerbe mich um",
+      "bewerbe für"
+     ],
+     "a": 0,
+     "why": "sich bewerben um + النصب: ich bewerbe mich um die Stelle."
+    },
+    {
+     "type": "mcq",
+     "q": "„___ die Stelle feste Arbeitszeiten?“",
+     "opts": [
+      "Hätte",
+      "Hat sie mal",
+      "Würde"
+     ],
+     "a": 0,
+     "why": "في السؤال المهذب: Hätte die Stelle …?"
+    },
+    {
+     "type": "mcq",
+     "q": "„Mein ___ liegt bei.“ (السيرة الذاتية)",
+     "opts": [
+      "Lebenslauf",
+      "Bewerbung",
+      "Gespräch"
+     ],
+     "a": 0,
+     "why": "السيرة الذاتية هي der Lebenslauf."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "„Es ___ gut, wenn ich früher anfangen könnte.“",
+     "opts": [
+      "wäre",
+      "war",
+      "wird"
+     ],
+     "a": 0,
+     "why": "الصيغة المهذبة: es wäre gut."
+    },
+    {
+     "type": "mcq",
+     "q": "ماذا تسأل في نهاية المقابلة؟",
+     "opts": [
+      "عن أوقات العمل والمهام",
+      "عن راتب المدير",
+      "عن عمر الفريق"
+     ],
+     "a": 0,
+     "why": "أسئلة عن الوظيفة نفسها، لا عن أمور شخصية أو حساسة."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich würde gern im Team ___ .“",
+     "opts": [
+      "arbeiten",
+      "arbeitet",
+      "gearbeitet"
+     ],
+     "a": 0,
+     "why": "بعد würde يأتي المصدر في آخر الجملة."
+    }
+   ],
+   "theme": "work"
+  },
+  {
+   "id": "b1-m13-l2",
+   "title": "مكالمة في العمل",
+   "de": "Kann ich bitte eine Nachricht hinterlassen?",
+   "minutes": 17,
+   "goals": [
+    "ترد على الهاتف وتنقل المكالمة",
+    "تترك رسالة واضحة: من، لماذا، ومتى يتصل",
+    "تفهم حين يكون الشخص مشغولاً وتتصرف"
+   ],
+   "vocab": [
+    {
+     "de": "der Anruf",
+     "ar": "المكالمة (الاتصال)",
+     "pl": "die Anrufe",
+     "ex": "Ich habe einen Anruf für Sie.",
+     "exAr": "عندك مكالمة."
+    },
+    {
+     "de": "annehmen",
+     "ar": "يرد على (الهاتف)",
+     "pl": "",
+     "ex": "Niemand nimmt das Telefon an.",
+     "exAr": "لا أحد يرد على الهاتف."
+    },
+    {
+     "de": "weiterleiten",
+     "ar": "يحوّل (المكالمة)",
+     "pl": "",
+     "ex": "Ich leite Sie an die Buchhaltung weiter.",
+     "exAr": "أحوّلك إلى قسم المحاسبة."
+    },
+    {
+     "de": "die Nachricht",
+     "ar": "الرسالة",
+     "pl": "die Nachrichten",
+     "ex": "Kann ich eine Nachricht hinterlassen?",
+     "exAr": "أيمكنني ترك رسالة؟"
+    },
+    {
+     "de": "zurückrufen",
+     "ar": "يعاود الاتصال",
+     "pl": "",
+     "ex": "Ich rufe Sie in einer Stunde zurück.",
+     "exAr": "سأعاود الاتصال بك بعد ساعة."
+    },
+    {
+     "de": "die Durchwahl",
+     "ar": "الرقم الداخلي",
+     "pl": "die Durchwahlen",
+     "ex": "Meine Durchwahl ist 214.",
+     "exAr": "رقمي الداخلي 214."
+    },
+    {
+     "de": "besetzt",
+     "ar": "مشغول (الخط)",
+     "pl": "",
+     "ex": "Die Leitung ist besetzt.",
+     "exAr": "الخط مشغول."
+    },
+    {
+     "de": "der Termin",
+     "ar": "الموعد",
+     "pl": "die Termine",
+     "ex": "Der Termin am Dienstag muss leider verschoben werden.",
+     "exAr": "موعد الثلاثاء يجب للأسف تأجيله."
+    }
+   ],
+   "grammar": {
+    "title": "الهاتف في العمل: صيغ ثابتة ومهذبة",
+    "body": "المكالمة المهنية في الألمانية لها صيغ تكاد تكون ثابتة، ومعرفتها أهم من النحو كله في هذا الموقف. الجملة القصيرة الواضحة أفضل من جملة طويلة تتعثر فيها. وانتبه: في الهاتف لا ترى وجهك، فالتهذيب كله في الكلمات.",
+    "table": {
+     "cols": [
+      "الموقف",
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "الرد",
+       "Firma Weber, guten Tag. Was kann ich für Sie tun?",
+       "شركة فيبر، نهارك سعيد. كيف أساعدك؟"
+      ],
+      [
+       "طلب شخص",
+       "Könnte ich bitte mit Herrn Klein sprechen?",
+       "أيمكنني التحدث مع السيد كلاين؟"
+      ],
+      [
+       "الشخص مشغول",
+       "Er ist gerade in einem Termin. Kann ich etwas ausrichten?",
+       "هو في موعد الآن. أيمكنني أن أنقل شيئاً؟"
+      ],
+      [
+       "ترك رسالة",
+       "Bitte sagen Sie ihm, dass ich angerufen habe.",
+       "قل له من فضلك إنني اتصلت."
+      ]
+     ]
+    }
+   },
+   "dialog": [
+    {
+     "who": "Youssef",
+     "de": "Firma Weber, guten Tag. Was kann ich für Sie tun?",
+     "ar": "شركة فيبر، نهارك سعيد. كيف أساعدك؟"
+    },
+    {
+     "who": "Anrufer",
+     "de": "Guten Tag. Mein Name ist Sahin. Könnte ich bitte mit Frau Klein sprechen?",
+     "ar": "نهارك سعيد. اسمي شاهين. أيمكنني التحدث مع السيدة كلاين؟"
+    },
+    {
+     "who": "Youssef",
+     "de": "Frau Klein ist gerade in einem Termin. Kann ich etwas ausrichten?",
+     "ar": "السيدة كلاين في موعد الآن. أيمكنني أن أنقل شيئاً؟"
+    },
+    {
+     "who": "Anrufer",
+     "de": "Ja, bitte. Es geht um die Lieferung von Montag.",
+     "ar": "نعم، من فضلك. الأمر يتعلق بتوصيل يوم الاثنين."
+    },
+    {
+     "who": "Youssef",
+     "de": "Ich notiere es. Wie erreicht sie Sie am besten?",
+     "ar": "سأدوّن ذلك. كيف تصل إليك بأفضل طريقة؟"
+    },
+    {
+     "who": "Anrufer",
+     "de": "Unter meiner Durchwahl 214. Ich bin bis fünf im Büro.",
+     "ar": "على رقمي الداخلي 214. أكون في المكتب حتى الخامسة."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "mcq",
+     "q": "„Könnte ich bitte mit Herrn Klein ___ ?“",
+     "opts": [
+      "sprechen",
+      "reden mit",
+      "spreche"
+     ],
+     "a": 0,
+     "why": "بعد könnte يأتي المصدر في آخر الجملة: sprechen."
+    },
+    {
+     "type": "mcq",
+     "q": "ماذا تقول حين يكون الشخص في اجتماع؟",
+     "opts": [
+      "Er ist gerade in einem Termin.",
+      "Er ist nicht da, tschüss.",
+      "Er will nicht."
+     ],
+     "a": 0,
+     "why": "الصيغة المهنية: er ist gerade in einem Termin."
+    },
+    {
+     "type": "mcq",
+     "q": "„Kann ich eine Nachricht ___ ?“",
+     "opts": [
+      "hinterlassen",
+      "machen",
+      "geben"
+     ],
+     "a": 0,
+     "why": "التعبير الثابت: eine Nachricht hinterlassen."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich leite Sie an die Buchhaltung ___ .“",
+     "opts": [
+      "weiter",
+      "an",
+      "auf"
+     ],
+     "a": 0,
+     "why": "weiterleiten فعل ينفصل: leite … weiter."
+    },
+    {
+     "type": "mcq",
+     "q": "„Die Leitung ist ___ .“ أي لا يمكن الاتصال الآن.",
+     "opts": [
+      "besetzt",
+      "frei",
+      "offen"
+     ],
+     "a": 0,
+     "why": "besetzt = الخط مشغول."
+    },
+    {
+     "type": "mcq",
+     "q": "„Ich rufe Sie später ___ .“",
+     "opts": [
+      "zurück",
+      "an",
+      "auf"
+     ],
+     "a": 0,
+     "why": "zurückrufen: rufe … zurück."
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "كيف تبدأ مكالمة مهنية؟",
+     "opts": [
+      "Firma Weber, guten Tag.",
+      "Hallo, wer ist da?",
+      "Ja?"
+     ],
+     "a": 0,
+     "why": "اسم الشركة ثم التحية، بلا اختصار."
+    },
+    {
+     "type": "mcq",
+     "q": "„Wie ___ ich Sie am besten?“",
+     "opts": [
+      "erreiche",
+      "rufe",
+      "spreche"
+     ],
+     "a": 0,
+     "why": "erreichen = أصل إلى الشخص."
+    },
+    {
+     "type": "mcq",
+     "q": "„Es ___ um die Lieferung von Montag.“",
+     "opts": [
+      "geht",
+      "ist",
+      "macht"
+     ],
+     "a": 0,
+     "why": "التعبير: es geht um + النصب = الأمر يتعلق بـ."
+    }
+   ],
+   "theme": "work"
+  }
+ ]
+}

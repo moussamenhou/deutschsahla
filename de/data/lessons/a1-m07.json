@@ -1,5 +1,5 @@
 {
- "id": "a1-m07",
+ "module": "a1-m07",
  "lessons": [
   {
    "id": "a1-m07-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Ich möchte einen Tee.",
      "exAr": "أريد شاياً."
+    },
+    {
+     "de": "der Käse",
+     "ar": "الجبن",
+     "pl": "die Käse"
+    },
+    {
+     "de": "das Ei",
+     "ar": "البيضة",
+     "pl": "die Eier"
+    },
+    {
+     "de": "die Kartoffel",
+     "ar": "البطاطس",
+     "pl": "die Kartoffeln"
+    },
+    {
+     "de": "der Reis",
+     "ar": "الأرز",
+     "pl": ""
+    },
+    {
+     "de": "die Suppe",
+     "ar": "الحساء",
+     "pl": "die Suppen"
+    },
+    {
+     "de": "der Salat",
+     "ar": "السلطة",
+     "pl": "die Salate"
+    },
+    {
+     "de": "der Zucker",
+     "ar": "السكر",
+     "pl": ""
+    },
+    {
+     "de": "das Salz",
+     "ar": "الملح",
+     "pl": ""
     }
    ],
    "grammar": {
@@ -301,6 +341,46 @@
      "pl": "die Trinkgelder",
      "ex": "Das Trinkgeld ist inklusive.",
      "exAr": "البقشيش داخل."
+    },
+    {
+     "de": "der Fisch",
+     "ar": "السمك",
+     "pl": "die Fische"
+    },
+    {
+     "de": "der Apfel",
+     "ar": "التفاحة",
+     "pl": "die Äpfel"
+    },
+    {
+     "de": "der Tee",
+     "ar": "الشاي",
+     "pl": "die Tees"
+    },
+    {
+     "de": "der Saft",
+     "ar": "العصير",
+     "pl": "die Säfte"
+    },
+    {
+     "de": "das Bier",
+     "ar": "البيرة",
+     "pl": "die Biere"
+    },
+    {
+     "de": "das Restaurant",
+     "ar": "المطعم",
+     "pl": "die Restaurants"
+    },
+    {
+     "de": "das Eis",
+     "ar": "الآيس كريم / الجليد",
+     "pl": ""
+    },
+    {
+     "de": "das Glas",
+     "ar": "الكأس / الزجاج",
+     "pl": "die Gläser"
     }
    ],
    "grammar": {

@@ -9,7 +9,7 @@
    Every failure below (no mic, blocked mic, insecure origin, silence, no
    recognition, recognition that failed) leaves the page working and says what
    happened in Darija — never an English error. */
-import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import * as SPK from '../speak.js';
@@ -194,7 +194,7 @@ const recReason=r=>r==='nospeech'?'nospeech':(r&&r!=='off'&&r!=='start')?'neterr
 /* ---------- shared bits ---------- */
 const lvLabel=SPK.levelLabel;
 const SRC_AR={dlg:'من حوار',gra:'من القاعدة',vex:'من المفردات'};
-const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع تسجيلاتك ولا شيئاً عنك. والخارج الوحيد عدّاد زيارات مجهول، بلا كوكيز ولا هوية.</span></div>`;
+const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع شيئاً.</span></div>`;
 const recLine=()=>{
   const has=!!SR();
   if(!has)return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام غير متوفر في هذا المتصفح، إذن ستقارن نفسك بالصوت — بلا نقطة مزيفة.</span></div>`;
@@ -251,7 +251,7 @@ export async function speakIndex(){
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div>
           <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${sp.attempts?'كمّل من هنا':'ابدا من هنا'} · ${lvLabel(lv)}</div>
-          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${SPK.SESSION} جمل، واحدة بعد الأخرى</div>
+          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">${SPK.SESSION} ${arN(SPK.SESSION,'sentence')}، واحدة بعد الأخرى</div>
         </div>
         <div class="row" style="gap:.4rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/speak/run">${ICON.mic} ابدا التسجيل</a>
@@ -270,7 +270,7 @@ export async function speakIndex(){
     ${has&&!SPK.asked()?consentCard():statusCard()}
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="row-between"><div class="h4">المستوى</div><span class="tiny">${c.all} جملة فكل المستويات</span></div>
+      <div class="row-between"><div class="h4">المستوى</div><span class="tiny">${c.all} ${arN(c.all,'sentence')} فكل المستويات</span></div>
       <div class="sp-chips" data-lv>
         ${SPK.LEVELS.map(x=>`<button type="button" data-set-lv="${x.id}" class="${x.id===lv?'on':''}">${x.name}</button>`).join('')}
       </div>
@@ -388,7 +388,7 @@ export async function speakLesson(lessonId){
     `<a class="btn btn-primary" href="#/speak/run">جلسة ${lvLabel(SPK.level())}</a>`);
   const lv=String(mod.level||'').toUpperCase();
   const html=sessionHtml({title:'نطق · '+les.title,
-    sub:`${items.length} جمل من هذا الدرس (${lv}) — الحوار والأمثلة، بصوتها المسجل.`,
+    sub:`${items.length} ${arN(items.length,'sentence')} من هذا الدرس (${lv}) — الحوار والأمثلة، بصوتها المسجل.`,
     back:'#/lesson/'+lessonId,backLabel:'الدرس',here:'النطق',count:items.length});
   return {html:shell(html,{active:'speak'}),mount:el=>mountSession(el,items)};
 }
@@ -733,7 +733,7 @@ function mountSession(el,items){
     bar.style.width='100%';
     avgEl.textContent=avg===null?'—':avg+'%';
     stage.innerHTML=`<div class="sp-card sp-summary">
-      <div class="sp-meta"><span class="chip">${st.out.length} محاولة</span><span class="chip">${scored.length} مصححة</span></div>
+      <div class="sp-meta"><span class="chip">${st.out.length} ${arN(st.out.length,'attempt')}</span><span class="chip">${scored.length} مصححة</span></div>
       <div class="sp-big">${avg===null?'<span class="de">—</span>':`<span class="num">${avg}</span><small>%</small>`}</div>
       <div class="sp-sub">${avg===null?'هذه الجلسة كانت بلا نقطة (مقارنة ذاتية). ومع ذلك، سُجّلت المحاولات.':(avg>=85?'نطق نقي. أكمل إلى الجمل الأطول.':'انظر الكلمات أدناه، وأعد الجلسة بها.')}</div>
       <div class="sp-stats">

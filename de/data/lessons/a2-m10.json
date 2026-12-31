@@ -1,5 +1,5 @@
 {
- "id": "a2-m10",
+ "module": "a2-m10",
  "lessons": [
   {
    "id": "a2-m10-l1",
@@ -67,6 +67,41 @@
      "pl": "die Gäste",
      "ex": "Wir haben heute Gäste.",
      "exAr": "عندنا ضياف اليوم."
+    },
+    {
+     "de": "die Familie",
+     "ar": "العائلة",
+     "pl": "die Familien"
+    },
+    {
+     "de": "der Sohn",
+     "ar": "الابن",
+     "pl": "die Söhne"
+    },
+    {
+     "de": "der Großvater",
+     "ar": "الجد",
+     "pl": "die Großväter"
+    },
+    {
+     "de": "der Onkel",
+     "ar": "العم/الخال",
+     "pl": "die Onkel"
+    },
+    {
+     "de": "die Tante",
+     "ar": "العمة/الخالة",
+     "pl": "die Tanten"
+    },
+    {
+     "de": "das Baby",
+     "ar": "الرضيع",
+     "pl": "die Babys"
+    },
+    {
+     "de": "die Oma",
+     "ar": "الجدّة",
+     "pl": "die Omas"
     }
    ],
    "grammar": {
@@ -306,6 +341,16 @@
      "pl": "",
      "ex": "Ich bringe einen Salat mit.",
      "exAr": "سأحضر معي سلطة."
+    },
+    {
+     "de": "die Tochter",
+     "ar": "الابنة",
+     "pl": "die Töchter"
+    },
+    {
+     "de": "die Großmutter",
+     "ar": "الجدة",
+     "pl": "die Großmütter"
     }
    ],
    "grammar": {

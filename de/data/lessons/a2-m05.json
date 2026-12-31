@@ -1,5 +1,5 @@
 {
- "id": "a2-m05",
+ "module": "a2-m05",
  "lessons": [
   {
    "id": "a2-m05-l1",
@@ -67,6 +67,31 @@
      "pl": "die Rückerstattungen",
      "ex": "Ich möchte eine Rückerstattung.",
      "exAr": "أريد استرداد المال."
+    },
+    {
+     "de": "der Supermarkt",
+     "ar": "السوبرماركت",
+     "pl": "die Supermärkte"
+    },
+    {
+     "de": "das Geschäft",
+     "ar": "المتجر",
+     "pl": "die Geschäfte"
+    },
+    {
+     "de": "die Tasche",
+     "ar": "الحقيبة / الجيب",
+     "pl": "die Taschen"
+    },
+    {
+     "de": "der Flohmarkt",
+     "ar": "سوق المستعمل",
+     "pl": "die Flohmärkte"
+    },
+    {
+     "de": "die Kundin",
+     "ar": "العميلة",
+     "pl": "die Kundinnen"
     }
    ],
    "grammar": {
@@ -296,6 +321,16 @@
      "pl": "die Rücksendungen",
      "ex": "Die Rücksendung ist gratis.",
      "exAr": "إرجاع الطلب مجاني."
+    },
+    {
+     "de": "das Geld",
+     "ar": "المال",
+     "pl": ""
+    },
+    {
+     "de": "die Quittung",
+     "ar": "الإيصال",
+     "pl": "die Quittungen"
     }
    ],
    "grammar": {

@@ -1,5 +1,5 @@
 {
- "id": "b2-m02",
+ "module": "b2-m02",
  "lessons": [
   {
    "id": "b2-m02-l1",
@@ -67,6 +67,46 @@
      "pl": "",
      "ex": "Das neue Programm entlastet die Kollegen im Lager.",
      "exAr": "البرنامج الجديد يخفف العبء عن الزملاء في المستودع."
+    },
+    {
+     "de": "der Urlaub",
+     "ar": "الإجازة",
+     "pl": "die Urlaube"
+    },
+    {
+     "de": "der Bäcker",
+     "ar": "الخبّاز",
+     "pl": "die Bäcker"
+    },
+    {
+     "de": "das Team",
+     "ar": "الفريق",
+     "pl": "die Teams"
+    },
+    {
+     "de": "der Job",
+     "ar": "العمل (الوظيفة)",
+     "pl": "die Jobs"
+    },
+    {
+     "de": "das Design",
+     "ar": "التصميم",
+     "pl": ""
+    },
+    {
+     "de": "die Bäckermeisterin",
+     "ar": "رئيسة المخبز",
+     "pl": "die Bäckermeisterinnen"
+    },
+    {
+     "de": "die Konditorin",
+     "ar": "صانعة الحلويات",
+     "pl": "die Konditorinnen"
+    },
+    {
+     "de": "der Holzvogel",
+     "ar": "عصفور خشبي",
+     "pl": "die Holzvögel"
     }
    ],
    "grammar": {
@@ -316,6 +356,16 @@
      "pl": "",
      "ex": "Am Ende muss die Führungskraft entscheiden.",
      "exAr": "في النهاية يجب أن يقرر المسؤول."
+    },
+    {
+     "de": "der Hobel",
+     "ar": "المسحجة (أداة النجارة)",
+     "pl": "die Hobel"
+    },
+    {
+     "de": "die Uniform",
+     "ar": "الزي الرسمي",
+     "pl": "die Uniformen"
     }
    ],
    "grammar": {
@@ -565,6 +615,16 @@
      "pl": "",
      "ex": "Wer nie Pause macht, kann ausbrennen.",
      "exAr": "من لا يأخذ راحة قد يصاب بالاحتراق النفسي."
+    },
+    {
+     "de": "die Werkzeugkiste",
+     "ar": "صندوق العدة",
+     "pl": "die Werkzeugkisten"
+    },
+    {
+     "de": "das Holz",
+     "ar": "الخشب",
+     "pl": "die Hölzer"
     }
    ],
    "grammar": {
