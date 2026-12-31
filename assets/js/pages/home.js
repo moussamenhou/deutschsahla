@@ -4,6 +4,7 @@ import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
 import {paintVisits} from '../counter.js';
 
+const grp=n=>String(n??0).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
 export default async function home(){
@@ -94,7 +95,7 @@ export default async function home(){
       </div>`:''}
       <div class="dp-foot">
         <span class="pip"></span>
-        <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${audioCount}</span> ملف صوتي</span>
+        <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${grp(audioCount)}</span> ملف صوتي</span>
         <a class="go" href="#/lesson/a1-m01-l1">افتح الدرس ${ICON.arrow}</a>
       </div>
     </div>
@@ -102,10 +103,10 @@ export default async function home(){
 </section>
 
 <div class="stats-strip"><div class="wrap">
-  <div><b class="num" data-st="lessons">${st.lessons}</b><span>درس مكتوب كامل</span></div>
-  <div><b class="num" data-st="vocab">${st.vocab}</b><span>كلمة بالنطق الألماني</span></div>
-  <div><b class="num" data-st="exercises">${st.exercises}</b><span>سؤال وتمرين</span></div>
-  <div><b class="num" data-st="hours">${Math.round(st.minutes/60)}</b><span>ساعة محتوى</span></div>
+  <div><b class="num" data-st="lessons">${grp(st.lessons)}</b><span>درس مكتوب كامل</span></div>
+  <div><b class="num" data-st="vocab">${grp(st.vocab)}</b><span>كلمة بالنطق الألماني</span></div>
+  <div><b class="num" data-st="exercises">${grp(st.exercises)}</b><span>سؤال وتمرين</span></div>
+  <div><b class="num" data-st="hours">${grp(Math.round(st.minutes/60))}</b><span>ساعة محتوى</span></div>
 </div></div>
 
 <section class="sect"><div class="wrap">
@@ -166,7 +167,7 @@ export default async function home(){
   <div class="honest rv">
     <div class="honest-card now"><h3>${ICON.check} متوفر الآن، مجاناً</h3><ul>
       <li><span data-st="lessons">${st.lessons}</span> درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
-      <li>قاموس <span data-st="words">${st.words}</span> كلمة بالنطق الألماني</li>
+      <li>قاموس <span data-st="words">${grp(st.words)}</span> كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
       <li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span> بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
@@ -190,7 +191,7 @@ export default async function home(){
     <div class="plan">
       <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${st.words}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${grp(st.words)}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
       <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
       <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
     </div>
@@ -224,7 +225,7 @@ export default async function home(){
 <footer class="foot"><div class="wrap">
   <div class="foot-in">
     <div>
-      <div class="brand">${MARK}<span style="color:#F8F6EF">ألمانيتي<small style="color:rgba(247,244,236,.45)">ALMANITI</small></span></div>
+      <div class="brand">${MARK}<span style="color:#F8F6EF">ألمانيتي<small style="color:rgba(247,244,236,.62)">ALMANITI</small></span></div>
       <p style="max-width:34ch">${site.tagline}</p>
       <p class="tiny" style="margin-top:.6rem">مبني على منهج CEFR وبنية امتحانات telc. وليس تابعاً لـ telc.</p>
     </div>
@@ -259,7 +260,7 @@ export default async function home(){
       /* one small file, computed at build time from the same sources: no dictionary,
          no exam papers, no audio manifest and no 120 lesson files on this screen */
       D.statsFile().then(s2=>{
-        const set=(k,v)=>{el.querySelectorAll(`[data-st="${k}"]`).forEach(n=>{n.textContent=v;});};
+        const set=(k,v)=>{el.querySelectorAll(`[data-st="${k}"]`).forEach(n=>{n.textContent=typeof v==='number'?grp(v):v;});};
         set('lessons',s2.lessons);set('vocab',s2.vocab);set('exercises',s2.exercises);
         set('hours',Math.round(s2.minutes/60));set('words',s2.words);
         const n=s2.exams||0;

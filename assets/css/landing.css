@@ -9,7 +9,7 @@
 .lp-nav .wrap{display:flex;align-items:center;gap:var(--sp-5);height:64px}
 .lp-nav.is-scrolled{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(18px) saturate(1.1);border-bottom-color:var(--line)}
 .brand-dark{color:#F7F4EC}
-.brand-dark small{color:rgba(247,244,236,.45)}
+.brand-dark small{color:rgba(247,244,236,.62)}
 .lp-nav.is-scrolled .brand-dark{color:var(--ink)}
 .lp-nav.is-scrolled .brand-dark small{color:var(--muted-2)}
 .lp-links{display:none;gap:1.4rem;margin-inline:auto;font-size:.85rem;font-weight:600;color:rgba(247,244,236,.72)}
@@ -53,12 +53,14 @@
 .flagline{height:2px;width:52px;border-radius:0;margin:0 0 .75rem;
   background:linear-gradient(90deg,#F7F4EC 0 33.3%,#C8102E 33.3% 66.6%,var(--gold) 66.6% 100%);opacity:.85}
 
-/* ---------- hero demo panel: the product, working ---------- */
+/* ---------- hero demo panel: the product, working ----------
+   the panel is a light card in both themes, so everything inside it uses the light
+   palette literally: the dark theme's ink and grey tokens read at 1.3:1 on it */
 .demo-panel{position:relative;background:#FBF9F3;color:#0C1526;border-radius:var(--r-lg);padding:1.05rem 1.05rem .9rem;
   border:1px solid rgba(255,255,255,.5);box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 2px 0 rgba(255,255,255,.35) inset}
 .dp-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-bottom:.7rem;border-bottom:1px solid rgba(12,21,38,.1)}
 .dp-top .t{font-family:var(--f-disp);font-weight:800;font-size:.9rem;line-height:1.3}
-.dp-top .t span{display:block;font-family:var(--f-lat);font-size:.58rem;letter-spacing:.16em;color:#8A93A4;font-weight:600;margin-top:2px}
+.dp-top .t span{display:block;font-family:var(--f-lat);font-size:.58rem;letter-spacing:.16em;color:#5C6679;font-weight:600;margin-top:2px}
 .dp-sentence{display:flex;align-items:center;gap:.7rem;padding:.85rem 0;border-bottom:1px solid rgba(12,21,38,.08)}
 .dp-sentence .say{min-width:0;flex:1}
 .dp-sentence .de{font-family:var(--f-lat);font-weight:600;font-size:1.06rem;line-height:1.35;color:#0C1526;unicode-bidi:plaintext}
@@ -67,13 +69,14 @@
 .dp-sentence .audio-btn:hover{background:#12224A;color:#fff}
 .dp-sentence .audio-btn.playing{background:var(--gold);border-color:var(--gold);color:#16120A}
 .dp-q{padding-top:.8rem}
+.demo-panel .chip{color:#242E41;border-color:rgba(12,21,38,.18)}
 .dp-q .q{font-size:.8rem;font-weight:700;margin-bottom:.5rem;color:#2A3448;unicode-bidi:plaintext}
 .dp-q .opts{display:grid;gap:.35rem}
 .dp-opt{display:flex;align-items:center;gap:.5rem;font-size:.8rem;padding:.42rem .55rem;border-radius:7px;
   border:1px solid rgba(12,21,38,.1);background:#fff;font-family:var(--f-lat);direction:ltr;unicode-bidi:plaintext;
   transition:border-color .16s,background .16s;text-align:start;width:100%}
 .dp-opt:hover{border-color:rgba(12,21,38,.28)}
-.dp-opt .k{font-size:.58rem;color:#8A93A4;font-weight:700;width:14px;flex:none}
+.dp-opt .k{font-size:.58rem;color:#5C6679;font-weight:700;width:14px;flex:none}
 .dp-opt.right{background:#E9F3EC;border-color:#1C7A4E;color:#14532D;font-weight:600}
 .dp-opt.right .k{color:#1C7A4E}
 .dp-opt.wrong{background:#FBEDEA;border-color:#B23A2A;color:#7E2418}
@@ -81,7 +84,7 @@
 .dp-opt svg{width:13px;height:13px;margin-inline-start:auto;color:#1C7A4E}
 .dp-why{margin-top:.5rem;font-size:.73rem;line-height:1.6;color:#3C4658;background:#F1EDE1;border-radius:var(--r-sm);padding:.4rem .55rem;unicode-bidi:plaintext}
 .dp-foot{display:flex;align-items:center;gap:.4rem;margin-top:.8rem;padding-top:.65rem;border-top:1px solid rgba(12,21,38,.08);
-  font-size:.66rem;color:#8A93A4}
+  font-size:.66rem;color:#5C6679}
 .dp-foot .pip{width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
 .dp-foot .go{margin-inline-start:auto;font-weight:700;color:#0A1730;display:flex;align-items:center;gap:.25rem;font-size:.7rem}
 .dp-foot .go svg{width:12px;height:12px}
@@ -128,7 +131,8 @@
   .step{padding:1.6rem 1.4rem 1.4rem;border-bottom:0;border-inline-start:1px solid var(--line)}
   .step:first-child{border-inline-start:0;padding-inline-start:0}
 }
-.step .n{font-family:var(--f-lat);font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--gold);margin-bottom:.35rem}
+.step .n{font-family:var(--f-lat);font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--gold-ink);margin-bottom:.35rem}
+html[data-theme="dark"] .step .n{color:var(--gold)}
 .step b{font-family:var(--f-disp);font-size:1rem;display:block;line-height:1.4}
 .step p{font-size:.84rem;color:var(--muted);margin:.25rem 0 0;line-height:1.75;max-width:34ch}
 
@@ -224,7 +228,7 @@ html[data-theme="dark"] .faq summary:hover{color:var(--gold-2)}
 .foot a{transition:color .16s}
 .foot a:hover{color:var(--gold-2)}
 .foot li{padding:.24rem 0}
-.foot-bottom{border-top:1px solid rgba(247,244,236,.1);margin-top:var(--sp-6);padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.74rem;color:rgba(247,244,236,.42)}
+.foot-bottom{border-top:1px solid rgba(247,244,236,.1);margin-top:var(--sp-6);padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.74rem;color:rgba(247,244,236,.62)}
 
 /* mobile hero */
 @media(max-width:520px){
@@ -258,5 +262,11 @@ html[data-theme="dark"] .faq summary:hover{color:var(--gold-2)}
 .foot-support{margin:1.6rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line-2);
   font-size:.78rem;line-height:1.7;color:var(--muted)}
 .foot-support a{color:var(--gold-ink);text-decoration:underline;text-underline-offset:3px}
-.foot .foot-support{border-top-color:rgba(247,244,236,.14);color:rgba(247,244,236,.6)}
+.foot .foot-support{border-top-color:rgba(247,244,236,.14);color:rgba(247,244,236,.62)}
 .foot .foot-support a{color:#F2C14E}
+
+/* the «اختياري» chip is the one chip that sits on the dark support card in the light
+   theme: the ink gold used on paper reads at 2:1 there, so it takes the light gold */
+.plan.hot .chip-gold{color:var(--gold-2);border-color:rgba(235,203,116,.42)}
+/* the footer sits on navy in both themes: its small print needs the same lift */
+.foot .tiny{color:rgba(247,244,236,.62)}
