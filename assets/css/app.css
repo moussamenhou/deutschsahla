@@ -957,6 +957,10 @@ html[data-theme="dark"] .ct-type[aria-pressed="true"]{background:var(--gold);col
   transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .2s ease}
 .wa-float:hover{transform:translateY(-2px)}
 .wa-float.is-scrolled{box-shadow:0 18px 40px -18px rgba(11,20,36,.6),inset 0 1px 0 rgba(255,255,255,.42)}
+/* while the hero is on screen the pill is out of the way: the hero's own call to action is
+   the only thing to tap on the first screen, and the two were landing on each other */
+.wa-float.is-hero{opacity:0;transform:translateY(10px);pointer-events:none;
+  transition:opacity .18s linear,transform .18s linear}
 .wa-float-ic{display:grid;place-items:center;color:#0F7A42;flex:0 0 auto}
 .wa-float-ic svg{width:19px;height:19px}
 .wa-float-tx{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
