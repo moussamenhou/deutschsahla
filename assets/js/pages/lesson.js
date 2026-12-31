@@ -350,8 +350,12 @@ function mountLesson(el,les,total,next){
       el.querySelector('.ex')?.scrollIntoView({behavior:'smooth',block:'center'});
       return;
     }
-    const n=state.answered.size,pct=n?Math.round(state.correct/n*100):0;
-    const perfect=n>0&&state.correct===n;
+    const n=state.answered.size;
+    /* the percentage and the "perfect" badge are measured against the whole lesson, not
+       against the handful of exercises someone happened to answer: one right answer out
+       of nine is 11%, not a perfect lesson */
+    const pct=total?Math.round(state.correct/total*100):0;
+    const perfect=total>0&&state.correct===total&&n===total;
     const prev=store.s.lessons[les.id];
     const first=!prev;
     store.s.lessons[les.id]={done:true,at:todayStr(),pct,perfect:!!(prev&&prev.perfect||perfect)};
@@ -362,7 +366,7 @@ function mountLesson(el,les,total,next){
     box.hidden=false;
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
-        <div><div class="h4" style="color:#F8F6EF">${pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً'}</div>
+        <div><div class="h4" style="color:#F8F6EF">${perfect?'درس كامل بلا غلطة':(pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً')}</div>
         <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}% على ${n} ${arN(n,'exercise')} أجبت عنها). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}

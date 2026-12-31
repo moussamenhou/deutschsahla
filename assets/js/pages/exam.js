@@ -225,7 +225,7 @@ function mountExam(el,ex,run){
       h+=p.questions.map((q,qi)=>{
         const k=p.id+':'+qi;
         const prev=qi>0?p.questions[qi-1].teil:null;
-        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
+        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold-text)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>

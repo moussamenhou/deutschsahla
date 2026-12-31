@@ -23,7 +23,7 @@
   --ink:#0B1424;
   --ink-2:#242E41;
   --muted:#59637A;
-  --muted-2:#646E80; /* 4.84:1 on the paper, was #8A93A4 at 2.91:1 */
+  --muted-2:#5C6577; /* 5.52:1 on the paper, 5.10:1 on the tinted sections (was #8A93A4 at 2.91:1) */
   --line:rgba(11,20,36,.13);
   --line-2:rgba(11,20,36,.065);
   --line-dk:rgba(247,244,236,.15);
