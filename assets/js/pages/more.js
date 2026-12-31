@@ -4,6 +4,7 @@
 import {ICON,esc} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
+import {iconImg,iconArt} from '../iconart.js';
 
 const GROUPS=[
   {title:'المفردات والقراءة',items:[
@@ -40,7 +41,7 @@ export async function morePage(){
       <div class="more-title">${esc(g.title)}</div>
       <div class="more-grid">
         ${g.items.map(it=>`<a class="more-item" href="${it.href}">
-          <span class="more-ic">${ICON[it.icon]||ICON.more}</span>
+          <span class="more-ic${iconArt(it.href)?" has-art":""}">${iconImg(it.href)||ICON[it.icon]||ICON.more}</span>
           <span class="more-tx"><b>${esc(it.label)}</b><span>${esc(it.note)}</span></span>
           <span class="more-go">${ICON.arrow}</span>
         </a>`).join('')}

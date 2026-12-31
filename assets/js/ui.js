@@ -1,5 +1,6 @@
 /* Almaniti — shell + shared UI */
 import {levelArt} from './levelart.js';
+import {iconImg,iconArt} from './iconart.js';
 import {ICON,store,rank,todayStr,esc} from './core.js';
 import {getLang,getSite} from './data.js';
 
@@ -145,8 +146,10 @@ export function levelCards(levels, prog={}){
    Smaller than the level cards on purpose: the level was the choice, these are
    the doors inside it. Each one opens the lab that exists for it. */
 export function skillCards({schreibenSoon=false}={}){
+  /* the picture is the tile when one exists for the section; the svg stays as the
+     fallback so a missing file never leaves a hole in the card */
   const one=(href,icon,de,ar,note)=>`<a class="secx-card" href="${href}">
-    <span class="secx-ic">${ICON[icon]||ICON.book}</span>
+    <span class="secx-ic${iconArt(href)?" has-art":""}">${iconImg(href)||ICON[icon]||ICON.book}</span>
     <b class="secx-de">${de}</b>
     <span class="secx-ar">${ar}</span>
     <span class="secx-go">${note||'افتح'} ${ICON.arrow}</span>

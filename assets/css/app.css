@@ -833,3 +833,12 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .secx-ar{font-size:.75rem;line-height:1.45;color:var(--muted);display:block}
 .secx-go{margin-top:auto;padding-top:.45rem;font-size:.74rem;font-weight:700;color:var(--gold-ink);display:inline-flex;align-items:center;gap:.3em}
 .secx-go svg{width:12px;height:12px}
+
+/* ---------- the small pictures: one tile, one object, no frame ----------
+   112px WebP shown at 56 (skill cards) and 40 (the #/more rows), so they stay sharp
+   at 2x without a filter or a shadow. The tile keeps its size in the layout whether
+   or not the file has arrived, which is why the img carries width and height. */
+.secx-ic.has-art,.more-ic.has-art{background:none;padding:0;border-radius:var(--r-md);overflow:hidden}
+.secx-ic.has-art{width:56px;height:56px;margin-bottom:.45rem}
+.more-ic.has-art{width:44px;height:44px;border-radius:var(--r)}
+.ic-art{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}

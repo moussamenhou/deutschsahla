@@ -463,3 +463,12 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - The first attempt at blur 6 with a wider window failed: A1 and B1 put the level code at 2.64:1 and 2.65:1 because their brightest light sits at the top-right corner, which is exactly where the code is in RTL. The corner shadow is what fixed it without touching the middle.
 - Window luminance (proof the picture is now visible): 390 A1 rgb(30,37,54), A2 (21,31,49), B1 (100,87,59), B2 (51,54,57), C1 (76,65,53) — before this pass the same band sat at 10-20 grey.
 - Screenshots: /downloads/lv/light-{320,390}-{light,dark}.png.
+
+## Icon set (00:00 UTC pass) — 10 pictures, unshipped
+
+- Allowance: 10 images a day, and this used all 10. Generated in the approved style: flat vector on navy #0A1730, one gold #C99B2E light from the upper right, warm off-white #F7F4EC line work, flat fills, no text, no faces, one centred object, square.
+- Shipped as 112x112 WebP (2x a 56px display), 842-1988 bytes each, 14,294 bytes for all ten: hoeren, lesen, schreiben, sprechen (the four sections), then dict, stories, games, placement, download, plan.
+- Keyed by ROUTE in assets/js/iconart.js, not by the icon glyph: #/read, #/stories and #/sources all draw the book, so a glyph-keyed map would have put the wrong picture on two rows. `iconImg(href)` returns the <img> (alt Arabic, loading=lazy, decoding=async, width/height set) and an empty string when there is none, so the svg stays as the fallback.
+- Shown at 56px on the four section cards (#/learn/<level>) and 44px in the #/more rows. Nothing added to the SW precache, nothing in the splash or the hero.
+- Verified at 320 and 390, light and dark: 4/4 section images and 10/10 #/more images decode, zero horizontal overflow, no page errors.
+- Still flat gold svg tiles: لوحة التحكم (#/me), الدعم والشكر (#/premium), المصادر والتراخيص (#/sources) — the allowance is spent; they need three more pictures tomorrow.
