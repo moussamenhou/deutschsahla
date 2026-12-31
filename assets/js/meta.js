@@ -167,7 +167,7 @@ async function levelView(id) {
 async function storiesView() {
   let n = 0;
   try { const d = await D.stories(); n = (d.films || []).length; } catch (e) {}
-  const count = n ? n + ' أفلام تعليمية' : 'أفلام تعليمية';
+  const count = n ? n + ' قصة' : 'قصص';
   return {
     title: 'قصص قصيرة بالألمانية — ' + count + ' A2 إلى B1 | DeutschSahla',
     desc: (n ? n + ' قصص أصلية' : 'قصص أصلية') + ' بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.',

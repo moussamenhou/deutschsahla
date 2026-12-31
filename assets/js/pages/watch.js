@@ -54,7 +54,7 @@ export async function watchPage(id){
   setSrsLang('de');
   const [st,ix]=await Promise.all([D.stories(),wordIndex()]);
   await loadAudioManifest();
-  const films=st.films||[];
+  const films=(st.films||[]).filter(x=>x&&x.video);
   const f=films.find(x=>x.id===id);
   if(!f)return watchShelf();
   const beats=(f.beats||[]).filter(b=>b&&b.de);
@@ -359,7 +359,8 @@ export async function watchPage(id){
 export async function watchShelf(){
   setSrsLang('de');
   const [st,ix]=await Promise.all([D.stories(),wordIndex()]);
-  const films=st.films||[];
+  /* only stories that are actually films: a reading story has no player */
+  const films=(st.films||[]).filter(f=>f&&f.video);
   const rows=Object.values(srs().w||{});
   const html=shell(`<div class="page">
     <div class="page-head">

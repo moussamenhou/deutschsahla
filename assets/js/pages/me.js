@@ -270,7 +270,7 @@ export async function planPage(){
     </div>
     ${D.getLang()==='de'?`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="row-between"><div class="h4">قصص</div><a class="btn btn-sm btn-ghost" href="#/stories">افتح</a></div>
-      <p class="tiny" style="margin:.3rem 0 0">قصص قصيرة بالألمانية بترجمة عربية ومفردات، كل واحدة مع فيلمها.</p>
+      <p class="tiny" style="margin:.3rem 0 0">قصص قصيرة بالألمانية بترجمة عربية ومفردات: أفلام بصوت، وقصص للقراءة.</p>
     </div>`:''}
     <form class="card card-pad" id="planForm">
       <label class="field"><span>اسمك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
