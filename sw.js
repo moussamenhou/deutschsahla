@@ -27,7 +27,9 @@ function siteOf(pathname) {
   return 'root';
 }
 
+/* shell:start — generated from build/shell/*.json by build/stamp_sw.py; do not edit by hand */
 const SHARED = [
+  /* core · build/shell/00-core.json */
   './manifest.webmanifest',
   './favicon.ico',
   './assets/css/base.css',
@@ -35,7 +37,6 @@ const SHARED = [
   './assets/css/landing.css',
   './assets/css/cards.css',
   './assets/css/trainer.css',
-  './assets/css/games.css',
   './assets/css/speak.css',
   './assets/css/watch.css',
   './assets/css/work.css',
@@ -61,10 +62,30 @@ const SHARED = [
   './assets/js/pages/me.js',
   './assets/js/pages/cards.js',
   './assets/js/pages/trainer.js',
-  './assets/js/pages/games.js',
   './assets/js/pages/listen.js',
   './assets/js/pages/check.js',
   './assets/js/pages/stories.js',
+  './assets/img/icon.svg',
+  './assets/img/icon-192.png',
+  './assets/img/icon-512.png',
+  './assets/img/icon-192-maskable.png',
+  './assets/img/icon-512-maskable.png',
+  './assets/img/apple-touch-icon.png',
+  './assets/js/counter.js',
+  './assets/js/support.js',
+  './assets/js/wafloat.js',
+  './assets/js/iconart.js',
+  './assets/js/levelart.js',
+  './assets/js/pages/contact.js',
+  './assets/js/pages/download.js',
+  './assets/js/pages/match.js',
+  './assets/js/pages/more.js',
+  './assets/js/pages/read.js',
+  './assets/js/pages/translate.js',
+  './assets/js/pages/write.js',
+  /* games · build/shell/10-games.json */
+  './assets/css/games.css',
+  './assets/js/pages/games.js',
   './assets/js/games/kit.js',
   './assets/js/games/bank.js',
   './assets/js/games/pairs.js',
@@ -74,14 +95,9 @@ const SHARED = [
   './assets/js/games/spell.js',
   './assets/js/games/cloze.js',
   './assets/js/games/memory.js',
-  './assets/js/games/dialog.js',
-  './assets/img/icon.svg',
-  './assets/img/icon-192.png',
-  './assets/img/icon-512.png',
-  './assets/img/icon-192-maskable.png',
-  './assets/img/icon-512-maskable.png',
-  './assets/img/apple-touch-icon.png'
+  './assets/js/games/dialog.js'
 ];
+/* shell:end */
 
 /* what each site precaches on top of the shared shell: only its own data */
 /* only what the first screen needs. The dictionary, the exams, the stories, the
