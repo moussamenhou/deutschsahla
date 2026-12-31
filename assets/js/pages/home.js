@@ -58,7 +58,7 @@ export default async function home(){
   <div class="wrap hero-in">
     <div>
       <div class="flagline"></div>
-      <div class="kicker">${mix(esc('منهج telc · A1 → C1 · بالعربية'))}</div>
+      <div class="kicker">${mix(esc('منهج '))}<span class="k-brand">telc</span>${mix(esc(' · A1 → C1 · بالعربية'))}</div>
       <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em> بالعربية.</h1>
       <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
       <div class="hero-cta">

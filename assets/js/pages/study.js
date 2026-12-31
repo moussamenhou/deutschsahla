@@ -45,7 +45,7 @@ export async function dictPage(){
         const n=l==='all'?d.length:lvCount(l);
         return `<button class="${i===0?'on':''}" data-lv="${l}" ${l!=='all'&&!n?'disabled style="opacity:.4"':''}>${l==='all'?'كل المستويات':l}${l!=='all'&&n?` <span class="tiny">${n}</span>`:''}</button>`}).join('')}
       <button data-lv="none">بلا مستوى <span class="tiny">${grpn(d.filter(w=>!w.level).length)}</span></button></div>
-    <p class="tiny" style="margin:.35rem 0 0">${grpn(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} في القاموس لم تُدرَّس في مستوى بعد. وهي التي تُكمل العدد ${grpn(d.length)}.</p>
+    <p class="tiny" style="margin:.35rem 0 0">${grpn(d.filter(w=>w.level).length)} ${arN(d.filter(w=>w.level).length,'word')} مرتبطة بالمستوى الذي تُدرَّس فيه، و${grpn(d.filter(w=>!w.level).length)} ${arN(d.filter(w=>!w.level).length,'word')} تحمل وسم «لا يدرّسها درس»: موجودة في القاموس ولم تُدرَّس في أي درس بعد، وهي خارج كل عدد للدروس. ومعها تُكمل العدد ${grpn(d.length)}.</p>
     <div class="filters wrap" id="fpos">${POS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-pos="${k}">${l}</button>`).join('')}</div>
     <details class="theme-fold"><summary>حسب الموضوع <span class="tiny">(اختياري)</span></summary>
       <div class="filters wrap" id="fth">${THEMES.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>
@@ -95,7 +95,7 @@ export async function dictPage(){
         return `<div class="dict-row">
           <button class="fav-btn ${isFav(w.de)?'on':''}" data-fav="${esc(w.de)}" aria-label="المفضلة">${isFav(w.de)?'★':'☆'}</button>
           <div class="dw">
-            <div class="w">${w.level?`<span class="chip chip-tiny">${w.level}</span>`:''}${art?`<span class="art ${art[1]}">${art[1]}</span> `:''}${esc(w.de.replace(/^(der|die|das)\s/,''))}</div>
+            <div class="w">${w.level?`<span class="chip chip-tiny">${w.level}</span>`:`<span class="chip chip-tiny chip-quiet" title="كلمة في القاموس لا يدرّسها أي درس بعد">لا يدرّسها درس</span>`}${art?`<span class="art ${art[1]}">${art[1]}</span> `:''}${esc(w.de.replace(/^(der|die|das)\s/,''))}</div>
             <div class="sub"><span class="ar">${esc(w.ar)}</span>${w.pl?`<span class="pl">${esc(w.pl)}</span>`:''}</div>
           </div>
           <div class="acts">

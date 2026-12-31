@@ -116,3 +116,6 @@
 .rv-dot{color:var(--muted-2);font-size:.8rem}
 .rv-pl b{font-family:var(--f-lat);font-weight:600;font-size:.86rem;color:var(--ink-2)}
 .rv-noex{text-align:center;color:var(--muted-2);font-size:.75rem;margin:.2rem 0 .1rem;line-height:1.6}
+
+/* a dictionary word no lesson teaches: the chip says so instead of carrying a level */
+.chip-quiet{background:transparent;border:1px dashed var(--line-2);color:var(--muted-2);font-weight:500;margin-inline-end:.3rem}

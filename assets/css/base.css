@@ -115,6 +115,8 @@ bdi{unicode-bidi:isolate}
 .small{font-size:.885rem;line-height:1.72;color:var(--muted)}
 .tiny{font-size:.78rem;line-height:1.65;color:var(--muted-2)}
 .kicker{font-family:var(--f-lat);font-weight:600;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.55rem}
+/* telc writes its name in lowercase; the kicker's uppercase would turn it into TELC */
+.kicker .k-brand{text-transform:none;letter-spacing:.02em}
 .kicker::before{content:"";width:26px;height:1px;background:var(--gold);border-radius:0}
 .ar-kicker{font-family:var(--f-disp);font-weight:700;font-size:.8rem;letter-spacing:0;color:var(--muted-2)}
 .eyebrow{font-size:.76rem;font-weight:600;color:var(--muted-2);letter-spacing:.02em}

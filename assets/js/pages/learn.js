@@ -37,7 +37,7 @@ export async function learnIndex(landing){
   const lastLv=c.levels.length?c.levels[c.levels.length-1].name:'';
   /* built only on the opening page: a page that is not the opening one has no site object */
   const intro=!isLanding?'':`<div class="page-head">
-      <div class="kicker">منهج telc · ${c.levels.length>1?`${c.levels[0].name} → ${lastLv}`:`${c.levels[0].name}`} · بالعربية</div>
+      <div class="kicker">منهج <span class="k-brand">telc</span> · ${c.levels.length>1?`${c.levels[0].name} → ${lastLv}`:`${c.levels[0].name}`} · بالعربية</div>
       <h1 class="h2">${esc(site.tagline)}</h1>
       <p class="lead" style="margin:0">دروس مكتوبة كاملة، وقاموس، وبطاقات مفردات، وتمارين سمع — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
       <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-5)">
