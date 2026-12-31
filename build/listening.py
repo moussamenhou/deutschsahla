@@ -81,7 +81,10 @@ def main():
                    key=lambda p: (LEVELS.index(os.path.basename(p).split('-')[0]), p))
     for path in files:
         mod = json.load(open(path))
-        level = mod['id'].split('-')[0]
+        # lesson files carry their id inside "module"; older ones had it at the top
+        m = mod.get('module')
+        mod_id = m if isinstance(m, str) else ((m or {}).get('id') or mod.get('id') or '')
+        level = mod_id.split('-')[0]
         for les in mod.get('lessons', []):
             for v in les.get('vocab', []):
                 add_word(v.get('de'), v.get('ar'), level)
