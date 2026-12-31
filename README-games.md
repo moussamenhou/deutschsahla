@@ -1,9 +1,15 @@
 # DeutschSahla — الألعاب (Practice games)
 
-Four short, scored practice games built on the content already in the repo:
-`data/dict.json` (817 words, every one has audio) and the 96 lessons in
-`data/lessons/` (curated `order` exercises and grammar examples). No new
+Eight short, scored practice games built on the content already in the repo:
+`data/dict.json` and the lessons in `data/lessons/` (vocabulary, `order`
+exercises, `fill` exercises, grammar examples and the lesson dialogs). No new
 content was written for the games and nothing under `data/` was touched.
+
+The first four are the original set (`pairs`, `listen`, `build`, `blitz`).
+The four after them, `spell`, `cloze`, `memory`, `dialog`, are the games
+workshop's first wave; the section **The workshop's four** at the end of this
+file documents them, and everything above it still describes the first four
+exactly as it did.
 
 Everything is plain ES modules + one stylesheet. No build step, no dependencies.
 
@@ -17,6 +23,10 @@ Everything is plain ES modules + one stylesheet. No build step, no dependencies.
 | `assets/js/games/listen.js` | Game 2 — listening quiz |
 | `assets/js/games/build.js` | Game 3 — word building |
 | `assets/js/games/blitz.js` | Game 4 — der/die/das rapid fire |
+| `assets/js/games/spell.js` | Game 5, hear the word and build it from letter tiles |
+| `assets/js/games/cloze.js` | Game 6, finish the sentence (the lessons' own fill exercises) |
+| `assets/js/games/memory.js` | Game 7, the sentence empties out, name the word that went missing |
+| `assets/js/games/dialog.js` | Game 8, put a real lesson dialog back in order |
 | `assets/js/pages/games.js` | `#/play` index + route factory |
 | `assets/css/games.css` | All game styling (tokens from `base.css`, gold accent only) |
 | `index.html` | One added `<link>` for `games.css` |
@@ -34,6 +44,10 @@ Everything is plain ES modules + one stylesheet. No build step, no dependencies.
 #/play/listen     listening quiz
 #/play/build      word building
 #/play/blitz      der/die/das rapid fire
+#/play/spell      spelling from audio
+#/play/cloze      finish the sentence
+#/play/memory     the word that went missing
+#/play/dialog     put the conversation in order
 ```
 
 An unknown game id falls back to the index. Every page uses the existing
@@ -111,6 +125,38 @@ wide, light and dark:
 * a listen item offers four distinct options with exactly one correct;
 * best score, play count and misses persist in `almaniti.games.v1`;
 * `#/play/nope` falls back to the index.
+
+## The workshop's four
+
+Same chrome, same storage, same XP: only the mechanic and the skill are new.
+Each round reads its items out of the course files, so a corrected sentence or a
+new dialog shows up in the game without the game being touched.
+
+| Game | Round | What it trains | Scoring |
+| --- | --- | --- | --- |
+| `spell` | 5 words, 22 s each | writing a word from its sound, including ä ö ü ß (é è ê à ç on the French site) | +100 clean + up to +40 for speed; a word finished after a wrong letter pays 30 |
+| `cloze` | 6 sentences, 15 s each | the verb form or the word the sentence needs, with the lesson's own bracket hint | +100 + up to +50 for speed |
+| `memory` | 5 sentences, 13 s each | holding a whole German sentence in the head while its words disappear | +120 + up to +40 for speed |
+| `dialog` | 3 dialogs, 35 s each | who answers what, across four consecutive lines of a real dialog | +150 clean + up to +50 for speed; a dialog finished after a wrong tap pays 60 |
+
+**Data.** `bank.js` grew four pools, all derived: `spellPool()` (dictionary words
+that are one Latin word of 4–10 letters and have a clip), `gaps()` (the lessons'
+`fill` exercises with exactly one gap and a bracket hint), `dialogs()` (lesson
+dialogs of 4+ lines), and the existing `sentences()` for the memory round. No
+item text is authored in the games.
+
+**Wrong answers can never be right by accident.** In `spell` the tray holds the
+word's own letters plus three decoys. In `cloze` the bracket names the verb or
+the meaning, so a form of another word is wrong by the instruction, and the
+distractors share the answer's capital letter and length class so the item is
+not given away. In `memory` the gap is never the first word and the two decoys
+are words that do not appear in the sentence. In `dialog` the four lines are a
+consecutive window of one dialog and the pool hides who is speaking.
+
+**Verified** in headless Chrome against a local server at 390×844 and 320×640,
+light and dark, on `/de/`, `/fr/` and `/en/`: all eight routes render, every
+round can be played to its result card, replay starts a fresh round, no console
+error and no failed request; the letter slots stay on one line at 320 px wide.
 
 ## One thing to look at (not changed)
 

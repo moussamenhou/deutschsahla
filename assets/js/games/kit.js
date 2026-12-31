@@ -17,7 +17,16 @@ export const GAMES=[
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة ألمانية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'der / die / das',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
-   line:'صحيح أم خطأ، بسرعة، على المفردات والأدوات.',meta:'جولة سريعة'}
+   line:'صحيح أم خطأ، بسرعة، على المفردات والأدوات.',meta:'جولة سريعة'},
+  /* the four added by the games workshop */
+  {id:'spell',title:'تهجّى',href:'#/play/spell',icon:'spell',dur:'5 كلمات',
+   line:'تسمع الكلمة، وتركّبها حرفاً حرفاً. ä ö ü ß كاينين فالحروف.',meta:'5 كلمات بمؤقت'},
+  {id:'cloze',title:'كمّل الجملة',href:'#/play/cloze',icon:'cloze',dur:'6 جمل',
+   line:'جملة من الدروس ناقصة كلمة، والكلمة اللي بين قوسين كتحدد الجواب.',meta:'6 جمل + القاعدة'},
+  {id:'memory',title:'الكلمة اللي غبرت',href:'#/play/memory',icon:'memory',dur:'5 جمل',
+   line:'جملة كتظهر لحظة، الكلمات كتغبر وحدة بوحدة، وكتختار اللي غبرت.',meta:'5 جمل · ذاكرة'},
+  {id:'dialog',title:'رتّب الحوار',href:'#/play/dialog',icon:'dialog',dur:'3 حوارات',
+   line:'حوار من الدروس مخلوط: رتّبو بالترتيب اللي تقال بيه.',meta:'3 حوارات'}
 ];
 /* same four games, same rules, French vocabulary: the words and the sentences
    come from the French course, and the gender round asks un / une */
@@ -29,9 +38,26 @@ export const GAMES_FR=[
   {id:'build',title:'رتّب الجملة',href:'#/play/build',icon:'pen',dur:'5 جمل',
    line:'كلمات مخلوطة، رتّبها جملة فرنسية صحيحة.',meta:'5 جمل + القاعدة'},
   {id:'blitz',title:'un / une',href:'#/play/blitz',icon:'target',dur:'60 ثانية',
-   line:'صحيح أم خطأ، بسرعة، على المفردات والجنس.',meta:'جولة سريعة'}
+   line:'صحيح أم خطأ، بسرعة، على المفردات والجنس.',meta:'جولة سريعة'},
+  {id:'spell',title:'تهجّى',href:'#/play/spell',icon:'spell',dur:'5 كلمات',
+   line:'تسمع الكلمة، وتركّبها حرفاً حرفاً. é è ê à ç فالحروف.',meta:'5 كلمات بمؤقت'},
+  {id:'cloze',title:'كمّل الجملة',href:'#/play/cloze',icon:'cloze',dur:'6 جمل',
+   line:'جملة من الدروس ناقصة كلمة، والكلمة اللي بين قوسين كتحدد الجواب.',meta:'6 جمل + القاعدة'},
+  {id:'memory',title:'الكلمة اللي غبرت',href:'#/play/memory',icon:'memory',dur:'5 جمل',
+   line:'جملة كتظهر لحظة، الكلمات كتغبر وحدة بوحدة، وكتختار اللي غبرت.',meta:'5 جمل · ذاكرة'},
+  {id:'dialog',title:'رتّب الحوار',href:'#/play/dialog',icon:'dialog',dur:'3 حوارات',
+   line:'حوار من الدروس مخلوط: رتّبو بالترتيب اللي تقال بيه.',meta:'3 حوارات'}
 ];
 export const games=()=>getLang()==='fr'?GAMES_FR:GAMES;
+
+/* the four marks the workshop's games need; they live here so core.js keeps the
+   icons the rest of the site shares */
+export const GICON={
+  spell:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.6"/><rect x="14" y="4" width="7" height="7" rx="1.6"/><rect x="8.5" y="14" width="7" height="7" rx="1.6"/></svg>',
+  cloze:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h4M16 8h4M4 16h16"/><rect x="9" y="5.5" width="6" height="5" rx="1.4" stroke-dasharray="2.4 2.4"/></svg>',
+  memory:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.4"/></svg>',
+  dialog:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a6.9 6.4 0 0 1-7 6.2H8.6L4 20.6v-3.3A6 6 0 0 1 6 6.6h7.5a6.9 6.4 0 0 1 7 5z"/><path d="M9 11.5h.01M12.2 11.5h.01M15.4 11.5h.01"/></svg>'
+};
 
 /* ---------- local score keeping ---------- */
 const blank=()=>({v:1,best:{},plays:{},last:{}});
@@ -117,7 +143,7 @@ export function resultCard({id,score,right,total,seconds,missed=[],improved=fals
     ${extra}
     <div class="gx-miss">
       <div class="gx-miss-h">ما فاتك${missed.length?` <span class="num">${missed.length}</span>`:''}</div>
-      ${missed.length?`<ul>${missed.map(m=>`<li>
+      ${missed.length?`<ul>${missed.map(m=>`<li${String(m.de||'').length>26?' class="long"':''}>
         <span class="de">${esc(m.de)}</span>
         <span class="gx-miss-ar">${esc(m.ar)}</span>
         ${m.note?`<em>${esc(m.note)}</em>`:''}

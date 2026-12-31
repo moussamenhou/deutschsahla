@@ -797,6 +797,10 @@ SHELL_FILES = [
     'assets/js/pages/listen.js', 'assets/js/pages/stories.js', 'assets/js/pages/check.js',
     'assets/js/games/kit.js', 'assets/js/games/bank.js', 'assets/js/games/pairs.js',
     'assets/js/games/listen.js', 'assets/js/games/build.js', 'assets/js/games/blitz.js',
+    # the four rounds the games workshop added: without them here a deploy that only
+    # touches one of these files would leave the old cache in place
+    'assets/js/games/spell.js', 'assets/js/games/cloze.js',
+    'assets/js/games/memory.js', 'assets/js/games/dialog.js',
     'assets/js/listen.js',
     'assets/css/cards.css', 'assets/css/trainer.css', 'assets/css/games.css',
     # the three modules added after the shell list was first written: without them a deploy

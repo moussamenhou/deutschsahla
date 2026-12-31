@@ -118,3 +118,102 @@ export function uniqueBy(list,key){
   for(const w of list){const k=norm(w[key]);if(seen.has(k))continue;seen.add(k);out.push(w);}
   return out;
 }
+
+/* ============================================================ the workshop's pools
+   The four games added after the first four keep the same rule: nothing is authored
+   for a game. Every item below is read out of the site's own files — the dictionary,
+   the lessons, their dialogs and their grammar tables — so a new word or a corrected
+   sentence in the course shows up in the games without touching the games. */
+
+/* ---------- spelling: one Latin word, short enough to build from letter tiles ---------- */
+const LETTERS={
+  de:/^[A-Za-zÄÖÜäöüß]+$/,
+  fr:/^[A-Za-zÀ-ÖØ-öø-ÿŒœ]+$/,
+  en:/^[A-Za-z]+$/
+};
+/* decoys are drawn from the letters that actually cost this learner marks */
+const DECOYS={
+  de:'äöüßeiunstrdhklmg',
+  fr:'éèêàçùôîœeiunstrdl',
+  en:'eiunstrdhklmowy'
+};
+export const decoyLetters=()=>DECOYS[D.getLang()]||DECOYS.de;
+
+let spellP=null,spellLang=null;
+export async function spellPool(){
+  if(spellP&&spellLang===D.getLang())return spellP;
+  spellLang=D.getLang();
+  const [d]=await Promise.all([words(),loadAudioManifest()]);
+  const re=LETTERS[D.getLang()]||LETTERS.de;
+  const seen=new Set(),out=[];
+  for(const w of d){
+    const bare=bareOf(w).trim();
+    if(bare.length<4||bare.length>10)continue;
+    if(!re.test(bare))continue;
+    if(!audioUrl(w.de))continue;
+    const k=norm(bare);
+    if(seen.has(k))continue;
+    seen.add(k);
+    out.push({...w,bare});
+  }
+  spellP=out;
+  return out;
+}
+
+/* ---------- dialogs: the lesson conversations, in the order they are spoken ---------- */
+let dlgP=null,dlgLang=null;
+export async function dialogs(){
+  if(dlgP&&dlgLang===D.getLang())return dlgP;
+  dlgLang=D.getLang();
+  const c=await D.course();
+  const mods=c.modules.filter(m=>m.status==='ready');
+  const files=await Promise.all(mods.map(m=>D.lessons(m.id).catch(()=>null)));
+  const out=[];
+  for(const f of files){
+    if(!f)continue;
+    for(const l of f.lessons||[]){
+      const lines=(l.dialog||[]).filter(x=>x&&x.de&&x.ar&&String(x.de).length<=90);
+      if(lines.length<4)continue;
+      out.push({lesson:l.id,title:l.title||'',lines});
+    }
+  }
+  dlgP=out;
+  return out;
+}
+
+/* ---------- gaps: the lessons' own fill exercises, sentence and answer ---------- */
+let fillP=null,fillLang=null;
+export async function gaps(){
+  if(fillP&&fillLang===D.getLang())return fillP;
+  fillLang=D.getLang();
+  const c=await D.course();
+  const mods=c.modules.filter(m=>m.status==='ready');
+  const files=await Promise.all(mods.map(m=>D.lessons(m.id).catch(()=>null)));
+  const out=[],seen=new Set();
+  for(const f of files){
+    if(!f)continue;
+    for(const l of f.lessons||[]){
+      for(const e of l.exercises||[]){
+        if(e.type!=='fill')continue;
+        const q=String(e.q||''),a=String(e.a||'').trim();
+        /* only a sentence with a visible gap and a written hint in brackets: the hint
+           is what makes one answer the right one, so an item without it is skipped */
+        if(!q.includes('___')||!a)continue;
+        /* one gap per sentence: two gaps make one item with a two-part answer,
+           which is a different exercise and not a tap */
+        if((q.match(/___/g)||[]).length>1)continue;
+        if(a.length>18||/[\u0600-\u06FF]/.test(a))continue;
+        if(!/\([^)]+\)/.test(q))continue;
+        const k=norm(q)+'|'+norm(a);
+        if(seen.has(k))continue;
+        seen.add(k);
+        out.push({q,a,why:String(e.why||''),lesson:l.id,title:l.title||''});
+      }
+    }
+  }
+  fillP=out;
+  return out;
+}
+
+/* split a sentence into the words a memory round shows one by one */
+export function tokens(s){return String(s||'').trim().split(/\s+/).filter(Boolean);}
