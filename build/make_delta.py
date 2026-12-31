@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a delta zip for Almaniti from an explicit list of new/changed files.
+"""Build a delta zip for DeutschSahla from an explicit list of new/changed files.
 
 Scanning the whole tree is slow (2200+ audio files), so this takes the list of
 paths that actually changed and hashes only those.
@@ -47,7 +47,7 @@ manifest = {
     'tag': a.tag,
     'note': a.note,
     'generated': datetime.datetime.utcnow().replace(microsecond=0).isoformat() + 'Z',
-    'applies_to': 'the build live at https://moussamenhou.github.io/almaniti/',
+    'applies_to': 'the build live at https://moussamenhou.github.io/deutschsahla/',
     'base_build_sha256': a.base_sha or None,
     'apply': 'unzip -o <this zip> over the site root, then delete every path in "delete"',
     'counts': {'files': len(files), 'delete': len(delete),

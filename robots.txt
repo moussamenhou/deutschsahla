@@ -1,5 +1,5 @@
-# Almaniti
+# DeutschSahla
 User-agent: *
 Allow: /
 
-Sitemap: https://moussamenhou.github.io/almaniti/sitemap.xml
+Sitemap: https://moussamenhou.github.io/deutschsahla/sitemap.xml

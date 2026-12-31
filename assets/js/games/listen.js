@@ -1,4 +1,4 @@
-/* Almaniti — game 2: listening quiz (a clip plays, pick the word or the meaning) */
+/* DeutschSahla — game 2: listening quiz (a clip plays, pick the word or the meaning) */
 import {ICON,esc} from '../core.js';
 import {shell} from '../ui.js';
 import {audioPool,near,uniqueBy,latLang} from './bank.js';

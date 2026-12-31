@@ -1,4 +1,4 @@
-/* Almaniti — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
+/* DeutschSahla — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
    البنية بنية telc، والأسئلة كلها من عندنا. */
 import {ICON,esc,store,toast,addXp,checkBadges,playText, arN, arNP} from '../core.js';
 import * as D from '../data.js';

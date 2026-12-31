@@ -1,4 +1,4 @@
-# ألمانيتي — الألعاب (Practice games)
+# DeutschSahla — الألعاب (Practice games)
 
 Four short, scored practice games built on the content already in the repo:
 `data/dict.json` (817 words, every one has audio) and the 96 lessons in

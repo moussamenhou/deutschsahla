@@ -1,4 +1,4 @@
-/* Almaniti — مختبر السمع (listening lab)
+/* DeutschSahla — مختبر السمع (listening lab)
    Routes: #/listen · #/listen/dictate · #/listen/ear · #/listen/result
    Everything is built from audio that already exists: sentences and words are
    indexed in data/listening.json (build/listening.py) and played through the

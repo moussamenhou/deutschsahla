@@ -1,4 +1,4 @@
-/* Almaniti — game content, derived from the repo's own data
+/* DeutschSahla — game content, derived from the repo's own data
    dict.json (817 words, every one has audio) and the lesson files
    (order exercises, grammar examples). Nothing is authored here. */
 import * as D from '../data.js';

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Almaniti — build fr/data/vocab.json (the French review deck) from content that exists.
+"""DeutschSahla — build fr/data/vocab.json (the French review deck) from content that exists.
 
 Sources (read-only, never modified):
   fr/data/dict.json            426 French dictionary entries  {de, ar, pl, theme, pos}

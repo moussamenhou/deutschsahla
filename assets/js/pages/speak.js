@@ -1,4 +1,4 @@
-/* Almaniti — النطق (speak) pages
+/* DeutschSahla — النطق (speak) pages
    Routes: #/speak · #/speak/run · #/speak/lesson/<lessonId>
 
    The learner hears a German sentence from the course, records themselves,
@@ -194,12 +194,12 @@ const recReason=r=>r==='nospeech'?'nospeech':(r&&r!=='off'&&r!=='start')?'neterr
 /* ---------- shared bits ---------- */
 const lvLabel=SPK.levelLabel;
 const SRC_AR={dlg:'من حوار',gra:'من القاعدة',vex:'من المفردات'};
-const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: ألمانيتي لا ترفع شيئاً.</span></div>`;
+const PRIVACY=`<div class="sp-privacy">${ICON.lock}<span>التسجيل يبقى في الجهاز: DeutschSahla لا ترفع شيئاً.</span></div>`;
 const recLine=()=>{
   const has=!!SR();
   if(!has)return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام غير متوفر في هذا المتصفح، إذن ستقارن نفسك بالصوت — بلا نقطة مزيفة.</span></div>`;
   if(!SPK.recEnabled())return `<div class="sp-note">${ICON.ear}<span>أغلقتَ التعرّف على الكلام. كل شيء سيبقى في الجهاز، والتقييم تقوم به أنت.</span></div>`;
-  return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام يقوم به المتصفح (Chrome يرسل الصوت إلى خدمة Google). وتسجيلك لا يُرسَل من عند ألمانيتي.</span></div>`;
+  return `<div class="sp-note">${ICON.ear}<span>التعرّف على الكلام يقوم به المتصفح (Chrome يرسل الصوت إلى خدمة Google). وتسجيلك لا يُرسَل من عند DeutschSahla.</span></div>`;
 };
 const scoreChip=s=>s===null||s===undefined?'<span class="chip">بلا نقطة</span>'
   :`<span class="chip ${s>=85?'chip-ok':(s>=60?'chip-gold':'chip-err')}">${s}%</span>`;

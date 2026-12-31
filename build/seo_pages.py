@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Almaniti — generates the static, crawlable side of the site.
+"""DeutschSahla — generates the static, crawlable side of the site.
 
 The app is one hash-routed page (#/learn/a1 and so on), and a fragment is never a URL a search
 engine indexes. So the routes that carry search intent get a real file at a real path:
@@ -28,7 +28,7 @@ import sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROD_BASE = 'https://moussamenhou.github.io/almaniti/'
+PROD_BASE = 'https://moussamenhou.github.io/deutschsahla/'
 
 LEVEL_DE = {
     'a1': 'Deutsch A1 für Arabischsprachige — Wortschatz, Grammatik, Dialoge und Übungen mit Audio, auf Arabisch erklärt.',
@@ -118,7 +118,7 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         f'<link rel="apple-touch-icon" href="{esc(root)}assets/img/apple-touch-icon.png" sizes="180x180">',
         f'<link rel="manifest" href="{esc(root)}manifest.webmanifest">',
         f'<meta property="og:type" content="{esc(og_type)}">',
-        '<meta property="og:site_name" content="ألمانيتي">',
+        '<meta property="og:site_name" content="DeutschSahla">',
         '<meta property="og:locale" content="ar_MA">',
         f'<meta property="og:url" content="{esc(url)}">',
         f'<meta property="og:title" content="{esc(title)}">',
@@ -127,12 +127,12 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
         '<meta property="og:image:type" content="image/png">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        '<meta property="og:image:alt" content="ألمانيتي — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
+        '<meta property="og:image:alt" content="DeutschSahla — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{esc(image)}">',
-        '<meta name="twitter:image:alt" content="ألمانيتي — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
+        '<meta name="twitter:image:alt" content="DeutschSahla — الألمانية من الصفر إلى C1 بالعربية، بمنهج telc">',
         f'<link rel="stylesheet" href="{esc(root)}assets/fonts/fonts.css">',
         f'<link rel="stylesheet" href="{esc(root)}assets/css/prerender.css">',
     ]
@@ -154,7 +154,7 @@ def chrome_top(base, crumb, current, flat=False):
         ('<span class="sep">/</span>' if i < len(crumb) - 1 else '')
         for i, (label, href) in enumerate(crumb))
     return f'''<header class="top"><div class="wrap">
-  <a class="brand" href="{esc(base)}">{LOGO}<span>ألمانيتي<small>ALMANITI</small></span></a>
+  <a class="brand" href="{esc(base)}">{LOGO}<span class="brand-name">DeutschSahla</span></a>
   <nav>{nav}<a class="btn" href="{esc(base)}#/learn">افتح التطبيق</a></nav>
 </div></header>
 <main class="wrap">
@@ -166,7 +166,7 @@ def chrome_bottom(base, SWBASE=None, flat=False, visits=''):
     SWBASE = SWBASE or re.sub(r'(de|en|fr)/$', '', base)
     return f'''</main>
 <footer><div class="wrap">
-  <span>ألمانيتي — الألمانية من الصفر إلى C1، بالعربية وبمنهج telc.</span>
+  <span>DeutschSahla — الألمانية من الصفر إلى C1، بالعربية وبمنهج telc.</span>
   <a href="{esc(base)}{'#/learn' if flat else 'learn/'}">المسار</a>
   <a href="{esc(base)}{'#/exam' if flat else 'exam/'}">الامتحان</a>
   <a href="{esc(base)}#/sources">المصادر</a>
@@ -205,7 +205,7 @@ def level_jsonld(base, lv, course):
                 'teaches': ['الألمانية ' + lv['name'], 'Wortschatz ' + lv['name'], 'Grammatik ' + lv['name'],
                             'Hören', 'Lesen', 'Schreiben', 'Sprechen'],
                 'isAccessibleForFree': True,
-                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
                            'availability': 'https://schema.org/InStock', 'url': url},
                 'hasCourseInstance': {
@@ -240,8 +240,8 @@ def learn_index(base, levels, course, exams, words):
     total_lessons = sum(l['lesson_count'] for l in levels)
     total_mods = sum(len(l['modules']) for l in levels)
     total_hours = round(sum(l['hours'] for l in levels))
-    title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({fmtn(total_lessons)} درس) | ألمانيتي'
-    desc = (f'مسار ألمانيتي كامل: {fmtn(total_lessons)} درساً في {fmtn(total_mods)} وحدة من A1 إلى C1، بالعربية وعلى منهج telc — '
+    title = f'المسار الكامل: دروس الألمانية من A1 إلى C1 ({fmtn(total_lessons)} درس) | DeutschSahla'
+    desc = (f'مسار DeutschSahla كامل: {fmtn(total_lessons)} درساً في {fmtn(total_mods)} وحدة من A1 إلى C1، بالعربية وعلى منهج telc — '
             'مفردات بالنطق، وقواعد مشروحة، وحوارات، وتمارين تصحح نفسها. اختر المستوى الذي تبحث عنه.')
     jsonld = {
         '@context': 'https://schema.org',
@@ -296,7 +296,7 @@ def learn_index(base, levels, course, exams, words):
     <p><a href="{esc(base)}#/placement">اختبار تحديد المستوى</a> · <a href="{esc(base)}#/dict">القاموس</a> ·
     <a href="{esc(base)}#/exam">الامتحانات التجريبية</a></p>
   </div>
-  <div class="note">المحتوى كامل مكتوب عند ألمانيتي. النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، الوقت، النقط، ومعدل النجاح)،
+  <div class="note">المحتوى كامل مكتوب عند DeutschSahla. النماذج كتبنى على بنية امتحانات telc الرسمية (الأجزاء، الوقت، النقط، ومعدل النجاح)،
   وبلا أي نص ولا سؤال ولا صوت من telc. <a href="{esc(base)}#/sources">المصادر والتراخيص</a>.</div>
 '''
     body += chrome_bottom(base)
@@ -305,8 +305,8 @@ def learn_index(base, levels, course, exams, words):
 
 def level_page(base, lv, course):
     name = lv['name']
-    title = f"{name}: {lv['title']} — دروس الألمانية بالعربية ({fmtn(lv['lesson_count'])} درس) | ألمانيتي"
-    desc = (f"مستوى {name} من ألمانيتي: {lv['desc']} {fmtn(lv['lesson_count'])} درساً في {len(lv['modules'])} وحدة، "
+    title = f"{name}: {lv['title']} — دروس الألمانية بالعربية ({fmtn(lv['lesson_count'])} درس) | DeutschSahla"
+    desc = (f"مستوى {name} من DeutschSahla: {lv['desc']} {fmtn(lv['lesson_count'])} درساً في {len(lv['modules'])} وحدة، "
             'بمفردات بالنطق وقواعد مشروحة وحوارات وتمارين. تحضير telc ' + name + ' بالعربية.')
     mods_html = []
     for m in lv['modules']:
@@ -349,7 +349,7 @@ def level_page(base, lv, course):
 
 def exam_page(base, exams, levels):
     lv_names = ' '.join(l['name'] for l in levels)
-    title = f"امتحانات telc تجريبية {lv_names} بمؤقت ({len(exams)} نماذج) | ألمانيتي"
+    title = f"امتحانات telc تجريبية {lv_names} بمؤقت ({len(exams)} نماذج) | DeutschSahla"
     desc = (f'{len(exams)} نماذج امتحان telc تجريبية بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — '
             'بنفس بنية الامتحان الرسمية: الأجزاء، وعدد الأسئلة، والوقت، والنقاط، ومعدل النجاح.')
     items = []
@@ -376,7 +376,7 @@ def exam_page(base, exams, levels):
             'inLanguage': 'ar',
             'isAccessibleForFree': True,
             'url': base + 'exam/',
-            'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+            'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
         })
     jsonld = {
         '@context': 'https://schema.org',
@@ -418,8 +418,8 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
                 '@type': 'WebSite',
                 '@id': base + '#website',
                 'url': base,
-                'name': 'ألمانيتي',
-                'alternateName': ['Almaniti', 'Deutsch lernen auf Arabisch', 'تعلم الألمانية بالعربية'],
+                'name': 'DeutschSahla',
+                'alternateName': ['Deutsch lernen auf Arabisch', 'تعلم الألمانية بالعربية'],
                 'inLanguage': 'ar',
                 'description': ('دروس ألمانية مكتوبة بالعربية من A1 إلى C1 على منهج telc: مفردات بالنطق، قواعد، '
                                 'حوارات، وامتحانات telc تجريبية بمؤقت.'),
@@ -428,8 +428,7 @@ def home_jsonld(base, course, levels, exams, words, lessons_total):
             {
                 '@type': 'EducationalOrganization',
                 '@id': base + '#org',
-                'name': 'ألمانيتي',
-                'alternateName': 'Almaniti',
+                'name': 'DeutschSahla',
                 'url': base,
                 'logo': {'@type': 'ImageObject', 'url': root_of(base) + 'assets/img/icon-512.png',
                          'width': 512, 'height': 512},
@@ -471,7 +470,7 @@ def en_home_page(base, course, words):
     lessons_total = sum(len(m.get('lessons', [])) for m in mods)
     first_name = levels[0]['name'] if levels else 'A1'
     last_name = levels[-1]['name'] if levels else 'B1'
-    title = f"مسار الإنجليزية — {fmtn(lessons_total)} درساً بالعربية من {first_name} إلى {last_name} | ألمانيتي"
+    title = f"مسار الإنجليزية — {fmtn(lessons_total)} درساً بالعربية من {first_name} إلى {last_name} | DeutschSahla"
     desc = (f"مسار الإنجليزية من {first_name} إلى {last_name}: {fmtn(lessons_total)} درساً في {fmtn(len(mods))} وحدة، "
             'بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، وحوارات، وتمارين تصحح نفسها. '
             f'وقاموس من {fmtn(words)} كلمة. مجاناً وبلا تسجيل.')
@@ -489,7 +488,7 @@ def en_home_page(base, course, words):
                 'teaches': [f'الإنجليزية {l["name"]}' for l in levels],
                 'educationalLevel': first_name,
                 'isAccessibleForFree': True,
-                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
                            'availability': 'https://schema.org/InStock', 'url': base},
             },
@@ -534,8 +533,8 @@ def en_level_page(base, course, words, lv):
     # each level owns its modules: en-a1 has its own twelve, and so on
     mods = [m for m in course['modules'] if m.get('level') == lv['id']] or course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"{name}: {lv.get('title', '')} — دروس الإنجليزية بالعربية ({fmtn(len(lessons))} درس) | ألمانيتي"
-    desc = (f"مستوى الإنجليزية {name} من ألمانيتي: {esc(lv.get('desc', ''))} "
+    title = f"{name}: {lv.get('title', '')} — دروس الإنجليزية بالعربية ({fmtn(len(lessons))} درس) | DeutschSahla"
+    desc = (f"مستوى الإنجليزية {name} من DeutschSahla: {esc(lv.get('desc', ''))} "
             f"{fmtn(len(lessons))} درساً في {fmtn(len(mods))} وحدة، بمفردات بالنطق الإنجليزي، وقواعد مشروحة بالعربية، "
             'وحوارات، وتمارين تصحح نفسها.')
     mods_html = ''.join(f"""<div class="mod">
@@ -562,7 +561,7 @@ def en_level_page(base, course, words, lv):
                 'educationalLevel': name,
                 'teaches': [f'الإنجليزية {name}', f'Vocabulary {name}', f'Grammar {name}'],
                 'isAccessibleForFree': True,
-                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
                            'availability': 'https://schema.org/InStock', 'url': base + f'learn/{lv["id"]}/'},
                 'isPartOf': {'@id': base + '#course'},
@@ -619,7 +618,7 @@ def fr_home_page(base, course, words):
     lv = course['levels'][0]
     mods = course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"الفرنسية A1 — {fmtn(len(lessons))} درس بالعربية من الصفر | ألمانيتي"
+    title = f"الفرنسية A1 — {fmtn(len(lessons))} درس بالعربية من الصفر | DeutschSahla"
     desc = ('الفرنسية A1 كاملة بالعربية: التحيات، الأرقام والحروف، الأدوات والجنس، être و avoir، أفعال -er، '
             'النفي والسؤال، الوقت، العائلة، الطعام، الاتجاهات، والتسوق — '
             f'{fmtn(len(lessons))} درساً في {fmtn(len(mods))} وحدات، وقاموس من {fmtn(words)} كلمة بالنطق الفرنسي.')
@@ -637,7 +636,7 @@ def fr_home_page(base, course, words):
                 'teaches': ['الفرنسية A1', 'Vocabulaire A1', 'Grammaire A1', 'Compréhension orale'],
                 'educationalLevel': 'A1',
                 'isAccessibleForFree': True,
-                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
                            'availability': 'https://schema.org/InStock', 'url': base + 'fr/'},
             },
@@ -685,8 +684,8 @@ def fr_level_page(base, course, words):
     lv = course['levels'][0]
     mods = course['modules']
     lessons = [l for m in mods for l in m.get('lessons', [])]
-    title = f"A1: البداية — دروس الفرنسية بالعربية ({fmtn(len(lessons))} درس) | ألمانيتي"
-    desc = (f"مستوى الفرنسية A1 من ألمانيتي: {fmtn(len(lessons))} درس ف{fmtn(len(mods))} وحدات، "
+    title = f"A1: البداية — دروس الفرنسية بالعربية ({fmtn(len(lessons))} درس) | DeutschSahla"
+    desc = (f"مستوى الفرنسية A1 من DeutschSahla: {fmtn(len(lessons))} درس ف{fmtn(len(mods))} وحدات، "
             'بمفردات بالنطق الفرنسي وقواعد مشروحة بالعربية وحوارات وتمارين تصحح نفسها.')
     mods_html = ''.join(f"""<div class="mod">
   <h3><span class="n">{int(m.get('n', 0)):02d}</span>{esc(m.get('title', ''))}<em>{esc(m.get('titleDe', ''))}</em></h3>
@@ -710,7 +709,7 @@ def fr_level_page(base, course, words):
                 'educationalLevel': 'A1',
                 'teaches': ['الفرنسية A1', 'Vocabulaire A1', 'Grammaire A1'],
                 'isAccessibleForFree': True,
-                'provider': {'@type': 'EducationalOrganization', 'name': 'ألمانيتي', 'url': base},
+                'provider': {'@type': 'EducationalOrganization', 'name': 'DeutschSahla', 'url': base},
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'MAD',
                            'availability': 'https://schema.org/InStock', 'url': base + 'learn/fr-a1/'},
                 'isPartOf': {'@id': base + 'fr/#course'},
@@ -758,7 +757,7 @@ def sitemap(base, paths, lastmod):
 
 
 def robots(base):
-    return ('# Almaniti\n'
+    return ('# DeutschSahla\n'
             'User-agent: *\n'
             'Allow: /\n'
             '\n'

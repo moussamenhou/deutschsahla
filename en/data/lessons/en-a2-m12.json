@@ -326,7 +326,7 @@
           "rows": [
             [
               "التعريف",
-              "This is Sara from Almaniti.",
+              "This is Sara from DeutschSahla.",
               "في الهاتف This is"
             ],
             [
@@ -371,8 +371,8 @@
       "dialog": [
         {
           "who": "Receptionist",
-          "de": "Good morning, Almaniti. How can I help you?",
-          "ar": "صباح الخير، ألمانيتي. كيف أساعدك؟"
+          "de": "Good morning, DeutschSahla. How can I help you?",
+          "ar": "صباح الخير، DeutschSahla. كيف أساعدك؟"
         },
         {
           "who": "Omar",

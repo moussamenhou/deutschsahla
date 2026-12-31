@@ -1,15 +1,15 @@
 # Sources and licences — placement test pack
 
 Every item in `data/placement.json` (34 German items, A1 to C1) and in `data/en/placement.json`
-(18 English items, A1 to B1) was written for Almaniti: the prompts, the three options per item, the
+(18 English items, A1 to B1) was written for DeutschSahla: the prompts, the three options per item, the
 answer key and the Darija explanation under each item. Nothing is copied, paraphrased or translated
 from a test book, a commercial course, a language school, an exam board or a public source.
 
 | # | Used in | What | Source | Author | Licence |
 |---|---------|------|--------|--------|---------|
-| 1 | `data/placement.json` | 24 items, A1 to B2 | Written for Almaniti (carried over from the previous `data/placement.json`, unchanged) | Almaniti | Original work |
-| 2 | `data/placement.json` | 10 items, C1 block | Written for Almaniti | Almaniti | Original work |
-| 3 | `data/en/placement.json` | 18 items, A1 to B1 | Written for Almaniti | Almaniti | Original work |
+| 1 | `data/placement.json` | 24 items, A1 to B2 | Written for DeutschSahla (carried over from the previous `data/placement.json`, unchanged) | DeutschSahla | Original work |
+| 2 | `data/placement.json` | 10 items, C1 block | Written for DeutschSahla | DeutschSahla | Original work |
+| 3 | `data/en/placement.json` | 18 items, A1 to B1 | Written for DeutschSahla | DeutschSahla | Original work |
 
 ## Third-party text
 
@@ -28,7 +28,7 @@ one answer, a short explanation) is the format the site already used.
 
 - The site's own lessons, to confirm that each item tests something the level teaches:
   `data/lessons/a1-m01` … `c1-m12` for German and `data/en/lessons/en-a1-m01` … `en-b1-m12` for
-  English. That content is Almaniti's own work and is already in the repository.
+  English. That content is DeutschSahla's own work and is already in the repository.
 - The grammar of the sentences themselves. Standard grammar terms (Konjunktiv I, Partizipialattribut,
   present perfect, conditional) are used as terms only; no definition or example was quoted from a
   book or a website.

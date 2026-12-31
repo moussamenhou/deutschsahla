@@ -1,4 +1,4 @@
-/* Almaniti — «تواصل مع المطوّر»
+/* DeutschSahla — «تواصل مع المطوّر»
    One person builds this site, so this page is a letter to that person, not a support
    desk. There is no backend: the message is written here, shown exactly as it will
    arrive, and handed to WhatsApp. Nothing is stored, and nothing is sent until the
@@ -28,7 +28,7 @@ export async function contactPage(){
     <div class="page-head">
       <div class="kicker">تواصل</div>
       <h1 class="h2">تواصل مع المطوّر</h1>
-      <p class="lead" style="margin:0">ألمانيتي يبنيها شخص واحد. فإن وجدت خطأً في درس، أو كلمة غير واضحة، أو شيئاً ينقصك في الموقع، أو رأياً في شكله وترتيبه، فاكتبه هنا: يصل إليّ مباشرة، وأقرأ كل ما يصلني.</p>
+      <p class="lead" style="margin:0">DeutschSahla يبنيها شخص واحد. فإن وجدت خطأً في درس، أو كلمة غير واضحة، أو شيئاً ينقصك في الموقع، أو رأياً في شكله وترتيبه، فاكتبه هنا: يصل إليّ مباشرة، وأقرأ كل ما يصلني.</p>
     </div>
 
     <div class="card card-pad">
@@ -77,7 +77,7 @@ export async function contactPage(){
       <p class="small" style="margin:.4rem 0 .7rem">وإن أردت أن تكتب بلا نموذج، أو أن تتابع ما يُنشر: القناتان على واتساب، والرقم واحد ومكتوب في كل مكان في الموقع.</p>
       <div class="ct-channels">
         <a class="btn btn-navy" href="${waDirect}" target="_blank" rel="noopener">راسل المطوّر: واتساب ${numLtr}</a>
-        <a class="btn btn-ghost" href="${CHANNEL_URL}" target="_blank" rel="noopener">قناة ألمانيتي على واتساب ${ICON.arrowR}</a>
+        <a class="btn btn-ghost" href="${CHANNEL_URL}" target="_blank" rel="noopener">قناة DeutschSahla على واتساب ${ICON.arrowR}</a>
       </div>
       <p class="tiny" style="margin:.7rem 0 0">الرقم للرسائل، والقناة لمتابعة الجديد. والاثنان يقرأهما شخص واحد: من كتب الدروس وأصلح الأخطاء.</p>
     </div>
@@ -116,7 +116,7 @@ export async function contactPage(){
 
     const typeLabel=id=>(TYPES.find(t=>t.id===id)||TYPES[0]).label;
     const compose=()=>{
-      const lines=[`رسالة إلى مطوّر ألمانيتي`,`الموقع: ${SITE_AR[lang]||SITE_AR.de}`,`النوع: ${typeLabel(type)}`];
+      const lines=[`رسالة إلى مطوّر DeutschSahla`,`الموقع: ${SITE_AR[lang]||SITE_AR.de}`,`النوع: ${typeLabel(type)}`];
       if(rating)lines.push(`التقييم: ${rating} من 5`);
       const pg=pageInp.value.trim();
       if(pg)lines.push(`الصفحة: ${pg}`);

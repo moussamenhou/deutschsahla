@@ -40,9 +40,9 @@ export default async function home(){
 
   const html=`
 <header class="lp-nav"><div class="wrap">
-  <a href="#/" class="brand brand-dark" aria-label="ألمانيتي">
+  <a href="#/" class="brand brand-dark" aria-label="DeutschSahla">
     ${MARK}
-    <span>ألمانيتي<small>ALMANITI</small></span>
+    <span class="brand-name">DeutschSahla</span>
   </a>
   <nav class="lp-links" aria-label="أقسام الصفحة">
     <a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
@@ -170,7 +170,7 @@ export default async function home(){
       <li>بطاقات مفردات بمراجعة متباعدة</li>
       <li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span> بنماذج جواب</li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
-      <li>شهادة إتمام داخلية لكل مستوى (من ألمانيتي، وليست من telc)</li>
+      <li>شهادة إتمام داخلية لكل مستوى (من DeutschSahla، وليست من telc)</li>
     </ul></div>
     <div class="honest-card soon"><h3>${ICON.lock} ما زال غير جاهز</h3><ul>
       ${soon.length?`<li>محتوى ${lvNames(soon)} (${soon.reduce((n,x)=>n+x.lessons,0)} ${arN(soon.reduce((n,x)=>n+x.lessons,0),'lesson')}اً مخططاً، والدروس تُضاف)</li>`:''}
@@ -212,7 +212,7 @@ export default async function home(){
   <div class="faq rv">
     ${[
       ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} ${arN(ready.reduce((n,x)=>n+x.readyLessons,0),'lesson')}اً في ${ready.reduce((n,x)=>n+x.readyModules,0)} ${arN(ready.reduce((n,x)=>n+x.readyModules,0),'module')}.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)}: وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
-      ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها ألمانيتي هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
+      ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها DeutschSahla هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
       ['هل يجب أن أدفع لأبدأ؟','لا. كل ما على الموقع مفتوح ومجاني: الدروس، القاموس، البطاقات، والامتحانات التجريبية. ولا يوجد اشتراك ولا محتوى مقفل.'],
       ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],
       ['هل يوجد أستاذ يصحح لي؟','الآن لا. الكتابة والمحادثة لهما نموذج جواب ومعايير تصحيح تقارن بها إجابتك، ولا نبيع تصحيحاً بشرياً.'],
@@ -224,7 +224,7 @@ export default async function home(){
 <footer class="foot"><div class="wrap">
   <div class="foot-in">
     <div>
-      <div class="brand">${MARK}<span style="color:#F8F6EF">ألمانيتي<small style="color:rgba(247,244,236,.62)">ALMANITI</small></span></div>
+      <div class="brand">${MARK}<span class="brand-name" style="color:#F8F6EF">DeutschSahla</span></div>
       <p style="max-width:34ch">${site.tagline}</p>
       <p class="tiny" style="margin-top:.6rem">مبني على منهج CEFR وبنية امتحانات telc. وليس تابعاً لـ telc.</p>
     </div>
@@ -244,7 +244,7 @@ export default async function home(){
     </ul></div>
   </div>
   <p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>
-  <div class="foot-bottom"><span>© ${new Date().getFullYear()} ألمانيتي · Almaniti</span>
+  <div class="foot-bottom"><span>© ${new Date().getFullYear()} DeutschSahla</span>
     <span class="visits" data-visits hidden></span>
     <span>صُنع للمتعلمين العرب في ألمانيا</span></div>
 </div></footer>`;

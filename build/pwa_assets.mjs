@@ -1,4 +1,4 @@
-// Almaniti — generates the PWA icon set, favicons, maskable icons and the 1200x630 social cover
+// DeutschSahla — generates the PWA icon set, favicons, maskable icons and the 1200x630 social cover
 // from the app's own artwork (assets/img/icon.svg) and fonts (assets/fonts/*.woff2).
 //
 //   node build/pwa_assets.mjs            (run from the repo root)
@@ -101,13 +101,13 @@ p{font-family:'Tajawal';font-weight:700;font-size:30px;color:rgba(245,241,230,.7
 <div class="inner">
   <div class="brand">
     <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="${NAVY}"/><path d="M14 46 32 16l18 30" fill="none" stroke="${GOLD}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M23 46h18" stroke="${PAPER}" stroke-width="4.5" stroke-linecap="round"/></svg>
-    <div><div class="nm">ألمانيتي</div><div class="lat">ALMANITI</div></div>
+    <div><div class="nm" style="font-family:'Inter';font-weight:700;font-size:40px;letter-spacing:-.015em">DeutschSahla</div></div>
   </div>
   <div>
-    <h1>الألمانية من الصفر،<br>حتى <em>B2</em>. بالعربية.</h1>
+    <h1>الألمانية من الصفر،<br>حتى <em>C1</em>. بالعربية.</h1>
     <p>دروس مكتوبة · قاموس بالنطق · بطاقات مفردات · امتحانات telc</p>
   </div>
-  <div class="chips"><span class="chip gold">A1</span><span class="chip">A2</span><span class="chip">B1</span><span class="chip">B2</span><span class="chip">telc</span><span class="chip">96 درس</span></div>
+  <div class="chips"><span class="chip gold">A1</span><span class="chip">A2</span><span class="chip">B1</span><span class="chip">B2</span><span class="chip">C1</span><span class="chip">telc</span><span class="chip">130 درس</span></div>
 </div></div></body></html>`;
 await shoot(cover, 1200, 630, 'assets/img/og-cover.png');
 

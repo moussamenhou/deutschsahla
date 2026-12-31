@@ -1,6 +1,6 @@
 # Listening lab — integration notes
 
-`مختبر السمع` adds ear training to Almaniti on top of the audio the site already
+`مختبر السمع` adds ear training to DeutschSahla on top of the audio the site already
 has. A learner hears a sentence or a word, types or picks the meaning, and is
 shown exactly what they missed. Nothing is recorded again: every drill plays an
 existing mp3 from `assets/audio/v/`, resolved through the existing

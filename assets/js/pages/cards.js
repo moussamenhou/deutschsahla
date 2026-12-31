@@ -1,4 +1,4 @@
-/* Almaniti — vocabulary trainer: today's queue, the review card, progress */
+/* DeutschSahla — vocabulary trainer: today's queue, the review card, progress */
 import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';

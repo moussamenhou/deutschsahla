@@ -1,11 +1,11 @@
-# Almaniti — discovery and install patch
+# DeutschSahla — discovery and install patch
 
 Drop-in patch for `moussamenhou/almaniti` (GitHub Pages, static, Arabic RTL, hash-routed SPA).
 Nothing here touches `data/lessons`, the German content, or the app's existing CSS. The only
 existing files changed are `index.html` (head only), `manifest.webmanifest`, `sw.js` and a 4-line
 edit in `assets/js/app.js`.
 
-Site: https://moussamenhou.github.io/almaniti/
+Site: https://moussamenhou.github.io/deutschsahla/
 Everything in this patch assumes that base path. If the repo is ever renamed, change `PROD_BASE`
 in `build/seo_pages.py` and rerun it.
 
@@ -144,7 +144,7 @@ The manifest and a service worker already existed. Neither worked:
 
 ### The manifest now
 
-`name` / `short_name` (ألمانيتي), `description`, `lang: ar`, `dir: rtl`, `id` and `scope` `./`,
+`name` / `short_name` (DeutschSahla), `description`, `lang: ar`, `dir: rtl`, `id` and `scope` `./`,
 `start_url` `./`, `display: standalone` (+ `minimal-ui` fallback), `background_color` /
 `theme_color` `#0A1730`, `categories`, five icons (192/512 `any`, 192/512 `maskable` with the
 artwork inside the 80 % safe zone, plus the SVG), three screenshots (`narrow` ×2, `wide` ×1) and
@@ -217,7 +217,7 @@ Pages-style headers (gzip, `max-age=600`), in Chrome 159 over CDP.
 
 | Check | Result |
 | --- | --- |
-| manifest parses | `Page.getAppManifest` → `errors: []`, name `ألمانيتي — تعلّم الألمانية من A1 إلى B2` |
+| manifest parses | `Page.getAppManifest` → `errors: []`, name `DeutschSahla — تعلّم الألمانية من A1 إلى B2` |
 | installability | `Page.getInstallabilityErrors` → `[]` (no errors) |
 | every icon resolves | 192 / 512 / 192-maskable / 512-maskable / svg → all `200` |
 | service worker | active, scope `/almaniti/`, 63 URLs precached |
@@ -234,7 +234,7 @@ Pages-style headers (gzip, `max-age=600`), in Chrome 159 over CDP.
 installable Chrome UI and this Chrome build exposes no `PWA.install` CDP domain, so the install was
 verified through installability (manifest parse, no installability errors, icons resolving, SW
 active) rather than by tapping Install. On a phone: open the site, menu → "Install app" / "Add to
-Home Screen", confirm the launcher shows the navy/gold A tile and the name ألمانيتي, then turn on
+Home Screen", confirm the launcher shows the navy/gold A tile and the name DeutschSahla, then turn on
 airplane mode and open a lesson you have already visited.
 
 ---

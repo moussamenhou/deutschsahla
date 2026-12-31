@@ -1,4 +1,4 @@
-/* Almaniti — service worker, one per site, root scope
+/* DeutschSahla — service worker, one per site, root scope
    The site is now three sites: /de/, /en/, /fr/, each carrying only its own data/.
    This one worker serves all three, and every cache name carries the language of the
    URL that filled it, so a page can only ever write into its own language's cache:
@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-6e23b273ff'; /* seo:stamp */
+const VERSION = 'v2-eec434b95a'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 /* en and fr are still served if someone has an old link, but they are unlinked and
    noindexed, so their shells are not precached any more: that was en's 445KB

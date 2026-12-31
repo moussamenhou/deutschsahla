@@ -1,4 +1,4 @@
-/* Almaniti — word matching for the film subtitles.
+/* DeutschSahla — word matching for the film subtitles.
    One job: given a tapped surface form from a German subtitle line, find the
    dictionary entry it belongs to, or say plainly that there is none.
 

@@ -109,7 +109,7 @@ export async function examIndex(){
             <span class="chip">${x.items} ${arN(x.items,'question')} موضوعي</span>
             ${x.total?`<span class="chip">${x.total} ${arN(x.total,'point')} · النجاح ${x.pass}</span>`:''}
           </div>
-          <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج ألمانيتي</span><span class="chip">بنية مستوحاة من telc</span>
+          <div class="row" style="gap:.35rem;flex-wrap:wrap;margin-top:.4rem"><span class="chip">نموذج DeutschSahla</span><span class="chip">بنية مستوحاة من telc</span>
             ${(()=>{const c=x.content||null;if(!c)return '';return c.fromTrainer?`<span class="chip chip-gold">${c.fromTrainer} من ${c.objective} ${arN(c.objective,'question')} من بنك التدريب</span>`:`<span class="chip">أسئلتها خاصة بها</span>`;})()}
           </div>
           <div class="tiny" style="margin-top:.3rem">الأجزاء وأوقاتها: ${x.parts.map(p=>`${esc(partLabel(p.id))} ${p.minutes?p.minutes+' د':'—'}`).join(' · ')}</div>
@@ -392,7 +392,7 @@ export async function examResult(id){
     </div>
     <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">مراجعة الأجوبة</div>
-      <p class="tiny" style="margin:.2rem 0 .6rem">نموذج ألمانيتي على بنية telc الرسمية، لكنه ليس ورقة امتحان من telc. والأسئلة كلها مكتوبة عندنا.</p>
+      <p class="tiny" style="margin:.2rem 0 .6rem">نموذج DeutschSahla على بنية telc الرسمية، لكنه ليس ورقة امتحان من telc. والأسئلة كلها مكتوبة عندنا.</p>
       ${ex.parts.filter(p=>p.type==='mcq'||p.type==='listen').map(p=>`<div style="margin-top:.9rem">
         <div class="tag">${esc(p.name)}</div>
         ${p.questions.map((q,qi)=>{

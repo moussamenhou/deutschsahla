@@ -1,4 +1,4 @@
-/* Almaniti — writing workshop: the site's own Schreiben tasks, with a draft you
+/* DeutschSahla — writing workshop: the site's own Schreiben tasks, with a draft you
    keep, word and sentence counters, the model answer to compare against, and a
    checklist you work through yourself. Nothing here corrects your German. */
 import {ICON,esc,store,toast,arCount, arN} from '../core.js';

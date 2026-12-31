@@ -1,4 +1,4 @@
-/* Almaniti — «ثبّت التطبيق»: the install page. It talks about a home-screen icon,
+/* DeutschSahla — «ثبّت التطبيق»: the install page. It talks about a home-screen icon,
    not about manifests. Each device gets the route it actually has: Android gets the
    browser's install prompt when the browser offers one, iPhone gets the share menu
    spelled out because Safari has no install API at all. */
@@ -15,7 +15,7 @@ export async function downloadPage(){
   const html=shell(`<div class="page page-narrow">
     <div class="page-head">
       <div class="kicker">التطبيق</div>
-      <h1 class="h2">ثبّت ألمانيتي على هاتفك</h1>
+      <h1 class="h2">ثبّت DeutschSahla على هاتفك</h1>
       <p class="lead" style="margin:0">نفس الموقع، لكن بأيقونة على الشاشة الرئيسية، وبلا شريط عنوان، ويفتح بلا إنترنت لما فتحته من قبل. لا متجر ولا حساب جديد: التثبيت من المتصفح نفسه.</p>
     </div>
 
@@ -26,7 +26,7 @@ export async function downloadPage(){
     <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">ماذا يعطيك التثبيت</div>
       <ul class="list-plain" style="margin-top:.45rem">
-        <li><span class="ic">•</span><span>أيقونة «ألمانيتي» على الشاشة الرئيسية، تفتح على الدروس مباشرة.</span></li>
+        <li><span class="ic">•</span><span>أيقونة «DeutschSahla» على الشاشة الرئيسية، تفتح على الدروس مباشرة.</span></li>
         <li><span class="ic">•</span><span>شاشة كاملة بلا شريط عنوان: مساحة أكبر للدرس.</span></li>
         <li><span class="ic">•</span><span>يفتح بلا إنترنت لكل ما فتحته من قبل: الدروس، القواعد، القاموس.</span></li>
       </ul>
@@ -64,7 +64,7 @@ export async function downloadPage(){
         <li>أكّد <b>«تثبيت»</b>.</li>
       </ol>`;
       return `<ol class="dl-ol">
-        <li>في كروم أو إيدج: أيقونة التثبيت في شريط العنوان، أو القائمة ⋮ ← <b>«تثبيت ألمانيتي»</b>.</li>
+        <li>في كروم أو إيدج: أيقونة التثبيت في شريط العنوان، أو القائمة ⋮ ← <b>«تثبيت DeutschSahla»</b>.</li>
         <li>في سافاري على ماك: قائمة <b>ملف</b> ← <b>«إضافة إلى Dock»</b>.</li>
       </ol>`;
     };
@@ -81,7 +81,7 @@ export async function downloadPage(){
       if(isStandalone()){
         body.innerHTML=`<div class="row-between" style="gap:.5rem;flex-wrap:wrap">
           <div style="min-width:0"><div class="h4">مثبَّت بالفعل</div>
-          <p class="small" style="margin:.3rem 0 0">أنت تستعمل ألمانيتي كتطبيق الآن: شاشة كاملة، وأيقونة على جهازك.</p></div>
+          <p class="small" style="margin:.3rem 0 0">أنت تستعمل DeutschSahla كتطبيق الآن: شاشة كاملة، وأيقونة على جهازك.</p></div>
           <span class="chip chip-ok">${ICON.check} مثبَّت</span></div>`;
       }else if(prompt){
         body.innerHTML=`<div class="row-between" style="gap:.6rem;flex-wrap:wrap">

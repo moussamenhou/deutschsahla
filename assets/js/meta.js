@@ -1,4 +1,4 @@
-/* Almaniti — per-view head metadata
+/* DeutschSahla — per-view head metadata
    The app is one hash-routed page, so a view cannot have its own URL for a crawler.
    What this module does is keep the tab, the bookmark, the shared link and the card honest:
    every view sets its own title, description, canonical and Open Graph / Twitter tags.
@@ -7,7 +7,7 @@
 import * as D from './data.js';
 import {arN} from './core.js';
 
-const SITE = 'https://moussamenhou.github.io/almaniti/';
+const SITE = 'https://moussamenhou.github.io/deutschsahla/';
 const HOME = SITE;
 
 const LEVEL_TEXT = {
@@ -110,18 +110,18 @@ const OTHER = {
   speak: { title: 'تمرين النطق — سجّل صوتك وقارن مع الألماني', desc: 'استمع إلى الجملة بصوت ألماني، أعدها بالميكروفون، وشاهد كل كلمة نطقتها وكل كلمة فاتتك — والتسجيل لا يخرج من جهازك.' },
   watch: {
     title: 'شاهد فيلماً واضغط على الكلمات — الألمانية بالعربية',
-    desc: 'شاهد الأفلام الألمانية في ألمانيتي واضغط على أي كلمة في السطر: المعنى بالعربية، النطق، وتُضاف الكلمة إلى البطاقات مع الجملة التي وردت فيها.'
+    desc: 'شاهد الأفلام الألمانية في DeutschSahla واضغط على أي كلمة في السطر: المعنى بالعربية، النطق، وتُضاف الكلمة إلى البطاقات مع الجملة التي وردت فيها.'
   },
-  me: { title: 'تقدّمي — النقاط والأيام والشارات', desc: 'تقدمك في ألمانيتي: النقاط، الأيام المتتالية، الدروس المكتملة، والشارات.' },
+  me: { title: 'تقدّمي — النقاط والأيام والشارات', desc: 'تقدمك في DeutschSahla: النقاط، الأيام المتتالية، الدروس المكتملة، والشارات.' },
   plan: { title: 'خطة التعلّم — وقتك اليومي حتى الامتحان', desc: 'خطة تعلّم تناسب وقتك: كم دقيقة في اليوم، وأي درس اليوم، حتى تاريخ الامتحان.' },
   placement: { title: 'اختبار تحديد المستوى — من A1 إلى C1', desc: 'اختبار قصير يحدد المستوى الذي تبدأ منه في الألمانية: من A1 إلى C1.' },
   placementEn: { title: 'اختبار تحديد المستوى — الإنجليزية من A1 إلى B1', desc: 'اختبار قصير يحدد المستوى الذي تبدأ منه في الإنجليزية: من A1 إلى B1.' },
   placementFr: { title: 'اختبار تحديد المستوى — الفرنسية A1', desc: 'اختبار قصير يحدد إن كنت تبدأ من A1 أم من منتصفه: 12 سؤالاً من A1 إلى A1+.' },
   learnFr: { title: 'مسار الفرنسية A1 — 20 درس بالعربية', desc: 'مسار الفرنسية A1 كامل بالعربية: 20 درساً في 10 وحدات، مفردات بالنطق الفرنسي، قواعد مشروحة، حوارات، وتمارين تصحح نفسها.' },
-  premium: { title: 'الدعم والشكر — ادعم ألمانيتي', desc: 'الدعم اختياري: مبالغ مقترحة 50 و100 و200 درهم أو مبلغ آخر، والاتفاق في واتساب. الموقع كله مفتوح بلا مقابل.' },
-  cert: { title: 'شهادة إتمام', desc: 'شهادة إتمام المستوى من ألمانيتي.' },
+  premium: { title: 'الدعم والشكر — ادعم DeutschSahla', desc: 'الدعم اختياري: مبالغ مقترحة 50 و100 و200 درهم أو مبلغ آخر، والاتفاق في واتساب. الموقع كله مفتوح بلا مقابل.' },
+  cert: { title: 'شهادة إتمام', desc: 'شهادة إتمام المستوى من DeutschSahla.' },
   sources: { title: 'المصادر والتراخيص', desc: 'المصادر والتراخيص: ما استعملناه كمرجع، ورخصة كل عنصر.' },
-  contact: { title: 'تواصل مع المطوّر — رأيك في الموقع', desc: 'اكتب إلى من يبني ألمانيتي: خطأ في درس، اقتراح، أو رأيك في الموقع. بلا حساب، والرسالة تُفتح في واتساب جاهزة، وقناة الموقع على واتساب بجانبها.' }
+  contact: { title: 'تواصل مع المطوّر — رأيك في الموقع', desc: 'اكتب إلى من يبني DeutschSahla: خطأ في درس، اقتراح، أو رأيك في الموقع. بلا حساب، والرسالة تُفتح في واتساب جاهزة، وقناة الموقع على واتساب بجانبها.' }
 };
 
 function setTag(selector, attrs) {
@@ -158,7 +158,7 @@ async function levelView(id) {
     lv = c.levels.find(x => x.id === id) || null;
   } catch (e) {}
   return {
-    title: text.title + (lv && !text.title.startsWith(lv.name) ? ' — ' + lv.name : '') + ' | ألمانيتي',
+    title: text.title + (lv && !text.title.startsWith(lv.name) ? ' — ' + lv.name : '') + ' | DeutschSahla',
     desc: text.desc + levelLine(lv),
     url: SITE + 'learn/' + id + '/'
   };
@@ -169,7 +169,7 @@ async function storiesView() {
   try { const d = await D.stories(); n = (d.films || []).length; } catch (e) {}
   const count = n ? n + ' أفلام تعليمية' : 'أفلام تعليمية';
   return {
-    title: 'قصص قصيرة بالألمانية — ' + count + ' A2 إلى B1 | ألمانيتي',
+    title: 'قصص قصيرة بالألمانية — ' + count + ' A2 إلى B1 | DeutschSahla',
     desc: (n ? n + ' قصص أصلية' : 'قصص أصلية') + ' بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.',
     url: SITE + 'stories'
   };
@@ -183,7 +183,7 @@ async function watchView(id) {
     if (f) { t = f.title_ar; de = f.title_de; }
   } catch (e) {}
   return {
-    title: (t ? t + ' — ' : '') + 'شاهد الأفلام وتصفّح الكلمات في الألمانية | ألمانيتي',
+    title: (t ? t + ' — ' : '') + 'شاهد الأفلام وتصفّح الكلمات في الألمانية | DeutschSahla',
     desc: (t ? t + ' (' + de + '): ' : '') + 'شاهد الفيلم الألماني واضغط على أي كلمة في السطر: المعنى بالعربية، النطق، وتُضاف الكلمة إلى البطاقات مع الجملة التي وردت فيها.',
     url: SITE + 'stories'
   };
@@ -204,15 +204,15 @@ async function lessonView(id) {
   const kind = en ? 'درس إنجليزية' : fr ? 'درس فرنسية' : 'درس ألمانية';
   const lv = level || '';
   return {
-    title: (title || kind) + ' — ' + kind + ' ' + lv + ' | ألمانيتي',
-    desc: title + ': مفردات، قاعدة، حوار بالصوت ' + (en ? 'الإنجليزي' : fr ? 'الفرنسي' : 'الألماني') + '، وتمارين تصحح نفسها — من دروس ألمانيتي بالعربية.',
+    title: (title || kind) + ' — ' + kind + ' ' + lv + ' | DeutschSahla',
+    desc: title + ': مفردات، قاعدة، حوار بالصوت ' + (en ? 'الإنجليزي' : fr ? 'الفرنسي' : 'الألماني') + '، وتمارين تصحح نفسها — من دروس DeutschSahla بالعربية.',
     url: HOME
   };
 }
 
 function examView(id) {
   return {
-    title: 'نموذج على شكل telc بمؤقت | ألمانيتي',
+    title: 'نموذج على شكل telc بمؤقت | DeutschSahla',
     desc: 'نموذج على شكل telc بمؤقت وتصحيح مع شرح: Hören، Lesen، Schreiben، Sprechen — بنفس بنية الامتحان الرسمية.',
     url: SITE + 'exam/'
   };
@@ -264,40 +264,40 @@ export async function applyMeta(path) {
       /* the tab and the shared card name the language of the site you are on */
       const site = (typeof window !== 'undefined' && window.ALMANITI_SITE) || 'de';
       const HOME_TEXT = {
-        de: ['ألمانيتي | تعلّم الألمانية بالعربية من A1 إلى C1 — تحضير telc',
+        de: ['DeutschSahla | تعلّم الألمانية بالعربية من A1 إلى C1 — تحضير telc',
              'دروس ألمانية مكتوبة بالعربية من A1 إلى C1 على منهج telc: مفردات بالنطق، وقواعد، وحوارات، وامتحانات telc تجريبية بمؤقت. مجاناً، بلا تسجيل، ويعمل حتى بلا إنترنت.'],
-        en: ['ألمانيتي | تعلّم الإنجليزية بالعربية من A1 إلى B1',
+        en: ['DeutschSahla | تعلّم الإنجليزية بالعربية من A1 إلى B1',
              'دروس إنجليزية مكتوبة بالعربية من A1 إلى B1: مفردات بالنطق، وقواعد، وحوارات، وتمارين تصحح نفسها. مجاناً، بلا تسجيل، ويعمل حتى بلا إنترنت.'],
-        fr: ['ألمانيتي | تعلّم الفرنسية بالعربية — مستوى A1',
+        fr: ['DeutschSahla | تعلّم الفرنسية بالعربية — مستوى A1',
              'دروس فرنسية مكتوبة بالعربية: مستوى A1 كامل، بمفردات بالنطق الفرنسي، وقواعد مشروحة، وحوارات، وتمارين تصحح نفسها. مجاناً، بلا تسجيل، ويعمل حتى بلا إنترنت.']
       }[site] || null;
       m = HOME_TEXT
         ? { title: HOME_TEXT[0], desc: HOME_TEXT[1], url: SITE }
-        : { title: 'ألمانيتي', desc: 'منصة عربية لتعلّم اللغات.', url: HOME };
+        : { title: 'DeutschSahla', desc: 'منصة عربية لتعلّم اللغات.', url: HOME };
     } else if (p === '/learn') {
       const frl = D.getLang() === 'fr';
       m = frl
-        ? { title: OTHER.learnFr.title + ' | ألمانيتي', desc: OTHER.learnFr.desc, url: SITE + 'learn/' }
-        : { title: OTHER.learn.title + ' | ألمانيتي', desc: OTHER.learn.desc, url: SITE + 'learn/' };
+        ? { title: OTHER.learnFr.title + ' | DeutschSahla', desc: OTHER.learnFr.desc, url: SITE + 'learn/' }
+        : { title: OTHER.learn.title + ' | DeutschSahla', desc: OTHER.learn.desc, url: SITE + 'learn/' };
     } else if (p.startsWith('/learn/')) {
       m = (await levelView(p.split('/')[2])) || null;
     } else if (p.startsWith('/lesson/')) {
       m = await lessonView(p.split('/')[2]);
     } else if (p === '/watch') {
-      m = { title: OTHER.watch.title + ' | ألمانيتي', desc: OTHER.watch.desc, url: SITE + 'stories' };
+      m = { title: OTHER.watch.title + ' | DeutschSahla', desc: OTHER.watch.desc, url: SITE + 'stories' };
     } else if (p.startsWith('/watch/')) {
       m = await watchView(p.split('/')[2]);
     } else if (p === '/stories') {
       m = await storiesView();
     } else if (p === '/exam') {
-      m = { title: OTHER.exam.title + ' | ألمانيتي', desc: OTHER.exam.desc, url: SITE + 'exam/' };
+      m = { title: OTHER.exam.title + ' | DeutschSahla', desc: OTHER.exam.desc, url: SITE + 'exam/' };
     } else if (p.startsWith('/exam/')) {
       m = examView(p.split('/')[2]);
     } else if (p === '/work') {
-      m = { title: OTHER.work.title + ' | ألمانيتي', desc: OTHER.work.desc, url: SITE };
+      m = { title: OTHER.work.title + ' | DeutschSahla', desc: OTHER.work.desc, url: SITE };
     } else if (p.startsWith('/work/')) {
       const o = OTHER['work' + p.split('/')[2]] || OTHER.work;
-      m = { title: o.title + ' | ألمانيتي', desc: o.desc, url: SITE };
+      m = { title: o.title + ' | DeutschSahla', desc: o.desc, url: SITE };
     } else {
       const key = p.split('/')[1];
       const lang = D.getLang();
@@ -305,11 +305,11 @@ export async function applyMeta(path) {
       const o = key === 'placement'
         ? (lang === 'en' ? OTHER.placementEn : lang === 'fr' ? OTHER.placementFr : OTHER.placement)
         : (lang === 'fr' && OTHER[frKey] ? OTHER[frKey] : OTHER[key]);
-      m = o ? { title: o.title + ' | ألمانيتي', desc: o.desc, url: HOME } : null;
+      m = o ? { title: o.title + ' | DeutschSahla', desc: o.desc, url: HOME } : null;
     }
     const siteKey = (typeof window !== 'undefined' && window.ALMANITI_SITE) || null;
     const own = siteKey && SITE_ROUTE_TEXT[siteKey] && SITE_ROUTE_TEXT[siteKey][p];
-    if (own) m = { title: own[0] + ' | ألمانيتي', desc: own[1], url: SITE + p.replace(/^\//, '') };
+    if (own) m = { title: own[0] + ' | DeutschSahla', desc: own[1], url: SITE + p.replace(/^\//, '') };
     if (m) apply(m);
   } catch (e) {}
 }

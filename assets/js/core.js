@@ -1,4 +1,4 @@
-/* Almaniti — state, storage, xp, badges, audio, helpers */
+/* DeutschSahla — state, storage, xp, badges, audio, helpers */
 const KEY='almaniti.v1';
 export const todayStr=()=>new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD local
 export const dayDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);

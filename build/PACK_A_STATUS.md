@@ -85,7 +85,7 @@ after my en-fr content delta. My tree holds the pre-fix copies of those three fi
 Procedure before merging anything else:
 
     # fetch the published copies and take main's version, never re-cut from my own
-    curl -s https://moussamenhou.github.io/almaniti/de/data/<name>.json -o de/data/<name>.json
+    curl -s https://moussamenhou.github.io/deutschsahla/de/data/<name>.json -o de/data/<name>.json
     # for stories, trainer, exams — then diff against my copy and report the delta if any
 
 ## Next structural piece: English prerendered pages (blocked)
@@ -368,7 +368,7 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - Hören: transcript toggle («اعرض النص» / «أخفِ النص») in both listening modes, showing exactly the string the audio speaks plus the Arabic line. Opening it is recorded, the item is not counted as heard, the verdict says so, and the result page lists those items.
 - Lesen: #/read shelf (20 story texts, 3,108 words) and #/read/<id> reader — paragraph by paragraph, per-paragraph and global translation toggle, the story's own vocabulary with audio, 3 questions built only from that text's vocabulary, score stored per text.
 - Schreiben: #/write workshop — all 30 trainer write tasks, drafts saved in the browser, word and sentence counters, model answer + checklist, copy; a card stating plainly that nothing corrects grammar automatically.
-- Support block: 199 DH removed (it gated nothing; `site.premium` was read only as display text), #/premium is now «ادعم ألمانيتي» with 50/100/200 + «مبلغ آخر» over WhatsApp, CIH and Mastercard named, PAY_LINK in assets/js/support.js as the single line for a provider later.
+- Support block: 199 DH removed (it gated nothing; `site.premium` was read only as display text), #/premium is now «ادعم DeutschSahla» with 50/100/200 + «مبلغ آخر» over WhatsApp, CIH and Mastercard named, PAY_LINK in assets/js/support.js as the single line for a provider later.
 - Latin level-code lists joined with « · » instead of «و» (home.js x3, exam.js x2): the waw between Latin codes is drawn by a Latin fallback and reads as a "g".
 - Proof: 32 routes x 3 sites x 320/390, zero overflow, no page errors. sw.js stamp v2-37247702e5 -> v2-31158c14fd.
 - Screenshots: /downloads/shots9/{read-de,write-de,horen-transcript-de,support-de-open,support-fr-320,home-support-de2}.png
@@ -379,7 +379,7 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 
 - Per-part clocks: each part gets its own stored deadline on first open, big clock = part, small = whole exam. At zero the part locks (inputs disabled, notice shown, interval cleared) and stays locked on re-entry. Verified: 19:59 -> 19:57, forced expiry -> 00:00 with 40/40 buttons disabled and still 00:00 two seconds later.
 - History: every run stored (max 60) in store.s.examHistory with points, objective right/max, per-part detail and timed-out parts. Exam index has «سجل المحاولات» (best vs last per model + a table of recent runs); the result page compares to the previous run.
-- Honesty: index card (models on telc structure, not official papers, no certificate, no examiner); per-card chips «نموذج ألمانيتي» + «بنية مستوحاة من telc» replacing «بنية telc الرسمية»; Schreiben/Sprechen «بلا رقم» with a stored self-check that never enters a total; model-scale chip labelled as the model's scale, not a verdict. No Goethe material or claim anywhere.
+- Honesty: index card (models on telc structure, not official papers, no certificate, no examiner); per-card chips «نموذج DeutschSahla» + «بنية مستوحاة من telc» replacing «بنية telc الرسمية»; Schreiben/Sprechen «بلا رقم» with a stored self-check that never enters a total; model-scale chip labelled as the model's scale, not a verdict. No Goethe material or claim anywhere.
 - Proof: 31 routes x 3 sites x 320/390 clean. sw stamp v2-e6f6061841 -> v2-577cf3a05d.
 - Titles (parent's call): «نموذج امتحان telc …» -> «نموذج على شكل telc …» in de/data/exams.json (5), assets/js/meta.js (2), de/exam/index.html (5 h3 + 5 in JSON-LD). Grep before 17 occurrences / 3 files, after 0. The history card now resolves the title from the current exam data by id, so a run stored before the rename cannot reprint the old string.
 - Final phase-5 delta: /downloads/almaniti-delta-phase5.zip sha256 13407dddf203…719, 6 files, 0 deletions, 292,438 bytes, base 4e8a5525…58e8 (the phase-4 zip live as a4b1946), gate "3 js parsed, 1 json parsed, 0 failures", sw stamp v2-ba40aa44a4.
@@ -403,16 +403,16 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 
 ## Phase 7 — installable app + download page (cut against 9c56938; delta 0493b4d05375, 12 files)
 
-- Manifest: the three screenshots pointed at `assets/img/...` relative to the manifest, so they 404'd inside /de/ and Chrome's install sheet had no pictures. Fixed to `../assets/...` on all three; name and short_name now «ألمانيتي»; every icon/screenshot checked on disk for real pixel size against its claim.
+- Manifest: the three screenshots pointed at `assets/img/...` relative to the manifest, so they 404'd inside /de/ and Chrome's install sheet had no pictures. Fixed to `../assets/...` on all three; name and short_name now «DeutschSahla»; every icon/screenshot checked on disk for real pixel size against its claim.
 - Verified in the browser, not from the manifest: Page.getAppManifest errors [], scope /almaniti/de/; 8/8 icon+screenshot URLs 200 with the right content-type; SW 1 registration activated and controlling; beforeinstallprompt fired and captured; offline reload renders 7 sections + the bar, no dino.
 - #/download page: Android install button using the captured prompt (raced against 8s so it cannot hang; falls back to the manual route with a toast), iOS never shows a button and spells out share -> «إضافة إلى الشاشة الرئيسية», desktop gives the address-bar route; installed state says «مثبَّت بالفعل». Linked from #/more, the home hero and the footer.
 - No APK: this box has a JRE and no Android SDK/gradle/adb/emulator, so nothing could be built or proven; the page says there is no APK from us instead of offering a dead button.
-- Open question for the parent: three installs share the label «ألمانيتي»; offering the language suffix back if wanted.
+- Open question for the parent: three installs share the label «DeutschSahla»; offering the language suffix back if wanted.
 - Final phase-7 delta: /downloads/almaniti-delta-phase7.zip sha256 0493b4d0…c551, base 70c1c758…b189, gate "7 js parsed, 0 json parsed, 0 failures", sw stamp v2-2891912221.
 
 ## Phase 8 — first-paint splash + critical path cut (+ design pass carried) — delta d2c83ecb929b, 32 files, base 0493b4d0
 
-- Splash: inline style+markup in the head of de/en/fr index.html; navy #0A1730, mark drawing in gold, «ألمانيتي» + ALMANITI, gold sweep bar; leaves on `almaniti:ready` (dispatched after the first mount) with a 420ms minimum and a 3.5s hard ceiling plus an error listener; reduced motion honoured; cold start only; ships inside the cached HTML so it works offline. Measured: present at opacity 1 at 120ms (320 and 390); off at 2.4s (4x CPU) / 2.8-3.0s (6x); 1.1s with app.js blocked.
+- Splash: inline style+markup in the head of de/en/fr index.html; navy #0A1730, mark drawing in gold, «DeutschSahla» + DeutschSahla, gold sweep bar; leaves on `almaniti:ready` (dispatched after the first mount) with a 420ms minimum and a 3.5s hard ceiling plus an error listener; reduced motion honoured; cold start only; ships inside the cached HTML so it works offline. Measured: present at opacity 1 at 120ms (320 and 390); off at 2.4s (4x CPU) / 2.8-3.0s (6x); 1.1s with app.js blocked.
 - Weight: first visit 1,954,056 -> 1,093,379 bytes (-44%); data 902KB -> 248KB; lesson files 242KB -> 12KB. Home now paints from course.json+site.json and fills numbers from an idle callback (stats/exams/audio manifest after paint). SW precache 13 -> 4 files per site; cache entries 141 -> 119. Render timing unchanged within noise (2,181 -> 2,441ms single samples at 4x); not claimed as a win.
 - Design pass carried in the same delta (it was already in the tree when the splash request arrived): radius + spacing tokens, type sizes in the classes, near-solid tab bar with hairline, hardcoded gold -> token. BEFORE screenshots exist (shots9/dp-before-*.png, 24 of them); AFTER set still owed.
 - Delta: /downloads/almaniti-delta-phase8.zip sha256 d2c83ecb…5a68, base 0493b4d0…c551, gate "20 js parsed, 0 json parsed, 0 failures", sw stamp v2-d08abfd9ec.
@@ -490,12 +490,12 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 - hreflang removed from all three index.html files, as asked: these are not translations of one page. Each page keeps its own canonical.
 - Guide table at narrow widths: under 360px the table stops being a table. Each row becomes a card and each cell prints its column header above the value from data-label. Type stays at body size (16px, not shrunk). At 390 the table is a table, and .tbl still scrolls inside itself if a future table is wider. Verified at 320 and 390, light and dark: zero horizontal overflow on the page, the callout renders with its gold ground.
 - Breadcrumb: the middle crumb «الأدلة» is a label, not a link, because there is no /guides/ index page and a 404 in a breadcrumb is worse than a label.
-- Verified: root lands on /de/ with title «ألمانيتي | تعلّم الألمانية…», zero `[data-lang]` nodes and zero links to /en/ or /fr/ in the rendered page; /almaniti/#/learn/a1 lands on /de/#/learn/a1 and renders the level page.
+- Verified: root lands on /de/ with title «DeutschSahla | تعلّم الألمانية…», zero `[data-lang]` nodes and zero links to /en/ or /fr/ in the rendered page; /almaniti/#/learn/a1 lands on /de/#/learn/a1 and renders the level page.
 
 ### Counter + service worker weight (same round)
 
 - assets/js/counter.js: abacus.jasoncameron.dev, no account, no key, no cookie. One count per session via a sessionStorage flag, so a refresh or a back-navigation does not inflate it; the flag never leaves the browser. Fetched on requestIdleCallback after the page has painted, with a 4s AbortController; on any failure (down, slow, bad JSON, private mode with no sessionStorage) the element stays hidden and nothing renders. Nothing is shown that was not just received: no cached number, no placeholder.
-- Placed in the footer line that already existed on /de/ («© … ألمانيتي · Almaniti · زيارات: 4 · صُنع للمتعلمين العرب في ألمانيا»). Nothing new on the page.
+- Placed in the footer line that already existed on /de/ («© … DeutschSahla · DeutschSahla · زيارات: 4 · صُنع للمتعلمين العرب في ألمانيا»). Nothing new on the page.
 - Verified: the endpoint answers 200 `{"value":n}` with `access-control-allow-origin: *`; in the rendered page the footer reads «زيارات: 4» and the wrapper unhides only after the number arrives.
 - sw.js: en and fr shells are no longer precached (PRECACHE_LANGS = ['de']); site detection still knows all three so an old /en/ link still works. That removes en's 445,339 B course.json plus its site/stats/index from every install. VERSION v2-133acf4c21.
 - Door proof, served the way Pages serves it (repo root at /almaniti/): /almaniti/ lands on /almaniti/de/ with the German home's title and h1; /almaniti/#/learn/a1 lands on /almaniti/de/#/learn/a1 and renders the level page with its four section cards. The earlier 404 screenshot was taken against a preview server whose root did not contain the repo — my error, not the forwarder's.
@@ -508,7 +508,7 @@ Cut deltas from the live host's copy of each file, never from the tree: the tree
 
 ### Shell title and description
 
-- /de/index.html carried a generic `<title>ألمانيتي — تعلّم الألمانية</title>` while its own og:title was specific. Title is now «ألمانيتي — تعلّم الألمانية بالعربية من A1 إلى C1 (120 درساً)» (60 chars) and the description names the real numbers: 120 lessons, a 1 279-word dictionary with pronunciation, 5 timed mock exams, free, no signup, works offline. og: and twitter: descriptions follow the same text. The app still overwrites title/description per route at runtime; this is what a crawler and a no-JS visitor get.
+- /de/index.html carried a generic `<title>DeutschSahla — تعلّم الألمانية</title>` while its own og:title was specific. Title is now «DeutschSahla — تعلّم الألمانية بالعربية من A1 إلى C1 (120 درساً)» (60 chars) and the description names the real numbers: 120 lessons, a 1 279-word dictionary with pronunciation, 5 timed mock exams, free, no signup, works offline. og: and twitter: descriptions follow the same text. The app still overwrites title/description per route at runtime; this is what a crawler and a no-JS visitor get.
 - No static h1 was added to the shell (main's call: the app draws its own h1, a second one would be worse than none).
 - Hero backdrop: I built the slot, then reverted it. `.hero` already owns `::before` (two radial gold/blue glows) and `::after` (an overlay) in landing.css, and appending a second set silently replaced the glow — a regression I caught by reading computed styles before shipping. The picture will go in as its own element next round, not by overriding those pseudo-elements. app.css is back to byte-identical with the live file. assets/js/heroart.js is in the tree as the data slot, not yet shipped.
 
@@ -671,8 +671,8 @@ confused with a letter, and the rendered line must be read in a screenshot, not 
   place (aria-expanded wired, label flips to «أقل»). Height 284 -> 165 at 390 and 138 at 320; with the
   trainer link and page head tightened below 380px, the first paper card starts at 651 at 390 (was 774)
   and at 546 at 320, so it is on the first screen at both widths. Overflow 0.
-- Copy: A1 subtitle is «Start Deutsch 1 · بنية telc، لا ورقة رسمية · نموذج ألمانيتي» and the other four
-  subtitles gained «· نموذج ألمانيتي»; the dash above the first question is a full stop.
+- Copy: A1 subtitle is «Start Deutsch 1 · بنية telc، لا ورقة رسمية · نموذج DeutschSahla» and the other four
+  subtitles gained «· نموذج DeutschSahla»; the dash above the first question is a full stop.
 
 ## 05:51 UTC - three fixes after the first live look
 - The «المزيد» toggle now swaps: collapsed shows the three short lines, expanded hides them and shows

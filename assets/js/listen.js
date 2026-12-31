@@ -1,4 +1,4 @@
-/* Almaniti — listening lab engine
+/* DeutschSahla — listening lab engine
    Item pool, session building, word-level marking, replay counting, weak-word
    queue and pace ladder. Pages live in pages/listen.js; this file holds the
    logic so it stays testable without the DOM. */

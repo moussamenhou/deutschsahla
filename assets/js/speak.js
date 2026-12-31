@@ -1,4 +1,4 @@
-/* Almaniti — النطق (speak) engine
+/* DeutschSahla — النطق (speak) engine
    Everything that is not the DOM: the sentence pool, the word-by-word score,
    the per-word history, and the honest fallbacks. Pages live in pages/speak.js.
 

@@ -1,4 +1,4 @@
-/* Almaniti — shared scaffolding for the practice games
+/* DeutschSahla — shared scaffolding for the practice games
    Storage, timers, round header and result card. No dependencies on a single game. */
 import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest,grp} from '../core.js';
 import {getLang} from '../data.js';

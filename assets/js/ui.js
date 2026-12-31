@@ -1,4 +1,4 @@
-/* Almaniti — shell + shared UI */
+/* DeutschSahla — shell + shared UI */
 import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
 import {ICON,store,rank,todayStr,esc,arCount, arN, grp} from './core.js';
@@ -70,9 +70,9 @@ export function topbar(active){
   const s=store.s,r=rank();
   const dark=s.theme==='dark';
   return `<header class="topbar"><div class="topbar-in">
-    <a href="#/" class="brand" aria-label="ألمانيتي">
+    <a href="#/" class="brand" aria-label="DeutschSahla">
       ${MARK}
-      <span>ألمانيتي<small>ALMANITI</small></span>
+      <span class="brand-name">DeutschSahla</span>
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">${NAV.map(n=>`<a href="${n.href}" class="${n.id===active?'on':''}"${n.id===active?' aria-current="page"':''}>${n.label}</a>`).join('')}</nav>
     <div class="topbar-actions">

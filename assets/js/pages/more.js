@@ -1,4 +1,4 @@
-/* Almaniti — «المزيد»: everything that is not one of the four sections in the
+/* DeutschSahla — «المزيد»: everything that is not one of the four sections in the
    bottom bar, on one page of thumb-sized rows. The bar stays five targets wide
    so no label has to wrap on a 320 screen. */
 import {ICON,esc} from '../core.js';

@@ -1,4 +1,4 @@
-/* Almaniti — stories: the shelf and the film page (data/stories.json) */
+/* DeutschSahla — stories: the shelf and the film page (data/stories.json) */
 import {ICON,esc,loadAudioManifest,audioUrl} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
@@ -28,7 +28,7 @@ export async function storiesShelf(){
         </span>
       </a>`).join('')}
     </div>
-    <p class="tiny" style="margin-top:var(--sp-5)">القصص أصلية، مكتوبة ومصوّرة لألمانيتي. والتراخيص في صفحة <a href="#/sources">المصادر</a>.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">القصص أصلية، مكتوبة ومصوّرة لDeutschSahla. والتراخيص في صفحة <a href="#/sources">المصادر</a>.</p>
   </div>`,{active:'stories'});
   return {html,mount:()=>{}};
 }

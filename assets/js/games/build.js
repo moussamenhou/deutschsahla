@@ -1,4 +1,4 @@
-/* Almaniti — game 3: word building (assemble the German sentence, with its grammar) */
+/* DeutschSahla — game 3: word building (assemble the German sentence, with its grammar) */
 import {esc, arN} from '../core.js';
 import {shell} from '../ui.js';
 import {sentences,latLang} from './bank.js';

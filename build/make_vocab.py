@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Almaniti — build data/vocab.json (the review deck) from existing content.
+"""DeutschSahla — build data/vocab.json (the review deck) from existing content.
 
 Sources (read-only, never modified):
   data/dict.json           817 dictionary entries  {de, ar, pl, theme, pos}

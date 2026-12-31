@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge an Almaniti content pack (A2/B1/B2) into the site.
+"""Merge an DeutschSahla content pack (A2/B1/B2) into the site.
 
 Usage:  python3 build/merge_pack.py <pack_dir> [--dry-run] [--site <site_dir>]
 

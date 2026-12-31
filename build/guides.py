@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Almaniti — the two guide pages, built from the approved drafts.
+"""DeutschSahla — the two guide pages, built from the approved drafts.
 
     python3 build/guides.py                      # write into the repo, production URLs
     python3 build/guides.py --base http://localhost:8128/almaniti/de/ --out /tmp/preview

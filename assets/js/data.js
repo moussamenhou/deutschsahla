@@ -1,4 +1,4 @@
-/* Almaniti — content loading
+/* DeutschSahla — content loading
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
 import {store,norm} from './core.js';

@@ -1,4 +1,4 @@
-/* Almaniti — game 1: matching pairs (German word vs Arabic meaning, against the clock) */
+/* DeutschSahla — game 1: matching pairs (German word vs Arabic meaning, against the clock) */
 import {esc, arN} from '../core.js';
 import {shell} from '../ui.js';
 import {words,pairPool,latLang} from './bank.js';

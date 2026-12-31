@@ -1,4 +1,4 @@
-/* Almaniti — rendered audit of Arabic counts and bidi-unsafe numbers.
+/* DeutschSahla — rendered audit of Arabic counts and bidi-unsafe numbers.
 
    Run against a served build:  node build/audit_counts.mjs [base-url]
    It opens every route in a real browser, reads the rendered text, and fails on:

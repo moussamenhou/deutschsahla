@@ -227,7 +227,7 @@ export async function progressPage(){
 
     ${pct>=80?`<div class="callout" style="margin-top:var(--sp-6)">
       <div class="h4" style="color:#F7F4EC">وصلتي لـ ${pct}% من ${readyLv.map(l=>l.name).join(' + ')}</div>
-      <p>يمكنك الحصول على شهادة الإتمام من ألمانيتي (وليست شهادة telc رسمية).</p>
+      <p>يمكنك الحصول على شهادة الإتمام من DeutschSahla (وليست شهادة telc رسمية).</p>
       <a class="btn btn-primary btn-sm" href="#/cert/a1">شاهد الشهادة</a>
     </div>`:`<div class="callout" style="margin-top:var(--sp-6)">
       <div class="h4" style="color:#F7F4EC">الخطوة الجاية</div>
@@ -430,7 +430,7 @@ export async function premiumPage(){
   const site=await D.site();
   const wa=waSupport(site.whatsapp,0);
   const html=shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">الدعم</div><h1 class="h2">ادعم ألمانيتي</h1>
+    <div class="page-head"><div class="kicker">الدعم</div><h1 class="h2">ادعم DeutschSahla</h1>
       <p class="lead" style="margin:0">كل ما على الموقع مفتوح: بلا تسجيل، بلا إعلانات، وبلا محتوى مقفل. من أراد أن يساهم في استمراره فله ذلك، ولا شيء هنا مقابل مال.</p></div>
 
     <div class="card card-pad">
@@ -506,14 +506,14 @@ export async function certPage(level){
     <div class="crumb"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
     <div class="cert">
       <div class="seal"><svg viewBox="0 0 64 64" style="width:30px;height:30px" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg></div>
-      <div class="tag" style="letter-spacing:.2em">ALMANITI · ألمانيتي</div>
+      <div class="tag" style="letter-spacing:.2em">DeutschSahla</div>
       <h2>شهادة إتمام</h2>
       <p class="small" style="margin:.4rem 0 0">تشهد المنصة أن</p>
       <div class="name">${esc(name)}</div>
       <p class="small" style="margin:.6rem 0 0">أكمل ${done} من ${lessons.length} ${arN(lessons.length,'lesson')}اً في مستوى <b>${lv.name}</b> (${pct}%)</p>
       <p class="small">بتاريخ ${fmtDate(todayStr())}</p>
       <div class="foot">
-        <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من ألمانيتي، تُظهر تقدمك في المنصة.<br>
+        <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من DeutschSahla، تُظهر تقدمك في المنصة.<br>
         وليست شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، ولا تُغني عن امتحان telc الرسمي.
       </div>
     </div>
@@ -538,14 +538,14 @@ export async function sourcesPage(){
   return shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/">الرئيسية</a><span class="sep">/</span><span>المصادر والتراخيص</span></div>
     <div class="page-head"><div class="kicker">المصادر</div><h1 class="h2">المصادر والتراخيص</h1>
-      <p class="lead" style="margin:0">كل الدروس والحوارات والتمارين وأسئلة الامتحانات في ألمانيتي مكتوبة لدينا. وهنا ما استعملناه كمرجع، ورخصة كل عنصر.</p></div>
+      <p class="lead" style="margin:0">كل الدروس والحوارات والتمارين وأسئلة الامتحانات في DeutschSahla مكتوبة لدينا. وهنا ما استعملناه كمرجع، ورخصة كل عنصر.</p></div>
     <div class="card card-pad">
       <div class="h4">المحتوى التعليمي</div>
-      <p class="small">مكتوب بالكامل لدى ألمانيتي، بلا نسخ ولا إعادة صياغة من كتاب أو من موقع دورة. والصوت مولّد بصوت اصطناعي (de-DE) من نصّنا.</p>
+      <p class="small">مكتوب بالكامل لدى DeutschSahla، بلا نسخ ولا إعادة صياغة من كتاب أو من موقع دورة. والصوت مولّد بصوت اصطناعي (de-DE) من نصّنا.</p>
       <hr class="divider">
       <hr class="divider">
       <div class="h4">الفرنسية A1</div>
-      <p class="small">دروس الفرنسية (20 درساً، قاموس من 426 كلمة، 766 تسجيلاً) مكتوبة من الصفر لدى ألمانيتي: لا نص ولا حوار ولا تمرين منقول من كتاب أو من موقع دورات. والقواعد مشروحة بالعربية بكلامنا، والصوت مولّد بصوت اصطناعي فرنسي (fr-FR) من نصّنا، بالطريقة نفسها المتبعة في الألمانية والإنجليزية. ولم نستعمل أي مرجع خارجي في الفرنسية، لأنه لا يوجد شيء منسوخ لنذكر رخصته.</p>
+      <p class="small">دروس الفرنسية (20 درساً، قاموس من 426 كلمة، 766 تسجيلاً) مكتوبة من الصفر لدى DeutschSahla: لا نص ولا حوار ولا تمرين منقول من كتاب أو من موقع دورات. والقواعد مشروحة بالعربية بكلامنا، والصوت مولّد بصوت اصطناعي فرنسي (fr-FR) من نصّنا، بالطريقة نفسها المتبعة في الألمانية والإنجليزية. ولم نستعمل أي مرجع خارجي في الفرنسية، لأنه لا يوجد شيء منسوخ لنذكر رخصته.</p>
       <hr class="divider">
       <div class="h4">بنية الامتحانات</div>
       <p class="small">النماذج مبنية على بنية امتحانات telc الرسمية (الأجزاء، وعدد الأسئلة، والوقت، والنقاط، ومعدل النجاح)، والبنية ليست محمية بحقوق المؤلف. ولا يوجد أي سؤال ولا نص ولا صوت من telc في هذا الموقع.</p>

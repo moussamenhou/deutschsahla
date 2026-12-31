@@ -1,4 +1,4 @@
-/* Almaniti — styles for the generated reference pages (learn/, learn/<level>/, exam/)
+/* DeutschSahla — styles for the generated reference pages (learn/, learn/<level>/, exam/)
    These pages are static: they exist so a search engine, a link preview and a browser with
    JavaScript off can read the course outline. The app itself keeps its own stylesheets. */
 
@@ -70,6 +70,7 @@ a { color: var(--navy-800); text-decoration-color: rgba(216, 166, 43, .6); text-
 }
 
 .brand svg { width: 38px; height: 38px; flex: none }
+.brand-name { font-family: var(--f-lat); font-weight: 800; letter-spacing: -.015em; font-size: 1.15rem }
 .brand small {
   display: block;
   font-family: var(--f-lat);

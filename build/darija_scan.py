@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Almaniti — Darija census over the Arabic copy.
+"""DeutschSahla — Darija census over the Arabic copy.
 
 Reads every JSON data file and every JS module, extracts the Arabic strings, and reports
 how many of them carry a *strong* Darija marker. Single-word glosses are counted separately

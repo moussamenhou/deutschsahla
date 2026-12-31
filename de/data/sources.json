@@ -23,10 +23,10 @@
   },
   {
    "id": "almaniti-b1-original",
-   "title": "B1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for Almaniti",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Original work created for Almaniti; no third-party text reused",
-   "author": "Almaniti"
+   "title": "B1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for DeutschSahla",
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Original work created for DeutschSahla; no third-party text reused",
+   "author": "DeutschSahla"
   },
   {
    "id": "kleine_fabel",
@@ -79,7 +79,7 @@
    "id": "file:LICENCES.md:ab87c2",
    "title": "LICENCES.md",
    "file": "data/licences/almaniti-a2-licences-md.md",
-   "note": "# Sources and licences\n\nEverything in this pack was written for Almaniti (lesson texts, dialogues, exercises, exam items, dictionary entries) except the items below. No commercial course, textbook or telc material was copied.\n\n| # | Used in | What | Source URL | Author | Licence | Changes |\n|---|---------|------|-----------|--------|---------|---------|\n| 1 | `data/exams-a2.json`, part `lesen`, Teil 2 (reading text about the Brezel) | Short German text about the Brezel, shortened and simplified to A2 level | https://de.wikipedia.org/wiki/Brezel | Wikipedia authors (de.wikipedia) | CC BY-SA 4.0 | Cut to seven short sentences, vocabulary simplified; the five richtig/falsch statements around it are original |\n| 2 | `data/lessons/a2-m01.json`, lesson `a2-m01-l1`, grammar example (weil) | Sentence «Tom kommt nicht, weil er keine Zeit hat.» | https://tatoeba.org/de/sentences/show/9725353 | felix63 (Tatoeba) | CC BY 2.0 FR | Unchanged German sentence; Arabic translation added |\n| 3 | `data/lessons/a2-m02.json`, lesson `a2-m02-l2`, grammar example (wenn) | Sentence «Wenn er Zeit hat, kommt er.» | https://tatoeba.org/de/sentences/show/1039096 | Sudajaengi (Tatoeba) | CC BY 2.0 FR | Unchange"
+   "note": "# Sources and licences\n\nEverything in this pack was written for DeutschSahla (lesson texts, dialogues, exercises, exam items, dictionary entries) except the items below. No commercial course, textbook or telc material was copied.\n\n| # | Used in | What | Source URL | Author | Licence | Changes |\n|---|---------|------|-----------|--------|---------|---------|\n| 1 | `data/exams-a2.json`, part `lesen`, Teil 2 (reading text about the Brezel) | Short German text about the Brezel, shortened and simplified to A2 level | https://de.wikipedia.org/wiki/Brezel | Wikipedia authors (de.wikipedia) | CC BY-SA 4.0 | Cut to seven short sentences, vocabulary simplified; the five richtig/falsch statements around it are original |\n| 2 | `data/lessons/a2-m01.json`, lesson `a2-m01-l1`, grammar example (weil) | Sentence «Tom kommt nicht, weil er keine Zeit hat.» | https://tatoeba.org/de/sentences/show/9725353 | felix63 (Tatoeba) | CC BY 2.0 FR | Unchanged German sentence; Arabic translation added |\n| 3 | `data/lessons/a2-m02.json`, lesson `a2-m02-l2`, grammar example (wenn) | Sentence «Wenn er Zeit hat, kommt er.» | https://tatoeba.org/de/sentences/show/1039096 | Sudajaengi (Tatoeba) | CC BY 2.0 FR | Unchange"
   },
   {
    "id": "wikipedia-brezel",
@@ -104,24 +104,24 @@
   },
   {
    "id": "almaniti-stories-original",
-   "title": "Almaniti stories & films — four original German short stories with Arabic translation and vocabulary",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Original work created for Almaniti; no third-party text reused",
-   "author": "Almaniti"
+   "title": "DeutschSahla stories & films — four original German short stories with Arabic translation and vocabulary",
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Original work created for DeutschSahla; no third-party text reused",
+   "author": "DeutschSahla"
   },
   {
    "id": "almaniti-stories-illustrations",
    "title": "Story film illustrations and covers (24 scene stills, 4 covers)",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Generated for Almaniti from prompts written for this pack; no stock or third-party image used",
-   "author": "Almaniti"
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Generated for DeutschSahla from prompts written for this pack; no stock or third-party image used",
+   "author": "DeutschSahla"
   },
   {
    "id": "almaniti-stories-audio",
    "title": "Story narration and music bed",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); music synthesised for Almaniti",
-   "author": "Almaniti"
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Speech synthesis of DeutschSahla text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); music synthesised for DeutschSahla",
+   "author": "DeutschSahla"
   },
   {
    "id": "cairo-font",
@@ -146,17 +146,17 @@
   },
   {
    "id": "almaniti-c1-original",
-   "title": "C1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for Almaniti",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Original work created for Almaniti; no third-party text reused",
-   "author": "Almaniti"
+   "title": "C1 lessons, dialogues, exercises, exam items and Arabic explanations — all written for DeutschSahla",
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Original work created for DeutschSahla; no third-party text reused",
+   "author": "DeutschSahla"
   },
   {
    "id": "almaniti-c1-audio",
    "title": "C1 audio clips (422 clips, one per German line)",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%), same voice and rate as the rest of the site",
-   "author": "Almaniti"
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Speech synthesis of DeutschSahla text with Microsoft neural voice de-DE-KatjaNeural (rate -8%), same voice and rate as the rest of the site",
+   "author": "DeutschSahla"
   },
   {
    "id": "licence-file-c1",
@@ -166,17 +166,17 @@
   },
   {
    "id": "almaniti-stories-pack2",
-   "title": "Almaniti stories pack 2 — six further original German short stories (36 scene stills, 6 covers)",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Original work and generated illustrations created for Almaniti; speech synthesis of Almaniti text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); no third-party text, image or music used",
-   "author": "Almaniti"
+   "title": "DeutschSahla stories pack 2 — six further original German short stories (36 scene stills, 6 covers)",
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Original work and generated illustrations created for DeutschSahla; speech synthesis of DeutschSahla text with Microsoft neural voice de-DE-KatjaNeural (rate -8%); no third-party text, image or music used",
+   "author": "DeutschSahla"
   },
   {
    "id": "almaniti-films-2026-12",
-   "title": "Film dictionary rows (Arabic glosses, articles, plurals, examples) — written for Almaniti",
-   "url": "https://moussamenhou.github.io/almaniti/",
-   "licence": "Original work created for Almaniti; written fresh, no commercial or open dictionary consulted or copied",
-   "author": "Almaniti",
+   "title": "Film dictionary rows (Arabic glosses, articles, plurals, examples) — written for DeutschSahla",
+   "url": "https://moussamenhou.github.io/deutschsahla/",
+   "licence": "Original work created for DeutschSahla; written fresh, no commercial or open dictionary consulted or copied",
+   "author": "DeutschSahla",
    "note": "Every row added for the ten film subtitles in data/stories.json. Each row carries the film sentence it came from (ex/exAr) and this id in src. Audio generated by build/audio.py's pipeline (edge-tts, de-DE-KatjaNeural, rate -8%)."
   }
  ]

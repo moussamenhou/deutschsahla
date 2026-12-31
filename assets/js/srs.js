@@ -1,4 +1,4 @@
-/* Almaniti — spaced repetition engine (vocabulary cards)
+/* DeutschSahla — spaced repetition engine (vocabulary cards)
    Two honest answers only: "knew it" or "show me again".
    A missed word comes back inside the same session and is due again today;
    a known word moves one box up the ladder, so every success pushes it

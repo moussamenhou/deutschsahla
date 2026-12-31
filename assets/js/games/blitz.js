@@ -1,4 +1,4 @@
-/* Almaniti — game 4: rapid fire (true or false over vocabulary, articles and plurals) */
+/* DeutschSahla — game 4: rapid fire (true or false over vocabulary, articles and plurals) */
 import {esc} from '../core.js';
 import {shell} from '../ui.js';
 import {words,articleOf,bareOf,latLang} from './bank.js';

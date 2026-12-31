@@ -1,4 +1,4 @@
-/* Almaniti — the channel pill, and the dust it is made of.
+/* DeutschSahla — the channel pill, and the dust it is made of.
    Home only. It assembles out of particles when the home page opens, and blows apart
    when you leave it. Between those two moments it costs nothing: one canvas for under
    a second, then no rAF, no listeners, and no element on a route it does not belong to.
@@ -43,8 +43,8 @@ function buildPill(){
   a.href=CHANNEL_URL;
   a.target='_blank';
   a.rel='noopener';
-  a.setAttribute('aria-label','تابع قناة ألمانيتي على واتساب');
-  a.innerHTML=`<span class="wa-float-ic">${MARK}</span><span class="wa-float-tx">قناة ألمانيتي على واتساب</span><span class="wa-float-up">${UP_CHEV}</span>`;
+  a.setAttribute('aria-label','تابع قناة DeutschSahla على واتساب');
+  a.innerHTML=`<span class="wa-float-ic">${MARK}</span><span class="wa-float-tx">قناة DeutschSahla على واتساب</span><span class="wa-float-up">${UP_CHEV}</span>`;
   return a;
 }
 

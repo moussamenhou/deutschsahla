@@ -1,7 +1,7 @@
 # Sources and licences — B2 pack
 
 Every lesson text, dialogue, exercise, quiz item, grammar box, translation and exam item in this pack was
-written for Almaniti. The only borrowed material is the 5 texts below, each reproduced verbatim
+written for DeutschSahla. The only borrowed material is the 5 texts below, each reproduced verbatim
 (only page markers removed) inside the exercise that uses it.
 
 | id | Text | Author | Licence | URL |

@@ -1,4 +1,4 @@
-# Almaniti — A2 and B1 vocabulary example audio (patch)
+# DeutschSahla — A2 and B1 vocabulary example audio (patch)
 
 Closes the last audio gap on the German side: the example sentences in the vocabulary rows of
 A2 and B1. 369 example sentences had no clip (182 in A2, 187 in B1). Four of them appear in both

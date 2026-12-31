@@ -1,4 +1,4 @@
-/* Almaniti — games index (#/play) and the four round routes */
+/* DeutschSahla — games index (#/play) and the four round routes */
 import {ICON,esc, arN, grp} from '../core.js';
 import {shell} from '../ui.js';
 import {games,bestOf,lastOf,playsOf,fmt} from '../games/kit.js';

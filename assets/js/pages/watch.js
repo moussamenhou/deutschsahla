@@ -1,4 +1,4 @@
-/* Almaniti — watch a film and tap a word in its subtitle.
+/* DeutschSahla — watch a film and tap a word in its subtitle.
    One page (#/watch/<film>): the film, its German line under the picture,
    and a word sheet that shows the meaning, plays the clip and keeps the word
    as a card with the sentence it came from.
@@ -119,7 +119,7 @@ export async function watchPage(id){
           <img src="${esc(D.media(next.cover))}" alt="" width="48" height="86" loading="lazy">
           <span><span class="tiny">الفيلم التالي</span><b>${esc(next.title_ar)}</b><i class="lat tiny">${esc(next.title_de)}</i></span>
         </a>
-        <p class="tiny w-credit">الفيلم والصوت والمفردات كلها من ألمانيتي. ويعمل بلا إنترنت بعد مشاهدته مرة.</p>
+        <p class="tiny w-credit">الفيلم والصوت والمفردات كلها من DeutschSahla. ويعمل بلا إنترنت بعد مشاهدته مرة.</p>
       </aside>
     </div>
   </div>
@@ -279,7 +279,7 @@ export async function watchPage(id){
         sbody.innerHTML=`
           <div class="w-w-head"><h2 class="w-word lat" id="sw">${esc(w)}</h2></div>
           <p class="w-none">هذه الكلمة ليست في القاموس.</p>
-          <p class="small w-none-p">لم نجد لها معنى في قاموس ألمانيتي، ولم نرغب في تخمين معنى لك. والجملة التي وردت فيها أدناه، ويمكنك البحث عنها في القاموس.</p>
+          <p class="small w-none-p">لم نجد لها معنى في قاموس DeutschSahla، ولم نرغب في تخمين معنى لك. والجملة التي وردت فيها أدناه، ويمكنك البحث عنها في القاموس.</p>
           ${ctx}
           <a class="btn btn-ghost btn-block" href="#/dict">ابحث في القاموس</a>`;
         return;

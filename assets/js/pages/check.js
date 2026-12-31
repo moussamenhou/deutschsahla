@@ -1,4 +1,4 @@
-/* Almaniti — English A1 check (تقييم)
+/* DeutschSahla — English A1 check (تقييم)
    A short skills check, not a telc-style exam: no timer, no pass mark,
    immediate feedback, and a self-check for writing and speaking. */
 import {ICON,esc,store,toast,addXp,todayStr, arN, arNP} from '../core.js';
@@ -85,7 +85,7 @@ function mount(el,c,rec){
         </div>
         <p class="small" style="margin-top:.7rem">${esc(band.text)}</p>
         ${weak.length?`<p class="small">تحتاج تمريناً في: ${weak.map(k=>esc((c.parts.find(p=>p.id===k)||{}).name||k)).join(' · ')}</p>`:''}
-        <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً: قارنهما بنموذج الجواب الذي رأيته. وهذا التقييم داخلي من ألمانيتي، وليس امتحاناً معتمداً.</p>
+        <p class="tiny" style="margin-top:.5rem">الكتابة والمحادثة لا تُحتسبان آلياً: قارنهما بنموذج الجواب الذي رأيته. وهذا التقييم داخلي من DeutschSahla، وليس امتحاناً معتمداً.</p>
         <div class="row" style="gap:.5rem;margin-top:.9rem;flex-wrap:wrap">
           <a class="btn btn-primary btn-sm" href="#/learn">كمّل الدروس</a>
           <a class="btn btn-ghost btn-sm" href="#/cards">راجع البطاقات</a>

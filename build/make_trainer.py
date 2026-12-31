@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Almaniti — build data/trainer.json (the part-by-part trainer).
+DeutschSahla — build data/trainer.json (the part-by-part trainer).
 
 Sources
   data/exam-format.json  the real telc structure per level (parts, Teile, items, minutes, points)

@@ -1,6 +1,6 @@
 # Sources and licences
 
-Everything in this pack was written for Almaniti (lesson texts, dialogues, exercises, exam items, dictionary entries) except the items below. No commercial course, textbook or telc material was copied.
+Everything in this pack was written for DeutschSahla (lesson texts, dialogues, exercises, exam items, dictionary entries) except the items below. No commercial course, textbook or telc material was copied.
 
 | # | Used in | What | Source URL | Author | Licence | Changes |
 |---|---------|------|-----------|--------|---------|---------|

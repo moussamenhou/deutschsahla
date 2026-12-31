@@ -1,4 +1,4 @@
-/* Almaniti — reading lab: the site's own story texts, read paragraph by
+/* DeutschSahla — reading lab: the site's own story texts, read paragraph by
    paragraph, with the Arabic translation opened one paragraph at a time. */
 import {ICON,esc,store,audioUrl,arCount, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';

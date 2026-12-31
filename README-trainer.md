@@ -1,4 +1,4 @@
-# Almaniti — Part Trainer (تدريب على الأجزاء)
+# DeutschSahla — Part Trainer (تدريب على الأجزاء)
 
 A trainer that drills **one exam part at a time** for all four levels (A1, A2, B1, B2), next to the
 existing full mocks. Short runs, instant Arabic feedback, exam pace per item, and a score for the

@@ -1,5 +1,5 @@
 
-/* Almaniti — router + global behaviour */
+/* DeutschSahla — router + global behaviour */
 import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc,startClock,noteActivity} from './core.js';
 import home from './pages/home.js';
 import {learnIndex,levelPage} from './pages/learn.js';
@@ -44,6 +44,16 @@ if(!window.ALMANITI_SITE && /\/almaniti\//.test(location.pathname) && !sessionSt
     }catch(e){}
     location.replace(location.pathname+'?h='+Date.now()+location.hash);
   })();
+}
+
+/* the site moved from /almaniti/ to /deutschsahla/. A worker registered under the old
+   path can never update (its script is gone from the server) and would keep answering
+   navigations with yesterday's shell, so the new site retires it. The caches stay: the
+   cache names did not change, so everything the learner already downloaded still counts. */
+if('serviceWorker' in navigator && /\/deutschsahla\//.test(location.pathname)){
+  navigator.serviceWorker.getRegistrations()
+    .then(rs=>rs.filter(r=>/\/almaniti\//.test(r.scope)).forEach(r=>r.unregister().catch(()=>{})))
+    .catch(()=>{});
 }
 
 document.documentElement.classList.add('anim');

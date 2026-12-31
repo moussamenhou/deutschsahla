@@ -1,8 +1,8 @@
-# Licences — Almaniti B1 pack
+# Licences — DeutschSahla B1 pack
 
 ## Lesson and exam content: original
 
-Every B1 lesson, dialogue, exercise, quiz item, exam item, model answer, grammar table, vocabulary entry and Arabic (Darija) explanation in this pack was written for Almaniti. No text, exercise, audio or item was copied, transcribed or reworded from a textbook, a commercial course, a telc/Goethe/ÖSD test or any other website.
+Every B1 lesson, dialogue, exercise, quiz item, exam item, model answer, grammar table, vocabulary entry and Arabic (Darija) explanation in this pack was written for DeutschSahla. No text, exercise, audio or item was copied, transcribed or reworded from a textbook, a commercial course, a telc/Goethe/ÖSD test or any other website.
 
 Because nothing is borrowed, there is no third-party attribution to make for the content itself. `sources.json` lists what was consulted.
 
