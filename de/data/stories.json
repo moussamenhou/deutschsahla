@@ -13,11 +13,15 @@
    "kicker_ar": "قصة قصيرة · B1",
    "level": "B1",
    "added": "2026-12-31",
-   "text_only": true,
+   "duration_s": 91.04,
+   "video": "assets/film/der-kiosk-am-bahnhof.mp4",
    "cover": "assets/img/stories/der-kiosk-am-bahnhof.jpg",
    "aspect": "9:16",
+   "size": "720x1280",
    "lang_audio": "de-DE",
    "lang_subtitles": "ar",
+   "subtitles": "burned-in (de line + ar translation)",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Der Kiosk am Bahnhof hatte jeden Tag geöffnet, seit vierzig Jahren, auch an Weihnachten. Hinter dem Fenster stand Herr Petrov und verkaufte Zeitungen, Fahrkarten und Kaffee. Er kannte die Gesichter der Pendler besser als ihre Namen. Der Mann mit dem grauen Mantel kam um sechs Uhr fünfzehn und kaufte immer dasselbe: eine Zeitung und einen Kaffee, schwarz, ohne Zucker. Eines Morgens im März kam er nicht. Am nächsten Tag auch nicht. Herr Petrov fragte sich, ob er krank war, aber er fragte niemanden. In der dritten Woche ging er zum Schalter und sprach mit einem Beamten, der den Mann mit dem grauen Mantel auch kannte. Zwei Tage später wusste er: Der Mann hieß Werner, war zweiundsiebzig und lag im Krankenhaus. Am Samstag nahm Herr Petrov eine Zeitung und einen Kaffee, schwarz, ohne Zucker, und fuhr mit dem Bus ins Krankenhaus. Werner sah ihn an und sagte: Sie sind der Kiosk. Herr Petrov stellte den Becher auf den Tisch. Seitdem gibt es eine neue Regel: Wer morgens nicht kommt, bekommt seinen Kaffee am Nachmittag.",
    "translation_ar": "كشك المحطة كان مفتوحاً كل يوم، منذ أربعين سنة، حتى في عيد الميلاد. خلف النافذة كان يقف السيد بيتروف يبيع الصحف وتذاكر القطار والقهوة. كان يعرف وجوه المسافرين اليوميين أكثر من أسمائهم. الرجل ذو المعطف الرمادي كان يأتي في السادسة والربع ويشتري دائماً الشيء نفسه: صحيفة وقهوة سوداء بلا سكر. في صباح من مارس لم يأتِ. وفي اليوم التالي أيضاً. سأل السيد بيتروف نفسه إن كان مريضاً، لكنه لم يسأل أحداً. في الأسبوع الثالث ذهب إلى الشباك وتكلم مع موظف كان يعرف الرجل ذا المعطف الرمادي أيضاً. بعد يومين عرف: الرجل اسمه فيرنر، عمره اثنان وسبعون، وهو في المستشفى. يوم السبت أخذ السيد بيتروف صحيفة وقهوة سوداء بلا سكر، وركب الحافلة إلى المستشفى. نظر إليه فيرنر وقال: أنت هو الكشك. وضع السيد بيتروف الكوب على الطاولة. منذ ذلك الحين هناك قاعدة جديدة: من لا يأتي في الصباح، يأخذ قهوته بعد الظهر.",
    "vocab": [
@@ -73,50 +77,74 @@
    ],
    "beats": [
     {
+     "start": 3.1,
+     "end": 10.62,
      "de": "Der Kiosk am Bahnhof hatte jeden Tag geöffnet, seit vierzig Jahren, auch an Weihnachten.",
      "ar": "كشك المحطة كان مفتوحاً كل يوم، منذ أربعين سنة، حتى في عيد الميلاد."
     },
     {
+     "start": 10.57,
+     "end": 17.16,
      "de": "Hinter dem Fenster stand Herr Petrov und verkaufte Zeitungen, Fahrkarten und Kaffee.",
      "ar": "خلف النافذة كان يقف السيد بيتروف يبيع الصحف وتذاكر القطار والقهوة."
     },
     {
+     "start": 17.16,
+     "end": 21.79,
      "de": "Er kannte die Gesichter der Pendler besser als ihre Namen.",
      "ar": "كان يعرف وجوه المسافرين اليوميين أكثر من أسمائهم."
     },
     {
+     "start": 21.79,
+     "end": 32.2,
      "de": "Der Mann mit dem grauen Mantel kam um sechs Uhr fünfzehn und kaufte immer dasselbe: eine Zeitung und einen Kaffee, schwarz, ohne Zucker.",
      "ar": "الرجل ذو المعطف الرمادي كان يأتي في السادسة والربع ويشتري دائماً الشيء نفسه: صحيفة وقهوة سوداء بلا سكر."
     },
     {
+     "start": 32.2,
+     "end": 38.6,
      "de": "Eines Morgens im März kam er nicht. Am nächsten Tag auch nicht.",
      "ar": "في صباح من مارس لم يأتِ. وفي اليوم التالي أيضاً."
     },
     {
+     "start": 38.6,
+     "end": 44.4,
      "de": "Herr Petrov fragte sich, ob er krank war, aber er fragte niemanden.",
      "ar": "سأل السيد بيتروف نفسه إن كان مريضاً، لكنه لم يسأل أحداً."
     },
     {
+     "start": 44.4,
+     "end": 52.5,
      "de": "In der dritten Woche ging er zum Schalter und sprach mit einem Beamten, der den Mann mit dem grauen Mantel auch kannte.",
      "ar": "في الأسبوع الثالث ذهب إلى الشباك وتكلم مع موظف كان يعرف الرجل ذا المعطف الرمادي أيضاً."
     },
     {
+     "start": 52.5,
+     "end": 60.24,
      "de": "Zwei Tage später wusste er: Der Mann hieß Werner, war zweiundsiebzig und lag im Krankenhaus.",
      "ar": "بعد يومين عرف: الرجل اسمه فيرنر، عمره اثنان وسبعون، وهو في المستشفى."
     },
     {
+     "start": 60.24,
+     "end": 69.39,
      "de": "Am Samstag nahm Herr Petrov eine Zeitung und einen Kaffee, schwarz, ohne Zucker, und fuhr mit dem Bus ins Krankenhaus.",
      "ar": "يوم السبت أخذ السيد بيتروف صحيفة وقهوة سوداء بلا سكر، وركب الحافلة إلى المستشفى."
     },
     {
+     "start": 69.39,
+     "end": 74.33,
      "de": "Werner sah ihn an und sagte: Sie sind der Kiosk.",
      "ar": "نظر إليه فيرنر وقال: أنت هو الكشك."
     },
     {
+     "start": 74.33,
+     "end": 78.29,
      "de": "Herr Petrov stellte den Becher auf den Tisch.",
      "ar": "وضع السيد بيتروف الكوب على الطاولة."
     },
     {
+     "start": 78.29,
+     "end": 85.91,
      "de": "Seitdem gibt es eine neue Regel: Wer morgens nicht kommt, bekommt seinen Kaffee am Nachmittag.",
      "ar": "منذ ذلك الحين هناك قاعدة جديدة: من لا يأتي في الصباح، يأخذ قهوته بعد الظهر."
     }
@@ -132,11 +160,15 @@
    "kicker_ar": "قصة قصيرة · A1",
    "level": "A1",
    "added": "2026-12-31",
-   "text_only": true,
+   "duration_s": 73.04,
+   "video": "assets/film/die-katze-im-hof.mp4",
    "cover": "assets/img/stories/die-katze-im-hof.jpg",
    "aspect": "9:16",
+   "size": "720x1280",
    "lang_audio": "de-DE",
    "lang_subtitles": "ar",
+   "subtitles": "burned-in (de line + ar translation)",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Jeden Morgen um sieben geht Herr Lang in den Hof. Er hat eine kleine Tasche in der Hand. In der Tasche ist Milch. Im Hof sitzt eine graue Katze. Sie wartet. Herr Lang stellt die Milch auf die Bank. Die Katze trinkt langsam. Herr Lang spricht mit ihr. Er sagt: Guten Morgen, Frau Katze. Die Katze antwortet nicht, aber sie bleibt. Herr Lang wohnt allein. Seine Frau ist tot, und die Kinder wohnen weit weg. Im Winter ist es kalt im Hof. Herr Lang kommt trotzdem. Eines Tages bringt die Katze ein kleines Kätzchen mit. Es ist weiß und sehr klein. Herr Lang lacht laut. Er sagt: Du hast auch keine Angst allein. Jetzt kommen zwei Katzen, und der Morgen ist nicht mehr still.",
    "translation_ar": "كل صباح في السابعة ينزل السيد لانغ إلى الفناء. في يده كيس صغير. في الكيس حليب. في الفناء تجلس قطة رمادية. هي تنتظر. يضع السيد لانغ الحليب على المقعد. تشرب القطة ببطء. يتكلم السيد لانغ معها. يقول: صباح الخير يا سيدة قطة. لا تجيب القطة، لكنها تبقى. السيد لانغ يعيش وحده. زوجته ماتت، وأولاده يعيشون بعيداً. في الشتاء يكون الجو بارداً في الفناء. يأتي السيد لانغ رغم ذلك. في أحد الأيام تأتي القطة بقطة صغيرة معها. هي بيضاء وصغيرة جداً. يضحك السيد لانغ بصوت عالٍ. يقول: أنت أيضاً لا تخافين من الوحدة. الآن تأتي قطتان، والصباح لم يعد صامتاً.",
    "vocab": [
@@ -192,50 +224,74 @@
    ],
    "beats": [
     {
+     "start": 3.1,
+     "end": 7.41,
      "de": "Jeden Morgen um sieben geht Herr Lang in den Hof.",
      "ar": "كل صباح في السابعة ينزل السيد لانغ إلى الفناء."
     },
     {
+     "start": 7.36,
+     "end": 13.49,
      "de": "Er hat eine kleine Tasche in der Hand. In der Tasche ist Milch.",
      "ar": "في يده كيس صغير. في الكيس حليب."
     },
     {
+     "start": 13.49,
+     "end": 18.58,
      "de": "Im Hof sitzt eine graue Katze. Sie wartet.",
      "ar": "في الفناء تجلس قطة رمادية. هي تنتظر."
     },
     {
+     "start": 18.58,
+     "end": 24.67,
      "de": "Herr Lang stellt die Milch auf die Bank. Die Katze trinkt langsam.",
      "ar": "يضع السيد لانغ الحليب على المقعد. تشرب القطة ببطء."
     },
     {
+     "start": 24.67,
+     "end": 31.38,
      "de": "Herr Lang spricht mit ihr. Er sagt: Guten Morgen, Frau Katze.",
      "ar": "يتكلم السيد لانغ معها. يقول: صباح الخير يا سيدة قطة."
     },
     {
+     "start": 31.38,
+     "end": 35.68,
      "de": "Die Katze antwortet nicht, aber sie bleibt.",
      "ar": "لا تجيب القطة، لكنها تبقى."
     },
     {
+     "start": 35.68,
+     "end": 43.03,
      "de": "Herr Lang wohnt allein. Seine Frau ist tot, und die Kinder wohnen weit weg.",
      "ar": "السيد لانغ يعيش وحده. زوجته ماتت، وأولاده يعيشون بعيداً."
     },
     {
+     "start": 43.03,
+     "end": 48.87,
      "de": "Im Winter ist es kalt im Hof. Herr Lang kommt trotzdem.",
      "ar": "في الشتاء يكون الجو بارداً في الفناء. يأتي السيد لانغ رغم ذلك."
     },
     {
+     "start": 48.87,
+     "end": 53.33,
      "de": "Eines Tages bringt die Katze ein kleines Kätzchen mit.",
      "ar": "في أحد الأيام تأتي القطة بقطة صغيرة معها."
     },
     {
+     "start": 53.33,
+     "end": 56.23,
      "de": "Es ist weiß und sehr klein.",
      "ar": "هي بيضاء وصغيرة جداً."
     },
     {
+     "start": 56.23,
+     "end": 62.67,
      "de": "Herr Lang lacht laut. Er sagt: Du hast auch keine Angst allein.",
      "ar": "يضحك السيد لانغ بصوت عالٍ. يقول: أنت أيضاً لا تخافين من الوحدة."
     },
     {
+     "start": 62.67,
+     "end": 67.9,
      "de": "Jetzt kommen zwei Katzen, und der Morgen ist nicht mehr still.",
      "ar": "الآن تأتي قطتان، والصباح لم يعد صامتاً."
     }
@@ -251,11 +307,15 @@
    "kicker_ar": "قصة قصيرة · B1",
    "level": "B1",
    "added": "2026-12-31",
-   "text_only": true,
+   "duration_s": 94.12,
+   "video": "assets/film/die-muendliche-pruefung.mp4",
    "cover": "assets/img/stories/die-muendliche-pruefung.jpg",
    "aspect": "9:16",
+   "size": "720x1280",
    "lang_audio": "de-DE",
    "lang_subtitles": "ar",
+   "subtitles": "burned-in (de line + ar translation)",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Um sieben Uhr morgens saß Aya im Wartezimmer und las dieselben fünf Sätze zum dreißigsten Mal. Sie hatte sechs Monate Deutsch gelernt, jeden Abend nach der Arbeit, oft bis Mitternacht. Trotzdem war sie sicher, dass sie alles vergessen würde, sobald sie die Tür öffnete. Als ihr Name aufgerufen wurde, stand sie auf. Ihre Hände waren kalt. Der Prüfer war ein älterer Mann mit einer ruhigen Stimme. Er fragte sie, wo sie wohne und wie sie zur Arbeit fahre. Dann fragte er etwas, das sie nicht vorbereitet hatte: Was war das Schönste an Ihrer ersten Woche in Deutschland? Aya schwieg. Sie dachte an den ersten Tag, an den Zug, an die vielen Wörter, die sie nicht verstand. Und dann an die Frau im Supermarkt, die ihr geholfen hatte, weil sie nicht wusste, welche Milch sie kaufen sollte. Sie erzählte diese kleine Geschichte einfach so, langsam, mit Fehlern, aber mit Freude. Der Prüfer schrieb etwas auf. Beim Hinausgehen sagte er: Sie haben erzählt, nicht gelernt. Das ist mehr wert. Aya verstand den Satz erst auf der Treppe.",
    "translation_ar": "في السابعة صباحاً كانت آية جالسة في غرفة الانتظار تقرأ الجمل الخمس نفسها للمرة الثلاثين. كانت قد درست الألمانية ستة أشهر، كل مساء بعد العمل، وغالباً حتى منتصف الليل. ومع ذلك كانت متأكدة أنها ستنسى كل شيء بمجرد أن تفتح الباب. عندما نودي على اسمها، وقفت. كانت يداها باردتين. كان الممتحن رجلاً كبيراً في السن، بصوت هادئ. سألها أين تسكن وكيف تذهب إلى العمل. ثم سألها سؤالاً لم تكن قد حضّرته: ما أجمل شيء في أسبوعك الأول في ألمانيا؟ سكتت آية. فكرت في اليوم الأول، في القطار، في الكلمات الكثيرة التي لم تفهمها. ثم فكرت في المرأة في السوق التي ساعدتها، لأنها لم تكن تعرف أي حليب تشتري. حكت هذه الحكاية الصغيرة ببساطة، ببطء، بأخطاء، لكن بفرح. كتب الممتحن شيئاً. وعند خروجها قال: أنتِ حكيتِ، ولم تحفظي. هذا أغلى. لم تفهم آية الجملة إلا على الدرج.",
    "vocab": [
@@ -311,58 +371,86 @@
    ],
    "beats": [
     {
+     "start": 3.1,
+     "end": 10.55,
      "de": "Um sieben Uhr morgens saß Aya im Wartezimmer und las dieselben fünf Sätze zum dreißigsten Mal.",
      "ar": "في السابعة صباحاً كانت آية جالسة في غرفة الانتظار تقرأ الجمل الخمس نفسها للمرة الثلاثين."
     },
     {
+     "start": 10.5,
+     "end": 17.76,
      "de": "Sie hatte sechs Monate Deutsch gelernt, jeden Abend nach der Arbeit, oft bis Mitternacht.",
      "ar": "كانت قد درست الألمانية ستة أشهر، كل مساء بعد العمل، وغالباً حتى منتصف الليل."
     },
     {
+     "start": 17.76,
+     "end": 24.55,
      "de": "Trotzdem war sie sicher, dass sie alles vergessen würde, sobald sie die Tür öffnete.",
      "ar": "ومع ذلك كانت متأكدة أنها ستنسى كل شيء بمجرد أن تفتح الباب."
     },
     {
+     "start": 24.55,
+     "end": 31.61,
      "de": "Als ihr Name aufgerufen wurde, stand sie auf. Ihre Hände waren kalt.",
      "ar": "عندما نودي على اسمها، وقفت. كانت يداها باردتين."
     },
     {
+     "start": 31.61,
+     "end": 36.18,
      "de": "Der Prüfer war ein älterer Mann mit einer ruhigen Stimme.",
      "ar": "كان الممتحن رجلاً كبيراً في السن، بصوت هادئ."
     },
     {
+     "start": 36.18,
+     "end": 41.25,
      "de": "Er fragte sie, wo sie wohne und wie sie zur Arbeit fahre.",
      "ar": "سألها أين تسكن وكيف تذهب إلى العمل."
     },
     {
+     "start": 41.25,
+     "end": 49.75,
      "de": "Dann fragte er etwas, das sie nicht vorbereitet hatte: Was war das Schönste an Ihrer ersten Woche in Deutschland?",
      "ar": "ثم سألها سؤالاً لم تكن قد حضّرته: ما أجمل شيء في أسبوعك الأول في ألمانيا؟"
     },
     {
+     "start": 49.75,
+     "end": 51.57,
      "de": "Aya schwieg.",
      "ar": "سكتت آية."
     },
     {
+     "start": 51.57,
+     "end": 58.61,
      "de": "Sie dachte an den ersten Tag, an den Zug, an die vielen Wörter, die sie nicht verstand.",
      "ar": "فكرت في اليوم الأول، في القطار، في الكلمات الكثيرة التي لم تفهمها."
     },
     {
+     "start": 58.61,
+     "end": 67.06,
      "de": "Und dann an die Frau im Supermarkt, die ihr geholfen hatte, weil sie nicht wusste, welche Milch sie kaufen sollte.",
      "ar": "ثم فكرت في المرأة في السوق التي ساعدتها، لأنها لم تكن تعرف أي حليب تشتري."
     },
     {
+     "start": 67.06,
+     "end": 74.39,
      "de": "Sie erzählte diese kleine Geschichte einfach so, langsam, mit Fehlern, aber mit Freude.",
      "ar": "حكت هذه الحكاية الصغيرة ببساطة، ببطء، بأخطاء، لكن بفرح."
     },
     {
+     "start": 74.39,
+     "end": 77.39,
      "de": "Der Prüfer schrieb etwas auf.",
      "ar": "كتب الممتحن شيئاً."
     },
     {
+     "start": 77.39,
+     "end": 85.26,
      "de": "Beim Hinausgehen sagte er: Sie haben erzählt, nicht gelernt. Das ist mehr wert.",
      "ar": "وعند خروجها قال: أنتِ حكيتِ، ولم تحفظي. هذا أغلى."
     },
     {
+     "start": 85.26,
+     "end": 88.96,
      "de": "Aya verstand den Satz erst auf der Treppe.",
      "ar": "لم تفهم آية الجملة إلا على الدرج."
     }
@@ -378,11 +466,15 @@
    "kicker_ar": "قصة قصيرة · A2",
    "level": "A2",
    "added": "2026-12-31",
-   "text_only": true,
+   "duration_s": 83.76,
+   "video": "assets/film/die-suppe-fuer-herrn-krause.mp4",
    "cover": "assets/img/stories/die-suppe-fuer-herrn-krause.jpg",
    "aspect": "9:16",
+   "size": "720x1280",
    "lang_audio": "de-DE",
    "lang_subtitles": "ar",
+   "subtitles": "burned-in (de line + ar translation)",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Am Montag hörte Sara ein Geräusch aus der Wohnung nebenan. Es klang wie Husten. Dort wohnte Herr Krause, ein alter Mann. Sara kannte ihn nur vom Treppenhaus. Am Abend kochte sie Kartoffelsuppe. Sie kochte zu viel, wie immer. Dann stand sie vor seiner Tür und wartete. Nach einer Minute öffnete er. Er sah müde aus. Ich habe zu viel Suppe, sagte Sara. Möchten Sie etwas? Herr Krause sah sie lange an. Dann nahm er den Topf. Am nächsten Tag stand der Topf vor ihrer Tür. Darin war ein Kuchen. Und ein Zettel: Meine Frau hat immer für die Nachbarn gekocht. Jetzt kann ich das nicht mehr. Aber ich kann backen. Sara hat den Zettel behalten. Seitdem essen sie jeden Montag zusammen. Sie kocht die Suppe, und er bringt den Kuchen. Und wenn Sara nach Hause kommt, riecht das ganze Treppenhaus nach Essen.",
    "translation_ar": "يوم الاثنين سمعت سارة صوتاً من الشقة المجاورة. كان الصوت يشبه السعال. هناك كان يسكن السيد كراوس، رجل عجوز. لم تكن سارة تعرفه إلا من درج البناية. في المساء طبخت حساء البطاطس. طبخت أكثر من اللازم، كما تفعل دائماً. ثم وقفت أمام بابه وانتظرت. بعد دقيقة فتح. كان يبدو متعباً. قالت سارة: عندي حساء أكثر من اللازم. هل تريد بعضاً؟ نظر إليها السيد كراوس طويلاً. ثم أخذ القدر. في اليوم التالي كان القدر أمام بابها. وفيه كعكة. ومعه ورقة: زوجتي كانت تطبخ دائماً للجيران. الآن لم أعد أستطيع ذلك. لكنني أعرف أن أخبز. احتفظت سارة بالورقة. منذ ذلك الحين يأكلان معاً كل يوم اثنين. هي تطبخ الحساء، وهو يجلب الكعكة. وعندما تعود سارة إلى البيت، تفوح رائحة الأكل في درج البناية كله.",
    "vocab": [
@@ -438,58 +530,86 @@
    ],
    "beats": [
     {
+     "start": 3.1,
+     "end": 7.91,
      "de": "Am Montag hörte Sara ein Geräusch aus der Wohnung nebenan.",
      "ar": "يوم الاثنين سمعت سارة صوتاً من الشقة المجاورة."
     },
     {
+     "start": 7.86,
+     "end": 14.14,
      "de": "Es klang wie Husten. Dort wohnte Herr Krause, ein alter Mann.",
      "ar": "كان الصوت يشبه السعال. هناك كان يسكن السيد كراوس، رجل عجوز."
     },
     {
+     "start": 14.14,
+     "end": 17.7,
      "de": "Sara kannte ihn nur vom Treppenhaus.",
      "ar": "لم تكن سارة تعرفه إلا من درج البناية."
     },
     {
+     "start": 17.7,
+     "end": 24.29,
      "de": "Am Abend kochte sie Kartoffelsuppe. Sie kochte zu viel, wie immer.",
      "ar": "في المساء طبخت حساء البطاطس. طبخت أكثر من اللازم، كما تفعل دائماً."
     },
     {
+     "start": 24.29,
+     "end": 28.16,
      "de": "Dann stand sie vor seiner Tür und wartete.",
      "ar": "ثم وقفت أمام بابه وانتظرت."
     },
     {
+     "start": 28.16,
+     "end": 33.68,
      "de": "Nach einer Minute öffnete er. Er sah müde aus.",
      "ar": "بعد دقيقة فتح. كان يبدو متعباً."
     },
     {
+     "start": 33.68,
+     "end": 39.63,
      "de": "Ich habe zu viel Suppe, sagte Sara. Möchten Sie etwas?",
      "ar": "قالت سارة: عندي حساء أكثر من اللازم. هل تريد بعضاً؟"
     },
     {
+     "start": 39.63,
+     "end": 45.07,
      "de": "Herr Krause sah sie lange an. Dann nahm er den Topf.",
      "ar": "نظر إليها السيد كراوس طويلاً. ثم أخذ القدر."
     },
     {
+     "start": 45.07,
+     "end": 51.42,
      "de": "Am nächsten Tag stand der Topf vor ihrer Tür. Darin war ein Kuchen.",
      "ar": "في اليوم التالي كان القدر أمام بابها. وفيه كعكة."
     },
     {
+     "start": 51.42,
+     "end": 56.61,
      "de": "Und ein Zettel: Meine Frau hat immer für die Nachbarn gekocht.",
      "ar": "ومعه ورقة: زوجتي كانت تطبخ دائماً للجيران."
     },
     {
+     "start": 56.61,
+     "end": 61.55,
      "de": "Jetzt kann ich das nicht mehr. Aber ich kann backen.",
      "ar": "الآن لم أعد أستطيع ذلك. لكنني أعرف أن أخبز."
     },
     {
+     "start": 61.55,
+     "end": 64.73,
      "de": "Sara hat den Zettel behalten.",
      "ar": "احتفظت سارة بالورقة."
     },
     {
+     "start": 64.73,
+     "end": 72.84,
      "de": "Seitdem essen sie jeden Montag zusammen. Sie kocht die Suppe, und er bringt den Kuchen.",
      "ar": "منذ ذلك الحين يأكلان معاً كل يوم اثنين. هي تطبخ الحساء، وهو يجلب الكعكة."
     },
     {
+     "start": 72.84,
+     "end": 78.61,
      "de": "Und wenn Sara nach Hause kommt, riecht das ganze Treppenhaus nach Essen.",
      "ar": "وعندما تعود سارة إلى البيت، تفوح رائحة الأكل في درج البناية كله."
     }
@@ -505,11 +625,15 @@
    "kicker_ar": "قصة قصيرة · A2",
    "level": "A2",
    "added": "2026-12-31",
-   "text_only": true,
+   "duration_s": 81.44,
+   "video": "assets/film/die-waesche-auf-dem-dach.mp4",
    "cover": "assets/img/stories/die-waesche-auf-dem-dach.jpg",
    "aspect": "9:16",
+   "size": "720x1280",
    "lang_audio": "de-DE",
    "lang_subtitles": "ar",
+   "subtitles": "burned-in (de line + ar translation)",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
    "transcript_de": "Am Samstag hing Frau Yilmaz ihre Wäsche auf das Dach. Das Dach ist der einzige Ort mit Sonne. Um drei Uhr kam Wind, und ein weißes Hemd flog weg. Es flog zwei Häuser weiter und blieb auf einem Balkon liegen. Frau Yilmaz ging die Treppe hinunter und klingelte. Ein junger Mann öffnete. Er hielt das Hemd in der Hand. Das gehört Ihnen?, fragte er. Sie nickte. Er gab es ihr und sagte: Warten Sie einen Moment. Dann kam er mit einem Korb zurück. Darin waren zwei Handtücher. Die gehören mir auch nicht, sagte er. Sie kommen vom Dach. Ich wohne erst seit zwei Wochen hier und kenne niemanden. Frau Yilmaz lachte. Am Abend hingen alle Handtücher wieder auf dem Dach. Und unter dem Korb lag eine Liste: Wer wohnt wo, und wessen Wäsche ist welche. Jetzt weiß der neue Nachbar, wo er klingeln muss.",
    "translation_ar": "يوم السبت علّقت السيدة يلماز غسيلها على السطح. السطح هو المكان الوحيد الذي تصل إليه الشمس. في الثالثة جاءت الريح، وطار قميص أبيض. طار إلى بيتين من هناك وسقط على شرفة. نزلت السيدة يلماز الدرج وقرعت الجرس. فتح شاب. كان يحمل القميص في يده. سأل: هذا لكِ؟ فأومأت برأسها. أعطاها إياه وقال: انتظري لحظة. ثم عاد بسلة. كان فيها منشفتان. قال: هاتان ليستا لي أيضاً. هما من السطح. أنا أسكن هنا منذ أسبوعين فقط ولا أعرف أحداً. ضحكت السيدة يلماز. في المساء كانت المناشف كلها معلّقة على السطح من جديد. وتحت السلة كانت ورقة: من يسكن أين، ولمن هذا الغسيل. الآن يعرف الجار الجديد أين يجب أن يقرع الجرس.",
    "vocab": [
@@ -565,62 +689,92 @@
    ],
    "beats": [
     {
+     "start": 3.1,
+     "end": 7.81,
      "de": "Am Samstag hing Frau Yilmaz ihre Wäsche auf das Dach.",
      "ar": "يوم السبت علّقت السيدة يلماز غسيلها على السطح."
     },
     {
+     "start": 7.76,
+     "end": 11.46,
      "de": "Das Dach ist der einzige Ort mit Sonne.",
      "ar": "السطح هو المكان الوحيد الذي تصل إليه الشمس."
     },
     {
+     "start": 11.46,
+     "end": 16.59,
      "de": "Um drei Uhr kam Wind, und ein weißes Hemd flog weg.",
      "ar": "في الثالثة جاءت الريح، وطار قميص أبيض."
     },
     {
+     "start": 16.59,
+     "end": 21.57,
      "de": "Es flog zwei Häuser weiter und blieb auf einem Balkon liegen.",
      "ar": "طار إلى بيتين من هناك وسقط على شرفة."
     },
     {
+     "start": 21.57,
+     "end": 26.08,
      "de": "Frau Yilmaz ging die Treppe hinunter und klingelte.",
      "ar": "نزلت السيدة يلماز الدرج وقرعت الجرس."
     },
     {
+     "start": 26.08,
+     "end": 31.6,
      "de": "Ein junger Mann öffnete. Er hielt das Hemd in der Hand.",
      "ar": "فتح شاب. كان يحمل القميص في يده."
     },
     {
+     "start": 31.6,
+     "end": 36.53,
      "de": "Das gehört Ihnen?, fragte er. Sie nickte.",
      "ar": "سأل: هذا لكِ؟ فأومأت برأسها."
     },
     {
+     "start": 36.53,
+     "end": 41.29,
      "de": "Er gab es ihr und sagte: Warten Sie einen Moment.",
      "ar": "أعطاها إياه وقال: انتظري لحظة."
     },
     {
+     "start": 41.29,
+     "end": 47.48,
      "de": "Dann kam er mit einem Korb zurück. Darin waren zwei Handtücher.",
      "ar": "ثم عاد بسلة. كان فيها منشفتان."
     },
     {
+     "start": 47.48,
+     "end": 53.37,
      "de": "Die gehören mir auch nicht, sagte er. Sie kommen vom Dach.",
      "ar": "قال: هاتان ليستا لي أيضاً. هما من السطح."
     },
     {
+     "start": 53.37,
+     "end": 58.15,
      "de": "Ich wohne erst seit zwei Wochen hier und kenne niemanden.",
      "ar": "أنا أسكن هنا منذ أسبوعين فقط ولا أعرف أحداً."
     },
     {
+     "start": 58.15,
+     "end": 60.68,
      "de": "Frau Yilmaz lachte.",
      "ar": "ضحكت السيدة يلماز."
     },
     {
+     "start": 60.68,
+     "end": 65.2,
      "de": "Am Abend hingen alle Handtücher wieder auf dem Dach.",
      "ar": "في المساء كانت المناشف كلها معلّقة على السطح من جديد."
     },
     {
+     "start": 65.2,
+     "end": 71.85,
      "de": "Und unter dem Korb lag eine Liste: Wer wohnt wo, und wessen Wäsche ist welche.",
      "ar": "وتحت السلة كانت ورقة: من يسكن أين، ولمن هذا الغسيل."
     },
     {
+     "start": 71.85,
+     "end": 76.27,
      "de": "Jetzt weiß der neue Nachbar, wo er klingeln muss.",
      "ar": "الآن يعرف الجار الجديد أين يجب أن يقرع الجرس."
     }
