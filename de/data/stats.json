@@ -28,8 +28,8 @@
  "skills": {
   "listen": 1917,
   "speak": 1917,
-  "read": 32,
-  "write": 44
+  "read": 44,
+  "write": 50
  },
  "byLevel": {
   "A1": {
@@ -47,19 +47,19 @@
   "B1": {
    "listen": 371,
    "speak": 371,
-   "read": 10,
-   "write": 7
+   "read": 14,
+   "write": 10
   },
   "B2": {
    "listen": 384,
    "speak": 384,
-   "read": 0,
-   "write": 7
+   "read": 4,
+   "write": 10
   },
   "C1": {
    "listen": 407,
    "speak": 407,
-   "read": 0,
+   "read": 4,
    "write": 10
   }
  },

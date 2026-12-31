@@ -796,6 +796,11 @@ SHELL_FILES = [
     # the reading lab and the writing workshop: both changed with the reading/writing
     # corpus, and neither was in this list, so a deploy of only those files kept the old cache
     'assets/js/pages/read.js', 'assets/js/pages/write.js',
+    # the corpus those two pages read: cached on first open, so a change to it has to
+    # move the stamp or a returning visitor keeps the old texts
+    'de/data/reading.json', 'de/data/writing.json',
+    'en/data/reading.json', 'en/data/writing.json',
+    'fr/data/reading.json', 'fr/data/writing.json',
 ]
 
 

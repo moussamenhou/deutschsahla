@@ -1,0 +1,362 @@
+[
+ {
+  "id": "b1-der-erste-besuch-beim-amt",
+  "level": "B1",
+  "title_de": "Der erste Besuch beim Amt",
+  "title_ar": "أول زيارة إلى الدائرة الرسمية",
+  "beats": [
+   {
+    "de": "Als Amir vor drei Monaten nach Deutschland kam, wusste er nicht, dass er sich innerhalb von zwei Wochen anmelden muss. Eine Kollegin erklärte ihm, dass er dafür einen Termin beim Bürgeramt braucht und dass man ohne Termin oft stundenlang wartet.",
+    "ar": "عندما وصل أمير إلى ألمانيا قبل ثلاثة أشهر، لم يكن يعرف أنه ملزم بتسجيل عنوانه خلال أسبوعين. شرحت له زميلة أنه يحتاج لذلك موعداً في مكتب شؤون السكان، وأن الانتظار بدون موعد قد يستغرق ساعات."
+   },
+   {
+    "de": "Den Termin hat er online gebucht. Die Seite war allerdings nur auf Deutsch, und er hat fast eine Stunde gebraucht, bis er das richtige Formular gefunden hatte. Zum Glück hat seine Nachbarin ihm am Telefon geholfen.",
+    "ar": "حجز الموعد عبر الإنترنت. لكن الموقع كان بالألمانية فقط، واحتاج قرابة ساعة حتى وجد الاستمارة الصحيحة. لحسن الحظ ساعدته جارته عبر الهاتف."
+   },
+   {
+    "de": "Am Tag des Termins hat er alle Papiere in eine Mappe gelegt: den Pass, den Mietvertrag und die Bestätigung des Arbeitgebers. Trotzdem hat er etwas vergessen - die Unterschrift des Vermieters fehlte.",
+    "ar": "في يوم الموعد وضع كل الأوراق في ملف: الجواز وعقد الإيجار وتأكيد صاحب العمل. ومع ذلك نسي شيئاً واحداً: توقيع صاحب البيت كان ناقصاً."
+   },
+   {
+    "de": "Die Beamtin war freundlich, aber sie konnte nichts machen. Sie hat ihm einen neuen Termin für die folgende Woche gegeben und ihm genau aufgeschrieben, was er mitbringen soll. Amir war zuerst enttäuscht, dann aber dankbar für die klare Liste.",
+    "ar": "كانت الموظفة لطيفة، لكنها لم تستطع فعل شيء. أعطته موعداً جديداً في الأسبوع التالي، وكتبت له بالتفصيل ما يجب أن يحضره. انزعج أمير في البداية، ثم شكرها على القائمة الواضحة."
+   },
+   {
+    "de": "Beim zweiten Versuch hat alles geklappt. Er hat die Anmeldebestätigung sofort bekommen und sie am selben Tag an seinen Arbeitgeber geschickt, weil die Personalabteilung sie für die Papiere brauchte. Amir sagt heute, der Besuch beim Amt sei eine Lektion gewesen: In Deutschland ist nicht der Weg das Ziel, sondern das vollständige Formular.",
+    "ar": "في المحاولة الثانية سار كل شيء على ما يرام. أخذ تأكيد التسجيل فوراً وأرسله في اليوم نفسه إلى صاحب العمل، لأن قسم الموارد البشرية كان يحتاجه للأوراق. يقول أمير اليوم إن زيارته للدائرة كانت درساً: في ألمانيا ليست الطريق هي الهدف، بل الاستمارة الكاملة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "sich anmelden",
+    "ar": "يسجّل عنوانه",
+    "ex": "Er muss sich innerhalb von zwei Wochen anmelden.",
+    "exAr": "عليه أن يسجل عنوانه خلال أسبوعين."
+   },
+   {
+    "de": "das Bürgeramt",
+    "ar": "مكتب شؤون السكان",
+    "ex": "Er braucht einen Termin beim Bürgeramt.",
+    "exAr": "يحتاج موعداً في مكتب شؤون السكان."
+   },
+   {
+    "de": "die Mappe",
+    "ar": "الملف (الحافظ للأوراق)",
+    "ex": "Er hat alle Papiere in eine Mappe gelegt.",
+    "exAr": "وضع كل الأوراق في ملف."
+   },
+   {
+    "de": "der Mietvertrag",
+    "ar": "عقد الإيجار",
+    "ex": "Er bringt den Mietvertrag mit.",
+    "exAr": "يحضر عقد الإيجار."
+   },
+   {
+    "de": "die Unterschrift",
+    "ar": "التوقيع",
+    "ex": "Die Unterschrift des Vermieters fehlte.",
+    "exAr": "كان توقيع صاحب البيت ناقصاً."
+   },
+   {
+    "de": "die Beamtin",
+    "ar": "الموظفة (في إدارة رسمية)",
+    "ex": "Die Beamtin war freundlich.",
+    "exAr": "كانت الموظفة لطيفة."
+   },
+   {
+    "de": "aufschreiben",
+    "ar": "يكتب، يدوّن",
+    "ex": "Sie hat ihm alles aufgeschrieben.",
+    "exAr": "كتبت له كل شيء."
+   },
+   {
+    "de": "enttäuscht",
+    "ar": "خائب الأمل",
+    "ex": "Amir war zuerst enttäuscht.",
+    "exAr": "انزعج أمير في البداية."
+   },
+   {
+    "de": "dankbar",
+    "ar": "شاكر، ممتن",
+    "ex": "Dann war er dankbar für die Liste.",
+    "exAr": "ثم شكرها على القائمة."
+   },
+   {
+    "de": "klappen",
+    "ar": "ينجح، يسير على ما يرام",
+    "ex": "Beim zweiten Versuch hat alles geklappt.",
+    "exAr": "في المحاولة الثانية سار كل شيء على ما يرام."
+   }
+  ]
+ },
+ {
+  "id": "b1-nachtzug-nach-berlin",
+  "level": "B1",
+  "title_de": "Mit dem Nachtzug nach Berlin",
+  "title_ar": "بقطار الليل إلى برلين",
+  "beats": [
+   {
+    "de": "Weil das Flugzeug zu teuer war, hat Sara für die Reise nach Berlin den Nachtzug genommen. Die Fahrt sollte acht Stunden dauern, und sie hatte ein Bett im Liegewagen gebucht.",
+    "ar": "لأن الطائرة كانت غالية، اختارت سارة قطار الليل للسفر إلى برلين. كانت الرحلة ثماني ساعات، وقد حجزت سريراً في عربة النوم."
+   },
+   {
+    "de": "Der Zug hatte eine Stunde Verspätung. Auf dem Bahnsteig war es kalt, und Sara ärgerte sich, weil sie ihren Schal zu Hause vergessen hatte. Eine ältere Frau bot ihr einen Platz in der beheizten Wartehalle an.",
+    "ar": "تأخر القطار ساعة. كان الجو بارداً على الرصيف، وانزعجت سارة لأنها نسيت وشاحها في البيت. عرضت عليها امرأة مسنة مكاناً في قاعة الانتظار المدفأة."
+   },
+   {
+    "de": "Im Zug fand sie ihr Abteil nicht sofort. Ein Schaffner erklärte ihr, dass die Wagen am Ende des Zuges anders nummeriert sind als auf dem Ticket steht. Es sei ein bekanntes Problem, sagte er und entschuldigte sich.",
+    "ar": "في القطار لم تجد مقصورتها فوراً. شرح لها المراقب أن أرقام العربات في نهاية القطار تختلف عن الأرقام المكتوبة على التذكرة. قال إنها مشكلة معروفة واعتذر."
+   },
+   {
+    "de": "Ihr Bett war schmal, aber bequem. Sie hat kaum geschlafen, weil der Zug an jeder Station gehalten hat. Am Morgen hat sie im Speisewagen einen Kaffee getrunken und mit einem Studenten aus Polen gesprochen.",
+    "ar": "كان سريرها ضيقاً لكنه مريح. لم تنم تقريباً لأن القطار توقف في كل محطة. في الصباح شربت قهوة في عربة المطعم وتحدثت مع طالب من بولندا."
+   },
+   {
+    "de": "Als sie in Berlin ankam, war sie müde, aber froh. Die Fahrt hat sie neununddreißig Euro gekostet, weniger als die Hälfte eines Flugtickets. Sie sagt, sie würde es wieder machen - allerdings mit Schal und mit einem Platz im oberen Bett, weil man dort weniger von den Türen hört.",
+    "ar": "عندما وصلت إلى برلين كانت متعبة لكنها سعيدة. كلفتها الرحلة تسعة وثلاثين يورو، أقل من نصف ثمن تذكرة طائرة. تقول إنها ستكرر التجربة، لكن بوشاح وبسرير في الطابق العلوي، لأن الأصوات الآتية من الأبواب أقل هناك."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "der Nachtzug",
+    "ar": "قطار الليل",
+    "ex": "Sie hat den Nachtzug genommen.",
+    "exAr": "أخذت قطار الليل."
+   },
+   {
+    "de": "der Liegewagen",
+    "ar": "عربة النوم (بأسرّة)",
+    "ex": "Sie hatte ein Bett im Liegewagen.",
+    "exAr": "كان لديها سرير في عربة النوم."
+   },
+   {
+    "de": "die Verspätung",
+    "ar": "التأخير",
+    "ex": "Der Zug hatte eine Stunde Verspätung.",
+    "exAr": "تأخر القطار ساعة."
+   },
+   {
+    "de": "sich ärgern",
+    "ar": "ينزعج، يغضب",
+    "ex": "Sara ärgerte sich über die Kälte.",
+    "exAr": "انزعجت سارة من البرد."
+   },
+   {
+    "de": "die Wartehalle",
+    "ar": "قاعة الانتظار",
+    "ex": "Sie bot ihr einen Platz in der Wartehalle an.",
+    "exAr": "عرضت عليها مكاناً في قاعة الانتظار."
+   },
+   {
+    "de": "das Abteil",
+    "ar": "المقصورة",
+    "ex": "Sie fand ihr Abteil nicht sofort.",
+    "exAr": "لم تجد مقصورتها فوراً."
+   },
+   {
+    "de": "der Schaffner",
+    "ar": "مراقب القطار",
+    "ex": "Ein Schaffner erklärte ihr den Weg.",
+    "exAr": "شرح لها المراقب الطريق."
+   },
+   {
+    "de": "sich entschuldigen",
+    "ar": "يعتذر",
+    "ex": "Er entschuldigte sich.",
+    "exAr": "اعتذر."
+   },
+   {
+    "de": "schmal",
+    "ar": "ضيّق",
+    "ex": "Ihr Bett war schmal, aber bequem.",
+    "exAr": "كان سريرها ضيقاً لكنه مريح."
+   },
+   {
+    "de": "kaum",
+    "ar": "بالكاد",
+    "ex": "Sie hat kaum geschlafen.",
+    "exAr": "لم تنم تقريباً."
+   }
+  ]
+ },
+ {
+  "id": "b1-die-nachbarin-mit-dem-hund",
+  "level": "B1",
+  "title_de": "Die Nachbarin mit dem Hund",
+  "title_ar": "الجارة وصاحب الكلب",
+  "beats": [
+   {
+    "de": "Seit zwei Wochen bellt in Youssefs Haus jeden Morgen ein Hund. Um halb sieben, fast pünktlich. Youssef arbeitet in Schichten und braucht seinen Schlaf, deshalb war er am Anfang ziemlich wütend.",
+    "ar": "منذ أسبوعين ينبح كلب في عمارة يوسف كل صباح. في السادسة والنصف، في موعد شبه دقيق. يعمل يوسف بنظام الورديات ويحتاج نومه، لذلك كان في البداية غاضباً جداً."
+   },
+   {
+    "de": "Zuerst hat er sich nur beschwert - bei seinem Mitbewohner, nicht bei der Nachbarin. Dann hat er beschlossen, mit ihr zu sprechen. Er hat geklingelt und freundlich erklärt, warum er morgens Ruhe braucht.",
+    "ar": "في البداية اشتكى فقط، لكن لشريكه في الشقة لا للجارة. ثم قرر أن يتحدث معها. رنّ الجرس وشرح بلطف لماذا يحتاج الهدوء في الصباح."
+   },
+   {
+    "de": "Die Nachbarin hat zugehört und sich entschuldigt. Ihr Hund sei alt und seit kurzem krank, sagte sie. Er müsse morgens nach draußen, und sie könne nicht mehr so schnell Treppen steigen wie früher.",
+    "ar": "استمعت الجارة واعتذرت. قالت إن كلبها كبير في السن ومرض مؤخراً، وإنه يجب أن يخرج في الصباح، وإنها لم تعد تستطيع صعود الدرج بسرعة كما قبل."
+   },
+   {
+    "de": "Gemeinsam haben sie eine Lösung gesucht. Jetzt bringt Youssef den Hund zweimal in der Woche nach unten, wenn er früh zur Arbeit geht. Dafür schläft der Hund an den anderen Tagen im hinteren Zimmer, wo man ihn weniger hört.",
+    "ar": "بحثا معاً عن حل. الآن ينزل يوسف بالكلب مرتين في الأسبوع عندما يخرج مبكراً إلى العمل. في المقابل ينام الكلب في الأيام الأخرى في الغرفة الخلفية حيث يُسمع أقل."
+   },
+   {
+    "de": "Youssef sagt, er habe gelernt, dass man in einem Mietshaus nicht gewinnt, indem man lauter wird. Ein Gespräch von fünf Minuten habe mehr gebracht als zwei Wochen Schweigen. Die Nachbarin grüßt ihn jetzt jeden Morgen im Treppenhaus, und wenn sie einmal Hilfe braucht, klingelt sie bei ihm.",
+    "ar": "يقول يوسف إنه تعلم أنه في عمارة مشتركة لا يفوز المرء بأن يرفع صوته. حديث من خمس دقائق أفاد أكثر من أسبوعين من الصمت. الجارة تسلّم عليه الآن كل صباح في الدرج، وإذا احتاجت مساعدة يوماً فإنها ترنّ جرسه."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "bellen",
+    "ar": "ينبح",
+    "ex": "Jeden Morgen bellt ein Hund.",
+    "exAr": "كل صباح ينبح كلب."
+   },
+   {
+    "de": "pünktlich",
+    "ar": "في الموعد",
+    "ex": "Fast pünktlich um halb sieben.",
+    "exAr": "في السادسة والنصف تقريباً."
+   },
+   {
+    "de": "die Schicht",
+    "ar": "الوردية",
+    "ex": "Youssef arbeitet in Schichten.",
+    "exAr": "يعمل يوسف بنظام الورديات."
+   },
+   {
+    "de": "sich beschweren",
+    "ar": "يشتكي",
+    "ex": "Zuerst hat er sich nur beschwert.",
+    "exAr": "في البداية اشتكى فقط."
+   },
+   {
+    "de": "der Mitbewohner",
+    "ar": "شريك السكن",
+    "ex": "Er hat sich beim Mitbewohner beschwert.",
+    "exAr": "اشتكى عند شريكه في الشقة."
+   },
+   {
+    "de": "klingeln",
+    "ar": "يرنّ الجرس",
+    "ex": "Er hat bei ihr geklingelt.",
+    "exAr": "رنّ الجرس عندها."
+   },
+   {
+    "de": "zuhören",
+    "ar": "يستمع",
+    "ex": "Die Nachbarin hat zugehört.",
+    "exAr": "استمعت الجارة."
+   },
+   {
+    "de": "die Treppe",
+    "ar": "الدرج",
+    "ex": "Sie kann keine Treppen mehr steigen.",
+    "exAr": "لم تعد تستطيع صعود الدرج."
+   },
+   {
+    "de": "die Lösung",
+    "ar": "الحل",
+    "ex": "Sie haben eine Lösung gesucht.",
+    "exAr": "بحثا عن حل."
+   },
+   {
+    "de": "das Mietshaus",
+    "ar": "عمارة الإيجار",
+    "ex": "In einem Mietshaus muss man reden.",
+    "exAr": "في عمارة الإيجار يجب أن يتحدث الناس."
+   }
+  ]
+ },
+ {
+  "id": "b1-ein-praktikum-im-krankenhaus",
+  "level": "B1",
+  "title_de": "Ein Praktikum im Krankenhaus",
+  "title_ar": "تدريب في المستشفى",
+  "beats": [
+   {
+    "de": "Fatima hat ihr Praktikum in einem Krankenhaus in Dortmund gemacht. Sie wollte schon lange im Gesundheitsbereich arbeiten, weil sie später eine Ausbildung als Krankenpflegerin machen möchte.",
+    "ar": "أنجزت فاطمة تدريبها في مستشفى في دورتموند. كانت تريد العمل في مجال الصحة منذ وقت طويل، لأنها تريد لاحقاً تكويناً مهنياً في التمريض."
+   },
+   {
+    "de": "Am ersten Tag war sie nervös. Sie bekam einen Ausweis, eine weiße Hose und eine kurze Einführung. Danach hat sie vier Stunden lang mit einer Pflegerin mitgehört und vor allem zugesehen.",
+    "ar": "كانت متوترة في اليوم الأول. أعطوها بطاقة وسروالاً أبيض وتعريفاً قصيراً. بعد ذلك رافقت ممرضة أربع ساعات تستمع وتشاهد قبل كل شيء."
+   },
+   {
+    "de": "Was sie überrascht hat: Wie viel Zeit für Gespräche draufgeht. Die Pflegerinnen haben nicht nur Medikamente gebracht, sondern auch zugehört, beruhigt und erklärt. Manche Patienten waren ängstlich und wollten einfach reden.",
+    "ar": "ما فاجأها هو الوقت الكبير الذي يذهب إلى الحديث. لم تحضر الممرضات الأدوية فقط، بل استمعن وطمأنّن وشرحن. بعض المرضى كانوا خائفين وأرادوا فقط أن يتكلموا."
+   },
+   {
+    "de": "Schwierig war die Sprache am Telefon. Wenn ein Angehöriger anrief und schnell sprach, hat Fatima nur die Hälfte verstanden. Sie hat angefangen, jeden Abend fünf neue Wörter aus dem Krankenhaus aufzuschreiben und zu wiederholen.",
+    "ar": "كانت الصعوبة في اللغة على الهاتف. عندما يتصل أحد الأقارب ويتحدث بسرعة، لم تفهم فاطمة إلا النصف. بدأت تكتب كل مساء خمس كلمات جديدة من المستشفى وتكررها."
+   },
+   {
+    "de": "Nach vier Wochen hat sie sich viel sicherer gefühlt. Am letzten Tag hat sie eine Bescheinigung bekommen, in der steht, was sie gemacht hat; die braucht sie für ihre Bewerbung. Sie sagt, das Praktikum sei anstrengender gewesen als erwartet, aber sie habe zum ersten Mal das Gefühl, dass ihr Deutsch für einen echten Beruf reicht - noch nicht perfekt, aber brauchbar.",
+    "ar": "بعد أربعة أسابيع شعرت بثقة أكبر بكثير. في اليوم الأخير أخذت شهادة مكتوب فيها ما قامت به، وهي تحتاجها لطلب التكوين. تقول إن التدريب كان أكثر إرهاقاً مما توقعت، لكنها شعرت لأول مرة أن ألمانيتها تكفي لمهنة حقيقية: ليست مثالية بعد، لكنها قابلة للاستعمال."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "das Praktikum",
+    "ar": "التدريب العملي",
+    "ex": "Sie hat ein Praktikum im Krankenhaus gemacht.",
+    "exAr": "أنجزت تدريباً في المستشفى."
+   },
+   {
+    "de": "der Gesundheitsbereich",
+    "ar": "مجال الصحة",
+    "ex": "Sie will im Gesundheitsbereich arbeiten.",
+    "exAr": "تريد العمل في مجال الصحة."
+   },
+   {
+    "de": "die Ausbildung",
+    "ar": "التكوين المهني",
+    "ex": "Sie möchte eine Ausbildung machen.",
+    "exAr": "تريد أن تبدأ تكويناً مهنياً."
+   },
+   {
+    "de": "die Einführung",
+    "ar": "التعريف، التوجيه الأول",
+    "ex": "Es gab eine kurze Einführung.",
+    "exAr": "كان هناك تعريف قصير."
+   },
+   {
+    "de": "mitgehen",
+    "ar": "يرافق، يمشي مع",
+    "ex": "Sie ist mit einer Pflegerin mitgegangen.",
+    "exAr": "رافقت ممرضة."
+   },
+   {
+    "de": "überraschen",
+    "ar": "يفاجئ",
+    "ex": "Was sie überrascht hat: die vielen Gespräche.",
+    "exAr": "ما فاجأها: كثرة الأحاديث."
+   },
+   {
+    "de": "beruhigen",
+    "ar": "يطمئن، يهدّئ",
+    "ex": "Die Pflegerinnen haben die Patienten beruhigt.",
+    "exAr": "طمأنت الممرضات المرضى."
+   },
+   {
+    "de": "ängstlich",
+    "ar": "خائف",
+    "ex": "Manche Patienten waren ängstlich.",
+    "exAr": "بعض المرضى كانوا خائفين."
+   },
+   {
+    "de": "die Hälfte",
+    "ar": "النصف",
+    "ex": "Sie hat nur die Hälfte verstanden.",
+    "exAr": "فهمت النصف فقط."
+   },
+   {
+    "de": "anstrengend",
+    "ar": "مرهق",
+    "ex": "Das Praktikum war anstrengend.",
+    "exAr": "كان التدريب مرهقاً."
+   }
+  ]
+ }
+]

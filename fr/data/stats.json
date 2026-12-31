@@ -18,8 +18,8 @@
  "skills": {
   "listen": 340,
   "speak": 340,
-  "read": 12,
-  "write": 14
+  "read": 24,
+  "write": 20
  },
  "byLevel": {
   "A1": {

@@ -587,3 +587,36 @@ in stats.json and skillCards().
    «Falls Sie einen Nachweis benötigen, lege ich eine Kopie meiner Meldebescheinigung gern bei.»
    instead of presenting it as a rule.
 Stamp moved to v2-fd4a8e8b6d. Overflow still 0 on #/read, #/write, #/learn/* at 390 and 320.
+
+## 05:34 UTC - cut 2: B1/B2/C1 reading + B1/B2 writing
+- reading.json now 24 texts: A1 6, A2 6, B1 4 (183-199 words), B2 4 (244-293), C1 4 (326-406).
+  Every text has 5-6 paragraphs, per-paragraph Arabic, and 10-12 glossary terms from its own words.
+  No statistics, studies or sources are invented in any of them; where a text argues, it argues.
+- writing.json now 20 tasks: every level has 10. New: B1 3 (course enquiry, forum post, trip report),
+  B2 3 (late-delivery complaint, mini-job application, statement on phones at school).
+- stats: de read 32 -> 44, write 44 -> 50. byLevel: B2 read 4, C1 read 4, every level write 10.
+- sw.js: reading.json and writing.json are cached on first open, so a corpus change has to move the
+  cache stamp. They are now in SHELL_FILES; stamp v2-5b054be9c9.
+- Writing half exercised end to end in the browser (the publisher had not): typed a draft into a C1
+  task, counter read «10 كلمات · 1 جملة», opened the model (1081 chars, 7 checks), reloaded the page,
+  and the draft and counter were still there. Screenshot: /downloads/lv/write-draft-after-reload-390.png
+- Verified after the rebuild: shelf 44 cards, C1 text 6 paragraphs / 11 glossary / 3 questions and no
+  story button, B2 text 5 paragraphs, write shelf 50 tasks in five groups of exactly 10, B2 model opens
+  with 6 checks, level pages read «4 نصوص · 10 مهام» for B2 and C1. Overflow 0 at 390 and 320.
+
+## 05:37 UTC - the shelf heading defect, and two content calls
+- The lead joined level codes with an Arabic waw: «(A1 وA2 وB1...)». Between Latin runs the waw
+  renders as an isolated glyph that reads as a "g", so the first line on /read said
+  «(A1g A2g B1g B2g C1g)». Joined with « · » now, and the pixels were re-checked after the fix
+  (/downloads/lv/read-lead-fixed.png, element shot at DPR3): «(A1 · A2 · B1 · B2 · C1)».
+  This is why a screenshot must be READ, not just taken: my earlier check compared the JSON string,
+  which contained a correct waw, and I did not read the glyph in the image.
+  Swept the rest of the app for the same join: the only other Latin-list-with-waw is trainer.js:213
+  («A1 و A2 ليس فيهما Sprachbausteine»), which is prose with spaces around the waw and reads correctly;
+  left as it is.
+- b2-pfand-und-mehrweg: «kann je nach Kommune dazu führen» instead of stating it as fact.
+- b2-die-wohnungssuche: the «mehrere Dutzend Anfragen» claim is gone; the sentence is now the
+  narrator's impression («Ich habe den Eindruck, dass …»).
+- Draft proof retaken as an element shot of the task itself after a reload: typed German text,
+  «24 كلمة · 3 جمل» and «محفوظ» in one frame (/downloads/lv/write-draft-proof.png). The earlier
+  screenshot was a viewport shot that had scrolled away from the task, which proved nothing.

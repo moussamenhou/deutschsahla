@@ -39,7 +39,7 @@ export async function readShelf(){
   const words=films.reduce((n,f)=>n+wc(f.transcript_de),0);
   return shell(`<div class="page">
     <div class="page-head"><div class="kicker">القراءة</div><h1 class="h2">نصوص للقراءة</h1>
-      <p class="lead" style="margin:0">${[written?`${written} ${arCount(written,{one:'نص مكتوب',two:'نصان مكتوبان',few:'نصوص مكتوبة',many:'نصاً مكتوباً'})} لهذا الموقع (${lvls.join(' و')})`:'',(films.length-written)?`${films.length-written} ${arCount(films.length-written,{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'})} من قصص الموقع`:''].filter(Boolean).join('، ')}. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
+      <p class="lead" style="margin:0">${[written?`${written} ${arCount(written,{one:'نص مكتوب',two:'نصان مكتوبان',few:'نصوص مكتوبة',many:'نصاً مكتوباً'})} لهذا الموقع (${lvls.join(' · ')})`:'',(films.length-written)?`${films.length-written} ${arCount(films.length-written,{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'})} من قصص الموقع`:''].filter(Boolean).join('، ')}. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
     <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">نصوص</div><b>${films.length}</b><div class="sub">${done} منها قرأتها</div></div>
       <div class="stat"><div class="k">كلمات</div><b>${words}</b><div class="sub">في كل النصوص</div></div>

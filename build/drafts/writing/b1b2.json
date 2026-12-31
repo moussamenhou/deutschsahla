@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w-b1-email-kursanmeldung",
+  "level": "b1",
+  "title": "رسالة إلى مدرسة لغات: استفسار عن دورة",
+  "points": 15,
+  "prompt": "تريد التسجيل في دورة ألمانية مسائية. اكتب رسالة إلى مدرسة اللغات من 80 إلى 100 كلمة: من أنت، مستواك الحالي، أي دورة تريد، وأي سؤال تحتاج جوابه (السعر، المواعيد، مكان الدورة). خاطبهم بـ Sie.",
+  "model": "Sehr geehrte Damen und Herren,\n\nich heiße Youssef El Amrani und wohne seit einem Jahr in Köln. Ich lerne seit acht Monaten Deutsch und habe das Niveau A2 abgeschlossen. Im Moment suche ich einen Abendkurs auf dem Niveau B1.\n\nKönnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt, wie oft er pro Woche stattfindet und was er kostet? Außerdem würde ich gern wissen, ob der Kurs in Ihrem Haus oder online ist.\n\nIch arbeite bis 17 Uhr und kann deshalb erst ab 18 Uhr kommen.\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+  "redemittel": "Sehr geehrte Damen und Herren,\nich heiße … und wohne seit … in …\nIch habe das Niveau … abgeschlossen.\nIch suche einen Kurs auf dem Niveau …\nKönnten Sie mir bitte mitteilen, …?\nIch würde gern wissen, ob …\nVielen Dank im Voraus.\nMit freundlichen Grüßen",
+  "checklist": [
+   "قدّمت نفسك في جملتين",
+   "ذكرت مستواك الحالي بوضوح",
+   "قلت أي دورة تريد وبأي مستوى",
+   "طرحت سؤالين محددين على الأقل",
+   "ذكرت قيداً عندك (وقت العمل مثلاً)",
+   "ختمت بالتحية الرسمية واسمك"
+  ]
+ },
+ {
+  "id": "w-b1-forum-nachbar",
+  "level": "b1",
+  "title": "منتدى: جار مزعج — ماذا أفعل؟",
+  "points": 15,
+  "prompt": "جارك يضع موسيقى عالية كل ليلة. اكتب مداخلة في منتدى سكني من 100 إلى 120 كلمة: المشكلة، منذ متى، ماذا جرّبت، وماذا تسأل الآخرين. اكتب بنبرة هادئة لا اتهامية.",
+  "model": "Hallo zusammen,\n\nich wohne seit einem halben Jahr in diesem Haus und habe ein Problem, bei dem ich gern eure Meinung hätte. Mein Nachbar im Stockwerk über mir hört fast jeden Abend laute Musik, meistens zwischen 22 und 1 Uhr. Ich muss um sechs aufstehen und werde davon oft wach.\n\nIch habe schon zweimal geklingelt und ihn freundlich darauf angesprochen. Er hat sich entschuldigt, aber nach zwei Tagen war es wieder wie vorher. Ein Protokoll habe ich bisher nicht geführt, weil ich keinen Streit möchte.\n\nWas würdet ihr tun? Würdet ihr mit dem Vermieter sprechen, oder ist das zu früh? Und hilft es, die Zeiten aufzuschreiben?\n\nDanke für eure Antworten.",
+  "redemittel": "Hallo zusammen,\nich wohne seit … in diesem Haus.\nIch habe ein Problem, bei dem ich … hätte.\nMein Nachbar hört fast jeden Abend …\nIch habe schon … versucht.\nWas würdet ihr tun?\nWürdet ihr … oder ist das zu früh?\nDanke für eure Antworten.",
+  "checklist": [
+   "وصفت المشكلة بلا اتهام شخصي",
+   "ذكرت الوقت والوتيرة (متى وكم مرة)",
+   "قلت ماذا جرّبت بنفسك",
+   "طرحت سؤالاً واضحاً على القراء",
+   "ختمت بخاتمة قصيرة",
+   "لم تكتب جملة واحدة تهين الجار"
+  ]
+ },
+ {
+  "id": "w-b1-bericht-ausflug",
+  "level": "b1",
+  "title": "تقرير قصير عن رحلة صفّية",
+  "points": 15,
+  "prompt": "اكتب تقريراً من 90 إلى 110 كلمات لمجلة مدرسة اللغات عن رحلة قمتم بها. اذكر: إلى أين، ومتى، وكم كان عدد المشاركين، وماذا فعلتم، وما الذي أعجب الناس، والخطوة القادمة.",
+  "model": "Ausflug nach Bonn am 12. Mai\n\nAm 12. Mai hat unsere Klasse einen Ausflug nach Bonn gemacht. Wir waren achtzehn Personen, darunter zwei Lehrerinnen. Der Zug fuhr um neun Uhr ab Köln.\n\nZuerst haben wir das Haus der Geschichte besucht. Danach hatten wir eine Stunde Zeit für den Markt und für ein Eis am Rhein. Am Nachmittag hat uns eine Führerin durch die Altstadt geführt und uns erklärt, warum Bonn früher Hauptstadt war.\n\nAm besten hat den meisten die Führung gefallen, weil sie auf Deutsch und langsam war. Zwei Teilnehmer sagten, sie hätten zum ersten Mal alles verstanden.\n\nDer nächste Ausflug ist für Juli geplant. Vorschläge für ein Ziel nehmen wir gern entgegen.",
+  "redemittel": "Ausflug nach … am …\nAm … hat unsere Klasse einen Ausflug gemacht.\nWir waren … Personen.\nZuerst haben wir … besucht.\nDanach hatten wir …\nAm besten hat … gefallen.\nDer nächste Ausflug ist für … geplant.",
+  "checklist": [
+   "كتبت عنواناً وتاريخاً",
+   "ذكرت عدد المشاركين والموعد",
+   "وصفت البرنامج بالترتيب الزمني",
+   "ذكرت ما أعجب المشاركين ولماذا",
+   "ختمت بالخطوة القادمة",
+   "استعملت الماضي (Perfekt/Präteritum) بثبات"
+  ]
+ },
+ {
+  "id": "w-b2-beschwerde-lieferung",
+  "level": "b2",
+  "title": "شكوى: طلب متأخر بلا جواب",
+  "points": 20,
+  "prompt": "طلبت سلعة قبل ثلاثة أسابيع ولم تصل، ورسالتك الأولى بقيت بلا جواب. اكتب شكوى من 140 إلى 170 كلمة: رقم الطلب، ما وعدوا به، ماذا فعلت، وماذا تطلب وضمن أي موعد.",
+  "model": "Sehr geehrte Damen und Herren,\n\nam 3. November habe ich bei Ihnen die Bestellung Nr. 51-8842 aufgegeben. Laut Bestellbestätigung sollte die Lieferung innerhalb von fünf Werktagen erfolgen. Bis heute ist weder die Ware noch eine Nachricht bei mir eingegangen.\n\nAm 14. November habe ich Ihnen eine E-Mail geschrieben und um eine Auskunft gebeten. Diese Nachricht blieb unbeantwortet. Am 20. November habe ich ein zweites Mal geschrieben und zusätzlich telefonisch nachgefragt; am Telefon wurde mir gesagt, die Sendung sei unterwegs, eine Sendungsnummer konnte man mir jedoch nicht nennen.\n\nIch habe bis jetzt viel Geduld gehabt, aber ich brauche die Ware für meine Arbeit. Ich fordere Sie daher auf, mir bis zum 5. Dezember entweder die Lieferung mit Sendungsnummer zu bestätigen oder den bereits gezahlten Betrag vollständig zu erstatten.\n\nSollte ich bis dahin keine Rückmeldung erhalten, werde ich vom Vertrag zurücktreten und die Angelegenheit an die Verbraucherzentrale weitergeben.\n\nMit freundlichen Grüßen\nSamira Benali",
+  "redemittel": "Sehr geehrte Damen und Herren,\nam … habe ich die Bestellung Nr. … aufgegeben.\nLaut Bestellbestätigung sollte …\nBis heute ist … nicht eingegangen.\nAm … habe ich Ihnen geschrieben; die Nachricht blieb unbeantwortet.\nIch fordere Sie daher auf, …\nSollte ich bis … nichts hören, werde ich …\nMit freundlichen Grüßen",
+  "checklist": [
+   "ذكرت رقم الطلب وتاريخه",
+   "قارنت ما وُعد به بما حدث فعلاً",
+   "سردت محاولاتك بالتواريخ",
+   "طلبت حلاً محدداً وواضحاً",
+   "حدّدت موعداً نهائياً ونتيجة واضحة",
+   "بقيت رسمياً طوال الرسالة بلا تهديد شخصي"
+  ]
+ },
+ {
+  "id": "w-b2-bewerbung-minijob",
+  "level": "b2",
+  "title": "ترشح لعمل جزئي في مكتبة",
+  "points": 20,
+  "prompt": "رأيت إعلاناً عن عمل جزئي (Mini-Job) في مكتبة. اكتب رسالة ترشح من 140 إلى 170 كلمة: أين رأيت الإعلان، لماذا يناسبك العمل، ما خبرتك، أوقاتك المتاحة، ومتى تستطيع البدء.",
+  "model": "Sehr geehrte Frau Krüger,\n\nauf Ihrer Webseite habe ich gelesen, dass Sie für Ihre Filiale in der Innenstadt eine Aushilfe für den Abendverkauf suchen. Ich möchte mich gern auf diese Stelle bewerben.\n\nIch studiere im dritten Semester und wohne zehn Minuten von Ihrer Filiale entfernt. Bücher und Ordnung sind mir nicht fremd: Zwei Jahre lang habe ich in der Bibliothek meiner Schule Bücher ausgeliehen, zurückgenommen und die Regale sortiert. Auch mit Kassensystemen habe ich dort gearbeitet.\n\nIch spreche Arabisch, Französisch und Deutsch und kann Kundinnen und Kunden in allen drei Sprachen helfen. Zeitlich bin ich flexibel: Montag bis Donnerstag ab 17 Uhr und samstags ganztägig.\n\nDie Stelle könnte ich sofort antreten. Über ein kurzes Gespräch würde ich mich freuen; meine Zeugnisse bringe ich gern mit.\n\nMit freundlichen Grüßen\nYoussef El Amrani",
+  "redemittel": "Sehr geehrte Frau …,\nauf Ihrer Webseite habe ich gelesen, dass …\nIch möchte mich gern auf diese Stelle bewerben.\nIch wohne … Minuten entfernt.\nZwei Jahre lang habe ich …\nZeitlich bin ich flexibel: …\nDie Stelle könnte ich … antreten.\nMit freundlichen Grüßen",
+  "checklist": [
+   "ذكرت أين قرأت الإعلان وأي وظيفة",
+   "ربطت خبرتك بمهام الوظيفة",
+   "ذكرت أوقاتك المتاحة بدقة",
+   "قلت متى تستطيع البدء",
+   "لم تبالغ في وصف نفسك بجمل عامة",
+   "ختمت بالتحية الرسمية واسمك"
+  ]
+ },
+ {
+  "id": "w-b2-stellungnahme-handy-schule",
+  "level": "b2",
+  "title": "رأي في اجتماع آباء: الهاتف في المدرسة",
+  "points": 20,
+  "prompt": "في اجتماع آباء تُناقش مسألة حظر الهواتف في المدرسة. اكتب رأياً من 150 إلى 180 كلمة: موقفك، حجتان، اعتراض واحد تقبله، واقتراح عملي يمكن تطبيقه.",
+  "model": "Sehr geehrte Eltern, sehr geehrte Lehrkräfte,\n\nzum Vorschlag, Handys während des Schultags vollständig zu verbieten, möchte ich kurz Stellung nehmen. Ich halte ein Verbot in der Pause für sinnvoll, ein Verbot über den ganzen Tag aber für zu weitgehend.\n\nIn den Pausen brauchen Kinder Bewegung und Gespräche, nicht Bildschirme; dort stört das Handy den Kontakt und führt zu Konflikten. Im Unterricht hingegen kann es ein Werkzeug sein, wenn die Lehrkraft es gezielt einsetzt, etwa für Wörterbücher oder kurze Recherchen.\n\nIch verstehe den Einwand, dass Regeln nur dann wirken, wenn sie einfach sind, und dass Ausnahmen viel Aufsicht kosten. Dieser Einwand ist berechtigt.\n\nDeshalb mein Vorschlag: Handys bleiben in der Schule aus, dürfen aber in vorher festgelegten Unterrichtsphasen benutzt werden. Die Regel hängt sichtbar in jedem Klassenzimmer, und die Klassenlehrkraft entscheidet, wann sie gilt.\n\nSo bleibt die Schule eindeutig, ohne das Lernen mit digitalen Mitteln unmöglich zu machen.\n\nMit freundlichen Grüßen\nSamira Benali",
+  "redemittel": "Sehr geehrte Eltern, sehr geehrte Lehrkräfte,\nzu … möchte ich kurz Stellung nehmen.\nIch halte … für sinnvoll, … aber für zu weitgehend.\nEinerseits … andererseits …\nIch verstehe den Einwand, dass …\nDeshalb mein Vorschlag: …\nSo bleibt …, ohne …\nMit freundlichen Grüßen",
+  "checklist": [
+   "قلت موقفك في الفقرة الأولى",
+   "قدّمت حجة مؤيدة وحجة معارضة بلا تناقض",
+   "اعترفت باعتراض معقول ولم تتجاهله",
+   "اقترحت حلاً قابلاً للتطبيق (من يقرر؟ أين تُعلَّق القاعدة؟)",
+   "ختمت بجملة تلخّص المقايضة",
+   "بقيت في نبرة محترمة تجاه المعارضين"
+  ]
+ }
+]

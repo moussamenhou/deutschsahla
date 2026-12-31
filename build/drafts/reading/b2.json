@@ -1,0 +1,374 @@
+[
+ {
+  "id": "b2-die-wohnungssuche",
+  "level": "B2",
+  "title_de": "Die Wohnungssuche in der Großstadt",
+  "title_ar": "البحث عن شقة في المدينة الكبيرة",
+  "beats": [
+   {
+    "de": "Wer heute in einer deutschen Großstadt eine Wohnung sucht, kennt das Gefühl, gegen eine unsichtbare Wand zu laufen. Ich habe den Eindruck, dass inzwischen mehr Anfragen geschrieben werden als Wohnungen vergeben werden, und dass viele Bewerberinnen und Bewerber nicht einmal eine Absage erhalten. Was auf den ersten Blick wie ein reines Zahlenproblem aussieht, hat allerdings eine soziale Seite, die selten offen angesprochen wird.",
+    "ar": "من يبحث اليوم عن شقة في مدينة ألمانية كبيرة يعرف الشعور بأنه يصطدم بحائط غير مرئي. عندي انطباع بأن الطلبات تُكتب اليوم أكثر مما تُوزع شقق، وأن كثيراً من المتقدمين لا يتلقون حتى رفضاً. لكن ما يبدو للوهلة الأولى مشكلة أرقام فقط له جانب اجتماعي لا يُذكر صراحة إلا نادراً."
+   },
+   {
+    "de": "Entscheidend ist häufig nicht nur das Einkommen, sondern auch der Eindruck, den ein Mensch am Telefon oder bei der Besichtigung hinterlässt. Wer gut Deutsch spricht und einen unbefristeten Arbeitsvertrag vorweisen kann, hat bessere Chancen - das ist nachvollziehbar, denn Vermieter wollen Sicherheit. Problematisch wird es, wenn daraus ein Muster wird: Wenn Familien mit ausländisch klingenden Namen systematisch übergangen werden, geht es nicht mehr um Risiko, sondern um Vorurteile.",
+    "ar": "الحاسم غالباً ليس الدخل وحده، بل الانطباع الذي يتركه الشخص على الهاتف أو في المعاينة. من يتحدث الألمانية جيداً ويستطيع تقديم عقد عمل دائم تكون فرصه أفضل، وهذا مفهوم لأن المؤجرين يريدون الأمان. المشكلة تبدأ حين يتحول ذلك إلى نمط: عندما تُتجاوز عائلات تحمل أسماء أجنبية بشكل منهجي، فلم يعد الأمر متعلقاً بالمخاطرة بل بالأحكام المسبقة."
+   },
+   {
+    "de": "Hinzu kommt der Druck, der von den Bewerbern selbst ausgeht. Viele schreiben inzwischen mehrere Anfragen pro Tag, richten ihre Unterlagen professionell her und sind bereit, bei der Miete Kompromisse zu machen, die sie sich eigentlich nicht leisten können. Wer sich eine solche Wohnung nimmt, obwohl ein Drittel des Einkommens dafür draufgeht, spart an anderer Stelle - häufig am Essen oder an der Freizeit.",
+    "ar": "يُضاف إلى ذلك الضغط الذي يخلقه المتقدمون أنفسهم. كثيرون يكتبون الآن عدة طلبات يومياً، ويرتبون أوراقهم باحترافية، ومستعدون لتقديم تنازلات في الإيجار لا يستطيعون تحملها فعلاً. ومن يأخذ شقة كهذه بينما يذهب ثلث دخله إلى الإيجار، يقتطع من مكان آخر، غالباً من الطعام أو من وقت الفراغ."
+   },
+   {
+    "de": "Was helfen würde, wäre weniger Bürokratie bei der Vergabe von Sozialwohnungen und mehr Transparenz bei der Auswahl. Solange jedoch Wohnungen als Ware behandelt werden und nicht als Infrastruktur, wird sich das Grundproblem nicht lösen lassen: In einer Stadt, die wächst, reicht der Wohnraum nicht für alle, die dort arbeiten.",
+    "ar": "ما سيساعد هو بيروقراطية أقل في توزيع الشقق الاجتماعية وشفافية أكبر في الاختيار. لكن ما دامت الشقق تُعامل كسلعة لا كبنية تحتية، فلن يُحل المشكل الأساسي: في مدينة تنمو، لا تكفي المساكن لكل من يعمل فيها."
+   },
+   {
+    "de": "Für den Einzelnen bleibt der Rat ernüchternd und praktisch zugleich: früh anfangen, Unterlagen vollständig vorbereiten, persönlich erscheinen und im Gespräch nicht nur die eigene Not beschreiben, sondern auch zeigen, dass man ein verlässlicher Mieter sein wird. Das ist keine Lösung des Problems - aber es ist das, was in einem ungleichen Markt noch am ehesten wirkt.",
+    "ar": "يبقى النصح للفرد مخيّباً وعملياً في الوقت نفسه: أن يبدأ مبكراً، ويجهّز أوراقه كاملة، ويحضر شخصياً، ولا يصف في الحديث حاجته فقط بل يُظهر أيضاً أنه سيكون مستأجراً موثوقاً. هذا ليس حلاً للمشكلة، لكنه ما يبقى فعّالاً أكثر من غيره في سوق غير متكافئ."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "die Anzeige",
+    "ar": "الإعلان",
+    "ex": "Auf eine Anzeige kommen viele Anfragen.",
+    "exAr": "على إعلان واحد تأتي طلبات كثيرة."
+   },
+   {
+    "de": "die Absage",
+    "ar": "الرفض",
+    "ex": "Viele erhalten nicht einmal eine Absage.",
+    "exAr": "كثيرون لا يتلقون حتى رفضاً."
+   },
+   {
+    "de": "die Besichtigung",
+    "ar": "المعاينة",
+    "ex": "Der Eindruck bei der Besichtigung zählt.",
+    "exAr": "الانطباع في المعاينة مهم."
+   },
+   {
+    "de": "unbefristet",
+    "ar": "غير محدد المدة",
+    "ex": "Ein unbefristeter Arbeitsvertrag hilft.",
+    "exAr": "عقد عمل غير محدد المدة يساعد."
+   },
+   {
+    "de": "nachvollziehbar",
+    "ar": "مفهوم، يمكن تبريره",
+    "ex": "Das ist nachvollziehbar.",
+    "exAr": "هذا مفهوم."
+   },
+   {
+    "de": "übergangen werden",
+    "ar": "يُتجاوز، يُهمَل",
+    "ex": "Familien werden systematisch übergangen.",
+    "exAr": "تُتجاوز العائلات بشكل منهجي."
+   },
+   {
+    "de": "das Vorurteil",
+    "ar": "الحكم المسبق",
+    "ex": "Dann geht es um Vorurteile.",
+    "exAr": "عندها يكون الأمر متعلقاً بالأحكام المسبقة."
+   },
+   {
+    "de": "der Kompromiss",
+    "ar": "التنازل، الحل الوسط",
+    "ex": "Viele machen Kompromisse bei der Miete.",
+    "exAr": "كثيرون يقدمون تنازلات في الإيجار."
+   },
+   {
+    "de": "die Sozialwohnung",
+    "ar": "الشقة الاجتماعية",
+    "ex": "Sozialwohnungen sind schwer zu bekommen.",
+    "exAr": "الشقق الاجتماعية صعب الحصول عليها."
+   },
+   {
+    "de": "der Mieter",
+    "ar": "المستأجر",
+    "ex": "Man muss zeigen, dass man ein verlässlicher Mieter ist.",
+    "exAr": "على المرء أن يُظهر أنه مستأجر موثوق."
+   },
+   {
+    "de": "ernüchternd",
+    "ar": "مخيّب للآمال",
+    "ex": "Der Rat bleibt ernüchternd.",
+    "exAr": "يبقى النصح مخيّباً."
+   }
+  ]
+ },
+ {
+  "id": "b2-weiterbildung-nach-der-arbeit",
+  "level": "B2",
+  "title_de": "Weiterbildung nach der Arbeit",
+  "title_ar": "التكوين المستمر بعد العمل",
+  "beats": [
+   {
+    "de": "Amir arbeitet seit vier Jahren in der Produktion eines mittelständischen Betriebs. Als seine Abteilung umgestellt wurde, hat er beschlossen, abends die Fachhochschulreife nachzuholen. Drei Abende pro Woche, jeweils von sechs bis neun, dazu Hausaufgaben am Wochenende.",
+    "ar": "يعمل أمير منذ أربع سنوات في الإنتاج في شركة متوسطة الحجم. عندما أُعيد تنظيم قسمه قرر أن يستكمل شهادة الدخول إلى الجامعة التطبيقية في المساء. ثلاثة أمسيات في الأسبوع من السادسة إلى التاسعة، إضافة إلى واجبات في نهاية الأسبوع."
+   },
+   {
+    "de": "Die ersten Monate waren die härtesten. Nach acht Stunden körperlicher Arbeit fällt es schwer, sich auf Algebra zu konzentrieren. Zwei Kollegen aus seinem Kurs haben nach sechs Wochen aufgehört. Amir hat weitergemacht, vor allem weil seine Frau ihn unterstützt hat: Sie hat an den Abenden das Essen und die Kinder übernommen.",
+    "ar": "كانت الأشهر الأولى الأصعب. بعد ثماني ساعات من العمل الجسدي يصعب التركيز على الجبر. اثنان من زملائه في الدورة توقفا بعد ستة أسابيع. واصل أمير، خصوصاً لأن زوجته دعمته: تولّت في تلك الأمسيات الطعام والأطفال."
+   },
+   {
+    "de": "Was ihm geholfen hat, war weniger Disziplin als Struktur. Er hat feste Lernzeiten im Kalender eingetragen, den Stoff in kleine Einheiten geteilt und sich mit einem Mitschüler verabredet, der ihn jede Woche nach dem Stand fragte. Außerdem hat er aufgehört, sich mit dem Tempo der Jüngeren zu vergleichen. Wer nur auf Motivation setzt, gibt nach einer schlechten Note auf; wer einen Plan hat, macht am nächsten Abend einfach weiter.",
+    "ar": "ما ساعده لم يكن الانضباط بل البنية. سجّل أوقات تعلم ثابتة في التقويم، وقسّم المادة إلى وحدات صغيرة، واتفق مع زميل في الدورة يسأله كل أسبوع عن تقدمه. كما توقف عن مقارنة سرعته بالأصغر سناً. من يعتمد على الحماس وحده يستسلم بعد علامة سيئة، ومن لديه خطة يواصل ببساطة في المساء التالي."
+   },
+   {
+    "de": "Der Betrieb hat die Kosten für die Prüfungsgebühren übernommen, allerdings erst nach einem Gespräch mit dem Vorgesetzten. Amir musste erklären, warum die Weiterbildung auch für die Firma sinnvoll ist - nicht nur für ihn. Wer das von Anfang an zeigen kann, hat bessere Chancen auf Unterstützung.",
+    "ar": "تكفّلت الشركة برسوم الامتحانات، لكن بعد حديث مع المسؤول المباشر. اضطر أمير إلى شرح لماذا يفيد التكوين الشركة أيضاً لا هو فقط. من يستطيع أن يُظهر ذلك من البداية تكون فرصه في الدعم أفضل."
+   },
+   {
+    "de": "Er ist noch nicht fertig. Die Prüfung im Frühjahr wird entscheiden, ob er studieren kann. Aber er sagt, die zwei Jahre hätten ihm schon jetzt etwas gebracht, das sich nicht in Noten messen lässt: Er versteht die Anleitungen auf der Arbeit schneller, und er traut sich eher, Fragen zu stellen.",
+    "ar": "لم ينتهِ بعد. امتحان الربيع سيحدد إن كان يستطيع الدراسة الجامعية. لكنه يقول إن السنتين أعطته حتى الآن شيئاً لا يُقاس بالعلامات: يفهم تعليمات العمل أسرع، ويجرؤ أكثر على طرح الأسئلة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "die Weiterbildung",
+    "ar": "التكوين المستمر",
+    "ex": "Er macht eine Weiterbildung.",
+    "exAr": "يتبع تكويناً مستمراً."
+   },
+   {
+    "de": "die Fachhochschulreife",
+    "ar": "شهادة الدخول إلى الجامعة التطبيقية",
+    "ex": "Er holt die Fachhochschulreife nach.",
+    "exAr": "يستكمل شهادة الدخول إلى الجامعة التطبيقية."
+   },
+   {
+    "de": "die Abteilung",
+    "ar": "القسم",
+    "ex": "Seine Abteilung wurde umgestellt.",
+    "exAr": "أُعيد تنظيم قسمه."
+   },
+   {
+    "de": "die Hausaufgabe",
+    "ar": "الواجب المنزلي",
+    "ex": "Dazu kommen Hausaufgaben am Wochenende.",
+    "exAr": "يُضاف إلى ذلك واجبات في نهاية الأسبوع."
+   },
+   {
+    "de": "sich konzentrieren",
+    "ar": "يركز",
+    "ex": "Es fällt schwer, sich zu konzentrieren.",
+    "exAr": "يصعب التركيز."
+   },
+   {
+    "de": "unterstützen",
+    "ar": "يدعم",
+    "ex": "Seine Frau hat ihn unterstützt.",
+    "exAr": "دعمته زوجته."
+   },
+   {
+    "de": "die Disziplin",
+    "ar": "الانضباط",
+    "ex": "Es lag nicht an der Disziplin.",
+    "exAr": "لم يكن الأمر متعلقاً بالانضباط."
+   },
+   {
+    "de": "die Prüfungsgebühr",
+    "ar": "رسم الامتحان",
+    "ex": "Der Betrieb übernimmt die Prüfungsgebühren.",
+    "exAr": "تتكفل الشركة برسوم الامتحان."
+   },
+   {
+    "de": "der Vorgesetzte",
+    "ar": "المسؤول المباشر",
+    "ex": "Er hat mit dem Vorgesetzten gesprochen.",
+    "exAr": "تحدث مع المسؤول المباشر."
+   },
+   {
+    "de": "sich trauen",
+    "ar": "يجرؤ",
+    "ex": "Er traut sich eher, Fragen zu stellen.",
+    "exAr": "يجرؤ أكثر على طرح الأسئلة."
+   }
+  ]
+ },
+ {
+  "id": "b2-sprache-und-herkunft",
+  "level": "B2",
+  "title_de": "Zwei Sprachen, ein Kopf",
+  "title_ar": "لغتان في رأس واحد",
+  "beats": [
+   {
+    "de": "Fatima spricht mit ihren Eltern Arabisch, mit ihren Kindern Deutsch und mit ihrer Schwester einen Mix aus beidem. Früher hat sie das als Zeichen von Faulheit empfunden, heute als etwas Normales. Wer zwischen zwei Sprachen lebt, wechselt nicht ständig die Persönlichkeit - aber manchmal wechselt man die Wörter, weil eines in der anderen Sprache fehlt.",
+    "ar": "تتحدث فاطمة مع والديها بالعربية، ومع أطفالها بالألمانية، ومع أختها بخليط من الاثنين. كانت ترى في ذلك قديماً علامة على الكسل، وتراه اليوم أمراً طبيعياً. من يعيش بين لغتين لا يغيّر شخصيته باستمرار، لكنه يغيّر الكلمات أحياناً لأن كلمة ما غائبة في اللغة الأخرى."
+   },
+   {
+    "de": "Was sie überrascht hat, ist die Bewertung von außen. Auf der Arbeit gilt ihr Deutsch als gut, solange sie über Sachthemen spricht. Sobald sie aber Gefühle ausdrücken will, merkt sie, dass ihr manche Nuancen fehlen - und dass Kollegen das anders beurteilen als sie selbst. Ein Akzent wird schnell als Unsicherheit gelesen, obwohl er meistens nur bedeutet, dass jemand mehr als eine Sprache spricht.",
+    "ar": "ما فاجأها هو تقييم الآخرين. في العمل تُعتبر ألمانيتها جيدة ما دامت تتحدث في مواضيع موضوعية. لكن حين تريد التعبير عن المشاعر تلاحظ أن بعض الفروق الدقيقة تنقصها، وأن الزملاء يحكمون على ذلك بشكل يختلف عن حكمها على نفسها. اللهجة تُقرأ سريعاً كعدم ثقة، مع أنها تعني في الغالب أن صاحبها يتحدث أكثر من لغة."
+   },
+   {
+    "de": "Mit ihren Kindern hat sie eine Regel aufgestellt: Zu Hause wird Arabisch gesprochen, Deutsch kommt aus Schule und Freunden. Nicht aus Prinzip, sondern weil sie will, dass die Kinder mit den Großeltern sprechen können, ohne dass jemand übersetzt. Bisher funktioniert es, allerdings mit täglichen Verhandlungen.",
+    "ar": "وضعت مع أطفالها قاعدة: في البيت تُتحدث العربية، والألمانية تأتي من المدرسة والأصدقاء. ليس مبدئياً، بل لأنها تريد أن يستطيع الأطفال الحديث مع الأجداد دون مترجم. الأمر يعمل حتى الآن، لكن مع مفاوضات يومية."
+   },
+   {
+    "de": "Ihr Mann sieht das anders. Er findet, man sollte die Kinder nicht zwingen, und verweist darauf, dass die Schule ohnehin den größten Teil des Tages bestimmt. Der Streit ist nicht gelöst, aber sie haben sich darauf geeinigt, dass die Entscheidung nicht an einem Abend fallen muss.",
+    "ar": "زوجها يرى الأمر بشكل مختلف. يرى أنه لا يجب إجبار الأطفال، ويشير إلى أن المدرسة تحدد أكبر جزء من اليوم أصلاً. الخلاف لم يُحل، لكنهما اتفقا على أن القرار لا يجب أن يُتخذ في مساء واحد."
+   },
+   {
+    "de": "Für Fatima ist die Frage am Ende keine sprachliche, sondern eine praktische: Welche Sprache öffnet ihren Kindern später mehr Türen? Sie hat die Antwort nicht, und sie misstraut jedem, der behauptet, sie zu haben.",
+    "ar": "ترى فاطمة أن السؤال في النهاية ليس لغوياً بل عملياً: أي لغة ستفتح لأطفالها أبواباً أكثر لاحقاً؟ لا تملك الجواب، وترتاب في كل من يدّعي أنه يملكه."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "empfinden",
+    "ar": "يشعر، يعتبر",
+    "ex": "Früher hat sie das als Faulheit empfunden.",
+    "exAr": "كانت ترى ذلك قديماً كسلاً."
+   },
+   {
+    "de": "wechseln",
+    "ar": "يبدّل، ينتقل بين",
+    "ex": "Sie wechselt ständig die Wörter.",
+    "exAr": "تبدّل الكلمات باستمرار."
+   },
+   {
+    "de": "die Bewertung",
+    "ar": "التقييم",
+    "ex": "Die Bewertung von außen überrascht sie.",
+    "exAr": "تقييم الآخرين يفاجئها."
+   },
+   {
+    "de": "die Nuance",
+    "ar": "الفارق الدقيق",
+    "ex": "Ihr fehlen manche Nuancen.",
+    "exAr": "تنقصها بعض الفروق الدقيقة."
+   },
+   {
+    "de": "der Akzent",
+    "ar": "اللهجة",
+    "ex": "Ein Akzent wird oft falsch gelesen.",
+    "exAr": "اللهجة تُقرأ غالباً بشكل خاطئ."
+   },
+   {
+    "de": "die Unsicherheit",
+    "ar": "عدم الثقة",
+    "ex": "Ein Akzent gilt als Unsicherheit.",
+    "exAr": "اللهجة تُعتبر عدم ثقة."
+   },
+   {
+    "de": "aufstellen",
+    "ar": "يضع، يسنّ",
+    "ex": "Sie hat eine Regel aufgestellt.",
+    "exAr": "وضعت قاعدة."
+   },
+   {
+    "de": "übersetzen",
+    "ar": "يترجم",
+    "ex": "Die Kinder sollen ohne Übersetzer sprechen.",
+    "exAr": "يجب أن يتحدث الأطفال دون مترجم."
+   },
+   {
+    "de": "zwingen",
+    "ar": "يُجبر",
+    "ex": "Man sollte die Kinder nicht zwingen.",
+    "exAr": "لا يجب إجبار الأطفال."
+   },
+   {
+    "de": "sich einigen",
+    "ar": "يتفق",
+    "ex": "Sie haben sich geeinigt.",
+    "exAr": "اتفقا."
+   },
+   {
+    "de": "misstrauen",
+    "ar": "يرتاب في",
+    "ex": "Sie misstraut jedem, der die Antwort zu haben behauptet.",
+    "exAr": "ترتاب في كل من يدّعي أنه يملك الجواب."
+   }
+  ]
+ },
+ {
+  "id": "b2-pfand-und-mehrweg",
+  "level": "B2",
+  "title_de": "Pfand, Müll und die Logik des Systems",
+  "title_ar": "الرهن والنفايات ومنطق النظام",
+  "beats": [
+   {
+    "de": "Wer neu in Deutschland ist, stößt beim Einkaufen auf ein System, das sich erst nach einigen Wochen erschließt. Auf Flaschen und Dosen wird ein Pfand erhoben, das man beim Zurückbringen wiederbekommt. Das klingt einfach, ist aber an Regeln gebunden: Nicht jede Flasche hat Pfand, und nicht jedes Geschäft nimmt jede Flasche zurück.",
+    "ar": "من هو جديد في ألمانيا يصطدم عند التسوق بنظام لا يتضح إلا بعد أسابيع. على القوارير والعلب مبلغ رهن يُسترجع عند إعادتها. يبدو الأمر بسيطاً لكنه مرتبط بقواعد: ليست كل قارورة عليها رهن، وليس كل متجر يقبل كل قارورة."
+   },
+   {
+    "de": "Der Gedanke dahinter ist bestechend: Wer die Verpackung zurückbringt, bekommt sein Geld zurück, und der Wertstoff bleibt im Kreislauf. In der Praxis führt das zu einem Nebeneffekt, den viele Besucher bemerken: Flaschen, die niemand zurückbringt, verschwinden trotzdem schnell aus der Öffentlichkeit. Menschen sammeln sie ein, weil sich das lohnt - ein System, das ohne Sammelprämie funktioniert, aber auch ohne Kontrolle.",
+    "ar": "الفكرة وراءه جذابة: من يعيد العبوة يستعيد ماله، وتبقى المادة في الدورة. عملياً يؤدي ذلك إلى أثر جانبي يلاحظه كثير من الزوار: القوارير التي لا يعيدها أحد تختفي مع ذلك سريعاً من الأماكن العامة. أناس يجمعونها لأن ذلك مربح، نظام يعمل دون مكافأة تجميع، لكنه يعمل أيضاً دون رقابة."
+   },
+   {
+    "de": "Schwieriger ist der Rest des Mülls. Die Trennung in Papier, Verpackung, Glas und Restmüll ist in jeder Kommune ein wenig anders, und wer aus einer Stadt in eine andere zieht, muss sich neu informieren. Fehler werden selten bestraft, aber sie kosten Geld: Eine falsch befüllte Tonne kann je nach Kommune dazu führen, dass die ganze Ladung nicht abgeholt wird.",
+    "ar": "أصعب من ذلك بقية النفايات. الفصل بين الورق والتغليف والزجاج والنفايات المتبقية يختلف قليلاً بين بلدية وأخرى، ومن ينتقل من مدينة إلى أخرى عليه أن يستعلم من جديد. الأخطاء نادراً ما تُعاقب لكنها تكلف مالاً: حاوية مملوءة بشكل خاطئ قد تؤدي، بحسب البلدية، إلى عدم رفع الحمولة كلها."
+   },
+   {
+    "de": "Was vielen zu denken gibt, ist die Menge an Verpackung, die überhaupt entsteht. Einzelne Gurken in Folie, drei Sorten Tomaten in einer Schale, Kaffee in einer Dose innerhalb eines Kartons: Der Verbraucher zahlt das mit, ohne dass es ihm bewusst ist. Mehrwegflaschen sind eine Antwort darauf, aber nur, wenn sie oft genug zurückkommen.",
+    "ar": "ما يقلق كثيرين هو كمية التغليف التي تُنتج أصلاً. خيار واحد في غلاف، وثلاثة أنواع من الطماطم في علبة، وقهوة في علبة داخل كرتون: المستهلك يدفع ذلك دون أن ينتبه. القوارير القابلة لإعادة الاستخدام جواب على ذلك، لكن فقط إن عادت مرات كافية."
+   },
+   {
+    "de": "Ein System, das auf Eigenverantwortung setzt, verlangt Geduld von denen, die neu darin sind. Es erklärt sich nicht von selbst, und die Informationen sind über mehrere Seiten verteilt. Wer erklären kann, wie es funktioniert, leistet mehr als der, der über die Regel lästert.",
+    "ar": "نظام يعتمد على المسؤولية الفردية يطلب صبراً من الوافدين الجدد إليه. فهو لا يشرح نفسه بنفسه، والمعلومات موزعة على عدة صفحات. من يستطيع شرح كيف يعمل يفعل أكثر ممن يشتكي من القاعدة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "das Pfand",
+    "ar": "الرهن (مبلغ يُسترجع)",
+    "ex": "Auf Flaschen wird ein Pfand erhoben.",
+    "exAr": "على القوارير مبلغ رهن."
+   },
+   {
+    "de": "zurückbringen",
+    "ar": "يعيد",
+    "ex": "Man bekommt das Pfand beim Zurückbringen.",
+    "exAr": "يُسترجع الرهن عند الإعادة."
+   },
+   {
+    "de": "bestechend",
+    "ar": "جذاب، مقنع",
+    "ex": "Der Gedanke ist bestechend.",
+    "exAr": "الفكرة جذابة."
+   },
+   {
+    "de": "der Wertstoff",
+    "ar": "المادة القابلة للتدوير",
+    "ex": "Der Wertstoff bleibt im Kreislauf.",
+    "exAr": "تبقى المادة في الدورة."
+   },
+   {
+    "de": "einsammeln",
+    "ar": "يجمع",
+    "ex": "Menschen sammeln die Flaschen ein.",
+    "exAr": "أناس يجمعون القوارير."
+   },
+   {
+    "de": "die Tonne",
+    "ar": "الحاوية (القمامة)",
+    "ex": "Eine falsch befüllte Tonne wird nicht geleert.",
+    "exAr": "الحاوية المملوءة خطأً لا تُفرَّغ."
+   },
+   {
+    "de": "befüllen",
+    "ar": "يملأ",
+    "ex": "Die Tonne war falsch befüllt.",
+    "exAr": "كانت الحاوية مملوءة بشكل خاطئ."
+   },
+   {
+    "de": "die Kommune",
+    "ar": "البلدية",
+    "ex": "Jede Kommune regelt das anders.",
+    "exAr": "كل بلدية تنظم ذلك بشكل مختلف."
+   },
+   {
+    "de": "der Verbraucher",
+    "ar": "المستهلك",
+    "ex": "Der Verbraucher zahlt die Verpackung mit.",
+    "exAr": "المستهلك يدفع التغليف مع الثمن."
+   },
+   {
+    "de": "die Eigenverantwortung",
+    "ar": "المسؤولية الفردية",
+    "ex": "Das System setzt auf Eigenverantwortung.",
+    "exAr": "النظام يعتمد على المسؤولية الفردية."
+   }
+  ]
+ }
+]
