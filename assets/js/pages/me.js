@@ -1,5 +1,5 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
-  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN} from '../core.js';
+  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP} from '../core.js';
 import {nextLesson} from './learn.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
@@ -24,7 +24,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
   const itemsToday=(store.s.days[t]||{}).items||0;
   const days=Array.from({length:56},(_,i)=>addDays(i-55));
   const cell=d=>{const e=store.s.days[d]||{};const m=e.m||0;const lvl=m>=goal?3:m>=goal/2?2:m>0?1:0;
-    return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${d} · ${Math.round(m)} ${arN(Math.round(m),'minute')}${e.lessons?` · ${e.lessons} ${arN(e.lessons,'lesson')}`:''}"></i>`};
+    return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${d} · ${arNP(Math.round(m),'minute')}${e.lessons?` · ${e.lessons} ${arN(e.lessons,'lesson')}`:''}"></i>`};
   const tasks=[
     {href:`#/lesson/${(lastLes&&!doneToday?lastLes.lesson.id:nextLes.lesson.id)}`,
      label:lastLes&&!doneToday?'كمّل الدرس الذي بدأته':'الدرس التالي',
@@ -243,7 +243,7 @@ export async function progressPage(){
       if(ring){ring.querySelector('b').innerHTML=`${todayMin}<span>/${g}</span>`;
         ring.style.setProperty('--p',Math.min(100,Math.round(todayMin/g*100)));}
       el.querySelectorAll('[data-goal]').forEach(x=>x.classList.toggle('chip-gold',Number(x.dataset.goal)===g));
-      toast(`هدف اليوم: ${g} ${arN(g,'minute')}`);
+      toast(`هدف اليوم: ${arNP(g,'minute')}`);
     }));
   }};
 }
@@ -275,7 +275,7 @@ export async function planPage(){
     <form class="card card-pad" id="planForm">
       <label class="field"><span>اسمك (اختياري)</span><input class="input" name="name" value="${esc(p.name||'')}" placeholder="مثلاً يوسف"></label>
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:.7rem">
-        <label class="field"><span>دقائق في اليوم</span><select class="input" name="minutes">${[10,15,20,30,45,60].map(m=>`<option value="${m}" ${p.minutes==m?'selected':''}>${m} ${arN(m,'minute')}</option>`).join('')}</select></label>
+        <label class="field"><span>دقائق في اليوم</span><select class="input" name="minutes">${[10,15,20,30,45,60].map(m=>`<option value="${m}" ${p.minutes==m?'selected':''}>${arNP(m,'minute')}</option>`).join('')}</select></label>
         <label class="field"><span>أيام في الأسبوع</span><select class="input" name="days">${[2,3,4,5,6,7].map(d=>`<option value="${d}" ${p.days==d?'selected':''}>${d} أيام</option>`).join('')}</select></label>
       </div>
       <label class="field"><span>تاريخ الهدف (امتحان ولا سفر)</span><input class="input" type="date" name="target" value="${p.targetDate||''}"></label>

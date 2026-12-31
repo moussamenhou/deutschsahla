@@ -3,9 +3,13 @@
    ========================================================================== */
 
 /* ---------- top bar ---------- */
-.topbar{position:sticky;top:0;z-index:120;background:color-mix(in srgb,var(--paper) 90%,transparent);
+/* the top bar is its own surface, opaque, so every colour on it is measured against a
+   known value: XP chip 6.45:1, «0/9» counter 5.67:1, wordmark 17.35:1 in light;
+   10.53 / 7.51 / 16.1 in dark. A translucent bar changed the real background with
+   whatever scrolled under it, and a contrast check could only read it as black. */
+.topbar{position:sticky;top:0;z-index:120;background:var(--bar-surface);
   backdrop-filter:blur(14px) saturate(1.1);border-bottom:1px solid var(--line-2);transition:border-color .3s,background .3s}
-.topbar.is-scrolled{border-bottom-color:var(--line);background:color-mix(in srgb,var(--paper) 96%,transparent)}
+.topbar.is-scrolled{border-bottom-color:var(--line);background:var(--bar-surface)}
 .topbar-in{max-width:var(--max);margin-inline:auto;padding:.5rem var(--pad);display:flex;align-items:center;gap:.7rem;min-height:var(--bar)}
 .brand{display:flex;align-items:center;gap:.6rem;font-family:var(--f-disp);font-weight:800;font-size:1.1rem;letter-spacing:0;line-height:1}
 .brand svg{width:26px;height:26px;flex:none}
@@ -132,9 +136,12 @@ html[data-theme="dark"] .lesson-row a.go{color:var(--gold-2)}
 /* ==========================================================================
    LESSON — the reading surface
    ========================================================================== */
-.lesson-top{position:sticky;top:var(--bar);z-index:100;background:color-mix(in srgb,var(--paper) 94%,transparent);
+.lesson-top{position:sticky;top:var(--bar);z-index:100;background:var(--bar-surface);
   backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .lesson-top .wrap{display:flex;align-items:center;gap:.9rem;min-height:52px;padding-block:.4rem}
+/* every text colour in the lesson strip is set against --bar-surface, never the paper */
+.lesson-top #lcount{color:var(--muted)}
+.lesson-top .brand small{color:var(--muted)}
 .lesson-top .bar{flex:1;max-width:320px}
 @media(min-width:760px){.lesson-top .bar{margin-inline-start:auto}}
 .lesson-top .lt-meta{display:none;flex-direction:column;gap:1px;min-width:0}

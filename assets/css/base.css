@@ -18,6 +18,9 @@
   --gold-text:#6E4F08;
   /* light surfaces */
   --paper:#FAF8F2;
+  /* the lesson's sticky top bar is its own surface: a translucent strip takes whatever
+     is behind it, so text tuned for the paper lands on something slightly different */
+  --bar-surface:#FAF8F2;
   --paper-2:#F3EFE5;
   --card:#FFFFFF;
   --ink:#0B1424;
@@ -58,6 +61,7 @@
 
 html[data-theme="dark"]{
   --paper:#070E1C;
+  --bar-surface:#0A1425;
   --paper-2:#0A1425;
   --card:#0C1729;
   --ink:#F3F5FA;

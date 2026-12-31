@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store, arN, grp} from '../core.js';
+import {ICON,esc,mix,store, arN, arNP, grp} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
@@ -78,7 +78,7 @@ export default async function home(){
     <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
       <div class="dp-top">
         <div class="t">الوحدة 1 · الدرس 1<span>${esc(mod.titleDe||'A1')}</span></div>
-        <span class="chip">${les.minutes} ${arN(les.minutes,'minute')}</span>
+        <span class="chip">${arNP(les.minutes,'minute')}</span>
       </div>
       <div class="dp-sentence">
         <div class="say">

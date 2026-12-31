@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN, arNP} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -105,7 +105,7 @@ export async function examIndex(){
           </div>
           <p class="small" style="margin:.2rem 0 0;max-width:66ch">${mix(esc(x.desc))}</p>
           <div class="exam-meta">
-            <span class="chip">${x.duration} ${arN(x.duration,'minute')}</span>
+            <span class="chip">${arNP(x.duration,'minute')}</span>
             <span class="chip">${x.items} ${arN(x.items,'question')} موضوعي</span>
             ${x.total?`<span class="chip">${x.total} ${arN(x.total,'point')} · النجاح ${x.pass}</span>`:''}
           </div>
@@ -217,7 +217,7 @@ function mountExam(el,ex,run){
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} ${arN(p.points,'point')}</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${p.minutes} ${arN(p.minutes,'minute')} لهذا الجزء`:''}</p>`;
+      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${arNP(p.minutes,'minute')} لهذا الجزء`:''}</p>`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
     }

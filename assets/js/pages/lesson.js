@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm, arN} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm, arN, arNGen, arNP} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -110,7 +110,7 @@ export default async function lessonPage(idIn){
         <h1 class="lesson-h1">${esc(les.title)}</h1>
         <div class="lesson-de"><span class="de" style="display:inline">${esc(les.de)}</span></div>
         <div class="lesson-facts">
-          <span>${les.minutes} ${arN(les.minutes,'minute')}</span><span class="dot"></span>
+          <span>${arNP(les.minutes,'minute')}</span><span class="dot"></span>
           <span>${les.vocab.length} ${arN(les.vocab.length,'word')}</span><span class="dot"></span>
           <span>${total} ${arN(total,'exercise')}</span>
           ${done?`<span class="chip chip-ok">✓ مكتمل — أعد من حيث تشاء</span>`:''}
@@ -370,7 +370,7 @@ function mountLesson(el,les,total,next){
     box.innerHTML=`<div class="callout">
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div><div class="h4" style="color:#F8F6EF">${perfect?'درس كامل بلا غلطة':(pct>=80?'جيد جداً!':'مكتمل، لكنك ما زلت تحتاج تمريناً')}</div>
-        <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}% على ${n} ${arN(n,'exercise')} أجبت عنها). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
+        <p style="margin:.2rem 0 0">${state.correct} من ${total} صحيح (${pct}% على ${n} ${arNGen(n,'exercise')} أجبت عنها). ${pct<80?'أعد التمارين التي أخطأت فيها، أو استعمل البطاقات على الكلمات الجديدة.':'انتقل إلى الدرس التالي، أو راجع البطاقات.'}</p></div>
         <div class="row" style="gap:.4rem">
           ${next?`<a class="btn btn-primary btn-sm" href="#/lesson/${next.lesson.id}">الدرس الجاي</a>`:''}
           <a class="btn btn-ghost btn-sm" href="#/cards" style="color:#F7F4EC;border-color:rgba(247,244,236,.3)">البطاقات</a>

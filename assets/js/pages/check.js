@@ -1,7 +1,7 @@
 /* Almaniti — English A1 check (تقييم)
    A short skills check, not a telc-style exam: no timer, no pass mark,
    immediate feedback, and a self-check for writing and speaking. */
-import {ICON,esc,store,toast,addXp,todayStr, arN} from '../core.js';
+import {ICON,esc,store,toast,addXp,todayStr, arN, arNP} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -19,7 +19,7 @@ export async function checkPage(){
       <p class="lead" style="margin:0">${esc(c.desc)}</p>
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip">${c.parts.length} أجزاء</span>
-        <span class="chip">~${c.duration} ${arN(c.duration,'minute')}</span>
+        <span class="chip">~${arNP(c.duration,'minute')}</span>
         <span class="chip chip-gold">بلا مؤقت وبلا نجاح ورسوب</span>
         ${rec?`<span class="chip chip-ok">آخر نتيجة ${rec.pct}% · ${esc(rec.at)}</span>`:''}
       </div>

@@ -1,6 +1,6 @@
 /* Almaniti — reading lab: the site's own story texts, read paragraph by
    paragraph, with the Arabic translation opened one paragraph at a time. */
-import {ICON,esc,store,audioUrl,arCount, arN, grp} from '../core.js';
+import {ICON,esc,store,audioUrl,arCount, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -51,7 +51,7 @@ export async function readShelf(){
           <div class="row-between"><span class="row" style="gap:.3rem;flex-wrap:wrap"><span class="chip">${esc(f.level||'')}</span><span class="chip">${f.kind==='text'?'نص مكتوب':'قصة'}</span></span>${t.done?`<span class="chip chip-ok">قُرئ${t.score!=null?` · ${t.score}/${t.total}`:''}</span>`:''}</div>
           <div class="h4" style="margin:.5rem 0 .2rem">${esc(f.title_ar||f.id)}</div>
           <div class="tiny de" dir="ltr">${esc(f.title_de||'')}</div>
-          <div class="tiny" style="margin-top:.45rem">${w} ${arN(w,'word')} · ${mins(w)} ${arN(mins(w),'minute')} · ${(f.vocab||[]).length} ${arCount((f.vocab||[]).length,{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'})}</div>
+          <div class="tiny" style="margin-top:.45rem">${w} ${arN(w,'word')} · ${arNP(mins(w),'minute')} · ${(f.vocab||[]).length} ${arCount((f.vocab||[]).length,{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'})}</div>
         </a>`;}).join('')}
     </div>
     <p class="tiny" style="margin-top:var(--sp-5)">لا نص هنا ورقة امتحان، ولا واحد منها منقول من كتاب. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
@@ -77,7 +77,7 @@ export async function readText(id){
   const html=shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/read">القراءة</a><span class="sep">/</span><span>${esc(f.title_ar||f.id)}</span></div>
     <div class="page-head">
-      <div class="kicker">${esc(f.level||'')} · ${w} ${arN(w,'word')} · ${mins(w)} ${arN(mins(w),'minute')}</div>
+      <div class="kicker">${esc(f.level||'')} · ${w} ${arN(w,'word')} · ${arNP(mins(w),'minute')}</div>
       <h1 class="h2">${esc(f.title_ar||f.id)}</h1>
       <p class="small de" dir="ltr" style="margin:0">${esc(f.title_de||'')}</p>
     </div>

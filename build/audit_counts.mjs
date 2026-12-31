@@ -7,6 +7,9 @@
      2. a doubled tanwin («اًاً»),
      3. a count noun with a pronoun suffix («ةها»، «ةه») — the suffix belongs to
         the noun, not to the counting form,
+     5. the dual: a count of 2 before a noun in the nominative dual («2 تمرينان»).
+        After a preposition the dual is genitive — «على 2 تمرينين». Render it with
+        arNGen() from core.js, never arN().
      4. two digit groups separated by a plain space inside an RTL line. A space is
         a bidi boundary: «1 307» can render as «307 1». Use the dot. A letter
         before the group is fine (A1 243 is a level code and a count, not one
@@ -46,7 +49,7 @@ try {
           const FEW=new RegExp(FEWs), MANY=new RegExp(MANYs);
           const t=document.body.innerText;
           const out=[];
-          for(const pat of [/اًاً/g,/ةها/g,/ةه\b/g,/(?<![\w.])\d{1,3} \d{3}(?![\d])/g]){
+          for(const pat of [/اًاً/g,/ةها/g,/ةه\b/g,/(?<![\w.])\d{1,3} \d{3}(?![\d])/g,/(?<![\w.])[2٢]\s+[\u0600-\u06FF]{2,}ان(?![\u0600-\u06FF])/g]){
             let m; while((m=pat.exec(t))) out.push({kind:'pattern',hit:m[0],ctx:t.slice(Math.max(0,m.index-25),m.index+15).replace(/\s+/g,' ')});
           }
           for(const d of DARIJA){
@@ -58,6 +61,7 @@ try {
           while((m=re.exec(t))){
             const n=+m[1], wd=m[2];
             const ok=(n===1&&MANY.test(wd))||(n>=3&&n<=10&&FEW.test(wd))||(n>=11&&MANY.test(wd));
+            /* n===2 has no many-form: the dual is «تمرينان»/«تمرينين», so any 2+many-form is a finding */
             if(!ok) out.push({kind:'form',hit:m[0],ctx:t.slice(Math.max(0,m.index-25),m.index+20).replace(/\s+/g,' ')});
           }
           return out;
