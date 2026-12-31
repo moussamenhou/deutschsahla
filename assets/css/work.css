@@ -1,0 +1,77 @@
+/* Almaniti — «العمل وألمانيا». Styles for the work section only: news items,
+   stories, the firm list, the tables of facts and the local review box.
+   Everything here reads the same tokens as the rest of the app (base.css), so a
+   theme change moves it too. No layout of another section is touched. */
+.wk-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-2);margin-top:var(--sp-5)}
+@media(max-width:560px){
+  .wk-strip .stat{padding:var(--sp-3) var(--sp-2)}
+  .wk-strip .stat b{font-size:1.02rem}
+  .wk-strip .stat .sub{font-size:.62rem;line-height:1.5}
+}
+.wk-fine{font-size:.72rem;line-height:1.7;color:var(--muted);margin:var(--sp-2) 0 var(--sp-5)}
+
+.wk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3);margin:var(--sp-4) 0 var(--sp-6)}
+@media(max-width:420px){.wk-grid{grid-template-columns:1fr}}
+.wk-card{display:flex;flex-direction:column;gap:.2rem;padding:var(--sp-4);border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);text-decoration:none;color:var(--ink);position:relative;transition:border-color .18s var(--ease),transform .18s var(--ease)}
+.wk-card:hover,.wk-card:focus-visible{border-color:var(--gold);transform:translateY(-1px)}
+.wk-card b{font-family:var(--f-disp);font-weight:700;font-size:1rem}
+.wk-card span{font-size:.8rem;line-height:1.6;color:var(--muted)}
+
+.wk-sec{margin:var(--sp-6) 0}
+.wk-sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3);flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:var(--sp-2);margin-bottom:var(--sp-3)}
+.wk-count{font-size:.72rem;color:var(--muted);white-space:nowrap}
+.wk-list{display:flex;flex-direction:column;gap:var(--sp-3)}
+.wk-item{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);padding:var(--sp-4)}
+.wk-item p{margin:.35rem 0 0;font-size:.9rem;line-height:1.85;color:var(--ink-2)}
+.wk-meta{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:.45rem}
+.wk-meta time{font-size:.72rem;color:var(--muted)}
+.wk-tag{display:inline-block;font-size:.66rem;font-weight:700;padding:.1rem .5rem;border-radius:var(--r-pill);background:var(--navy-800);color:#E8EEF9;letter-spacing:.02em}
+.wk-tag-gold{background:var(--gold-soft);color:var(--gold-ink)}
+.wk-h{font-family:var(--f-disp);font-weight:700;font-size:1.02rem;line-height:1.5;margin:0}
+.wk-where{font-size:.8rem;color:var(--muted);margin:.2rem 0 0}
+.wk-src{font-size:.7rem;color:var(--muted);margin-top:.6rem;line-height:1.7}
+.wk-src a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+.wk-src a:hover{color:var(--gold-ink)}
+
+.wk-box{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);padding:var(--sp-4);margin:var(--sp-4) 0}
+.wk-box .h4{margin:0 0 var(--sp-2)}
+.wk-box p{margin:.4rem 0;font-size:.9rem;line-height:1.9;color:var(--ink-2)}
+.wk-ul{margin:.4rem 0;padding-inline-start:1.15rem;font-size:.9rem;line-height:1.9;color:var(--ink-2);list-style:disc outside}
+.wk-ul li::marker{color:var(--gold)}
+.wk-ul li{margin:.3rem 0}
+.wk-inline-src{font-size:.68rem;color:var(--muted);white-space:nowrap}
+.wk-warn{border:1px solid var(--line-2);border-inline-start:3px solid var(--gold);border-radius:var(--r-md);background:var(--paper-2);padding:var(--sp-4);margin:var(--sp-4) 0}
+.wk-warn .h4{margin:0 0 var(--sp-2)}
+.wk-warn p{font-size:.88rem;line-height:1.85;margin:.35rem 0;color:var(--ink-2)}
+.wk-note{border:1px solid var(--line-2);border-radius:var(--r-lg);background:var(--gold-soft);color:var(--ink);padding:var(--sp-4);font-size:.85rem;line-height:1.9;margin:var(--sp-4) 0}
+.wk-method{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp-4)}
+
+.wk-table{display:flex;flex-direction:column;margin:.5rem 0;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.wk-table>div{display:flex;justify-content:space-between;gap:var(--sp-3);padding:.5rem .7rem;font-size:.84rem;border-bottom:1px solid var(--line)}
+.wk-table>div:last-child{border-bottom:0}
+.wk-table>div:nth-child(even){background:var(--paper-2)}
+.wk-table b{font-variant-numeric:tabular-nums;white-space:nowrap;unicode-bidi:isolate}
+
+.wk-firms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2);margin-top:.5rem}
+@media(max-width:420px){.wk-firms{grid-template-columns:1fr}}
+.wk-firm{display:flex;flex-direction:column;padding:.6rem .8rem;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--ink);background:var(--paper)}
+.wk-firm:hover{border-color:var(--gold)}
+.wk-firm b{font-size:.86rem;font-weight:700}
+.wk-firm span{font-size:.72rem;color:var(--muted)}
+
+.wk-form{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);padding:var(--sp-4);display:flex;flex-direction:column;gap:var(--sp-3)}
+.wk-form label{display:flex;flex-direction:column;gap:.3rem;font-size:.78rem;color:var(--muted);font-weight:600}
+.wk-form input,.wk-form select,.wk-form textarea{font:inherit;font-size:.9rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:.55rem .7rem;width:100%}
+.wk-form textarea{resize:vertical;min-height:110px;line-height:1.7}
+.wk-form input:focus,.wk-form select:focus,.wk-form textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.wk-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-3)}
+@media(max-width:420px){.wk-row{grid-template-columns:1fr}}
+.wk-actions{display:flex;gap:var(--sp-2);flex-wrap:wrap}
+.wk-rev{border:1px solid var(--line);border-radius:var(--r-md);background:var(--card);padding:var(--sp-3);margin-bottom:var(--sp-2)}
+.wk-rev p{margin:.3rem 0 0;font-size:.88rem;line-height:1.8;color:var(--ink-2);white-space:pre-wrap}
+.wk-rev-head{display:flex;align-items:center;gap:.4rem;font-size:.82rem;flex-wrap:wrap}
+.wk-rev-head span{color:var(--muted);font-size:.74rem}
+.wk-del{margin-inline-start:auto;border:0;background:transparent;color:var(--muted);cursor:pointer;padding:.2rem;display:flex;border-radius:var(--r-sm)}
+.wk-del:hover{color:var(--err)}
+.wk-del svg{width:14px;height:14px}
+.wk-empty{padding:var(--sp-3) 0}

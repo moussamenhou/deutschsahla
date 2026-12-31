@@ -71,6 +71,18 @@ export const reading=()=>getJSON('data/reading.json');
 export const writing=()=>getJSON('data/writing.json');
 export const site=()=>getJSON(root()+'site.json');
 export const check=()=>getJSON(root()+'check.json');
+/* the work-and-Germany section: news, stories and the firm list, each item carrying
+   its own source and date. It is content, not user progress, so it is fetched like
+   the reading texts. The section is written once, in Arabic, and the English and
+   French sites read the German site's copy instead of carrying a second one that
+   would drift: a 404 there is a wrong path, not a missing section. */
+export const work=async()=>{
+  try{return await getJSON(root()+'work.json');}
+  catch(e){
+    if(getSite())return getJSON('../de/data/work.json');
+    throw e;
+  }
+};
 
 export async function allLessons(level){
   const c=await course();const out=[];

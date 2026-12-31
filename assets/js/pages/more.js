@@ -25,6 +25,14 @@ const GROUPS=[
     {href:'#/plan',label:'خطة الدراسة',icon:'target',note:'تقسيم الدروس على وقتك'},
     {href:'#/placement',label:'اختبار المستوى',icon:'exam',note:'من أين تبدأ'}
   ]},
+  {title:'العمل وألمانيا',items:[
+    {href:'#/work',label:'قسم العمل وألمانيا',icon:'target',note:'أخبار سوق العمل والتدريب، وقصص حقيقية بمصادرها'},
+    {href:'#/work/ausbildung',label:'التدريب المهني',icon:'book',note:'Ausbildung: الشروط، الأجر، والفيزا'},
+    {href:'#/work/wege',label:'طرق الوصول',icon:'exam',note:'Chancenkarte، فيزا التدريب، والاعتراف بالشهادة'},
+    {href:'#/work/firmen',label:'المشغلون',icon:'chart',note:'من كيوظف، والقنوات الرسمية'},
+    {href:'#/work/leben',label:'أحوال ألمانيا',icon:'home',note:'الأجر، الاقتطاعات، السكن، والعطلة'},
+    {href:'#/work/araa2',label:'آراء الزوار',icon:'pen',note:'اكتب تجربتك، محفوظة عندك وحدك'}
+  ]},
   {title:'عن المنصة',items:[
     {href:'#/premium',label:'الدعم والشكر',icon:'star',note:'الموقع مجاني، والدعم اختياري'},
     {href:'#/download',label:'ثبّت التطبيق',icon:'download',note:'أيقونة على الشاشة الرئيسية، وتفتح بلا إنترنت لما فتحته'},
