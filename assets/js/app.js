@@ -18,6 +18,7 @@ import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} fr
 import {readShelf,readText} from './pages/read.js';
 import {writeShelf} from './pages/write.js';
 import {morePage} from './pages/more.js';
+import {contactPage} from './pages/contact.js';
 import {workHub,workAusbildung,workWege,workFirmen,workLeben,workAraa2} from './pages/work.js';
 import {downloadPage} from './pages/download.js';
 import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
@@ -89,6 +90,7 @@ const routes=[
   [/^\/read\/([a-z0-9-]+)\/?$/,readText],
   [/^\/write\/?$/,writeShelf],
   [/^\/more\/?$/,morePage],
+  [/^\/contact\/?$/,contactPage],
   [/^\/download\/?$/,downloadPage],
   [/^\/stories\/?$/,storiesShelf],
   [/^\/stories\/([a-z0-9-]+)\/?$/,storyPage],

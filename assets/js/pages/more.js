@@ -34,6 +34,7 @@ const GROUPS=[
     {href:'#/work/araa2',label:'آراء الزوار',icon:'pen',note:'اكتب تجربتك، محفوظة عندك وحدك'}
   ]},
   {title:'عن المنصة',items:[
+    {href:'#/contact',label:'تواصل مع المطوّر',icon:'pen',note:'رأيك في الموقع، أو خطأ، أو اقتراح — يصل إلى من يبنيه'},
     {href:'#/premium',label:'الدعم والشكر',icon:'star',note:'الموقع مجاني، والدعم اختياري'},
     {href:'#/download',label:'ثبّت التطبيق',icon:'download',note:'أيقونة على الشاشة الرئيسية، وتفتح بلا إنترنت لما فتحته'},
     {href:'#/sources',label:'المصادر والتراخيص',icon:'book',note:'ما استعملناه كمرجع ورخصة كل عنصر'}

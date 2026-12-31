@@ -22,7 +22,7 @@ const BASE = process.argv[2] || 'http://localhost:8128/almaniti/de/';
 const ROUTES = ['#/','#/learn','#/learn/a1','#/lesson/a1-m13-l1','#/lesson/b1-m13-l2','#/me',
   '#/exam','#/exam/telc-a1','#/listen','#/read','#/write','#/study','#/cards','#/speak',
   '#/trainer','#/more','#/dict','#/work','#/work/ausbildung','#/work/wege','#/work/firmen',
-  '#/work/leben','#/work/araa2'];
+  '#/work/leben','#/work/araa2','#/contact'];
 const GUIDES = ['guides/sprachniveau-visum/','guides/telc-maroc/'];
 
 const FEW = /^(كلمات|دروس|تمارين|أسئلة|جمل|دقائق|ساعات|نقاط|بطاقات|محاولات|نصوص|مهام|مفردات|وحدات|عناصر)$/;

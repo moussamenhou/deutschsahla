@@ -5,6 +5,10 @@
    Leave it empty and the only route is WhatsApp. No other file needs touching. */
 export const PAY_LINK='';
 
+/* the site's WhatsApp channel (the owner's own): the contact page and the footer
+   both point at it, so the address lives here and nowhere else */
+export const CHANNEL_URL='https://whatsapp.com/channel/0029VbEfhTfGZNCvfFH42X2v';
+
 /* suggested amounts, in dirhams */
 export const SUPPORT_AMOUNTS=[50,100,200];
 

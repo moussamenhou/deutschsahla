@@ -901,3 +901,33 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 /* the exam subtitle keeps its own case: the brand writes itself lowercase (telc),
    and uppercasing the whole line made it TELC */
 .ex-sub{text-transform:none;letter-spacing:.02em;font-size:.72rem}
+
+
+/* ---------- contact: a letter to the developer ----------
+   Four type chips, five stars, one composed message. The buttons carry the same
+   weights as the rest of the app: gold for the action, hairline for the rest. */
+.ct-types{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.1rem}
+.ct-type{padding:.5rem .85rem;border:1px solid var(--line);border-radius:var(--r-pill);
+  background:var(--card);font:inherit;font-size:.85rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;min-width:0;transition:border-color .15s ease,background .15s ease,color .15s ease}
+.ct-type:hover,.ct-type:focus-visible{border-color:var(--navy-700)}
+.ct-type[aria-pressed="true"]{background:var(--navy-900);border-color:var(--navy-900);color:#F7F4EC}
+/* the pressed chip follows the app's own rule: navy on paper, gold on the dark theme,
+   where navy-on-navy would read as no selection at all */
+html[data-theme="dark"] .ct-type[aria-pressed="true"]{background:var(--gold);color:#16120A;border-color:var(--gold-text)}
+.ct-rate{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.ct-star{width:38px;height:38px;display:grid;place-items:center;padding:0;
+  border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);
+  color:var(--muted-2);cursor:pointer;transition:border-color .15s ease,color .15s ease,background .15s ease}
+.ct-star svg{width:20px;height:20px}
+.ct-star:hover,.ct-star:focus-visible{border-color:var(--navy-700);color:var(--ink)}
+.ct-star.on{color:var(--gold-text);border-color:rgba(201,155,46,.5);background:var(--gold-soft)}
+.ct-rate-tx{margin-inline-start:.35rem;color:var(--muted-2)}
+.ct-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:var(--sp-2)}
+.ct-preview{margin-top:var(--sp-4);padding:.75rem .85rem;border:1px dashed var(--line);
+  border-radius:var(--r-lg);background:var(--line-2);min-width:0}
+.ct-preview-h{font-size:.72rem;font-weight:600;color:var(--muted-2);margin-bottom:.35rem}
+.ct-preview-b{font-size:.86rem;line-height:1.85;color:var(--ink-2);white-space:pre-wrap;word-break:break-word}
+.ct-channels{display:grid;gap:.55rem}
+@media(min-width:560px){.ct-channels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ct-channels .btn{min-width:0}

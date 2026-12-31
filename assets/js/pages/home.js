@@ -1,7 +1,7 @@
 import {ICON,esc,mix,store, arN, arNP, grp} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
-import {SUPPORT_AMOUNTS,waSupport} from '../support.js';
+import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
@@ -233,6 +233,8 @@ export default async function home(){
       <li><a href="#/cards">البطاقات</a></li><li><a href="#/exam">الامتحانات</a></li>
     </ul></div>
     <div><h4>تواصل</h4><ul>
+      <li><a href="#/contact">تواصل مع المطوّر</a></li>
+      <li><a href="${CHANNEL_URL}" target="_blank" rel="noopener">قناة واتساب</a></li>
       <li><a href="${wa}" target="_blank" rel="noopener">واتساب</a></li>
       <li><a href="#/placement">اختبار المستوى</a></li>
       <li><a href="#/plan">خطة الدراسة</a></li>
