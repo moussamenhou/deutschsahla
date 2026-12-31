@@ -3,6 +3,8 @@ import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
+import {nextLesson} from '../progress.js';
+import {quickStartHTML,mountQuickStart} from '../quickstart.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 
@@ -27,6 +29,14 @@ export default async function home(){
   const examsLabel=n=>n==='…'?'…':(n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
   const levelsLabel=()=>examLevels.length?' ('+examLevels.join(' · ')+')':'';
   const les=l1.lessons[0];
+  /* the front door opens the lesson the reader is actually on, not a level picker:
+     a stranger should not have to decide what level they are before they see one */
+  const nl=nextLesson(c);
+  /* the thirteenth lesson of A1 is the second door in: someone who already has a few words */
+  const a1=c.modules.filter(m=>m.status==='ready'&&m.level==='a1').flatMap(m=>m.lessons);
+  const lesson13=a1[12]||nl.lesson;
+  const anyDone=Object.keys(store.s.lessons||{}).length>0;
+  const startHref=`#/lesson/${nl.lesson.id}`;
   const demo=les.dialog.slice(0,3);
   const audioCount='…';
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
@@ -50,7 +60,7 @@ export default async function home(){
   </nav>
   <div class="lp-nav-cta">
     <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
-    <a class="btn btn-sm btn-primary" href="#/learn">ابدأ مجاناً</a>
+    <a class="btn btn-sm btn-primary" href="${startHref}">${anyDone?'واصل':'ابدأ الدرس'}</a>
   </div>
 </div></header>
 
@@ -61,10 +71,10 @@ export default async function home(){
       <div class="kicker">${mix(esc('منهج '))}<span class="k-brand">telc</span>${mix(esc(' · A1 → C1 · بالعربية'))}</div>
       <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em> بالعربية.</h1>
       <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="#/learn">ابدأ مجاناً الآن ${ICON.arrow}</a>
-        <a class="btn btn-ghost btn-lg" href="#/placement">اختبار تحديد المستوى</a>
-      </div>
+      ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
+        id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
+        solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length
+      }:null})}
       <div class="hero-note">
         <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
         <span>${ICON.check} بلا تسجيل</span>
@@ -105,7 +115,7 @@ export default async function home(){
   <div><b class="num" data-st="lessons">${grp(st.lessons)}</b><span>درس مكتوب كامل</span></div>
   <div><b class="num" data-st="vocab">${grp(st.vocab)}</b><span>كلمة بالنطق الألماني</span></div>
   <div><b class="num" data-st="exercises">${grp(st.exercises)}</b><span>سؤال وتمرين</span></div>
-  <div><b class="num" data-st="hours">${grp(Math.round(st.minutes/60))}</b><span>ساعة محتوى</span></div>
+  <div><b class="num" data-st="hours">${grp(Math.floor(st.minutes/60))}</b><span>ساعة دروس مكتوبة</span></div>
 </div></div>
 
 <section class="sect"><div class="wrap">
@@ -263,7 +273,8 @@ export default async function home(){
       D.statsFile().then(s2=>{
         const set=(k,v)=>{el.querySelectorAll(`[data-st="${k}"]`).forEach(n=>{n.textContent=typeof v==='number'?grp(v):v;});};
         set('lessons',s2.lessons);set('vocab',s2.vocab);set('exercises',s2.exercises);
-        set('hours',Math.round(s2.minutes/60));set('words',s2.words);
+        /* the hours are the lessons' own minutes, never rounded up: 38.6 hours is 38 */
+        set('hours',Math.floor(s2.minutes/60));set('words',s2.words);
         const n=s2.exams||0;
         set('exams',n);
         set('examsLabel',n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
@@ -274,9 +285,10 @@ export default async function home(){
     };
     if('requestIdleCallback' in window)requestIdleCallback(fill,{timeout:1200});else setTimeout(fill,300);
     /* the hero exercise answers itself — the product, working */
+    mountQuickStart(el,{lesson:nl.lesson,lesson13});
     const q=el.querySelector('#dpq');
     if(!q)return;
-    const a=+q.dataset.a, why=el.querySelector('#dpwhy');
+    const a=+q.dataset.a, why=el.querySelector('#dpwhy'), rule=why?why.innerHTML:'';
     q.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{
       if(q.dataset.done)return;
       q.dataset.done='1';
@@ -284,7 +296,12 @@ export default async function home(){
       q.querySelectorAll('[data-pick]').forEach(x=>{x.disabled=true;});
       b.classList.add(j===a?'right':'wrong');
       if(j!==a)q.querySelector(`[data-pick="${a}"]`).classList.add('right');
-      if(why&&why.textContent.trim())why.hidden=false;
+      /* a wrong pick says in words what it was and what the right one is, before the rule */
+      if(why&&rule.trim()){
+        const txt=n=>n.querySelector('span:last-child').textContent.trim();
+        why.innerHTML=(j!==a?`<span class="ex-say-t">إجابتك «${esc(txt(b))}» غير صحيحة — الصحيح «${esc(txt(q.querySelector('[data-pick="'+a+'"]')))}».</span> `:'')+rule;
+        why.hidden=false;
+      }
     }));
   }};
 }

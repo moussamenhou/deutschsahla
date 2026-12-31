@@ -1,0 +1,13 @@
+{
+ "owner": "build",
+ "note": "Files this workshop owns that the offline shell must carry. The lander runs python3 build/stamp_sw.py, which unions every build/shell/*.json and walks app.js's static import graph.",
+ "paths": [
+  "assets/js/metrics.js",
+  "assets/js/exercise.js",
+  "assets/js/quickstart.js",
+  "assets/js/keep.js",
+  "assets/js/progress.js",
+  "assets/js/pages/quick.js",
+  "assets/js/pages/restore.js"
+ ]
+}

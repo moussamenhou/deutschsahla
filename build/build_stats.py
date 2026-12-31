@@ -56,7 +56,13 @@ def build(site):
     eq = sum(int(x.get('items') or 0) for x in (exams.get('exams') or []))
     modules = [m for m in (course.get('modules') or []) if m.get('status') == 'ready']
     levels = course.get('levels') or []
-    minutes = sum(int(x.get('minutes') or 12) for x in lessons) + round(eq * 0.8)
+    # hours of content are the hours the lessons actually carry: that is the number a
+    # visitor can add up from the level cards (6.5 + 7.2 + 7.4 + 7.8 + 9.7), so it has to
+    # be the same number here. The exam papers used to be folded in as round(items * 0.8),
+    # a made-up 48 seconds a question: it added 203 minutes nobody could trace to anything,
+    # and the papers publish their own durations, which is the only honest figure.
+    minutes = sum(int(x.get('minutes') or 12) for x in lessons)
+    exam_minutes = sum(int(x.get('duration') or 0) for x in (exams.get('exams') or []))
 
     # what actually exists on THIS site, per skill, so a section card can say how much
     # is behind it instead of promising a lab that opens on an empty shelf
@@ -117,6 +123,7 @@ def build(site):
         'vocab': len(seen),
         'exercises': ex + q + eq + len(placement.get('questions') or []),
         'words': len(d),
+        'examMinutes': exam_minutes,
         'examItems': eq,
         'exams': len(exams.get('exams') or []),
         'questions': eq + len(placement.get('questions') or []),
