@@ -18,7 +18,8 @@ reuses trainer items keeps them and is labelled, because a 30-item paper that
 says what it is beats a 20-item paper with a hole in it.
 
   python3 build/exams.py de en fr          # write
-  python3 build/exams.py de --check        # report only
+  python3 build/exams.py de --diff         # list every item it would rewrite, write nothing
+  python3 build/exams.py de --check        # report only, same dry run
 """
 import json, os, re, sys
 
@@ -52,13 +53,14 @@ def trainer_index(root):
                     by.setdefault(s, it.get('id'))
     return by
 
-def build(site, check_only=False):
+def build(site, check_only=False, diff=False):
     root = os.path.join(SITE, site)
     path = os.path.join(root, 'data', 'exams.json')
     data = load(path)
     idx = trainer_index(root)
     total = reused = 0
     report = []
+    changes = []
     for ex in (data.get('exams') or []):
         exid = ex.get('id')
         fresh = seen = 0
@@ -66,10 +68,15 @@ def build(site, check_only=False):
             pid = part.get('id')
             for i, q in enumerate(part.get('questions') or []):
                 teil = q.get('teil')
-                q['id'] = f'{exid}-{pid}-t{teil}-{i + 1}'
+                was = (q.get('id'), q.get('src'), q.get('srcId'))
+                new_id = f'{exid}-{pid}-t{teil}-{i + 1}'
                 s = sig(q)
                 src_id = idx.get(s) if s else None
-                q['src'] = 'trainer' if src_id else 'exam'
+                new_src = 'trainer' if src_id else 'exam'
+                if was != (new_id, new_src, src_id):
+                    changes.append(('item', new_id, was, (new_id, new_src, src_id)))
+                q['id'] = new_id
+                q['src'] = new_src
                 if src_id:
                     q['srcId'] = src_id
                     seen += 1
@@ -78,24 +85,38 @@ def build(site, check_only=False):
                     fresh += 1
                 total += 1
         reused += seen
-        ex['content'] = {'objective': fresh + seen, 'fresh': fresh, 'fromTrainer': seen}
+        content = {'objective': fresh + seen, 'fresh': fresh, 'fromTrainer': seen}
+        if ex.get('content') != content:
+            changes.append(('content', exid, ex.get('content'), content))
+        ex['content'] = content
         report.append((exid, fresh + seen, fresh, seen))
-    if not check_only:
-        with open(path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, indent=1)
-            f.write('\n')
     print(f'{site}: {total} objective items, {total - reused} fresh, {reused} taken from the trainer bank')
     for exid, n, fresh, seen in report:
         note = 'all fresh' if not seen else (f'{seen} of {n} are trainer items')
         print(f'  {exid:9s} {n:3d} items  {note}')
+    if diff or check_only:
+        # what a real run would change, listed before it changes it: a build script that
+        # rewrites hundreds of items while you asked it for one thing is a script you do
+        # not control, and this is the list you read first
+        print(f'\n{diff and "would change" or "would change"} {len(changes)} thing(s):')
+        for kind, key, was, now in changes:
+            print(f'  {kind:7s} {key}')
+            print(f'          was  {was}')
+            print(f'          now  {now}')
+        print('nothing written (--diff/--check)')
+        return total - reused, reused
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write('\n')
     return total - reused, reused
 
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('-')]
     check = '--check' in sys.argv
+    diff = '--diff' in sys.argv
     sites = args or ['de', 'en', 'fr']
     for s in sites:
-        build(s, check)
+        build(s, check, diff)
     # The gate: an item nobody can answer fails the build here, where every data
     # build already passes, rather than in front of a learner.
     import check_exam_texts, conformance

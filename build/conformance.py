@@ -78,12 +78,6 @@ ALLOW = {
     ('telc-b2-2', 'lesen', 1): 'official ten-headline board, ours 3 per item',
     ('telc-b2-3', 'lesen', 1): 'official ten-headline board, ours 3 per item',
 
-    # B1 Lesen Teil 3 is ads a-l with x; ours offers four advertisements inside each
-    # question.
-    ('telc-b1', 'lesen', 3): 'official ads a-l board + x, ours 4 ads per item',
-    ('telc-b1-2', 'lesen', 3): 'official ads a-l board + x, ours 4-5 ads per item',
-    ('telc-b1-3', 'lesen', 3): 'official ads a-l board + x, ours 4-5 ads per item',
-
     # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
     # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
     # C1 papers use four throughout.

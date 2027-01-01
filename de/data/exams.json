@@ -3660,7 +3660,7 @@
      "minutes": 90,
      "type": "mcq",
      "points": 75,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): كل سؤال فيه نص قصير، اختر العنوان الذي يناسبه. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): كل سؤال فيه حالة، اختر الإعلان الذي يناسبها، وإن لم يكن هناك إعلان مناسب فاختر الخيار المكتوب فيه إكس.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): كل سؤال فيه نص قصير، اختر العنوان الذي يناسبه. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "Teil 1 · Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß",
@@ -3818,167 +3818,297 @@
        "srcId": "m-b1-lesen-10"
       },
       {
-       "q": "Teil 3 · Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen",
+       "q": "Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen",
        "opts": [
-        "Fahrradwerkstatt Kette: Reparatur in zwei Tagen",
-        "Sprachschule Lingua: Deutsch am Abend",
-        "Möbelbörse: gebrauchte Schränke und Tische",
-        "Hallenbad Süd: Samstag und Sonntag 9–18 Uhr, Familienkarte 12 Euro"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "Hallenbad يعني مسبح، ومفتوح في عطلة نهاية الأسبوع.",
+       "a": 8,
+       "why": "i — „Hallenbad Süd — Samstag und Sonntag 9 bis 18 Uhr“ يعني مسبح مفتوح فالويكاند.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-11",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-11"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Ihr Fahrrad ist kaputt und Sie brauchen es bis Freitag wieder",
+       "q": "Ihr Fahrrad ist kaputt und Sie brauchen es bis Freitag wieder",
        "opts": [
-        "Hallenbad Süd: Samstag und Sonntag 9–18 Uhr",
-        "Möbelbörse: jeden Samstag 10–14 Uhr",
-        "Fahrradwerkstatt Kette: Reparaturen meist in zwei Tagen",
-        "Apotheke am Markt: Sonntagsdienst"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 2,
-       "why": "Werkstatt + Reparatur in zwei Tagen.",
+       "a": 4,
+       "why": "e — „Reparaturen meist in zwei Tagen“ يعني الورشة كتصلح فجوج أيام، قبل الجمعة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-12",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-12"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie suchen einen Deutschkurs am Abend nach der Arbeit",
+       "q": "Sie suchen einen Deutschkurs am Abend nach der Arbeit",
        "opts": [
-        "SV West: Fußball für Erwachsene",
-        "Sprachschule Lingua: Deutsch A1–B2, montags und mittwochs 18:30–20:00",
-        "Tierpension Sonnenschein: Betreuung für Katzen",
-        "Transporter-Verleih Bode: ab 39 Euro pro Tag"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "Deutschkurs + 18:30 يعني بعد العمل.",
+       "a": 7,
+       "why": "h — „Deutsch A1 bis B2, montags und mittwochs 18:30 bis 20:00“ يعني كورس ألمانية بالليل من بعد الخدمة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-13",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-13"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten gebrauchte Möbel für Ihre neue Wohnung kaufen",
+       "q": "Sie möchten gebrauchte Möbel für Ihre neue Wohnung kaufen",
        "opts": [
-        "Hallenbad Süd: Familienkarte 12 Euro",
-        "Fahrradwerkstatt Kette: Reparaturen",
-        "Möbelbörse: gebrauchte Schränke, Tische und Stühle, jeden Samstag 10–14 Uhr",
-        "Apotheke am Markt: Sonntagsdienst"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 2,
-       "why": "Möbelbörse يعني سوق الأثاث المستعمل.",
+       "a": 0,
+       "why": "a — „Möbelbörse — gebrauchte Schränke, Tische und Stühle“ يعني سوق الأثاث المستعمل.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-14",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-14"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie brauchen jemanden, der während Ihres Urlaubs Ihre Katze versorgt",
+       "q": "Sie brauchen jemanden, der während Ihres Urlaubs Ihre Katze versorgt",
        "opts": [
-        "Sprachschule Lingua: Deutsch am Abend",
-        "SV West: Fußball für Erwachsene",
-        "Möbelbörse: jeden Samstag",
-        "Tierpension Sonnenschein: wir betreuen Ihre Katze, auch kurzfristig"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "Tierpension يعني مكان يعتني بالحيوانات.",
+       "a": 10,
+       "why": "k — „Tierpension Sonnenschein — wir betreuen Ihre Katze, auch kurzfristig“ يعني كيتهلاو فالقطو حتى بلا موعد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-15",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-15"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten Ihrem Nachbarn beim Umzug helfen und brauchen dafür einen Transporter",
+       "q": "Sie möchten Ihrem Nachbarn beim Umzug helfen und brauchen dafür einen Transporter",
        "opts": [
-        "Hallenbad Süd: Samstag und Sonntag",
-        "Apotheke am Markt: Sonntagsdienst",
-        "Fahrradwerkstatt Kette: Reparaturen in zwei Tagen",
-        "Transporter-Verleih Bode: Transporter ab 39 Euro pro Tag"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "Transporter-Verleih يعني كراء الشاحنات الصغيرة.",
+       "a": 2,
+       "why": "c — „Transporter-Verleih Bode — Transporter ab 39 Euro pro Tag“ يعني كراء الشاحنة الصغيرة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-16",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-16"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie suchen eine Dreizimmerwohnung für Ihre Familie",
+       "q": "Sie suchen eine Dreizimmerwohnung für Ihre Familie",
        "opts": [
-        "Möbelbörse: gebrauchte Möbel",
-        "Hallenbad Süd: Familienkarte",
-        "x — keine Anzeige passt",
-        "Sprachschule Lingua: Deutschkurse"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 2,
-       "why": "لا يوجد أي إعلان عن شقة، لذلك x.",
+       "a": 12,
+       "why": "x — ما كاين حتى إعلان على شقة: a أثاث، b صيدلية، c شاحنة، d مكتبة، e ورشة دراجات، f نادي كرة، g تنظيف، h لغات، i مسبح، j ميكانيك، k حيوانات، l إدارة. إذن «x».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-17",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-17"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten in einem Verein regelmäßig Fußball spielen",
+       "q": "Sie möchten in einem Verein regelmäßig Fußball spielen",
        "opts": [
-        "SV West: Fußball für Erwachsene, Training dienstags und donnerstags",
-        "Apotheke am Markt: Sonntagsdienst",
-        "Tierpension Sonnenschein: Betreuung",
-        "Transporter-Verleih Bode: ab 39 Euro"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "Verein + Training يعني نادي كرة.",
+       "a": 5,
+       "why": "f — „SV West — Fußball für Erwachsene, Training dienstags und donnerstags“ يعني نادي كرة للكبار.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-18",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-18"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Es ist Sonntag, Sie brauchen dringend Medikamente",
+       "q": "Es ist Sonntag, Sie brauchen dringend Medikamente",
        "opts": [
-        "Fahrradwerkstatt Kette: Reparaturen",
-        "Möbelbörse: Samstag 10–14 Uhr",
-        "SV West: Training dienstags",
-        "Apotheke am Markt: Sonntagsdienst von 10 bis 16 Uhr"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "Sonntagsdienst يعني خدمة الأحد.",
+       "a": 1,
+       "why": "b — „Apotheke am Markt — Sonntagsdienst von 10 bis 16 Uhr“ يعني صيدلية مفتوحة نهار الأحد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-19",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-19"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten einen Computerkurs für Anfänger besuchen",
+       "q": "Sie möchten einen Computerkurs für Anfänger besuchen",
        "opts": [
-        "Sprachschule Lingua: Deutschkurse A1–B2",
-        "x — keine Anzeige passt",
-        "Hallenbad Süd: Familienkarte",
-        "Transporter-Verleih Bode: Transporter"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "توجد فقط دورات ألمانية، لا حاسوب → x.",
+       "a": 12,
+       "why": "x — ما كاين حتى كورس حاسوب: h غير الألمانية، d مكتبة، l إدارة، والباقي ما عندو علاقة. إذن «x».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-20",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-20"
+       "src": "exam"
       }
      ],
-     "teile": 3
+     "teile": 3,
+     "offers": [
+      {
+       "k": "a",
+       "de": "Möbelbörse — gebrauchte Schränke, Tische und Stühle, jeden Samstag 10 bis 14 Uhr"
+      },
+      {
+       "k": "b",
+       "de": "Apotheke am Markt — Sonntagsdienst von 10 bis 16 Uhr"
+      },
+      {
+       "k": "c",
+       "de": "Transporter-Verleih Bode — Transporter ab 39 Euro pro Tag"
+      },
+      {
+       "k": "d",
+       "de": "Stadtbibliothek — Bücher, Filme und Zeitschriften, kostenlos ausleihen"
+      },
+      {
+       "k": "e",
+       "de": "Fahrradwerkstatt Kette — Reparaturen meist in zwei Tagen, Montag bis Freitag 9 bis 18 Uhr"
+      },
+      {
+       "k": "f",
+       "de": "SV West — Fußball für Erwachsene, Training dienstags und donnerstags"
+      },
+      {
+       "k": "g",
+       "de": "Reinigung Blitz — Kleidung waschen und bügeln, auch am Samstag"
+      },
+      {
+       "k": "h",
+       "de": "Sprachschule Lingua — Deutsch A1 bis B2, montags und mittwochs 18:30 bis 20:00"
+      },
+      {
+       "k": "i",
+       "de": "Hallenbad Süd — Samstag und Sonntag 9 bis 18 Uhr, Familienkarte 12 Euro"
+      },
+      {
+       "k": "j",
+       "de": "Autowerkstatt Meister — Inspektion und TÜV, Termin nach Absprache"
+      },
+      {
+       "k": "k",
+       "de": "Tierpension Sonnenschein — wir betreuen Ihre Katze, auch kurzfristig"
+      },
+      {
+       "k": "l",
+       "de": "Bürgerbüro — Anmeldung und Pässe, montags bis freitags"
+      }
+     ]
     },
     {
      "id": "sprachbausteine",
@@ -4692,8 +4822,8 @@
    "format": "b1",
    "content": {
     "objective": 60,
-    "fresh": 2,
-    "fromTrainer": 58
+    "fresh": 12,
+    "fromTrainer": 48
    }
   },
   {
@@ -4710,8 +4840,8 @@
    "items": 60,
    "content": {
     "objective": 60,
-    "fresh": 59,
-    "fromTrainer": 1
+    "fresh": 60,
+    "fromTrainer": 0
    },
    "parts": [
     {
@@ -4721,7 +4851,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): نص قصير، اختر العنوان المناسب. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة): موقف، واختر الإعلان المناسب له.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): نص قصير، اختر العنوان المناسب. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "Teil 1 · Liebe Kundinnen und Kunden, unsere Apotheke am Marktplatz bleibt vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen erreichen Sie den Notdienst unter der Nummer 0800 11 22 33. Ab dem 3. Januar sind wir wieder wie gewohnt für Sie da.",
@@ -4870,156 +5000,294 @@
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie suchen für Samstagabend ein Restaurant, in dem man draußen sitzen kann.",
+       "q": "Sie suchen für Samstagabend ein Restaurant, in dem man draußen sitzen kann.",
        "opts": [
-        "Pizzeria Napoli: nur Lieferung nach Hause, kein Platz im Lokal",
-        "Café Morgen: Frühstück von 7 bis 11 Uhr",
-        "Kantine am Werk: mittags nur für Mitarbeiter",
-        "Trattoria Verde: Terrasse mit 40 Plätzen, samstags bis 23 Uhr geöffnet"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„Terrasse“ يعني بلاصة برّا، و„samstags bis 23 Uhr“ يعني السبت حتى 23:00.",
+       "a": 0,
+       "why": "a — „Trattoria Verde — Terrasse mit 40 Plätzen, samstags bis 23 Uhr“ يعني بلاصة برّا مفتوحة السبت بالليل.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-11",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen.",
+       "q": "Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen.",
        "opts": [
-        "Auto-Check Nord: Gutachten für Gebrauchtwagen, Termin in 24 Stunden",
-        "Autowäsche Blitz: Waschen und Saugen für 9 Euro",
-        "Fahrschule Sicher: Führerschein in sechs Wochen",
-        "Reifen Meyer: Winterreifen montiert und eingelagert",
-        "x — keine Anzeige passt"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 4,
-       "why": "الأربعة كلهم فالطوموبيل: „Gutachten“ خبرة، „Waschen“ غسيل، „Führerschein“ رخصة السياقة، „Reifen“ العجلات. حتى واحد ما فيه مسبح، إذن «x — keine Anzeige passt».",
+       "a": 12,
+       "why": "x — ما كاين حتى إعلان على مسبح: k كرة، l موسيقى، f رياضة للكبار، a مطعم، i ماكلة خفيفة. إذن «x».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-12",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-11"
+       "src": "exam"
       },
       {
-       "q": "Teil 3 · Ihr Kind ist sieben Jahre alt und möchte nach der Schule Fußball spielen lernen.",
+       "q": "Ihr Kind ist sieben Jahre alt und möchte nach der Schule Fußball spielen lernen.",
        "opts": [
-        "Fitness Studio Aktiv: Training erst ab 16 Jahren",
-        "Schwimmverein: Wassergewöhnung für Kleinkinder",
-        "SV West: Fußballschule für Kinder von 6 bis 10, dienstags und donnerstags",
-        "Musikschule Klang: Gitarre ab 8 Jahren"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 2,
-       "why": "„Fußballschule für Kinder von 6 bis 10“ يعني كرة القدم من 6 حتى 10 سنين، والولد عندو 7.",
+       "a": 10,
+       "why": "k — „SV West — Fußballschule für Kinder von 6 bis 10“ يعني كرة القدم للدراري من 6 حتى 10 سنين، والولد عندو 7.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-13",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie haben nur eine Stunde Mittagspause und möchten warm essen, ohne lange zu warten.",
+       "q": "Sie haben nur eine Stunde Mittagspause und möchten warm essen, ohne lange zu warten.",
        "opts": [
-        "Restaurant Kronos: Menü am Abend ab 19 Uhr",
-        "Bäckerei Kruste: Brot, Brötchen und Kuchen",
-        "Kochkurs für Anfänger: samstags vier Stunden",
-        "Imbiss Sonne: Mittagstisch in 10 Minuten, auch zum Mitnehmen"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„in 10 Minuten“ يعني فـ10 دقايق، و„zum Mitnehmen“ يعني تديها معاك.",
+       "a": 8,
+       "why": "i — „Imbiss Sonne — Mittagstisch in 10 Minuten, auch zum Mitnehmen“ يعني ماكلة سخونة فـ10 دقايق.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-14",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten am Wochenende mit Freunden wandern und brauchen eine Karte der Gegend.",
+       "q": "Sie möchten am Wochenende mit Freunden wandern und brauchen eine Karte der Gegend.",
        "opts": [
-        "Buchhandlung Seite 12: Romane und Kochbücher",
-        "Tourist-Info: Wanderkarten und Routenvorschläge für die Region",
-        "Sportgeschäft Berg: Wanderschuhe reduziert",
-        "Reisebüro Süd: Flüge nach Spanien"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "„Wanderkarten und Routenvorschläge“ يعني خرائط المشي واقتراحات الطرق.",
+       "a": 4,
+       "why": "e — „Tourist-Info — Wanderkarten und Routenvorschläge für die Region“ يعني خرائط المشي والطرق.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-15",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie arbeiten nachts und suchen eine Wohnung, in der es auch am Tag ruhig ist.",
+       "q": "Sie arbeiten nachts und suchen eine Wohnung, in der es auch am Tag ruhig ist.",
        "opts": [
-        "Wohnung an der Hauptstraße, hell und sehr zentral",
-        "WG-Zimmer in einer Wohnung mit drei Studenten",
-        "Wohnung im Hinterhof, ruhige Lage, keine Straße vor dem Fenster",
-        "Wohnung im Erdgeschoss direkt neben einer Bar"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 2,
-       "why": "„ruhige Lage“ و„keine Straße vor dem Fenster“ يعني هدوء وما كايناش زنقة قدام الشرجم.",
+       "a": 6,
+       "why": "g — „Wohnung im Hinterhof — ruhige Lage, keine Straße vor dem Fenster“ يعني هدوء نهار.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-16",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten Ihren Laptop reparieren lassen und haben keine Zeit, ihn selbst zu bringen.",
+       "q": "Sie möchten Ihren Laptop reparieren lassen und haben keine Zeit, ihn selbst zu bringen.",
        "opts": [
-        "Handy-Laden: Reparatur von Smartphones und Tablets",
-        "Elektro-Markt: neue Laptops im Angebot",
-        "PC-Service Schnell: Abholung und Rückbringung nach Hause",
-        "Kopier-Shop: Drucken, Kopieren und Binden"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
        "a": 2,
-       "why": "„Abholung und Rückbringung“ يعني كيجيو ياخدو وكيرجعو، و„Laptop“ ماشي Handy.",
+       "why": "c — „PC-Service Schnell — Abholung und Rückbringung nach Hause“ يعني كيجيو ياخدو الحاسوب وكيرجعوه.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-17",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie sind am Samstag mit zwei kleinen Kindern in der Stadt und suchen eine Toilette mit Wickeltisch.",
+       "q": "Sie sind am Samstag mit zwei kleinen Kindern in der Stadt und suchen eine Toilette mit Wickeltisch.",
        "opts": [
-        "Parkhaus Zentral: Auto waschen und saugen",
-        "Stadtmuseum: Eintritt 8 Euro, Kinder frei",
-        "Apotheke am Ring: Medikamente bestellen und abholen",
-        "Einkaufszentrum Mitte: WC mit Wickelraum, geöffnet bis 20 Uhr"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„WC mit Wickelraum“ يعني حمام فيه بلاصة لتبديل الحفاظ.",
+       "a": 9,
+       "why": "j — „Einkaufszentrum Mitte — WC mit Wickelraum, geöffnet bis 20 Uhr“ يعني حمام فيه بلاصة لتبديل الحفاظ.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-18",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten abends Deutsch sprechen üben, ohne einen Kurs zu bezahlen.",
+       "q": "Sie möchten abends Deutsch sprechen üben, ohne einen Kurs zu bezahlen.",
        "opts": [
-        "Volkshochschule: Kurs B1, 180 Euro pro Semester",
-        "Sprachcafé im Jugendzentrum: jeden Donnerstag ab 19 Uhr, kostenlos",
-        "Stadtbibliothek: deutsche Bücher und Filme ausleihen",
-        "Theater am Markt: Stücke auf Deutsch, Eintritt 12 Euro"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "„Sprachcafé“ و„kostenlos“ يعني تحكي وتتدرب بلا فلوس.",
+       "a": 7,
+       "why": "h — „Sprachcafé im Jugendzentrum — jeden Donnerstag ab 19 Uhr, kostenlos“ يعني تحكي الألمانية بلا فلوس.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-19",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie brauchen am Sonntagmorgen frische Brötchen und möchten zu Fuß hingehen.",
+       "q": "Sie brauchen am Sonntagmorgen frische Brötchen und möchten zu Fuß hingehen.",
        "opts": [
-        "Bäckerei Ecke: sonntags ab 7 Uhr, drei Minuten von hier",
-        "Supermarkt am Ring: sonntags geschlossen",
-        "Tankstelle Nord: Snacks und Getränke rund um die Uhr",
-        "Metzgerei Hansen: sonntags kein Verkauf"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "„sonntags ab 7 Uhr“ و„drei Minuten von hier“ يعني مفتوح الأحد وقريب.",
+       "a": 1,
+       "why": "b — „Bäckerei Ecke — sonntags ab 7 Uhr geöffnet, drei Minuten vom Marktplatz“ يعني مفتوحة الأحد وقريبة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-20",
        "src": "exam"
+      }
+     ],
+     "offers": [
+      {
+       "k": "a",
+       "de": "Trattoria Verde — Terrasse mit 40 Plätzen, samstags bis 23 Uhr geöffnet"
+      },
+      {
+       "k": "b",
+       "de": "Bäckerei Ecke — sonntags ab 7 Uhr geöffnet, drei Minuten vom Marktplatz"
+      },
+      {
+       "k": "c",
+       "de": "PC-Service Schnell — Abholung und Rückbringung nach Hause, Termin am Telefon"
+      },
+      {
+       "k": "d",
+       "de": "Buchhandlung Seite 12 — Romane, Kochbücher und Reiseführer"
+      },
+      {
+       "k": "e",
+       "de": "Tourist-Info — Wanderkarten und Routenvorschläge für die Region"
+      },
+      {
+       "k": "f",
+       "de": "Fitness Studio Aktiv — Training ab 16 Jahren, Monatskarte 30 Euro"
+      },
+      {
+       "k": "g",
+       "de": "Wohnung im Hinterhof — ruhige Lage, keine Straße vor dem Fenster"
+      },
+      {
+       "k": "h",
+       "de": "Sprachcafé im Jugendzentrum — jeden Donnerstag ab 19 Uhr, kostenlos"
+      },
+      {
+       "k": "i",
+       "de": "Imbiss Sonne — Mittagstisch in 10 Minuten, auch zum Mitnehmen"
+      },
+      {
+       "k": "j",
+       "de": "Einkaufszentrum Mitte — WC mit Wickelraum, geöffnet bis 20 Uhr"
+      },
+      {
+       "k": "k",
+       "de": "SV West — Fußballschule für Kinder von 6 bis 10, dienstags und donnerstags"
+      },
+      {
+       "k": "l",
+       "de": "Musikschule Klang — Gitarre ab 8 Jahren, Probeunterricht gratis"
       }
      ]
     },
@@ -5726,7 +5994,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة): نص قصير، اختر العنوان. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة): موقف، واختر الإعلان المناسب.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة): نص قصير، اختر العنوان. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "Teil 1 · Unser Supermarkt in der Lindenstraße wird ab Montag renoviert und bleibt drei Wochen geschlossen. In dieser Zeit liefern wir Ihre Bestellungen nach Hause, ab 25 Euro kostenlos.",
@@ -5875,155 +6143,294 @@
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten Ihrem Kind zum Geburtstag etwas Kreatives schenken: einen Kurs, in dem es malen lernt.",
+       "q": "Sie möchten Ihrem Kind zum Geburtstag etwas Kreatives schenken: einen Kurs, in dem es malen lernt.",
        "opts": [
-        "Fußballcamp in den Sommerferien",
-        "Malkurs für Kinder ab 6 Jahren, samstags 10 bis 12 Uhr",
-        "Bücherei: Leseabend für Erwachsene",
-        "Musikschule: Klavierunterricht ab 8 Jahren"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "„Malkurs“ يعني كورس الرسم، و„für Kinder ab 6 Jahren“ يعني من 6 سنين.",
+       "a": 7,
+       "why": "h — „Malkurs für Kinder ab 6 Jahren — samstags 10 bis 12 Uhr“ يعني كورس الرسم للدراري.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-11",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten abends nach der Arbeit einen Deutschkurs besuchen.",
+       "q": "Sie möchten abends nach der Arbeit einen Deutschkurs besuchen.",
        "opts": [
-        "Reparaturdienst Hausgeräte: Waschmaschinen, Termine innerhalb von zwei Tagen",
-        "Elektro-Markt: neue Waschmaschinen im Angebot",
-        "Waschsalon: Waschen und Trocknen in einer Stunde",
-        "Umzugsservice: Transport von Möbeln",
-        "x — keine Anzeige passt"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 4,
-       "why": "الأربعة كلهم فالدار: „Hausgeräte“ أجهزة الدار، „Elektro-Markt“ بيوع الأجهزة، „Waschsalon“ غسيل، „Umzugsservice“ نقل الأثاث. حتى واحد ما هو مدرسة لغات، إذن «x — keine Anzeige passt».",
+       "a": 12,
+       "why": "x — ما كاين حتى كورس لغات: l غسيل، e مكتبة، j موسيقى، f رياضة، k إدارة. إذن «x».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-12",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie suchen eine Arbeit am Wochenende, weil Sie in der Woche studieren.",
+       "q": "Sie suchen eine Arbeit am Wochenende, weil Sie in der Woche studieren.",
        "opts": [
-        "Büro Mitte: Vollzeit, montags bis freitags",
-        "Supermarkt Frisch: Aushilfe für Samstag und Sonntag gesucht",
-        "Praktikum im Kindergarten, täglich bis 15 Uhr",
-        "Nachhilfeinstitut: Lehrer für Mathematik, vormittags"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 1,
-       "why": "„Aushilfe für Samstag und Sonntag“ يعني خدمة نهاية الأسبوع، و„Vollzeit, montags bis freitags“ ماكتوافقش.",
+       "a": 3,
+       "why": "d — „Supermarkt Frisch — Aushilfe für Samstag und Sonntag gesucht“ يعني خدمة نهار السبت والأحد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-13",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten in den nächsten Wochen etwas für Ihre Kondition tun und abends nach der Arbeit trainieren.",
+       "q": "Sie möchten in den nächsten Wochen etwas für Ihre Kondition tun und abends nach der Arbeit trainieren.",
        "opts": [
-        "Fitnessstudio Vital: geöffnet bis 23 Uhr, Monatskarte ab 25 Euro",
-        "Yoga am Morgen, dienstags um 7 Uhr",
-        "Schwimmbad: nur am Wochenende geöffnet",
-        "Lauftreff: sonntags um 9 Uhr im Park"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "„geöffnet bis 23 Uhr“ يعني مفتوح حتى بالليل، وهاد الشي مناسب بعد الخدمة.",
+       "a": 5,
+       "why": "f — „Fitnessstudio Vital — geöffnet bis 23 Uhr“ يعني مفتوح حتى بالليل، مناسب من بعد الخدمة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-14",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Ihr Fahrrad hat einen platten Reifen und Sie brauchen es morgen früh wieder.",
+       "q": "Ihr Fahrrad hat einen platten Reifen und Sie brauchen es morgen früh wieder.",
        "opts": [
-        "Fahrradladen Neukauf: Räder ab 400 Euro",
-        "Sportgeschäft: Helme und Fahrradtaschen",
-        "Verleih Rad & Co: Räder für einen Tag mieten",
-        "Radwerkstatt Fix: Sofortreparatur ohne Termin, auch abends bis 19 Uhr"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„Sofortreparatur ohne Termin“ يعني إصلاح فوراً بلا موعد، و„bis 19 Uhr“ يعني حتى 19:00.",
+       "a": 0,
+       "why": "a — „Radwerkstatt Fix — Sofortreparatur ohne Termin, auch abends bis 19 Uhr“ يعني إصلاح فوراً بلا موعد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-15",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten am Sonntag mit Ihrer Familie günstig etwas Warmes essen gehen.",
+       "q": "Sie möchten am Sonntag mit Ihrer Familie günstig etwas Warmes essen gehen.",
        "opts": [
-        "Gasthaus Zur Linde: Sonntagsmenü für Familien, Kinder essen gratis",
-        "Sushi-Bar: montags bis samstags, ab 18 Uhr",
-        "Bäckerei: sonntags nur Brötchen und Kaffee",
-        "Café Central: Frühstück bis 11 Uhr, sonntags geschlossen"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "„Sonntagsmenü“ يعني منيو الأحد، و„Kinder essen gratis“ يعني الدراري كياكلو بلا فلوس.",
+       "a": 1,
+       "why": "b — „Gasthaus Zur Linde — Sonntagsmenü für Familien, Kinder essen gratis“ يعني منيو الأحد والدراري بلا فلوس.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-16",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie müssen ein Formular auf Deutsch ausfüllen und verstehen einige Wörter nicht.",
+       "q": "Sie müssen ein Formular auf Deutsch ausfüllen und verstehen einige Wörter nicht.",
        "opts": [
-        "Rechtsanwalt: Beratung nur mit Termin und Kosten",
-        "Übersetzungsbüro: Dokumente ins Arabische, drei Tage",
-        "Post: Briefmarken und Pakete",
-        "Bürgerbüro: Hilfe beim Ausfüllen von Formularen, montags bis freitags"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„Hilfe beim Ausfüllen von Formularen“ يعني معاونة فتعمير الفورمولار.",
+       "a": 10,
+       "why": "k — „Bürgerbüro — Hilfe beim Ausfüllen von Formularen“ يعني معاونة فتعمير الفورمولار.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-17",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie suchen eine Wohnung für sich und zwei Kinder mit drei Zimmern, die höchstens 900 Euro kostet.",
+       "q": "Sie suchen eine Wohnung für sich und zwei Kinder mit drei Zimmern, die höchstens 900 Euro kostet.",
        "opts": [
-        "1-Zimmer-Apartment, 500 Euro, ideal für Studenten",
-        "3-Zimmer-Wohnung, 1.200 Euro warm, Neubau",
-        "WG-Zimmer in einer Wohnung mit zwei Erwachsenen",
-        "4-Zimmer-Wohnung, 850 Euro kalt, ab 1. März frei"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 3,
-       "why": "„4-Zimmer“ و„850 Euro“ يعني بيوت كافية وثمن تحت 900، والباقي إما غالي أو صغير.",
+       "a": 8,
+       "why": "i — „Wohnung 4 Zimmer, 850 Euro kalt — ab 1. März frei“ يعني بيت كبير بثمن تحت 900.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-18",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten Ihren Führerschein machen und arbeiten tagsüber.",
+       "q": "Sie möchten Ihren Führerschein machen und arbeiten tagsüber.",
        "opts": [
-        "Fahrschule Kompakt: Theorie am Abend, Praxis am Wochenende",
-        "Fahrschule City: Unterricht nur vormittags",
-        "Autowerkstatt: Reparatur und TÜV",
-        "Busunternehmen: Fahrer gesucht, Erfahrung nötig"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "„Theorie am Abend, Praxis am Wochenende“ يعني النظرية بالليل والتطبيق فالويكاند.",
+       "a": 6,
+       "why": "g — „Fahrschule Kompakt — Theorie am Abend, Praxis am Wochenende“ يعني النظرية بالليل والتطبيق فالويكاند.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-19",
        "src": "exam"
       },
       {
-       "q": "Teil 3 · Sie möchten alte Möbel verschenken, weil Sie umziehen.",
+       "q": "Sie möchten alte Möbel verschenken, weil Sie umziehen.",
        "opts": [
-        "Verschenkemarkt im Internet: Möbel kostenlos abgeben und abholen lassen",
-        "Möbelhaus: neue Schränke mit Lieferung",
-        "Sperrmüll: Abholung nur gegen Gebühr, Termin in vier Wochen",
-        "Flohmarkt am Samstag: Standplatz 15 Euro"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "x"
        ],
-       "a": 0,
-       "why": "„kostenlos abgeben“ يعني تعطي بلا فلوس، و„Sperrmüll … gegen Gebühr“ يعني بفلوس.",
+       "a": 2,
+       "why": "c — „Verschenkemarkt im Internet — Möbel kostenlos abgeben und abholen lassen“ يعني تعطي الموبيليا بلا فلوس وكيجيو ياخدوها.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-20",
        "src": "exam"
+      }
+     ],
+     "offers": [
+      {
+       "k": "a",
+       "de": "Radwerkstatt Fix — Sofortreparatur ohne Termin, auch abends bis 19 Uhr"
+      },
+      {
+       "k": "b",
+       "de": "Gasthaus Zur Linde — Sonntagsmenü für Familien, Kinder essen gratis"
+      },
+      {
+       "k": "c",
+       "de": "Verschenkemarkt im Internet — Möbel kostenlos abgeben und abholen lassen"
+      },
+      {
+       "k": "d",
+       "de": "Supermarkt Frisch — Aushilfe für Samstag und Sonntag gesucht"
+      },
+      {
+       "k": "e",
+       "de": "Bücherei — Leseabend für Erwachsene, jeden Mittwoch"
+      },
+      {
+       "k": "f",
+       "de": "Fitnessstudio Vital — geöffnet bis 23 Uhr, Monatskarte ab 25 Euro"
+      },
+      {
+       "k": "g",
+       "de": "Fahrschule Kompakt — Theorie am Abend, Praxis am Wochenende"
+      },
+      {
+       "k": "h",
+       "de": "Malkurs für Kinder ab 6 Jahren — samstags 10 bis 12 Uhr"
+      },
+      {
+       "k": "i",
+       "de": "Wohnung 4 Zimmer, 850 Euro kalt — ab 1. März frei"
+      },
+      {
+       "k": "j",
+       "de": "Musikschule Klang — Klavierunterricht ab 8 Jahren"
+      },
+      {
+       "k": "k",
+       "de": "Bürgerbüro — Hilfe beim Ausfüllen von Formularen, montags bis freitags"
+      },
+      {
+       "k": "l",
+       "de": "Waschsalon — Waschen und Trocknen in einer Stunde"
       }
      ]
     },

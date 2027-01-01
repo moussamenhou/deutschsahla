@@ -3,13 +3,14 @@
    Exits 0 when every toggle changes something, 1 otherwise, naming the control it
    clicked and the subtree that did not change. */
 const puppeteer=require(process.env.PUPPETEER_PATH||'puppeteer-core');
+const {CHROME_ARGS}=require('./chrome-args.cjs');
 const BASE=process.argv[2]||'http://127.0.0.1:8899/de/';
 const PAGES=(process.env.CHECK_PAGES||'#/lesson/a1-m01-l1,#/write,#/cards').split(',');
 const SEL='[data-toggle-ar],[data-toggle]';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 (async()=>{
   const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',
-    args:['--no-sandbox','--disable-dev-shm-usage','--hide-scrollbars','--mute-audio']});
+    args:CHROME_ARGS});
   const p=await b.newPage(); await p.setViewport({width:1440,height:900});
   const fails=[]; let checked=0;
   for(const route of PAGES){
