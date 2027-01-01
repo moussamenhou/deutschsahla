@@ -95,7 +95,8 @@ export async function dictPage(){
           <button class="fav-btn ${isFav(w.de)?'on':''}" data-fav="${esc(w.de)}" aria-label="المفضلة">${isFav(w.de)?'★':'☆'}</button>
           <div class="dw">
             <div class="w">${w.level?`<span class="chip chip-tiny">${w.level}</span>`:`<span class="chip chip-tiny chip-quiet" title="كلمة في القاموس لا يدرّسها أي درس بعد">لا يدرّسها درس</span>`}${art?`<span class="art ${art[1]}">${art[1]}</span> `:''}${esc(w.de.replace(/^(der|die|das)\s/,''))}</div>
-            <div class="sub"><span class="ar">${esc(w.ar)}</span>${w.pl?`<span class="pl">${esc(w.pl)}</span>`:''}</div>
+            <div class="sub"><span class="ar">${esc(w.ar)}</span></div>
+            ${w.pl?`<div class="pl"><span class="pl-k">الجمع</span><bdi dir="ltr">${esc(w.pl)}</bdi></div>`:''}
           </div>
           <div class="acts">
             ${openList&&inList(w)?`<button class="chip" data-unlist="${esc(w.de)}" title="أزل من القائمة">−</button>`:''}
@@ -228,7 +229,7 @@ export async function dictQuiz(){
           else if(x===btn)x.classList.add('chip-err');});
         if(ok)right++; else wrong.push(q.w);
         box.querySelector('#fb').innerHTML=ok?'<b style="color:var(--ok,#2e7d32)">صحيح.</b>'
-          :`<b>الصحيح: ${esc(q.w.de)}</b> — ${esc(q.w.ar)}${q.w.pl?` · ${esc(q.w.pl)}`:''}`;
+          :`<b>الصحيح: ${esc(q.w.de)}</b> — ${esc(q.w.ar)}${q.w.pl?` · الجمع ${esc(q.w.pl)}`:''}`;
         setTimeout(()=>{i++;ask()},ok?600:1300);
       }));
     };

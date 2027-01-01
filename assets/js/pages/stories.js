@@ -54,7 +54,7 @@ export async function storyPage(id){
   const has=await hasAudio();
   const vocab=(f.vocab||[]).map(v=>`<div class="dict-row">
       <div class="dw"><div class="w">${esc(v.de)}</div><div class="ar">${esc(v.ar)}</div></div>
-      <span class="pl">${v.pl?esc(v.pl):''}</span>
+      <span class="pl">${v.pl?`<span class="pl-k">الجمع</span><bdi dir="ltr">${esc(v.pl)}</bdi>`:''}</span>
       ${has(v.de)?`<button class="audio-btn" data-say="${esc(v.de)}" aria-label="اسمع">${ICON.speaker}</button>`:''}
     </div>${v.ex?`<div class="tiny" style="margin:-.2rem 0 .7rem">${esc(v.ex)} — ${esc(v.exAr||'')}</div>`:''}`).join('');
   const beats=(f.beats||[]).map(b=>`<p class="story-beat"><span>${esc(b.ar)}</span><i class="lat">${esc(b.de)}</i></p>`).join('');

@@ -316,7 +316,9 @@ html[data-theme="dark"] .filters button.on{background:var(--gold);color:#16120A;
 .dict-row .w{font-family:var(--f-lat);font-weight:600;font-size:.95rem;direction:ltr;text-align:left;unicode-bidi:plaintext}
 .dict-row .ar{font-size:.84rem;color:var(--muted)}
 .dict-row .sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .5rem;min-width:0}
-.dict-row .pl{font-family:var(--f-lat);font-size:.7rem;color:var(--muted-2);direction:ltr;text-align:start;unicode-bidi:plaintext;overflow-wrap:anywhere}
+.dict-row .pl{display:flex;align-items:baseline;gap:.3rem;font-size:.7rem;color:var(--muted-2)}
+.dict-row .pl-k{font-size:.66rem;color:var(--muted-2)}
+.dict-row .pl bdi{font-family:var(--f-lat);direction:ltr;unicode-bidi:plaintext;overflow-wrap:anywhere}
 .dict-row .acts{display:flex;align-items:center;gap:.4rem;flex:none}
 .dict-row .audio-btn,.dict-row .add-card{flex:none}
 .dict-empty{text-align:center;padding:2.4rem 1rem;color:var(--muted)}
