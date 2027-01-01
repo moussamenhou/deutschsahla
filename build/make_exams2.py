@@ -24,11 +24,11 @@ A1_H=[
  LQ(2,"فين كيمشي؟","Ich fahre mit dem Bus zum Bahnhof.",["لمحطة القطار","للمدرسة","للمطعم"],0,"Bahnhof = محطة القطار."),
  LQ(2,"شحال الثمن؟","Das kostet neunzehn Euro fünfzig.",["19,50","90,50","19,05"],0,"neunzehn = 19."),
  LQ(2,"شنو كيوجعو؟","Mir tut der Kopf weh.",["الراس","الكرش","الرجل"],0,"der Kopf = الراس."),
- LQ(3,"واش الجملة اللي كتشوف صحيحة؟","Der Zug nach Hamburg fährt um vierzehn Uhr.",RF,1,"الطرين فـ14:00، والجملة كتقول 15:00.",stmt="Der Zug fährt um 15 Uhr."),
- LQ(3,"واش الجملة صحيحة؟","Die Praxis ist am Freitag geschlossen.",RF,0,"geschlossen = مسدودة، والجملة كتقول نفس الشي.",stmt="Die Praxis ist am Freitag zu."),
- LQ(3,"واش الجملة صحيحة؟","Das Zimmer kostet vierhundertfünfzig Euro.",RF,1,"الثمن 450، والجملة كتقول 540.",stmt="Das Zimmer kostet 540 Euro."),
- LQ(3,"واش الجملة صحيحة؟","Bitte rufen Sie mich morgen an.",RF,1,"قال «غدا»، والجملة كتقول «اليوم».",stmt="Ich soll heute anrufen."),
- LQ(3,"واش الجملة صحيحة؟","Der Kurs ist am Dienstag und Donnerstag.",RF,0,"جوج أيام فالأسبوع = zweimal pro Woche.",stmt="Der Kurs ist zweimal pro Woche."),
+ LQ(3,"من أي رصيف يمشي قطار هامبورغ؟","Willkommen bei der Auskunft der Bahn. Der Zug nach Hamburg fährt heute von Gleis neun.",["الرصيف 9", "الرصيف 19", "الرصيف 4"],0,"«Gleis neun» يعني الرصيف 9، و«neunzehn» كتكون 19."),
+ LQ(3,"أي نهار العيادة مسدودة؟","Guten Tag, hier ist die Praxis Doktor Weber. Am Freitag ist die Praxis geschlossen. Bitte rufen Sie am Montag wieder an.",["الاثنين", "الجمعة", "الأحد"],1,"«am Freitag geschlossen» يعني مسدودة نهار الجمعة، والاثنين هو نهار الاتصال."),
+ LQ(3,"متى يغلق المحل اليوم؟","Guten Tag, hier ist die Bäckerei Sonne. Unser Geschäft schließt heute schon um achtzehn Uhr.",["18:00", "8:00", "20:00"],0,"«achtzehn Uhr» يعني 18:00، ماشي 8:00."),
+ LQ(3,"شنو رقم الغرفة؟","Guten Abend, hier ist das Hotel Adler. Ihr Zimmer ist Nummer dreihundertfünfzig. Der Schlüssel liegt an der Rezeption.",["رقم 350", "رقم 315", "رقم 530"],0,"«dreihundertfünfzig» يعني 350."),
+ LQ(3,"أي نهارين فيه الكورس؟","Guten Tag, hier ist die Sprachschule Mitte. Der Kurs ist am Dienstag und am Donnerstag.",["الثلاثاء والخميس", "الثلاثاء والأربعاء", "الاثنين والخميس"],0,"«Dienstag und Donnerstag» يعني الثلاثاء والخميس."),
 ]
 A1_L=[
  RQ(1,"واش الجملة صحيحة؟",RF,0,"النص كيقول بلي كتسكن ففيينا.",text="Ich heiße Laura und wohne in Wien.\n(الجملة: Laura wohnt in Wien.)"),
@@ -82,11 +82,11 @@ A2_H=[
  LQ(2,"شحال الكراء؟","Die Miete kostet siebenhundertzwanzig Euro warm.",["720","270","702"],0,"siebenhundertzwanzig = 720."),
  LQ(2,"علاش ما كيقدرش يجي؟","Ich kann am Freitag nicht kommen, ich habe einen Arzttermin.",["عندو موعد عند الطبيب","عندو خدمة","مسافر"],0,"Arzttermin = موعد طبيب."),
  LQ(2,"شنو كيبغي يفتح؟","Könnten Sie bitte das Fenster öffnen? Es ist warm hier.",["التاقة","الباب","الضو"],0,"das Fenster = التاقة."),
- LQ(3,"واش الجملة صحيحة؟","Der Kurs findet ab dem fünften März statt.",RF,1,"الجملة كتقول 15 مارس، والمسموع 5 مارس.",stmt="Der Kurs beginnt am 15. März."),
- LQ(3,"واش الجملة صحيحة؟","Das Paket können Sie in der Filiale abholen.",RF,0,"abholen = ياخد من الفرع، والجملة صحيحة.",stmt="Man kann das Paket im Laden abholen."),
- LQ(3,"واش الجملة صحيحة؟","Die Wohnung ist ab sofort frei.",RF,1,"المسموع: ab dem ersten April.",stmt="Die Wohnung ist ab April frei."),
- LQ(3,"واش الجملة صحيحة؟","Man braucht einen Termin für das Amt.",RF,0,"المسموع: ohne Termin geht es nicht.",stmt="Für das Amt braucht man einen Termin."),
- LQ(3,"واش الجملة صحيحة؟","Der Zug hat eine Stunde Verspätung.",RF,1,"المسموع: zehn Minuten.",stmt="Der Zug hat eine Stunde Verspätung."),
+ LQ(3,"أين تجد هذا الشخص؟","Frau Baumann, die Leiterin Export? Die finden Sie gleich gegenüber dem Chefbüro, die Tür mit dem grünen Schild.",["a", "b", "c", "d", "e", "f", "g", "h", "i"],1,"b — „gegenüber dem Chefbüro“ يعني قبالة مكتب الرئيس، والباب فيه لوحة خضرا."),
+ LQ(3,"أين تجد هذا الشخص؟","Der Sohn vom Chef ist heute im Schreibbüro, er tippt dort die Adressen für die Einladungen.",["a", "b", "c", "d", "e", "f", "g", "h", "i"],8,"i — „im Schreibbüro“ يعني فمكتب الكتابة، وهو كيكتب العناوين."),
+ LQ(3,"أين تجد هذا الشخص؟","Unser Hausarbeiter Herr Kolb ist in der Werkstatt, er repariert gerade ein Regal.",["a", "b", "c", "d", "e", "f", "g", "h", "i"],5,"f — „in der Werkstatt“ يعني فالورشة، وهو كيصلح رف."),
+ LQ(3,"أين تجد هذا الشخص؟","Die Praktikantin steht im Kopierraum und kopiert die Unterlagen für die Sitzung.",["a", "b", "c", "d", "e", "f", "g", "h", "i"],4,"e — „im Kopierraum“ يعني فبلاصة التصوير، وهي كتصور الوراق."),
+ LQ(3,"أين تجد هذا الشخص؟","Die Sekretärin ist am Empfang, sie erwartet Besuch von der Firma Weber.",["a", "b", "c", "d", "e", "f", "g", "h", "i"],2,"c — „am Empfang“ يعني فالاستقبال، وهي كتسنى ناس من شركة Weber."),
 ]
 A2_L=[
  RQ(1,"واش الجملة صحيحة؟",RF,0,"اللي كتبت هي اللي مريضة.",text="Sehr geehrte Frau Weber, leider muss ich unseren Termin am Donnerstag absagen. Ich bin krank.\n(الجملة: Frau Weber ist krank.)"),
