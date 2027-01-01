@@ -1076,13 +1076,15 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 .wrong-row{border:1px solid var(--line);border-radius:var(--r-sm);padding:.55rem .7rem;background:var(--paper)}
 .wr-head{display:flex;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--muted)}
 .wr-part{font-weight:600}
-.wr-a{display:grid;grid-template-columns:3.6em minmax(0,1fr);align-items:baseline;gap:.15rem .5rem;margin-top:.3rem;font-size:.9rem}
-.wr-lab{font-size:.72rem;color:var(--muted-2);text-align:start}
+.wr-a{display:grid;grid-template-columns:3.6em minmax(0,1fr);align-items:baseline;gap:.15rem .5rem;margin-top:.3rem;font-size:.9375rem}
+.wr-lab{font-size:.78rem;color:var(--muted);text-align:start}
 .wr-bad{color:var(--err);text-decoration:line-through;text-decoration-thickness:1px;overflow-wrap:anywhere}
 .wr-arrow{color:var(--muted-2)}
 .wr-good{color:var(--ok);font-weight:600;overflow-wrap:anywhere}
-.wr-why{font-size:.82rem;color:var(--muted);margin-top:.4rem;line-height:1.7;border-inline-start:2px solid var(--gold-soft);padding-inline-start:.5rem}
-.wr-q{font-size:.84rem;color:var(--ink-2);margin-top:.3rem;line-height:1.65}
+/* the why is the only part of the row that teaches, so it is not the smallest text on it:
+   15px at 1x, with room to breathe */
+.wr-why{font-size:.9375rem;color:var(--ink-2);margin-top:.45rem;line-height:1.8;border-inline-start:2px solid var(--gold-soft);padding-inline-start:.55rem}
+.wr-q{font-size:.9375rem;color:var(--ink);margin-top:.35rem;line-height:1.75}
 
 /* the breakdown column was too narrow for «القواعد والمفردات (2 Teile)» and let the
    result page be nudged sideways at 390 */
@@ -1109,7 +1111,7 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
   .hud-lbl{font-size:.68rem}
 }
 /* the passage an item is about, kept quieter than the question under it */
-.wr-tx{font-size:.82rem;color:var(--muted);margin-top:.35rem;line-height:1.6;
+.wr-tx{font-size:.9rem;color:var(--ink-2);margin-top:.35rem;line-height:1.7;
   border-inline-start:2px solid var(--line);padding-inline-start:.5rem}
 /* an item whose passage lives in the part's intro (B2 and C1): the review offers the
    whole text in place instead of a question with nothing to read */
