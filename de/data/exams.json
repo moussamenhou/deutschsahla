@@ -1712,11 +1712,11 @@
      "minutes": 20,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد، تسمعه مرتين. في الامتحان الحقيقي تسمع التسجيل مرة واحدة، هنا يمكنك أن تعيد بالزر.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "مكالمة من الورشة: متى يمكنك أن تأخذ السيارة؟",
        "say": "Guten Tag, hier ist die Werkstatt Meier. Ihr Auto ist fertig. Sie können es ab acht Uhr dreißig abholen.",
        "opts": [
@@ -1732,7 +1732,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "مكالمة من المكتبة: ماذا عليك أن تحضر معك؟",
        "say": "Guten Tag, hier ist die Stadtbibliothek. Bringen Sie bitte Ihren Ausweis mit. Ohne Ausweis können wir Ihnen keinen Leserausweis geben.",
        "opts": [
@@ -1748,7 +1748,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "ديميتري ينادي: في أي وقت نلتقي؟",
        "say": "Hallo, hier ist Dimitri. Ich kann heute nicht kommen. Treffen wir uns morgen um vier Uhr vor dem Kino?",
        "opts": [
@@ -1764,7 +1764,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "أين نلتقي مع ساشا؟",
        "say": "Hallo, hier ist Sascha. Wir treffen uns nicht am Bahnhof, sondern vor der Bibliothek. Bis später!",
        "opts": [
@@ -1780,7 +1780,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "قطار فرانكفورت–كولونيا: كم الثمن؟",
        "say": "Information zum Zug nach Köln: Abfahrt elf Uhr fünfundvierzig. Der Preis ist neunzehn Euro neunzig.",
        "opts": [
@@ -1796,7 +1796,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "ماذا يوجد بعد الظهر في الثالثة؟",
        "say": "Und jetzt das Programm: Um drei Uhr kommt eine Sendung für Kinder, danach um vier die Nachrichten.",
        "opts": [
@@ -1812,7 +1812,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "كيف سيكون الطقس غداً؟",
        "say": "Der Wetterbericht: Morgen wird es warm, bis zwanzig Grad. Regen ist nicht zu erwarten.",
        "opts": [
@@ -1828,7 +1828,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "ماذا يوجد في الزقاق؟",
        "say": "Verkehrsmeldung: Auf der Hauptstraße läuft ein Hund auf der Fahrbahn. Fahren Sie bitte langsam.",
        "opts": [
@@ -1844,7 +1844,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "من يهنّئ في عيد الميلاد؟",
        "say": "Herzlichen Glückwunsch! Josef, unser Kollege aus dem Studio, hat heute Geburtstag. Wir gratulieren ihm.",
        "opts": [
@@ -1860,7 +1860,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "ماذا يمكنك أن تكسب؟",
        "say": "Und jetzt unser Gewinnspiel: Sie können heute ein Buch gewinnen. Rufen Sie uns an!",
        "opts": [
@@ -1876,86 +1876,156 @@
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "الحوار: أين أرادوا أن يلتقوا؟",
-       "say": "Also, ich schlage vor, wir treffen uns um sechs vor dem Restaurant. Aber lieber am Eingang, nicht drinnen.",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "say": "Frau Baumann, die Leiterin Export? Die finden Sie gleich gegenüber dem Chefbüro, die Tür mit dem grünen Schild.",
        "opts": [
-        "داخل المطعم",
-        "حدا باب المطعم",
-        "في المحطة"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
        "a": 1,
-       "why": "am Eingang يعني حدا الباب.",
+       "why": "b — „gegenüber dem Chefbüro“ يعني قبالة مكتب الرئيس، والباب فيه لوحة خضرا.",
        "id": "telc-a2-hoeren-t3-11",
-       "src": "trainer",
-       "srcId": "m-a2-hoeren-11"
+       "src": "exam",
+       "text": "Leiterin Export"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "الحوار: من سيجلب الحلوى؟",
-       "say": "Ich bringe den Kuchen mit, das ist kein Problem. Du kaufst bitte die Getränke.",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "say": "Der Sohn vom Chef ist heute im Schreibbüro, er tippt dort die Adressen für die Einladungen.",
        "opts": [
-        "هي ستجلب الكعكة",
-        "هو سيجلب الكعكة",
-        "سيشترون الكعكة"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 1,
-       "why": "Ich bringe den Kuchen mit يعني سأجلب الكعكة.",
+       "a": 8,
+       "why": "i — „im Schreibbüro“ يعني فمكتب الكتابة، وهو كيكتب العناوين.",
        "id": "telc-a2-hoeren-t3-12",
-       "src": "trainer",
-       "srcId": "m-a2-hoeren-12"
+       "src": "exam",
+       "text": "Sohn vom Chef"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "الحوار: لماذا لم يستطيعوا الحضور يوم الجمعة؟",
-       "say": "Am Freitag geht es leider nicht, weil ich bis acht Uhr arbeiten muss.",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "say": "Unser Hausarbeiter Herr Kolb ist in der Werkstatt, er repariert gerade ein Regal.",
        "opts": [
-        "لأنه مريض",
-        "لأنه مسافر",
-        "لأنه عليه أن يعمل حتى الثامنة"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 2,
-       "why": "bis acht Uhr arbeiten يعني يعمل حتى 8.",
+       "a": 5,
+       "why": "f — „in der Werkstatt“ يعني فالورشة، وهو كيصلح رف.",
        "id": "telc-a2-hoeren-t3-13",
-       "src": "trainer",
-       "srcId": "m-a2-hoeren-13"
+       "src": "exam",
+       "text": "Hausarbeiter"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "الحوار: ماذا سيفعلون بعد الطعام؟",
-       "say": "Nach dem Essen gehen wir noch ein bisschen spazieren. Der Park ist gleich um die Ecke.",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "say": "Die Praktikantin steht im Kopierraum und kopiert die Unterlagen für die Sitzung.",
        "opts": [
-        "سيعودون إلى المنزل",
-        "سيذهبون إلى السينما",
-        "سيذهبون إلى الحديقة"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 2,
-       "why": "spazieren يعني يتمشى.",
+       "a": 4,
+       "why": "e — „im Kopierraum“ يعني فبلاصة التصوير، وهي كتصور الوراق.",
        "id": "telc-a2-hoeren-t3-14",
-       "src": "trainer",
-       "srcId": "m-a2-hoeren-14"
+       "src": "exam",
+       "text": "Praktikantin"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "الحوار: كم عليهم أن يدفعوا؟",
-       "say": "Zusammen macht das vierzig Euro fünfzig, aber mit der Karte sind es nur achtunddreißig.",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "say": "Die Sekretärin ist am Empfang, sie erwartet Besuch von der Firma Weber.",
        "opts": [
-        "40,50 بالبطاقة",
-        "38 يورو نقداً",
-        "38 يورو بالبطاقة"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
        "a": 2,
-       "why": "mit der Karte achtunddreißig يعني 38 بالبطاقة.",
+       "why": "c — „am Empfang“ يعني فالاستقبال، وهي كتسنى ناس من شركة Weber.",
        "id": "telc-a2-hoeren-t3-15",
-       "src": "trainer",
-       "srcId": "m-a2-hoeren-15"
+       "src": "exam",
+       "text": "Sekretärin"
       }
      ],
-     "name": "Hören — السمع"
+     "name": "Hören — السمع",
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "im ersten Stock"
+       },
+       {
+        "k": "b",
+        "de": "gegenüber dem Chefbüro"
+       },
+       {
+        "k": "c",
+        "de": "am Empfang"
+       },
+       {
+        "k": "d",
+        "de": "neben der Teeküche"
+       },
+       {
+        "k": "e",
+        "de": "im Kopierraum"
+       },
+       {
+        "k": "f",
+        "de": "in der Werkstatt"
+       },
+       {
+        "k": "g",
+        "de": "über dem Computerraum"
+       },
+       {
+        "k": "h",
+        "de": "im Keller"
+       },
+       {
+        "k": "i",
+        "de": "im Schreibbüro"
+       }
+      ]
+     }
     },
     {
      "id": "lesen",
@@ -1967,7 +2037,7 @@
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Wegen Renovierung bleibt die Bäckerei am Montag geschlossen.» متى المخبزة مغلقة؟",
        "opts": [
         "يوم الاثنين",
@@ -1982,7 +2052,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Kasse 3: nur Kartenzahlung. Kasse 1 und 2: bar oder Karte.» أين يمكنك أن تدفع نقداً؟",
        "opts": [
         "الكاسة 3",
@@ -1997,7 +2067,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Sprechstunde Dr. Klein: Dienstag 9 bis 12 Uhr, Donnerstag 15 bis 18 Uhr.» متى يمكنك أن تذهب يوم الخميس؟",
        "opts": [
         "من 9 حتى 12",
@@ -2012,7 +2082,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Bitte benutzen Sie den Hintereingang. Der Haupteingang ist bis Freitag geschlossen.» ماذا عليك أن تفعل؟",
        "opts": [
         "تستنى حتى الجمعة",
@@ -2027,7 +2097,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen.» متى يمكنك أن تسأل عن شيء ضاع؟",
        "opts": [
         "يوم السبت",
@@ -2042,7 +2112,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«Die Brezel hat die Form einer Schleife.»",
        "opts": [
         "richtig (+)",
@@ -2056,7 +2126,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«In Bayern sagt man «Brezel».»",
        "opts": [
         "richtig (+)",
@@ -2070,7 +2140,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«Die Brezel ist ein neues Gebäck aus dem zwanzigsten Jahrhundert.»",
        "opts": [
         "falsch (–)",
@@ -2084,7 +2154,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«Man kann die Brezel auch süß essen.»",
        "opts": [
         "falsch (–)",
@@ -2098,7 +2168,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«Die Brezel ist nur in Deutschland bekannt.»",
        "opts": [
         "falsch (–)",
@@ -2358,8 +2428,8 @@
    "format": "a2",
    "content": {
     "objective": 30,
-    "fresh": 0,
-    "fromTrainer": 30
+    "fresh": 5,
+    "fromTrainer": 25
    }
   },
   {
@@ -2387,11 +2457,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد في محطة القطار. في الامتحان الحقيقي تسمع التسجيل مرة واحدة، وهنا يمكنك إعادته.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "مكالمة من الورشة: من أي ساعة يمكنك أن تأخذ السيارة؟",
        "opts": [
         "من 16:00",
@@ -2406,7 +2476,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "مكالمة من الطبيب: متى الموعد الجديد؟",
        "opts": [
         "الاثنين على 10:00",
@@ -2421,7 +2491,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "المطعم: لكم شخصاً الطاولة؟",
        "opts": [
         "لأربعة أشخاص",
@@ -2436,7 +2506,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "أي خط يجب أن تأخذ؟",
        "opts": [
         "الخط 12",
@@ -2451,7 +2521,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "ماذا يجب أن يجلب الطفل غداً؟",
        "opts": [
         "قبعة وقنينة ماء",
@@ -2466,7 +2536,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "كيف سيكون الطقس بعد الظهر؟",
        "opts": [
         "غادي تكون الشمس",
@@ -2481,7 +2551,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "أين المشكل في الطريق؟",
        "opts": [
         "الطريق السيار 3 مسدود",
@@ -2496,7 +2566,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "متى يبدأ سوق المستعمل؟",
        "opts": [
         "على الساعة 16",
@@ -2511,7 +2581,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "متى تفتح المكتبة نهار السبت؟",
        "opts": [
         "على الساعة 8",
@@ -2526,7 +2596,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "متى المسبح مسدود؟",
        "opts": [
         "نهار الاثنين",
@@ -2541,80 +2611,155 @@
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "إلى أين يريد أن يسافر؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "إلى ميونخ",
-        "إلى برلين",
-        "إلى هامبورغ"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 0,
-       "why": "eine Fahrkarte nach München يعني تذكرة لميونخ.",
+       "a": 5,
+       "why": "f — „im Konferenzraum“ يعني فقاعة الاجتماعات، وعندو اجتماع الصباح كامل.",
        "id": "telc-a2-2-hoeren-t3-11",
-       "say": "Guten Tag, ich möchte eine Fahrkarte nach München. — Einfach oder hin und zurück? — Nur einfach, bitte.",
-       "src": "exam"
+       "say": "Der Direktor ist heute im Konferenzraum, er hat dort den ganzen Vormittag eine Besprechung.",
+       "src": "exam",
+       "text": "der Hoteldirektor"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "متى القطار؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "على 4:30",
-        "على 15:30",
-        "على 14:30"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
        "a": 2,
-       "why": "um vierzehn Uhr dreißig يعني على 14:30.",
+       "why": "c — „im Restaurant“ يعني فالمطعم، وحتى برّا البرد.",
        "id": "telc-a2-2-hoeren-t3-12",
-       "say": "Der nächste Zug nach München fährt um vierzehn Uhr dreißig. — So spät? Gibt es keinen früheren? — Nein, leider nicht.",
-       "src": "exam"
+       "say": "Unsere Kellnerin Frau Sander arbeitet heute im Restaurant, draußen ist es zu kalt.",
+       "src": "exam",
+       "text": "die Kellnerin"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "كم الثمن؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "19 يورو",
-        "29 يورو",
-        "39 يورو"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 1,
-       "why": "neunundzwanzig Euro يعني 29 يورو.",
+       "a": 3,
+       "why": "d — „in der Küche“ يعني فالكوزينة، وكيوجد ماكلة الظهر.",
        "id": "telc-a2-2-hoeren-t3-13",
-       "say": "Das kostet neunundzwanzig Euro. — Neunundzwanzig? Das ist teuer. — Mit der Bahncard wäre es billiger.",
-       "src": "exam"
+       "say": "Der Koch ist in der Küche und bereitet das Mittagessen vor.",
+       "src": "exam",
+       "text": "der Koch"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "من أي رصيف؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "من الرصيف 11",
-        "من الرصيف 7",
-        "من الرصيف 17"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 1,
-       "why": "Von Gleis sieben يعني من الرصيف 7.",
+       "a": 8,
+       "why": "i — „in der Wäscherei“ يعني فبلاصة الغسيل، وكتغسل الفنوط.",
        "id": "telc-a2-2-hoeren-t3-14",
-       "say": "Von Gleis sieben. Der Zug fährt pünktlich. — Danke. Und wo ist Gleis sieben? — Gleich dort hinten.",
-       "src": "exam"
+       "say": "Die Reinigungskraft ist in der Wäscherei und wäscht die Handtücher.",
+       "src": "exam",
+       "text": "die Reinigungskraft"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "ماذا يوجد في القطار؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "مطعم في كل الرحلة",
-        "ما كاينش مطعم",
-        "مطعم، ولكن غير حتى نورنبرغ"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 2,
-       "why": "nur bis Nürnberg يعني المطعم غير حتى نورنبرغ.",
+       "a": 7,
+       "why": "h — „im Keller“ يعني فالطابق السفلي، وكيصلح السخانة.",
        "id": "telc-a2-2-hoeren-t3-15",
-       "say": "Ich habe noch eine Frage: Gibt es im Zug einen Speisewagen? — Ja, aber nur bis Nürnberg.",
-       "src": "exam"
+       "say": "Der Techniker ist im Keller und repariert die Heizung.",
+       "src": "exam",
+       "text": "der Techniker"
       }
-     ]
+     ],
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "an der Rezeption"
+       },
+       {
+        "k": "b",
+        "de": "im ersten Stock"
+       },
+       {
+        "k": "c",
+        "de": "im Restaurant"
+       },
+       {
+        "k": "d",
+        "de": "in der Küche"
+       },
+       {
+        "k": "e",
+        "de": "im Fitnessraum"
+       },
+       {
+        "k": "f",
+        "de": "im Konferenzraum"
+       },
+       {
+        "k": "g",
+        "de": "im Garten"
+       },
+       {
+        "k": "h",
+        "de": "im Keller"
+       },
+       {
+        "k": "i",
+        "de": "in der Wäscherei"
+       }
+      ]
+     }
     },
     {
      "id": "lesen",
@@ -2627,7 +2772,7 @@
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Wegen Renovierung bleibt das Schwimmbad am Montag geschlossen.» متى المسبح مسدود؟",
        "opts": [
         "يوم الأحد",
@@ -2641,7 +2786,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Fahrrad zu verkaufen: 21 Gänge, fast neu, 80 Euro. Tel. 0176 55 44 33.» كم ثمن الدراجة؟",
        "opts": [
         "18 يورو",
@@ -2655,7 +2800,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Hallo Samir, unser Treffen am Donnerstag ist jetzt am Freitag um 15 Uhr. Bis dann, Lisa.» متى اللقاء؟",
        "opts": [
         "الخميس على 15:00",
@@ -2669,7 +2814,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Supermarkt Frisch: Donnerstag bis 22 Uhr geöffnet.» متى يسد المحل نهار الخميس؟",
        "opts": [
         "على الساعة 22:00",
@@ -2683,7 +2828,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Praxis heute geschlossen. Vertretung: Praxis Doktor Roth, Hauptstraße 5.» ماذا تقول اللافتة؟",
        "opts": [
         "العيادة مفتوحة كيما العادة",
@@ -2697,7 +2842,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«الرسالة تقول إن العائلة كتسكن في شقة صغيرة.»",
        "opts": [
         "richtig (+)",
@@ -2710,7 +2855,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«الأب كيخدم فالمدينة، والأم كتخدم فالدار.»",
        "opts": [
         "richtig (+)",
@@ -2723,7 +2868,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«الولدين كيتعلمو فمدرسة قريبة.»",
        "opts": [
         "richtig (+)",
@@ -2736,7 +2881,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«العائلة عندها طوموبيل.»",
        "opts": [
         "richtig (+)",
@@ -2749,7 +2894,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«فالويكاند كيمشيو كاملين للحديقة.»",
        "opts": [
         "richtig (+)",
@@ -3027,11 +3172,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار في دكان. في الامتحان الحقيقي تسمع التسجيل مرة واحدة، وهنا يمكنك إعادته.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "البنك: متى الموعد؟",
        "opts": [
         "الثلاثاء على 9:00",
@@ -3046,7 +3191,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "أين اللقاء؟",
        "opts": [
         "داخل السينما",
@@ -3061,7 +3206,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "حتى متى الصيدلية مفتوحة؟",
        "opts": [
         "حتى 8:30",
@@ -3076,7 +3221,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "ماذا يجب أن تفعل غداً الصباح؟",
        "opts": [
         "تمشي للورشة",
@@ -3091,7 +3236,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Telefonansagen (Notizen ergänzen)",
+       "teilTitle": "Telefonansagen (Notizen ergänzen)",
        "q": "متى التدريب الجديد؟",
        "opts": [
         "الثلاثاء على 19:00",
@@ -3106,7 +3251,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "كيف سيكون الجو غداً؟",
        "opts": [
         "غادي تشتي",
@@ -3121,7 +3266,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "أي وسيلة يأخذ؟",
        "opts": [
         "الباص 3",
@@ -3136,7 +3281,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "كم ثمن الدخول للحفل؟",
        "opts": [
         "بلا فلوس",
@@ -3151,7 +3296,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "متى يفتح المحل الجديد؟",
        "opts": [
         "الاثنين",
@@ -3166,7 +3311,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Radioinformationen (einmal hören)",
+       "teilTitle": "Radioinformationen (einmal hören)",
        "q": "متى تفتح شباك التذاكر؟",
        "opts": [
         "على 15:30",
@@ -3181,80 +3326,155 @@
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "ماذا يريد أن يشتري؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "حذاء",
-        "قميص",
-        "جاكيط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 2,
-       "why": "eine Jacke für den Winter يعني جاكيط للشتاء.",
+       "a": 4,
+       "why": "e — „in der Aula“ يعني فالقاعة الكبيرة، وكتستقبل الوالدين تما.",
        "id": "telc-a2-3-hoeren-t3-11",
-       "say": "Guten Tag, ich suche eine Jacke für den Winter. — Welche Größe brauchen Sie? — Größe M, bitte.",
-       "src": "exam"
+       "say": "Die Schulleiterin ist in der Aula, sie empfängt dort die Eltern der neuen Klassen.",
+       "src": "exam",
+       "text": "die Schulleiterin"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "أي لون اختار؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "الأزرق",
-        "الأحمر",
-        "الأسود"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
-       "a": 0,
-       "why": "in Blau وblau gefällt mir يعني عجبو الأزرق.",
+       "a": 5,
+       "why": "f — „auf dem Schulhof“ يعني فساحة المدرسة، وكيصلح الباب.",
        "id": "telc-a2-3-hoeren-t3-12",
-       "say": "Diese hier in Blau ist sehr schön. — Ja, blau gefällt mir. Was kostet sie? — Fünfundvierzig Euro.",
-       "src": "exam"
+       "say": "Der Hausmeister ist auf dem Schulhof und repariert das Tor.",
+       "src": "exam",
+       "text": "der Hausmeister"
       },
       {
        "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "كيفاش غادي يخلص؟",
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
        "opts": [
-        "بالبطاقة",
-        "بالكاش",
-        "بشيك"
-       ],
-       "a": 0,
-       "why": "mit Karte bezahlen يعني يخلص بالبطاقة.",
-       "id": "telc-a2-3-hoeren-t3-13",
-       "say": "Fünfundvierzig Euro? Das ist okay. Kann ich mit Karte bezahlen? — Ja, natürlich.",
-       "src": "exam"
-      },
-      {
-       "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "ماذا يريد أن يفعل بالجاكيط؟",
-       "opts": [
-        "يلبسها دابا",
-        "يلفها وياخد كيس",
-        "يرجعها"
-       ],
-       "a": 1,
-       "why": "Einpacken يعني يلفها، وeine Tüte يعني كيس.",
-       "id": "telc-a2-3-hoeren-t3-14",
-       "say": "Möchten Sie die Jacke gleich anziehen oder einpacken? — Einpacken, bitte. Und haben Sie eine Tüte?",
-       "src": "exam"
-      },
-      {
-       "teil": 3,
-       "teilTitle": "Teil 3 — Gespräch (Zuordnung)",
-       "q": "أين الخلاص؟",
-       "opts": [
-        "قدام على اليمين",
-        "فالطابق الأول",
-        "قدام على اليسار"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
        ],
        "a": 2,
-       "why": "dort vorne links يعني قدام على اليسار.",
+       "why": "c — „in der Bibliothek“ يعني فالمكتبة، وكتوضب الكتب الجديدة.",
+       "id": "telc-a2-3-hoeren-t3-13",
+       "say": "Die Bibliothekarin ist in der Bibliothek und ordnet die neuen Bücher ein.",
+       "src": "exam",
+       "text": "die Bibliothekarin"
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "opts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
+       ],
+       "a": 3,
+       "why": "d — „im Computerraum“ يعني فقاعة الحواسيب، وكيثبت برامج جديدة.",
+       "id": "telc-a2-3-hoeren-t3-14",
+       "say": "Der Informatiklehrer ist im Computerraum, er installiert neue Programme.",
+       "src": "exam",
+       "text": "der Informatiklehrer"
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Gespräch (Zuordnung)",
+       "q": "أين تجد هذه الشخص؟",
+       "opts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
+       ],
+       "a": 0,
+       "why": "a — „im Sekretariat“ يعني فالكتابة، وكتسجل التسجيلات ديال العام الجديد.",
        "id": "telc-a2-3-hoeren-t3-15",
-       "say": "Die Kasse ist dort vorne links. — Danke schön. Auf Wiedersehen!",
-       "src": "exam"
+       "say": "Die Sekretärin ist im Sekretariat, sie macht die Anmeldungen für das neue Schuljahr.",
+       "src": "exam",
+       "text": "die Sekretärin"
       }
-     ]
+     ],
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "im Sekretariat"
+       },
+       {
+        "k": "b",
+        "de": "im Lehrerzimmer"
+       },
+       {
+        "k": "c",
+        "de": "in der Bibliothek"
+       },
+       {
+        "k": "d",
+        "de": "im Computerraum"
+       },
+       {
+        "k": "e",
+        "de": "in der Aula"
+       },
+       {
+        "k": "f",
+        "de": "auf dem Schulhof"
+       },
+       {
+        "k": "g",
+        "de": "in der Kantine"
+       },
+       {
+        "k": "h",
+        "de": "im Musikraum"
+       },
+       {
+        "k": "i",
+        "de": "im Chemieraum"
+       }
+      ]
+     }
     },
     {
      "id": "lesen",
@@ -3267,7 +3487,7 @@
      "questions": [
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Am Freitag bleibt die Bank geschlossen.» متى البنك مسدود؟",
        "opts": [
         "يوم السبت",
@@ -3281,7 +3501,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Zimmer frei: 350 Euro warm, ab 1. Mai.» كم ثمن الغرفة؟",
        "opts": [
         "35 يورو",
@@ -3295,7 +3515,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Der Deutschkurs beginnt am 4. März, nicht am 4. April.» متى يبدأ الكورس؟",
        "opts": [
         "4 مارس",
@@ -3309,7 +3529,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Bitte nicht rauchen!» ماذا يعني؟",
        "opts": [
         "التدخين مسموح",
@@ -3323,7 +3543,7 @@
       },
       {
        "teil": 1,
-       "teilTitle": "Teil 1 — Information und Anzeige (a, b oder c)",
+       "teilTitle": "Information und Anzeige (a, b oder c)",
        "q": "«Apotheke: Samstag bis 14 Uhr geöffnet.» حتى متى الصيدلية مفتوحة نهار السبت؟",
        "opts": [
         "حتى 14:00",
@@ -3337,7 +3557,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«الرسالة كتقول إن سميرة كتخدم فمكتب.»",
        "opts": [
         "richtig (+)",
@@ -3350,7 +3570,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«سميرة كتتعلم الألمانية من عام.»",
        "opts": [
         "richtig (+)",
@@ -3363,7 +3583,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«كتسكن مع عائلتها.»",
        "opts": [
         "richtig (+)",
@@ -3376,7 +3596,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«نهار الأحد كتمشي للحديقة مع صاحباتها.»",
        "opts": [
         "richtig (+)",
@@ -3389,7 +3609,7 @@
       },
       {
        "teil": 2,
-       "teilTitle": "Teil 2 — Text: richtig (+) oder falsch (–)",
+       "teilTitle": "Text: richtig (+) oder falsch (–)",
        "q": "«بغات تبدل الخدمة فالمستقبل.»",
        "opts": [
         "richtig (+)",

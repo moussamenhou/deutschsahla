@@ -29,7 +29,9 @@ OFFICIAL = {
     'a2': {
         # verified: Lesen T1 a/b/c, T3 "Anzeigen a-h" with one x; Hören T3 is a
         # Zuordnung onto a board ("Ordnen Sie zu und notieren Sie den Buchstaben")
-        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, None, 'Zuordnung onto a board')},
+        # verified from the paper: Hören Teil 3 is one Gespräch, five people to place on a
+        # board of nine places a to i, "Ordnen Sie zu und notieren Sie den Buchstaben"
+        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 9, 'Zuordnung onto nine places')},
         'lesen':  {1: (5, 3, 'a/b/c'), 2: (5, 2, 'richtig/falsch'), 3: (5, 9, 'ads a-h + x')},
     },
     'b1': {
@@ -64,11 +66,6 @@ ALLOW = {
     # A1: Lesen Teil 2 is "a oder b" and Teil 3 is richtig/falsch, ours offer three
     # options in both; Hören Teil 3 is a/b/c and ours offers two. Mechanical: options
     # out, options in, keys re-derived.
-
-    # A2: Hören Teil 3 is a Zuordnung onto a board; ours is three options per item.
-    ('telc-a2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
-    ('telc-a2-2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
-    ('telc-a2-3', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
 
     # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
     # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
