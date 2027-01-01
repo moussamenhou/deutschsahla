@@ -5,7 +5,11 @@ import * as D from '../data.js';
 import {shell} from '../ui.js';
 
 const wc=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
-const mins=n=>Math.max(1,Math.round(n/110));
+/* reading speed belongs to the level: 110 words a minute is a B2 habit, and it made an
+   A1 text look four times shorter than it is for the reader it was written for. Rounded
+   up, so a text never claims to be faster than it is. */
+const WPM={A1:50,A2:70,B1:90,B2:110,C1:130};
+const mins=(n,level)=>Math.max(1,Math.ceil(n/(WPM[String(level||'').toUpperCase()]||70)));
 const R=()=>{if(!store.s.reading||typeof store.s.reading!=='object')store.s.reading={texts:{}};return store.s.reading;};
 /* a stable shuffle: the same text gives the same options every visit */
 function rot(a,k){const n=a.length;if(!n)return a;const j=((k%n)+n)%n;return a.slice(j).concat(a.slice(0,j));}
@@ -37,13 +41,15 @@ export async function readShelf(){
   const lvls=[...new Set(films.filter(f=>f.kind==='text').map(f=>f.level))].filter(Boolean).sort();
   const done=films.filter(f=>(st.texts[f.id]||{}).done).length;
   const words=films.reduce((n,f)=>n+wc(f.transcript_de),0);
+  /* the shelf total is the sum of the cards, never a second computation */
+  const totalMins=films.reduce((n,f)=>n+mins(wc(f.transcript_de),f.level),0);
   return shell(`<div class="page">
     <div class="page-head"><div class="kicker">القراءة</div><h1 class="h2">نصوص للقراءة</h1>
       <p class="lead" style="margin:0">${[written?`${written} ${arCount(written,{one:'نص مكتوب',two:'نصان مكتوبان',few:'نصوص مكتوبة',many:'نصاً مكتوباً'})} لهذا الموقع (${lvls.join(' · ')})`:'',(films.length-written)?`${films.length-written} ${arCount(films.length-written,{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'})} من قصص الموقع`:''].filter(Boolean).join('، ')}. تقرأ الألمانية فقرة فقرة، وتفتح الترجمة العربية حين تحتاجها، ثم تتأكد من مفردات النص.</p></div>
     <div class="stat-grid" style="margin-top:var(--sp-5)">
       <div class="stat"><div class="k">نصوص</div><b>${films.length}</b><div class="sub">${done} منها قرأتها</div></div>
       <div class="stat"><div class="k">كلمات</div><b>${grp(words)}</b><div class="sub">في كل النصوص</div></div>
-      <div class="stat"><div class="k">الوقت</div><b>${mins(words)}</b><div class="sub">دقيقة لقراءتها كلها</div></div>
+      <div class="stat"><div class="k">الوقت</div><b>${totalMins}</b><div class="sub">دقيقة لقراءتها كلها</div></div>
     </div>
     <div class="rd-grid">
       ${films.map(f=>{const t=st.texts[f.id]||{};const w=wc(f.transcript_de);
@@ -51,7 +57,7 @@ export async function readShelf(){
           <div class="row-between"><span class="row" style="gap:.3rem;flex-wrap:wrap"><span class="chip">${esc(f.level||'')}</span><span class="chip">${f.kind==='text'?'نص مكتوب':'قصة'}</span></span>${t.done?`<span class="chip chip-ok">قُرئ${t.score!=null?` · ${t.score}/${t.total}`:''}</span>`:''}</div>
           <div class="h4" style="margin:.5rem 0 .2rem">${esc(f.title_ar||f.id)}</div>
           <div class="tiny de" dir="ltr">${esc(f.title_de||'')}</div>
-          <div class="tiny" style="margin-top:.45rem">${w} ${arN(w,'word')} · ${arNP(mins(w),'minute')} · ${(f.vocab||[]).length} ${arCount((f.vocab||[]).length,{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'})}</div>
+          <div class="tiny" style="margin-top:.45rem">${w} ${arN(w,'word')} · ${arNP(mins(w,f.level),'minute')} · ${(f.vocab||[]).length} ${arCount((f.vocab||[]).length,{one:'مفردة',two:'مفردتان',few:'مفردات',many:'مفردة'})}</div>
         </a>`;}).join('')}
     </div>
     <p class="tiny" style="margin-top:var(--sp-5)">لا نص هنا ورقة امتحان، ولا واحد منها منقول من كتاب. والترجمة موجودة لتفتحها حين تحتاجها، لا لتقرأها قبل الألمانية.</p>
@@ -77,7 +83,7 @@ export async function readText(id){
   const html=shell(`<div class="page page-narrow">
     <div class="crumb"><a href="#/read">القراءة</a><span class="sep">/</span><span>${esc(f.title_ar||f.id)}</span></div>
     <div class="page-head">
-      <div class="kicker">${esc(f.level||'')} · ${w} ${arN(w,'word')} · ${arNP(mins(w),'minute')}</div>
+      <div class="kicker">${esc(f.level||'')} · ${w} ${arN(w,'word')} · ${arNP(mins(w,f.level),'minute')}</div>
       <h1 class="h2">${esc(f.title_ar||f.id)}</h1>
       <p class="small de" dir="ltr" style="margin:0">${esc(f.title_de||'')}</p>
     </div>
