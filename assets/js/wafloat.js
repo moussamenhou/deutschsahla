@@ -171,16 +171,30 @@ function dissolve(el,after){
 
 /* called on every route change, before the new page is rendered: the pill belongs to
    the home page and to nothing else */
+/* the hash is the truth about where we are. render() calls this with the path it
+   just resolved, but on a cold load the pill can mount a tick after a route change,
+   which left the channel button sitting on the exam review over the explanation.
+   So the mount itself checks the hash, and a mount that lost the race is dropped. */
+const onHome=()=>{
+  const h=location.hash.replace(/^#/,'');
+  return h===''||h==='/'||h.startsWith('/?');
+};
+
 export function syncChannelFloat(isHome){
   if(isHome){
     if(pill)return;
+    if(!onHome())return;
     stop();
     pill=buildPill();
     document.body.appendChild(pill);
     document.body.classList.add('has-wa');
     const fresh=pill;
     fresh.style.pointerEvents='none';   /* nothing to tap until it is whole */
-    whenRevealed(()=>{if(pill===fresh)assemble(fresh);});
+    whenRevealed(()=>{
+      if(pill!==fresh)return;
+      if(!onHome()){pill=null;fresh.remove();document.body.classList.remove('has-wa');return;}
+      assemble(fresh);
+    });
     return;
   }
   document.body.classList.remove('has-wa');
