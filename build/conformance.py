@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Print every paper's shape against the official telc structure, part by part.
+
+The shapes below are read from the official Übungstests, not from memory:
+  A1  telc Start Deutsch 1, Übungstest 1 (5070-B00-010106)
+  A2  telc Deutsch A2, Übungstest 1 (5090-B00-010107)
+  B1  Zertifikat Deutsch / telc Deutsch B1, Übungstest 1
+  B2  telc Deutsch B2, Übungstest (5023-B00-010201)
+  C1  telc Deutsch C1, Übungstest 3 (5029B00030101)
+
+Each entry is (questions, options per question, task). 'options' is the number of
+answers a candidate chooses between on one item: 2 for richtig/falsch, 3 for
+a/b/c, and the size of the board for a Zuordnungsaufgabe (headlines, ads, pool).
+
+  python3 build/conformance.py            # the table, with mismatches flagged
+"""
+import json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.dirname(HERE)
+
+# (questions, options, task) per level -> part -> teil
+OFFICIAL = {
+    'a1': {
+        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 2, 'richtig/falsch')},
+        'lesen':  {1: (5, 2, 'richtig/falsch'), 2: (5, 2, 'a oder b'), 3: (5, 2, 'richtig/falsch')},
+    },
+    'a2': {
+        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 3, 'a/b/c')},
+        'lesen':  {1: (5, 3, 'a/b/c'), 2: (5, 2, 'richtig/falsch'), 3: (5, 9, 'ads a-h + x')},
+    },
+    'b1': {
+        'lesen':  {1: (5, 4, 'headlines (ours: 4 per item)'), 2: (5, 3, 'a/b/c'),
+                   3: (10, 13, 'ads a-l + x')},
+        'sprachbausteine': {1: (10, 3, 'a/b/c'), 2: (10, 3, 'pool a-o')},
+        'hoeren': {1: (5, 2, 'richtig/falsch'), 2: (10, 2, 'richtig/falsch'), 3: (5, 2, 'richtig/falsch')},
+    },
+    'b2': {
+        'lesen':  {1: (5, 4, 'headlines (ours: 4 per item)'), 2: (5, 3, 'a/b/c'),
+                   3: (10, 13, 'ads a-l + x')},
+        'sprachbausteine': {1: (10, 3, 'a/b/c'), 2: (10, 3, 'pool a-o')},
+        'hoeren': {1: (5, 2, 'richtig/falsch'), 2: (10, 2, 'richtig/falsch'), 3: (5, 2, 'richtig/falsch')},
+    },
+    'c1': {
+        'lesen':  {1: (6, 4, 'gaps a-e'), 2: (6, 5, 'sections a-e'), 3: (12, 3, '11 r/f/nit + 1 title')},
+        'sprachbausteine': {1: (22, 4, 'a/b/c/d')},
+        'hoeren': {1: (8, 3, 'a/b/c'), 2: (10, 3, 'a/b/c'), 3: (10, 3, 'a/b/c')},
+    },
+}
+
+
+def main():
+    data = json.load(open(os.path.join(SITE, 'de', 'data', 'exams.json'), encoding='utf-8'))
+    bad = 0
+    for e in data['exams']:
+        lvl = e['level']
+        print('\n' + e['id'])
+        for part in e['parts']:
+            qs = part.get('questions') or []
+            if not qs:
+                continue
+            byt = {}
+            for q in qs:
+                byt.setdefault(q.get('teil'), []).append(q)
+            for t, items in sorted(byt.items()):
+                opts = sorted({len(q['opts']) for q in items})
+                off = OFFICIAL.get(lvl, {}).get(part['id'], {}).get(t)
+                if not off:
+                    print('  %-16s T%-3s ours %2d q, %s  official: no row' % (part['id'], t, len(items), opts))
+                    continue
+                oq, oo, task = off
+                ok = (len(items) == oq and opts == [oo])
+                if not ok:
+                    bad += 1
+                print('  %-16s T%-3s ours %2d q, %-9s official %2d q, %-2d  %-22s %s'
+                      % (part['id'], t, len(items), str(opts), oq, oo, task, '' if ok else '<-- MISMATCH'))
+    print('\n%d mismatched rows' % bad)
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
