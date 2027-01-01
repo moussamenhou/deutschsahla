@@ -133,6 +133,7 @@ main{min-height:60vh;padding-bottom:calc(var(--tab) + 1.5rem)}
 .lesson-row.done .st{background:var(--ok);border-color:var(--ok);color:#fff}
 .lesson-row b{font-weight:600;font-size:.9rem;line-height:1.4}
 .lesson-row small{display:block;font-size:.72rem;color:var(--muted-2)}
+.lesson-row small.lr-min{font-size:.72rem;color:var(--muted-2);margin-top:.1rem}
 .lesson-row a.go{margin-inline-start:auto;font-size:.78rem;font-weight:700;color:var(--gold-ink);flex:none}
 html[data-theme="dark"] .lesson-row a.go{color:var(--gold-2)}
 

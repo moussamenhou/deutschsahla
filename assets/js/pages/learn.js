@@ -88,7 +88,7 @@ export async function levelPage(level){
   <div class="page">
     <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><span>${lv.name}</span></div>
     <div class="page-head">
-      <div class="kicker">${mix(esc(`${lv.name} · ${lv.modules} ${arN(lv.modules,'module')}`))}</div>
+      <div class="kicker"><bdi>${grp(lv.modules)} ${arN(lv.modules,'module')}</bdi> · <bdi class="lat">${esc(lv.name)}</bdi></div>
       <h1 class="h2">${esc(lv.title)} — ${esc(lv.desc)}</h1>
       <div class="row" style="flex-wrap:wrap;gap:.4rem">
         <span class="chip">${lv.lessons} ${arN(lv.lessons,'lesson')}</span><span class="chip">${lv.hours} ${arN(lv.hours,'hour')} تقديرية</span>
@@ -120,7 +120,7 @@ export async function levelPage(level){
           <p class="small" style="margin:.7rem 0">${esc(m.desc)}</p>
           ${m.lessons.map(l=>`<div class="lesson-row ${store.s.lessons[l.id]?'done':''}">
             <span class="st">${store.s.lessons[l.id]?ICON.check:''}</span>
-            <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)} · ${arNP(l.minutes,'minute')}</small></span>
+            <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)}</small><small class="lr-min">${arNP(l.minutes,'minute')}</small></span>
             <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'أعد':'ادخل'}</a>
           </div>`).join('')}
         </div>
