@@ -30,7 +30,7 @@
         "3"
        ],
        "a": 0,
-       "why": "Gleis sieben = الرصيف 7.",
+       "why": "Gleis sieben يعني الرصيف 7.",
        "teilTitle": "kurze Ansagen",
        "id": "telc-a1-hoeren-t1-1",
        "src": "trainer",
@@ -46,7 +46,7 @@
         "18:00"
        ],
        "a": 2,
-       "why": "achtzehn = 18.",
+       "why": "achtzehn يعني 18.",
        "teilTitle": "kurze Ansagen",
        "id": "telc-a1-hoeren-t1-2",
        "src": "trainer",
@@ -62,7 +62,7 @@
         "الاثنين 9:00"
        ],
        "a": 2,
-       "why": "Montag = الاثنين، neun = 9.",
+       "why": "Montag يعني الاثنين، neun يعني 9.",
        "teilTitle": "kurze Ansagen",
        "id": "telc-a1-hoeren-t1-3",
        "src": "trainer",
@@ -78,7 +78,7 @@
         "الجمعة"
        ],
        "a": 0,
-       "why": "Mittwoch = الأربعاء.",
+       "why": "Mittwoch يعني الأربعاء.",
        "teilTitle": "kurze Ansagen",
        "id": "telc-a1-hoeren-t1-4",
        "src": "trainer",
@@ -94,7 +94,7 @@
         "13 أكتوبر"
        ],
        "a": 0,
-       "why": "dritten = 3.",
+       "why": "dritten يعني 3.",
        "teilTitle": "kurze Ansagen",
        "id": "telc-a1-hoeren-t1-5",
        "src": "trainer",
@@ -110,7 +110,7 @@
         "أتاي"
        ],
        "a": 1,
-       "why": "Wasser = ما.",
+       "why": "Wasser يعني ما.",
        "teilTitle": "kurze Gespräche",
        "id": "telc-a1-hoeren-t2-6",
        "src": "trainer",
@@ -126,7 +126,7 @@
         "الخميس 12:00"
        ],
        "a": 1,
-       "why": "Donnerstag = الخميس.",
+       "why": "Donnerstag يعني الخميس.",
        "teilTitle": "kurze Gespräche",
        "id": "telc-a1-hoeren-t2-7",
        "src": "trainer",
@@ -142,7 +142,7 @@
         "للمطعم"
        ],
        "a": 0,
-       "why": "Bahnhof = محطة القطار.",
+       "why": "Bahnhof يعني محطة القطار.",
        "teilTitle": "kurze Gespräche",
        "id": "telc-a1-hoeren-t2-8",
        "src": "trainer",
@@ -158,7 +158,7 @@
         "19,05"
        ],
        "a": 1,
-       "why": "neunzehn = 19.",
+       "why": "neunzehn يعني 19.",
        "teilTitle": "kurze Gespräche",
        "id": "telc-a1-hoeren-t2-9",
        "src": "trainer",
@@ -174,7 +174,7 @@
         "الراس"
        ],
        "a": 2,
-       "why": "der Kopf = الراس.",
+       "why": "der Kopf يعني الراس.",
        "teilTitle": "kurze Gespräche",
        "id": "telc-a1-hoeren-t2-10",
        "src": "trainer",
@@ -205,7 +205,7 @@
         "صحيح"
        ],
        "a": 1,
-       "why": "geschlossen = مغلقة، والجملة تقول الشيء نفسه.",
+       "why": "geschlossen يعني مغلقة، والجملة تقول الشيء نفسه.",
        "stmt": "Die Praxis ist am Freitag zu.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-12",
@@ -253,7 +253,7 @@
         "صحيح"
        ],
        "a": 1,
-       "why": "مرتان في الأسبوع = zweimal pro Woche.",
+       "why": "مرتان في الأسبوع يعني zweimal pro Woche.",
        "stmt": "Der Kurs ist zweimal pro Woche.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-15",
@@ -324,7 +324,7 @@
         "غلط"
        ],
        "a": 0,
-       "why": "von acht bis vier = حتى 16:00.",
+       "why": "von acht bis vier يعني حتى 16:00.",
        "text": "Ich arbeite von acht bis vier.\n(الجملة: Ich arbeite bis 16 Uhr.)",
        "teilTitle": "kurze Texte",
        "id": "telc-a1-lesen-t1-4",
@@ -355,7 +355,7 @@
         "في المكتب"
        ],
        "a": 1,
-       "why": "die Kasse = الكاشير.",
+       "why": "die Kasse يعني الكاشير.",
        "text": "Zahlen Sie bitte an der Kasse.",
        "teilTitle": "Anzeigen und Schilder",
        "id": "telc-a1-lesen-t2-6",
@@ -371,7 +371,7 @@
         "الباسبور"
        ],
        "a": 2,
-       "why": "der Pass = الباسبور.",
+       "why": "der Pass يعني الباسبور.",
        "text": "Bitte bringen Sie Ihren Pass mit.",
        "teilTitle": "Anzeigen und Schilder",
        "id": "telc-a1-lesen-t2-7",
@@ -387,7 +387,7 @@
         "من الاثنين للجمعة"
        ],
        "a": 2,
-       "why": "Montag bis Freitag = من الاثنين للجمعة.",
+       "why": "Montag bis Freitag يعني من الاثنين للجمعة.",
        "text": "Geöffnet: Montag bis Freitag, 9 bis 18 Uhr.",
        "teilTitle": "Anzeigen und Schilder",
        "id": "telc-a1-lesen-t2-8",
@@ -403,7 +403,7 @@
         "التصوير"
        ],
        "a": 0,
-       "why": "rauchen = يدخن.",
+       "why": "rauchen يعني يدخن.",
        "text": "Rauchen verboten!",
        "teilTitle": "Anzeigen und Schilder",
        "id": "telc-a1-lesen-t2-9",
@@ -419,7 +419,7 @@
         "2 مرات"
        ],
        "a": 2,
-       "why": "zweimal = مرتان.",
+       "why": "zweimal يعني مرتان.",
        "text": "Kurs A1: zwölf Wochen, zweimal pro Woche.",
        "teilTitle": "Anzeigen und Schilder",
        "id": "telc-a1-lesen-t2-10",
@@ -435,7 +435,7 @@
         "شقتان"
        ],
        "a": 1,
-       "why": "Kinder = أطفال.",
+       "why": "Kinder يعني أطفال.",
        "text": "Mein Bruder ist verheiratet und hat zwei Kinder.",
        "teilTitle": "kurze Mitteilungen",
        "id": "telc-a1-lesen-t3-11",
@@ -451,7 +451,7 @@
         "خرج مبكراً"
        ],
        "a": 0,
-       "why": "Verspätung = تأخير.",
+       "why": "Verspätung يعني تأخير.",
        "text": "Der Zug hat zwanzig Minuten Verspätung.",
        "teilTitle": "kurze Mitteilungen",
        "id": "telc-a1-lesen-t3-12",
@@ -467,7 +467,7 @@
         "تذكرة"
        ],
        "a": 0,
-       "why": "Dienstag = الثلاثاء.",
+       "why": "Dienstag يعني الثلاثاء.",
        "text": "Ich möchte einen Termin am Dienstag.",
        "teilTitle": "kurze Mitteilungen",
        "id": "telc-a1-lesen-t3-13",
@@ -483,7 +483,7 @@
         "في المطعم"
        ],
        "a": 1,
-       "why": "vor dem Kino = قدام السينما.",
+       "why": "vor dem Kino يعني قدام السينما.",
        "text": "Wir treffen uns um sieben vor dem Kino.",
        "teilTitle": "kurze Mitteilungen",
        "id": "telc-a1-lesen-t3-14",
@@ -499,7 +499,7 @@
         "60 يورو"
        ],
        "a": 1,
-       "why": "sechshundert = 600.",
+       "why": "sechshundert يعني 600.",
        "text": "Die Miete ist sechshundert Euro warm.",
        "teilTitle": "kurze Mitteilungen",
        "id": "telc-a1-lesen-t3-15",
@@ -622,7 +622,7 @@
         "من 9:30"
        ],
        "a": 0,
-       "why": "ab acht Uhr dreißig = من 8:30.",
+       "why": "ab acht Uhr dreißig يعني من 8:30.",
        "id": "telc-a2-hoeren-t1-1",
        "src": "trainer",
        "srcId": "m-a2-hoeren-1"
@@ -638,7 +638,7 @@
         "الفاتورة"
        ],
        "a": 1,
-       "why": "Ausweis = البطاقة.",
+       "why": "Ausweis يعني البطاقة.",
        "id": "telc-a2-hoeren-t1-2",
        "src": "trainer",
        "srcId": "m-a2-hoeren-2"
@@ -654,7 +654,7 @@
         "غداً في السادسة"
        ],
        "a": 0,
-       "why": "morgen um vier = غداً في الرابعة.",
+       "why": "morgen um vier يعني غداً في الرابعة.",
        "id": "telc-a2-hoeren-t1-3",
        "src": "trainer",
        "srcId": "m-a2-hoeren-3"
@@ -686,7 +686,7 @@
         "90,19 يورو"
        ],
        "a": 1,
-       "why": "neunzehn Euro neunzig = 19,90.",
+       "why": "neunzehn Euro neunzig يعني 19,90.",
        "id": "telc-a2-hoeren-t1-5",
        "src": "trainer",
        "srcId": "m-a2-hoeren-5"
@@ -702,7 +702,7 @@
         "برنامج رياضي"
        ],
        "a": 0,
-       "why": "eine Sendung für Kinder = برنامج للأطفال.",
+       "why": "eine Sendung für Kinder يعني برنامج للأطفال.",
        "id": "telc-a2-hoeren-t2-6",
        "src": "trainer",
        "srcId": "m-a2-hoeren-6"
@@ -718,7 +718,7 @@
         "سيكون هناك برق"
        ],
        "a": 1,
-       "why": "warm = دافئ/ساخن.",
+       "why": "warm يعني دافئ/ساخن.",
        "id": "telc-a2-hoeren-t2-7",
        "src": "trainer",
        "srcId": "m-a2-hoeren-7"
@@ -734,7 +734,7 @@
         "سيارة واقفة"
        ],
        "a": 0,
-       "why": "ein Hund = حيوان (كلب).",
+       "why": "ein Hund يعني حيوان (كلب).",
        "id": "telc-a2-hoeren-t2-8",
        "src": "trainer",
        "srcId": "m-a2-hoeren-8"
@@ -750,7 +750,7 @@
         "المستمعين"
        ],
        "a": 0,
-       "why": "unser Kollege aus dem Studio = زميل من الستوديو.",
+       "why": "unser Kollege aus dem Studio يعني زميل من الستوديو.",
        "id": "telc-a2-hoeren-t2-9",
        "src": "trainer",
        "srcId": "m-a2-hoeren-9"
@@ -766,7 +766,7 @@
         "كتاب"
        ],
        "a": 2,
-       "why": "ein Buch = كتاب.",
+       "why": "ein Buch يعني كتاب.",
        "id": "telc-a2-hoeren-t2-10",
        "src": "trainer",
        "srcId": "m-a2-hoeren-10"
@@ -782,7 +782,7 @@
         "في المحطة"
        ],
        "a": 1,
-       "why": "am Eingang = حدا الباب.",
+       "why": "am Eingang يعني حدا الباب.",
        "id": "telc-a2-hoeren-t3-11",
        "src": "trainer",
        "srcId": "m-a2-hoeren-11"
@@ -798,7 +798,7 @@
         "سيشترون الكعكة"
        ],
        "a": 1,
-       "why": "Ich bringe den Kuchen mit = سأجلب الكعكة.",
+       "why": "Ich bringe den Kuchen mit يعني سأجلب الكعكة.",
        "id": "telc-a2-hoeren-t3-12",
        "src": "trainer",
        "srcId": "m-a2-hoeren-12"
@@ -814,7 +814,7 @@
         "لأنه عليه أن يعمل حتى الثامنة"
        ],
        "a": 2,
-       "why": "bis acht Uhr arbeiten = يعمل حتى 8.",
+       "why": "bis acht Uhr arbeiten يعني يعمل حتى 8.",
        "id": "telc-a2-hoeren-t3-13",
        "src": "trainer",
        "srcId": "m-a2-hoeren-13"
@@ -830,7 +830,7 @@
         "سيذهبون إلى الحديقة"
        ],
        "a": 2,
-       "why": "spazieren = يتمشى.",
+       "why": "spazieren يعني يتمشى.",
        "id": "telc-a2-hoeren-t3-14",
        "src": "trainer",
        "srcId": "m-a2-hoeren-14"
@@ -846,7 +846,7 @@
         "38 يورو بالبطاقة"
        ],
        "a": 2,
-       "why": "mit der Karte achtunddreißig = 38 بالبطاقة.",
+       "why": "mit der Karte achtunddreißig يعني 38 بالبطاقة.",
        "id": "telc-a2-hoeren-t3-15",
        "src": "trainer",
        "srcId": "m-a2-hoeren-15"
@@ -872,7 +872,7 @@
         "كل يوم"
        ],
        "a": 0,
-       "why": "am Montag geschlossen = مسدودة يوم الاثنين.",
+       "why": "am Montag geschlossen يعني مسدودة يوم الاثنين.",
        "id": "telc-a2-lesen-t1-1",
        "src": "trainer",
        "srcId": "m-a2-lesen-1"
@@ -887,7 +887,7 @@
         "فلا يوجد أي مكان"
        ],
        "a": 1,
-       "why": "bar = نقداً، متوفر فقط في الكاسة 1 و2.",
+       "why": "bar يعني نقداً، متوفر فقط في الكاسة 1 و2.",
        "id": "telc-a2-lesen-t1-2",
        "src": "trainer",
        "srcId": "m-a2-lesen-2"
@@ -902,7 +902,7 @@
         "من 3 حتى 6 مساءً"
        ],
        "a": 2,
-       "why": "Donnerstag 15 bis 18 = من 3 حتى 6.",
+       "why": "Donnerstag 15 bis 18 يعني من 3 حتى 6.",
        "id": "telc-a2-lesen-t1-3",
        "src": "trainer",
        "srcId": "m-a2-lesen-3"
@@ -917,7 +917,7 @@
         "تمشي للكاسة"
        ],
        "a": 1,
-       "why": "Hintereingang = الباب الخلفي.",
+       "why": "Hintereingang يعني الباب الخلفي.",
        "id": "telc-a2-lesen-t1-4",
        "src": "trainer",
        "srcId": "m-a2-lesen-4"
@@ -1050,7 +1050,7 @@
         "X — لا يوجد إعلان مناسب"
        ],
        "a": 0,
-       "why": "e = Reinigung (تنقية).",
+       "why": "e يعني Reinigung (تنقية).",
        "id": "telc-a2-lesen-t3-13",
        "src": "trainer",
        "srcId": "m-a2-lesen-13"
@@ -1066,7 +1066,7 @@
         "X — لا يوجد إعلان مناسب"
        ],
        "a": 1,
-       "why": "f = Umzugshelfer، ويعملون حتى في آخر الأسبوع.",
+       "why": "f يعني Umzugshelfer، ويعملون حتى في آخر الأسبوع.",
        "id": "telc-a2-lesen-t3-14",
        "src": "trainer",
        "srcId": "m-a2-lesen-14"
@@ -1244,7 +1244,7 @@
         "Anmeldung nur online möglich"
        ],
        "a": 0,
-       "why": "kostenlos + keine Anmeldung = بدون مال وبدون تسجيل.",
+       "why": "kostenlos + keine Anmeldung يعني بدون مال وبدون تسجيل.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-2",
@@ -1260,7 +1260,7 @@
         "Absage ohne Vorschlag"
        ],
        "a": 0,
-       "why": "verschieben + Passt Ihnen Montag? = طلب موعد جديد.",
+       "why": "verschieben + Passt Ihnen Montag? يعني طلب موعد جديد.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-3",
@@ -1276,7 +1276,7 @@
         "Busse fahren nicht mehr zum Marktplatz"
        ],
        "a": 1,
-       "why": "nur bis … = تمشي جزءاً من الطريق، والباقي بالحافلة.",
+       "why": "nur bis … يعني تمشي جزءاً من الطريق، والباقي بالحافلة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-4",
@@ -1292,7 +1292,7 @@
         "Sommerferien im Büro"
        ],
        "a": 0,
-       "why": "wir suchen Helfer = نبحث عن معاونين.",
+       "why": "wir suchen Helfer يعني نبحث عن معاونين.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-5",
@@ -1308,7 +1308,7 @@
         "لأنه لم يكن لديهم مكان"
        ],
        "a": 0,
-       "why": "„stand die meiste Zeit vor der Tür“ = كانت واقفة.",
+       "why": "„stand die meiste Zeit vor der Tür“ يعني كانت واقفة.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-lesen-t2-6",
@@ -1388,7 +1388,7 @@
         "Hallenbad Süd: Samstag und Sonntag 9–18 Uhr, Familienkarte 12 Euro"
        ],
        "a": 3,
-       "why": "Hallenbad = مسبح، ومفتوح في عطلة نهاية الأسبوع.",
+       "why": "Hallenbad يعني مسبح، ومفتوح في عطلة نهاية الأسبوع.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-11",
@@ -1420,7 +1420,7 @@
         "Transporter-Verleih Bode: ab 39 Euro pro Tag"
        ],
        "a": 1,
-       "why": "Deutschkurs + 18:30 = بعد العمل.",
+       "why": "Deutschkurs + 18:30 يعني بعد العمل.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-13",
@@ -1436,7 +1436,7 @@
         "Apotheke am Markt: Sonntagsdienst"
        ],
        "a": 2,
-       "why": "Möbelbörse = سوق الأثاث المستعمل.",
+       "why": "Möbelbörse يعني سوق الأثاث المستعمل.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-14",
@@ -1452,7 +1452,7 @@
         "Tierpension Sonnenschein: wir betreuen Ihre Katze, auch kurzfristig"
        ],
        "a": 3,
-       "why": "Tierpension = مكان يعتني بالحيوانات.",
+       "why": "Tierpension يعني مكان يعتني بالحيوانات.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-15",
@@ -1468,7 +1468,7 @@
         "Transporter-Verleih Bode: Transporter ab 39 Euro pro Tag"
        ],
        "a": 3,
-       "why": "Transporter-Verleih = كراء الشاحنات الصغيرة.",
+       "why": "Transporter-Verleih يعني كراء الشاحنات الصغيرة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-16",
@@ -1500,7 +1500,7 @@
         "Transporter-Verleih Bode: ab 39 Euro"
        ],
        "a": 0,
-       "why": "Verein + Training = نادي كرة.",
+       "why": "Verein + Training يعني نادي كرة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-18",
@@ -1516,7 +1516,7 @@
         "Apotheke am Markt: Sonntagsdienst von 10 bis 16 Uhr"
        ],
        "a": 3,
-       "why": "Sonntagsdienst = خدمة الأحد.",
+       "why": "Sonntagsdienst يعني خدمة الأحد.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-lesen-t3-19",
@@ -1573,7 +1573,7 @@
         "nach"
        ],
        "a": 1,
-       "why": "zu Hause bleiben = يبقى في البيت.",
+       "why": "zu Hause bleiben يعني يبقى في البيت.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-sprachbausteine-t1-2",
@@ -1603,7 +1603,7 @@
         "kein"
        ],
        "a": 0,
-       "why": "noch nicht = ليس بعد.",
+       "why": "noch nicht يعني ليس بعد.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-sprachbausteine-t1-4",
@@ -1618,7 +1618,7 @@
         "werde"
        ],
        "a": 0,
-       "why": "eine Frage haben = لديّ سؤال.",
+       "why": "eine Frage haben يعني لديّ سؤال.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-sprachbausteine-t1-5",
@@ -1648,7 +1648,7 @@
         "seit"
        ],
        "a": 2,
-       "why": "seit + Dativ = من مدة.",
+       "why": "seit + Dativ يعني من مدة.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-sprachbausteine-t1-7",
@@ -1693,7 +1693,7 @@
         "Grüßen"
        ],
        "a": 0,
-       "why": "Viele Grüße = تحياتي.",
+       "why": "Viele Grüße يعني تحياتي.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-sprachbausteine-t1-10",
@@ -1708,7 +1708,7 @@
         "zu"
        ],
        "a": 2,
-       "why": "zu Hause = في البيت.",
+       "why": "zu Hause يعني في البيت.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-11",
@@ -1723,7 +1723,7 @@
         "beim"
        ],
        "a": 0,
-       "why": "der Weg zum Büro = الطريق للمكتب (zu + dem).",
+       "why": "der Weg zum Büro يعني الطريق للمكتب (zu + dem).",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-12",
@@ -1783,7 +1783,7 @@
         "brauchst"
        ],
        "a": 0,
-       "why": "wer = مفرد غائب → braucht.",
+       "why": "wer يعني مفرد غائب → braucht.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-16",
@@ -1798,7 +1798,7 @@
         "Arbeitgeber"
        ],
        "a": 0,
-       "why": "Kontakt mit Kollegen = تواصل مع الزملاء.",
+       "why": "Kontakt mit Kollegen يعني تواصل مع الزملاء.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-17",
@@ -1843,7 +1843,7 @@
         "Zeit"
        ],
        "a": 1,
-       "why": "die Kommunikation stimmt = التواصل جيد.",
+       "why": "die Kommunikation stimmt يعني التواصل جيد.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-20",
@@ -1869,7 +1869,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "statt von Gleis 7 = بدل الرصيف 7.",
+       "why": "statt von Gleis 7 يعني بدل الرصيف 7.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-1",
@@ -1884,7 +1884,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "ausfallen = يتلغى.",
+       "why": "ausfallen يعني يتلغى.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-2",
@@ -1899,7 +1899,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "schon um 14 Uhr = تُغلق مبكراً، إذن الجملة خاطئة.",
+       "why": "schon um 14 Uhr يعني تُغلق مبكراً، إذن الجملة خاطئة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-3",
@@ -1914,7 +1914,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "wegen einer Schulung geschlossen = مسدود بسبب تكوين.",
+       "why": "wegen einer Schulung geschlossen يعني مسدود بسبب تكوين.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-4",
@@ -1929,7 +1929,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "erst um 12 = متأخر لا مبكر.",
+       "why": "erst um 12 يعني متأخر لا مبكر.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-5",
@@ -1944,7 +1944,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "Sprachschule = مدرسة لغات.",
+       "why": "Sprachschule يعني مدرسة لغات.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-6",
@@ -1959,7 +1959,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "am Abend = في المساء.",
+       "why": "am Abend يعني في المساء.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-7",
@@ -1974,7 +1974,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "zwölf Wochen = 12 أسبوعاً، لا 8.",
+       "why": "zwölf Wochen يعني 12 أسبوعاً، لا 8.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-8",
@@ -1989,7 +1989,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "inklusive = داخلان في الثمن.",
+       "why": "inklusive يعني داخلان في الثمن.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-9",
@@ -2004,7 +2004,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "montags und donnerstags = يومان.",
+       "why": "montags und donnerstags يعني يومان.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-10",
@@ -2019,7 +2019,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "vier Plätze frei = ما زالت 4 أماكن متاحة.",
+       "why": "vier Plätze frei يعني ما زالت 4 أماكن متاحة.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-11",
@@ -2034,7 +2034,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "Telefonnummer = رقم الهاتف.",
+       "why": "Telefonnummer يعني رقم الهاتف.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-12",
@@ -2049,7 +2049,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "Einstufungstest = اختبار تحديد المستوى.",
+       "why": "Einstufungstest يعني اختبار تحديد المستوى.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-13",
@@ -2064,7 +2064,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "zwanzig Minuten = 20 دقيقة في الوقت، وkostenlos = بدون مال.",
+       "why": "zwanzig Minuten يعني 20 دقيقة في الوقت، وkostenlos يعني بدون مال.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-14",
@@ -2079,7 +2079,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "per E-Mail = بالبريد الإلكتروني لا بالبريد العادي.",
+       "why": "per E-Mail يعني بالبريد الإلكتروني لا بالبريد العادي.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-hoeren-t2-15",
@@ -2094,7 +2094,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "nur bis zur Haltestelle Rathaus = فقط حتى محطة معينة.",
+       "why": "nur bis zur Haltestelle Rathaus يعني فقط حتى محطة معينة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-hoeren-t3-16",
@@ -2109,7 +2109,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "9 حتى 13 = الصباح.",
+       "why": "9 حتى 13 يعني الصباح.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-hoeren-t3-17",
@@ -2124,7 +2124,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "im Laden abholen = تأخذها من الدكان.",
+       "why": "im Laden abholen يعني تأخذها من الدكان.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-hoeren-t3-18",
@@ -2154,7 +2154,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "fällt aus = تلغى.",
+       "why": "fällt aus يعني تلغى.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-hoeren-t3-20",
@@ -2295,7 +2295,7 @@
         "Apotheke geschlossen: Notdienst nur telefonisch erreichbar"
        ],
        "a": 3,
-       "why": "„bleibt … geschlossen“ = مسدودة، و„Notdienst unter der Nummer“ = الطوارئ بالتيليفون.",
+       "why": "„bleibt … geschlossen“ يعني مسدودة، و„Notdienst unter der Nummer“ يعني الطوارئ بالتيليفون.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-1"
@@ -2309,7 +2309,7 @@
         "Reparaturen dauern jetzt eine Woche"
        ],
        "a": 0,
-       "why": "„kostenlos“ = بلا فلوس، و„in diesem Monat“ = هذا الشهر غير.",
+       "why": "„kostenlos“ يعني بلا فلوس، و„in diesem Monat“ يعني هذا الشهر غير.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-2"
@@ -2323,7 +2323,7 @@
         "Die Hausverwaltung sucht einen Handwerker"
        ],
        "a": 0,
-       "why": "„von 8 bis 12 Uhr abgestellt“ = الماء مقطوع صباح الثلاثاء.",
+       "why": "„von 8 bis 12 Uhr abgestellt“ يعني الماء مقطوع صباح الثلاثاء.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-3"
@@ -2337,7 +2337,7 @@
         "Kaffee ist im Lesesaal gratis"
        ],
        "a": 1,
-       "why": "„auch am Samstag“ = حتى السبت، و„nur für Prüflinge“ = غير للناس اللي عندهم امتحان.",
+       "why": "„auch am Samstag“ يعني حتى السبت، و„nur für Prüflinge“ يعني غير للناس اللي عندهم امتحان.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-4"
@@ -2351,7 +2351,7 @@
         "Der Mitgliedsbeitrag steigt"
        ],
        "a": 1,
-       "why": "„sucht Helfer“ = كيقلب على ناس يعاونو، و„Kinderfest“ = حفل الأطفال.",
+       "why": "„sucht Helfer“ يعني كيقلب على ناس يعاونو، و„Kinderfest“ يعني حفل الأطفال.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-5"
@@ -2366,7 +2366,7 @@
         "عشرون ساعة في اليوم"
        ],
        "a": 1,
-       "why": "„von 6 bis 10 Uhr morgens“ = من 6 حتى 10 دالصباح، و„20 Stunden pro Woche“ = فـالأسبوع ماشي فالنهار.",
+       "why": "„von 6 bis 10 Uhr morgens“ يعني من 6 حتى 10 دالصباح، و„20 Stunden pro Woche“ يعني فـالأسبوع ماشي فالنهار.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-lesen-t2-6"
@@ -2381,7 +2381,7 @@
         "عنوانها الجديد"
        ],
        "a": 2,
-       "why": "„die Originalquittung und Ihre Kontonummer“ = الوصل الأصلي ورقم الحساب، و„bis zum 30. April“ = قبل 30 أبريل.",
+       "why": "„die Originalquittung und Ihre Kontonummer“ يعني الوصل الأصلي ورقم الحساب، و„bis zum 30. April“ يعني قبل 30 أبريل.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-lesen-t2-7"
@@ -2396,7 +2396,7 @@
         "في 12 سبتمبر"
        ],
        "a": 3,
-       "why": "„beginnt am 12. September“ = كيبدا 12 سبتمبر، و„14 Wochen“ هي المدة ماشي تاريخ البداية.",
+       "why": "„beginnt am 12. September“ يعني كيبدا 12 سبتمبر، و„14 Wochen“ هي المدة ماشي تاريخ البداية.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-lesen-t2-8"
@@ -2411,7 +2411,7 @@
         "باش يكونو قريبين من الأقارب"
        ],
        "a": 2,
-       "why": "„eine neue Stelle gefunden“ = لقى خدمة جديدة، و„die Wohnung ist billiger“ = السكن رخيص.",
+       "why": "„eine neue Stelle gefunden“ يعني لقى خدمة جديدة، و„die Wohnung ist billiger“ يعني السكن رخيص.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-lesen-t2-9"
@@ -2426,7 +2426,7 @@
         "كتاب ودفتر"
        ],
        "a": 0,
-       "why": "„Wechselkleidung, Hausschuhe und eine Brotdose“ = ملابس تبديل + حذاء داخلي + علبة أكل، و„kein Spielzeug“ = بلا ألعاب.",
+       "why": "„Wechselkleidung, Hausschuhe und eine Brotdose“ يعني ملابس تبديل + حذاء داخلي + علبة أكل، و„kein Spielzeug“ يعني بلا ألعاب.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-lesen-t2-10"
@@ -2440,7 +2440,7 @@
         "Trattoria Verde: Terrasse mit 40 Plätzen, samstags bis 23 Uhr geöffnet"
        ],
        "a": 3,
-       "why": "„Terrasse“ = بلاصة برّا، و„samstags bis 23 Uhr“ = السبت حتى 23:00.",
+       "why": "„Terrasse“ يعني بلاصة برّا، و„samstags bis 23 Uhr“ يعني السبت حتى 23:00.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-11"
@@ -2454,7 +2454,7 @@
         "Reifen Meyer: Winterreifen montiert und eingelagert"
        ],
        "a": 0,
-       "why": "„Gutachten für Gebrauchtwagen“ = تقرير تقني على الطوموبيل المستعملة.",
+       "why": "„Gutachten für Gebrauchtwagen“ يعني تقرير تقني على الطوموبيل المستعملة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-12"
@@ -2468,7 +2468,7 @@
         "Musikschule Klang: Gitarre ab 8 Jahren"
        ],
        "a": 2,
-       "why": "„Fußballschule für Kinder von 6 bis 10“ = كرة القدم من 6 حتى 10 سنين، والولد عندو 7.",
+       "why": "„Fußballschule für Kinder von 6 bis 10“ يعني كرة القدم من 6 حتى 10 سنين، والولد عندو 7.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-13"
@@ -2482,7 +2482,7 @@
         "Imbiss Sonne: Mittagstisch in 10 Minuten, auch zum Mitnehmen"
        ],
        "a": 3,
-       "why": "„in 10 Minuten“ = فـ10 دقايق، و„zum Mitnehmen“ = تديها معاك.",
+       "why": "„in 10 Minuten“ يعني فـ10 دقايق، و„zum Mitnehmen“ يعني تديها معاك.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-14"
@@ -2496,7 +2496,7 @@
         "Reisebüro Süd: Flüge nach Spanien"
        ],
        "a": 1,
-       "why": "„Wanderkarten und Routenvorschläge“ = خرائط المشي واقتراحات الطرق.",
+       "why": "„Wanderkarten und Routenvorschläge“ يعني خرائط المشي واقتراحات الطرق.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-15"
@@ -2510,7 +2510,7 @@
         "Wohnung im Erdgeschoss direkt neben einer Bar"
        ],
        "a": 2,
-       "why": "„ruhige Lage“ و„keine Straße vor dem Fenster“ = هدوء وما كايناش زنقة قدام الشرجم.",
+       "why": "„ruhige Lage“ و„keine Straße vor dem Fenster“ يعني هدوء وما كايناش زنقة قدام الشرجم.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-16"
@@ -2524,7 +2524,7 @@
         "Kopier-Shop: Drucken, Kopieren und Binden"
        ],
        "a": 2,
-       "why": "„Abholung und Rückbringung“ = كيجيو ياخدو وكيرجعو، و„Laptop“ ماشي Handy.",
+       "why": "„Abholung und Rückbringung“ يعني كيجيو ياخدو وكيرجعو، و„Laptop“ ماشي Handy.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-17"
@@ -2538,7 +2538,7 @@
         "Einkaufszentrum Mitte: WC mit Wickelraum, geöffnet bis 20 Uhr"
        ],
        "a": 3,
-       "why": "„WC mit Wickelraum“ = حمام فيه بلاصة لتبديل الحفاظ.",
+       "why": "„WC mit Wickelraum“ يعني حمام فيه بلاصة لتبديل الحفاظ.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-18"
@@ -2552,7 +2552,7 @@
         "Theater am Markt: Stücke auf Deutsch, Eintritt 12 Euro"
        ],
        "a": 1,
-       "why": "„Sprachcafé“ و„kostenlos“ = تحكي وتتدرب بلا فلوس.",
+       "why": "„Sprachcafé“ و„kostenlos“ يعني تحكي وتتدرب بلا فلوس.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-19"
@@ -2566,7 +2566,7 @@
         "Metzgerei Hansen: sonntags kein Verkauf"
        ],
        "a": 0,
-       "why": "„sonntags ab 7 Uhr“ و„drei Minuten von hier“ = مفتوح الأحد وقريب.",
+       "why": "„sonntags ab 7 Uhr“ و„drei Minuten von hier“ يعني مفتوح الأحد وقريب.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-20"
@@ -2616,7 +2616,7 @@
         "mich"
        ],
        "a": 1,
-       "why": "„sich interessieren für“ = يهتم بـ، والضمير „sich“ مع هي.",
+       "why": "„sich interessieren für“ يعني يهتم بـ، والضمير „sich“ مع هي.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-2-sprachbausteine-t1-3"
@@ -2642,7 +2642,7 @@
         "auf"
        ],
        "a": 2,
-       "why": "„sich freuen auf“ = يفرح بشي حاجة جاية: „auf deinen Besuch“.",
+       "why": "„sich freuen auf“ يعني يفرح بشي حاجة جاية: „auf deinen Besuch“.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-2-sprachbausteine-t1-5"
@@ -2733,7 +2733,7 @@
         "Verspätung"
        ],
        "a": 2,
-       "why": "„Verspätung“ = تأخير: „20 Minuten Verspätung“.",
+       "why": "„Verspätung“ يعني تأخير: „20 Minuten Verspätung“.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-12"
@@ -2746,7 +2746,7 @@
         "arbeiten"
        ],
        "a": 2,
-       "why": "„länger arbeiten“ = يخدم أكثر، و„viel Arbeit“ كتأكد المعنى.",
+       "why": "„länger arbeiten“ يعني يخدم أكثر، و„viel Arbeit“ كتأكد المعنى.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-13"
@@ -2759,7 +2759,7 @@
         "mit"
        ],
        "a": 1,
-       "why": "„viel zu tun haben“ = عندو بزاف مايدير.",
+       "why": "„viel zu tun haben“ يعني عندو بزاف مايدير.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-14"
@@ -2772,7 +2772,7 @@
         "zahlen"
        ],
        "a": 0,
-       "why": "„sich leisten“ = يقدر على فلوس شي حاجة.",
+       "why": "„sich leisten“ يعني يقدر على فلوس شي حاجة.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-15"
@@ -2785,7 +2785,7 @@
         "am"
        ],
        "a": 0,
-       "why": "„einen Termin beim Arzt“ = موعد عند الطبيب: „bei“ + Dativ.",
+       "why": "„einen Termin beim Arzt“ يعني موعد عند الطبيب: „bei“ + Dativ.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-16"
@@ -2798,7 +2798,7 @@
         "an"
        ],
        "a": 1,
-       "why": "„sich entscheiden für“ = يختار شي حاجة.",
+       "why": "„sich entscheiden für“ يعني يختار شي حاجة.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-17"
@@ -2811,7 +2811,7 @@
         "auf"
        ],
        "a": 2,
-       "why": "„warten auf“ + Akkusativ = يتسنى على شي واحد.",
+       "why": "„warten auf“ + Akkusativ يعني يتسنى على شي واحد.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-18"
@@ -2824,7 +2824,7 @@
         "aus"
        ],
        "a": 0,
-       "why": "„mitnehmen“ = ياخد معاه: „einen Schirm mitnehmen“.",
+       "why": "„mitnehmen“ يعني ياخد معاه: „einen Schirm mitnehmen“.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-19"
@@ -2837,7 +2837,7 @@
         "an"
        ],
        "a": 0,
-       "why": "„sich freuen auf“ = يفرح بشي حاجة جاية، و„die Ferien“ جاية.",
+       "why": "„sich freuen auf“ يعني يفرح بشي حاجة جاية، و„die Ferien“ جاية.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-2-sprachbausteine-t2-20"
@@ -2860,7 +2860,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„hält heute nicht an der Haltestelle Marktplatz“ = ماكيتوقفش اليوم فـ Marktplatz.",
+       "why": "„hält heute nicht an der Haltestelle Marktplatz“ يعني ماكيتوقفش اليوم فـ Marktplatz.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-hoeren-t1-1",
@@ -2873,7 +2873,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„verschoben“ = تبدّل، و„am Freitag um 14 Uhr“ = الجمعة 14:00.",
+       "why": "„verschoben“ يعني تبدّل، و„am Freitag um 14 Uhr“ يعني الجمعة 14:00.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-hoeren-t1-2",
@@ -2886,7 +2886,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„ausnahmsweise schon um 18 Uhr“ = استثناءً كيسد بكري.",
+       "why": "„ausnahmsweise schon um 18 Uhr“ يعني استثناءً كيسد بكري.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-hoeren-t1-3",
@@ -2899,7 +2899,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„Am Montag bleibt die Bücherei geschlossen“ = الاثنين مسدودة.",
+       "why": "„Am Montag bleibt die Bücherei geschlossen“ يعني الاثنين مسدودة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-hoeren-t1-4",
@@ -2912,7 +2912,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„40 Minuten Verspätung“ = 40 دقيقة تأخير، إذن ماشي فـوقتها.",
+       "why": "„40 Minuten Verspätung“ يعني 40 دقيقة تأخير، إذن ماشي فـوقتها.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-hoeren-t1-5",
@@ -2925,7 +2925,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„einen Tisch für vier Personen reservieren“ = يحجز طاولة لأربعة.",
+       "why": "„einen Tisch für vier Personen reservieren“ يعني يحجز طاولة لأربعة.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-6",
@@ -2938,7 +2938,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„Ich kann am Samstag nicht zum Sport kommen“ = مايقدرش يمشي السبت.",
+       "why": "„Ich kann am Samstag nicht zum Sport kommen“ يعني مايقدرش يمشي السبت.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-7",
@@ -2951,7 +2951,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„geradeaus, dann die zweite Straße links“ = مشي نيشان، إذن ماشي طاكسي.",
+       "why": "„geradeaus, dann die zweite Straße links“ يعني مشي نيشان، إذن ماشي طاكسي.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-8",
@@ -2964,7 +2964,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„nur noch in M und S“ = غير M وS باقيين.",
+       "why": "„nur noch in M und S“ يعني غير M وS باقيين.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-9",
@@ -2977,7 +2977,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„von Gleis 3“ = من الرصيف 3.",
+       "why": "„von Gleis 3“ يعني من الرصيف 3.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-10",
@@ -2990,7 +2990,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„ein Kilo Tomaten“ = كيلو طماطم، و„ein halbes Kilo Zwiebeln“ = نص كيلو بصل.",
+       "why": "„ein Kilo Tomaten“ يعني كيلو طماطم، و„ein halbes Kilo Zwiebeln“ يعني نص كيلو بصل.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-11",
@@ -3003,7 +3003,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„am Sonntag habe ich keine Zeit“ = الأحد ما عندوش الوقت.",
+       "why": "„am Sonntag habe ich keine Zeit“ يعني الأحد ما عندوش الوقت.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-12",
@@ -3016,7 +3016,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„ich glaube, ich habe bestanden“ = كنظن نجحت.",
+       "why": "„ich glaube, ich habe bestanden“ يعني كنظن نجحت.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-13",
@@ -3029,7 +3029,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„Ausweis und eine Meldebescheinigung“ = البطاقة وشهادة السكن، ماشي البطاقة وحدها.",
+       "why": "„Ausweis und eine Meldebescheinigung“ يعني البطاقة وشهادة السكن، ماشي البطاقة وحدها.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-14",
@@ -3042,7 +3042,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„nicht am Montag, sondern am Mittwoch“ = ماشي الاثنين، الأربعاء.",
+       "why": "„nicht am Montag, sondern am Mittwoch“ يعني ماشي الاثنين، الأربعاء.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-2-hoeren-t2-15",
@@ -3055,7 +3055,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„nur bis zur Station Zentrum“ = غير حتى مركز المدينة، ماشي للآخر.",
+       "why": "„nur bis zur Station Zentrum“ يعني غير حتى مركز المدينة، ماشي للآخر.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-hoeren-t3-16",
@@ -3068,7 +3068,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„der Eintritt … ist frei“ = الدخول بلا فلوس.",
+       "why": "„der Eintritt … ist frei“ يعني الدخول بلا فلوس.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-hoeren-t3-17",
@@ -3081,7 +3081,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„Verkäuferin für die Frühschicht, ab 5 Uhr morgens“ = بائعة للصباح من 5.",
+       "why": "„Verkäuferin für die Frühschicht, ab 5 Uhr morgens“ يعني بائعة للصباح من 5.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-hoeren-t3-18",
@@ -3094,7 +3094,7 @@
         "falsch"
        ],
        "a": 1,
-       "why": "„am Freitagnachmittag geschlossen“ = الجمعة بعد الظهر مسدودة.",
+       "why": "„am Freitagnachmittag geschlossen“ يعني الجمعة بعد الظهر مسدودة.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-hoeren-t3-19",
@@ -3107,7 +3107,7 @@
         "falsch"
        ],
        "a": 0,
-       "why": "„für Autos gesperrt“ = مسدودة على الطوموبيلات، و„Fußgänger … können passieren“ = الراجلين كيدوزو.",
+       "why": "„für Autos gesperrt“ يعني مسدودة على الطوموبيلات، و„Fußgänger … können passieren“ يعني الراجلين كيدوزو.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-hoeren-t3-20",
@@ -3204,6 +3204,955 @@
         "Das passt mir leider nicht, weil …",
         "Geht auch …?",
         "Dann machen wir es so.",
+        "Einverstanden."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "telc-b1-3",
+   "level": "b1",
+   "format": "b1",
+   "paper": 3,
+   "title": "نموذج 3 على شكل telc B1",
+   "sub": "Zertifikat Deutsch · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "desc": "الورقة الثالثة بنفس بنية Zertifikat Deutsch / telc Deutsch B1: Lesen 3 أجزاء (20 سؤالاً)، Sprachbausteine جزءان (20 سؤالاً)، Hören 3 أجزاء (20 سؤالاً)، ثم Schreiben وSprechen بلا رقم. مواضيعها كلها جديدة: السكن، الشغل، المواعيد، والمواصلات. وكل جواب فيه سطر يشرح علاش، بالكلمات الألمانية اللي كتحمل الجواب.",
+   "duration": 150,
+   "total": 300,
+   "pass": 180,
+   "items": 60,
+   "content": {
+    "objective": 60,
+    "fresh": 60,
+    "fromTrainer": 0
+   },
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Leseverstehen",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 75,
+     "teile": 3,
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة): نص قصير، اختر العنوان. Teil 2 (5 أسئلة): نص قصير وسؤال تفصيل. Teil 3 (10 أسئلة): موقف، واختر الإعلان المناسب.",
+     "questions": [
+      {
+       "q": "Teil 1 · Unser Supermarkt in der Lindenstraße wird ab Montag renoviert und bleibt drei Wochen geschlossen. In dieser Zeit liefern wir Ihre Bestellungen nach Hause, ab 25 Euro kostenlos.",
+       "opts": [
+        "Neue Öffnungszeiten ab Montag",
+        "Der Markt sucht Aushilfen für die Renovierung",
+        "Markt geschlossen: Lieferung nach Hause in der Zwischenzeit",
+        "Umzug des Marktes in eine andere Straße"
+       ],
+       "a": 2,
+       "why": "„bleibt drei Wochen geschlossen“ يعني مسدود ثلاثة أسابيع، و„liefern … nach Hause“ يعني كيوصلو للدار.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-lesen-t1-1"
+      },
+      {
+       "q": "Teil 1 · Ab 1. Dezember fährt der Nachtbus der Linie N3 nur noch freitags und samstags. Unter der Woche fahren stattdessen Taxen zum halben Preis.",
+       "opts": [
+        "Nachtbus fährt jetzt jeden Tag",
+        "Nachtbus nur noch am Wochenende",
+        "Taxen sind ab Dezember teurer",
+        "Neue Buslinie am Wochenende"
+       ],
+       "a": 1,
+       "why": "„nur noch freitags und samstags“ يعني غير الجمعة والسبت، ماشي كل ليلة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-lesen-t1-2"
+      },
+      {
+       "q": "Teil 1 · Die Firma Berger bildet aus: Am 15. März öffnen wir unsere Werkstätten für alle, die sich für eine Ausbildung als Elektriker interessieren. Eine Anmeldung ist nicht nötig.",
+       "opts": [
+        "Die Firma sucht einen neuen Chef",
+        "Die Werkstatt ist am 15. März geschlossen",
+        "Tag der offenen Tür für Ausbildungsberufe",
+        "Anmeldung nur mit Termin"
+       ],
+       "a": 2,
+       "why": "„bildet aus“ يعني كتكوّن المتعلمين، و„Tag der offenen Tür“ يعني نهار الباب المفتوح.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-lesen-t1-3"
+      },
+      {
+       "q": "Teil 1 · Volkshochschule: Am Mittwoch um 19 Uhr erklärt ein Experte, wie Sie Heizkosten sparen können. Der Vortrag ist kostenlos, eine Anmeldung ist online möglich.",
+       "opts": [
+        "Neue Heizungen zu verkaufen",
+        "Die Schule sucht einen Experten",
+        "Kostenloser Vortrag über Heizkosten",
+        "Anmeldung nur an der Kasse"
+       ],
+       "a": 2,
+       "why": "„wie Sie Heizkosten sparen“ يعني كيفاش توفر فلوس التسخين، و„kostenlos“ يعني بلا فلوس.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-lesen-t1-4"
+      },
+      {
+       "q": "Teil 1 · Ab sofort steht am Hauptbahnhof ein Carsharing-Standort mit zwölf Autos bereit. Die Anmeldung ist kostenlos, Sie zahlen nur pro gefahrenem Kilometer.",
+       "opts": [
+        "Der Bahnhof wird umgebaut",
+        "Autos am Bahnhof nur mit Fahrer",
+        "Neue Parkplätze für Anwohner",
+        "Carsharing-Autos am Bahnhof"
+       ],
+       "a": 3,
+       "why": "„Carsharing-Standort“ يعني بلاصة الكراء ديال الطوموبيلات، و„pro gefahrenem Kilometer“ يعني كتخلص على الكيلومتر.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-lesen-t1-5"
+      },
+      {
+       "q": "Teil 2 · ماذا يجب أن يقدم الشخص؟",
+       "opts": [
+        "جواز السفر وصورة",
+        "بطاقة التأمين وإحالة الطبيب",
+        "وصفة طبية قديمة",
+        "بطاقة التأمين وحدها"
+       ],
+       "a": 1,
+       "why": "„Versichertenkarte und eine Überweisung“ يعني البطاقة والإحالة، والاثنين مطلوبين.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-lesen-t2-6",
+       "text": "Teil 2 · Praxis Dr. Neumann: Bei Ihrem ersten Besuch bringen Sie bitte Ihre Versichertenkarte und eine Überweisung Ihres Hausarztes mit. Ohne Überweisung können wir den Termin leider nicht durchführen."
+      },
+      {
+       "q": "Teil 2 · كم شخصاً يمكن أن يسافر بهذه التذكرة؟",
+       "opts": [
+        "شخص واحد فقط",
+        "حتى خمسة أشخاص في سفرة واحدة",
+        "شخصان في سفرة واحدة",
+        "خمسة أشخاص في أيام مختلفة"
+       ],
+       "a": 1,
+       "why": "„für bis zu fünf Personen“ يعني حتى 5 أشخاص، و„nur für eine Fahrt“ يعني سفرة واحدة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-lesen-t2-7",
+       "text": "Teil 2 · Bahn-Angebot: Das Gruppenticket gilt für bis zu fünf Personen und nur für eine Fahrt am gewählten Tag. Sie sparen ab dem dritten Mitfahrer Geld."
+      },
+      {
+       "q": "Teil 2 · ماذا فعلت الجارة بالطرد؟",
+       "opts": [
+        "أعادته للبريد",
+        "أخذته معها للسفر",
+        "لم تفتح الباب",
+        "قبلته واحتفظت به عندها"
+       ],
+       "a": 3,
+       "why": "„habe ich Ihr Paket angenommen“ يعني قبلت الطرد، و„bei mir abholen“ يعني تاخدو عندي.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-lesen-t2-8",
+       "text": "Teil 2 · Hallo Frau Krüger, ich bin Ihre Nachbarin aus dem zweiten Stock. Der Bote hat heute Morgen geklingelt, als Sie bei der Arbeit waren, und ich habe Ihr Paket angenommen. Sie können es heute ab 18 Uhr bei mir abholen. Viele Grüße, Petra Lang"
+      },
+      {
+       "q": "Teil 2 · من يمكنه الانخراط في هذا الكورس؟",
+       "opts": [
+        "الأطفال فقط",
+        "من يعرف العوم جيداً",
+        "من لا يخاف من الماء",
+        "النساء فقط"
+       ],
+       "a": 2,
+       "why": "„wer keine Angst vor Wasser hat“ يعني اللي ما كيخافش من الماء، و„Vorkenntnisse sind nicht nötig“ يعني بلا معرفة سابقة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-lesen-t2-9",
+       "text": "Teil 2 · Schwimmkurs für Erwachsene: Unser Anfängerkurs am Mittwochabend ist für alle gedacht, die keine Angst vor Wasser haben und das Schwimmen von Anfang an lernen möchten. Vorkenntnisse sind nicht nötig."
+      },
+      {
+       "q": "Teil 2 · أين يوجد المفتاح الآن؟",
+       "opts": [
+        "عند صاحب المفتاح",
+        "في مركز الشرطة",
+        "في المقهى عند الطاقم",
+        "في البريد"
+       ],
+       "a": 2,
+       "why": "„bei uns abgegeben“ يعني تسلّم عندنا فالمقهى، و„kommen Sie … an die Theke“ يعني دوز للمقهى.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-lesen-t2-10",
+       "text": "Teil 2 · Aushang im Café Sonne: Am Dienstag hat ein Gast einen Schlüssel mit einem roten Band gefunden und bei uns abgegeben. Wenn Sie der Besitzer sind, kommen Sie bitte während unserer Öffnungszeiten an die Theke."
+      },
+      {
+       "q": "Teil 3 · Sie möchten Ihrem Kind zum Geburtstag etwas Kreatives schenken: einen Kurs, in dem es malen lernt.",
+       "opts": [
+        "Fußballcamp in den Sommerferien",
+        "Malkurs für Kinder ab 6 Jahren, samstags 10 bis 12 Uhr",
+        "Bücherei: Leseabend für Erwachsene",
+        "Musikschule: Klavierunterricht ab 8 Jahren"
+       ],
+       "a": 1,
+       "why": "„Malkurs“ يعني كورس الرسم، و„für Kinder ab 6 Jahren“ يعني من 6 سنين.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-11"
+      },
+      {
+       "q": "Teil 3 · Ihre Waschmaschine ist kaputt und Sie möchten sie reparieren lassen, nicht kaufen.",
+       "opts": [
+        "Reparaturdienst Hausgeräte: Waschmaschinen, Termine innerhalb von zwei Tagen",
+        "Elektro-Markt: neue Waschmaschinen im Angebot",
+        "Waschsalon: Waschen und Trocknen in einer Stunde",
+        "Umzugsservice: Transport von Möbeln"
+       ],
+       "a": 0,
+       "why": "„Reparaturdienst … Waschmaschinen“ يعني إصلاح ماشينة الغسيل، ماشي شراء جديدة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-12"
+      },
+      {
+       "q": "Teil 3 · Sie suchen eine Arbeit am Wochenende, weil Sie in der Woche studieren.",
+       "opts": [
+        "Büro Mitte: Vollzeit, montags bis freitags",
+        "Supermarkt Frisch: Aushilfe für Samstag und Sonntag gesucht",
+        "Praktikum im Kindergarten, täglich bis 15 Uhr",
+        "Nachhilfeinstitut: Lehrer für Mathematik, vormittags"
+       ],
+       "a": 1,
+       "why": "„Aushilfe für Samstag und Sonntag“ يعني خدمة نهاية الأسبوع، و„Vollzeit, montags bis freitags“ ماكتوافقش.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-13"
+      },
+      {
+       "q": "Teil 3 · Sie möchten in den nächsten Wochen etwas für Ihre Kondition tun und abends nach der Arbeit trainieren.",
+       "opts": [
+        "Fitnessstudio Vital: geöffnet bis 23 Uhr, Monatskarte ab 25 Euro",
+        "Yoga am Morgen, dienstags um 7 Uhr",
+        "Schwimmbad: nur am Wochenende geöffnet",
+        "Lauftreff: sonntags um 9 Uhr im Park"
+       ],
+       "a": 0,
+       "why": "„geöffnet bis 23 Uhr“ يعني مفتوح حتى بالليل، وهاد الشي مناسب بعد الخدمة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-14"
+      },
+      {
+       "q": "Teil 3 · Ihr Fahrrad hat einen platten Reifen und Sie brauchen es morgen früh wieder.",
+       "opts": [
+        "Fahrradladen Neukauf: Räder ab 400 Euro",
+        "Sportgeschäft: Helme und Fahrradtaschen",
+        "Verleih Rad & Co: Räder für einen Tag mieten",
+        "Radwerkstatt Fix: Sofortreparatur ohne Termin, auch abends bis 19 Uhr"
+       ],
+       "a": 3,
+       "why": "„Sofortreparatur ohne Termin“ يعني إصلاح فوراً بلا موعد، و„bis 19 Uhr“ يعني حتى 19:00.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-15"
+      },
+      {
+       "q": "Teil 3 · Sie möchten am Sonntag mit Ihrer Familie günstig etwas Warmes essen gehen.",
+       "opts": [
+        "Gasthaus Zur Linde: Sonntagsmenü für Familien, Kinder essen gratis",
+        "Sushi-Bar: montags bis samstags, ab 18 Uhr",
+        "Bäckerei: sonntags nur Brötchen und Kaffee",
+        "Café Central: Frühstück bis 11 Uhr, sonntags geschlossen"
+       ],
+       "a": 0,
+       "why": "„Sonntagsmenü“ يعني منيو الأحد، و„Kinder essen gratis“ يعني الدراري كياكلو بلا فلوس.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-16"
+      },
+      {
+       "q": "Teil 3 · Sie müssen ein Formular auf Deutsch ausfüllen und verstehen einige Wörter nicht.",
+       "opts": [
+        "Rechtsanwalt: Beratung nur mit Termin und Kosten",
+        "Übersetzungsbüro: Dokumente ins Arabische, drei Tage",
+        "Post: Briefmarken und Pakete",
+        "Bürgerbüro: Hilfe beim Ausfüllen von Formularen, montags bis freitags"
+       ],
+       "a": 3,
+       "why": "„Hilfe beim Ausfüllen von Formularen“ يعني معاونة فتعمير الفورمولار.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-17"
+      },
+      {
+       "q": "Teil 3 · Sie suchen eine Wohnung für sich und zwei Kinder mit drei Zimmern, die höchstens 900 Euro kostet.",
+       "opts": [
+        "1-Zimmer-Apartment, 500 Euro, ideal für Studenten",
+        "3-Zimmer-Wohnung, 1.200 Euro warm, Neubau",
+        "WG-Zimmer in einer Wohnung mit zwei Erwachsenen",
+        "4-Zimmer-Wohnung, 850 Euro kalt, ab 1. März frei"
+       ],
+       "a": 3,
+       "why": "„4-Zimmer“ و„850 Euro“ يعني بيوت كافية وثمن تحت 900، والباقي إما غالي أو صغير.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-18"
+      },
+      {
+       "q": "Teil 3 · Sie möchten Ihren Führerschein machen und arbeiten tagsüber.",
+       "opts": [
+        "Fahrschule Kompakt: Theorie am Abend, Praxis am Wochenende",
+        "Fahrschule City: Unterricht nur vormittags",
+        "Autowerkstatt: Reparatur und TÜV",
+        "Busunternehmen: Fahrer gesucht, Erfahrung nötig"
+       ],
+       "a": 0,
+       "why": "„Theorie am Abend, Praxis am Wochenende“ يعني النظرية بالليل والتطبيق فالويكاند.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-19"
+      },
+      {
+       "q": "Teil 3 · Sie möchten alte Möbel verschenken, weil Sie umziehen.",
+       "opts": [
+        "Verschenkemarkt im Internet: Möbel kostenlos abgeben und abholen lassen",
+        "Möbelhaus: neue Schränke mit Lieferung",
+        "Sperrmüll: Abholung nur gegen Gebühr, Termin in vier Wochen",
+        "Flohmarkt am Samstag: Standplatz 15 Euro"
+       ],
+       "a": 0,
+       "why": "„kostenlos abgeben“ يعني تعطي بلا فلوس، و„Sperrmüll … gegen Gebühr“ يعني بفلوس.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-lesen-t3-20"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 30,
+     "teile": 2,
+     "intro": "جزءان و20 سؤالاً مع القراءة. Teil 1: 10 فراغات في القواعد. Teil 2: 10 فراغات في المفردات وحروف الجر.",
+     "questions": [
+      {
+       "q": "Teil 1 · Wir ___ letztes Jahr nach Deutschland gezogen",
+       "opts": [
+        "sind",
+        "haben",
+        "waren"
+       ],
+       "a": 0,
+       "why": "„ziehen“ كيمشي مع „sein“: „sind … gezogen“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-1"
+      },
+      {
+       "q": "Teil 1 · Ich weiß nicht, ___ er morgen kommt",
+       "opts": [
+        "dass",
+        "ob",
+        "wenn"
+       ],
+       "a": 1,
+       "why": "سؤال غير مباشر → „ob“؛ و„dass“ كتعلن خبر ماشي سؤال.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-2"
+      },
+      {
+       "q": "Teil 1 · Das Buch liegt ___ dem Tisch",
+       "opts": [
+        "an",
+        "auf",
+        "in"
+       ],
+       "a": 1,
+       "why": "„liegen“ بلا حركة → Dativ: „auf dem Tisch“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-3"
+      },
+      {
+       "q": "Teil 1 · Sie hat mir ___ Buch geschenkt",
+       "opts": [
+        "einen",
+        "ein",
+        "eine"
+       ],
+       "a": 1,
+       "why": "„Buch“ محايد → „ein“ فـAkkusativ.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-4"
+      },
+      {
+       "q": "Teil 1 · Mein Bruder ist zwei Jahre ___ als ich",
+       "opts": [
+        "alt",
+        "älter",
+        "am ältesten"
+       ],
+       "a": 1,
+       "why": "المقارنة بين جوج بـ„als“: „älter als“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-5"
+      },
+      {
+       "q": "Teil 1 · Das Formular muss bis Freitag ___ werden",
+       "opts": [
+        "ausgefüllt",
+        "ausfüllen",
+        "ausgefüllte"
+       ],
+       "a": 0,
+       "why": "المجهول: „werden“ + Partizip II: „ausgefüllt werden“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-6"
+      },
+      {
+       "q": "Teil 1 · Der Film war so langweilig, ___ ich eingeschlafen bin",
+       "opts": [
+        "dass",
+        "weil",
+        "ob"
+       ],
+       "a": 0,
+       "why": "„so … dass“ يعني حتى: النتيجة بعد السبب.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-7"
+      },
+      {
+       "q": "Teil 1 · Ich habe den Bus ___, deshalb kam ich zu spät",
+       "opts": [
+        "verpasst",
+        "verpassen",
+        "verpasse"
+       ],
+       "a": 0,
+       "why": "„verpassen“ يعني يفوّت، وفالماضي „verpasst“ مع „haben“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-8"
+      },
+      {
+       "q": "Teil 1 · Die Kinder spielen ___ Garten",
+       "opts": [
+        "in den",
+        "im",
+        "am"
+       ],
+       "a": 1,
+       "why": "„in dem Garten“ كتولي „im Garten“ (Dativ).",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-9"
+      },
+      {
+       "q": "Teil 1 · Wenn ich mehr Zeit ___, würde ich mitkommen",
+       "opts": [
+        "habe",
+        "hätte",
+        "hatte"
+       ],
+       "a": 1,
+       "why": "شرط غير حقيقي: „hätte“ + „würde“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b1-3-sprachbausteine-t1-10"
+      },
+      {
+       "q": "Teil 2 · Ich interessiere mich sehr ___ diesen Kurs",
+       "opts": [
+        "auf",
+        "an",
+        "für"
+       ],
+       "a": 2,
+       "why": "„sich interessieren für“ يعني يهتم بشي حاجة.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-11"
+      },
+      {
+       "q": "Teil 2 · Der Termin am Montag wurde leider ___",
+       "opts": [
+        "angemeldet",
+        "abgeholt",
+        "abgesagt"
+       ],
+       "a": 2,
+       "why": "„absagen“ يعني يلغي: „wurde abgesagt“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-12"
+      },
+      {
+       "q": "Teil 2 · Ich möchte mich für den Kurs ___",
+       "opts": [
+        "anmelden",
+        "aufmachen",
+        "abholen"
+       ],
+       "a": 0,
+       "why": "„sich anmelden für“ يعني يسجل فشي حاجة.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-13"
+      },
+      {
+       "q": "Teil 2 · Die Wohnung liegt ___ dritten Stock",
+       "opts": [
+        "im",
+        "in den",
+        "am"
+       ],
+       "a": 0,
+       "why": "„in dem dritten Stock“ كتولي „im dritten Stock“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-14"
+      },
+      {
+       "q": "Teil 2 · Die ___ für den Kurs beträgt 180 Euro",
+       "opts": [
+        "Rechnung",
+        "Quittung",
+        "Gebühr"
+       ],
+       "a": 2,
+       "why": "„Gebühr“ يعني رسم الكورس، ماشي فاتورة ولا وصل.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-15"
+      },
+      {
+       "q": "Teil 2 · Ich brauche einen ___ beim Zahnarzt",
+       "opts": [
+        "Vertrag",
+        "Terminal",
+        "Termin"
+       ],
+       "a": 2,
+       "why": "„einen Termin brauchen“ يعني خاصك موعد.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-16"
+      },
+      {
+       "q": "Teil 2 · Wegen des Streiks ___ heute alle Busse ___",
+       "opts": [
+        "fallen … aus",
+        "fallen … ein",
+        "fallen … um"
+       ],
+       "a": 0,
+       "why": "„ausfallen“ يعني يتلغى، وكيجي منفصل: „fallen … aus“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-17"
+      },
+      {
+       "q": "Teil 2 · Sie hat sich bei drei Firmen ___",
+       "opts": [
+        "bewerbt",
+        "bewerben",
+        "beworben"
+       ],
+       "a": 2,
+       "why": "„sich bewerben“ يعني يترشح، والـPartizip „beworben“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-18"
+      },
+      {
+       "q": "Teil 2 · Ich habe heute keine ___ , auszugehen",
+       "opts": [
+        "Laune",
+        "Liebe",
+        "Lust"
+       ],
+       "a": 2,
+       "why": "„Lust haben“ يعني عندو الرغبة فشي حاجة.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-19"
+      },
+      {
+       "q": "Teil 2 · Wir haben uns ___ zwei Jahren kennengelernt",
+       "opts": [
+        "seit",
+        "vor",
+        "für"
+       ],
+       "a": 1,
+       "why": "„vor zwei Jahren“ يعني عامين هادي، و„seit“ كتخدم مع اللي مازال مستمر.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b1-3-sprachbausteine-t2-20"
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hörverstehen",
+     "minutes": 30,
+     "type": "listen",
+     "points": 75,
+     "teile": 3,
+     "intro": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. Teil 1: 5 إعلانات قصيرة. Teil 2: 10 حوارات قصيرة. Teil 3: 5 إعلانات أطول. في telc تسمع كل نص مرتين، وهنا يمكنك إعادته.",
+     "questions": [
+      {
+       "q": "Teil 1 · القطار لميونخ في وقتو وما تبدلش الرصيف",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„zehn Minuten Verspätung“ و„Gleis 6 statt Gleis 4“ يعني تأخر وتبدل الرصيف، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-hoeren-t1-1",
+       "say": "Achtung, eine Gleisänderung: Der Zug nach München fährt heute nicht von Gleis 4, sondern von Gleis 6. Der Zug hat außerdem zehn Minuten Verspätung."
+      },
+      {
+       "q": "Teil 1 · المحل مسدود غدا",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„wegen Inventur geschlossen“ يعني مسدود غدا بسبب الجرد.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-hoeren-t1-2",
+       "say": "Liebe Kundinnen und Kunden, unser Markt bleibt morgen wegen Inventur geschlossen. Ab Donnerstag sind wir wieder zu den gewohnten Zeiten für Sie da."
+      },
+      {
+       "q": "Teil 1 · الساونا مفتوحة كيما العادة",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„Sauna … geschlossen“ و„Schwimmbecken … geöffnet“ يعني الساونا مسدودة والصالة مفتوحة، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-hoeren-t1-3",
+       "say": "Schwimmbad Mitte: Unsere Sauna ist wegen Reparaturarbeiten bis Ende des Monats geschlossen. Das Schwimmbecken ist wie immer geöffnet."
+      },
+      {
+       "q": "Teil 1 · العيادة مفتوحة الجمعة بعد الظهر",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„Am Freitagnachmittag ist die Praxis geschlossen“ يعني الجمعة بعد الظهر مسدودة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-hoeren-t1-4",
+       "say": "Guten Tag, hier ist die Praxis Dr. Yilmaz. Am Freitagnachmittag ist die Praxis geschlossen. In dringenden Fällen rufen Sie bitte die Notfallnummer an."
+      },
+      {
+       "q": "Teil 1 · الفيلم كيبدا 20:15",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„beginnt heute um 20 Uhr 15“ يعني كيبدا 20:15.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b1-3-hoeren-t1-5",
+       "say": "Kino Lichtspiel: Der Film «Sommer in Berlin» beginnt heute um 20 Uhr 15. Karten bekommen Sie an der Kasse, Reservierungen sind online möglich."
+      },
+      {
+       "q": "Teil 2 · الشخص حجز طاولة لأربعة أشخاص",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„einen Tisch für sechs Personen“ يعني ستة أشخاص، ماشي أربعة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-6",
+       "say": "Guten Abend, ich möchte einen Tisch für sechs Personen reservieren. — Für wann? — Für heute um 20 Uhr."
+      },
+      {
+       "q": "Teil 2 · الشرية بغى تذكرة ذهاب وإياب",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„hin und zurück“ يعني ذهاب وإياب.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-7",
+       "say": "Eine Fahrkarte nach Bonn, bitte. — Einfach oder hin und zurück? — Hin und zurück, bitte."
+      },
+      {
+       "q": "Teil 2 · الدوا كيتعطى بلا وصفة",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„nur mit Rezept“ يعني غير بوصفة، إذن الجملة غالطة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-8",
+       "say": "Haben Sie etwas gegen Kopfschmerzen? — Das hier bekommen Sie nur mit Rezept."
+      },
+      {
+       "q": "Teil 2 · عليه يعيّط لمكتب المفقودات",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„im Fundbüro anrufen“ يعني عيّط لمكتب المفقودات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-9",
+       "say": "Ich habe mein Handy im Bus liegen lassen. — Rufen Sie morgen im Fundbüro an, es ist bis 18 Uhr geöffnet."
+      },
+      {
+       "q": "Teil 2 · عندو وقت كافي باش يلحق التبديل",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„Dann schaffe ich den Anschluss nicht“ يعني ماكيلحقش التبديل.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-10",
+       "say": "Der Zug hat 25 Minuten Verspätung. — Dann schaffe ich den Anschluss nicht."
+      },
+      {
+       "q": "Teil 2 · المعاينة نهار السبت على 11",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„am Samstag um 11 Uhr … Besichtigung“ يعني المعاينة السبت 11:00.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-11",
+       "say": "Die Wohnung ist am Samstag um 11 Uhr frei für eine Besichtigung. — Perfekt, ich komme."
+      },
+      {
+       "q": "Teil 2 · الكورس الجديد فمستوى B1",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„beginnt … auf Niveau B1“ يعني الكورس الجديد B1.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-12",
+       "say": "Sie haben den A2-Kurs beendet. Der nächste Kurs beginnt nächsten Monat auf Niveau B1."
+      },
+      {
+       "q": "Teil 2 · خاصو يجيب بطاقة التأمين",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„Bringen Sie … Ihre Versichertenkarte mit“ يعني يجيب البطاقة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-13",
+       "say": "Ihr Termin ist am Mittwoch um 9 Uhr 30. Bringen Sie bitte Ihre Versichertenkarte mit."
+      },
+      {
+       "q": "Teil 2 · ما كاينش غرامة على التأخير",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„zwei Euro pro Woche zahlen“ يعني غرامة كل أسبوع.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-14",
+       "say": "Die Bücher müssen bis Freitag zurück sein. — Und wenn nicht? — Dann müssen Sie zwei Euro pro Woche zahlen."
+      },
+      {
+       "q": "Teil 2 · خاصو يجيب الشهادات للمقابلة",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„bringen Sie Ihre Zeugnisse mit“ يعني يجيب الشهادات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b1-3-hoeren-t2-15",
+       "say": "Kommen Sie am Montag zum Vorstellungsgespräch und bringen Sie Ihre Zeugnisse mit."
+      },
+      {
+       "q": "Teil 3 · المواعيد ولّاو غير أونلاين، ما عدا نهار الاثنين",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„nur noch online gebucht“ و„montags … ohne Termin“ يعني أونلاين، والاثنين استثناء.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-hoeren-t3-16",
+       "say": "Bürgeramt Mitte: Ab nächster Woche können Termine nur noch online gebucht werden. Wer keinen Internetzugang hat, kann montags zwischen 8 und 10 Uhr ohne Termin kommen."
+      },
+      {
+       "q": "Teil 3 · الطيارة تلغت والمسافرين كيتبدل ليهم الحجز",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 0,
+       "why": "„wurde gestrichen“ يعني تلغت، و„umgebucht“ يعني يتبدل الحجز.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-hoeren-t3-17",
+       "say": "Flug LH 2043 nach Istanbul wurde gestrichen. Bitte gehen Sie zum Schalter der Fluggesellschaft, dort werden Sie umgebucht."
+      },
+      {
+       "q": "Teil 3 · من مايو كتدوز بلا موعد",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„nur noch … mit Termin“ يعني غير بموعد، إذن «بلا موعد» غالطة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-hoeren-t3-18",
+       "say": "Der Wertstoffhof nimmt ab dem 1. Mai nur noch Besucher mit Termin an. Den Termin bekommen Sie telefonisch oder im Internet."
+      },
+      {
+       "q": "Teil 3 · اجتماع الأولياء في المدرسة نهار الخميس",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„Online-Elternabend“ يعني الاجتماع أونلاين، ماشي في المدرسة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-hoeren-t3-19",
+       "say": "Die Schule lädt alle Eltern am Donnerstag um 18 Uhr zu einem Online-Elternabend ein. Den Link bekommen Sie per E-Mail."
+      },
+      {
+       "q": "Teil 3 · الأشغال كتطول غير أسبوع واحد",
+       "opts": [
+        "richtig",
+        "falsch"
+       ],
+       "a": 1,
+       "why": "„für drei Wochen“ يعني ثلاثة أسابيع، ماشي أسبوع.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b1-3-hoeren-t3-20",
+       "say": "Wegen Bauarbeiten fährt die Buslinie 7 für drei Wochen eine andere Strecke. Die Haltestelle Marktplatz wird in dieser Zeit nicht bedient."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schriftlicher Ausdruck",
+     "minutes": 30,
+     "type": "write",
+     "points": 45,
+     "teile": 1,
+     "intro": "إيميل واحد (halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. يُقيَّم على تغطية النقاط الأربع، التنظيم، والصحة اللغوية.",
+     "tasks": [
+      {
+       "id": "b1-3-w1",
+       "teil": 1,
+       "teilTitle": "Halbformelle E-Mail",
+       "title": "إيميل لزميل في العمل (4 نقط)",
+       "prompt": "اكتب إيميلاً إلى زميلتك Frau Sahin. النقاط الأربع: (1) اطلب منها أن تتبادل معك نوبة السبت، (2) اشرح علاش محتاج هاد النهار حر، (3) قترح عليها نوبة أخرى تعطيها ليها، (4) شكرها مسبقاً. (80–100 كلمة، أنهِ بـ Viele Grüße)",
+       "model": "Betreff: Tausch der Samstagsschicht\n\nLiebe Frau Sahin,\n\nkönnten Sie am Samstag meine Schicht übernehmen? Ich habe an diesem Tag einen wichtigen Termin bei der Ausländerbehörde, und der Termin lässt sich leider nicht verschieben.\n\nIm Gegenzug arbeite ich nächste Woche Donnerstag Ihre Spätschicht. Ich habe schon mit Herrn Peters gesprochen, er ist mit dem Tausch einverstanden.\n\nBitte sagen Sie mir bis Mittwoch Bescheid, ob es für Sie passt.\n\nVielen Dank im Voraus und viele Grüße\nNadia Bouzid",
+       "redemittel": [
+        "Liebe Frau …,",
+        "könnten Sie … übernehmen?",
+        "Ich habe an diesem Tag einen wichtigen Termin.",
+        "Im Gegenzug arbeite ich …",
+        "Bitte sagen Sie mir bis … Bescheid.",
+        "Vielen Dank im Voraus.",
+        "Viele Grüße"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Mündlicher Ausdruck",
+     "minutes": 15,
+     "type": "speak",
+     "points": 75,
+     "teile": 3,
+     "intro": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة. هنا كل جزء له نموذج جواب وRedemittel.",
+     "tasks": [
+      {
+       "id": "b1-3-s1",
+       "teil": 1,
+       "teilTitle": "Kontaktaufnahme",
+       "title": "Teil 1 · تعرف على الشريك",
+       "prompt": "عرّف عن نفسك في جملتين (الاسم، البلاد، السكن، الشغل)، ثم اسأل الشريك عن: شغله، عائلته، وقت الفراغ، وكيفاش كيتعلم الألمانية. (5–6 أسئلة)",
+       "model": "Ich heiße Nadia und komme aus Tanger. Ich wohne seit vier Jahren in Köln und arbeite in einem Pflegeheim. — Und du? Was machst du beruflich? Wohnst du allein oder mit deiner Familie? Was machst du in deiner Freizeit? Wie lernst du Deutsch? Lernst du lieber am Abend oder am Morgen?",
+       "redemittel": [
+        "Ich heiße … und komme aus …",
+        "Ich wohne seit … in …",
+        "Ich arbeite in / als …",
+        "Und du? Was machst du beruflich?",
+        "Wohnst du allein?",
+        "Wie lernst du Deutsch?",
+        "In meiner Freizeit …"
+       ]
+      },
+      {
+       "id": "b1-3-s2",
+       "teil": 2,
+       "teilTitle": "Präsentation und Diskussion",
+       "title": "Teil 2 · ناقش موضوعاً",
+       "prompt": "الموضوع: «Soll man im Deutschkurs nur Deutsch sprechen?». قدّم رأيك في 3–4 جمل مع سببين ومثال من تجربتك، ثم اسأل الشريك عن رأيه.",
+       "model": "Ich finde, im Kurs sollte man möglichst nur Deutsch sprechen. Erstens gewöhnt man sich an die Sprache und versteht schneller. Zweitens traut man sich mehr zu sprechen, wenn alle dasselbe Niveau haben. Bei mir ist es so: Wenn ich Arabisch spreche, übersetze ich im Kopf und bin langsamer. Aber bei einer schwierigen Grammatikfrage finde ich die Erklärung in der Muttersprache manchmal hilfreicher. Wie siehst du das?",
+       "redemittel": [
+        "Ich finde, dass …",
+        "Meiner Meinung nach …",
+        "Erstens … zweitens …",
+        "Bei mir ist es so: …",
+        "Ein Beispiel: …",
+        "Wie siehst du das?",
+        "Da bin ich anderer Meinung, weil …"
+       ]
+      },
+      {
+       "id": "b1-3-s3",
+       "teil": 3,
+       "teilTitle": "Gemeinsam etwas planen",
+       "title": "Teil 3 · خطط مع الشريك",
+       "prompt": "عليك أن تخطط مع الشريك لزيارة متحف مع الكورس: أي متحف، اليوم والساعة، المواصلات، والثمن. اقترح، ووافق أو ارفض بأدب، وانتهيا بقرار واضح.",
+       "model": "Wir möchten mit dem Kurs ins Museum gehen. Ich schlage das Stadtmuseum am Samstagnachmittag vor, weil es dann eine Führung auf Deutsch gibt. Wir können mit der Straßenbahn Linie 3 fahren, das dauert zwanzig Minuten. Der Eintritt kostet sechs Euro, mit Kursausweis drei. — Samstag passt mir gut, aber 14 Uhr ist zu früh, weil ich bis 13 Uhr arbeite. Geht auch 15 Uhr? — Ja, das passt. Dann treffen wir uns um 15 Uhr vor dem Eingang.",
+       "redemittel": [
+        "Ich schlage … vor, weil …",
+        "Wie wäre es mit …?",
+        "Wir können mit der … fahren.",
+        "Das dauert … Minuten.",
+        "Das passt mir leider nicht, weil …",
+        "Geht auch …?",
+        "Dann treffen wir uns um …",
         "Einverstanden."
        ]
       }
@@ -3590,7 +4539,7 @@
         "dem"
        ],
        "a": 0,
-       "why": "besprechen mit + Dativ، والمذكر = mit dem.",
+       "why": "besprechen mit + Dativ، والمذكر يعني mit dem.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-3",
@@ -3605,7 +4554,7 @@
         "Deshalb"
        ],
        "a": 1,
-       "why": "الفعل في الآخر = obwohl.",
+       "why": "الفعل في الآخر يعني obwohl.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-4",
@@ -3620,7 +4569,7 @@
         "hätte"
        ],
        "a": 0,
-       "why": "النقل غير المباشر: Konjunktiv I = habe.",
+       "why": "النقل غير المباشر: Konjunktiv I يعني habe.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-5",
@@ -3635,7 +4584,7 @@
         "qualifizierte"
        ],
        "a": 2,
-       "why": "مؤنث، Nominativ، بعد eine = qualifizierte.",
+       "why": "مؤنث، Nominativ، بعد eine يعني qualifizierte.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-6",
@@ -3650,7 +4599,7 @@
         "Trotz"
        ],
        "a": 2,
-       "why": "trotz + Genitiv = رغم.",
+       "why": "trotz + Genitiv يعني رغم.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-7",
@@ -3725,7 +4674,7 @@
         "erreichbar"
        ],
        "a": 2,
-       "why": "erreichbar = متاح/يمكن الوصول ليه، وبدون نهاية هنا.",
+       "why": "erreichbar يعني متاح/يمكن الوصول ليه، وبدون نهاية هنا.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-12",
@@ -3785,7 +4734,7 @@
         "vor"
        ],
        "a": 0,
-       "why": "بعد الأسبوع الثاني = nach der zweiten Woche.",
+       "why": "بعد الأسبوع الثاني يعني nach der zweiten Woche.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-16",
@@ -3845,7 +4794,7 @@
         "dankte"
        ],
        "a": 0,
-       "why": "jemandem danken = danke Ihnen (بدون sich).",
+       "why": "jemandem danken يعني danke Ihnen (بدون sich).",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-20",
@@ -3886,7 +4835,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "statt von Gleis drei = عوض الرصيف ثلاثة.",
+       "why": "statt von Gleis drei يعني عوض الرصيف ثلاثة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-hoeren-t1-2",
@@ -3946,7 +4895,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "gleichzeitig = في الوقت نفسه.",
+       "why": "gleichzeitig يعني في الوقت نفسه.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-6",
@@ -3961,7 +4910,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "nicht teuer = ليس غالياً، ولكن يأخذ وقتاً.",
+       "why": "nicht teuer يعني ليس غالياً، ولكن يأخذ وقتاً.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-7",
@@ -3976,7 +4925,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "unterstützt mich = يساندني.",
+       "why": "unterstützt mich يعني يساندني.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-8",
@@ -3991,7 +4940,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "Am Anfang war es schwierig = في البداية كان صعباً.",
+       "why": "Am Anfang war es schwierig يعني في البداية كان صعباً.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-9",
@@ -4006,7 +4955,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "wiederholen = يمكن أن يعيد في يونيو.",
+       "why": "wiederholen يعني يمكن أن يعيد في يونيو.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-10",
@@ -4021,7 +4970,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "teilen wir die Hausarbeit = يتقاسمون العمل المنزلي.",
+       "why": "teilen wir die Hausarbeit يعني يتقاسمون العمل المنزلي.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-11",
@@ -4036,7 +4985,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "nur sechs Stunden + leider = غير كافٍ.",
+       "why": "nur sechs Stunden + leider يعني غير كافٍ.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-12",
@@ -4051,7 +5000,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "sich als Teamleiter bewerben = يترشح لمسؤول فريق.",
+       "why": "sich als Teamleiter bewerben يعني يترشح لمسؤول فريق.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-13",
@@ -4066,7 +5015,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "ohne die Unterstützung … hätte ich das nicht geschafft = العائلة ساعدته.",
+       "why": "ohne die Unterstützung … hätte ich das nicht geschafft يعني العائلة ساعدته.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-14",
@@ -4081,7 +5030,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "erst mit dem Kurs, dann die Prüfung = العكس.",
+       "why": "erst mit dem Kurs, dann die Prüfung يعني العكس.",
        "teil": 2,
        "teilTitle": "Detailverstehen",
        "id": "telc-b2-hoeren-t2-15",
@@ -4096,7 +5045,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "من 5 لـ12 = كبر.",
+       "why": "من 5 لـ12 يعني كبر.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-hoeren-t3-16",
@@ -4141,7 +5090,7 @@
         "falsch — غالط"
        ],
        "a": 1,
-       "why": "gestiegen = ارتفعت، لا انخفضت.",
+       "why": "gestiegen يعني ارتفعت، لا انخفضت.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-hoeren-t3-19",
@@ -4156,7 +5105,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "auf zwei weitere Städte ausweiten = يتوسع لمدينتين أخرين.",
+       "why": "auf zwei weitere Städte ausweiten يعني يتوسع لمدينتين أخرين.",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-hoeren-t3-20",
@@ -4720,7 +5669,7 @@
         "Laut"
        ],
        "a": 2,
-       "why": "aufgrund + Genitiv = على أساس. المعنى: على أساس النتائج.",
+       "why": "aufgrund + Genitiv يعني على أساس. المعنى: على أساس النتائج.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-5",
@@ -4765,7 +5714,7 @@
         "insofern"
        ],
        "a": 1,
-       "why": "jedoch = ولكن، تعارض الإيجابي الذي قبلها.",
+       "why": "jedoch يعني ولكن، تعارض الإيجابي الذي قبلها.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-8",
@@ -4780,7 +5729,7 @@
         "Bevor"
        ],
        "a": 0,
-       "why": "Da = لأن (سبب)، والفعل في الآخر.",
+       "why": "Da يعني لأن (سبب)، والفعل في الآخر.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-9",
@@ -4885,7 +5834,7 @@
         "Was"
        ],
        "a": 3,
-       "why": "was ... betrifft = فيما يخص.",
+       "why": "was ... betrifft يعني فيما يخص.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-16",
@@ -4945,7 +5894,7 @@
         "binnen"
        ],
        "a": 1,
-       "why": "vor + Dativ = قبل. القرار غير ممكن قبل الاجتماع.",
+       "why": "vor + Dativ يعني قبل. القرار غير ممكن قبل الاجتماع.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-20",
@@ -4960,7 +5909,7 @@
         "Hätten"
        ],
        "a": 1,
-       "why": "Sollten Sie ... haben = إن كان لديكم. الجمع: Sollten.",
+       "why": "Sollten Sie ... haben يعني إن كان لديكم. الجمع: Sollten.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-21",
@@ -4975,7 +5924,7 @@
         "jederzeitlich"
        ],
        "a": 2,
-       "why": "jederzeit = في كل وقت، ظرف بدون لواحق.",
+       "why": "jederzeit يعني في كل وقت، ظرف بدون لواحق.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-22",
@@ -5070,7 +6019,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "من الثلاثاء للخميس = يومان، والوقت نفسه.",
+       "why": "من الثلاثاء للخميس يعني يومان، والوقت نفسه.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-6",
@@ -5098,7 +6047,7 @@
         "falsch — غالط"
        ],
        "a": 0,
-       "why": "ausschließlich nach Terminvergabe = فقط بالموعد.",
+       "why": "ausschließlich nach Terminvergabe يعني فقط بالموعد.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-8",
