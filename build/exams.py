@@ -93,5 +93,10 @@ def build(site, check_only=False):
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('-')]
     check = '--check' in sys.argv
-    for s in (args or ['de', 'en', 'fr']):
+    sites = args or ['de', 'en', 'fr']
+    for s in sites:
         build(s, check)
+    # The gate: an item nobody can answer fails the build here, where every data
+    # build already passes, rather than in front of a learner.
+    import check_exam_texts
+    sys.exit(check_exam_texts.main(sites))
