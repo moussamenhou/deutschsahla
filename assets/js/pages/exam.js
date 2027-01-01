@@ -68,6 +68,20 @@ function histCard(exams){
   </div>`;
 }
 
+/* an option is either the whole advertisement or a letter pointing at one listed above
+   the questions. The review should always read as the advertisement, never as a bare
+   letter, so both shapes resolve through here. */
+function optText(part,opts,i){
+  const o=opts?opts[i]:undefined;
+  if(o==null)return null;
+  const t=String(o).trim();
+  if(t.length<=3){
+    const hit=(part&&part.offers||[]).find(x=>String(x.k).toLowerCase()===t.toLowerCase());
+    if(hit)return `${hit.k} — ${hit.de}`;
+  }
+  return t;
+}
+
 export async function examIndex(){
   const [e,c]=await Promise.all([D.exams(),D.course()]);
   const done=store.s.exams;
@@ -241,7 +255,14 @@ function mountExam(el,ex,run){
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
-          <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}><span class="k">${/^\s*[xX]\s*[—–-]/.test(o)?'x':('ABCDE'[j]||'')}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
+          ${(()=>{
+            /* when the answers are references into a list of advertisements, the option is
+               the letter itself: a compact row of letters reads faster than nine buttons
+               each repeating a letter it already carries. */
+            const compact=q.opts.every(o=>String(o).length<=3);
+            const btn=(o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}>${compact?`<span class="k only" dir="ltr">${esc(String(o))}</span>`:`<span class="k">${/^\s*[xX]\s*[—–-]/.test(o)?'x':('ABCDE'[j]||'')}</span><span dir="auto">${esc(o)}</span>`}</button>`;
+            return `<div class="ex-opts${compact?' ex-opts-letters':''}">${q.opts.map(btn).join('')}</div>`;
+          })()}</div>`;
       }).join('');
     }else if(p.type==='write'||p.type==='speak'){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">هذا الجزء لا يُصحَّح آلياً ولا يراه مصحح بشري: تقارنه بنموذج الجواب بنفسك.</div>`;
@@ -349,8 +370,8 @@ function finish(ex,answers,lockedParts,partEnds){
       review.push({part:p.id,teil:q.teil||null,item:qi+1,qid:q.id||null,
         chosen:chosen===undefined?null:chosen,
         correct:q.a,
-        chosenText:chosen===undefined?null:(q.opts[chosen]||null),
-        correctText:q.opts[q.a]||null,
+        chosenText:chosen===undefined?null:optText(p,q.opts,chosen),
+        correctText:optText(p,q.opts,q.a),
         why:q.why||null});
     });
   }
@@ -401,8 +422,8 @@ export async function examResult(id){
           p.questions.forEach((q,qi)=>{
             const chosen=run.answers[p.id+':'+qi];
             if(chosen===q.a)return;
-            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:(q.opts[chosen]||null),
-              correctText:q.opts[q.a]||null,why:q.why||null});
+            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:optText(p,q.opts,chosen),
+              correctText:optText(p,q.opts,q.a),why:q.why||null});
           });
         }
         return out;

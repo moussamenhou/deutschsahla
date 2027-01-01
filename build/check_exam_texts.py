@@ -81,6 +81,20 @@ def check_exam(exam, verbose=False):
             visible = own + ' ' + shared + ' ' + offers_text(part)
             hay = ' ' + visible.lower() + ' '
 
+            # A0. a reading Teil 2 that is not one passage for the group. The real
+            # task is one text and five questions about it; five questions that each
+            # carry their own short text are a different exercise wearing its name.
+            # A1 is the exception: its Teil 2 really is five short texts, each with
+            # its own question, so the rule starts at A2.
+            if (part.get('id') == 'lesen' and teil == 2
+                    and str(exam.get('level') or '').lower() != 'a1'):
+                own_texts = {str(o.get('text')).strip() for o in (part.get('questions') or [])
+                             if o.get('teil') == 2 and str(o.get('text') or '').strip()}
+                intro_passage = len(words(part.get('intro'))) >= PASSAGE_MIN_WORDS
+                if len(own_texts) > 1 and not intro_passage:
+                    fails.append((exam['id'], part['id'], i, q.get('id'),
+                                  'Teil 2 carries %d different texts, not one passage for the group' % len(own_texts)))
+
             # A. a reading Teil 2 that carries no passage
             if (part.get('id') == 'lesen' and teil == 2
                     and not str(q.get('text') or '').strip() and not shared):
