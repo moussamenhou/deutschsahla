@@ -6143,6 +6143,940 @@
    ]
   },
   {
+   "id": "telc-b2-3",
+   "level": "b2",
+   "format": "b2",
+   "paper": 3,
+   "title": "نموذج 3 على شكل telc B2",
+   "sub": "Deutsch B2 · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "desc": "الورقة الثالثة بنفس بنية telc Deutsch B2: Leseverstehen 3 Teile (20 سؤالاً، 75 نقطة)، Sprachbausteine 2 Teile (20 سؤالاً، 30 نقطة)، Hören 3 Teile (20 سؤالاً، 75 نقطة)، Schreiben رسالة رسمية (45 نقطة)، Sprechen 3 Teile (75 نقطة). مواضيعها جديدة: السكن، الشغل، النقل، والبيئة. وكل جواب فيه سطر يشرح علاش بالكلمات الألمانية اللي كتحمل الجواب.",
+   "duration": 140,
+   "total": 300,
+   "pass": 180,
+   "items": 60,
+   "content": {
+    "objective": 60,
+    "fresh": 60,
+    "fromTrainer": 0
+   },
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Leseverstehen",
+     "minutes": 55,
+     "type": "mcq",
+     "points": 75,
+     "teile": 3,
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة): نص قصير واختر العنوان. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.» — العروض: A) Steuerhilfe، موعد بالاتفاق، 40 يورو فالساعة. B) Umzugsservice، النقل وجوج مساعدين، حتى نهار السبت. C) Kinderbetreuung، من بعد المدرسة وبالليل، بالساعة. D) Reparaturcafé، السبت 10–14، بلا فلوس، والأدوات كاينة.",
+     "questions": [
+      {
+       "q": "Teil 1 · Globalverstehen — اقرأ: «Die Filiale unserer Bank in der Bahnhofstraße schließt zum 30. Juni. Beratungstermine sind weiterhin telefonisch und per Video möglich. Der nächste Geldautomat steht in der Postfiliale, 300 Meter entfernt.» — أي عنوان يناسب؟",
+       "opts": [
+        "Neue Bankfiliale eröffnet am Bahnhof",
+        "Geldautomaten werden abgeschafft",
+        "Bankfiliale schließt, Beratung bleibt erreichbar"
+       ],
+       "a": 2,
+       "why": "„schließt zum 30. Juni“ يعني كتسد، و„weiterhin telefonisch und per Video“ يعني الاستشارة باقية.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-lesen-t1-1"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرأ: «Eine Untersuchung in zwölf Büros zeigt: Beschäftigte in Großraumbüros unterbrechen ihre Arbeit doppelt so häufig wie in Einzel- oder Zweierbüros. Als Hauptgrund nennen sie Gespräche der Kollegen, nicht das Telefon.» — أي عنوان يناسب؟",
+       "opts": [
+        "Telefone sind die größte Störung im Büro",
+        "Großraumbüros stören die Konzentration",
+        "Einzelbüros sind zu teuer"
+       ],
+       "a": 1,
+       "why": "„unterbrechen ihre Arbeit doppelt so häufig“ يعني كيقطعو الخدمة ضعف المرات، و„Gespräche der Kollegen, nicht das Telefon“ يعني الهضرة ماشي التيليفون.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-lesen-t1-2"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرأ: «Der Kindergarten Sonnenschein bleibt am 14. und 15. November geschlossen, weil das Team eine Fortbildung besucht. Für berufstätige Eltern gibt es an beiden Tagen eine Notbetreuung im Gemeindehaus; Anmeldung bis 5. November.» — أي عنوان يناسب؟",
+       "opts": [
+        "Neue Erzieherinnen für den Kindergarten",
+        "Kindergarten geschlossen: Notbetreuung für Berufstätige",
+        "Fortbildung für Eltern im Gemeindehaus"
+       ],
+       "a": 1,
+       "why": "„bleibt … geschlossen“ يعني غادي يتسد، و„Notbetreuung … für berufstätige Eltern“ يعني رعاية استثنائية للوالدين اللي كيخدمو.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-lesen-t1-3"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرأ: «Ab Januar werden Joghurtbecher und Plastikflaschen getrennt gesammelt. Verpackungen aus Plastik und Metall kommen in die gelbe Tonne, Glas bleibt beim Altglascontainer. Wer falsch trennt, riskiert, dass die ganze Tonne stehen bleibt.» — أي عنوان يناسب؟",
+       "opts": [
+        "Neue Regeln für die Mülltrennung",
+        "Altglascontainer werden abgeschafft",
+        "Gelbe Tonnen werden teurer"
+       ],
+       "a": 0,
+       "why": "„getrennt gesammelt“ يعني الفرز ولّى مختلف، و„Verpackungen aus Plastik und Metall … gelbe Tonne“ كتحدد فين كيمشي كل نوع.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-lesen-t1-4"
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — اقرأ: «Zum Spiel am Samstag setzt die Bahn vier zusätzliche Züge ein. Sie fahren ab 17 Uhr im Zwanzig-Minuten-Takt vom Hauptbahnhof zum Stadion. Fahrkarten gelten auch für die Rückfahrt.» — أي عنوان يناسب؟",
+       "opts": [
+        "Zusätzliche Züge zum Stadion",
+        "Züge fallen am Samstag aus",
+        "Fahrkarten werden teurer"
+       ],
+       "a": 0,
+       "why": "„vier zusätzliche Züge“ يعني قطارات زايدة، و„gelten auch für die Rückfahrt“ يعني التذكرة صالحة للرجعة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-lesen-t1-5"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Warum verzichten laut Text viele Menschen auf das Auto?",
+       "opts": [
+        "Weil Autos zu alt sind",
+        "Weil Parken in der Stadt teuer und knapp ist",
+        "Weil der Führerschein zu teuer ist"
+       ],
+       "a": 1,
+       "why": "النص: „Parkplätze sind teuer und knapp“ يعني الباركينغ غالي وقليل.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-lesen-t2-6"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Was zeigt der Vergleich mit Kopenhagen?",
+       "opts": [
+        "Kopenhagen hat mehr Autos als deutsche Städte",
+        "Das Wetter entscheidet über das Radfahren",
+        "Gute Radwege verändern das Verhalten stärker als Appelle"
+       ],
+       "a": 2,
+       "why": "النص: „gute Radwege verändern das Verhalten stärker als Appelle“ يعني الطرقان ديال البيكالة كتغير السلوك أكثر من النصائح.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-lesen-t2-7"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Was ist laut Text das größte Problem für Radfahrer in vielen Städten?",
+       "opts": [
+        "Die hohen Preise für Fahrräder",
+        "Die unsicheren Kreuzungen",
+        "Die fehlenden Parkplätze für Autos"
+       ],
+       "a": 1,
+       "why": "النص: „unsichere Kreuzungen sind das größte Problem“ يعني التقاطعات الخطيرة هي أكبر مشكل.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-lesen-t2-8"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Welche Maßnahme empfehlen die Autoren zuerst?",
+       "opts": [
+        "Autofahren in der Innenstadt verbieten",
+        "Fahrräder kostenlos verteilen",
+        "Radwege sicherer machen, bevor man Werbung macht"
+       ],
+       "a": 2,
+       "why": "النص: „zuerst die Wege sicher machen, dann werben“ يعني الأول تأمن الطريق ومن بعد شجع الناس.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-lesen-t2-9"
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — Was sagt der Text über die Kosten?",
+       "opts": [
+        "Radwege kosten mehr als Autobahnen",
+        "Radverkehr ist billiger als neue Straßen für Autos",
+        "Die Kosten sind noch völlig unklar"
+       ],
+       "a": 1,
+       "why": "النص: „billiger als neue Straßen für Autos“ يعني أرخص من طرقان جديدة للطوموبيلات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-lesen-t2-10"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie brauchen Hilfe bei der Steuererklärung und können dafür etwas bezahlen.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "„Steuerhilfe“ و„Termin nach Vereinbarung, 40 Euro“ يعني معاونة فالتصريح الضريبي مقابل 40 يورو.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-11"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie ziehen um und brauchen am Samstag Hilfe beim Transport der Möbel.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 1,
+       "why": "„Umzugsservice“ و„auch samstags“ يعني نقل الأثاث نهار السبت.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-12"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie arbeiten bis 19 Uhr und brauchen jemanden, der auf Ihre Kinder aufpasst.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 2,
+       "why": "„Kinderbetreuung … bis 21 Uhr“ يعني رعاية الدراري حتى بالليل.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-13"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Ihr Toaster ist kaputt und Sie haben wenig Geld.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 3,
+       "why": "„Reparaturcafé, samstags, kostenlos“ يعني إصلاح بلا فلوس نهار السبت.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-14"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Das Finanzamt hat Ihnen geschrieben und Sie verstehen das Formular nicht.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "„Steuerhilfe“ كتعاونك فالفورمولار ديال الضرائب.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-15"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie brauchen für Ihren Umzug zwei Helfer und einen Transporter.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 1,
+       "why": "„Transport und zwei Helfer“ يعني النقل وجوج ديال الناس.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-16"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie suchen eine Betreuung für zwei Stunden am Abend, zweimal pro Woche.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 2,
+       "why": "„stundenweise, auch abends“ يعني بالساعة وحتى بالليل.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-17"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten eine Lampe reparieren lassen, statt eine neue zu kaufen.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 3,
+       "why": "„Reparaturcafé“ كتصلح الأدوات بدل ما تشري جديدة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-18"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Sie haben einen Brief vom Finanzamt und brauchen jemanden, der ihn mit Ihnen durchgeht.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 0,
+       "why": "„Steuerhilfe“ كتفهمك الخطاب ديال الضرائب.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-19"
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — Ihre Kinder sind nach der Schule zwei Stunden allein und Sie suchen eine Lösung.",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "a": 2,
+       "why": "„Kinderbetreuung nach der Schule“ يعني رعاية الدراري من بعد المدرسة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-lesen-t3-20"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine",
+     "minutes": 35,
+     "type": "mcq",
+     "points": 30,
+     "teile": 2,
+     "intro": "Teil 1: 10 أسئلة قواعد (15 نقطة، 1.5 لكل سؤال). Teil 2: رسالة رسمية فيها 10 فراغات، اختر الكلمة المناسبة (15 نقطة).",
+     "questions": [
+      {
+       "q": "Teil 1 · Grammatik — Hätte ich das früher gewusst, ___ ich anders gehandelt.",
+       "opts": [
+        "hatte",
+        "habe",
+        "hätte"
+       ],
+       "a": 2,
+       "why": "Konjunktiv II فالماضي: „hätte … gehandelt“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-1"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Der Kollege, ___ ich gestern gesprochen habe, ist krank.",
+       "opts": [
+        "mit den",
+        "mit dem",
+        "mit der"
+       ],
+       "a": 1,
+       "why": "„sprechen mit“ + Dativ: „mit dem Kollegen“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-2"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Die Ergebnisse müssen bis Montag ___ werden.",
+       "opts": [
+        "präsentiert",
+        "präsentieren",
+        "präsentierte"
+       ],
+       "a": 0,
+       "why": "المجهول: „werden“ + Partizip II، إذن „präsentiert werden“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-3"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Sie beschäftigt sich seit Jahren ___ dem Thema Migration.",
+       "opts": [
+        "mit",
+        "an",
+        "auf"
+       ],
+       "a": 0,
+       "why": "„sich beschäftigen mit“ يعني كيشتغل على موضوع.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-4"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Während ___ Sitzung klingelte sein Handy.",
+       "opts": [
+        "der",
+        "die",
+        "dem"
+       ],
+       "a": 0,
+       "why": "„während“ كتاخد Genitiv: „während der Sitzung“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-5"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Er tut so, ___ er nichts davon wüsste.",
+       "opts": [
+        "als",
+        "wie",
+        "dass"
+       ],
+       "a": 0,
+       "why": "„tun, als ob“ / „als“ + Konjunktiv II يعني كيدير راسو.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-6"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Das ist die Firma, ___ Produkte wir verkaufen.",
+       "opts": [
+        "dessen",
+        "denen",
+        "deren"
+       ],
+       "a": 2,
+       "why": "„deren“ كترجع للجمع المؤنث „die Firma“ فالـGenitiv.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-7"
+      },
+      {
+       "q": "Teil 1 · Grammatik — ___ mehr ich übe, desto besser werde ich.",
+       "opts": [
+        "Je",
+        "Umso",
+        "Wenn"
+       ],
+       "a": 0,
+       "why": "„je …, desto …“ يعني كلما… كلما.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-8"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Nachdem die Frist ___, konnte niemand mehr teilnehmen.",
+       "opts": [
+        "abläuft",
+        "abgelaufen ist",
+        "abgelaufen war"
+       ],
+       "a": 2,
+       "why": "„nachdem“ + Plusquamperfekt: „abgelaufen war“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-9"
+      },
+      {
+       "q": "Teil 1 · Grammatik — Er ließ sich die Unterlagen per E-Mail ___.",
+       "opts": [
+        "zuschickt",
+        "zuschicken",
+        "zuschickte"
+       ],
+       "a": 1,
+       "why": "„lassen“ + Infinitiv فالأخير: „… zuschicken“.",
+       "teil": 1,
+       "teilTitle": "Grammatik",
+       "id": "telc-b2-3-sprachbausteine-t1-10"
+      },
+      {
+       "q": "Teil 2 · Lexik — Ich möchte mich für die Fortbildung ___",
+       "opts": [
+        "anmeldet",
+        "anmelden",
+        "angemeldet"
+       ],
+       "a": 1,
+       "why": "„sich anmelden für“ يعني يسجل، ومع „ich“ كتولي „anmelden“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-11"
+      },
+      {
+       "q": "Teil 2 · Lexik — Die Teilnahme ___ 450 Euro.",
+       "opts": [
+        "kostet",
+        "kosten",
+        "kostete"
+       ],
+       "a": 0,
+       "why": "„die Teilnahme“ مفرد، إذن „kostet“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-12"
+      },
+      {
+       "q": "Teil 2 · Lexik — Ich bitte um eine ___, ob noch Plätze frei sind.",
+       "opts": [
+        "Auskünfte",
+        "Auskunftung",
+        "Auskunft"
+       ],
+       "a": 2,
+       "why": "„um eine Auskunft bitten“ يعني يطلب معلومة، ومفرد „die Auskunft“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-13"
+      },
+      {
+       "q": "Teil 2 · Lexik — Meine Vorgesetzte hat dem Antrag ___.",
+       "opts": [
+        "zugestimmt",
+        "zugestimmen",
+        "zustimmt"
+       ],
+       "a": 0,
+       "why": "„dem Antrag zustimmen“ يعني يوافق على الطلب، والماضي „zugestimmt“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-14"
+      },
+      {
+       "q": "Teil 2 · Lexik — Bitte senden Sie mir das Programm ___.",
+       "opts": [
+        "an",
+        "zu",
+        "auf"
+       ],
+       "a": 1,
+       "why": "„etwas zusenden“ كتجي منفصلة: „senden … zu“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-15"
+      },
+      {
+       "q": "Teil 2 · Lexik — Ich bin bereit, die Kosten ___ zu übernehmen.",
+       "opts": [
+        "teilsweise",
+        "teilnahmsweise",
+        "teilweise"
+       ],
+       "a": 2,
+       "why": "„teilweise übernehmen“ يعني يتحمل جزء من التكاليف.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-16"
+      },
+      {
+       "q": "Teil 2 · Lexik — Für Rückfragen stehe ich Ihnen gerne zur ___.",
+       "opts": [
+        "Verfügen",
+        "Verfügungung",
+        "Verfügung"
+       ],
+       "a": 2,
+       "why": "„zur Verfügung stehen“ يعني رهن الإشارة ديالك.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-17"
+      },
+      {
+       "q": "Teil 2 · Lexik — Ich würde mich über eine ___ freuen.",
+       "opts": [
+        "Rückmeldungen",
+        "Rückmeld",
+        "Rückmeldung"
+       ],
+       "a": 2,
+       "why": "„sich über eine Rückmeldung freuen“ يعني يفرح بالرد.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-18"
+      },
+      {
+       "q": "Teil 2 · Lexik — Die Fortbildung findet ___ der Arbeitszeit statt.",
+       "opts": [
+        "außerhalb",
+        "außer",
+        "außerhalb von"
+       ],
+       "a": 0,
+       "why": "„außerhalb der Arbeitszeit“ يعني خارج وقت الخدمة (Genitiv).",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-19"
+      },
+      {
+       "q": "Teil 2 · Lexik — Ich ___ mich auf Ihre Antwort.",
+       "opts": [
+        "freuen",
+        "freue",
+        "freut"
+       ],
+       "a": 1,
+       "why": "„sich freuen auf“ مع „ich“: „ich freue mich“.",
+       "teil": 2,
+       "teilTitle": "Lexik",
+       "id": "telc-b2-3-sprachbausteine-t2-20"
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hörverstehen",
+     "minutes": 20,
+     "type": "listen",
+     "points": 75,
+     "teile": 3,
+     "intro": "3 Teile، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. Teil 1: 5 رسائل قصيرة. Teil 2: 10 جمل من حوار. Teil 3: 5 جمل من عرض. في telc تسمع النص مرتين؛ هنا كل سؤال فيه زر يسمعك النص مرة أخرى.",
+     "questions": [
+      {
+       "q": "Teil 1 · Globalverstehen — العيادة مسدودة فالعيد",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„vom 24. Dezember bis 1. Januar geschlossen“ يعني مسدودة فهاد الفترة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-hoeren-t1-1",
+       "say": "Guten Tag, hier ist die Praxis Doktor Yilmaz. Wir sind vom 24. Dezember bis 1. Januar geschlossen. In dringenden Fällen erreichen Sie uns unter der bekannten Notfallnummer."
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — الطرد غادي يوصل للدار غدا",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„konnte … nicht zugestellt werden“ يعني ما وصلش، و„in der Filiale abholen“ يعني تاخدو من المكتب.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-hoeren-t1-2",
+       "say": "Ihr Paket konnte heute nicht zugestellt werden, weil niemand zu Hause war. Sie können es ab morgen in der Filiale abholen."
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — الاجتماع تأجل للخميس",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„auf Donnerstag verschoben“ يعني تأجل للخميس.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-hoeren-t1-3",
+       "say": "Die Sitzung am Dienstag wird auf Donnerstag verschoben, gleiche Zeit, gleicher Raum."
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — بعض القطارات تلغات اليوم",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„mehrere Züge fallen aus“ يعني بزاف ديال القطارات تلغاو.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-hoeren-t1-4",
+       "say": "Wegen des Sturms fallen heute mehrere Züge aus. Bitte prüfen Sie vor der Abfahrt Ihre Verbindung."
+      },
+      {
+       "q": "Teil 1 · Globalverstehen — المطعم مفتوح كيما العادة",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„Die Mensa bleibt heute geschlossen“ يعني المطعم مسدود اليوم، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-b2-3-hoeren-t1-5",
+       "say": "Die Mensa bleibt heute geschlossen, weil die Küche gereinigt wird. Der Kiosk im Erdgeschoss ist geöffnet."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — ما خاصوش يدوز تست ديال الألمانية",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„ich muss vorher noch einen Deutschtest machen“ يعني خاصو يدوز تست، إذن الجملة غالطة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-6",
+       "say": "Ich habe die Stelle bekommen, aber ich muss vorher noch einen Deutschtest machen."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — السكن فالطابق الرابع بلا مصعد",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„im vierten Stock ohne Aufzug“ يعني الطابق الرابع بلا مصعد.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-7",
+       "say": "Wir haben die Wohnung genommen, obwohl sie im vierten Stock ohne Aufzug liegt."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — عاجبو الكورس وكولشي فيه مزيان",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„nur die Grammatik kommt mir zu kurz“ يعني القواعد ناقصة، إذن ماشي كولشي مزيان.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-8",
+       "say": "Ich bin mit dem Kurs zufrieden, nur die Grammatik kommt mir zu kurz."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الولد بغى يبدل من الكورة للسباحة",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„nicht mehr Fußball … lieber schwimmen“ يعني حبس الكورة وبغى السباحة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-9",
+       "say": "Mein Sohn will nicht mehr Fußball spielen, er möchte lieber schwimmen."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — نجح فالامتحان",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„nicht bestanden“ يعني ما نجحش، إذن الجملة غالطة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-10",
+       "say": "Ich habe die Prüfung nicht bestanden, ich muss sie im Herbst wiederholen."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — غادي يسافرو هاد العام",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„fahren dieses Jahr nicht weg“ يعني ما غاديش يسافرو، إذن الجملة غالطة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-11",
+       "say": "Wir fahren dieses Jahr nicht weg, wir renovieren die Wohnung."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — نقص ساعات الخدمة باش يلقى وقت للدراري",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„Teilzeit“ و„mehr Zeit für die Kinder“ يعني خدمة أقل ووقت أكثر للدراري.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-12",
+       "say": "Ich arbeite jetzt Teilzeit, damit ich mehr Zeit für die Kinder habe."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الطبيب منعو يرفد الأثقال",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„nicht schwer heben“ يعني ما يرفدش الحوايج التقلة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-13",
+       "say": "Der Arzt hat gesagt, ich soll drei Wochen nicht schwer heben."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — باع الطوموبيل حيت ما كيلقاش بلاصة فالباركينغ",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„keinen Parkplatz finde“ يعني ما كيلقاش فين يركن، وهو علاش باعها.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-14",
+       "say": "Ich habe das Auto verkauft, weil ich in der Stadt keinen Parkplatz finde."
+      },
+      {
+       "q": "Teil 2 · Detailverstehen — الشركة كتخلص كولشي حتى الطريق",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„die Fahrtkosten selbst übernehmen“ يعني هو كيخلص الطريق، إذن الجملة غالطة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-b2-3-hoeren-t2-15",
+       "say": "Die Firma zahlt den Kurs, aber ich muss die Fahrtkosten selbst übernehmen."
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — الأخطاء ما تبدلتش منين ولّى التسليم مكتوب",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„die Zahl der Fehler halbiert“ يعني الأخطاء نقصت للنص، إذن الجملة غالطة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-hoeren-t3-16",
+       "say": "Unser Team hat die Zahl der Fehler halbiert, seit wir die Übergaben schriftlich machen."
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — الثمن طلع مع الطلب",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„der Preis ist gleich geblieben“ يعني الثمن ما تبدلش، إذن الجملة غالطة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-hoeren-t3-17",
+       "say": "Die Nachfrage ist gestiegen, aber der Preis ist gleich geblieben."
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — زادو تكوين جديد وعندهم جوج مناصب أقل",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„zwei Stellen gestrichen“ و„eine neue Ausbildung geschaffen“ يعني جوج مناصب نقصو وتكوين زاد.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-hoeren-t3-18",
+       "say": "Wir haben zwei Stellen gestrichen und dafür eine neue Ausbildung geschaffen."
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — المشروع رخص",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„teurer geworden“ يعني غلا، إذن الجملة غالطة.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-hoeren-t3-19",
+       "say": "Das Projekt ist teurer geworden, weil wir die Frist verlängern mussten."
+      },
+      {
+       "q": "Teil 3 · Selektives Verstehen — غادي يجربو فجوج فروع آخرين",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„in zwei weiteren Filialen“ يعني فجوج فروع زايدين.",
+       "teil": 3,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-b2-3-hoeren-t3-20",
+       "say": "Im nächsten Jahr testen wir das Modell in zwei weiteren Filialen."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schriftlicher Ausdruck",
+     "minutes": 30,
+     "type": "write",
+     "points": 45,
+     "teile": 1,
+     "intro": "جزء واحد: رسالة رسمية (150 كلمة تقريباً) · 45 نقطة. يُقيَّم على تغطية النقاط، التنظيم والتواصل، والصحة اللغوية.",
+     "tasks": [
+      {
+       "id": "b2-3-w1",
+       "teil": 1,
+       "teilTitle": "Halbformeller Brief",
+       "points": 45,
+       "title": "المهمة 1: طلب تكوين من الشركة",
+       "prompt": "بغيت تشارك فتكوين مهني (Weiterbildung) كتنظمه غرفة الصناعة، وخاصك موافقة الشركة. اكتب رسالة إلى مديرك Herr Neumann وتناول: (1) أي تكوين وعلاش هو مناسب لخدمتك، (2) ماذا ستحتاج من الشركة (وقت أو فلوس)، (3) كيفاش غادي يرجع التكوين على الفريق. 150 كلمة على الأقل، مع التحية والموضوع والختام الرسمي.",
+       "model": "Betreff: Antrag auf Teilnahme an der Weiterbildung «Projektleitung kompakt»\n\nSehr geehrter Herr Neumann,\n\nich möchte Sie bitten, meine Teilnahme an der Weiterbildung «Projektleitung kompakt» der Industrie- und Handelskammer zu genehmigen. Der Kurs dauert sechs Wochen und findet freitags von 14 bis 18 Uhr statt.\n\nIch habe mich für dieses Angebot entschieden, weil ich seit einem Jahr die Koordination unseres Lagerprojekts übernehme und dabei oft vor Entscheidungen stehe, für die mir das Handwerkszeug fehlt. Im Kurs geht es um Planung, Kommunikation und Konfliktgespräche, also genau um die Punkte, die in unserem Alltag immer wieder Zeit kosten.\n\nVon der Firma bräuchte ich die Freistellung am Freitagnachmittag sowie die Übernahme der Kursgebühr von 450 Euro. Ich würde die ausgefallenen Stunden an einem anderen Tag nacharbeiten. Nach dem Kurs möchte ich das Gelernte in einer kurzen internen Schulung an das Team weitergeben.\n\nÜber eine positive Antwort würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nFatima Zahra Idrissi",
+       "redemittel": [
+        "Sehr geehrter Herr …,",
+        "ich möchte Sie bitten, … zu genehmigen",
+        "Ich habe mich für … entschieden, weil …",
+        "Von der Firma bräuchte ich …",
+        "Ich würde … nacharbeiten",
+        "Über eine positive Antwort würde ich mich freuen.",
+        "Mit freundlichen Grüßen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Mündlicher Ausdruck",
+     "minutes": 15,
+     "type": "speak",
+     "points": 75,
+     "teile": 3,
+     "intro": "3 Teile، 75 نقطة (25 لكل جزء)، حوالي 15 دقيقة. Teil 1: تتحدث عن تجربة. Teil 2: تناقش موضوعاً. Teil 3: تخطط مع الشريك.",
+     "tasks": [
+      {
+       "id": "b2-3-s1",
+       "teil": 1,
+       "teilTitle": "Über Erfahrungen sprechen",
+       "title": "Teil 1: تجربة شخصية",
+       "prompt": "تحدث عن مدينة أو حي سكنت فيه وتغيّر: ماذا تغير، وكيفاش أثر عليك. ~1.5 دقيقة، ثم على الشريك أن يسألك سؤالين.",
+       "model": "Ich möchte über mein Viertel in Casablanca sprechen, in dem ich zehn Jahre gelebt habe. Als Kind gab es dort viele kleine Läden und wenig Verkehr. In den letzten Jahren sind mehrere Hochhäuser gebaut worden, und die Straßen sind voller Autos. Für mich hat sich vor allem eines geändert: Früher kannte ich die Nachbarn im Haus, heute wohnt kaum jemand länger als ein Jahr dort. Ich finde die neuen Geschäfte praktisch, aber ich vermisse die Ruhe am Abend. Was mir aufgefallen ist: Die Menschen treffen sich jetzt in Einkaufszentren statt auf der Straße. Deshalb fahre ich, wenn ich meine Familie besuche, lieber in den alten Teil der Stadt.",
+       "redemittel": [
+        "Ich möchte über … sprechen.",
+        "Als Kind gab es dort …",
+        "In den letzten Jahren …",
+        "Für mich hat sich vor allem … geändert.",
+        "Ich finde … praktisch, aber ich vermisse …",
+        "Was mir aufgefallen ist: …"
+       ]
+      },
+      {
+       "id": "b2-3-s2",
+       "teil": 2,
+       "teilTitle": "Diskussion",
+       "title": "Teil 2: نقاش",
+       "prompt": "الموضوع: «Sollen Städte das Autofahren in der Innenstadt verbieten?». لخّص رأي الطرفين، ثم قدّم رأيك مع مثال من مدينتك، وعلّق على رأي الشريك.",
+       "model": "Bei diesem Thema gibt es zwei klare Positionen. Die Befürworter sagen, weniger Autos bedeuten bessere Luft und mehr Platz für Radfahrer und Kinder. Die Gegner warnen, dass Geschäfte in der Innenstadt Kunden verlieren, die auf das Auto angewiesen sind, zum Beispiel ältere Menschen oder Handwerker. Ich persönlich bin für eine Lösung in Schritten: zuerst sichere Radwege und ein günstiger Bus, dann Einschränkungen. In meiner Stadt wurde die Hauptstraße am Wochenende gesperrt, und die Geschäfte hatten danach mehr Besucher, nicht weniger. Wichtig ist aber, dass Handwerker und Lieferanten weiter fahren dürfen. Wie siehst du das?",
+       "redemittel": [
+        "Die Befürworter sagen, …",
+        "Die Gegner warnen, dass …",
+        "Ich persönlich bin für/gegen …",
+        "In meiner Stadt …",
+        "Wichtig ist aber, dass …",
+        "Wie siehst du das?",
+        "Da stimme ich dir zu, allerdings …"
+       ]
+      },
+      {
+       "id": "b2-3-s3",
+       "teil": 3,
+       "teilTitle": "Gemeinsam etwas planen",
+       "title": "Teil 3: خطة مشتركة",
+       "prompt": "عليك أن تخطط مع الشريك ليوم توعية في الشركة عن السلامة (Sicherheitstag): البرنامج، الوقت، من يتصل بمن، والتكلفة. اقترح، فاوض، وانتهيا بقرار واضح.",
+       "model": "Ich schlage vor, dass wir im Oktober einen Sicherheitstag für alle Abteilungen organisieren. Der Vormittag könnte aus zwei kurzen Workshops bestehen, einer über Heben und Tragen, einer über Brandschutz. Am Nachmittag wäre eine Übung mit dem Feuerlöscher sinnvoll. Als Termin würde ich den zweiten Freitag im Oktober vorschlagen, von 9 bis 15 Uhr. — Freitag passt gut, aber 15 Uhr ist zu lang, viele haben Spätschicht. Wie wäre es mit 9 bis 13 Uhr? — Einverstanden. Für die Workshops könnte ich den Sicherheitsbeauftragten fragen, er macht das kostenlos. Die Feuerlöscherübung kostet etwa 200 Euro. — Dann übernehme ich die Anmeldung und du kümmerst dich um den Raum. — Abgemacht.",
+       "redemittel": [
+        "Ich schlage vor, dass …",
+        "Wie wäre es mit …?",
+        "Als Termin würde ich … vorschlagen.",
+        "Das passt gut, aber …",
+        "Einverstanden.",
+        "Ich könnte … fragen.",
+        "Dann übernehme ich …",
+        "Abgemacht."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "telc-c1",
    "level": "c1",
    "title": "نموذج على شكل telc C1 Hochschule",
