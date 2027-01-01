@@ -620,7 +620,9 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
   aspect-ratio:9/16;text-decoration:none;box-shadow:var(--sh-1)}
 .story-tile img{width:100%;height:100%;object-fit:cover;display:block}
 .story-chip{position:absolute;top:.5rem;inset-inline-start:.5rem;background:var(--gold-soft);color:var(--gold-2);
-  font:700 .62rem var(--f-lat);padding:.18rem .45rem;border-radius:var(--r-pill);letter-spacing:.03em}
+  font:700 .62rem var(--f-lat);padding:.18rem .45rem;border-radius:var(--r-pill);letter-spacing:.03em;
+  background:rgba(5,12,27,.72);color:var(--gold-2);border:1px solid rgba(235,203,116,.42);
+  box-shadow:0 .1rem .4rem rgba(5,12,27,.35)}
 .story-chip.is-new{inset-inline-start:auto;inset-inline-end:.5rem;background:var(--gold-2);color:#3A2A05}
 .story-cover{display:block;margin:0 auto;width:min(100%,320px);height:auto;max-height:62vh;
   object-fit:contain;border-radius:var(--r-lg);background:var(--navy-950)}
