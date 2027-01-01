@@ -593,6 +593,540 @@
    }
   },
   {
+   "id": "telc-a1-2",
+   "level": "a1",
+   "format": "a1",
+   "paper": 2,
+   "title": "نموذج 2 على شكل telc A1",
+   "sub": "Start Deutsch 1 · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "desc": "ورقة ثانية بنفس بنية Start Deutsch 1 / telc A1: Hören 3 أجزاء (15 سؤالاً)، Lesen 3 أجزاء (15 سؤالاً)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36. مواضيعها جديدة: الدكان، المواعيد، السفر، والرسائل القصيرة. وكل جواب فيه سطر يشرح علاش.",
+   "duration": 75,
+   "total": 60,
+   "pass": 36,
+   "items": 30,
+   "content": {
+    "objective": 30,
+    "fresh": 30,
+    "fromTrainer": 0
+   },
+   "parts": [
+    {
+     "id": "hoeren",
+     "name": "Hörverstehen",
+     "minutes": 20,
+     "type": "listen",
+     "points": 15,
+     "teile": 3,
+     "intro": "3 أجزاء · 15 سؤالاً · كل سؤال تسمعه مرتين إن أردت",
+     "questions": [
+      {
+       "teil": 1,
+       "teilTitle": "kurze Ansagen",
+       "q": "متى يفتح المحل؟",
+       "opts": [
+        "9:00",
+        "8:00",
+        "18:00"
+       ],
+       "a": 1,
+       "why": "acht Uhr يعني 8:00.",
+       "id": "telc-a1-2-hoeren-t1-1",
+       "say": "Der Supermarkt öffnet um acht Uhr."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Ansagen",
+       "q": "كم ثمن التذكرة؟",
+       "opts": [
+        "4,50 يورو",
+        "14,50 يورو",
+        "40 يورو"
+       ],
+       "a": 0,
+       "why": "vier Euro fünfzig يعني 4,50 يورو.",
+       "id": "telc-a1-2-hoeren-t1-2",
+       "say": "Die Fahrkarte kostet vier Euro fünfzig."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Ansagen",
+       "q": "إلى أين يسافر؟",
+       "opts": [
+        "برلين",
+        "بريمن",
+        "برن"
+       ],
+       "a": 0,
+       "why": "nach Berlin يعني لبرلين.",
+       "id": "telc-a1-2-hoeren-t1-3",
+       "say": "Ich fahre morgen nach Berlin."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Ansagen",
+       "q": "ماذا يريد أن يأكل؟",
+       "opts": [
+        "بيتزا",
+        "شوربة",
+        "سلطة"
+       ],
+       "a": 1,
+       "why": "eine Suppe يعني شوربة.",
+       "id": "telc-a1-2-hoeren-t1-4",
+       "say": "Ich möchte eine Suppe, bitte."
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Ansagen",
+       "q": "متى الموعد؟",
+       "opts": [
+        "الجمعة على 12:00",
+        "الجمعة على 10:00",
+        "الاثنين على 10:00"
+       ],
+       "a": 1,
+       "why": "am Freitag um zehn Uhr يعني الجمعة على 10:00.",
+       "id": "telc-a1-2-hoeren-t1-5",
+       "say": "Ihr Termin ist am Freitag um zehn Uhr."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "kurze Gespräche",
+       "q": "ماذا يعمل؟",
+       "opts": [
+        "طباخ",
+        "نادل",
+        "سائق"
+       ],
+       "a": 0,
+       "why": "Koch يعني طباخ.",
+       "id": "telc-a1-2-hoeren-t2-6",
+       "say": "Ich arbeite als Koch in einem Hotel."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "kurze Gespräche",
+       "q": "كم عمر ابنته؟",
+       "opts": [
+        "6 سنوات",
+        "16 سنة",
+        "60 سنة"
+       ],
+       "a": 0,
+       "why": "sechs Jahre يعني 6 سنوات.",
+       "id": "telc-a1-2-hoeren-t2-7",
+       "say": "Meine Tochter ist sechs Jahre alt."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "kurze Gespräche",
+       "q": "أين يسكن؟",
+       "opts": [
+        "حدا المحطة",
+        "حدا المدرسة",
+        "فشارع غوته"
+       ],
+       "a": 2,
+       "why": "Goethestraße يعني شارع غوته.",
+       "id": "telc-a1-2-hoeren-t2-8",
+       "say": "Wir wohnen in der Goethestraße."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "kurze Gespräche",
+       "q": "ماذا يشرب؟",
+       "opts": [
+        "أتاي",
+        "قهوة",
+        "ماء"
+       ],
+       "a": 0,
+       "why": "Tee يعني أتاي.",
+       "id": "telc-a1-2-hoeren-t2-9",
+       "say": "Ich trinke gern Tee mit Zucker."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "kurze Gespräche",
+       "q": "متى يسافرون؟",
+       "opts": [
+        "السبت",
+        "الاثنين",
+        "الأحد"
+       ],
+       "a": 2,
+       "why": "am Sonntag يعني الأحد.",
+       "id": "telc-a1-2-hoeren-t2-10",
+       "say": "Wir fliegen am Sonntag nach Spanien."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Ansagen am Telefon",
+       "q": "هل الجملة التي تراها صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "الجملة تقول 9:00 والمسجل كيقول zehn Uhr يعني 10:00، إذن غلط.",
+       "id": "telc-a1-2-hoeren-t3-11",
+       "say": "Der Kurs beginnt um zehn Uhr.",
+       "stmt": "Der Kurs beginnt um neun Uhr."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Ansagen am Telefon",
+       "q": "هل الجملة التي تراها صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "dreihundert Euro يعني 300 يورو، إذن صحيح.",
+       "id": "telc-a1-2-hoeren-t3-12",
+       "say": "Das Zimmer kostet dreihundert Euro pro Monat.",
+       "stmt": "Das Zimmer kostet 300 Euro."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Ansagen am Telefon",
+       "q": "هل الجملة التي تراها صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "المسجل كيقول „am Montag nicht da“ يعني ماشي الاثنين، إذن غلط.",
+       "id": "telc-a1-2-hoeren-t3-13",
+       "say": "Der Arzt ist am Montag nicht da. Er kommt am Dienstag.",
+       "stmt": "Der Arzt ist am Montag da."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Ansagen am Telefon",
+       "q": "هل الجملة التي تراها صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "um sechs يعني على 6، إذن صحيح.",
+       "id": "telc-a1-2-hoeren-t3-14",
+       "say": "Wir treffen uns um sechs vor dem Kino.",
+       "stmt": "Wir treffen uns um sechs."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "Ansagen am Telefon",
+       "q": "هل الجملة التي تراها صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "„spricht gut Deutsch“ يعني كتهضر ألمانية، إذن صحيح.",
+       "id": "telc-a1-2-hoeren-t3-15",
+       "say": "Sie spricht gut Deutsch.",
+       "stmt": "Sie spricht Deutsch."
+      }
+     ]
+    },
+    {
+     "id": "lesen",
+     "name": "Leseverstehen",
+     "minutes": 25,
+     "type": "mcq",
+     "points": 15,
+     "teile": 3,
+     "intro": "3 أجزاء · 15 سؤالاً · نصوص قصيرة ولافتات ورسائل",
+     "questions": [
+      {
+       "teil": 1,
+       "teilTitle": "kurze Texte",
+       "q": "هل الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "النص كيقول „komme aus England“ يعني من إنجلترا.",
+       "id": "telc-a1-2-lesen-t1-1",
+       "text": "Ich heiße Tom und komme aus England.\n(الجملة: Tom kommt aus England.)"
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Texte",
+       "q": "هل الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "النص كيقول „Ärztin“ يعني طبيبة، ماشي Lehrerin.",
+       "id": "telc-a1-2-lesen-t1-2",
+       "text": "Meine Schwester ist Ärztin.\n(الجملة: Meine Schwester ist Lehrerin.)"
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Texte",
+       "q": "هل الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 0,
+       "why": "النص كيقول „zwei Kinder“ يعني جوج دراري.",
+       "id": "telc-a1-2-lesen-t1-3",
+       "text": "Wir haben zwei Kinder.\n(الجملة: Wir haben zwei Kinder.)"
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Texte",
+       "q": "هل الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "النص كيقول „um sieben Uhr“ يعني 7:00، ماشي 8:00.",
+       "id": "telc-a1-2-lesen-t1-4",
+       "text": "Der Bus fährt um sieben Uhr.\n(الجملة: Der Bus fährt um acht Uhr.)"
+      },
+      {
+       "teil": 1,
+       "teilTitle": "kurze Texte",
+       "q": "هل الجملة صحيحة؟",
+       "opts": [
+        "صحيح",
+        "غلط"
+       ],
+       "a": 1,
+       "why": "النص كيقول „geschlossen“ يعني مسدود، ماشي offen.",
+       "id": "telc-a1-2-lesen-t1-5",
+       "text": "Das Café ist heute geschlossen.\n(الجملة: Das Café ist heute offen.)"
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Anzeigen und Schilder",
+       "q": "أين يُدفع؟",
+       "opts": [
+        "في الكاشير",
+        "في الباب",
+        "في المطبخ"
+       ],
+       "a": 0,
+       "why": "die Kasse يعني الكاشير.",
+       "id": "telc-a1-2-lesen-t2-6",
+       "text": "Zahlen Sie bitte an der Kasse."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Anzeigen und Schilder",
+       "q": "ماذا ممنوع؟",
+       "opts": [
+        "الأكل",
+        "التدخين",
+        "الكلام"
+       ],
+       "a": 1,
+       "why": "nicht rauchen يعني ممنوع التدخين.",
+       "id": "telc-a1-2-lesen-t2-7",
+       "text": "Bitte nicht rauchen!"
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Anzeigen und Schilder",
+       "q": "ماذا تفعل في حالة طارئة؟",
+       "opts": [
+        "تمشي للعيادة",
+        "تعيّط على 112",
+        "تنتظر حتى غدا"
+       ],
+       "a": 1,
+       "why": "Notfall: 112 يعني فالحالة الطارئة عيّط على 112.",
+       "id": "telc-a1-2-lesen-t2-8",
+       "text": "Praxis heute geschlossen. Notfall: 112."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Anzeigen und Schilder",
+       "q": "كيف تخلص اليوم؟",
+       "opts": [
+        "بالبطاقة",
+        "بالكاش",
+        "بشيك"
+       ],
+       "a": 1,
+       "why": "Barzahlung يعني الخلاص بالكاش.",
+       "id": "telc-a1-2-lesen-t2-9",
+       "text": "Heute nur Barzahlung."
+      },
+      {
+       "teil": 2,
+       "teilTitle": "Anzeigen und Schilder",
+       "q": "هل المحل مفتوح نهار الأحد؟",
+       "opts": [
+        "نعم، مفتوح",
+        "نعم، حتى 18:00",
+        "لا، مسدود"
+       ],
+       "a": 2,
+       "why": "Öffnungszeiten من الاثنين للجمعة يعني الأحد مسدود.",
+       "id": "telc-a1-2-lesen-t2-10",
+       "text": "Öffnungszeiten: Montag bis Freitag 9–18 Uhr."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "kurze Mitteilungen",
+       "q": "متى تجي سارة؟",
+       "opts": [
+        "على 8:00",
+        "على 9:00",
+        "على 18:00"
+       ],
+       "a": 0,
+       "why": "um acht Uhr يعني على 8:00.",
+       "id": "telc-a1-2-lesen-t3-11",
+       "text": "Hallo Ali, ich komme um acht Uhr. Wir essen zusammen. Bis später, Sara."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "kurze Mitteilungen",
+       "q": "متى الموعد الجديد؟",
+       "opts": [
+        "الثلاثاء",
+        "الجمعة",
+        "الأربعاء"
+       ],
+       "a": 2,
+       "why": "jetzt am Mittwoch يعني الموعد ولّى الأربعاء.",
+       "id": "telc-a1-2-lesen-t3-12",
+       "text": "Liebe Frau Klein, der Termin am Dienstag ist jetzt am Mittwoch."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "kurze Mitteilungen",
+       "q": "ماذا يطلب؟",
+       "opts": [
+        "12 يورو",
+        "طماطم",
+        "20 يورو"
+       ],
+       "a": 2,
+       "why": "zwanzig Euro leihen يعني يسلفني 20 يورو.",
+       "id": "telc-a1-2-lesen-t3-13",
+       "text": "Ich habe kein Geld. Kannst du mir zwanzig Euro leihen?"
+      },
+      {
+       "teil": 3,
+       "teilTitle": "kurze Mitteilungen",
+       "q": "متى يرجعو؟",
+       "opts": [
+        "الجمعة",
+        "الاثنين",
+        "الأحد"
+       ],
+       "a": 2,
+       "why": "am Sonntag zurück يعني كيرجعو الأحد.",
+       "id": "telc-a1-2-lesen-t3-14",
+       "text": "Wir fahren am Freitag in den Urlaub. Wir kommen am Sonntag zurück."
+      },
+      {
+       "teil": 3,
+       "teilTitle": "kurze Mitteilungen",
+       "q": "ماذا عند أخوه؟",
+       "opts": [
+        "طوموبيل",
+        "شقة",
+        "دكان"
+       ],
+       "a": 1,
+       "why": "eine Wohnung يعني شقة.",
+       "id": "telc-a1-2-lesen-t3-15",
+       "text": "Mein Bruder hat eine Wohnung in Berlin."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schriftlicher Ausdruck",
+     "minutes": 20,
+     "type": "write",
+     "points": 15,
+     "teile": 2,
+     "intro": "جزئين: استمارة + رسالة قصيرة",
+     "tasks": [
+      {
+       "id": "a1-2-w1",
+       "teil": 1,
+       "title": "الجزء 1: استمارة",
+       "points": 5,
+       "prompt": "املأ استمارة التسجيل في كورس ألماني: الاسم، السن، البلاد، اللغة، ورقم الهاتف. (5 أسطر)",
+       "model": "Name: Salma Ait Ali\nAlter: 25 Jahre\nLand: Marokko\nSprache: Arabisch, Französisch, ein bisschen Deutsch\nTelefon: 0157 33 22 11",
+       "redemittel": [
+        "Name: …",
+        "Alter: … Jahre",
+        "Land: …",
+        "Sprache: …",
+        "Telefon: …"
+       ]
+      },
+      {
+       "id": "a1-2-w2",
+       "teil": 2,
+       "title": "الجزء 2: رسالة قصيرة",
+       "points": 10,
+       "prompt": "اكتب رسالة قصيرة (3–4 جمل) إلى صديقك. قل له إنك مريض ولا تستطيع أن تأتي اليوم، واسأله عن يوم غد. ابدأ بـ Hallo … وانهِ بـ Tschüss.",
+       "model": "Hallo Karim,\n\nich bin krank. Ich kann heute nicht kommen. Es tut mir leid. Kommst du morgen?\n\nTschüss\nSalma",
+       "redemittel": [
+        "Hallo …",
+        "Ich bin krank.",
+        "Ich kann heute nicht kommen.",
+        "Es tut mir leid.",
+        "Kommst du morgen?",
+        "Tschüss"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Mündlicher Ausdruck",
+     "minutes": 15,
+     "type": "speak",
+     "points": 15,
+     "teile": 3,
+     "intro": "3 أجزاء · مع زميل أو مع الأستاذ",
+     "tasks": [
+      {
+       "id": "a1-2-s1",
+       "teil": 1,
+       "title": "الجزء 1: عرّف عن نفسك",
+       "points": 5,
+       "prompt": "اسمك، عمرك، من أين أنت، أين تسكن، وماذا تعمل. (5 جمل)",
+       "model": "Ich heiße Salma Ait Ali. Ich bin fünfundzwanzig Jahre alt. Ich komme aus Marokko und wohne in Düsseldorf. Ich arbeite in einem Café. Ich lerne Deutsch."
+      },
+      {
+       "id": "a1-2-s2",
+       "teil": 2,
+       "title": "الجزء 2: اسأل عن معلومات",
+       "points": 5,
+       "prompt": "اسأل صديقك عن: الاسم، السكن، العمل، والهاتف. (4 أسئلة)",
+       "model": "Wie heißt du? Wo wohnst du? Was arbeitest du? Wie ist deine Telefonnummer?"
+      },
+      {
+       "id": "a1-2-s3",
+       "teil": 3,
+       "title": "الجزء 3: طلبات",
+       "points": 5,
+       "prompt": "اطلب ثلاثة أشياء في دكان: خبزاً، ماءً، وقلمَ حبر. وقل الثمن.",
+       "model": "Guten Tag. Ich möchte ein Brot, bitte. Und ein Wasser. Haben Sie auch einen Kugelschreiber? Was kostet das? Danke schön!"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "telc-a2",
    "level": "a2",
    "title": "نموذج على شكل telc Deutsch A2",
@@ -2970,14 +3504,14 @@
      "intro": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. Teil 1: 5 نصوص قصيرة (5 نقاط لكل جواب). Teil 2: حوار، 10 جمل (2,5 نقطة). Teil 3: 5 إعلانات (5 نقاط). كل سؤال فيه الجملة مكتوبة والتسجيل الصوتي الخاص بها: استمع واختر richtig أو falsch. في هذا النموذج كل سؤال له مقطعه الصوتي الخاص به لتستمع إليه من جديد دون الاستماع إلى الحوار كاملاً.",
      "questions": [
       {
-       "q": "Teil 1 · Der Zug nach Hamburg fährt heute von Gleis 9 statt von Gleis 7",
+       "q": "Teil 1 · Der Zug nach Hamburg fährt heute von Gleis 7 wie immer",
        "say": "Achtung, eine Durchsage: Der Zug nach Hamburg fährt heute von Gleis neun statt von Gleis sieben.",
        "opts": [
         "richtig",
         "falsch"
        ],
-       "a": 0,
-       "why": "statt von Gleis 7 يعني بدل الرصيف 7.",
+       "a": 1,
+       "why": "„von Gleis neun statt von Gleis sieben“ يعني الرصيف تبدل لـ9، إذن „wie immer“ غالطة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-1",
@@ -3006,8 +3540,8 @@
         "richtig",
         "falsch"
        ],
-       "a": 1,
-       "why": "schon um 14 Uhr يعني تُغلق مبكراً، إذن الجملة خاطئة.",
+       "a": 0,
+       "why": "„schließt heute schon um vierzehn Uhr“ يعني كتسد اليوم على 14:00، والجملة كتقول نفس الشي، إذن صحيحة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-3",
@@ -3036,8 +3570,8 @@
         "richtig",
         "falsch"
        ],
-       "a": 1,
-       "why": "erst um 12 يعني متأخر لا مبكر.",
+       "a": 0,
+       "why": "„öffnet am Montag erst um zwölf Uhr“ يعني كتفتح الاثنين على 12:00، والجملة كتقول نفس الشي، إذن صحيحة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-hoeren-t1-5",
