@@ -49,6 +49,13 @@ def seen(hay, w):
     return any(x.startswith(stem) for x in hay.split())
 
 
+def offers_text(part):
+    """The advertisements or offers of a part, as one string. They are their own
+    field now, drawn as a list above the questions, so a why that quotes one of
+    them is quoting something the learner can see."""
+    return ' '.join(str(o.get('de') or '') for o in (part.get('offers') or []))
+
+
 def shared_passage(part, teil, q):
     """The text a question of this Teil may lean on, or ''."""
     intro = str(part.get('intro') or '')
@@ -71,7 +78,7 @@ def check_exam(exam, verbose=False):
             own = ' '.join([str(q.get('text') or ''), str(q.get('say') or ''),
                             str(q.get('q') or ''), ' '.join(q.get('opts') or [])])
             shared = shared_passage(part, teil, q)
-            visible = own + ' ' + shared
+            visible = own + ' ' + shared + ' ' + offers_text(part)
             hay = ' ' + visible.lower() + ' '
 
             # A. a reading Teil 2 that carries no passage

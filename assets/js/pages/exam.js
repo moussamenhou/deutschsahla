@@ -71,7 +71,11 @@ function histCard(exams){
 export async function examIndex(){
   const [e,c]=await Promise.all([D.exams(),D.course()]);
   const done=store.s.exams;
-  const have=new Set((e.exams||[]).map(x=>x.level));
+  /* a paper can exist and still not be offered: C1 is finished but its Teil 3 is
+     the wrong task type, so it waits off the list rather than teaching the wrong
+     judgement. Its route still works for anyone holding the link. */
+  const listed=(e.exams||[]).filter(x=>x.listed!==false);
+  const have=new Set(listed.map(x=>x.level));
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   const html=shell(`<div class="page">
@@ -100,7 +104,7 @@ export async function examIndex(){
       </div>
     </div>
     <div class="exam-grid">
-      ${e.exams.map(x=>{
+      ${listed.map(x=>{
         const r=done[x.id];
         return `<div class="exam-card ready">
           <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
@@ -125,7 +129,7 @@ export async function examIndex(){
       ${missing.length?`<div class="soon-box"><h3>${ICON.lock} ${missing.map(l=>l.name).join(' · ')}</h3><p>مستوياتها مفتوحة، ونماذج ${missing.map(l=>l.name).join(' · ')} في الطريق. وستكون الأجزاء بالشكل نفسه، بسمع أطول وكتابة بمقال.</p></div>`:''}
       ${soonLv.length?`<div class="soon-box"><h3>${ICON.lock} ${soonLv.map(l=>l.name).join(' · ')}</h3><p>هذه المستويات لم تُفتح بعد، وستأتي نماذجها مع المحتوى.</p></div>`:''}
     </div>
-    ${histCard(e.exams)}
+    ${histCard(listed)}
     <p class="tiny" style="margin-top:var(--sp-5)">${esc(e.notice)}</p>
   </div>`,{active:'exam'});
   /* the honesty card keeps its three lines and puts the long form behind one tap,
@@ -223,7 +227,8 @@ function mountExam(el,ex,run){
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} ${arN(p.points,'point')}</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${arNP(p.minutes,'minute')} لهذا الجزء`:''}</p>`;
+      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${arNP(p.minutes,'minute')} لهذا الجزء`:''}</p>
+      ${(p.offers&&p.offers.length)?`<div class="ex-offers" aria-label="الإعلانات">${p.offers.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:''}`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
     }

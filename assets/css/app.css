@@ -1122,3 +1122,14 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 .wr-src summary::before{content:"◂ ";font-size:.8em}
 .wr-src[open] summary::before{content:"▾ "}
 .wr-src .wr-tx{max-height:14rem;overflow:auto}
+
+/* ---------- the offers of a Teil 3, as a list and not as prose ----------
+   They used to live inside the part's intro paragraph, where German clauses broke
+   mid-line across the Arabic and a count came out with a stray letter glued to it.
+   One offer per row, its letter in its own column, the German whole on its own line
+   and isolated from the Arabic around it. */
+.ex-offers{margin:.55rem 0 .2rem;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--paper)}
+.ex-offer{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .75rem;border-top:1px solid var(--line-2)}
+.ex-offer:first-child{border-top:0}
+.ex-offer .k{flex:0 0 1.5rem;text-align:center;font-weight:800;color:var(--gold-text);font-variant-numeric:tabular-nums}
+.ex-offer .de{flex:1;min-width:0;text-align:left;line-height:1.55;font-size:.95rem;color:var(--ink);unicode-bidi:isolate}

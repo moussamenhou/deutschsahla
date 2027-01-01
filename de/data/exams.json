@@ -1927,7 +1927,7 @@
      "minutes": 30,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار a أو b أو c. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). الجزء 3: خمسة مواقف وثمانية إعلانات من a حتى h، وواحد من المواقف ليس له إعلان مناسب فتككتب X.\n\nنص الجزء 2 (مقتبس ومبسّط من مقالة «Brezel» في ويكيبيديا الألمانية، رخصة CC BY-SA 4.0):\n«Die Brezel ist ein Gebäck aus Teig. Sie hat die Form einer Schleife. In Bayern sagt man «Breze». Die Brezel kommt aus dem Mittelalter und ist in Deutschland, Österreich und der Schweiz bekannt. In vielen Bäckereien ist die Brezel ein Symbol. Man isst sie zum Frühstück oder als Snack. Es gibt sie mit Salz oder süß.»\n\nإعلانات الجزء 3:\na) Fahrradwerkstatt Kette — Reparatur ab 15 Euro, Montag bis Freitag 9 bis 18 Uhr\nb) Fahrradladen Rad & Co — nur Verkauf, keine Reparatur\nc) Fahrradverleih City — Räder mieten, 10 Euro pro Tag\nd) Sprachschule Lingua — Deutschkurse A1 bis B2, abends\ne) Reinigung Blitz — Kleidung waschen und bügeln\nf) Umzugshelfer Meyer — Möbel transportieren, auch am Wochenende\ng) Bäckerei Sonne — Brot und Kuchen, jeden Morgen frisch\nh) Schlüsseldienst 24h — Tür öffnen, Tag und Nacht",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار a أو b أو c. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). الجزء 3: خمسة مواقف وثمانية إعلانات من a حتى h، وواحد من المواقف ليس له إعلان مناسب فتككتب X.\n\nنص الجزء 2 (مقتبس ومبسّط من مقالة «Brezel» في ويكيبيديا الألمانية، رخصة CC BY-SA 4.0):\n«Die Brezel ist ein Gebäck aus Teig. Sie hat die Form einer Schleife. In Bayern sagt man «Breze». Die Brezel kommt aus dem Mittelalter und ist in Deutschland, Österreich und der Schweiz bekannt. In vielen Bäckereien ist die Brezel ein Symbol. Man isst sie zum Frühstück oder als Snack. Es gibt sie mit Salz oder süß.»",
      "questions": [
       {
        "teil": 1,
@@ -2155,7 +2155,41 @@
        "srcId": "m-a2-lesen-15"
       }
      ],
-     "name": "Lesen — القراءة"
+     "name": "Lesen — القراءة",
+     "offers": [
+      {
+       "k": "a",
+       "de": "Fahrradwerkstatt Kette — Reparatur ab 15 Euro, Montag bis Freitag 9 bis 18 Uhr"
+      },
+      {
+       "k": "b",
+       "de": "Fahrradladen Rad & Co — nur Verkauf, keine Reparatur"
+      },
+      {
+       "k": "c",
+       "de": "Fahrradverleih City — Räder mieten, 10 Euro pro Tag"
+      },
+      {
+       "k": "d",
+       "de": "Sprachschule Lingua — Deutschkurse A1 bis B2, abends"
+      },
+      {
+       "k": "e",
+       "de": "Reinigung Blitz — Kleidung waschen und bügeln"
+      },
+      {
+       "k": "f",
+       "de": "Umzugshelfer Meyer — Möbel transportieren, auch am Wochenende"
+      },
+      {
+       "k": "g",
+       "de": "Bäckerei Sonne — Brot und Kuchen, jeden Morgen frisch"
+      },
+      {
+       "k": "h",
+       "de": "Schlüsseldienst 24h — Tür öffnen, Tag und Nacht"
+      }
+     ]
     },
     {
      "id": "schreiben",
@@ -6357,7 +6391,7 @@
      "minutes": 55,
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل واحد): Zuordnung — اقرأ كل نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩ Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): Selektives Verstehen — 10 حالات و4 عروض: A) Deutsch für den Beruf، مرتين في الأسبوع مساءً، B2، عبر الإنترنت. B) Bewerbungstraining، السبت من 9 حتى 15، مع مراجعة السيرة الذاتية. C) Computerkurs für Einsteiger، صباحاً، 4 أسابيع، مجاناً. D) Präsentieren auf Deutsch، نهاية الأسبوع، للمتقدمين، 90 يورو.",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل واحد): Zuordnung — اقرأ كل نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — اقرأ: «Ab dem 1. März fährt die Buslinie 5 nur noch alle zwanzig Minuten. Grund sind Bauarbeiten an der Haltestelle Rathaus. Fahrgäste sollten zwanzig Minuten mehr Zeit einplanen.» — أي عنوان يناسب؟",
@@ -6669,6 +6703,24 @@
        "id": "telc-b2-lesen-t3-20",
        "src": "trainer",
        "srcId": "m-b2-lesen-20"
+      }
+     ],
+     "offers": [
+      {
+       "k": "A",
+       "de": "Deutsch für den Beruf — zweimal pro Woche abends, Niveau B2, online"
+      },
+      {
+       "k": "B",
+       "de": "Bewerbungstraining — Samstag 9 bis 15 Uhr, mit Blick auf den Lebenslauf"
+      },
+      {
+       "k": "C",
+       "de": "Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+      },
+      {
+       "k": "D",
+       "de": "Präsentieren auf Deutsch — am Wochenende, für Fortgeschrittene, 90 Euro"
       }
      ]
     },
@@ -7415,7 +7467,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل واحد): نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.» — العروض: A) Nachhilfe für Kinder، من الاثنين للجمعة 14–17، 15 يورو فالساعة. B) Übersetzungsservice، ترجمة رسمية فثلاثة أيام، والإمكانية تاخدها من المكتب. C) Deutschkurs B2، الثلاثاء والخميس 19–21، أونلاين. D) Bewerbungsworkshop، السبت والأحد 9–15، السيرة الذاتية والرسالة.",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل واحد): نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — اقرأ: «In der Prüfungsphase öffnet die Stadtbibliothek ihre Lesesäle bis 23 Uhr, auch am Wochenende. Wer einen Studienausweis vorlegt, kann die Gruppenräume kostenlos reservieren.» — أي عنوان يناسب؟",
@@ -7687,6 +7739,24 @@
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-2-lesen-t3-20"
+      }
+     ],
+     "offers": [
+      {
+       "k": "A",
+       "de": "Nachhilfe für Kinder — Montag bis Freitag 14–17 Uhr, 15 Euro pro Stunde"
+      },
+      {
+       "k": "B",
+       "de": "Übersetzungsservice — beglaubigte Übersetzungen in drei Tagen, Abholung im Büro möglich"
+      },
+      {
+       "k": "C",
+       "de": "Deutschkurs B2 — Dienstag und Donnerstag 19–21 Uhr, online"
+      },
+      {
+       "k": "D",
+       "de": "Bewerbungsworkshop — Samstag und Sonntag 9–15 Uhr, Lebenslauf und Anschreiben"
       }
      ]
     },
@@ -8348,7 +8418,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة): نص قصير واختر العنوان. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.» — العروض: A) Steuerhilfe، موعد بالاتفاق، 40 يورو فالساعة. B) Umzugsservice، النقل وجوج مساعدين، حتى نهار السبت. C) Kinderbetreuung، من بعد المدرسة وبالليل، بالساعة. D) Reparaturcafé، السبت 10–14، بلا فلوس، والأدوات كاينة.",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة): نص قصير واختر العنوان. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — اقرأ: «Die Filiale unserer Bank in der Bahnhofstraße schließt zum 30. Juni. Beratungstermine sind weiterhin telefonisch und per Video möglich. Der nächste Geldautomat steht in der Postfiliale, 300 Meter entfernt.» — أي عنوان يناسب؟",
@@ -8620,6 +8690,24 @@
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-3-lesen-t3-20"
+      }
+     ],
+     "offers": [
+      {
+       "k": "A",
+       "de": "Steuerhilfe — Termin nach Vereinbarung, 40 Euro pro Stunde"
+      },
+      {
+       "k": "B",
+       "de": "Umzugsservice — Transport und zwei Helfer, auch samstags"
+      },
+      {
+       "k": "C",
+       "de": "Kinderbetreuung — nach der Schule und abends, stundenweise"
+      },
+      {
+       "k": "D",
+       "de": "Reparaturcafé — Samstag 10–14 Uhr, kostenlos, Werkzeug vorhanden"
       }
      ]
     },
@@ -10519,7 +10607,8 @@
     "objective": 74,
     "fresh": 74,
     "fromTrainer": 0
-   }
+   },
+   "listed": false
   },
   {
    "id": "telc-c1-2",
@@ -11703,7 +11792,8 @@
       }
      ]
     }
-   ]
+   ],
+   "listed": false
   },
   {
    "id": "telc-c1-3",
@@ -12883,7 +12973,8 @@
       }
      ]
     }
-   ]
+   ],
+   "listed": false
   }
  ],
  "notice": "نماذجنا مبنية على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقاط)، ولكنها ليست امتحانات telc وليست مواد telc. كل الأسئلة من كتابتنا. تُحتسب النقاط على الأجزاء الموضوعية (Hören و Lesen)، أما الكتابة والمحادثة فتُقارنان بنموذج جواب."
