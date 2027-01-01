@@ -507,11 +507,22 @@ export async function certPage(level){
   const lessons=c.modules.filter(m=>m.level===lv.id).flatMap(m=>m.lessons);
   const done=lessons.filter(l=>store.s.lessons[l.id]).length;
   const pct=lessons.length?Math.round(done/lessons.length*100):0;
-  const name=store.s.profile.name||'—';
+  /* a certificate with no name on it is not a certificate: a fresh account used to print
+     «تشهد المنصة أن —» with a dash where the name goes. The document is only built once
+     there is a name, and until then the page asks for one. */
+  const named=()=>String(store.s.profile.name||'').trim();
   const ok=pct>=80;
-  const html=shell(`<div class="page page-narrow">
-    <div class="crumb"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
-    <div class="cert">
+  const certBody=()=>{
+    const name=named();
+    if(!name) return `<div class="card card-pad" id="certNeedName">
+      <div class="h4">الشهادة تُطبع باسمك</div>
+      <p class="small" style="margin:.3rem 0 .8rem">أضف اسمك مرة واحدة، ويظهر على الشهادة في هذا المستوى وفي كل مستوى بعده.</p>
+      <form id="certNameForm">
+        <label class="field"><span>الاسم على الشهادة</span><input class="input" name="name" autocomplete="name" placeholder="مثلاً يوسف بن علي" required></label>
+        <button class="btn btn-primary" type="submit">أضف الاسم واعرض الشهادة</button>
+      </form>
+    </div>`;
+    return `<div class="cert">
       <div class="seal"><svg viewBox="0 0 64 64" style="width:30px;height:30px" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg></div>
       <div class="tag" style="letter-spacing:.2em">DeutschSahla</div>
       <h2>شهادة إتمام</h2>
@@ -523,14 +534,31 @@ export async function certPage(level){
         <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من DeutschSahla، تُظهر تقدمك في المنصة.<br>
         وليست شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، ولا تُغني عن امتحان telc الرسمي.
       </div>
-    </div>
+    </div>`;
+  };
+  const html=shell(`<div class="page page-narrow">
+    <div class="crumb"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
+    <div id="certWrap">${certBody()}</div>
     <div class="row no-print" style="gap:.5rem;justify-content:center;margin-top:var(--sp-5);flex-wrap:wrap">
-      ${ok?`<button class="btn btn-navy" onclick="window.print()">اطبع أو أرسل PDF</button>`:`<a class="btn btn-primary" href="#/learn/${lv.id}">أكمل الدروس (${pct}% حتى الآن)</a>`}
+      ${named()&&ok?`<button class="btn btn-navy" onclick="window.print()">اطبع أو أرسل PDF</button>`:''}
+      ${named()?`<a class="btn btn-ghost" href="#/plan">غيّر الاسم</a>`:''}
+      ${ok?'':`<a class="btn btn-primary" href="#/learn/${lv.id}">أكمل الدروس (${pct}% حتى الآن)</a>`}
       <a class="btn btn-ghost" href="#/me">ارجع</a>
     </div>
     ${ok?'':`<p class="tiny center" style="margin-top:.6rem">تُفتح الشهادة حين تكمل 80% من الدروس.</p>`}
   </div>`,{active:'me'});
-  return html;
+  return {html,mount:(el)=>{
+    const f=el.querySelector('#certNameForm');
+    if(!f) return;
+    f.addEventListener('submit',e=>{
+      e.preventDefault();
+      const v=String(new FormData(e.target).get('name')||'').trim();
+      if(!v){toast('اكتب اسماً أولا');return;}
+      store.s.profile.name=v; store.save();
+      /* the router owns this page: send it through a re-render rather than rebuild half of it */
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    });
+  }};
 }
 
 export async function sourcesPage(){
