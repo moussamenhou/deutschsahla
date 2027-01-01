@@ -143,9 +143,14 @@ def head(*, base, title, desc, path, jsonld=None, og_type='article'):
     return '\n'.join(blocks)
 
 
-def chrome_top(base, crumb, current, flat=False):
+def chrome_top(base, crumb, current, flat=False, stories=False):
     links = ([('learn', 'المسار', base + '#/learn'), ('exam', 'الامتحان', base + '#/exam')] if flat
              else [('learn', 'المسار', base + 'learn/'), ('exam', 'الامتحان', base + 'exam/')])
+    if stories:
+        # the shelf is a hash route of the app, and a prerendered page cannot answer a
+        # fragment, so the entry goes straight at the app root; the script below forwards
+        # a pasted /learn/#/stories to the same place instead of dropping it on the outline
+        links.insert(1, ('stories', 'قصص', base + '#/stories'))
     nav = ''.join(
         '<a href="%s"%s>%s</a>' % (esc(href), ' aria-current="page"' if k == current else '', esc(label))
         for k, label, href in links)
@@ -153,7 +158,9 @@ def chrome_top(base, crumb, current, flat=False):
         (f'<a href="{esc(href)}">{esc(label)}</a>' if href else f'<span>{esc(label)}</span>') +
         ('<span class="sep">/</span>' if i < len(crumb) - 1 else '')
         for i, (label, href) in enumerate(crumb))
-    return f'''<header class="top"><div class="wrap">
+    forward = (f"<script>if(location.hash.indexOf('#/')===0)location.replace({json.dumps(base)}+location.hash)</script>\n"
+               if stories else '')
+    return forward + f'''<header class="top"><div class="wrap">
   <a class="brand" href="{esc(base)}">{LOGO}<span class="brand-name">DeutschSahla</span></a>
   <nav>{nav}<a class="btn" href="{esc(base)}#/learn">افتح التطبيق</a></nav>
 </div></header>
@@ -273,7 +280,7 @@ def learn_index(base, levels, course, exams, words):
   <span class="meta">{fmtn(lv['lesson_count'])} درس · {len(lv['modules'])} وحدة · {lv['hours']} ساعة</span>
   <a class="more" href="{esc(base)}learn/{esc(lv['id'])}/">شاهد دروس {esc(lv['name'])} ←</a>
 </li>''')
-    body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn')
+    body = chrome_top(base, [('الرئيسية', base), ('المسار', None)], 'learn', stories=True)
     body += f'''
   <h1>المسار الكامل: من A1 إلى C1</h1>
   <p class="lead">{esc(desc)}</p>
@@ -323,7 +330,7 @@ def level_page(base, lv, course):
     first = (lv['modules'][0]['lessons'][0]['id'] if lv['modules'] and lv['modules'][0].get('lessons') else '')
     others = [l for l in levels_cache if l['id'] != lv['id']]
     other_links = ' · '.join(f'<a href="{esc(base)}learn/{esc(o["id"])}/">{esc(o["name"])}</a>' for o in others)
-    body = chrome_top(base, [('الرئيسية', base), ('المسار', base + 'learn/'), (name, None)], 'learn')
+    body = chrome_top(base, [('الرئيسية', base), ('المسار', base + 'learn/'), (name, None)], 'learn', stories=True)
     body += f'''
   <h1><span class="lvl">{esc(name)}</span> — {esc(lv['title'])}</h1>
   <p class="lead">{esc(lv['desc'])} كل درس فيه مفردات بالنطق الألماني، قاعدة مشروحة بالعربية، حوار، وتمارين تصحح نفسها.</p>
@@ -389,7 +396,7 @@ def exam_page(base, exams, levels):
                 {'@type': 'ListItem', 'position': 2, 'name': 'الامتحان', 'item': base + 'exam/'}]},
         ],
     }
-    body = chrome_top(base, [('الرئيسية', base), ('الامتحان', None)], 'exam')
+    body = chrome_top(base, [('الرئيسية', base), ('الامتحان', None)], 'exam', stories=True)
     body += f'''
   <h1>امتحانات telc تجريبية بمؤقت</h1>
   <p class="lead">{esc(desc)}</p>
