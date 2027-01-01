@@ -71,12 +71,18 @@ function histCard(exams){
 /* an option is either the whole advertisement or a letter pointing at one listed above
    the questions. The review should always read as the advertisement, never as a bare
    letter, so both shapes resolve through here. */
-function optText(part,opts,i){
+function boardOf(part,teil){
+  if(!part)return [];
+  const by=part.offersByTeil||{};
+  const own=by[String(teil)]||by[teil];
+  return own||part.offers||[];
+}
+function optText(part,opts,i,teil){
   const o=opts?opts[i]:undefined;
   if(o==null)return null;
   const t=String(o).trim();
   if(t.length<=3){
-    const hit=(part&&part.offers||[]).find(x=>String(x.k).toLowerCase()===t.toLowerCase());
+    const hit=boardOf(part,teil).find(x=>String(x.k).toLowerCase()===t.toLowerCase());
     if(hit)return `${hit.k} — ${hit.de}`;
   }
   return t;
@@ -242,7 +248,7 @@ function mountExam(el,ex,run){
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} ${arN(p.points,'point')}</span>`:''}</div>
       <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${arNP(p.minutes,'minute')} لهذا الجزء`:''}</p>
-      ${(p.offers&&p.offers.length)?`<div class="ex-offers" aria-label="الإعلانات">${p.offers.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:''}`;
+      ${(p.offers&&p.offers.length&&!p.offersByTeil)?`<div class="ex-offers" aria-label="الإعلانات">${p.offers.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:''}`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
     }
@@ -250,7 +256,7 @@ function mountExam(el,ex,run){
       h+=p.questions.map((q,qi)=>{
         const k=p.id+':'+qi;
         const prev=qi>0?p.questions[qi-1].teil:null;
-        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold-text)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>`:'';
+        const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold-text)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>${(()=>{const b=boardOf(p,q.teil);return (p.offersByTeil&&b.length)?`<div class="ex-offers" aria-label="الإعلانات">${b.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:'';})()}`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
@@ -370,8 +376,8 @@ function finish(ex,answers,lockedParts,partEnds){
       review.push({part:p.id,teil:q.teil||null,item:qi+1,qid:q.id||null,
         chosen:chosen===undefined?null:chosen,
         correct:q.a,
-        chosenText:chosen===undefined?null:optText(p,q.opts,chosen),
-        correctText:optText(p,q.opts,q.a),
+        chosenText:chosen===undefined?null:optText(p,q.opts,chosen,q.teil),
+        correctText:optText(p,q.opts,q.a,q.teil),
         why:q.why||null});
     });
   }
@@ -422,8 +428,8 @@ export async function examResult(id){
           p.questions.forEach((q,qi)=>{
             const chosen=run.answers[p.id+':'+qi];
             if(chosen===q.a)return;
-            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:optText(p,q.opts,chosen),
-              correctText:optText(p,q.opts,q.a),why:q.why||null});
+            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:optText(p,q.opts,chosen,q.teil),
+              correctText:optText(p,q.opts,q.a,q.teil),why:q.why||null});
           });
         }
         return out;

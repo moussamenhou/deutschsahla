@@ -3660,87 +3660,117 @@
      "minutes": 90,
      "type": "mcq",
      "points": 75,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): كل سؤال فيه نص قصير، اختر العنوان الذي يناسبه. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
-       "q": "Teil 1 · Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Öffnungszeiten ab Montag",
-        "Filiale geschlossen: Ausweich in der Nähe",
-        "Personal für den Umbau gesucht",
-        "Umzug der Firma ins Ausland"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "النص على فرع مسدود بسبب الإصلاح + فرع آخر قريب.",
+       "a": 2,
+       "why": "c — النص على فرع مسدود بسبب الإصلاح + فرع آخر قريب.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-1",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-1"
+       "src": "exam",
+       "text": "Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß"
       },
       {
-       "q": "Teil 1 · Sie möchten Ihre Deutschkenntnisse verbessern? Unser Sprachcafé trifft sich jeden Mittwoch um 18 Uhr in der Stadtbibliothek. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Kostenloses Sprachtraining ohne Anmeldung",
-        "Deutsch üben mit Prüfung am Ende",
-        "Bibliothek sucht neue Mitarbeiter",
-        "Anmeldung nur online möglich"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 0,
-       "why": "kostenlos + keine Anmeldung يعني بدون مال وبدون تسجيل.",
+       "why": "a — kostenlos + keine Anmeldung يعني بدون مال وبدون تسجيل.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-2",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-2"
+       "src": "exam",
+       "text": "Sie möchten Ihre Deutschkenntnisse verbessern? Unser Sprachcafé trifft sich jeden Mittwoch um 18 Uhr in der Stadtbibliothek. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig"
       },
       {
-       "q": "Teil 1 · Liebe Frau Novak, leider muss ich unser Treffen am Donnerstag verschieben. Ich habe einen Termin beim Arzt bekommen. Passt Ihnen Montag um 14 Uhr?",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Bitte um einen neuen Termin",
-        "Beschwerde über einen Arzttermin",
-        "Einladung zu einer Feier",
-        "Absage ohne Vorschlag"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "verschieben + Passt Ihnen Montag? يعني طلب موعد جديد.",
+       "a": 9,
+       "why": "j — verschieben + Passt Ihnen Montag? يعني طلب موعد جديد.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-3",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-3"
+       "src": "exam",
+       "text": "Liebe Frau Novak, leider muss ich unser Treffen am Donnerstag verschieben. Ich habe einen Termin beim Arzt bekommen. Passt Ihnen Montag um 14 Uhr?"
       },
       {
-       "q": "Teil 1 · Wegen der Bauarbeiten fährt die Linie 4 in dieser Woche nur bis zur Haltestelle Marktplatz. Zwischen Marktplatz und Hauptbahnhof fahren Busse",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Straßenbahnlinie eröffnet",
-        "Straßenbahn fährt nur teilweise: Bus als Ersatz",
-        "Bauarbeiten im Hauptbahnhof beendet",
-        "Busse fahren nicht mehr zum Marktplatz"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "nur bis … يعني تمشي جزءاً من الطريق، والباقي بالحافلة.",
+       "a": 7,
+       "why": "h — nur bis … يعني تمشي جزءاً من الطريق، والباقي بالحافلة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-4",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-4"
+       "src": "exam",
+       "text": "Wegen der Bauarbeiten fährt die Linie 4 in dieser Woche nur bis zur Haltestelle Marktplatz. Zwischen Marktplatz und Hauptbahnhof fahren Busse"
       },
       {
-       "q": "Teil 1 · Für unser Sommerfest suchen wir Helferinnen und Helfer: Kuchen backen, Getränke ausgeben, Tische aufbauen. Wer zwei Stunden Zeit hat, meldet sich bitte bei Frau Yilmaz im Büro",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Helfer für ein Fest gesucht",
-        "Neues Büro eröffnet",
-        "Kuchenverkauf für einen guten Zweck",
-        "Sommerferien im Büro"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "wir suchen Helfer يعني نبحث عن معاونين.",
+       "a": 5,
+       "why": "f — wir suchen Helfer يعني نبحث عن معاونين.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-5",
-       "src": "trainer",
-       "srcId": "m-b1-lesen-5"
+       "src": "exam",
+       "text": "Für unser Sommerfest suchen wir Helferinnen und Helfer: Kuchen backen, Getränke ausgeben, Tische aufbauen. Wer zwei Stunden Zeit hat, meldet sich bitte bei Frau Yilmaz im Büro"
       },
       {
        "q": "Teil 2 · لماذا باعت العائلة السيارة الثانية؟",
@@ -4059,56 +4089,100 @@
       }
      ],
      "teile": 3,
-     "offers": [
-      {
-       "k": "a",
-       "de": "Möbelbörse — gebrauchte Schränke, Tische und Stühle, jeden Samstag 10 bis 14 Uhr"
-      },
-      {
-       "k": "b",
-       "de": "Apotheke am Markt — Sonntagsdienst von 10 bis 16 Uhr"
-      },
-      {
-       "k": "c",
-       "de": "Transporter-Verleih Bode — Transporter ab 39 Euro pro Tag"
-      },
-      {
-       "k": "d",
-       "de": "Stadtbibliothek — Bücher, Filme und Zeitschriften, kostenlos ausleihen"
-      },
-      {
-       "k": "e",
-       "de": "Fahrradwerkstatt Kette — Reparaturen meist in zwei Tagen, Montag bis Freitag 9 bis 18 Uhr"
-      },
-      {
-       "k": "f",
-       "de": "SV West — Fußball für Erwachsene, Training dienstags und donnerstags"
-      },
-      {
-       "k": "g",
-       "de": "Reinigung Blitz — Kleidung waschen und bügeln, auch am Samstag"
-      },
-      {
-       "k": "h",
-       "de": "Sprachschule Lingua — Deutsch A1 bis B2, montags und mittwochs 18:30 bis 20:00"
-      },
-      {
-       "k": "i",
-       "de": "Hallenbad Süd — Samstag und Sonntag 9 bis 18 Uhr, Familienkarte 12 Euro"
-      },
-      {
-       "k": "j",
-       "de": "Autowerkstatt Meister — Inspektion und TÜV, Termin nach Absprache"
-      },
-      {
-       "k": "k",
-       "de": "Tierpension Sonnenschein — wir betreuen Ihre Katze, auch kurzfristig"
-      },
-      {
-       "k": "l",
-       "de": "Bürgerbüro — Anmeldung und Pässe, montags bis freitags"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Möbelbörse — gebrauchte Schränke, Tische und Stühle, jeden Samstag 10 bis 14 Uhr"
+       },
+       {
+        "k": "b",
+        "de": "Apotheke am Markt — Sonntagsdienst von 10 bis 16 Uhr"
+       },
+       {
+        "k": "c",
+        "de": "Transporter-Verleih Bode — Transporter ab 39 Euro pro Tag"
+       },
+       {
+        "k": "d",
+        "de": "Stadtbibliothek — Bücher, Filme und Zeitschriften, kostenlos ausleihen"
+       },
+       {
+        "k": "e",
+        "de": "Fahrradwerkstatt Kette — Reparaturen meist in zwei Tagen, Montag bis Freitag 9 bis 18 Uhr"
+       },
+       {
+        "k": "f",
+        "de": "SV West — Fußball für Erwachsene, Training dienstags und donnerstags"
+       },
+       {
+        "k": "g",
+        "de": "Reinigung Blitz — Kleidung waschen und bügeln, auch am Samstag"
+       },
+       {
+        "k": "h",
+        "de": "Sprachschule Lingua — Deutsch A1 bis B2, montags und mittwochs 18:30 bis 20:00"
+       },
+       {
+        "k": "i",
+        "de": "Hallenbad Süd — Samstag und Sonntag 9 bis 18 Uhr, Familienkarte 12 Euro"
+       },
+       {
+        "k": "j",
+        "de": "Autowerkstatt Meister — Inspektion und TÜV, Termin nach Absprache"
+       },
+       {
+        "k": "k",
+        "de": "Tierpension Sonnenschein — wir betreuen Ihre Katze, auch kurzfristig"
+       },
+       {
+        "k": "l",
+        "de": "Bürgerbüro — Anmeldung und Pässe, montags bis freitags"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Kostenloses Sprachtraining ohne Anmeldung"
+       },
+       {
+        "k": "b",
+        "de": "Umzug der Firma ins Ausland"
+       },
+       {
+        "k": "c",
+        "de": "Filiale geschlossen: Ausweich in der Nähe"
+       },
+       {
+        "k": "d",
+        "de": "Deutsch üben mit Prüfung am Ende"
+       },
+       {
+        "k": "e",
+        "de": "Personal für den Umbau gesucht"
+       },
+       {
+        "k": "f",
+        "de": "Helfer für ein Fest gesucht"
+       },
+       {
+        "k": "g",
+        "de": "Neue Öffnungszeiten ab Montag"
+       },
+       {
+        "k": "h",
+        "de": "Straßenbahn fährt nur teilweise: Bus als Ersatz"
+       },
+       {
+        "k": "i",
+        "de": "Bibliothek sucht neue Mitarbeiter"
+       },
+       {
+        "k": "j",
+        "de": "Bitte um einen neuen Termin"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",
@@ -4822,8 +4896,8 @@
    "format": "b1",
    "content": {
     "objective": 60,
-    "fresh": 12,
-    "fromTrainer": 48
+    "fresh": 17,
+    "fromTrainer": 43
    }
   },
   {
@@ -4851,82 +4925,117 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): نص قصير، اختر العنوان المناسب. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
-       "q": "Teil 1 · Liebe Kundinnen und Kunden, unsere Apotheke am Marktplatz bleibt vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen erreichen Sie den Notdienst unter der Nummer 0800 11 22 33. Ab dem 3. Januar sind wir wieder wie gewohnt für Sie da.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Öffnungszeiten ab dem 3. Januar",
-        "Apotheke sucht Personal für den Notdienst",
-        "Umzug der Apotheke in die Innenstadt",
-        "Apotheke geschlossen: Notdienst nur telefonisch erreichbar"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 3,
-       "why": "„bleibt … geschlossen“ يعني مسدودة، و„Notdienst unter der Nummer“ يعني الطوارئ بالتيليفون.",
+       "a": 1,
+       "why": "b — „bleibt … geschlossen“ يعني مسدودة، و„Notdienst unter der Nummer“ يعني الطوارئ بالتيليفون.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "text": "Liebe Kundinnen und Kunden, unsere Apotheke am Marktplatz bleibt vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen erreichen Sie den Notdienst unter der Nummer 0800 11 22 33. Ab dem 3. Januar sind wir wieder wie gewohnt für Sie da."
       },
       {
-       "q": "Teil 1 · Fahrradwerkstatt Kette: Wir reparieren Ihr Rad in zwei Tagen. Bringen Sie es am Montag, holen Sie es am Mittwoch wieder ab. Eine kleine Durchsicht ist in diesem Monat kostenlos.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Kostenlose Durchsicht in diesem Monat",
-        "Fahrräder günstig zu verkaufen",
-        "Die Werkstatt zieht in eine andere Straße",
-        "Reparaturen dauern jetzt eine Woche"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„kostenlos“ يعني بلا فلوس، و„in diesem Monat“ يعني هذا الشهر غير.",
+       "a": 3,
+       "why": "d — „kostenlos“ يعني بلا فلوس، و„in diesem Monat“ يعني هذا الشهر غير.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "text": "Fahrradwerkstatt Kette: Wir reparieren Ihr Rad in zwei Tagen. Bringen Sie es am Montag, holen Sie es am Mittwoch wieder ab. Eine kleine Durchsicht ist in diesem Monat kostenlos."
       },
       {
-       "q": "Teil 1 · Wichtig für alle Mieter: Am Dienstag wird das Wasser im ganzen Haus von 8 bis 12 Uhr abgestellt. Bitte füllen Sie am Montagabend genug Wasser in Flaschen. Die Reparatur betrifft alle Wohnungen.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Das Wasser ist am Dienstagvormittag abgestellt",
-        "Die Heizung fällt den ganzen Winter aus",
-        "Alle Wohnungen bekommen neue Wasseruhren",
-        "Die Hausverwaltung sucht einen Handwerker"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 0,
-       "why": "„von 8 bis 12 Uhr abgestellt“ يعني الماء مقطوع صباح الثلاثاء.",
+       "why": "a — „von 8 bis 12 Uhr abgestellt“ يعني الماء مقطوع صباح الثلاثاء.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "text": "Wichtig für alle Mieter: Am Dienstag wird das Wasser im ganzen Haus von 8 bis 12 Uhr abgestellt. Bitte füllen Sie am Montagabend genug Wasser in Flaschen. Die Reparatur betrifft alle Wohnungen."
       },
       {
-       "q": "Teil 1 · Stadtbibliothek: In der Prüfungszeit öffnen wir auch am Samstag von 10 bis 20 Uhr. Der Lesesaal im ersten Stock ist dann nur für Prüflinge reserviert.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Die Bibliothek schließt samstags ganz",
-        "Bibliothek länger offen, ein Saal nur für Prüflinge",
-        "Neue Kinderbücher im Erdgeschoss",
-        "Kaffee ist im Lesesaal gratis"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„auch am Samstag“ يعني حتى السبت، و„nur für Prüflinge“ يعني غير للناس اللي عندهم امتحان.",
+       "a": 9,
+       "why": "j — „auch am Samstag“ يعني حتى السبت، و„nur für Prüflinge“ يعني غير للناس اللي عندهم امتحان.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "text": "Stadtbibliothek: In der Prüfungszeit öffnen wir auch am Samstag von 10 bis 20 Uhr. Der Lesesaal im ersten Stock ist dann nur für Prüflinge reserviert."
       },
       {
-       "q": "Teil 1 · Der Sportverein sucht Helfer: Am Samstag ist unser Kinderfest. Wir brauchen Leute, die beim Aufbau und beim Kuchenverkauf helfen. Melden Sie sich bitte im Büro.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Sportkurse für Erwachsene",
-        "Der Verein sucht Helfer für ein Fest",
-        "Die Turnhalle wird am Samstag eröffnet",
-        "Der Mitgliedsbeitrag steigt"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„sucht Helfer“ يعني كيقلب على ناس يعاونو، و„Kinderfest“ يعني حفل الأطفال.",
+       "a": 7,
+       "why": "h — „sucht Helfer“ يعني كيقلب على ناس يعاونو، و„Kinderfest“ يعني حفل الأطفال.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-2-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "text": "Der Sportverein sucht Helfer: Am Samstag ist unser Kinderfest. Wir brauchen Leute, die beim Aufbau und beim Kuchenverkauf helfen. Melden Sie sich bitte im Büro."
       },
       {
        "text": "Teil 2 · Nach der Schule wollte Leyla nicht sofort studieren. Sie meldete sich für ein Freiwilliges Soziales Jahr in einem Altenheim in Kassel an. Zwölf Monate lang arbeitete sie dort 35 Stunden pro Woche und bekam dafür 420 Euro Taschengeld, dazu ein Zimmer und Essen. Am Anfang war die Arbeit schwer: Sie musste sehr früh aufstehen, und viele Bewohner sprachen Dialekt. Nach drei Monaten machte sie einen Kurs in Pflege, den das Heim bezahlte. Am meisten geholfen hat ihr aber der Austausch mit den anderen Freiwilligen: Einmal pro Woche trafen sie sich abends in der Küche und sprachen über ihre Erfahrungen. Leyla sagt, sie habe dort mehr gelernt als in der Schule, vor allem Geduld. Im Herbst beginnt sie ein Studium der Sozialen Arbeit. Sie möchte später mit alten Menschen arbeiten, aber nicht mehr im Schichtdienst.",
@@ -5240,56 +5349,100 @@
        "src": "exam"
       }
      ],
-     "offers": [
-      {
-       "k": "a",
-       "de": "Trattoria Verde — Terrasse mit 40 Plätzen, samstags bis 23 Uhr geöffnet"
-      },
-      {
-       "k": "b",
-       "de": "Bäckerei Ecke — sonntags ab 7 Uhr geöffnet, drei Minuten vom Marktplatz"
-      },
-      {
-       "k": "c",
-       "de": "PC-Service Schnell — Abholung und Rückbringung nach Hause, Termin am Telefon"
-      },
-      {
-       "k": "d",
-       "de": "Buchhandlung Seite 12 — Romane, Kochbücher und Reiseführer"
-      },
-      {
-       "k": "e",
-       "de": "Tourist-Info — Wanderkarten und Routenvorschläge für die Region"
-      },
-      {
-       "k": "f",
-       "de": "Fitness Studio Aktiv — Training ab 16 Jahren, Monatskarte 30 Euro"
-      },
-      {
-       "k": "g",
-       "de": "Wohnung im Hinterhof — ruhige Lage, keine Straße vor dem Fenster"
-      },
-      {
-       "k": "h",
-       "de": "Sprachcafé im Jugendzentrum — jeden Donnerstag ab 19 Uhr, kostenlos"
-      },
-      {
-       "k": "i",
-       "de": "Imbiss Sonne — Mittagstisch in 10 Minuten, auch zum Mitnehmen"
-      },
-      {
-       "k": "j",
-       "de": "Einkaufszentrum Mitte — WC mit Wickelraum, geöffnet bis 20 Uhr"
-      },
-      {
-       "k": "k",
-       "de": "SV West — Fußballschule für Kinder von 6 bis 10, dienstags und donnerstags"
-      },
-      {
-       "k": "l",
-       "de": "Musikschule Klang — Gitarre ab 8 Jahren, Probeunterricht gratis"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Trattoria Verde — Terrasse mit 40 Plätzen, samstags bis 23 Uhr geöffnet"
+       },
+       {
+        "k": "b",
+        "de": "Bäckerei Ecke — sonntags ab 7 Uhr geöffnet, drei Minuten vom Marktplatz"
+       },
+       {
+        "k": "c",
+        "de": "PC-Service Schnell — Abholung und Rückbringung nach Hause, Termin am Telefon"
+       },
+       {
+        "k": "d",
+        "de": "Buchhandlung Seite 12 — Romane, Kochbücher und Reiseführer"
+       },
+       {
+        "k": "e",
+        "de": "Tourist-Info — Wanderkarten und Routenvorschläge für die Region"
+       },
+       {
+        "k": "f",
+        "de": "Fitness Studio Aktiv — Training ab 16 Jahren, Monatskarte 30 Euro"
+       },
+       {
+        "k": "g",
+        "de": "Wohnung im Hinterhof — ruhige Lage, keine Straße vor dem Fenster"
+       },
+       {
+        "k": "h",
+        "de": "Sprachcafé im Jugendzentrum — jeden Donnerstag ab 19 Uhr, kostenlos"
+       },
+       {
+        "k": "i",
+        "de": "Imbiss Sonne — Mittagstisch in 10 Minuten, auch zum Mitnehmen"
+       },
+       {
+        "k": "j",
+        "de": "Einkaufszentrum Mitte — WC mit Wickelraum, geöffnet bis 20 Uhr"
+       },
+       {
+        "k": "k",
+        "de": "SV West — Fußballschule für Kinder von 6 bis 10, dienstags und donnerstags"
+       },
+       {
+        "k": "l",
+        "de": "Musikschule Klang — Gitarre ab 8 Jahren, Probeunterricht gratis"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Das Wasser ist am Dienstagvormittag abgestellt"
+       },
+       {
+        "k": "b",
+        "de": "Apotheke geschlossen: Notdienst nur telefonisch erreichbar"
+       },
+       {
+        "k": "c",
+        "de": "Fahrräder günstig zu verkaufen"
+       },
+       {
+        "k": "d",
+        "de": "Kostenlose Durchsicht in diesem Monat"
+       },
+       {
+        "k": "e",
+        "de": "Die Werkstatt zieht in eine andere Straße"
+       },
+       {
+        "k": "f",
+        "de": "Umzug der Apotheke in die Innenstadt"
+       },
+       {
+        "k": "g",
+        "de": "Neue Öffnungszeiten ab dem 3. Januar"
+       },
+       {
+        "k": "h",
+        "de": "Der Verein sucht Helfer für ein Fest"
+       },
+       {
+        "k": "i",
+        "de": "Apotheke sucht Personal für den Notdienst"
+       },
+       {
+        "k": "j",
+        "de": "Bibliothek länger offen, ein Saal nur für Prüflinge"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",
@@ -5994,82 +6147,117 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة): نص قصير، اختر العنوان. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
-       "q": "Teil 1 · Unser Supermarkt in der Lindenstraße wird ab Montag renoviert und bleibt drei Wochen geschlossen. In dieser Zeit liefern wir Ihre Bestellungen nach Hause, ab 25 Euro kostenlos.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Öffnungszeiten ab Montag",
-        "Der Markt sucht Aushilfen für die Renovierung",
-        "Markt geschlossen: Lieferung nach Hause in der Zwischenzeit",
-        "Umzug des Marktes in eine andere Straße"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 2,
-       "why": "„bleibt drei Wochen geschlossen“ يعني مسدود ثلاثة أسابيع، و„liefern … nach Hause“ يعني كيوصلو للدار.",
+       "a": 4,
+       "why": "e — „bleibt drei Wochen geschlossen“ يعني مسدود ثلاثة أسابيع، و„liefern … nach Hause“ يعني كيوصلو للدار.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-3-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "text": "Unser Supermarkt in der Lindenstraße wird ab Montag renoviert und bleibt drei Wochen geschlossen. In dieser Zeit liefern wir Ihre Bestellungen nach Hause, ab 25 Euro kostenlos."
       },
       {
-       "q": "Teil 1 · Ab 1. Dezember fährt der Nachtbus der Linie N3 nur noch freitags und samstags. Unter der Woche fahren stattdessen Taxen zum halben Preis.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Nachtbus fährt jetzt jeden Tag",
-        "Nachtbus nur noch am Wochenende",
-        "Taxen sind ab Dezember teurer",
-        "Neue Buslinie am Wochenende"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„nur noch freitags und samstags“ يعني غير الجمعة والسبت، ماشي كل ليلة.",
+       "a": 7,
+       "why": "h — „nur noch freitags und samstags“ يعني غير الجمعة والسبت، ماشي كل ليلة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-3-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "text": "Ab 1. Dezember fährt der Nachtbus der Linie N3 nur noch freitags und samstags. Unter der Woche fahren stattdessen Taxen zum halben Preis."
       },
       {
-       "q": "Teil 1 · Die Firma Berger bildet aus: Am 15. März öffnen wir unsere Werkstätten für alle, die sich für eine Ausbildung als Elektriker interessieren. Eine Anmeldung ist nicht nötig.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Die Firma sucht einen neuen Chef",
-        "Die Werkstatt ist am 15. März geschlossen",
-        "Tag der offenen Tür für Ausbildungsberufe",
-        "Anmeldung nur mit Termin"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 2,
-       "why": "„bildet aus“ يعني كتكوّن المتعلمين، و„Tag der offenen Tür“ يعني نهار الباب المفتوح.",
+       "a": 5,
+       "why": "f — „bildet aus“ يعني كتكوّن المتعلمين، و„Tag der offenen Tür“ يعني نهار الباب المفتوح.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-3-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "text": "Die Firma Berger bildet aus: Am 15. März öffnen wir unsere Werkstätten für alle, die sich für eine Ausbildung als Elektriker interessieren. Eine Anmeldung ist nicht nötig."
       },
       {
-       "q": "Teil 1 · Volkshochschule: Am Mittwoch um 19 Uhr erklärt ein Experte, wie Sie Heizkosten sparen können. Der Vortrag ist kostenlos, eine Anmeldung ist online möglich.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Heizungen zu verkaufen",
-        "Die Schule sucht einen Experten",
-        "Kostenloser Vortrag über Heizkosten",
-        "Anmeldung nur an der Kasse"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 2,
-       "why": "„wie Sie Heizkosten sparen“ يعني كيفاش توفر فلوس التسخين، و„kostenlos“ يعني بلا فلوس.",
+       "a": 1,
+       "why": "b — „wie Sie Heizkosten sparen“ يعني كيفاش توفر فلوس التسخين، و„kostenlos“ يعني بلا فلوس.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-3-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "text": "Volkshochschule: Am Mittwoch um 19 Uhr erklärt ein Experte, wie Sie Heizkosten sparen können. Der Vortrag ist kostenlos, eine Anmeldung ist online möglich."
       },
       {
-       "q": "Teil 1 · Ab sofort steht am Hauptbahnhof ein Carsharing-Standort mit zwölf Autos bereit. Die Anmeldung ist kostenlos, Sie zahlen nur pro gefahrenem Kilometer.",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Der Bahnhof wird umgebaut",
-        "Autos am Bahnhof nur mit Fahrer",
-        "Neue Parkplätze für Anwohner",
-        "Carsharing-Autos am Bahnhof"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 3,
-       "why": "„Carsharing-Standort“ يعني بلاصة الكراء ديال الطوموبيلات، و„pro gefahrenem Kilometer“ يعني كتخلص على الكيلومتر.",
+       "a": 6,
+       "why": "g — „Carsharing-Standort“ يعني بلاصة الكراء ديال الطوموبيلات، و„pro gefahrenem Kilometer“ يعني كتخلص على الكيلومتر.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-3-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "text": "Ab sofort steht am Hauptbahnhof ein Carsharing-Standort mit zwölf Autos bereit. Die Anmeldung ist kostenlos, Sie zahlen nur pro gefahrenem Kilometer."
       },
       {
        "q": "Teil 2 · لماذا استغرق الانتقال ستة أسابيع؟",
@@ -6383,56 +6571,100 @@
        "src": "exam"
       }
      ],
-     "offers": [
-      {
-       "k": "a",
-       "de": "Radwerkstatt Fix — Sofortreparatur ohne Termin, auch abends bis 19 Uhr"
-      },
-      {
-       "k": "b",
-       "de": "Gasthaus Zur Linde — Sonntagsmenü für Familien, Kinder essen gratis"
-      },
-      {
-       "k": "c",
-       "de": "Verschenkemarkt im Internet — Möbel kostenlos abgeben und abholen lassen"
-      },
-      {
-       "k": "d",
-       "de": "Supermarkt Frisch — Aushilfe für Samstag und Sonntag gesucht"
-      },
-      {
-       "k": "e",
-       "de": "Bücherei — Leseabend für Erwachsene, jeden Mittwoch"
-      },
-      {
-       "k": "f",
-       "de": "Fitnessstudio Vital — geöffnet bis 23 Uhr, Monatskarte ab 25 Euro"
-      },
-      {
-       "k": "g",
-       "de": "Fahrschule Kompakt — Theorie am Abend, Praxis am Wochenende"
-      },
-      {
-       "k": "h",
-       "de": "Malkurs für Kinder ab 6 Jahren — samstags 10 bis 12 Uhr"
-      },
-      {
-       "k": "i",
-       "de": "Wohnung 4 Zimmer, 850 Euro kalt — ab 1. März frei"
-      },
-      {
-       "k": "j",
-       "de": "Musikschule Klang — Klavierunterricht ab 8 Jahren"
-      },
-      {
-       "k": "k",
-       "de": "Bürgerbüro — Hilfe beim Ausfüllen von Formularen, montags bis freitags"
-      },
-      {
-       "k": "l",
-       "de": "Waschsalon — Waschen und Trocknen in einer Stunde"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Radwerkstatt Fix — Sofortreparatur ohne Termin, auch abends bis 19 Uhr"
+       },
+       {
+        "k": "b",
+        "de": "Gasthaus Zur Linde — Sonntagsmenü für Familien, Kinder essen gratis"
+       },
+       {
+        "k": "c",
+        "de": "Verschenkemarkt im Internet — Möbel kostenlos abgeben und abholen lassen"
+       },
+       {
+        "k": "d",
+        "de": "Supermarkt Frisch — Aushilfe für Samstag und Sonntag gesucht"
+       },
+       {
+        "k": "e",
+        "de": "Bücherei — Leseabend für Erwachsene, jeden Mittwoch"
+       },
+       {
+        "k": "f",
+        "de": "Fitnessstudio Vital — geöffnet bis 23 Uhr, Monatskarte ab 25 Euro"
+       },
+       {
+        "k": "g",
+        "de": "Fahrschule Kompakt — Theorie am Abend, Praxis am Wochenende"
+       },
+       {
+        "k": "h",
+        "de": "Malkurs für Kinder ab 6 Jahren — samstags 10 bis 12 Uhr"
+       },
+       {
+        "k": "i",
+        "de": "Wohnung 4 Zimmer, 850 Euro kalt — ab 1. März frei"
+       },
+       {
+        "k": "j",
+        "de": "Musikschule Klang — Klavierunterricht ab 8 Jahren"
+       },
+       {
+        "k": "k",
+        "de": "Bürgerbüro — Hilfe beim Ausfüllen von Formularen, montags bis freitags"
+       },
+       {
+        "k": "l",
+        "de": "Waschsalon — Waschen und Trocknen in einer Stunde"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Neue Öffnungszeiten ab Montag"
+       },
+       {
+        "k": "b",
+        "de": "Kostenloser Vortrag über Heizkosten"
+       },
+       {
+        "k": "c",
+        "de": "Der Markt sucht Aushilfen für die Renovierung"
+       },
+       {
+        "k": "d",
+        "de": "Taxen sind ab Dezember teurer"
+       },
+       {
+        "k": "e",
+        "de": "Markt geschlossen: Lieferung nach Hause in der Zwischenzeit"
+       },
+       {
+        "k": "f",
+        "de": "Tag der offenen Tür für Ausbildungsberufe"
+       },
+       {
+        "k": "g",
+        "de": "Carsharing-Autos am Bahnhof"
+       },
+       {
+        "k": "h",
+        "de": "Nachtbus nur noch am Wochenende"
+       },
+       {
+        "k": "i",
+        "de": "Nachtbus fährt jetzt jeden Tag"
+       },
+       {
+        "k": "j",
+        "de": "Umzug des Marktes in eine andere Straße"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",
@@ -7127,82 +7359,117 @@
      "minutes": 55,
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل واحد): Zuordnung — اقرأ كل نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
      "questions": [
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Ab dem 1. März fährt die Buslinie 5 nur noch alle zwanzig Minuten. Grund sind Bauarbeiten an der Haltestelle Rathaus. Fahrgäste sollten zwanzig Minuten mehr Zeit einplanen.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Buslinie startet im März",
-        "Haltestelle Rathaus wird geschlossen",
-        "Bauarbeiten: Linie 5 fährt seltener"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 2,
-       "why": "النص: الحافلة ستمر كل عشرين دقيقة بسبب الأشغال. العنوان الثاني هو الوحيد الذي يجمع السبب والنتيجة.",
+       "a": 3,
+       "why": "d — „Bauarbeiten an der Haltestelle Rathaus“ و„nur noch alle zwanzig Minuten“ يعني الأشغال هي السبب، والحافلة ولّات تمر كل عشرين دقيقة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-lesen-t1-1",
-       "src": "trainer",
-       "srcId": "m-b2-lesen-1"
+       "src": "exam",
+       "text": "Ab dem 1. März fährt die Buslinie 5 nur noch alle zwanzig Minuten. Grund sind Bauarbeiten an der Haltestelle Rathaus. Fahrgäste sollten zwanzig Minuten mehr Zeit einplanen."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Die Stadtbibliothek ist ab Montag auch sonntags von 10 bis 16 Uhr geöffnet. Der Lesesaal bleibt am Sonntag jedoch geschlossen.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Bibliothek öffnet sonntags — Lesesaal bleibt zu",
-        "Bibliothek schließt am Wochenende",
-        "Lesesaal ab Montag länger offen"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "المكتبة تفتح الأحد، ولكن قاعة القراءة مغلقة: العنوان الأول يقول الاثنين.",
+       "a": 1,
+       "why": "b — „auch sonntags geöffnet“ و„Der Lesesaal bleibt am Sonntag jedoch geschlossen“ يعني المكتبة مفتوحة الأحد وقاعة القراءة مسدودة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-lesen-t1-2",
-       "src": "trainer",
-       "srcId": "m-b2-lesen-2"
+       "src": "exam",
+       "text": "Die Stadtbibliothek ist ab Montag auch sonntags von 10 bis 16 Uhr geöffnet. Der Lesesaal bleibt am Sonntag jedoch geschlossen."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Wir suchen ab sofort eine Aushilfe für unser Café: 12 Stunden pro Woche, vor allem am Wochenende. Erfahrung ist nicht nötig, gute Deutschkenntnisse sind wichtig.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Aushilfe im Café gesucht, vor allem am Wochenende",
-        "Vollzeitstelle im Café",
-        "Praktikum mit Vorerfahrung"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "12 ساعة في الأسبوع لا full time، والخبرة غير ضرورية.",
+       "a": 7,
+       "why": "h — 12 ساعة في الأسبوع لا full time، والخبرة غير ضرورية.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-lesen-t1-3",
-       "src": "trainer",
-       "srcId": "m-b2-lesen-3"
+       "src": "exam",
+       "text": "Wir suchen ab sofort eine Aushilfe für unser Café: 12 Stunden pro Woche, vor allem am Wochenende. Erfahrung ist nicht nötig, gute Deutschkenntnisse sind wichtig."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Wegen einer defekten Heizung bleibt die Turnhalle der Schule bis Freitag geschlossen. Der Sportunterricht findet im Freien statt, sofern das Wetter es zulässt.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Sportunterricht fällt bis Freitag aus",
-        "Halle geschlossen: Sport findet draußen statt",
-        "Neue Turnhalle wird gebaut"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "الحصة ليست ملغاة، فقط تغيّر المكان. النص يقول im Freien.",
+       "a": 0,
+       "why": "a — الحصة ليست ملغاة، فقط تغيّر المكان. النص يقول im Freien.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-lesen-t1-4",
-       "src": "trainer",
-       "srcId": "m-b2-lesen-4"
+       "src": "exam",
+       "text": "Wegen einer defekten Heizung bleibt die Turnhalle der Schule bis Freitag geschlossen. Der Sportunterricht findet im Freien statt, sofern das Wetter es zulässt."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Unsere Praxis ist vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen wenden Sie sich bitte an die Notfallpraxis am Krankenhaus.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Praxis zieht ins Krankenhaus",
-        "Praxis geschlossen — Notfallpraxis im Krankenhaus",
-        "Neue Öffnungszeiten ab Januar"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "العيادة مغلقة، والحالات المستعجلة تذهب إلى عيادة المستعجلات.",
+       "a": 5,
+       "why": "f — العيادة مغلقة، والحالات المستعجلة تذهب إلى عيادة المستعجلات.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-lesen-t1-5",
-       "src": "trainer",
-       "srcId": "m-b2-lesen-5"
+       "src": "exam",
+       "text": "Unsere Praxis ist vom 24. Dezember bis 2. Januar geschlossen. In dringenden Fällen wenden Sie sich bitte an die Notfallpraxis am Krankenhaus."
       },
       {
        "q": "Teil 2 · Detailverstehen — Wie viele Beschäftigte möchten mindestens zwei Tage pro Woche zu Hause arbeiten?",
@@ -7522,56 +7789,100 @@
        "src": "exam"
       }
      ],
-     "offers": [
-      {
-       "k": "a",
-       "de": "Deutsch für den Beruf — zweimal pro Woche abends, Niveau B2, online"
-      },
-      {
-       "k": "b",
-       "de": "Deutsch im Beruf — Intensivkurs, vier Wochen, ganztags, in der Schule"
-      },
-      {
-       "k": "c",
-       "de": "Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Anschreiben"
-      },
-      {
-       "k": "d",
-       "de": "Bewerbungscoaching — Einzeltermine nach Absprache, abends"
-      },
-      {
-       "k": "e",
-       "de": "Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
-      },
-      {
-       "k": "f",
-       "de": "Excel für das Büro — am Wochenende, 120 Euro"
-      },
-      {
-       "k": "g",
-       "de": "Präsentieren auf Deutsch — am Wochenende, für Fortgeschrittene, 90 Euro"
-      },
-      {
-       "k": "h",
-       "de": "Rhetorik im Beruf — Abendkurs, sechs Termine, 150 Euro"
-      },
-      {
-       "k": "i",
-       "de": "Telefontraining — für Mitarbeiter im Kundenservice, dienstags 18 bis 19.30 Uhr"
-      },
-      {
-       "k": "j",
-       "de": "Bewerbungsfotos — Fotostudio, Termin in einer Woche, 35 Euro"
-      },
-      {
-       "k": "k",
-       "de": "Übersetzungsservice — Zeugnisse und Urkunden, in drei Tagen"
-      },
-      {
-       "k": "l",
-       "de": "Deutschprüfung B2 — Prüfungstermin im März, Anmeldung bis Februar"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Deutsch für den Beruf — zweimal pro Woche abends, Niveau B2, online"
+       },
+       {
+        "k": "b",
+        "de": "Deutsch im Beruf — Intensivkurs, vier Wochen, ganztags, in der Schule"
+       },
+       {
+        "k": "c",
+        "de": "Bewerbungstraining — Samstag 9 bis 15 Uhr, Lebenslauf und Anschreiben"
+       },
+       {
+        "k": "d",
+        "de": "Bewerbungscoaching — Einzeltermine nach Absprache, abends"
+       },
+       {
+        "k": "e",
+        "de": "Computerkurs für Einsteiger — vormittags, vier Wochen, kostenlos"
+       },
+       {
+        "k": "f",
+        "de": "Excel für das Büro — am Wochenende, 120 Euro"
+       },
+       {
+        "k": "g",
+        "de": "Präsentieren auf Deutsch — am Wochenende, für Fortgeschrittene, 90 Euro"
+       },
+       {
+        "k": "h",
+        "de": "Rhetorik im Beruf — Abendkurs, sechs Termine, 150 Euro"
+       },
+       {
+        "k": "i",
+        "de": "Telefontraining — für Mitarbeiter im Kundenservice, dienstags 18 bis 19.30 Uhr"
+       },
+       {
+        "k": "j",
+        "de": "Bewerbungsfotos — Fotostudio, Termin in einer Woche, 35 Euro"
+       },
+       {
+        "k": "k",
+        "de": "Übersetzungsservice — Zeugnisse und Urkunden, in drei Tagen"
+       },
+       {
+        "k": "l",
+        "de": "Deutschprüfung B2 — Prüfungstermin im März, Anmeldung bis Februar"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Halle geschlossen: Sport findet draußen statt"
+       },
+       {
+        "k": "b",
+        "de": "Bibliothek öffnet sonntags — Lesesaal bleibt zu"
+       },
+       {
+        "k": "c",
+        "de": "Vollzeitstelle im Café"
+       },
+       {
+        "k": "d",
+        "de": "Bauarbeiten: Linie 5 fährt seltener"
+       },
+       {
+        "k": "e",
+        "de": "Bibliothek schließt am Wochenende"
+       },
+       {
+        "k": "f",
+        "de": "Praxis geschlossen — Notfallpraxis im Krankenhaus"
+       },
+       {
+        "k": "g",
+        "de": "Neue Buslinie startet im März"
+       },
+       {
+        "k": "h",
+        "de": "Aushilfe im Café gesucht, vor allem am Wochenende"
+       },
+       {
+        "k": "i",
+        "de": "Lesesaal ab Montag länger offen"
+       },
+       {
+        "k": "j",
+        "de": "Haltestelle Rathaus wird geschlossen"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",
@@ -8287,8 +8598,8 @@
    "format": "b2",
    "content": {
     "objective": 60,
-    "fresh": 8,
-    "fromTrainer": 52
+    "fresh": 13,
+    "fromTrainer": 47
    }
   },
   {
@@ -8316,77 +8627,117 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل واحد): نص قصير واختر العنوان الذي يعطي الفكرة العامة. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
      "questions": [
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «In der Prüfungsphase öffnet die Stadtbibliothek ihre Lesesäle bis 23 Uhr, auch am Wochenende. Wer einen Studienausweis vorlegt, kann die Gruppenräume kostenlos reservieren.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Bibliothek sucht studentische Aushilfen",
-        "Längere Öffnungszeiten für Prüflinge",
-        "Neues Café eröffnet im Erdgeschoss"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„bis 23 Uhr“ و„in der Prüfungsphase“ يعني الوقت تطول ففترة الامتحانات.",
+       "a": 6,
+       "why": "g — „bis 23 Uhr“ و„in der Prüfungsphase“ يعني الوقت تطول ففترة الامتحانات.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-2-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "text": "In der Prüfungsphase öffnet die Stadtbibliothek ihre Lesesäle bis 23 Uhr, auch am Wochenende. Wer einen Studienausweis vorlegt, kann die Gruppenräume kostenlos reservieren."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Ein mittelständisches Unternehmen testet ab April die Vier-Tage-Woche bei gleichem Gehalt. 120 Beschäftigte arbeiten dann täglich neun Stunden statt acht. Nach sechs Monaten will die Geschäftsführung entscheiden, ob das Modell bleibt.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Beschäftigte protestieren gegen Überstunden",
-        "Unternehmen verkürzt die Arbeitswoche im Versuch",
-        "Neue Filiale eröffnet im April"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„testet … die Vier-Tage-Woche“ يعني تجربة أسبوع بأربعة أيام، و„bei gleichem Gehalt“ يعني بنفس الأجر.",
+       "a": 8,
+       "why": "i — „testet … die Vier-Tage-Woche“ يعني تجربة أسبوع بأربعة أيام، و„bei gleichem Gehalt“ يعني بنفس الأجر.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-2-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "text": "Ein mittelständisches Unternehmen testet ab April die Vier-Tage-Woche bei gleichem Gehalt. 120 Beschäftigte arbeiten dann täglich neun Stunden statt acht. Nach sechs Monaten will die Geschäftsführung entscheiden, ob das Modell bleibt."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Eine Auswertung von Krankenkassendaten zeigt: Beschäftigte, die mit dem Rad zur Arbeit fahren, melden sich im Schnitt vier Tage pro Jahr weniger krank. Der Effekt ist bei Wegen unter fünf Kilometern am deutlichsten.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Krankenkassen erhöhen die Beiträge",
-        "Radfahren senkt die Zahl der Krankheitstage",
-        "Fahrradwege werden ausgebaut"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„vier Tage pro Jahr weniger krank“ يعني أربعة أيام أقل ديال المرض، و„mit dem Rad zur Arbeit“ يعني بالبيكالة للخدمة.",
+       "a": 4,
+       "why": "e — „vier Tage pro Jahr weniger krank“ يعني أربعة أيام أقل ديال المرض، و„mit dem Rad zur Arbeit“ يعني بالبيكالة للخدمة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-2-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "text": "Eine Auswertung von Krankenkassendaten zeigt: Beschäftigte, die mit dem Rad zur Arbeit fahren, melden sich im Schnitt vier Tage pro Jahr weniger krank. Der Effekt ist bei Wegen unter fünf Kilometern am deutlichsten."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Wegen des Austauschs der Heizungsanlage bleibt das Warmwasser im Haus A von Montag bis Donnerstag abgestellt. Die Wohnungen werden in dieser Zeit mit elektrischen Heizlüftern versorgt, die im Treppenhaus bereitstehen.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Kein Warmwasser während der Arbeiten",
-        "Neue Heizkörper für alle Wohnungen",
-        "Treppenhaus wird renoviert"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„Warmwasser … abgestellt“ يعني الماء السخون مقطوع، و„Austausch der Heizungsanlage“ يعني تبديل السخانة.",
+       "a": 3,
+       "why": "d — „Warmwasser … abgestellt“ يعني الماء السخون مقطوع، و„Austausch der Heizungsanlage“ يعني تبديل السخانة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-2-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "text": "Wegen des Austauschs der Heizungsanlage bleibt das Warmwasser im Haus A von Montag bis Donnerstag abgestellt. Die Wohnungen werden in dieser Zeit mit elektrischen Heizlüftern versorgt, die im Treppenhaus bereitstehen."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Das Stadtmuseum macht Schluss mit Eintrittsgeld für junge Besucher: Ab September zahlen Kinder und Jugendliche unter 18 Jahren nichts mehr. Für Erwachsene bleibt der Preis unverändert bei acht Euro.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Freier Eintritt für Besucher unter 18",
-        "Museum erhöht die Preise für Familien",
-        "Museum schließt im September"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„unter 18 Jahren nichts mehr zahlen“ يعني الدخول فابور لأقل من 18، و„für Erwachsene … unverändert“ يعني ثمن الكبار ما تبدلش.",
+       "a": 1,
+       "why": "b — „unter 18 Jahren nichts mehr zahlen“ يعني الدخول فابور لأقل من 18، و„für Erwachsene … unverändert“ يعني ثمن الكبار ما تبدلش.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-2-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "text": "Das Stadtmuseum macht Schluss mit Eintrittsgeld für junge Besucher: Ab September zahlen Kinder und Jugendliche unter 18 Jahren nichts mehr. Für Erwachsene bleibt der Preis unverändert bei acht Euro."
       },
       {
        "q": "Teil 2 · Detailverstehen — Warum engagieren sich laut Text viele junge Menschen freiwillig?",
@@ -8699,56 +9050,100 @@
        "src": "exam"
       }
      ],
-     "offers": [
-      {
-       "k": "a",
-       "de": "Nachhilfe für Kinder — Montag bis Freitag 14–17 Uhr, 15 Euro pro Stunde"
-      },
-      {
-       "k": "b",
-       "de": "Nachhilfe Mathematik — für die Klassen 5 bis 10, samstags 10–12 Uhr"
-      },
-      {
-       "k": "c",
-       "de": "Übersetzungsservice — beglaubigte Übersetzungen in drei Tagen, Abholung im Büro möglich"
-      },
-      {
-       "k": "d",
-       "de": "Übersetzungen Englisch — per E-Mail, in einer Woche"
-      },
-      {
-       "k": "e",
-       "de": "Deutschkurs B2 — Dienstag und Donnerstag 19–21 Uhr, online"
-      },
-      {
-       "k": "f",
-       "de": "Deutschkurs A1 — für Anfänger, montags und mittwochs 9–11 Uhr"
-      },
-      {
-       "k": "g",
-       "de": "Bewerbungsworkshop — Samstag und Sonntag 9–15 Uhr, Lebenslauf und Anschreiben"
-      },
-      {
-       "k": "h",
-       "de": "Bewerbungsberatung — Einzeltermine, abends nach 18 Uhr"
-      },
-      {
-       "k": "i",
-       "de": "Musikschule Klang — Gitarre und Klavier für Kinder ab 6"
-      },
-      {
-       "k": "j",
-       "de": "Sportverein West — Fußball für Kinder, dienstags und donnerstags"
-      },
-      {
-       "k": "k",
-       "de": "Kinderbetreuung — nach der Schule bis 18 Uhr, stundenweise"
-      },
-      {
-       "k": "l",
-       "de": "Seniorenhilfe — Einkauf und Begleitung, werktags"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Nachhilfe für Kinder — Montag bis Freitag 14–17 Uhr, 15 Euro pro Stunde"
+       },
+       {
+        "k": "b",
+        "de": "Nachhilfe Mathematik — für die Klassen 5 bis 10, samstags 10–12 Uhr"
+       },
+       {
+        "k": "c",
+        "de": "Übersetzungsservice — beglaubigte Übersetzungen in drei Tagen, Abholung im Büro möglich"
+       },
+       {
+        "k": "d",
+        "de": "Übersetzungen Englisch — per E-Mail, in einer Woche"
+       },
+       {
+        "k": "e",
+        "de": "Deutschkurs B2 — Dienstag und Donnerstag 19–21 Uhr, online"
+       },
+       {
+        "k": "f",
+        "de": "Deutschkurs A1 — für Anfänger, montags und mittwochs 9–11 Uhr"
+       },
+       {
+        "k": "g",
+        "de": "Bewerbungsworkshop — Samstag und Sonntag 9–15 Uhr, Lebenslauf und Anschreiben"
+       },
+       {
+        "k": "h",
+        "de": "Bewerbungsberatung — Einzeltermine, abends nach 18 Uhr"
+       },
+       {
+        "k": "i",
+        "de": "Musikschule Klang — Gitarre und Klavier für Kinder ab 6"
+       },
+       {
+        "k": "j",
+        "de": "Sportverein West — Fußball für Kinder, dienstags und donnerstags"
+       },
+       {
+        "k": "k",
+        "de": "Kinderbetreuung — nach der Schule bis 18 Uhr, stundenweise"
+       },
+       {
+        "k": "l",
+        "de": "Seniorenhilfe — Einkauf und Begleitung, werktags"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Neues Café eröffnet im Erdgeschoss"
+       },
+       {
+        "k": "b",
+        "de": "Freier Eintritt für Besucher unter 18"
+       },
+       {
+        "k": "c",
+        "de": "Bibliothek sucht studentische Aushilfen"
+       },
+       {
+        "k": "d",
+        "de": "Kein Warmwasser während der Arbeiten"
+       },
+       {
+        "k": "e",
+        "de": "Radfahren senkt die Zahl der Krankheitstage"
+       },
+       {
+        "k": "f",
+        "de": "Krankenkassen erhöhen die Beiträge"
+       },
+       {
+        "k": "g",
+        "de": "Längere Öffnungszeiten für Prüflinge"
+       },
+       {
+        "k": "h",
+        "de": "Neue Filiale eröffnet im April"
+       },
+       {
+        "k": "i",
+        "de": "Unternehmen verkürzt die Arbeitswoche im Versuch"
+       },
+       {
+        "k": "j",
+        "de": "Beschäftigte protestieren gegen Überstunden"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",
@@ -9448,77 +9843,117 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة): نص قصير واختر العنوان. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
      "questions": [
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Die Filiale unserer Bank in der Bahnhofstraße schließt zum 30. Juni. Beratungstermine sind weiterhin telefonisch und per Video möglich. Der nächste Geldautomat steht in der Postfiliale, 300 Meter entfernt.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Bankfiliale eröffnet am Bahnhof",
-        "Geldautomaten werden abgeschafft",
-        "Bankfiliale schließt, Beratung bleibt erreichbar"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 2,
-       "why": "„schließt zum 30. Juni“ يعني كتسد، و„weiterhin telefonisch und per Video“ يعني الاستشارة باقية.",
+       "a": 7,
+       "why": "h — „schließt zum 30. Juni“ يعني كتسد، و„weiterhin telefonisch und per Video“ يعني الاستشارة باقية.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-3-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "text": "Die Filiale unserer Bank in der Bahnhofstraße schließt zum 30. Juni. Beratungstermine sind weiterhin telefonisch und per Video möglich. Der nächste Geldautomat steht in der Postfiliale, 300 Meter entfernt."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Eine Untersuchung in zwölf Büros zeigt: Beschäftigte in Großraumbüros unterbrechen ihre Arbeit doppelt so häufig wie in Einzel- oder Zweierbüros. Als Hauptgrund nennen sie Gespräche der Kollegen, nicht das Telefon.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Telefone sind die größte Störung im Büro",
-        "Großraumbüros stören die Konzentration",
-        "Einzelbüros sind zu teuer"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„unterbrechen ihre Arbeit doppelt so häufig“ يعني كيقطعو الخدمة ضعف المرات، و„Gespräche der Kollegen, nicht das Telefon“ يعني الهضرة ماشي التيليفون.",
+       "a": 9,
+       "why": "j — „unterbrechen ihre Arbeit doppelt so häufig“ يعني كيقطعو الخدمة ضعف المرات، و„Gespräche der Kollegen, nicht das Telefon“ يعني الهضرة ماشي التيليفون.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-3-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "text": "Eine Untersuchung in zwölf Büros zeigt: Beschäftigte in Großraumbüros unterbrechen ihre Arbeit doppelt so häufig wie in Einzel- oder Zweierbüros. Als Hauptgrund nennen sie Gespräche der Kollegen, nicht das Telefon."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Der Kindergarten Sonnenschein bleibt am 14. und 15. November geschlossen, weil das Team eine Fortbildung besucht. Für berufstätige Eltern gibt es an beiden Tagen eine Notbetreuung im Gemeindehaus; Anmeldung bis 5. November.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Erzieherinnen für den Kindergarten",
-        "Kindergarten geschlossen: Notbetreuung für Berufstätige",
-        "Fortbildung für Eltern im Gemeindehaus"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 1,
-       "why": "„bleibt … geschlossen“ يعني غادي يتسد، و„Notbetreuung … für berufstätige Eltern“ يعني رعاية استثنائية للوالدين اللي كيخدمو.",
+       "why": "b — „bleibt … geschlossen“ يعني غادي يتسد، و„Notbetreuung … für berufstätige Eltern“ يعني رعاية استثنائية للوالدين اللي كيخدمو.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-3-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "text": "Der Kindergarten Sonnenschein bleibt am 14. und 15. November geschlossen, weil das Team eine Fortbildung besucht. Für berufstätige Eltern gibt es an beiden Tagen eine Notbetreuung im Gemeindehaus; Anmeldung bis 5. November."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Ab Januar werden Joghurtbecher und Plastikflaschen getrennt gesammelt. Verpackungen aus Plastik und Metall kommen in die gelbe Tonne, Glas bleibt beim Altglascontainer. Wer falsch trennt, riskiert, dass die ganze Tonne stehen bleibt.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Neue Regeln für die Mülltrennung",
-        "Altglascontainer werden abgeschafft",
-        "Gelbe Tonnen werden teurer"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„getrennt gesammelt“ يعني الفرز ولّى مختلف، و„Verpackungen aus Plastik und Metall … gelbe Tonne“ كتحدد فين كيمشي كل نوع.",
+       "a": 2,
+       "why": "c — „getrennt gesammelt“ يعني الفرز ولّى مختلف، و„Verpackungen aus Plastik und Metall … gelbe Tonne“ كتحدد فين كيمشي كل نوع.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-3-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "text": "Ab Januar werden Joghurtbecher und Plastikflaschen getrennt gesammelt. Verpackungen aus Plastik und Metall kommen in die gelbe Tonne, Glas bleibt beim Altglascontainer. Wer falsch trennt, riskiert, dass die ganze Tonne stehen bleibt."
       },
       {
-       "q": "Teil 1 · Globalverstehen — اقرأ: «Zum Spiel am Samstag setzt die Bahn vier zusätzliche Züge ein. Sie fahren ab 17 Uhr im Zwanzig-Minuten-Takt vom Hauptbahnhof zum Stadion. Fahrkarten gelten auch für die Rückfahrt.» — أي عنوان يناسب؟",
+       "q": "أي عنوان يناسب النص؟",
        "opts": [
-        "Zusätzliche Züge zum Stadion",
-        "Züge fallen am Samstag aus",
-        "Fahrkarten werden teurer"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 0,
-       "why": "„vier zusätzliche Züge“ يعني قطارات زايدة، و„gelten auch für die Rückfahrt“ يعني التذكرة صالحة للرجعة.",
+       "why": "a — „vier zusätzliche Züge“ يعني قطارات زايدة، و„gelten auch für die Rückfahrt“ يعني التذكرة صالحة للرجعة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-b2-3-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "text": "Zum Spiel am Samstag setzt die Bahn vier zusätzliche Züge ein. Sie fahren ab 17 Uhr im Zwanzig-Minuten-Takt vom Hauptbahnhof zum Stadion. Fahrkarten gelten auch für die Rückfahrt."
       },
       {
        "q": "Teil 2 · Detailverstehen — Warum verzichten laut Text viele Menschen auf das Auto?",
@@ -9831,56 +10266,100 @@
        "src": "exam"
       }
      ],
-     "offers": [
-      {
-       "k": "a",
-       "de": "Steuerhilfe — Termin nach Vereinbarung, 40 Euro pro Stunde"
-      },
-      {
-       "k": "b",
-       "de": "Steuerberatung für Selbstständige — nur mit Termin, 80 Euro pro Stunde"
-      },
-      {
-       "k": "c",
-       "de": "Umzugsservice — Transport und zwei Helfer, auch samstags"
-      },
-      {
-       "k": "d",
-       "de": "Möbeltransport — Transporter mit Fahrer, stundenweise"
-      },
-      {
-       "k": "e",
-       "de": "Kinderbetreuung — nach der Schule und abends, stundenweise"
-      },
-      {
-       "k": "f",
-       "de": "Babysitter — abends ab 19 Uhr, 12 Euro pro Stunde"
-      },
-      {
-       "k": "g",
-       "de": "Reparaturcafé — Samstag 10–14 Uhr, kostenlos, Werkzeug vorhanden"
-      },
-      {
-       "k": "h",
-       "de": "Elektro-Service — Reparatur von Geräten im Haus, Termin in zwei Tagen"
-      },
-      {
-       "k": "i",
-       "de": "Reinigungsservice — Wohnung und Büro, wöchentlich"
-      },
-      {
-       "k": "j",
-       "de": "Gartenhilfe — Rasen mähen und Hecken schneiden, samstags"
-      },
-      {
-       "k": "k",
-       "de": "Nachbarschaftshilfe — Einkauf für ältere Menschen, werktags"
-      },
-      {
-       "k": "l",
-       "de": "Fahrradwerkstatt — Reparatur und Verkauf, dienstags bis freitags"
-      }
-     ]
+     "offersByTeil": {
+      "3": [
+       {
+        "k": "a",
+        "de": "Steuerhilfe — Termin nach Vereinbarung, 40 Euro pro Stunde"
+       },
+       {
+        "k": "b",
+        "de": "Steuerberatung für Selbstständige — nur mit Termin, 80 Euro pro Stunde"
+       },
+       {
+        "k": "c",
+        "de": "Umzugsservice — Transport und zwei Helfer, auch samstags"
+       },
+       {
+        "k": "d",
+        "de": "Möbeltransport — Transporter mit Fahrer, stundenweise"
+       },
+       {
+        "k": "e",
+        "de": "Kinderbetreuung — nach der Schule und abends, stundenweise"
+       },
+       {
+        "k": "f",
+        "de": "Babysitter — abends ab 19 Uhr, 12 Euro pro Stunde"
+       },
+       {
+        "k": "g",
+        "de": "Reparaturcafé — Samstag 10–14 Uhr, kostenlos, Werkzeug vorhanden"
+       },
+       {
+        "k": "h",
+        "de": "Elektro-Service — Reparatur von Geräten im Haus, Termin in zwei Tagen"
+       },
+       {
+        "k": "i",
+        "de": "Reinigungsservice — Wohnung und Büro, wöchentlich"
+       },
+       {
+        "k": "j",
+        "de": "Gartenhilfe — Rasen mähen und Hecken schneiden, samstags"
+       },
+       {
+        "k": "k",
+        "de": "Nachbarschaftshilfe — Einkauf für ältere Menschen, werktags"
+       },
+       {
+        "k": "l",
+        "de": "Fahrradwerkstatt — Reparatur und Verkauf, dienstags bis freitags"
+       }
+      ],
+      "1": [
+       {
+        "k": "a",
+        "de": "Zusätzliche Züge zum Stadion"
+       },
+       {
+        "k": "b",
+        "de": "Kindergarten geschlossen: Notbetreuung für Berufstätige"
+       },
+       {
+        "k": "c",
+        "de": "Neue Regeln für die Mülltrennung"
+       },
+       {
+        "k": "d",
+        "de": "Neue Bankfiliale eröffnet am Bahnhof"
+       },
+       {
+        "k": "e",
+        "de": "Neue Erzieherinnen für den Kindergarten"
+       },
+       {
+        "k": "f",
+        "de": "Geldautomaten werden abgeschafft"
+       },
+       {
+        "k": "g",
+        "de": "Einzelbüros sind zu teuer"
+       },
+       {
+        "k": "h",
+        "de": "Bankfiliale schließt, Beratung bleibt erreichbar"
+       },
+       {
+        "k": "i",
+        "de": "Telefone sind die größte Störung im Büro"
+       },
+       {
+        "k": "j",
+        "de": "Großraumbüros stören die Konzentration"
+       }
+      ]
+     }
     },
     {
      "id": "sprachbausteine",

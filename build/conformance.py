@@ -70,14 +70,6 @@ ALLOW = {
     ('telc-a2-2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
     ('telc-a2-3', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
 
-    # B1 and B2 Lesen Teil 1: ten headlines a-j for five texts; ours gives a few per item.
-    ('telc-b1', 'lesen', 1): 'official ten-headline board, ours 4 per item',
-    ('telc-b1-2', 'lesen', 1): 'official ten-headline board, ours 4 per item',
-    ('telc-b1-3', 'lesen', 1): 'official ten-headline board, ours 4 per item',
-    ('telc-b2', 'lesen', 1): 'official ten-headline board, ours 3 per item',
-    ('telc-b2-2', 'lesen', 1): 'official ten-headline board, ours 3 per item',
-    ('telc-b2-3', 'lesen', 1): 'official ten-headline board, ours 3 per item',
-
     # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
     # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
     # C1 papers use four throughout.

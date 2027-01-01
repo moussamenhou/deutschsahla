@@ -53,7 +53,10 @@ def offers_text(part):
     """The advertisements or offers of a part, as one string. They are their own
     field now, drawn as a list above the questions, so a why that quotes one of
     them is quoting something the learner can see."""
-    return ' '.join(str(o.get('de') or '') for o in (part.get('offers') or []))
+    boards = list(part.get('offers') or [])
+    for b in (part.get('offersByTeil') or {}).values():
+        boards += list(b or [])
+    return ' '.join(str(o.get('de') or '') for o in boards)
 
 
 def shared_passage(part, teil, q):

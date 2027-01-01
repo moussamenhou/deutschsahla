@@ -46,10 +46,25 @@ const script = `(async()=>{
   const ex=data.exams.find(e=>e.id===id);
   if(!ex) return JSON.stringify({error:'paper not in data'});
   const keys=ex.parts.map(p=>(p.questions||[]).map(q=>q.a));
+  /* what each keyed answer should READ as on the page. A letter answer is only right if
+     the board the learner is looking at carries that letter with the intended text: a
+     swapped board keeps the index and changes the meaning, and an index check cannot see
+     it. This is the assertion that catches that. */
+  const exp=ex.parts.map(p=>{
+    const by=p.offersByTeil||{};
+    return (p.questions||[]).map(q=>{
+      const o=q.opts&&q.opts[q.a]; if(o==null)return null;
+      const t=String(o).trim(); if(t.length>3)return null;
+      const board=by[String(q.teil)]||by[q.teil]||p.offers||[];
+      const hit=board.find(x=>String(x.k).toLowerCase()===t.toLowerCase());
+      return hit?String(hit.de):null;
+    });
+  });
+  const norm=s=>String(s||'').replace(/\s+/g,' ').trim();
   const st=await waitFor('#startExam'); if(!st) return JSON.stringify({error:'no start button'});
   st.click(); await sleep(1400);
   const nav=[...document.querySelectorAll('#pnav button')];
-  const out={paper:id, driven:!!navigator.webdriver, parts:keys.length, clicked:0, missing:[]};
+  const out={paper:id, driven:!!navigator.webdriver, parts:keys.length, clicked:0, missing:[], board:0, boardErrors:[]};
   const used=new Set();
   for(let i=0;i<nav.length;i++){
     nav[i].click(); await sleep(320);
@@ -61,6 +76,20 @@ const script = `(async()=>{
     for(let qi=0;qi<blocks.length;qi++){
       const b=blocks[qi].querySelector('.opt[data-v="'+keys[pi][qi]+'"]');
       if(!b){ out.missing.push('item '+(qi+1)+' of part '+i+' has no option '+keys[pi][qi]); continue; }
+      const want=exp[pi][qi];
+      if(want){
+        /* the board in force for an item is the last one drawn above it: a board is
+           drawn once where its Teil starts, so items 2..n of a Teil sit under the same
+           board as item 1 */
+        let src=null;
+        for(let e2=blocks[qi].previousElementSibling;e2;e2=e2.previousElementSibling){
+          if(e2.classList&&e2.classList.contains('ex-offers')){src=e2;break;}
+        }
+        const got=norm(src&&src.textContent);
+        if(!got.includes(norm(want))){
+          out.boardErrors.push('item '+(qi+1)+' of part '+i+': key '+String(ex.parts[pi].questions[qi].opts[ex.parts[pi].questions[qi].a])+' should read «'+want+'» but the board above it '+(src?'does not carry it':'is missing'));
+        } else out.board++;
+      }
       b.click(); out.clicked++;
     }
     await sleep(200);
