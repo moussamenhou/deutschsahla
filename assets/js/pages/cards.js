@@ -1,5 +1,5 @@
 /* DeutschSahla — vocabulary trainer: today's queue, the review card, progress */
-import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest, arN} from '../core.js';
+import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest, arN,grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang,allCards} from '../srs.js';
@@ -16,7 +16,6 @@ const artClass=a=>a==='un'||a==='le'?'der':a==='une'||a==='la'?'die':a?'das':'';
 const themeName=(deck,id)=>{const t=deck.themes.find(x=>x.id===id);return t?t.name:'بلا تصنيف';};
 const levelName=(deck,id)=>{const l=deck.levels.find(x=>x.id===id);return l?l.name:'قاموس';};
 const byKey=deck=>{const m=new Map();for(const w of deck.words)m.set(w.k,w);return m;};
-const num=n=>String(n??0);
 const tomorrowDue=()=>{const t=new Date();t.setDate(t.getDate()+1);
   const y=t.toLocaleDateString('sv-SE');return Object.values(srs().w).filter(w=>w.d<=y).length;};
 
@@ -51,9 +50,9 @@ export async function cardsHub(){
   const rows=ses.q.slice(ses.i,ses.i+40).map((k,i)=>{
     const rec=wordState(k);
     const w=words.get(k)||{de:(rec&&rec.de)||k,theme:'other'};
-    const tag=!rec?'جديدة':(rec.l>=2?`أعدتها ${num(rec.l)}`:rec.b>=3?'متقنة':rec.b>0?'في التعلم':'مستحقة');
+    const tag=!rec?'جديدة':(rec.l>=2?`أعدتها ${grp(rec.l)}`:rec.b>=3?'متقنة':rec.b>0?'في التعلم':'مستحقة');
     return `<li class="rv-li">
-      <span class="rv-li-n num">${num(i+1)}</span>
+      <span class="rv-li-n num">${grp(i+1)}</span>
       <span class="rv-li-w"><b class="de">${esc(head(w.de))}</b><span class="tiny">${esc(themeName(deck,w.theme))}</span></span>
       <span class="chip ${!rec?'chip-gold':''}">${esc(tag)}</span>
     </li>`;
@@ -63,12 +62,12 @@ export async function cardsHub(){
     <div class="page-head">
       <div class="kicker">البطاقات</div>
       <h1 class="h2">${left?'مراجعة اليوم':'ما بقا شي كلمة اليوم'}</h1>
-      <p class="lead" style="margin:0">${left?`${num(left)} ${arN(num(left),'word')} في الطابور. كل كلمة تأتي في الوقت الذي تحتاجه: ما عرفتَه يغيب، وما نسيته يعود قريباً.`:'راجعت كل ما كان مستحقاً. أعد غداً، أو أضف كلمات جديدة من القاموس.'}</p>
+      <p class="lead" style="margin:0">${left?`${grp(left)} ${arN(left,'word')} في الطابور. كل كلمة تأتي في الوقت الذي تحتاجه: ما عرفتَه يغيب، وما نسيته يعود قريباً.`:'راجعت كل ما كان مستحقاً. أعد غداً، أو أضف كلمات جديدة من القاموس.'}</p>
     </div>
 
     <div class="rv-quiet">
-      <span class="rv-q"><span class="rv-q-ic">${ICON.flame}</span><b class="num">${num(streak.count||0)}</b> أيام</span>
-      <span class="rv-q"><span class="rv-q-ic">${ICON.target}</span><b class="num">${num(day.done||0)}</b>/${num(c.goal)} اليوم</span>
+      <span class="rv-q"><span class="rv-q-ic">${ICON.flame}</span><b class="num">${grp(streak.count||0)}</b> أيام</span>
+      <span class="rv-q"><span class="rv-q-ic">${ICON.target}</span><b class="num">${grp(day.done||0)}</b>/${grp(c.goal)} اليوم</span>
       <a class="rv-q-link" href="#/cards/progress">التقدم</a>
     </div>
     <div class="rv-goalbar"><i style="width:${goalPct}%"></i></div>
@@ -76,23 +75,23 @@ export async function cardsHub(){
     ${left?`<div class="card card-pad rv-start">
       <div class="row-between" style="gap:var(--sp-5);flex-wrap:wrap">
         <div>
-          <div class="h3">${num(left)} ${arN(num(left),'word')}</div>
-          <div class="tiny">${num(dueLeft)} مستحقة · ${num(newLeft)} جديدة · ${num(st.known)} متقنة من ${num(st.total)}</div>
+          <div class="h3">${grp(left)} ${arN(left,'word')}</div>
+          <div class="tiny">${grp(dueLeft)} مستحقة · ${grp(newLeft)} جديدة · ${grp(st.known)} متقنة من ${grp(st.total)}</div>
         </div>
         <a class="btn btn-primary btn-lg" href="#/cards/review">${ses.i?'كمّل الجلسة':'ابدأ المراجعة'}</a>
       </div>
     </div>
 
-    <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':num(ses.q.length)+' كلمة'}</span></div>
+    <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':grp(ses.q.length)+' كلمة'}</span></div>
     <ol class="rv-list">${rows}</ol>
-    ${ses.q.length>40?`<p class="tiny center">بقي ${num(ses.q.length-40)} ${arN(num(ses.q.length-40),'word')} بعد هذه.</p>`:''}
+    ${ses.q.length>40?`<p class="tiny center">بقي ${grp(ses.q.length-40)} ${arN(ses.q.length-40,'word')} بعد هذه.</p>`:''}
     `:`<div class="rv-start">
       <div class="quick" style="grid-template-columns:1fr 1fr">
-        <a href="#/dict"><span>${ICON.dict}</span><b>افتح القاموس</b><span>${num((deck.levels.find(l=>l.id==='dict')||{}).entries||deck.unique)} كلمة</span></a>
+        <a href="#/dict"><span>${ICON.dict}</span><b>افتح القاموس</b><span>${grp((deck.levels.find(l=>l.id==='dict')||{}).entries||deck.unique)} كلمة</span></a>
         <a href="#/cards/progress"><span>${ICON.chart}</span><b>شاهد التقدم</b><span>كم عرفت</span></a>
       </div>
     </div>
-    <p class="tiny center" style="margin-top:var(--sp-5)">غدا: ${num(tomorrowDue())} ${arN(num(tomorrowDue()),'word')} مستحقة</p>`}
+    <p class="tiny center" style="margin-top:var(--sp-5)">غدا: ${grp(tomorrowDue())} ${arN(tomorrowDue(),'word')} مستحقة</p>`}
   </div>`,{active:'cards'});
   return html;
 }
@@ -154,14 +153,14 @@ export async function reviewPage(){
       doneEl.innerHTML=`<div class="rv-sum">
         <div class="rv-sum-ic">${ICON.check}</div>
         <h2 class="h2">${empty?'ما بقا شي كلمة اليوم':'خلصت الجلسة'}</h2>
-        <p class="small">${empty?'راجعت كل ما كان مستحقاً. أعد غداً.':`${num(ses.knew||0)} عرفتها · ${num(ses.again||0)} أعدتها`}</p>
+        <p class="small">${empty?'راجعت كل ما كان مستحقاً. أعد غداً.':`${grp(ses.knew||0)} عرفتها · ${grp(ses.again||0)} أعدتها`}</p>
         <div class="rv-sum-grid">
-          <div><b class="num">${num(day.done||0)}</b><span>اليوم</span></div>
-          <div><b class="num">${num(store.s.streak.count||0)}</b><span>أيام متتالية</span></div>
-          <div><b class="num">${num(dueTmr)}</b><span>غدا</span></div>
+          <div><b class="num">${grp(day.done||0)}</b><span>اليوم</span></div>
+          <div><b class="num">${grp(store.s.streak.count||0)}</b><span>أيام متتالية</span></div>
+          <div><b class="num">${grp(dueTmr)}</b><span>غدا</span></div>
         </div>
         <div class="rv-goalbar" style="margin-top:var(--sp-5)"><i style="width:${pct}%"></i></div>
-        <p class="tiny" style="margin-top:.4rem">الهدف: ${num(day.done||0)}/${num(c2.goal)} ${arN(num(c2.goal),'word')} اليوم</p>
+        <p class="tiny" style="margin-top:.4rem">الهدف: ${grp(day.done||0)}/${grp(c2.goal)} ${arN(c2.goal,'word')} اليوم</p>
         <div class="row" style="gap:.5rem;justify-content:center;margin-top:1.1rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/cards">رجع للبطاقات</a>
           <a class="btn btn-ghost" href="#/cards/progress">شاهد التقدم</a>
@@ -177,13 +176,13 @@ export async function reviewPage(){
       /* a word kept from a film carries its own meaning and sentence */
       const w=words.get(key)||{k:key,de:(rec&&rec.de)||key,ar:(rec&&rec.ar)||'',
         pl:(rec&&rec.pl)||'',theme:'other',lv:[],ex:rec&&rec.ex,exAr:rec&&rec.exAr};
-      countEl.textContent=`${num(ses.i+1)}/${num(ses.q.length)}`;
+      countEl.textContent=`${grp(ses.i+1)}/${grp(ses.q.length)}`;
       progEl.style.width=Math.round(ses.i/Math.max(1,ses.q.length)*100)+'%';
       const art=article(w.de),artC=artClass(art);
       metaEl.innerHTML=`<span class="chip">${esc(levelName(deck,(w.lv&&w.lv[0])||''))}</span>
         <span class="chip">${esc(themeName(deck,w.theme))}</span>
         ${rec&&rec.src?`<span class="chip">${esc(rec.src)}</span>`:''}
-        ${rec&&rec.l>=2?`<span class="chip chip-gold">أعدتها ${num(rec.l)}</span>`:''}`;
+        ${rec&&rec.l>=2?`<span class="chip chip-gold">أعدتها ${grp(rec.l)}</span>`:''}`;
       wordEl.innerHTML=esc(head(w.de));
       ansEl.hidden=true;acts.hidden=true;tapEl.hidden=false;
       card.classList.remove('open');
@@ -220,7 +219,7 @@ export async function reviewPage(){
       const res=answer(key,knew);
       const w=words.get(key)||{de:key};
       draw();
-      statusEl.innerHTML=`<b class="de">${esc(head(w.de))}</b> · ${knew?`ترجع بعد ${res.next===1?'غدا':num(res.next)+' أيام'}`:'تعود إليك هذه الجلسة'}`;
+      statusEl.innerHTML=`<b class="de">${esc(head(w.de))}</b> · ${knew?`ترجع بعد ${res.next===1?'غدا':grp(res.next)+' أيام'}`:'تعود إليك هذه الجلسة'}`;
     };
 
     card.addEventListener('click',e=>{
@@ -304,7 +303,7 @@ export async function vocabProgress(){
   const row=(x)=>`<div class="skill rv-skill">
       <span>${esc(x.name)}</span>
       <div class="bar"><i style="width:${x.keys.length?Math.round(x.known/x.keys.length*100):0}%"></i></div>
-      <span class="v num">${num(x.known)}/${num(x.keys.length)}</span>
+      <span class="v num">${grp(x.known)}/${grp(x.keys.length)}</span>
     </div>`;
   const bar=row;
   const levelSum=levelRows.reduce((n,x)=>n+x.keys.length,0);
@@ -319,8 +318,8 @@ export async function vocabProgress(){
     <div class="card card-pad rv-total">
       <div class="row-between" style="gap:var(--sp-5)">
         <div>
-          <div class="rv-big"><b class="num">${num(mastered)}</b><span class="tiny"> / ${num(deck.unique)} ${arN(num(deck.unique),'word')}</span></div>
-          <div class="tiny">كلمة متقنة من أصل ${num(deck.unique)} في القاموس والدروس · ${num(day.done||0)} جواب اليوم</div>
+          <div class="rv-big"><b class="num">${grp(mastered)}</b><span class="tiny"> / ${grp(deck.unique)} ${arN(deck.unique,'word')}</span></div>
+          <div class="tiny">كلمة متقنة من أصل ${grp(deck.unique)} في القاموس والدروس · ${grp(day.done||0)} جواب اليوم</div>
         </div>
         <div class="score-ring" style="--p:${pct}"><span>${pctLabel}</span></div>
       </div>
@@ -328,15 +327,15 @@ export async function vocabProgress(){
       ${(()=>{const cards=allCards();const forgotten=cards.filter(c=>(c.l||0)>=1&&c.b<KNOWN_BOX).length;
         const hardN=cards.filter(c=>(c.l||0)>=2).length;
         return `<div class="rv-legend" style="margin-top:.35rem">
-          <span><i class="l"></i> نسيتها مرة على الأقل ${num(forgotten)}</span>
-          <span><i class="l"></i> تعود إليك كثيراً ${num(hardN)}</span>
+          <span><i class="l"></i> نسيتها مرة على الأقل ${grp(forgotten)}</span>
+          <span><i class="l"></i> تعود إليك كثيراً ${grp(hardN)}</span>
         </div>`;})()}
       <div class="rv-legend">
-        <span><i class="k"></i> متقنة ${num(mastered)}</span>
-        <span><i class="l"></i> في التعلم ${num(learning)}</span>
-        <span><i class="f"></i> باقية ${num(untouched)}</span>
+        <span><i class="k"></i> متقنة ${grp(mastered)}</span>
+        <span><i class="l"></i> في التعلم ${grp(learning)}</span>
+        <span><i class="f"></i> باقية ${grp(untouched)}</span>
       </div>
-      <p class="tiny rv-note">«متقنة» = كلمة أجبت فيها «عرفتها» حتى وصلت الصندوق ${num(KNOWN_BOX)}. وكل الأرقام هنا كلمات فريدة: الكلمة نفسها في القاموس وفي درس تُحسب مرة واحدة، وتُنسَب إلى أول مستوى يُدرّسها. ومجموع صفوف المستويات يساوي العدد الكلي: ${num(levelSum)} ${arN(num(levelSum),'word')}.</p>
+      <p class="tiny rv-note">«متقنة» = كلمة أجبت فيها «عرفتها» حتى وصلت الصندوق ${grp(KNOWN_BOX)}. وكل الأرقام هنا كلمات فريدة: الكلمة نفسها في القاموس وفي درس تُحسب مرة واحدة، وتُنسَب إلى أول مستوى يُدرّسها. ومجموع صفوف المستويات يساوي العدد الكلي: ${grp(levelSum)} ${arN(levelSum,'word')}.</p>
     </div>
 
     <div class="rv-block">
@@ -345,7 +344,7 @@ export async function vocabProgress(){
     </div>
 
     <div class="rv-block">
-      <div class="row-between"><div class="h3">حسب الموضوع</div><span class="tiny">${num(deck.themes.length)} موضوع</span></div>
+      <div class="row-between"><div class="h3">حسب الموضوع</div><span class="tiny">${grp(deck.themes.length)} موضوع</span></div>
       <div class="rv-bars rv-two">${deck.themes.map(bar).join('')}</div>
     </div>
 
@@ -353,15 +352,15 @@ export async function vocabProgress(){
       <div class="h3">كلمات صعبة عليك</div>
       ${hard.length?`<div class="rv-hard">${hard.map(c2=>{
         const w=words.get(c2.k)||{de:c2.k};
-        return `<span class="chip rv-hardc"><b class="de">${esc(head(w.de))}</b><i>${num(c2.l)}</i></span>`;
+        return `<span class="chip rv-hardc"><b class="de">${esc(head(w.de))}</b><i>${grp(c2.l)}</i></span>`;
       }).join('')}</div>`:`<p class="small">لا توجد كلمات تعود إليك كثيراً. جيد.</p>`}
     </div>
 
     <div class="rv-block">
       <div class="h3">الهدف اليومي</div>
-      <p class="small" style="margin:.2rem 0 .6rem">${num(day.done||0)} من ${num(c.goal)} ${arN(num(c.goal),'word')} اليوم. والهدف يتغير وقتما تشاء، ولا عقاب إن لم تكمله.</p>
-      <div class="filters" id="goals">${[10,20,30,50].map(g=>`<button class="${c.goal===g?'on':''}" data-g="${g}">${num(g)} ${arN(num(g),'word')}</button>`).join('')}</div>
-      <div class="filters" id="fresh">${[4,8,12,20].map(g=>`<button class="${c.fresh===g?'on':''}" data-f="${g}">${num(g)} جديدة</button>`).join('')}</div>
+      <p class="small" style="margin:.2rem 0 .6rem">${grp(day.done||0)} من ${grp(c.goal)} ${arN(c.goal,'word')} اليوم. والهدف يتغير وقتما تشاء، ولا عقاب إن لم تكمله.</p>
+      <div class="filters" id="goals">${[10,20,30,50].map(g=>`<button class="${c.goal===g?'on':''}" data-g="${g}">${grp(g)} ${arN(g,'word')}</button>`).join('')}</div>
+      <div class="filters" id="fresh">${[4,8,12,20].map(g=>`<button class="${c.fresh===g?'on':''}" data-f="${g}">${grp(g)} جديدة</button>`).join('')}</div>
       <p class="tiny">«جديدة» = كم كلمة جديدة تدخل الطابور كل يوم.</p>
     </div>
   </div>`,{active:'cards'});
