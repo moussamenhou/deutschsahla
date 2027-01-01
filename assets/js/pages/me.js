@@ -539,7 +539,7 @@ export async function certPage(level){
       <p class="small" style="margin:.4rem 0 0">تشهد المنصة أن</p>
       <div class="name">${esc(name)}</div>
       <p class="small" style="margin:.6rem 0 0">أكمل ${done} من ${lessons.length} ${arN(lessons.length,'lesson')}اً في مستوى <b>${lv.name}</b> (${pct}%)</p>
-      <p class="small">بتاريخ ${fmtDate(todayStr())}</p>
+      <p class="small">بتاريخ ${fmtDate(todayStr())} ${todayStr().slice(0,4)}</p>
       <div class="cert-note">
         <b>ملاحظة مهمة:</b> هذه شهادة إتمام داخلية من DeutschSahla، تُظهر تقدمك في المنصة.<br>
         وليست شهادة معتمدة من telc ولا من أي جهة رسمية ألمانية، ولا تُغني عن امتحان telc الرسمي.
