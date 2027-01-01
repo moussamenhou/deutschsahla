@@ -75,12 +75,12 @@ export default async function home(){
         solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length,
         todayMin:Math.floor(minutesOn(todayStr())),goal:dailyGoal(),streak:store.s.streak.count
       }:null})}
-      ${anyDone?'':`<p class="lead qs-lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>`}
+      ${anyDone?'':`<p class="lead qs-lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف.</p>`}
       <div class="hero-note">
         <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
         <span>${ICON.check} بلا تسجيل</span>
         <span>${ICON.check} بلا بطاقة بنكية</span>
-        <span>${ICON.check} كل المحتوى مفتوح الآن</span>
+        <span>${ICON.check} كل المحتوى مفتوح فمرحلة الإطلاق</span>
       </div>
       <!-- the four skills named the way telc names them, each one a direct way in -->
       ${skillStrip()}
