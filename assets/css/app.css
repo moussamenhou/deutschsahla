@@ -461,7 +461,7 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .cert .seal{width:58px;height:58px;margin:0 auto .7rem;border-radius:50%;background:var(--gold-soft);display:grid;place-items:center;font-size:1.5rem}
 .cert h2{font-family:var(--f-disp);font-size:clamp(1.2rem,4vw,1.7rem)}
 .cert .name{font-family:var(--f-disp);font-size:1.35rem;font-weight:800;margin:.6rem 0 .2rem;border-bottom:1px dashed #C9B77E;display:inline-block;padding:0 .6rem .2rem}
-.cert .foot{margin-top:1.3rem;font-size:.75rem;color:#6B665B;line-height:1.8}
+.cert .cert-note{margin-top:1.3rem;font-size:.75rem;color:#6B665B;line-height:1.8}
 @media print{.topbar,.tabbar,.no-print{display:none !important}main{padding:0}.cert{border:0}}
 .skeleton{background:linear-gradient(90deg,var(--line-2),var(--line),var(--line-2));background-size:200% 100%;animation:sk 1.2s infinite;border-radius:var(--r-sm)}
 @keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
