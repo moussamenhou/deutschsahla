@@ -38,6 +38,10 @@
   --warn:#8A5A12;
   --warn-soft:rgba(201,155,46,.14);
   --de-red:#C8102E;
+  /* the smallest text a learner is meant to read or act on. Metadata (kickers, chips,
+     counts, timestamps) may sit below it; an instruction, a translation or a line of the
+     language being taught may not. */
+  --fs-floor:.82rem;
 
   --f-ar:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
   --f-disp:'Tajawal','Cairo',system-ui,sans-serif;
