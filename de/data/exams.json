@@ -5,7 +5,7 @@
    "level": "a1",
    "format": "a1",
    "title": "نموذج على شكل telc A1",
-   "sub": "Start Deutsch 1 · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Start Deutsch 1 · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "بنية telc A1 الحقيقية: Hören 3 أجزاء (15 سؤال)، Lesen 3 أجزاء (15 سؤال)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36.",
    "duration": 75,
    "total": 60,
@@ -583,7 +583,7 @@
    "format": "a1",
    "paper": 2,
    "title": "نموذج 2 على شكل telc A1",
-   "sub": "Start Deutsch 1 · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Start Deutsch 1 · النموذج الثاني · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "ورقة ثانية بنفس بنية Start Deutsch 1 / telc A1: Hören 3 أجزاء (15 سؤالاً)، Lesen 3 أجزاء (15 سؤالاً)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36. مواضيعها جديدة: الدكان، المواعيد، السفر، والرسائل القصيرة. وكل جواب فيه سطر يشرح علاش.",
    "duration": 75,
    "total": 60,
@@ -1143,7 +1143,7 @@
    "format": "a1",
    "paper": 3,
    "title": "نموذج 3 على شكل telc A1",
-   "sub": "Start Deutsch 1 · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Start Deutsch 1 · النموذج الثالث · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "الورقة الثالثة بنفس بنية Start Deutsch 1 / telc A1: Hören 3 أجزاء (15 سؤالاً)، Lesen 3 أجزاء (15 سؤالاً)، Schreiben جزئين، Sprechen 3 أجزاء. 60 نقطة، والنجاح من 36. مواضيعها جديدة: العائلة، السكن، المواعيد، والرسائل القصيرة. وكل جواب فيه سطر يشرح علاش.",
    "duration": 75,
    "total": 60,
@@ -1712,7 +1712,7 @@
      "minutes": 20,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
@@ -2457,7 +2457,7 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
@@ -3172,7 +3172,7 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i؛ اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
      "questions": [
       {
        "teil": 1,
@@ -3880,7 +3880,7 @@
      "minutes": 90,
      "type": "mcq",
      "points": 75,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -5126,7 +5126,7 @@
    "format": "b1",
    "paper": 2,
    "title": "نموذج 2 على شكل telc B1",
-   "sub": "Zertifikat Deutsch · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Zertifikat Deutsch · النموذج الثاني · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "ورقة ثانية بنفس بنية Zertifikat Deutsch / telc Deutsch B1: Lesen 3 أجزاء (20 سؤالاً)، Sprachbausteine جزءان (20 سؤالاً)، Hören 3 أجزاء (20 سؤالاً)، ثم Schreiben وSprechen بلا رقم. كل سؤال فيها مكتوب لهذه الورقة، وكل جواب فيه سطر يشرح علاش — بالكلمات الألمانية اللي كتحمل الجواب.",
    "duration": 150,
    "total": 300,
@@ -5145,7 +5145,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -6348,7 +6348,7 @@
    "format": "b1",
    "paper": 3,
    "title": "نموذج 3 على شكل telc B1",
-   "sub": "Zertifikat Deutsch · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Zertifikat Deutsch · النموذج الثالث · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "الورقة الثالثة بنفس بنية Zertifikat Deutsch / telc Deutsch B1: Lesen 3 أجزاء (20 سؤالاً)، Sprachbausteine جزءان (20 سؤالاً)، Hören 3 أجزاء (20 سؤالاً)، ثم Schreiben وSprechen بلا رقم. مواضيعها كلها جديدة: السكن، الشغل، المواعيد، والمواصلات. وكل جواب فيه سطر يشرح علاش، بالكلمات الألمانية اللي كتحمل الجواب.",
    "duration": 150,
    "total": 300,
@@ -6367,7 +6367,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l؛ اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": "3 أجزاء و20 سؤالاً، مع Sprachbausteine في وحدة واحدة مدتها 90 دقيقة بدون توقف. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط): نص طويل فوق الأسئلة، أجب عن الأسئلة. Teil 3 (10 أسئلة، 2,5 نقطة): عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -6917,7 +6917,7 @@
         "wenn"
        ],
        "a": 1,
-       "why": "سؤال غير مباشر → „ob“؛ و„dass“ كتعلن خبر ماشي سؤال.",
+       "why": "سؤال غير مباشر → „ob“.  و„dass“ كتعلن خبر ماشي سؤال.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b1-3-sprachbausteine-t1-2",
@@ -7579,7 +7579,7 @@
      "minutes": 55,
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة (هنا 55 + 35). Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة، 5 نقاط لكل واحد): Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -8828,7 +8828,7 @@
    "format": "b2",
    "paper": 2,
    "title": "نموذج 2 على شكل telc B2",
-   "sub": "Deutsch B2 · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Deutsch B2 · النموذج الثاني · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "ورقة ثانية بنفس بنية telc Deutsch B2: Leseverstehen 3 Teile (20 سؤالاً، 75 نقطة)، Sprachbausteine 2 Teile (20 سؤالاً، 30 نقطة)، Hören 3 Teile (20 سؤالاً، 75 نقطة)، Schreiben إيميل رسمي (45 نقطة)، Sprechen 3 Teile (75 نقطة). كل سؤال مكتوب لهذه الورقة، وكل جواب فيه سطر يشرح علاش بالكلمات الألمانية اللي كتحمل الجواب.",
    "duration": 140,
    "total": 300,
@@ -8847,7 +8847,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -10044,7 +10044,7 @@
    "format": "b2",
    "paper": 3,
    "title": "نموذج 3 على شكل telc B2",
-   "sub": "Deutsch B2 · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "Deutsch B2 · النموذج الثالث · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "الورقة الثالثة بنفس بنية telc Deutsch B2: Leseverstehen 3 Teile (20 سؤالاً، 75 نقطة)، Sprachbausteine 2 Teile (20 سؤالاً، 30 نقطة)، Hören 3 Teile (20 سؤالاً، 75 نقطة)، Schreiben رسالة رسمية (45 نقطة)، Sprechen 3 Teile (75 نقطة). مواضيعها جديدة: السكن، الشغل، النقل، والبيئة. وكل جواب فيه سطر يشرح علاش بالكلمات الألمانية اللي كتحمل الجواب.",
    "duration": 140,
    "total": 300,
@@ -10063,7 +10063,7 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j؛ اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
+     "intro": "Leseverstehen: 3 Teile، 20 سؤالاً، 75 نقطة. Teil 1 (5 أسئلة، 5 نقاط لكل جواب): خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. Teil 2 (5 أسئلة): اقرأ هذا المقال ثم أجب من 6 حتى 10. Teil 3 (10 أسئلة، 2.5 نقطة لكل واحد): 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -11985,7 +11985,7 @@
      "minutes": 40,
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",
@@ -12670,7 +12670,7 @@
    "format": "c1",
    "paper": 2,
    "title": "نموذج 2 على شكل telc C1 Hochschule",
-   "sub": "telc C1 Hochschule · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "telc C1 Hochschule · النموذج الثاني · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "ورقة ثانية بنفس بنية telc C1 Hochschule: Leseverstehen 3 Teile (24 سؤالاً، 48 نقطة)، Sprachbausteine (22 فراغاً، 22 نقطة)، Hörverstehen 3 Teile (28 سؤالاً، 48 نقطة)، Schreiben مقالان تختار واحداً (48 نقطة)، Sprechen 3 أجزاء (48 نقطة). مواضيعها جديدة: النوم والتعلم، اختيار التخصص، التطوع، والعمل الهجين. وكل جواب فيه سطر يشرح علاش، بالكلمات الألمانية اللي كتحمل الجواب.",
    "duration": 200,
    "total": 214,
@@ -13395,7 +13395,7 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",
@@ -14067,7 +14067,7 @@
    "format": "c1",
    "paper": 3,
    "title": "نموذج 3 على شكل telc C1 Hochschule",
-   "sub": "telc C1 Hochschule · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "sub": "telc C1 Hochschule · النموذج الثالث · telc · لا ورقة رسمية · نموذج DeutschSahla",
    "desc": "الورقة الثالثة بنفس بنية telc C1 Hochschule: Leseverstehen 3 Teile (24 سؤالاً، 48 نقطة)، Sprachbausteine (22 فراغاً)، Hörverstehen 3 Teile (28 سؤالاً)، Schreiben مقالان تختار واحداً، Sprechen 3 أجزاء. مواضيعها جديدة: الامتحانات والبرامج الذكية، الطلبة الذين عندهم أطفال، المحلات الخاوية فالوسط، والموسيقى والتركيز. وكل جواب فيه سطر يشرح علاش.",
    "duration": 200,
    "total": 214,
@@ -14792,7 +14792,7 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",

@@ -7,7 +7,7 @@ export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
    German phrase keeps its internal order inside an Arabic sentence.
    Input must already be escaped plain text, never markup. */
 const LATIN_RUN=/[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+(?:[ \u00A0]+[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u2039\u203A\u2190-\u2199]+)*/g;
-export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.test(m)?`<bdi>${m}</bdi>`:m);
+export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.test(m)?`<bdi class="lat">${m}</bdi>`:m);
 /* one way to print a count: 1307 -> 1.307. Every count on the site goes through
    this, so a new figure is grouped without anyone remembering to group it. */
 export const grp=n=>String(Math.round(Number(n)||0)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
