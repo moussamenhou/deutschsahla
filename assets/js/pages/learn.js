@@ -92,7 +92,7 @@ export async function levelPage(level){
       <h1 class="h2">${esc(lv.title)} — ${esc(lv.desc)}</h1>
       <div class="row" style="flex-wrap:wrap;gap:.4rem">
         <span class="chip">${lv.lessons} ${arN(lv.lessons,'lesson')}</span><span class="chip">${lv.hours} ${arN(lv.hours,'hour')} تقديرية</span>
-        <span class="chip ${d.done===d.total&&d.total?'chip-ok':''}">${d.done}/${d.total} مكمل</span>
+        <span class="chip ${d.done===d.total&&d.total?'chip-ok':''}"><span class="num">${d.done}/${d.total}</span> مكمل</span>
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
     </div>

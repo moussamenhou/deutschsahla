@@ -259,9 +259,10 @@ export async function examRun(id){
       <div style="text-align:center"><div class="timer" id="timer">--:--</div><div class="tiny" id="tlabel" style="color:rgba(245,241,230,.55)">وقت هذا الجزء</div></div>
     </div></div>
     <div class="part-nav" id="pnav">${ex.parts.map((p,i)=>`<button data-part="${i}" class="${i===0?'on':''}">${esc(partLabel(p.id))}${p.points?` <span class="num" style="opacity:.6">${p.points}</span>`:''}</button>`).join('')}</div>
+    <div class="tiny" style="margin:.35rem 0 0">الرقم بعد اسم كل جزء هو نقاطه من ${ex.total}.</div>
     <div id="stage"></div>
     <div class="quiz-foot" style="position:sticky;bottom:calc(var(--tab) + 8px);background:var(--paper);padding:.7rem 0;border-top:1px solid var(--line);margin-top:1.5rem">
-      <span class="tiny" id="prog">0/${ex.items}</span>
+      <span class="tiny num" id="prog">0/${ex.items}</span>
       <div class="row" style="gap:.4rem">
         <button class="btn btn-ghost btn-sm" id="prev">السابق</button>
         <button class="btn btn-navy btn-sm" id="next">التالي</button>

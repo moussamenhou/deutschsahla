@@ -215,7 +215,7 @@ export async function dictQuiz(){
       const prompt=q.dir==='ar2de'?q.w.ar:q.w.de.replace(/^(der|die|das)\s/,'');
       const hint=q.dir==='ar2de'?`اختر ${langAr()} الصحيحة`:'اختر المعنى العربي';
       box.innerHTML=`<div class="card card-pad">
-        <div class="row-between"><span class="tiny">${i+1} / ${qs.length}</span><span class="chip">${hint}</span></div>
+        <div class="row-between"><span class="tiny num">${i+1} / ${qs.length}</span><span class="chip">${hint}</span></div>
         <div class="h3" style="margin:.5rem 0 .9rem" ${q.dir==='ar2de'?'':''}>${esc(prompt)}</div>
         <div class="row" style="gap:.4rem;flex-wrap:wrap;flex-direction:column">
           ${q.opts.map(o=>`<button class="btn btn-ghost" data-opt="${esc(o.de)}" style="justify-content:flex-start;text-align:start;width:100%">${q.dir==='ar2de'?esc(o.de):esc(o.ar)}</button>`).join('')}
