@@ -1877,7 +1877,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "say": "Frau Baumann, die Leiterin Export? Die finden Sie gleich gegenüber dem Chefbüro, die Tür mit dem grünen Schild.",
        "opts": [
         "a",
@@ -1899,7 +1899,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "say": "Der Sohn vom Chef ist heute im Schreibbüro, er tippt dort die Adressen für die Einladungen.",
        "opts": [
         "a",
@@ -1921,7 +1921,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "say": "Unser Hausarbeiter Herr Kolb ist in der Werkstatt, er repariert gerade ein Regal.",
        "opts": [
         "a",
@@ -1943,7 +1943,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "say": "Die Praktikantin steht im Kopierraum und kopiert die Unterlagen für die Sitzung.",
        "opts": [
         "a",
@@ -1965,7 +1965,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "say": "Die Sekretärin ist am Empfang, sie erwartet Besuch von der Firma Weber.",
        "opts": [
         "a",
@@ -2612,7 +2612,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -2634,7 +2634,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -2656,7 +2656,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -2678,7 +2678,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -2700,7 +2700,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -3327,7 +3327,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -3349,7 +3349,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -3371,7 +3371,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -3393,7 +3393,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -3415,7 +3415,7 @@
       {
        "teil": 3,
        "teilTitle": "Gespräch (Zuordnung)",
-       "q": "أين تجد هذه الشخص؟",
+       "q": "أين تجد هذا الشخص؟",
        "opts": [
         "a",
         "b",
@@ -11985,119 +11985,191 @@
      "minutes": 40,
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): 8 رسائل قصيرة. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. في telc تسمع كل نص مرة واحدة (Teil 1) أو مرتين (Teil 2 و3)؛ هنا كل سؤال له زر الصوت ويمكنك أن تعيد.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. في telc تسمع كل نص مرة واحدة (Teil 1) أو مرتين (Teil 2 و3)؛ هنا كل سؤال له زر الصوت ويمكنك أن تعيد.",
      "questions": [
       {
-       "q": "1. الموظف سيعمل من المنزل يوم الخميس.",
-       "say": "Guten Morgen Frau Lang, hier ist Tolga Demir. Ich wollte nur kurz Bescheid geben: Wegen der Bauarbeiten komme ich morgen nicht ins Büro, ich arbeite von zu Hause aus. Erreichbar bin ich wie immer.",
+       "q": "الشخص 1",
+       "say": "Wir diskutieren seit Jahren über Blitzer und zusätzliche Kontrollen. Dabei zeigt jede Auswertung: Wo Tempo 30 gilt, sinken die Unfälle deutlich stärker als an den Straßen, an denen wir mehr kontrollieren. Wir kontrollieren also das Falsche.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "قال: ich arbeite von zu Hause aus، وغدا هو يوم الخميس.",
+       "a": 6,
+       "why": "g — „Wo Tempo 30 gilt, sinken die Unfälle deutlich stärker als … wo wir mehr kontrollieren“ يعني السرعة 30 كتنقص الحوادث أكثر من المراقبة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "2. السيمينار تبدلت بلاصتو ولكن الوقت باقي هو هو.",
-       "say": "Achtung, eine Mitteilung für alle Teilnehmenden des Seminars Wissenschaftliches Schreiben: Der Kurs findet heute nicht in Raum 204 statt, sondern im Hörsaal C. Die Uhrzeit bleibt unverändert.",
+       "q": "الشخص 2",
+       "say": "Alle reden über die Pendler am Morgen. Wenn Sie aber zwischen sieben und neun und zwischen zehn und zwölf Uhr messen, sehen Sie: Der Lieferverkehr stellt die Straße genauso zu, und er nimmt weiter zu, weil alle online bestellen.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "تبدلت القاعة، و«Die Uhrzeit bleibt unverändert».",
+       "a": 3,
+       "why": "d — „Der Lieferverkehr stellt die Straße genauso zu“ يعني الشاحنات ديال التوصيل كتعمر الطريق بحال الناس ديال الخدمة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "3. المكتبة تُغلق مبكراً الأسبوع القادم.",
-       "say": "Liebe Nutzerinnen und Nutzer, die Bibliothek bleibt am kommenden Wochenende geschlossen. Ab Montag gelten wieder die gewohnten Öffnungszeiten. Die Rückgabe ist am Automaten weiterhin möglich.",
+       "q": "الشخص 3",
+       "say": "In unserer Straße hat man zwei Spuren zu einer gemacht. Seitdem kommen die Kunden aus dem Umland nicht mehr mit dem Auto, und wir haben weniger Umsatz. Für die Anwohner ist es ruhiger geworden, für uns Händler ist es schlechter.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "السد فقط في نهاية الأسبوع، لا الأسبوع كامل.",
+       "a": 0,
+       "why": "a — „die Kunden … kommen nicht mehr mit dem Auto, und wir haben weniger Umsatz“ يعني الحرفيين خسرو الكليان.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "4. الحافلة ستأتي متأخرة بسبب الأشغال.",
-       "say": "Information für die Fahrgäste der Linie 14: Wegen einer Umleitung kann es in den nächsten Tagen zu Verspätungen von bis zu zehn Minuten kommen. Bitte planen Sie zusätzliche Zeit ein.",
+       "q": "الشخص 4",
+       "say": "Jedes neue Haus muss bei uns einen Stellplatz pro Wohnung nachweisen. Das treibt die Baukosten so weit, dass die Mieten steigen, bevor der erste Mieter einzieht. Wer bezahlbaren Wohnraum will, muss bei der Stellplatzpflicht anfangen.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "Verspätungen von bis zu zehn Minuten بسبب Umleitung.",
+       "a": 5,
+       "why": "f — „einen Stellplatz pro Wohnung … treibt die Baukosten“ يعني بلاصة طوموبيل لكل دار كتغلي البناء والكراء.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "5. على المترشح أن يعيد إرسال الوثائق كاملة.",
-       "say": "Sehr geehrter Herr Aksoy, Ihre Bewerbung ist bei uns eingegangen. Es fehlt lediglich das Zeugnis der letzten Tätigkeit. Alle anderen Unterlagen liegen vollständig vor.",
+       "q": "الشخص 5",
+       "say": "Die Autofahrer zahlen Steuern und Parkgebühren, die Anwohner zahlen mit ihrer Gesundheit. Bei uns an der Kreuzung messen wir die höchsten Werte im Viertel, und die Kinder spielen zwei Häuser weiter.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "شهادة واحدة فقط ناقصة، والباقي كامل: ليس كل شيء.",
+       "a": 4,
+       "why": "e — „die Anwohner zahlen mit ihrer Gesundheit“ يعني السكان كيخلصو بالصحة ديالهم.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "6. الاجتماع تأجل يومين.",
-       "say": "Hallo zusammen, das Treffen am Dienstag müssen wir leider verschieben. Der neue Termin ist Donnerstag zur gleichen Zeit, gleicher Raum.",
+       "q": "الشخص 6",
+       "say": "Bei jeder Planung sitzen Autofahrer, Radfahrer und der Handel am Tisch. Die Fußgänger kommen in den Papieren als Restgröße vor: Der Gehweg ist das, was übrig bleibt. Dabei gehen die meisten Wege in dieser Stadt zu Fuß.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "من الثلاثاء للخميس يعني يومان، والوقت نفسه.",
+       "a": 7,
+       "why": "h — „Die Fußgänger kommen in den Papieren als Restgröße vor“ يعني اللي كيمشي على رجليه هو آخر من كيتفكر.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-6",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "7. التكوين مجاني للمشاركين.",
-       "say": "Die Fortbildung am Samstag ist kostenpflichtig; der Beitrag von vierzig Euro wird vor Ort erhoben. Für Studierende der Hochschule entfällt die Gebühr.",
+       "q": "الشخص 7",
+       "say": "Man hat uns versprochen, dass die neuen Radwege den Stau lösen. Die Radwege sind gut, keine Frage, aber die Autos stehen morgens genauso. Wer weniger Autos will, muss den Autoverkehr teurer machen und nicht nur den Radweg breiter.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 1,
-       "why": "التكوين مؤدى، والاستثناء للطلبة فقط.",
+       "why": "b — „die Autos stehen morgens genauso“ يعني الزحام بقا بحالو واخا زادو مسالك الدراجات.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-7",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "8. الطبيب لا يستقبل إلا بموعد.",
-       "say": "Praxis Doktor Albrecht: In dieser Woche behandeln wir ausschließlich nach Terminvergabe. Akutfälle wenden sich bitte an die Notfallpraxis am Klinikum.",
+       "q": "الشخص 8",
+       "say": "Die Busse fahren bei uns schon alle zehn Minuten, dichter geht es kaum. Trotzdem fahren die Leute Auto. Der Preis entscheidet: Solange ein Monatsticket mehr kostet als das Parken im Zentrum, nützt die schnellste Verbindung nichts.",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "ausschließlich nach Terminvergabe يعني فقط بالموعد.",
+       "a": 2,
+       "why": "c — „Solange ein Monatsticket mehr kostet als das Parken“ يعني الثمن هو اللي كيحسم، ماشي السرعة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-hoeren-t1-8",
-       "src": "exam"
+       "src": "exam",
+       "text": null
       },
       {
        "q": "1. لماذا جرّبت الشركة أسبوع العمل بأربعة أيام؟",
@@ -12399,7 +12471,51 @@
        "id": "telc-c1-hoeren-t3-28",
        "src": "exam"
       }
-     ]
+     ],
+     "offersByTeil": {
+      "1": [
+       {
+        "k": "a",
+        "de": "Wer den Autoverkehr einschränkt, verliert Kunden in den Geschäften."
+       },
+       {
+        "k": "b",
+        "de": "Mehr Radwege führen nicht automatisch zu weniger Stau."
+       },
+       {
+        "k": "c",
+        "de": "Der öffentliche Verkehr muss billiger werden, nicht schneller."
+       },
+       {
+        "k": "d",
+        "de": "Der Lieferverkehr ist das eigentliche Problem, nicht der Berufsverkehr."
+       },
+       {
+        "k": "e",
+        "de": "Die Anwohner zahlen die Kosten der Luftverschmutzung, nicht die Autofahrer."
+       },
+       {
+        "k": "f",
+        "de": "Ein Stellplatz pro Wohnung verteuert jeden Neubau."
+       },
+       {
+        "k": "g",
+        "de": "Tempo 30 bringt mehr für die Sicherheit als zusätzliche Kontrollen."
+       },
+       {
+        "k": "h",
+        "de": "Wer zu Fuß geht, wird bei der Planung am wenigsten bedacht."
+       },
+       {
+        "k": "i",
+        "de": "Carsharing ersetzt kein eigenes Auto, es ergänzt es."
+       },
+       {
+        "k": "j",
+        "de": "Die Stadt hat zu lange auf Prognosen statt auf Messungen vertraut."
+       }
+      ]
+     }
     },
     {
      "id": "schreiben",
@@ -13250,119 +13366,191 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، نقطة لكل واحد): 8 رسائل قصيرة. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. كل سؤال له زر يسمعك النص.",
      "questions": [
       {
-       "q": "1. الموظف سيعمل من المنزل غداً.",
+       "q": "الشخص 1",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 0,
-       "why": "„ich arbeite von zu Hause aus“ يعني غادي يخدم من الدار، و„morgen“ يعني غداً.",
+       "why": "a — „niemand hat uns gezeigt, wie man damit unterrichtet“ يعني وزعو الأجهزة بلا تكوين للأساتذة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-1",
-       "say": "Guten Morgen Frau Lang, hier ist Tolga Demir. Wegen der Bauarbeiten komme ich morgen nicht ins Büro, ich arbeite von zu Hause aus. Erreichbar bin ich wie immer.",
-       "src": "exam"
+       "say": "Wir haben vor zwei Jahren Tablets bekommen, und niemand hat uns gezeigt, wie man damit unterrichtet. Die Geräte liegen im Schrank, weil jede Fortbildung gestrichen wurde. Das Geld wäre in Bücher besser angelegt gewesen.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "2. السيمينار تبدلات بلاصتو ولكن الوقت باقي هو هو.",
+       "q": "الشخص 2",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„nicht in Raum 204 … sondern im Hörsaal C“ يعني تبدلت القاعة، و„Die Uhrzeit bleibt unverändert“ يعني الوقت ما تبدلش.",
+       "a": 1,
+       "why": "b — „Die Kinder bleiben bei einem langen Text eher dran“ يعني الورق كيخلي التلميذ يركز أكثر، ماشي أسرع.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-2",
-       "say": "Achtung, eine Mitteilung für alle Teilnehmenden des Seminars Wissenschaftliches Schreiben: Der Kurs findet heute nicht in Raum 204 statt, sondern im Hörsaal C. Die Uhrzeit bleibt unverändert.",
-       "src": "exam"
+       "say": "Ich lese mit meiner Klasse weiter auf Papier, und ich brauche dafür nicht länger. Was ich beobachte: Die Kinder bleiben bei einem langen Text eher dran, wenn sie ihn in der Hand halten und nicht scrollen.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "3. المكتبة المركزية تُغلق الأسبوع القادم كاملاً.",
+       "q": "الشخص 3",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„Am kommenden Wochenende“ يعني غير نهاية الأسبوع، ماشي الأسبوع كامل.",
+       "a": 2,
+       "why": "c — „reden die Kinder wieder miteinander … der Ton in der Klasse“ يعني منع الهاتف فالمحطة بدل الجو فالقسم.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-3",
-       "say": "Die Stadtbibliothek informiert: Am kommenden Wochenende bleibt die Zentralbibliothek geschlossen, weil das Dach saniert wird. Die Zweigstellen sind wie gewohnt geöffnet.",
-       "src": "exam"
+       "say": "Seit wir die Handys in der Pause weglegen, reden die Kinder wieder miteinander. Es geht nicht um die Noten, es geht um den Ton in der Klasse, und der hat sich verändert.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "4. الحافلة 14 غادي تجي متأخرة بسبب التحويلة.",
+       "q": "الشخص 4",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„Wegen einer Umleitung … Verspätungen von bis zu zehn Minuten“ يعني تأخير بسبب التحويلة.",
+       "a": 4,
+       "why": "e — „sieht man Unterschiede erst nach drei oder vier Jahren“ يعني النتيجة كتبان من بعد سنين ماشي فستة شهور.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-4",
-       "say": "Information für die Fahrgäste der Linie 14: Wegen einer Umleitung kann es in den nächsten Tagen zu Verspätungen von bis zu zehn Minuten kommen. Bitte planen Sie zusätzliche Zeit ein.",
-       "src": "exam"
+       "say": "Nach einem Halbjahr kann niemand sagen, ob das etwas bringt. In den Studien, die ich kenne, sieht man Unterschiede erst nach drei oder vier Jahren, und zwar bei den schwächeren Schülern.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "5. على المترشح أن يعيد إرسال الوثائق كاملة.",
+       "q": "الشخص 5",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„nur die noch fehlende Bescheinigung“ يعني غير الشهادة الناقصة، والباقي واصل.",
+       "a": 5,
+       "why": "f — „höre ich, wie viele Geräte wir haben … Ausstattung ist die Voraussetzung“ يعني الجواب دائماً على العدة ماشي على النتيجة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-5",
-       "say": "Bewerbungsbüro der Hochschule: Bitte reichen Sie bis Freitag nur die noch fehlende Bescheinigung ein. Alle anderen Unterlagen liegen uns vollständig vor.",
-       "src": "exam"
+       "say": "Auf jede Frage nach dem Lernerfolg höre ich, wie viele Geräte wir haben und wie schnell das WLAN ist. Das ist keine Antwort. Ausstattung ist die Voraussetzung, nicht das Ergebnis.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "6. الاجتماع تأجل ليومين.",
+       "q": "الشخص 6",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "من الثلاثاء للخميس يعني جوج أيام، و„zur gleichen Zeit“ يعني نفس الوقت.",
+       "a": 6,
+       "why": "g — „Das ist keine schlechtere Leistung, es ist eine andere“ يعني الامتحان بالحاسوب كيقيس حاجة أخرى.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-6",
-       "say": "Hallo zusammen, das Treffen am Dienstag müssen wir leider verschieben. Der neue Termin ist Donnerstag zur gleichen Zeit, gleicher Raum.",
-       "src": "exam"
+       "say": "Wer am Bildschirm schreibt, plant anders: Er ändert öfter, er strukturiert später. Das ist keine schlechtere Leistung, es ist eine andere, und wer beides mit derselben Aufgabe misst, misst falsch.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "7. التكوين مجاني لجميع المشاركين.",
+       "q": "الشخص 7",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„ist kostenpflichtig“ يعني مؤدى، و„Ausgenommen sind Studierende“ يعني غير الطلبة استثناء.",
+       "a": 7,
+       "why": "h — „Die Zahl, die sie nennen, ist die halbe Wahrheit“ يعني الوالدين ما عارفينش شحال كيقضو فوق الشاشة.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-7",
-       "say": "Die Volkshochschule teilt mit: Der Kurs «Deutsch für den Beruf» ist kostenpflichtig. Ausgenommen sind Studierende, die einen Nachweis vorlegen.",
-       "src": "exam"
+       "say": "Die Eltern sagen mir, ihr Kind sitze höchstens eine Stunde am Bildschirm. Wenn ich dann frage, was mit dem Handy in der Hand ist, kommt ein anderes Bild. Die Zahl, die sie nennen, ist die halbe Wahrheit.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "8. الطبيب كيستقبل غير بالموعد.",
+       "q": "الشخص 8",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„ausschließlich nach Terminvergabe“ يعني غير بالموعد.",
+       "a": 8,
+       "why": "i — „was zu Hause nicht da ist, holen wir nicht auf“ يعني المدرسة كتعاون حتى الباب، ومن بعد ما تقدرش.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-2-hoeren-t1-8",
-       "say": "Praxis Doktor Albrecht: In dieser Woche behandeln wir ausschließlich nach Terminvergabe. Akutfälle wenden sich bitte an die Notfallpraxis am Klinikum.",
-       "src": "exam"
+       "say": "Wir geben Nachhilfe, wir leihen Bücher aus, wir arbeiten mit den Eltern. Aber was zu Hause nicht da ist, holen wir nicht auf. Wir können viel, und irgendwann steht das Kind an unserer Tür und dahinter fängt es wieder an.",
+       "src": "exam",
+       "text": null
       },
       {
        "q": "1. ما الذي دفع الشركات لتجربة العمل الهجين؟",
@@ -13664,7 +13852,51 @@
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
        "src": "exam"
       }
-     ]
+     ],
+     "offersByTeil": {
+      "1": [
+       {
+        "k": "a",
+        "de": "Der Nutzen zeigt sich nach Jahren, nicht nach einem Halbjahr."
+       },
+       {
+        "k": "b",
+        "de": "Eltern unterschätzen, wie viel Zeit ihre Kinder am Bildschirm verbringen."
+       },
+       {
+        "k": "c",
+        "de": "Mit gedruckten Büchern wird tiefer gelernt, nicht langsamer."
+       },
+       {
+        "k": "d",
+        "de": "Wer nach Ergebnissen fragt, bekommt Antworten über die Ausstattung."
+       },
+       {
+        "k": "e",
+        "de": "Wer die Geräte bezahlt, bestimmt auch, was damit geschieht."
+       },
+       {
+        "k": "f",
+        "de": "Wer Geräte verteilt, ohne die Lehrkräfte fortzubilden, verschwendet Geld."
+       },
+       {
+        "k": "g",
+        "de": "Ein Handyverbot in der Pause verändert das Klima in der Klasse."
+       },
+       {
+        "k": "h",
+        "de": "Die Schule kann ausgleichen, was zu Hause fehlt, aber nur bis zur Tür."
+       },
+       {
+        "k": "i",
+        "de": "Prüfungen am Computer messen etwas anderes als Prüfungen auf Papier."
+       },
+       {
+        "k": "j",
+        "de": "Aufgaben am Bildschirm benachteiligen Kinder ohne eigenes Zimmer."
+       }
+      ]
+     }
     },
     {
      "id": "schreiben",
@@ -14508,119 +14740,191 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة): 8 رسائل قصيرة. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة): محاضرة. كل سؤال له زر يسمعك النص.",
      "questions": [
       {
-       "q": "1. كشف الراتب ديال يونيو غادي يكون جاهز من غدا.",
+       "q": "الشخص 1",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 0,
-       "why": "„ab morgen … zur Abholung bereit“ يعني من غدا تقدر تاخدو.",
+       "why": "a — „Die Reparatur würde vierzig kosten“ يعني التصليح أغلى من الشراء، وهاد هو المشكل.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-1",
-       "say": "Guten Tag, hier ist die Personalabteilung. Ihre Gehaltsabrechnung für Juni ist fertig. Sie liegt ab morgen im Personalbüro zur Abholung bereit.",
-       "src": "exam"
+       "say": "Für meinen Toaster gibt es kein Ersatzteil mehr, ein neuer kostet neunzehn Euro. Die Reparatur würde vierzig kosten, wenn es das Teil überhaupt gäbe. Solange das so bleibt, redet man über den Verbraucher und meint eigentlich den Preis.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "2. المصعد فالعمارة B خدام اليوم كيما العادة.",
+       "q": "الشخص 2",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„fährt der Aufzug im Gebäude B heute nicht“ يعني ما خدامش، إذن الجملة غالطة.",
+       "a": 6,
+       "why": "g — „Langlebigkeit ist im Regal ein Nachteil“ يعني اللي كيدوم كيبيع أقل من الرخيص.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-2",
-       "say": "Achtung, eine Durchsage: Wegen eines technischen Defekts fährt der Aufzug im Gebäude B heute nicht. Bitte benutzen Sie den Aufzug im Gebäude A.",
-       "src": "exam"
+       "say": "Wir haben eine Kaffeemaschine gebaut, die zwanzig Jahre hält, und sie verkauft sich schlecht. Der Kunde nimmt die für vierzig Euro, weil er in zwei Jahren eine neue kaufen kann. Langlebigkeit ist im Regal ein Nachteil.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "3. قاعة المطالعة كتسد اليوم على 18:00.",
+       "q": "الشخص 3",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„schließt heute bereits um 18 Uhr“ يعني كتسد على 18:00.",
+       "a": 7,
+       "why": "h — „Die Menge des Restmülls … ist leicht gestiegen“ يعني كثر الناس اللي كيفرزو والمهملة زادت.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-3",
-       "say": "Die Bibliothek teilt mit: Der Lesesaal schließt heute bereits um 18 Uhr. Bücher können bis 17 Uhr zurückgegeben werden.",
-       "src": "exam"
+       "say": "In unserer Stadt trennen sechzig Prozent der Haushalte, vor zehn Jahren waren es dreißig. Die Menge des Restmülls ist im selben Zeitraum nicht gesunken, sie ist leicht gestiegen. Trennen ist richtig, aber es löst das Aufkommen nicht.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "4. السيمينار تبدل ليه النهار والقاعة.",
+       "q": "الشخص 4",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 1,
-       "why": "„Der Raum bleibt gleich“ يعني القاعة ما تبدلتش، إذن الجملة غالطة.",
+       "a": 3,
+       "why": "d — „Der Preis sagt darüber nichts“ يعني المنشأ كيقول أكثر من الثمن.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-4",
-       "say": "Information zum Seminar: Der Raum bleibt gleich, aber der Termin verschiebt sich um eine Woche. Der neue Termin ist der 12. Mai.",
-       "src": "exam"
+       "say": "Ich schaue nicht zuerst auf den Preis, ich schaue auf die Lieferkette. Eine Tomate aus dem Gewächshaus nebenan kann schlechter abschneiden als eine, die im Sommer im Freiland gereift und per Lkw gekommen ist. Der Preis sagt darüber nichts.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "5. موعد الخميس تلغى، وكاين بديل نهار الاثنين.",
+       "q": "الشخص 5",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„muss leider ausfallen“ يعني تلغى، و„Montag um neun Uhr“ هو البديل.",
+       "a": 9,
+       "why": "j — „Verzicht, der teurer ist … setzt sich nicht durch“ يعني ما يمكنش تطلب التخلي وهو أغلى.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-5",
-       "say": "Guten Tag, Praxis Doktor Reiter. Ihr Termin am Donnerstag muss leider ausfallen. Wir haben noch Montag um neun Uhr frei.",
-       "src": "exam"
+       "say": "Man sagt den Leuten, sie sollen weniger fliegen und weniger Fleisch essen. Gleichzeitig kostet der Zug das Doppelte und das vegetarische Gericht drei Euro mehr. Verzicht, der teurer ist als der Verzicht auf Verzicht, setzt sich nicht durch.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "6. الضو غادي يتقطع نهار الأربعاء فشارع غوته.",
+       "q": "الشخص 6",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„Am Mittwoch … von acht bis vierzehn Uhr der Strom abgestellt“ يعني الأربعاء الضو مقطوع.",
+       "a": 5,
+       "why": "f — „Die Energie steckt im Transport“ يعني النقل هو اللي كياكل الطاقة، ماشي طريقة الزرع.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-6",
-       "say": "Die Stadtwerke informieren: Am Mittwoch wird in der Goethestraße von acht bis vierzehn Uhr der Strom abgestellt. Grund sind Arbeiten am Netz.",
-       "src": "exam"
+       "say": "Ein Apfel aus der Region, im Herbst geerntet, schlägt in der Bilanz fast jedes Bio-Produkt, das im Winter aus Übersee kommt. Die Energie steckt im Transport, nicht im Anbau. Das Etikett sagt dazu nichts.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "7. الوثائق كاملة وما ناقص فيها والو.",
+       "q": "الشخص 7",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
        "a": 1,
-       "why": "„Eine Bescheinigung fehlt noch“ يعني مازال شهادة ناقصة، إذن الجملة غالطة.",
+       "why": "b — „Wir verlängern, wir lösen nicht“ يعني المستعمل كيطول العمر ومحلش المشكل.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-7",
-       "say": "Bewerbungsbüro: Wir haben Ihre Unterlagen erhalten. Eine Bescheinigung fehlt noch; bitte reichen Sie sie bis Freitag nach.",
-       "src": "exam"
+       "say": "Wir verkaufen gebrauchte Möbel, und ich sage den Kunden ehrlich: Das Sofa ist nicht verschwunden, es hat nur den Besitzer gewechselt. Irgendwann landet es doch auf der Straße. Wir verlängern, wir lösen nicht.",
+       "src": "exam",
+       "text": null
       },
       {
-       "q": "8. نهار الجمعة كاين ماكلة سخونة فالكشك.",
+       "q": "الشخص 8",
        "opts": [
-        "richtig — صحيح",
-        "falsch — غالط"
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
        ],
-       "a": 0,
-       "why": "„Der Kiosk … bietet … warme Speisen an“ يعني الكشك كيبيع ماكلة سخونة.",
+       "a": 8,
+       "why": "i — „jeder einen Teil der Verantwortung, und keiner hat sie ganz“ يعني المسؤولية مقسمة حتى ما بقى حتى واحد مسؤول.",
        "teil": 1,
        "teilTitle": "Globalverstehen",
        "id": "telc-c1-3-hoeren-t1-8",
-       "say": "Die Mensa bleibt am Freitag geschlossen. Der Kiosk im Erdgeschoss bietet in dieser Zeit warme Speisen an.",
-       "src": "exam"
+       "say": "Der Hersteller sagt, der Verbraucher entscheide. Der Handel sagt, der Hersteller liefere. Die Politik sagt, Europa müsse handeln. Am Ende hat jeder einen Teil der Verantwortung, und keiner hat sie ganz, und deshalb passiert nichts.",
+       "src": "exam",
+       "text": null
       },
       {
        "q": "1. ما الذي حدث في السنوات الأخيرة حسب Konrad؟",
@@ -14922,7 +15226,51 @@
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
        "src": "exam"
       }
-     ]
+     ],
+     "offersByTeil": {
+      "1": [
+       {
+        "k": "a",
+        "de": "Reparieren ist teurer als kaufen, und das ist das eigentliche Problem."
+       },
+       {
+        "k": "b",
+        "de": "Wer gebraucht kauft, verlagert das Problem, statt es zu lösen."
+       },
+       {
+        "k": "c",
+        "de": "Verpackungen verschwinden nicht, sie werden anders gezählt."
+       },
+       {
+        "k": "d",
+        "de": "Die Herkunft eines Produkts sagt mehr über seine Bilanz als sein Preis."
+       },
+       {
+        "k": "e",
+        "de": "Wer sein Auto seltener nutzt, spart mehr als jede Verpackungsdebatte."
+       },
+       {
+        "k": "f",
+        "de": "Regionale Produkte sparen oft mehr Energie als Bio-Produkte von weit her."
+       },
+       {
+        "k": "g",
+        "de": "Ein langlebiges Produkt verkauft sich schlechter als ein billiges."
+       },
+       {
+        "k": "h",
+        "de": "Es trennen mehr Haushalte als früher, und der Müll wird trotzdem nicht weniger."
+       },
+       {
+        "k": "i",
+        "de": "Die Verantwortung ist so weit verteilt, dass sie niemand mehr trägt."
+       },
+       {
+        "k": "j",
+        "de": "Verzicht ist keine Lösung, solange die Alternative teurer bleibt."
+       }
+      ]
+     }
     },
     {
      "id": "schreiben",

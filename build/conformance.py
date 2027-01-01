@@ -52,7 +52,12 @@ OFFICIAL = {
         # verified from the C1 structure table: T1 Globalverstehen 8 Zuordnungsaufgaben,
         # T2 Detailverstehen 10 3er-Mehrfachwahl, T3 Informationstransfer 10 Informationen
         # ergänzen - T3 is a gap-fill, not a multiple choice
-        'hoeren': {1: (8, None, 'Zuordnung onto a board'), 2: (10, 3, 'a/b/c'),
+        # Hören Teil 1: the board size comes from the task instruction of a telc C1 paper
+        # ("Ordnen Sie jeder Person die passende Aussage a bis j zu ... Zwei Aussagen passen
+        # nicht") rather than from the Übungstest 3 sample in hand, which is eight pages and
+        # carries no Hören task page. Eight people, ten statements, two unused.
+        'hoeren': {1: (8, 10, 'a-j, 8 people, 2 unused (shape from the instruction)'),
+                   2: (10, 3, 'a/b/c'),
                    3: (10, None, 'Informationen ergänzen (gap-fill)')},
     },
 }
@@ -70,9 +75,6 @@ ALLOW = {
     # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
     # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
     # C1 papers use four throughout.
-    ('telc-c1', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
-    ('telc-c1-2', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
-    ('telc-c1-3', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
     ('telc-c1', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
     ('telc-c1-2', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
     ('telc-c1-3', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
