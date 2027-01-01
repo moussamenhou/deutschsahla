@@ -76,6 +76,19 @@ SPEC = {
 }
 
 
+# a German term inside the Arabic instruction is one word to the reader, so it never
+# breaks across lines: «Selektives / Verstehen» and a lone «nicht im Text.» under a
+# clause that wrapped are the same defect the separator dot had.
+TERMS = ['Selektives Verstehen', 'richtig / falsch / nicht im Text.', 'Mündlicher Ausdruck:']
+
+
+def tighten(s):
+    s = str(s)
+    for t in TERMS:
+        s = s.replace(t, t.replace(' ', '\u00a0'))
+    return s
+
+
 def clean_ar(s):
     s = s.replace('\u2066', '').replace('\u2069', '')
     s = re.sub(r'\s*\n\s*', ' ', s)
@@ -147,8 +160,33 @@ def flat(segs):
     return ' '.join(out)
 
 
+def tighten_all(data):
+    """Apply the non-breaking terms to every intro, split or not. Idempotent."""
+    n = 0
+    for ex in data['exams']:
+        for part in ex['parts']:
+            intro = part.get('intro')
+            if isinstance(intro, str):
+                new = tighten(intro)
+                if new != intro:
+                    part['intro'] = new
+                    n += 1
+            elif isinstance(intro, list):
+                for seg in intro:
+                    if seg.get('ar') and tighten(seg['ar']) != seg['ar']:
+                        seg['ar'] = tighten(seg['ar'])
+                        n += 1
+    return n
+
+
 def main(argv):
     check = '--check' in argv
+    if '--tighten' in argv:
+        data = json.load(open(PATH, encoding='utf-8'))
+        n = tighten_all(data)
+        open(PATH, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, indent=1))
+        print('%d intros tightened' % n)
+        return 0
     data = json.load(open(PATH, encoding='utf-8'))
     changed, problems = [], []
     for ex in data['exams']:

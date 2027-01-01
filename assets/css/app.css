@@ -415,7 +415,7 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
    The type steps up from .885rem: this is a reading task, and the German is the thing
    being read, so it is never smaller than the instruction above it. */
 .ex-intro{margin:.35rem 0 .75rem}
-.ex-intro-ar{margin:0 0 .6rem;font-size:1.02rem;line-height:1.9;font-weight:500;color:var(--gold-text);text-align:right}
+.ex-intro-ar{margin:0 0 .6rem;font-size:1.02rem;line-height:1.9;font-weight:500;color:var(--gold-text);text-align:right;overflow-wrap:break-word}
 .ex-intro-meta{margin:0;display:flex;align-items:baseline;gap:.3rem;justify-content:flex-start;
   font-size:.85rem;line-height:1.6;color:var(--muted);white-space:nowrap}
 .ex-intro-meta .sep{color:var(--muted-2)}
@@ -427,16 +427,16 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .ex-src-p+.ex-src-p{margin-top:.6rem}
 .ex-src-sec{margin:0;display:block}
 .ex-src-sec+.ex-src-sec{margin-top:.5rem}
-.ex-src-sec .k{font-weight:700;color:var(--gold-text);margin-inline-end:.4em}
+.ex-src-sec .k{font-weight:700;color:var(--ink-2);margin-inline-end:.4em}
 .ex-src-items{list-style:none;margin:.6rem 0 0;padding:0;counter-reset:srcitem}
 .ex-src-items li{counter-increment:srcitem;position:relative;padding-inline-start:1.9em;margin-bottom:.35rem}
 .ex-src-items li::before{content:counter(srcitem) ".";position:absolute;inset-inline-start:0;top:0;
-  font-weight:700;color:var(--gold-text);font-variant-numeric:tabular-nums}
+  font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums}
 /* a gap: a numbered blank with its own box and space on both sides, so it reads as a
    place to put something rather than as a character the font could not find */
 .gm{display:inline-block;min-width:1.75em;margin:0 .3em;padding:.02em .38em .08em;
   border:1px solid var(--line);border-bottom:2px solid var(--gold);border-radius:5px;
-  background:var(--gold-soft);color:var(--gold-text);font-family:var(--f-lat);font-weight:700;
+  background:var(--gold-soft);color:var(--ink);font-family:var(--f-lat);font-weight:700;
   font-size:.8em;line-height:1.55;text-align:center;direction:ltr;unicode-bidi:isolate;
   vertical-align:.08em;font-variant-numeric:tabular-nums}
 @media(max-width:520px){
