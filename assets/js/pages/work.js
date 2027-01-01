@@ -137,7 +137,7 @@ export async function workAusbildung(){
 
     <div class="wk-box">
       <h2 class="h4">الفيزا: ما المطلوب بالضبط</h2>
-      <p>فيزا التدريب المهني (§ 16a AufenthG) تطلب أربعة أمور:</p>
+      <p>فيزا التدريب المهني <bdi class="lat">(§ 16a AufenthG)</bdi> تطلب أربعة أمور:</p>
       <ul class="wk-ul">
         <li><b>عقد تدريب ملموس</b> في شركة ألمانية (أو مقعد في مدرسة مهنية).</li>
         <li><b>الألمانية B1</b> في المستوى العام، إلا إذا شهد المشغّل بأن اللغة كافية، أو إذا اجتزت دورة تحضيرية.</li>
@@ -177,7 +177,7 @@ export async function workWege(){
 
     <div class="wk-box">
       <h2 class="h4">1. Chancenkarte: تسافر وتبحث عن عمل من الداخل</h2>
-      <p>بطاقة فرص العمل (§ 20a AufenthG) تتيح لك دخول ألمانيا بلا عقد، للبحث عن عمل أو عن تدريب. وتُمنح لسنة واحدة كحد أقصى (Such-Chancenkarte).</p>
+      <p>بطاقة فرص العمل <bdi class="lat">(§ 20a AufenthG)</bdi> تتيح لك دخول ألمانيا بلا عقد، للبحث عن عمل أو عن تدريب. وتُمنح لسنة واحدة كحد أقصى <bdi class="lat">(Such-Chancenkarte)</bdi>.</p>
       <p><b>الشرط:</b> إما شهادة معترف بها في ألمانيا (مهنية أو جامعية)، وإما 6 نقاط على الأقل في نظام النقط. وفي الحالتين يجب أن تثبت أن معيشتك مضمونة مدة البقاء: الحساب المجمّد (Sperrkonto) عادة يتطلب <b>1.091 يورو في الشهر</b> لسنة 2026، أو التزام طرف ثالث.</p>
       <p class="small">هذه ليست شرطاً للدخول: إذا وجدت عقداً من بلدك، يمكنك الانتقال مباشرة إلى فيزا عمل أو فيزا تدريب. البطاقة فقط تمنحك وقتاً في ألمانيا للبحث ومقابلة المشغلين.</p>
       ${REF('Make it in Germany — Chancenkarte: الشروط ونظام النقط','https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche','2026-12-21')}
@@ -331,8 +331,8 @@ export async function workLeben(){
       <ul class="wk-ul">
         <li><b>ساعات العمل:</b> النهار لا يتعدى 8 ساعات، ويمكن أن يصل 10 بشرط أن يكون المعدل 8 ساعات في النهار على 6 شهور أو 24 أسبوعاً. <span class="wk-inline-src">ArbZG § 3</span></li>
         <li><b>العطلة السنوية:</b> 24 يوماً في السنة على الأقل، أي 4 أسابيع على أساس 6 أيام في الأسبوع. وكثير من العقود تعطي أكثر. <span class="wk-inline-src">BUrlG § 3</span></li>
-        <li><b>مدة التجربة:</b> 6 شهور كحد أقصى، وفيها الإشعار أسبوعان. <span class="wk-inline-src">BGB § 622 (3)</span></li>
-        <li><b>الإشعار العادي:</b> 4 أسابيع. ويطول مع الأقدمية إذا كان الفسخ من المشغّل. <span class="wk-inline-src">BGB § 622 (1)</span></li>
+        <li><b>مدة التجربة:</b> 6 شهور كحد أقصى، وفيها الإشعار أسبوعان. <span class="wk-inline-src"><bdi class="lat">BGB § 622 (3)</bdi></span></li>
+        <li><b>الإشعار العادي:</b> 4 أسابيع. ويطول مع الأقدمية إذا كان الفسخ من المشغّل. <span class="wk-inline-src"><bdi class="lat">BGB § 622 (1)</bdi></span></li>
       </ul>
       ${REF('ArbZG § 3 — قانون ساعات العمل','https://www.gesetze-im-internet.de/arbzg/__3.html')}
       ${REF('BUrlG § 3 — قانون العطلة','https://www.gesetze-im-internet.de/burlg/__3.html')}
