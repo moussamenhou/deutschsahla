@@ -28,7 +28,7 @@ const GROUPS=[
   {title:'العمل وألمانيا',items:[
     {href:'#/work',label:'قسم العمل وألمانيا',icon:'target',note:'أخبار سوق العمل والتدريب، وقصص حقيقية بمصادرها'},
     {href:'#/work/ausbildung',label:'التدريب المهني',icon:'book',note:'Ausbildung: الشروط، الأجر، والفيزا'},
-    {href:'#/work/wege',label:'طرق الوصول',icon:'exam',note:'Chancenkarte، فيزا التدريب، والاعتراف بالشهادة'},
+    {href:'#/work/wege',label:'طرق الوصول',icon:'exam',note:'فيزا التدريب، Chancenkarte، والاعتراف بالشهادة'},
     {href:'#/work/firmen',label:'المشغلون',icon:'chart',note:'من كيوظف، والقنوات الرسمية'},
     {href:'#/work/leben',label:'أحوال ألمانيا',icon:'home',note:'الأجر، الاقتطاعات، السكن، والعطلة'},
     {href:'#/work/araa2',label:'آراء الزوار',icon:'pen',note:'اكتب تجربتك، محفوظة عندك وحدك'}
