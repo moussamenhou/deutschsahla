@@ -73,7 +73,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
             <span class="mod-t"><b>${esc(m.title)}</b><i class="de">${esc(m.titleDe)}</i></span>
             <span class="mod-p"><span class="bar"><i style="width:${p}%"></i></span><span class="tiny num">${done}/${m.lessons.length}</span></span>
           </a>`}).join('')}</div>
-          ${lvMods.length>near.length?`<a class="tiny" href="#/learn/${curLv?curLv.id:''}" style="display:inline-block;margin-top:.4rem;color:var(--muted)">و${grp(lvMods.length-near.length)} ${arN(lvMods.length-near.length,'module')} أخرى في هذا المستوى</a>`:''}`:''})()}
+          ${lvMods.length>near.length?`<a class="tiny" href="#/learn/${curLv?curLv.id:''}" style="display:inline-block;margin-top:.4rem;color:var(--muted)">${grp(lvMods.length-near.length)} ${arN(lvMods.length-near.length,'module')} أخرى في هذا المستوى</a>`:''}`:''})()}
         <a class="btn btn-ghost btn-sm" style="margin-top:.5rem" href="#/learn/${curLv?curLv.id:''}">افتح المستوى</a>
       </div>
 
