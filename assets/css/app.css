@@ -1191,3 +1191,11 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 .ex-opts-letters .opt{width:auto;min-width:2.7rem;justify-content:center;padding:.45rem .7rem}
 .ex-opts-letters .opt .k.only{font-weight:800;color:var(--ink)}
 .ex-opts-letters .opt.sel .k.only{color:inherit}
+
+/* the writing task: the Arabic instruction, then the German form as its own
+   left-to-right block. Inside the Arabic paragraph its colons and blank lines
+   landed at the wrong end of each line. */
+.wr-prompt{margin:.55rem 0 .6rem;white-space:pre-line}
+.wr-form{margin:.2rem 0 .7rem;padding:.55rem .7rem;border:1px solid var(--line);
+  border-radius:var(--r-md);background:var(--card);white-space:pre-line;
+  font-family:var(--f-lat);font-size:.84rem;line-height:1.7;text-align:left;color:var(--ink-2)}

@@ -1,10 +1,23 @@
 /* DeutschSahla — writing workshop: the site's own Schreiben tasks, with a draft you
    keep, word and sentence counters, the model answer to compare against, and a
    checklist you work through yourself. Nothing here corrects your German. */
-import {ICON,esc,store,toast,arCount, arN} from '../core.js';
+import {ICON,esc,mix,store,toast,arCount, arN} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
+/* A task prompt is Arabic with German words inside it, and some of them end with a
+   form to fill in. That form is not Arabic: printed inside the Arabic paragraph its
+   colons and blank lines fall to the wrong end of each line. So the prompt is split
+   once — Arabic above, the form as its own left-to-right block below — and the
+   Arabic half goes through mix() so every German word keeps its own order. */
+function promptHTML(prompt){
+  const raw=String(prompt||'');
+  const m=raw.match(/^([\s\S]*?)\n\s*\n([\s\S]*)$/);
+  const de=m && /^[A-Za-z\u00C0-\u024F]/.test(m[2].trim()) ? m[2] : null;
+  const ar=de?m[1]:raw;
+  return `<p class="small wr-prompt">${mix(esc(ar))}</p>`
+    + (de?`<div class="small wr-form" dir="ltr">${esc(de)}</div>`:'');
+}
 const wc=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
 const sc=s=>String(s||'').split(/[.!?؟]+|\n+/).map(x=>x.trim()).filter(x=>x.length>1).length;
 const W=()=>{if(!store.s.drafts||typeof store.s.drafts!=='object')store.s.drafts={};return store.s.drafts;};
@@ -73,7 +86,7 @@ export async function writeShelf(){
               <span class="chip">${esc(t.title||'مهمة')}</span>
               ${t.points?`<span class="chip chip-gold">${t.points} ${arN(t.points,'point')}</span>`:''}
             </div>
-            <p class="small" style="margin:.55rem 0 .6rem">${esc(t.prompt)}</p>
+            ${promptHTML(t.prompt)}
             ${t.redemittel?`<details class="wr-red"><summary>عبارات تساعدك</summary><div class="small" style="margin-top:.4rem;white-space:pre-line">${esc(t.redemittel)}</div></details>`:''}
             <textarea class="input wr-ta" rows="5" dir="ltr" data-draft="${esc(t.id)}" placeholder="اكتب بالألمانية هنا…">${esc(txt)}</textarea>
             <div class="row-between tiny" style="margin-top:.35rem">
