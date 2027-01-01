@@ -1111,3 +1111,11 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 /* the passage an item is about, kept quieter than the question under it */
 .wr-tx{font-size:.82rem;color:var(--muted);margin-top:.35rem;line-height:1.6;
   border-inline-start:2px solid var(--line);padding-inline-start:.5rem}
+/* an item whose passage lives in the part's intro (B2 and C1): the review offers the
+   whole text in place instead of a question with nothing to read */
+.wr-src{margin-top:.35rem}
+.wr-src summary{color:var(--gold-text);cursor:pointer;list-style:none}
+.wr-src summary::-webkit-details-marker{display:none}
+.wr-src summary::before{content:"▸ ";font-size:.8em}
+.wr-src[open] summary::before{content:"▾ "}
+.wr-src .wr-tx{max-height:14rem;overflow:auto}

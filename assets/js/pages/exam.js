@@ -419,6 +419,7 @@ export async function examResult(id){
           return `<div class="wrong-row">
           <div class="wr-head"><span class="wr-part">${esc(partLabel(w.part))}${w.teil?' · Teil '+esc(String(w.teil)):''}</span><span class="wr-n">سؤال ${w.item}</span></div>
           ${qq&&qq.text?`<div class="wr-tx">${mix(esc(clip(qq.text,260)))}</div>`:''}
+          ${qq&&!qq.text&&pp&&pp.intro&&pp.intro.length>300?`<details class="wr-src"><summary class="tiny">النص الكامل للجزء</summary><div class="wr-tx">${mix(esc(pp.intro))}</div></details>`:''}
           ${qq&&qq.q?`<div class="wr-q">${mix(esc(clip(String(qq.q).replace(/^Teil \d+ · /,''),220)))}</div>`:''}
           <div class="wr-a"><span class="wr-lab">جاوبت</span><span class="wr-bad">${w.chosenText?esc(w.chosenText):'بلا جواب'}</span></div>
           <div class="wr-a"><span class="wr-lab">والصحيح</span><span class="wr-good">${esc(w.correctText||'')}</span></div>
