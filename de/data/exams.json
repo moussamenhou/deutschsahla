@@ -11697,6 +11697,1186 @@
      ]
     }
    ]
+  },
+  {
+   "id": "telc-c1-3",
+   "level": "c1",
+   "format": "c1",
+   "paper": 3,
+   "title": "نموذج 3 على شكل telc C1 Hochschule",
+   "sub": "telc C1 Hochschule · النموذج الثالث · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "desc": "الورقة الثالثة بنفس بنية telc C1 Hochschule: Leseverstehen 3 Teile (24 سؤالاً، 48 نقطة)، Sprachbausteine (22 فراغاً)، Hörverstehen 3 Teile (28 سؤالاً)، Schreiben مقالان تختار واحداً، Sprechen 3 أجزاء. مواضيعها جديدة: الامتحانات والبرامج الذكية، الطلبة الذين عندهم أطفال، المحلات الخاوية فالوسط، والموسيقى والتركيز. وكل جواب فيه سطر يشرح علاش.",
+   "duration": 200,
+   "total": 214,
+   "pass": 128,
+   "items": 74,
+   "content": {
+    "objective": 74,
+    "fresh": 74,
+    "fromTrainer": 0
+   },
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Leseverstehen",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 48,
+     "teile": 3,
+     "intro": "Leseverstehen: 3 Teile، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع Sprachbausteine. Teil 1 (6 أسئلة، 2 نقطة): Textrekonstruktion — 6 جمل تدخل مكانها. النص: «Prüfungen sind seit Jahrhunderten ein Ritual mit klaren Regeln. ▢1 Wer heute eine Hausarbeit schreibt, kann sie von einem Programm schreiben lassen. ▢2 Solche Aufgaben prüfen nicht mehr, was sie prüfen sollten. ▢3 Das ist der Kern der Debatte: Es geht nicht um Betrug, sondern um die Frage, was eine Prüfung überhaupt zeigt. ▢4 Der Vorschlag klingt einfach, hat aber einen Preis. ▢5 Das Problem verschiebt sich also, statt zu verschwinden. ▢6» Teil 2 (6 أسئلة، 2 نقطة): Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. النص: «A) Die Zahl der Studierenden mit Kind ist in den letzten Jahren gestiegen. B) Für sie sind verlässliche Zeiten wichtiger als Geld: Ein Seminar um acht Uhr ist mit Kindergarten kaum zu schaffen. C) Der Engpass sind die Plätze, nicht das Geld: Die Förderung reicht für ein Kind nicht aus, und Betreuungsplätze fehlen. D) Ein Teilzeitstudium ist rechtlich möglich, in der Praxis selten — es scheitert an Stundenplänen und Fristen. E) Die Hochschulen haben Beratungsstellen eingerichtet, doch viele Eltern erfahren erst spät davon.» Teil 3 (12 سؤالاً، 2 نقطة): richtig / falsch / nicht im Text. النص: «Der Anteil des Onlinehandels ist in den vergangenen Jahren deutlich gestiegen. Die Zahl der Geschäfte in den Innenstädten ist dagegen gesunken. Besonders betroffen sind kleinere Städte. Paradoxerweise steigen die Mieten in den Innenstädten weiter, weil Eigentümer auf Investoren warten und lieber leer stehen lassen. Viele Kommunen ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen, oft mietfrei für ein Jahr. Befragt wurden 400 Kommunen. Reine Einkaufsstraßen haben nach Einschätzung der Autorinnen keine Zukunft; Wohnungen im Erdgeschoss, Ämter und Schulen gehören zu den vorgeschlagenen Lösungen. Eine schnelle Erholung erwarten die Autorinnen nicht.»",
+     "questions": [
+      {
+       "q": "Lücke 1 — أي جملة تناسب المكان ▢1؟",
+       "opts": [
+        "Doch die Regeln stammen aus einer Welt ohne Textgeneratoren.",
+        "Die Diskussion wird seit Jahren emotional geführt.",
+        "Prüfungen sind seit Jahrhunderten ein Ritual mit klaren Regeln.",
+        "Die Technik hat das Problem geschaffen, nicht gelöst."
+       ],
+       "a": 0,
+       "why": "„Doch die Regeln stammen aus einer Welt ohne Textgeneratoren“ كتجيب التناقض بعد الكلام على القواعد — „doch“ كتدير التحول.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-1"
+      },
+      {
+       "q": "Lücke 2 — أي جملة تناسب المكان ▢2؟",
+       "opts": [
+        "Viele Lehrende haben die Aufgabe abgeschafft.",
+        "Studierende fordern strengere Kontrollen.",
+        "Die Zahl der Plagiate ist gesunken.",
+        "Ein Beispiel ist der Hausaufsatz, der zu Hause geschrieben wird."
+       ],
+       "a": 3,
+       "why": "„Ein Beispiel ist der Hausaufsatz“ كتجيب مثال بعد القاعدة العامة.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-2"
+      },
+      {
+       "q": "Lücke 3 — أي جملة تناسب المكان ▢3؟",
+       "opts": [
+        "Dort sind die Ergebnisse am besten.",
+        "Dort ist nicht überprüfbar, wer den Text geschrieben hat.",
+        "Dort wird besonders schnell korrigiert.",
+        "Dort gibt es die wenigsten Aufgaben."
+       ],
+       "a": 1,
+       "why": "„Dort ist nicht überprüfbar, wer den Text geschrieben hat“ كتفسر علاش المشكل فهاد النوع من التكاليف.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-3"
+      },
+      {
+       "q": "Lücke 4 — أي جملة تناسب المكان ▢4؟",
+       "opts": [
+        "Die naheliegende Antwort lautet: mündlich prüfen.",
+        "Manche Hochschulen verbieten die Programme vollständig.",
+        "Das ist organisatorisch unmöglich.",
+        "Die Studierenden sind dagegen."
+       ],
+       "a": 0,
+       "why": "„Die naheliegende Antwort lautet“ كتقدم الحل المقترح بعد طرح المشكل.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-4"
+      },
+      {
+       "q": "Lücke 5 — أي جملة تناسب المكان ▢5؟",
+       "opts": [
+        "Mündliche Prüfungen sind billiger als schriftliche.",
+        "Das aber verschiebt das Problem nur.",
+        "Denn mündlich lässt sich nicht flächendeckend prüfen, und die Bewertung wird subjektiv."
+       ],
+       "a": 2,
+       "why": "„Denn mündlich lässt sich nicht flächendeckend prüfen“ كتجيب الاعتراض على الحل — „denn“ كتعلل.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-5"
+      },
+      {
+       "q": "Lücke 6 — أي جملة تناسب المكان ▢6؟",
+       "opts": [
+        "Wer prüfen will, muss wissen, was er prüfen will.",
+        "Die Hochschulen haben bereits entschieden.",
+        "Die Debatte wird also bleiben, und sie sollte es.",
+        "Die Studierenden haben die Debatte beendet."
+       ],
+       "a": 2,
+       "why": "„Die Debatte wird also bleiben, und sie sollte es“ كتخلص النص بموقف، ماشي بتفصيل جديد.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-3-lesen-t1-6"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Studierende mit Kind brauchen vor allem verlässliche Zeiten?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 1,
+       "why": "القسم B: „verlässliche Zeiten sind wichtiger als Geld“ يعني الأوقات الثابتة أهم من الفلوس.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-7"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Die Zahl der Studierenden mit Kind ist gestiegen?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 0,
+       "why": "القسم A: „Die Zahl ist in den letzten Jahren gestiegen“ يعني العدد طلع.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-8"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Betreuungsplätze sind der entscheidende Engpass?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 2,
+       "why": "القسم C: „Der Engpass sind die Plätze, nicht das Geld“ يعني المشكل فالأماكن.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-9"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Ein Teilzeitstudium ist rechtlich möglich, aber selten umgesetzt?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 3,
+       "why": "القسم D: „rechtlich möglich, in der Praxis selten“ يعني قانونياً ممكن ولكن قليل التطبيق.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-10"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Hochschulen haben Beratungsstellen eingerichtet?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 4,
+       "why": "القسم E: „Die Hochschulen haben Beratungsstellen eingerichtet“ يعني دارو مكاتب استشارة.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-11"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Die Studienfinanzierung ist für Eltern oft unzureichend?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 2,
+       "why": "القسم C: „Die Förderung reicht für ein Kind nicht aus“ يعني الدعم ما كيكفيش لطفل.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-3-lesen-t2-12"
+      },
+      {
+       "q": "13. Der Anteil des Onlinehandels am Gesamtumsatz ist in den letzten Jahren gestiegen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Der Anteil des Onlinehandels ist in den vergangenen Jahren deutlich gestiegen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-13"
+      },
+      {
+       "q": "14. Die Zahl der Geschäfte in den Innenstädten ist im gleichen Zeitraum gestiegen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Die Zahl der Geschäfte ist dagegen gesunken.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-14"
+      },
+      {
+       "q": "15. Besonders betroffen sind kleine Städte.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Besonders betroffen sind kleinere Städte.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-15"
+      },
+      {
+       "q": "16. In Großstädten ist die Lage völlig anders.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيقارنش مع المدن الكبيرة، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-16"
+      },
+      {
+       "q": "17. Leerstand führt zu sinkenden Mieten in den Innenstädten.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Die Mieten steigen paradoxerweise weiter“ يعني الكراء كيطلع، عكس الجملة.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-17"
+      },
+      {
+       "q": "18. Kommunen versuchen, Zwischennutzungen zu ermöglichen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Viele Kommunen ermöglichen Zwischennutzungen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-18"
+      },
+      {
+       "q": "19. Die Autorinnen empfehlen, den Onlinehandel stärker zu besteuern.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيهضرش على ضرائب على التجارة الأونلاين، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-19"
+      },
+      {
+       "q": "20. Die Autorinnen halten reine Einkaufsstraßen für nicht mehr zeitgemäß.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Reine Einkaufsstraßen haben keine Zukunft.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-20"
+      },
+      {
+       "q": "21. Die Befragung umfasste 400 Kommunen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Befragt wurden 400 Kommunen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-21"
+      },
+      {
+       "q": "22. Der Bericht wurde von einem Handelsverband in Auftrag gegeben.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيقولش شكون طلب التقرير، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-22"
+      },
+      {
+       "q": "23. Wohnungen in Innenstädten sind Teil der vorgeschlagenen Lösung.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Wohnungen im Erdgeschoss … gehören dazu.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-23"
+      },
+      {
+       "q": "24. Die Autorinnen erwarten eine schnelle Erholung der Innenstädte.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Eine schnelle Erholung erwarten die Autorinnen nicht.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-3-lesen-t3-24"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine",
+     "minutes": 25,
+     "type": "mcq",
+     "points": 22,
+     "teile": 1,
+     "intro": "Sprachbausteine: 22 فراغاً، 22 نقطة، 4 اختيارات لكل فراغ. الرسالة: «Sehr geehrte Damen und Herren, ich ▢1 mich auf Ihr Schreiben vom 3. Juni. Leider muss ich feststellen, ▢2 mein Antrag abgelehnt wurde. Die Begründung ▢3 für mich nicht nachvollziehbar. Ich hatte die Unterlagen ▢4 eingereicht. ▢5 der Rücksprache mit meinem Arzt möchte ich Einspruch erheben. Ich wäre Ihnen ▢6, wenn Sie den Vorgang erneut prüfen könnten. Bitte ▢7 Sie mir mit, welche Unterlagen fehlen. Die Frist ▢8 am 30. Juni ab. Ich ▢9 mich auf eine Antwort bis Ende des Monats. ▢10 meines Umzugs habe ich das Schreiben nicht erhalten. Ich bin ▢11 davon ausgegangen, dass die Frist gilt. Sollte dies nicht ▢12, werde ich rechtliche Schritte einleiten. Ich bitte um eine ▢13 Bestätigung des Eingangs. Für Rückfragen stehe ich Ihnen gerne ▢14. Der Vorgang ▢15 derzeit von der Fachabteilung geprüft. Ich hoffe, dass sich die Angelegenheit ▢16 lässt. ▢17 ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die ▢18 entschuldigen. Bitte ▢19 Sie mir den Eingang der Unterlagen. Ich ▢20 Ihnen für Ihr Verständnis. Ich hoffe auf eine ▢21 Antwort. Mit freundlichen ▢22»",
+     "questions": [
+      {
+       "q": "Lücke 1 — Ich ___ mich auf Ihr Schreiben vom 3. Juni.",
+       "opts": [
+        "beziehen",
+        "bezieht",
+        "bezog",
+        "beziehe"
+       ],
+       "a": 3,
+       "why": "„sich beziehen auf“ يعني يشير لشي حاجة؛ مع „ich“ كتولي „beziehe“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-1"
+      },
+      {
+       "q": "Lücke 2 — Leider muss ich feststellen, ___ mein Antrag abgelehnt wurde.",
+       "opts": [
+        "ob",
+        "dass",
+        "weil",
+        "damit"
+       ],
+       "a": 1,
+       "why": "„feststellen, dass …“ كتجيب الخبر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-2"
+      },
+      {
+       "q": "Lücke 3 — Die Begründung ___ für mich nicht nachvollziehbar.",
+       "opts": [
+        "sind",
+        "hat",
+        "wird",
+        "ist"
+       ],
+       "a": 3,
+       "why": "„Die Begründung“ مفرد، إذن „ist“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-3"
+      },
+      {
+       "q": "Lücke 4 — Ich hatte die Unterlagen ___ eingereicht.",
+       "opts": [
+        "fristlich",
+        "fristgemäßig",
+        "fristgerecht",
+        "fristbar"
+       ],
+       "a": 2,
+       "why": "„fristgerecht“ يعني فالأجل المحدد.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-4"
+      },
+      {
+       "q": "Lücke 5 — ___ der Rücksprache mit meinem Arzt möchte ich Einspruch erheben.",
+       "opts": [
+        "Nachdem",
+        "Nach",
+        "Wegen",
+        "Trotz"
+       ],
+       "a": 1,
+       "why": "„nach der Rücksprache“ يعني من بعد المشاورة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-5"
+      },
+      {
+       "q": "Lücke 6 — Ich wäre Ihnen ___ , wenn Sie den Vorgang erneut prüfen könnten.",
+       "opts": [
+        "dankend",
+        "dankbar",
+        "gedankt",
+        "bedankt"
+       ],
+       "a": 1,
+       "why": "„Ihnen dankbar sein“ هي الصيغة الرسمية.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-6"
+      },
+      {
+       "q": "Lücke 7 — Bitte ___ Sie mir mit, welche Unterlagen fehlen.",
+       "opts": [
+        "teil",
+        "teilt",
+        "teilen",
+        "teilten"
+       ],
+       "a": 2,
+       "why": "„jemandem etwas mitteilen“ — „teilen Sie mir mit“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-7"
+      },
+      {
+       "q": "Lücke 8 — Die Frist ___ am 30. Juni ab.",
+       "opts": [
+        "geht",
+        "steht",
+        "läuft",
+        "fährt"
+       ],
+       "a": 2,
+       "why": "„Die Frist läuft ab“ يعني الأجل كيسالي.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-8"
+      },
+      {
+       "q": "Lücke 9 — Ich ___ mich auf eine Antwort bis Ende des Monats.",
+       "opts": [
+        "freuen",
+        "freue",
+        "freut",
+        "freute"
+       ],
+       "a": 1,
+       "why": "„sich freuen auf“ مع „ich“: „ich freue mich“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-9"
+      },
+      {
+       "q": "Lücke 10 — ___ meines Umzugs habe ich das Schreiben nicht erhalten.",
+       "opts": [
+        "Trotz",
+        "Während",
+        "Innerhalb",
+        "Wegen"
+       ],
+       "a": 3,
+       "why": "„wegen“ + Genitiv: „wegen meines Umzugs“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-10"
+      },
+      {
+       "q": "Lücke 11 — Ich bin ___ davon ausgegangen, dass die Frist gilt.",
+       "opts": [
+        "fälschlichweise",
+        "falschlicherweise",
+        "fälschlicherweise",
+        "fälschlich"
+       ],
+       "a": 2,
+       "why": "„fälschlicherweise“ يعني بالغلط، وهي الصيغة الصحيحة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-11"
+      },
+      {
+       "q": "Lücke 12 — Sollte dies nicht ___ , werde ich rechtliche Schritte einleiten.",
+       "opts": [
+        "treffen",
+        "zutrifft",
+        "zutreffen",
+        "trefft"
+       ],
+       "a": 2,
+       "why": "„zutreffen“ يعني يكون صحيح؛ بعد „sollte“ كيجي المصدر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-12"
+      },
+      {
+       "q": "Lücke 13 — Ich bitte um eine ___ Bestätigung des Eingangs.",
+       "opts": [
+        "schriftliche",
+        "schriftlich",
+        "schriftlichen",
+        "schrifftliche"
+       ],
+       "a": 0,
+       "why": "„eine schriftliche Bestätigung“ — صفة مؤنث فالنصب.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-13"
+      },
+      {
+       "q": "Lücke 14 — Für Rückfragen stehe ich Ihnen gerne ___.",
+       "opts": [
+        "zur Verwendung",
+        "zum Verfügung",
+        "in Verfügung",
+        "zur Verfügung"
+       ],
+       "a": 3,
+       "why": "„zur Verfügung stehen“ يعني رهن الإشارة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-14"
+      },
+      {
+       "q": "Lücke 15 — Der Vorgang ___ derzeit von der Fachabteilung geprüft.",
+       "opts": [
+        "wird",
+        "werden",
+        "ist",
+        "hat"
+       ],
+       "a": 0,
+       "why": "„Der Vorgang“ مفرد، والمجهول: „wird … geprüft“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-15"
+      },
+      {
+       "q": "Lücke 16 — Ich hoffe, dass sich die Angelegenheit ___ lässt.",
+       "opts": [
+        "klären",
+        "klärt",
+        "geklärt",
+        "klärte"
+       ],
+       "a": 0,
+       "why": "„sich klären lassen“ — بعد „lassen“ كيجي المصدر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-16"
+      },
+      {
+       "q": "Lücke 17 — ___ ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden.",
+       "opts": [
+        "Ob",
+        "Als",
+        "Wenn",
+        "Dass"
+       ],
+       "a": 2,
+       "why": "„wenn“ + Konjunktiv II فالماضي: شرط غير حقيقي.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-17"
+      },
+      {
+       "q": "Lücke 18 — Ich möchte mich für die ___ entschuldigen.",
+       "opts": [
+        "Unannehmlichkeit",
+        "Unannehmlichkeiten",
+        "Unannehmlichkeitenkeit",
+        "Unannehmlich"
+       ],
+       "a": 1,
+       "why": "„sich für die Unannehmlichkeiten entschuldigen“ يعني يعتذر على الإزعاج.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-18"
+      },
+      {
+       "q": "Lücke 19 — Bitte ___ Sie mir den Eingang der Unterlagen.",
+       "opts": [
+        "bestätigt",
+        "bestätigen",
+        "bestätige",
+        "bestätigung"
+       ],
+       "a": 1,
+       "why": "„bestätigen“ — „bestätigen Sie mir“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-19"
+      },
+      {
+       "q": "Lücke 20 — Ich ___ Ihnen für Ihr Verständnis.",
+       "opts": [
+        "danke",
+        "bedanke",
+        "verdanke",
+        "danken"
+       ],
+       "a": 0,
+       "why": "„ich danke Ihnen“ — بلا „mich“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-20"
+      },
+      {
+       "q": "Lücke 21 — Ich hoffe auf eine ___ Antwort.",
+       "opts": [
+        "baldig",
+        "baldigen",
+        "baldiges",
+        "baldige"
+       ],
+       "a": 3,
+       "why": "„eine baldige Antwort“ — صفة مؤنث فالنصب.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-21"
+      },
+      {
+       "q": "Lücke 22 — Mit freundlichen ___",
+       "opts": [
+        "Grüßen",
+        "Grüße",
+        "Grüssen",
+        "Grüsse"
+       ],
+       "a": 0,
+       "why": "الختام الرسمي بالضبط: „Mit freundlichen Grüßen“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-3-sprachbausteine-t1-22"
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hörverstehen",
+     "minutes": 40,
+     "type": "listen",
+     "points": 48,
+     "teile": 3,
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة): 8 رسائل قصيرة. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "questions": [
+      {
+       "q": "1. كشف الراتب ديال يونيو غادي يكون جاهز من غدا.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„ab morgen … zur Abholung bereit“ يعني من غدا تقدر تاخدو.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-1",
+       "say": "Guten Tag, hier ist die Personalabteilung. Ihre Gehaltsabrechnung für Juni ist fertig. Sie liegt ab morgen im Personalbüro zur Abholung bereit."
+      },
+      {
+       "q": "2. المصعد فالعمارة B خدام اليوم كيما العادة.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„fährt der Aufzug im Gebäude B heute nicht“ يعني ما خدامش، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-2",
+       "say": "Achtung, eine Durchsage: Wegen eines technischen Defekts fährt der Aufzug im Gebäude B heute nicht. Bitte benutzen Sie den Aufzug im Gebäude A."
+      },
+      {
+       "q": "3. قاعة المطالعة كتسد اليوم على 18:00.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„schließt heute bereits um 18 Uhr“ يعني كتسد على 18:00.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-3",
+       "say": "Die Bibliothek teilt mit: Der Lesesaal schließt heute bereits um 18 Uhr. Bücher können bis 17 Uhr zurückgegeben werden."
+      },
+      {
+       "q": "4. السيمينار تبدل ليه النهار والقاعة.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„Der Raum bleibt gleich“ يعني القاعة ما تبدلتش، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-4",
+       "say": "Information zum Seminar: Der Raum bleibt gleich, aber der Termin verschiebt sich um eine Woche. Der neue Termin ist der 12. Mai."
+      },
+      {
+       "q": "5. موعد الخميس تلغى، وكاين بديل نهار الاثنين.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„muss leider ausfallen“ يعني تلغى، و„Montag um neun Uhr“ هو البديل.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-5",
+       "say": "Guten Tag, Praxis Doktor Reiter. Ihr Termin am Donnerstag muss leider ausfallen. Wir haben noch Montag um neun Uhr frei."
+      },
+      {
+       "q": "6. الضو غادي يتقطع نهار الأربعاء فشارع غوته.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„Am Mittwoch … von acht bis vierzehn Uhr der Strom abgestellt“ يعني الأربعاء الضو مقطوع.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-6",
+       "say": "Die Stadtwerke informieren: Am Mittwoch wird in der Goethestraße von acht bis vierzehn Uhr der Strom abgestellt. Grund sind Arbeiten am Netz."
+      },
+      {
+       "q": "7. الوثائق كاملة وما ناقص فيها والو.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„Eine Bescheinigung fehlt noch“ يعني مازال شهادة ناقصة، إذن الجملة غالطة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-7",
+       "say": "Bewerbungsbüro: Wir haben Ihre Unterlagen erhalten. Eine Bescheinigung fehlt noch; bitte reichen Sie sie bis Freitag nach."
+      },
+      {
+       "q": "8. نهار الجمعة كاين ماكلة سخونة فالكشك.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„Der Kiosk … bietet … warme Speisen an“ يعني الكشك كيبيع ماكلة سخونة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-3-hoeren-t1-8",
+       "say": "Die Mensa bleibt am Freitag geschlossen. Der Kiosk im Erdgeschoss bietet in dieser Zeit warme Speisen an."
+      },
+      {
+       "q": "1. ما الذي حدث في السنوات الأخيرة حسب Konrad؟",
+       "opts": [
+        "التجارة الأونلاين طلعت والمحلات نقصت",
+        "المحلات زادت",
+        "الكراء نقص"
+       ],
+       "a": 0,
+       "why": "„Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte … gesunken“ يعني التجارة الأونلاين طلعت والمحلات نقصت.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-1",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "2. أي مدن متأثرة أكثر؟",
+       "opts": [
+        "المدن الصغيرة",
+        "المدن الكبيرة",
+        "القرى فقط"
+       ],
+       "a": 0,
+       "why": "„Besonders betroffen sind kleinere Städte“ يعني المدن الصغيرة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-2",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "3. لماذا المدن الصغيرة أكثر تأثراً؟",
+       "opts": [
+        "لأن الكراء غالي",
+        "لأن السكان أغنياء",
+        "لأن الحركة/التردد فيها قليل"
+       ],
+       "a": 2,
+       "why": "„weil dort die Frequenz fehlt“ يعني الحركة ديال الناس قليلة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-3",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "4. ماذا يحدث للكراء؟",
+       "opts": [
+        "كينقص",
+        "ثابت",
+        "كيواصل الطلوع"
+       ],
+       "a": 2,
+       "why": "„Paradoxerweise steigen sie weiter“ يعني الكراء كيطلع على غير العادة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-4",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "5. لماذا كيخليو الملاك المحلات خاوية؟",
+       "opts": [
+        "ما كاينش طلب",
+        "كيتسناو مستثمرين",
+        "البناء مهدد"
+       ],
+       "a": 1,
+       "why": "„warten auf Investoren und lassen lieber leer“ يعني كيتسناو المستثمرين.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-5",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "6. ماذا تفعل البلديات؟",
+       "opts": [
+        "كتشري المحلات",
+        "كتسمح باستعمال مؤقت",
+        "كتفرض غرامات"
+       ],
+       "a": 1,
+       "why": "„ermöglichen Zwischennutzungen“ يعني استعمال مؤقت.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-6",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "7. كيف تقيّم الاستعمال المؤقت؟",
+       "opts": [
+        "حل نهائي",
+        "بلا فايدة",
+        "حل مؤقت ماشي حل نهائي"
+       ],
+       "a": 2,
+       "why": "„Zwischennutzung ist ein Pflaster, keine Lösung“ يعني حل مؤقت.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-7",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "8. ماذا تقول عن شوارع التسوق البحتة؟",
+       "opts": [
+        "ما عندهاش مستقبل",
+        "مازال عندها مستقبل",
+        "كتنمو"
+       ],
+       "a": 0,
+       "why": "„Reine Einkaufsstraßen haben keine Zukunft“ يعني ما عندهاش مستقبل.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-8",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "9. ما البديل الذي تقترحه؟",
+       "opts": [
+        "سكن وإدارات ومدارس فالطابق الأرضي",
+        "محلات أكبر",
+        "مواقف سيارات"
+       ],
+       "a": 0,
+       "why": "„Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen“ يعني سكن وإدارات ومدارس وأطباء.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-9",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "10. هل تتوقع تعافياً سريعاً؟",
+       "opts": [
+        "نعم",
+        "فستنة واحدة",
+        "لا"
+       ],
+       "a": 2,
+       "why": "„Eine schnelle Erholung erwarte ich nicht“ يعني ما كيتوقعش تعافي سريع.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-3-hoeren-t2-10",
+       "say": "Interviewerin: Frau Konrad, Sie beraten Kommunen zum Leerstand in Innenstädten. Was ist in den letzten Jahren passiert? — Konrad: Der Anteil des Onlinehandels ist deutlich gestiegen, und die Zahl der Geschäfte in den Innenstädten ist gesunken. Besonders betroffen sind kleinere Städte, weil dort die Frequenz fehlt. — Und die Mieten? — Paradoxerweise steigen sie weiter. Eigentümer warten auf Investoren und lassen lieber leer, als billiger zu vermieten. — Was tun die Kommunen? — Viele ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen für ein Jahr, manchmal mietfrei. — Reicht das? — Nein. Zwischennutzung ist ein Pflaster, keine Lösung. Reine Einkaufsstraßen haben keine Zukunft. Wir brauchen Wohnungen im Erdgeschoss, Ämter, Schulen, Ärztinnen — also Gründe, in die Innenstadt zu gehen, nicht nur zu kaufen. — Und wer soll das bezahlen? — Die Kommunen allein können es nicht. Es braucht eine Mischung aus Förderung und klaren Regeln für Eigentümer, die leer stehen lassen. — Was empfehlen Sie konkret? — Drei Dinge: Leerstand melden und veröffentlichen, Zwischennutzung erleichtern, und Erdgeschosse für Wohnen öffnen. Eine schnelle Erholung erwarte ich nicht."
+      },
+      {
+       "q": "1. ما الفرق الذي يبدأ به المحاضر؟",
+       "opts": [
+        "الموسيقى كتضر دائماً",
+        "الموسيقى كتستدعي ذكريات وكتعاون فالتعلم",
+        "الموسيقى ما كتأثرش"
+       ],
+       "a": 1,
+       "why": "„Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen“ يعني جوج وظائف.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-1",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "2. ما المعروف أصلاً؟",
+       "opts": [
+        "الموسيقى كتحسن الحفظ",
+        "الأغاني كترجع صور قديمة",
+        "الموسيقى كتنقص التركيز"
+       ],
+       "a": 1,
+       "why": "„Ein Lied aus der Jugend weckt Bilder“ يعني الأغاني كترجع الذكريات.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-2",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "3. ما المختلف عليه؟",
+       "opts": [
+        "واش الموسيقى موجودة",
+        "واش الموسيقى كتسمع",
+        "واش الموسيقى كتعاون فالتعلم"
+       ],
+       "a": 2,
+       "why": "„Das zweite ist umstritten“ يعني الجزء الثاني (التعلم) مختلف عليه.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-3",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "4. متى كيتعلمو الناس أحسن؟",
+       "opts": [
+        "موسيقى قوية",
+        "موسيقى فيها كلام",
+        "موسيقى هادية بلا كلام"
+       ],
+       "a": 2,
+       "why": "„wenn die Musik leise ist und keine Sprache enthält“ يعني هادية وبلا كلام.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-4",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "5. لماذا الضو القوي كيضر؟",
+       "opts": [
+        "لأن الدماغ كيعالج اللغة وكتنافس الحفظ",
+        "لأن الموسيقى كتعب",
+        "لأن الصوت عالي"
+       ],
+       "a": 0,
+       "why": "„weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert“ يعني منافسة.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-5",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "6. ماذا يقول عن السماع قبل التعلم؟",
+       "opts": [
+        "كتتذكر المحتوى",
+        "كتتذكر المزاج ماشي المحتوى",
+        "ما كتأثرش"
+       ],
+       "a": 1,
+       "why": "„erinnert sich später besser an die Stimmung, aber nicht an den Inhalt“ يعني المزاج ماشي المحتوى.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-6",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "7. ما الخطر الرابع الذي يذكره؟",
+       "opts": [
+        "الموسيقى كتضعف السمع",
+        "الموسيقى كتقوي ذكريات غالطة",
+        "الموسيقى كتنقص الذكاء"
+       ],
+       "a": 1,
+       "why": "„Musik kann auch falsche Erinnerungen verstärken“ يعني كتقوي ذكريات غالطة.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-7",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "8. ماذا ينصح عند المراجعة؟",
+       "opts": [
+        "موسيقى هادية بلا كلام",
+        "بلا موسيقى",
+        "موسيقى قوية"
+       ],
+       "a": 0,
+       "why": "„leise Musik ohne Text beim Wiederholen“ يعني هادية بلا كلام.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-8",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "9. ماذا ينصح عند الحفظ؟",
+       "opts": [
+        "الموسيقى",
+        "السكوت",
+        "الكلام"
+       ],
+       "a": 1,
+       "why": "„Stille beim Einprägen“ يعني السكوت عند الحفظ.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-9",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      },
+      {
+       "q": "10. ما الخلاصة العملية؟",
+       "opts": [
+        "بلا موسيقى منين كتحتاج الدقة",
+        "الموسيقى دايماً",
+        "الموسيقى غير للترفيه"
+       ],
+       "a": 0,
+       "why": "„keine Musik, wenn es auf Genauigkeit ankommt“ يعني بلا موسيقى فالدقة.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-3-hoeren-t3-10",
+       "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schriftlicher Ausdruck",
+     "minutes": 70,
+     "type": "write",
+     "points": 48,
+     "teile": 1,
+     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً، وتناقش الجملتين المتناقضتين، وتقول موقفك.",
+     "tasks": [
+      {
+       "id": "c1-3-w1",
+       "teil": 1,
+       "teilTitle": "Aufgabe 1: Erörterung",
+       "points": 48,
+       "title": "Aufgabe 1: Prüfungen und künstliche Intelligenz",
+       "prompt": "اكتب مقالاً (350 كلمة على الأقل، 70 دقيقة) حول: «Sollten schriftliche Hausarbeiten abgeschafft werden, weil Textprogramme sie ohnehin schreiben können?». خذ بعين الاعتبار الجملتين: «Eine Prüfung, die man zu Hause schreibt, prüft niemanden.» و«Wer nur noch mündlich prüft, prüft die Nerven, nicht das Wissen.». ناقش الاثنين، وقل موقفك مع أمثلة.",
+       "model": "Betreff: Prüfen, wenn jeder schreiben lassen kann\n\nEinleitung: Seit Textprogramme Aufsätze in Sekunden produzieren, steht eine alte Prüfungsform zur Debatte. Die beiden Sätze markieren die Grenzen: Was zu Hause entsteht, ist nicht kontrollierbar; was nur mündlich geprüft wird, ist nicht vergleichbar.\n\nAnalyse: Der erste Satz ist schwer zu widerlegen. Eine Hausarbeit ohne Aufsicht prüft heute vor allem die Fähigkeit, eine Aufgabe zu delegieren. Man kann das beklagen oder einpreisen — ignorieren kann man es nicht. Der zweite Satz nennt den Preis der naheliegenden Lösung: Mündliche Prüfungen hängen von Tagesform, Sympathie und der Laune der Prüfer ab; wer unter Prüfungsangst leidet, wird schlechter bewertet als jemand mit gleichem Wissen.\n\nDifferenzierung: Beide Formen messen etwas anderes, und das ist ihr Nutzen. Eine schriftliche Arbeit zeigt, wie jemand ein Argument über zehn Seiten trägt. Eine mündliche Prüfung zeigt, wie jemand in einem Gespräch denkt. Wer eine der beiden abschafft, verliert die Hälfte der Information.\n\nEigene Position: Ich würde die Hausarbeit nicht abschaffen, sondern ergänzen: ein kurzes Gespräch über den eingereichten Text, in dem nachgefragt wird. Das kostet Zeit, aber es prüft genau die Stelle, an der Programme nicht helfen können — das Verstehen des eigenen Textes.\n\nSchluss: Nicht die Form ist das Problem, sondern die fehlende Nachfrage. Wer nachfragt, braucht keine Verbote.",
+       "redemittel": [
+        "Einleitung: …",
+        "Die beiden Sätze markieren …",
+        "Der erste Satz ist schwer zu widerlegen.",
+        "Der zweite Satz nennt den Preis …",
+        "Beide Formen messen etwas anderes.",
+        "Ich würde … nicht abschaffen, sondern …",
+        "Schluss: …"
+       ]
+      },
+      {
+       "id": "c1-3-w2",
+       "teil": 2,
+       "teilTitle": "Aufgabe 2: Erörterung",
+       "points": 48,
+       "title": "Aufgabe 2: Innenstädte",
+       "prompt": "اكتب مقالاً (350 كلمة على الأقل) حول: «Sollten Kommunen leer stehende Geschäfte kaufen, um sie in Wohnungen umzuwandeln?». خذ بعين الاعتبار الجملتين: «Der Markt regelt das nicht, sonst stünde nichts leer.» و«Mit Steuergeld spekulieren ist keine Stadtplanung.». ناقش، وقل موقفك.",
+       "model": "Betreff: Leerstand als kommunale Aufgabe\n\nEinleitung: In vielen Innenstädten stehen Erdgeschosse leer, während Wohnungen fehlen. Der Vorschlag, dass Kommunen diese Flächen kaufen, berührt zwei heilige Grenzen: den Markt und das Steuergeld.\n\nAnalyse: Der erste Satz hat empirisch recht. Seit Jahren warten Eigentümer auf Investoren, und der Leerstand wächst — ein Markt, der funktionieren würde, hätte diesen Zustand längst beendet. Der zweite Satz nennt das Risiko: Kommunen kaufen zum Höchstpreis und verkaufen später zum niedrigeren, weil sie nicht spekulieren dürfen.\n\nDifferenzierung: Beide Sätze sind richtig, und beide führen nicht zum gleichen Schluss. Ein Kauf ist nicht automatisch Spekulation; er kann eine Investition sein, wenn er an Bedingungen geknüpft ist — Dauerwohnen, bezahlbare Mieten, keine Weiterveräußerung in zehn Jahren. Ohne diese Bedingungen wird aus Stadtplanung tatsächlich ein Geschäft.\n\nEigene Position: Ich würde nicht kaufen, sondern tauschen: Wer ein leer stehendes Erdgeschoss zehn Jahre für Wohnen öffnet, bekommt einen Nachlass bei der Grundsteuer. Das kostet weniger als ein Kauf und trifft die Eigentümer, die auf Zeit spielen.\n\nSchluss: Der Markt regelt es nicht, und der Staat soll nicht spekulieren. Zwischen beidem liegt eine Regel, die beides vermeidet.",
+       "redemittel": [
+        "Einleitung: …",
+        "Der erste Satz hat empirisch recht.",
+        "Der zweite Satz nennt das Risiko: …",
+        "Beide Sätze sind richtig, und beide …",
+        "Ich würde nicht …, sondern …",
+        "Schluss: …"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Mündlicher Ausdruck",
+     "minutes": 16,
+     "type": "speak",
+     "points": 48,
+     "teile": 2,
+     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. Teil 1A: عرض. Teil 1B: تلخيص وأسئلة. Teil 2: مناقشة اقتباس.",
+     "tasks": [
+      {
+       "id": "c1-3-s1a",
+       "teil": 1,
+       "teilTitle": "Teil 1A: Präsentation",
+       "points": 6,
+       "title": "Teil 1A: Präsentation — Musik und Konzentration",
+       "prompt": "قدّم عرضاً (3 دقائق) عن «Musik beim Lernen: Hilfe oder Störung?». مقدمة، ثم الوضع الحالي بالأبحاث، ثم مزايا، ثم حدود، ثم خاتمة وموقفك.",
+       "model": "Ich möchte über Musik beim Lernen sprechen. Zuerst eine Frage: Wie viele von Ihnen lernen mit Musik? Ich werde zuerst die Forschung darstellen, dann die Grenzen, und am Ende meine Position erklären. Die Forschung ist klarer, als man denkt: Leise Musik ohne Text hilft beim Wiederholen, laute Musik mit Text stört, weil das Gehirn die Sprache verarbeitet. Interessant ist auch, dass Musik vor dem Lernen die Stimmung verbessert, aber nicht den Inhalt. Die Grenze liegt dort, wo Genauigkeit gefragt ist: Beim Einprägen von Fakten ist Stille besser. Mein Fazit: Musik ist kein Werkzeug, sondern eine Bedingung — sie hilft, wenn sie leise bleibt und keine Sprache enthält.",
+       "redemittel": [
+        "Ich möchte über … sprechen.",
+        "Zuerst eine Frage: …",
+        "Ich werde zuerst … darstellen, dann …",
+        "Die Forschung ist klarer, als man denkt.",
+        "Die Grenze liegt dort, wo …",
+        "Mein Fazit: …"
+       ]
+      },
+      {
+       "id": "c1-3-s1b",
+       "teil": 1,
+       "teilTitle": "Teil 1B: Zusammenfassung und Fragen",
+       "points": 4,
+       "title": "Teil 1B: لخّص عرض الشريك واسأل",
+       "prompt": "لخّص عرض الشريك في جملتين، ثم اطرح سؤالين: على المضمون وعلى الموقف.",
+       "model": "Du hast über die Innenstädte gesprochen und drei Punkte genannt: Leerstand, steigende Mieten und die Idee der Zwischennutzung. Habe ich das richtig verstanden? — Zwei Fragen: Erstens, wer bezahlt die Zwischennutzung, die Kommune oder die Eigentümer? Zweitens, würdest du Erdgeschosse lieber für Wohnen oder für Handel öffnen?",
+       "redemittel": [
+        "Du hast über … gesprochen und … genannt.",
+        "Habe ich das richtig verstanden?",
+        "Zwei Fragen: Erstens … zweitens …",
+        "Wer bezahlt …?",
+        "Würdest du … lieber …?"
+       ]
+      },
+      {
+       "id": "c1-3-s2",
+       "teil": 2,
+       "teilTitle": "Teil 2: Diskussion — Zitat",
+       "points": 6,
+       "title": "Teil 2: نقاش — اقتباس",
+       "prompt": "ناقش الاقتباس: «Wer prüfen will, muss wissen, was er prüfen will — und das weiß niemand, der nur nach Punkten fragt.» قدّم رأيك، دافع عنه، وردّ على اعتراض.",
+       "model": "Das Zitat behauptet, dass Prüfungen oft etwas anderes messen, als sie zu messen glauben. Ich stimme zu: Wer nur Punkte zählt, misst die Fähigkeit, Punkte zu sammeln. Der zweite Teil ist strenger: «das weiß niemand» ist zu absolut. Viele Lehrende wissen genau, was sie prüfen wollen — sie haben nur keine Form, die es zeigt. Man könnte einwenden, dass Noten Vergleichbarkeit schaffen und Vergleichbarkeit wichtiger ist als Genauigkeit. Das ist ein gutes Argument, aber es erklärt nicht, warum dieselbe Person in zwei Fächern mit gleichem Wissen unterschiedliche Noten bekommt.",
+       "redemittel": [
+        "Das Zitat behauptet, dass …",
+        "Ich stimme zu: …",
+        "Der zweite Teil ist strenger: …",
+        "Man könnte einwenden, dass …",
+        "Das ist ein gutes Argument, aber …"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "notice": "نماذجنا مبنية على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقاط)، ولكنها ليست امتحانات telc وليست مواد telc. كل الأسئلة من كتابتنا. تُحتسب النقاط على الأجزاء الموضوعية (Hören و Lesen)، أما الكتابة والمحادثة فتُقارنان بنموذج جواب."
