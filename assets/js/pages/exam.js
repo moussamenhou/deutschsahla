@@ -22,6 +22,42 @@ const titleHtml=t=>{
 };
 const dateHtml=d=>`<bdi class="nb">${esc(String(d||''))}</bdi>`;
 
+/* ---- the part intro: layers, not one string -------------------------------
+   The defect this replaces: the intro was one interpolated string, so the Arabic
+   instruction and the German source text shared a single paragraph and a single
+   direction. The paragraph took the Arabic direction and centred every line, so
+   every line started at a different x and the German had no left edge to read
+   from; a gap marker sat inside a word with no space around it, and the base text
+   ran into the next sentence.
+   A part's intro is now either a plain Arabic string, or a list of segments:
+     {ar:'…'}                         the instruction: its own paragraph, its own colour
+     {src:[{kind:'p',text:'…'}]}      the German: its own sheet, LTR, left aligned, Latin
+     {src:[{kind:'sections',items:[{k:'A',text:'…'}]}]}   labelled sections, one per line
+     {src:[{kind:'items',items:['…']}]}                    numbered sentences under the text
+   A gap arrives as {{1}} and is drawn as a numbered blank with space around it, so a
+   gap can never read as a glyph the font is missing. The minutes are the fourth
+   layer and their own line, which is why the separator dot can no longer lead one. */
+const gapChip=n=>`<span class="gm">${esc(String(n))}</span>`;
+const deRun=s=>esc(String(s||'')).replace(/\{\{(\d+)\}\}/g,(m,n)=>gapChip(n));
+const arRun=s=>mix(esc(String(s||''))).replace(/\u25a2\s*(\d+)/g,(m,n)=>gapChip(n));
+const introSegments=p=>{const raw=p&&p.intro;return Array.isArray(raw)?raw:(raw?[{ar:String(raw)}]:[]);};
+const introHasSource=p=>introSegments(p).some(s=>s&&Array.isArray(s.src)&&s.src.length);
+function introBlock(b){
+  if(!b)return '';
+  if(b.kind==='items')return `<ol class="ex-src-items">${(b.items||[]).map(t=>`<li>${deRun(t)}</li>`).join('')}</ol>`;
+  if(b.kind==='sections')return `<div class="ex-src-secs">${(b.items||[]).map(x=>`<p class="ex-src-sec"><span class="k">${esc(x.k||'')}</span>${deRun(x.text)}</p>`).join('')}</div>`;
+  return `<p class="ex-src-p">${deRun(b.text)}</p>`;
+}
+function introHtml(p){
+  let h='<div class="ex-intro">';
+  for(const s of introSegments(p)){
+    if(s&&Array.isArray(s.src)&&s.src.length)h+=`<div class="ex-src" dir="ltr" lang="de">${s.src.map(introBlock).join('')}</div>`;
+    else if(s&&s.ar)h+=`<p class="ex-intro-ar">${arRun(s.ar)}</p>`;
+  }
+  if(p&&p.minutes)h+=`<p class="ex-intro-meta"><span class="sep" aria-hidden="true">·</span>\u00a0${arNP(p.minutes,'minute')}\u00a0لهذا\u00a0الجزء</p>`;
+  return h+'</div>';
+}
+
 const key=id=>'almaniti.exam.'+id;
 const loadRun=id=>{try{return JSON.parse(sessionStorage.getItem(key(id))||'null')}catch(e){return null}};
 const saveRun=(id,v)=>{try{sessionStorage.setItem(key(id),JSON.stringify(v))}catch(e){}};
@@ -273,7 +309,7 @@ function mountExam(el,ex,run){
     pbar.style.width=Math.round((cur+1)/ex.parts.length*100)+'%';
     prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     let h=`<div class="card card-pad" style="margin-top:var(--sp-5)"><div class="row-between"><div class="h4">${esc(partLabel(p.id))}</div>${p.points?`<span class="chip chip-gold">${p.points} ${arN(p.points,'point')}</span>`:''}</div>
-      <p class="small" style="margin:.3rem 0 .6rem">${mix(esc(p.intro||''))}${p.minutes?` · ${arNP(p.minutes,'minute')} لهذا الجزء`:''}</p>
+      ${introHtml(p)}
       ${(p.offers&&p.offers.length&&!p.offersByTeil)?`<div class="ex-offers" aria-label="الإعلانات">${p.offers.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:''}`;
     if(isLocked){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">انتهى وقت هذا الجزء، وأُقفل. ما سجّلته فيه محفوظ، والباقي بلا جواب.</div>`;
@@ -285,7 +321,7 @@ function mountExam(el,ex,run){
         const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold-text)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>${(()=>{const b=boardOf(p,q.teil);return (p.offersByTeil&&b.length)?`<div class="ex-offers" aria-label="الإعلانات">${b.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:'';})()}`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
-          <div class="ex-q">${mix(esc(q.q))}</div>
+          <div class="ex-q">${arRun(q.q)}</div>
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
           ${(()=>{
             /* when the answers are references into a list of advertisements, the option is
@@ -485,7 +521,7 @@ export async function examResult(id){
           return `<div class="wrong-row">
           <div class="wr-head"><span class="wr-part">${esc(partLabel(w.part))}${w.teil?' · Teil '+esc(String(w.teil)):''}</span><span class="wr-n">سؤال ${w.item}</span></div>
           ${qq&&qq.text?`<div class="wr-tx">${mix(esc(clip(qq.text,260)))}</div>`:''}
-          ${qq&&!qq.text&&pp&&pp.intro&&pp.intro.length>300?`<details class="wr-src"><summary class="tiny">النص الكامل للجزء</summary><div class="wr-tx">${mix(esc(pp.intro))}</div></details>`:''}
+          ${qq&&!qq.text&&pp&&introHasSource(pp)?`<details class="wr-src"><summary class="tiny">النص الكامل للجزء</summary><div class="wr-tx">${introHtml(pp)}</div></details>`:''}
           ${qq&&qq.q?`<div class="wr-q">${mix(esc(clip(String(qq.q).replace(/^Teil \d+ · /,''),220)))}</div>`:''}
           <div class="wr-a"><span class="wr-lab">جاوبت</span><span class="wr-bad">${w.chosenText?esc(w.chosenText):'بلا جواب'}</span></div>
           <div class="wr-a"><span class="wr-lab">والصحيح</span><span class="wr-good">${esc(w.correctText||'')}</span></div>
@@ -534,7 +570,7 @@ export async function examResult(id){
           const mine=q.gap?answerText(q,a):(a===undefined?undefined:q.opts[a]);
           const right=q.gap?q.gap.answer:q.opts[q.a];
           return `<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2)">
-            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${mix(esc(q.q))}</div>
+            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${arRun(q.q)}</div>
             <div class="tiny" style="margin-top:.2rem">جوابك: <b style="color:${ok?'var(--ok)':'var(--err)'}">${(mine===undefined||mine===null||mine==='')?'بلا جواب':esc(mine)}</b>
             ${ok?'':' · الصحيح: <b style="color:var(--ok)">'+esc(right)+'</b>'}</div>
             ${q.why?`<div class="tiny">${mix(esc(q.why))}</div>`:''}

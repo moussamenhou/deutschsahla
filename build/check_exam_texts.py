@@ -59,9 +59,35 @@ def offers_text(part):
     return ' '.join(str(o.get('de') or '') for o in boards)
 
 
+def intro_text(part):
+    """A part intro as one string: the Arabic instruction plus every German block.
+
+    The intro stopped being one string when the German left the Arabic paragraph
+    (build/intro_blocks.py): it is now a list of layers, {ar:…} and {src:[…]}. Every
+    reader that wants its words goes through here, so the passage a Teil leans on is
+    still found."""
+    intro = part.get('intro')
+    if not isinstance(intro, list):
+        return str(intro or '')
+    out = []
+    for seg in intro:
+        if not isinstance(seg, dict):
+            continue
+        if seg.get('ar'):
+            out.append(str(seg['ar']))
+        for b in seg.get('src') or []:
+            kind = b.get('kind')
+            if kind in ('sections', 'items'):
+                out += [str(x.get('text') or x) if isinstance(x, dict) else str(x)
+                        for x in b.get('items') or []]
+            else:
+                out.append(str(b.get('text') or ''))
+    return ' '.join(out)
+
+
 def shared_passage(part, teil, q):
     """The text a question of this Teil may lean on, or ''."""
-    intro = str(part.get('intro') or '')
+    intro = intro_text(part)
     if len(words(intro)) >= PASSAGE_MIN_WORDS:
         return intro
     for other in part.get('questions') or []:
@@ -93,7 +119,7 @@ def check_exam(exam, verbose=False):
                     and str(exam.get('level') or '').lower() != 'a1'):
                 own_texts = {str(o.get('text')).strip() for o in (part.get('questions') or [])
                              if o.get('teil') == 2 and str(o.get('text') or '').strip()}
-                intro_passage = len(words(part.get('intro'))) >= PASSAGE_MIN_WORDS
+                intro_passage = len(words(intro_text(part))) >= PASSAGE_MIN_WORDS
                 if len(own_texts) > 1 and not intro_passage:
                     fails.append((exam['id'], part['id'], i, q.get('id'),
                                   'Teil 2 carries %d different texts, not one passage for the group' % len(own_texts)))

@@ -2033,7 +2033,22 @@
      "minutes": 30,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار a أو b أو c. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). الجزء 3: خمسة مواقف وثمانية إعلانات من a حتى h، وواحد من المواقف ليس له إعلان مناسب فتككتب X.\n\nنص الجزء 2، مقتبس ومبسّط من مقالة «Brezel» في ويكيبيديا الألمانية، رخصة CC BY-SA 4.0:\n«Die Brezel ist ein Gebäck aus Teig. Sie hat die Form einer Schleife. In Bayern sagt man «Breze». Die Brezel kommt aus dem Mittelalter und ist in Deutschland, Österreich und der Schweiz bekannt. In vielen Bäckereien ist die Brezel ein Symbol. Man isst sie zum Frühstück oder als Snack. Es gibt sie mit Salz oder süß.»",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار a أو b أو c. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). الجزء 3: خمسة مواقف وثمانية إعلانات من a حتى h، وواحد من المواقف ليس له إعلان مناسب فتككتب X."
+      },
+      {
+       "ar": "نص الجزء 2، مقتبس ومبسّط من مقالة «Brezel» في ويكيبيديا الألمانية، رخصة CC BY-SA 4.0:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Die Brezel ist ein Gebäck aus Teig. Sie hat die Form einer Schleife. In Bayern sagt man «Breze». Die Brezel kommt aus dem Mittelalter und ist in Deutschland, Österreich und der Schweiz bekannt. In vielen Bäckereien ist die Brezel ein Symbol. Man isst sie zum Frühstück oder als Snack. Es gibt sie mit Salz oder süß."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -2768,7 +2783,22 @@
      "type": "mcq",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار من ثلاثة. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). النص: «Hallo, ich heiße Amir und wohne mit meiner Familie in einer kleinen Wohnung mit zwei Zimmern in der Nähe vom Bahnhof. Meine Frau arbeitet auch, sie ist Krankenschwester. Die Kinder gehen zu Fuß zur Schule, sie ist nur fünf Minuten entfernt. Wir haben kein Auto, wir fahren mit dem Bus. Am Wochenende gehen wir zusammen in den Park.» الجزء 3: خمسة مواقف وأربعة إعلانات، وواحد من المواقف ليس له إعلان مناسب.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات وإعلانات قصيرة، تختار من ثلاثة. الجزء 2: نص واحد وخمس جمل، تقول هل هي صحيحة (+) أم خاطئة (–). النص:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Hallo, ich heiße Amir und wohne mit meiner Familie in einer kleinen Wohnung mit zwei Zimmern in der Nähe vom Bahnhof. Meine Frau arbeitet auch, sie ist Krankenschwester. Die Kinder gehen zu Fuß zur Schule, sie ist nur fünf Minuten entfernt. Wir haben kein Auto, wir fahren mit dem Bus. Am Wochenende gehen wir zusammen in den Park."
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 3: خمسة مواقف وأربعة إعلانات، وواحد من المواقف ليس له إعلان مناسب."
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -3483,7 +3513,22 @@
      "type": "mcq",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات قصيرة. الجزء 2: نص واحد وخمس جمل، صحيحة (+) أم خاطئة (–). النص: «Hallo, ich heiße Samira und arbeite als Kellnerin in einem Restaurant in der Innenstadt. Ich lerne seit einem Jahr Deutsch, weil ich später in einem Büro arbeiten möchte. Ich wohne allein in einem kleinen Zimmer, meine Familie lebt in Marokko. Am Sonntag gehe ich mit Freundinnen in den Park oder wir kochen zusammen.» الجزء 3: خمسة مواقف وأربعة إعلانات، وواحد من المواقف ليس له إعلان مناسب.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس معلومات قصيرة. الجزء 2: نص واحد وخمس جمل، صحيحة (+) أم خاطئة (–). النص:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Hallo, ich heiße Samira und arbeite als Kellnerin in einem Restaurant in der Innenstadt. Ich lerne seit einem Jahr Deutsch, weil ich später in einem Büro arbeiten möchte. Ich wohne allein in einem kleinen Zimmer, meine Familie lebt in Marokko. Am Sonntag gehe ich mit Freundinnen in den Park oder wir kochen zusammen."
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 3: خمسة مواقف وأربعة إعلانات، وواحد من المواقف ليس له إعلان مناسب."
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -7579,7 +7624,19 @@
      "minutes": 55,
      "points": 75,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة، هنا 55 + 35. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط لكل واحد: Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10: ⁦Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft.⁩",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. في telc لديك 90 دقيقة للقراءة والقواعد معاً بدون راحة، هنا 55 + 35. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط لكل واحد: Detailverstehen — اقرأ هذا المقال (بالألمانية) ثم أجب عن الأسئلة من 6 حتى 10:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Homeoffice ist für viele Beschäftigte selbstverständlich geworden. Eine Umfrage unter 2000 Angestellten zeigt: 68 Prozent möchten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Unternehmen sind zurückhaltender. Zwar berichten viele Firmen von zufriedeneren Mitarbeitern, doch fast die Hälfte klagt über Schwierigkeiten, neue Kollegen einzuarbeiten. Besonders jüngere Beschäftigte leiden darunter: Wer neu im Beruf ist, lernt im Büro schneller, weil Fragen nebenbei beantwortet werden. Die Autoren der Studie empfehlen deshalb eine Mischung aus zwei Tagen Homeoffice und drei Tagen Büro. Entscheidend sei dabei nicht die Zahl der Tage, sondern klare Regeln für die Erreichbarkeit. Wer nach 18 Uhr noch E-Mails beantwortet, so die Warnung, verschiebe die Grenze zwischen Arbeit und Freizeit dauerhaft."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -8111,7 +8168,19 @@
      "minutes": 35,
      "points": 30,
      "teile": 2,
-     "intro": "الجزء 1: 10 أسئلة قواعد، 10 نقاط، 1.5 لكل سؤال. الجزء 2: رسالة فيها 10 فراغات، اختار الكلمة المناسبة لكل فراغ، 10 نقاط. الرسالة: «Sehr geehrte Frau Berger, am 3. Mai habe ich bei Ihnen den Online-Kurs Deutsch im Beruf gebucht. Leider، 1 … der Kurs nicht wie beschrieben. Die Lernplattform war an drei Abenden nicht، 2 …, und die Tutorin hat auf meine Fragen erst nach einer Woche، 3 …. Außerdem، 4 … die versprochenen Materialien, obwohl sie in der Anzeige ausdrücklich genannt، 5 …. Ich habe den Kurs، 6 … der zweiten Woche abgebrochen. Da die Leistung nicht erbracht wurde,، 7 … ich den Vertrag hiermit und bitte um Rückzahlung der Gebühr.، 8 … Sie mir bitte bis Ende des Monats schriftlich bestätigen, dass der Vertrag aufgehoben ist. Andernfalls، 9 … ich mich an die Verbraucherzentrale wenden. Ich، 10 … Ihnen für eine schnelle Antwort. Mit freundlichen Grüßen, Yara Benali»",
+     "intro": [
+      {
+       "ar": "الجزء 1: 10 أسئلة قواعد، 10 نقاط، 1.5 لكل سؤال. الجزء 2: رسالة فيها 10 فراغات، اختار الكلمة المناسبة لكل فراغ، 10 نقاط. الرسالة:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Sehr geehrte Frau Berger, am 3. Mai habe ich bei Ihnen den Online-Kurs Deutsch im Beruf gebucht. Leider {{1}} der Kurs nicht wie beschrieben. Die Lernplattform war an drei Abenden nicht {{2}}, und die Tutorin hat auf meine Fragen erst nach einer Woche {{3}}. Außerdem {{4}} die versprochenen Materialien, obwohl sie in der Anzeige ausdrücklich genannt {{5}}. Ich habe den Kurs {{6}} der zweiten Woche abgebrochen. Da die Leistung nicht erbracht wurde, {{7}} ich den Vertrag hiermit und bitte um Rückzahlung der Gebühr. {{8}} Sie mir bitte bis Ende des Monats schriftlich bestätigen, dass der Vertrag aufgehoben ist. Andernfalls {{9}} ich mich an die Verbraucherzentrale wenden. Ich {{10}} Ihnen für eine schnelle Antwort. Mit freundlichen Grüßen, Yara Benali"
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Grammatik — السؤال 1: «Wenn ich mehr Zeit ___, würde ich den Kurs machen.»",
@@ -8847,7 +8916,19 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة: اقرأ هذا المقال ثم أجب من 6 حتى 10. الجزء 3، 10 أسئلة، 2.5 نقطة لكل واحد: 10 حالات و4 عروض، اختر الحرف المناسب. — المقال: «Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange.»",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة: اقرأ هذا المقال ثم أجب من 6 حتى 10. الجزء 3، 10 أسئلة، 2.5 نقطة لكل واحد: 10 حالات و4 عروض، اختر الحرف المناسب."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Ehrenamt zwischen Nutzen und Zeitmangel. Eine Studie der Universität Bremen hat 1200 junge Menschen zwischen 18 und 30 Jahren befragt, die sich in Vereinen, Nachbarschaftsprojekten oder Sportclubs engagieren. Das Ergebnis überrascht: Nur wenige nennen Idealismus als einzigen Grund. Viele erhoffen sich einen Vorteil beim Berufseinstieg, weil Erfahrungen im Ehrenamt im Lebenslauf gut aussehen. Die Zahl der Freiwilligen ist seit zehn Jahren stabil, doch die Dauer der Einsätze sinkt: Statt fester Aufgaben über Jahre übernehmen viele nur noch einzelne Wochenendprojekte. Als größtes Hindernis nennen die Befragten fehlende Zeit neben Ausbildung und Beruf, nicht das Interesse der Vereine. Die Autorinnen empfehlen deshalb kurze, klar begrenzte Einsätze, die sich planen lassen. Anerkennung ist wichtig, aber selten der einzige Grund: Wer nur gelobt, aber nie gefragt wird, bleibt nicht lange."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -10063,7 +10144,19 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة: اقرأ هذا المقال ثم أجب من 6 حتى 10. الجزء 3، 10 أسئلة، 2.5 نقطة لكل واحد: 10 حالات و4 عروض، اختر الحرف. — المقال: «Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos.»",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 20 سؤالاً، 75 نقطة. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة: اقرأ هذا المقال ثم أجب من 6 حتى 10. الجزء 3، 10 أسئلة، 2.5 نقطة لكل واحد: 10 حالات و4 عروض، اختر الحرف."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Rad statt Auto: Warum Städte umdenken. In vielen deutschen Städten steigen mehr Menschen aufs Rad als noch vor zehn Jahren. Die Gründe sind praktisch: Parkplätze sind teuer und knapp, und in dichten Vierteln ist das Auto oft langsamer als das Fahrrad. Der Vergleich mit Kopenhagen zeigt: Gute Radwege verändern das Verhalten stärker als Appelle. Wo breite, getrennte Wege existieren, fahren auch ältere Menschen und Familien mit Kindern. In vielen Städten sind aber unsichere Kreuzungen das größte Problem: Wer täglich zur Arbeit fährt, kennt die Stellen, an denen es eng wird. Die Autoren einer neuen Studie empfehlen deshalb, zuerst die Wege sicher zu machen und erst danach für das Rad zu werben. Auch finanziell lohnt sich das: Radverkehr ist billiger als neue Straßen für Autos."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -12689,7 +12782,62 @@
      "type": "mcq",
      "points": 48,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة لكل واحد: Textrekonstruktion — 6 جمل تدخل مكانها في النص. النص: «Schlaf ist ein Thema, das lange nur die Medizin interessierte. ▢1 Die großen Erhebungen der letzten Jahre zeigen, dass Schlafmangel die Fehlerquote erhöht und die Stimmung senkt. ▢2 Wer zu wenig schläft, erinnert sich schlechter an das, was er gelernt hat. ▢3 Im Tiefschlaf werden die Eindrücke des Tages geordnet und gespeichert; fehlt diese Phase, bleibt Gelerntes unverbunden. ▢4 Wer dauerhaft weniger als sechs Stunden schläft, reagiert langsamer und wird krankheitsanfälliger — der Nutzen des kurzen Schlafs verschwindet. ▢5 Und das ist die eigentliche Nachricht: Schlaf lässt sich nicht durch Willen ersetzen. ▢6» الجزء 2، 6 أسئلة، 2 نقطة لكل واحد: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. النص: «A) Wer heute ein Studium beginnt, hat oft eine klare Vorstellung vom Fach — ohne je eine Vorlesung besucht zu haben. B) Die Studienberatung kommt meist erst, wenn die Entscheidung gefallen ist; dann geht es um Schadensbegrenzung. C) Besonders hoch ist die Abbruchquote in den Ingenieurwissenschaften: Dort bricht fast jeder Dritte ab. D) Ein Praktikum zeigt schneller als jede Broschüre, ob der Alltag zum eigenen Bild passt. E) Die Hochschulen haben ihre Beratung ausgebaut, und sie betonen: Ein Abbruch ist kein Urteil über den Menschen.» الجزء 3، 12 سؤالاً، 2 نقطة لكل واحد: richtig / falsch / nicht im Text. النص: «Die Zahl der Studierenden ist in den vergangenen zehn Jahren deutlich gestiegen. Die Zahl der Lehrenden wuchs langsamer als die der Studierenden, und das Verhältnis hat sich dadurch verschlechtert. In einzelnen Fächern kommen mehr als fünfzig Studierende auf eine Lehrkraft. Befragt wurden Studierende an zwölf Hochschulen; nur eine Minderheit fühlt sich ausreichend betreut. Die Autorinnen empfehlen kleinere Seminare und mehr Tutorien und fordern eine bessere Finanzierung der Lehre. Die Ergebnisse gelten nur für Universitäten, nicht für Fachhochschulen.»",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة لكل واحد: Textrekonstruktion — 6 جمل تدخل مكانها في النص."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Schlaf ist ein Thema, das lange nur die Medizin interessierte. {{1}} Die großen Erhebungen der letzten Jahre zeigen, dass Schlafmangel die Fehlerquote erhöht und die Stimmung senkt. {{2}} Wer zu wenig schläft, erinnert sich schlechter an das, was er gelernt hat. {{3}} Im Tiefschlaf werden die Eindrücke des Tages geordnet und gespeichert; fehlt diese Phase, bleibt Gelerntes unverbunden. {{4}} Wer dauerhaft weniger als sechs Stunden schläft, reagiert langsamer und wird krankheitsanfälliger — der Nutzen des kurzen Schlafs verschwindet. {{5}} Und das ist die eigentliche Nachricht: Schlaf lässt sich nicht durch Willen ersetzen. {{6}}"
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 2، 6 أسئلة، 2 نقطة لكل واحد: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E."
+      },
+      {
+       "src": [
+        {
+         "kind": "sections",
+         "items": [
+          {
+           "k": "A",
+           "text": "Wer heute ein Studium beginnt, hat oft eine klare Vorstellung vom Fach — ohne je eine Vorlesung besucht zu haben."
+          },
+          {
+           "k": "B",
+           "text": "Die Studienberatung kommt meist erst, wenn die Entscheidung gefallen ist; dann geht es um Schadensbegrenzung."
+          },
+          {
+           "k": "C",
+           "text": "Besonders hoch ist die Abbruchquote in den Ingenieurwissenschaften: Dort bricht fast jeder Dritte ab."
+          },
+          {
+           "k": "D",
+           "text": "Ein Praktikum zeigt schneller als jede Broschüre, ob der Alltag zum eigenen Bild passt."
+          },
+          {
+           "k": "E",
+           "text": "Die Hochschulen haben ihre Beratung ausgebaut, und sie betonen: Ein Abbruch ist kein Urteil über den Menschen."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 3، 12 سؤالاً، 2 نقطة لكل واحد: richtig / falsch / nicht im Text."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Die Zahl der Studierenden ist in den vergangenen zehn Jahren deutlich gestiegen. Die Zahl der Lehrenden wuchs langsamer als die der Studierenden, und das Verhältnis hat sich dadurch verschlechtert. In einzelnen Fächern kommen mehr als fünfzig Studierende auf eine Lehrkraft. Befragt wurden Studierende an zwölf Hochschulen; nur eine Minderheit fühlt sich ausreichend betreut. Die Autorinnen empfehlen kleinere Seminare und mehr Tutorien und fordern eine bessere Finanzierung der Lehre. Die Ergebnisse gelten nur für Universitäten, nicht für Fachhochschulen."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — أي جملة تناسب المكان ▢1؟",
@@ -13054,7 +13202,19 @@
      "type": "mcq",
      "points": 22,
      "teile": 1,
-     "intro": "القواعد والمفردات: 22 فراغاً، 22 نقطة. اقرأ الرسالة أولاً ثم اختر الكلمة المناسبة لكل فراغ، 4 اختيارات. الرسالة: «Sehr geehrte Frau Professorin Neumann, vielen Dank für Ihre Rückmeldung ▢1 den Antrag. Ich ▢2 Ihnen für die schnelle Antwort. Leider muss ich Ihnen mitteilen, ▢3 mein Antrag abgelehnt wurde. Die Gründe ▢4 mir nicht nachvollziehbar. Ich habe die Unterlagen ▢5 eingereicht. ▢6 der Rücksprache mit meiner Betreuerin möchte ich den Antrag erneuern. Ich wäre Ihnen ▢7, wenn Sie den Fall erneut prüfen könnten. Bitte ▢8 Sie mir mit, welche Fristen gelten. Die Frist ▢9 Ende des Monats. Ich ▢10 mich auf Ihre Antwort. ▢11 meines Umzugs habe ich die Post nicht erhalten. Ich bin ▢12 davon ausgegangen, dass die Frist gilt. Sollte dies nicht ▢13, werde ich Einspruch einlegen. Ich bitte um eine ▢14 Bestätigung. Für Rückfragen stehe ich Ihnen gerne ▢15. Die Entscheidung ▢16 von der Kommission geprüft. Ich hoffe, dass sich die Angelegenheit ▢17 lässt. ▢18 ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die ▢19 entschuldigen. Bitte ▢20 Sie mir den Eingang der Unterlagen. Ich ▢21 Ihnen für Ihr Verständnis. Mit freundlichen ▢22»",
+     "intro": [
+      {
+       "ar": "القواعد والمفردات: 22 فراغاً، 22 نقطة. اقرأ الرسالة أولاً ثم اختر الكلمة المناسبة لكل فراغ، 4 اختيارات. الرسالة:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Sehr geehrte Frau Professorin Neumann, vielen Dank für Ihre Rückmeldung {{1}} den Antrag. Ich {{2}} Ihnen für die schnelle Antwort. Leider muss ich Ihnen mitteilen, {{3}} mein Antrag abgelehnt wurde. Die Gründe {{4}} mir nicht nachvollziehbar. Ich habe die Unterlagen {{5}} eingereicht. {{6}} der Rücksprache mit meiner Betreuerin möchte ich den Antrag erneuern. Ich wäre Ihnen {{7}}, wenn Sie den Fall erneut prüfen könnten. Bitte {{8}} Sie mir mit, welche Fristen gelten. Die Frist {{9}} Ende des Monats. Ich {{10}} mich auf Ihre Antwort. {{11}} meines Umzugs habe ich die Post nicht erhalten. Ich bin {{12}} davon ausgegangen, dass die Frist gilt. Sollte dies nicht {{13}}, werde ich Einspruch einlegen. Ich bitte um eine {{14}} Bestätigung. Für Rückfragen stehe ich Ihnen gerne {{15}}. Die Entscheidung {{16}} von der Kommission geprüft. Ich hoffe, dass sich die Angelegenheit {{17}} lässt. {{18}} ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die {{19}} entschuldigen. Bitte {{20}} Sie mir den Eingang der Unterlagen. Ich {{21}} Ihnen für Ihr Verständnis. Mit freundlichen {{22}}"
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — Rückmeldung ___ den Antrag",
@@ -14086,7 +14246,62 @@
      "type": "mcq",
      "points": 48,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة: Textrekonstruktion — 6 جمل تدخل مكانها. النص: «Prüfungen sind seit Jahrhunderten ein Ritual mit klaren Regeln. ▢1 Wer heute eine Hausarbeit schreibt, kann sie von einem Programm schreiben lassen. ▢2 Solche Aufgaben prüfen nicht mehr, was sie prüfen sollten. ▢3 Das ist der Kern der Debatte: Es geht nicht um Betrug, sondern um die Frage, was eine Prüfung überhaupt zeigt. ▢4 Der Vorschlag klingt einfach, hat aber einen Preis. ▢5 Das Problem verschiebt sich also, statt zu verschwinden. ▢6» الجزء 2، 6 أسئلة، 2 نقطة: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. النص: «A) Die Zahl der Studierenden mit Kind ist in den letzten Jahren gestiegen. B) Für sie sind verlässliche Zeiten wichtiger als Geld: Ein Seminar um acht Uhr ist mit Kindergarten kaum zu schaffen. C) Der Engpass sind die Plätze, nicht das Geld: Die Förderung reicht für ein Kind nicht aus, und Betreuungsplätze fehlen. D) Ein Teilzeitstudium ist rechtlich möglich, in der Praxis selten — es scheitert an Stundenplänen und Fristen. E) Die Hochschulen haben Beratungsstellen eingerichtet, doch viele Eltern erfahren erst spät davon.» الجزء 3، 12 سؤالاً، 2 نقطة: richtig / falsch / nicht im Text. النص: «Der Anteil des Onlinehandels ist in den vergangenen Jahren deutlich gestiegen. Die Zahl der Geschäfte in den Innenstädten ist dagegen gesunken. Besonders betroffen sind kleinere Städte. Paradoxerweise steigen die Mieten in den Innenstädten weiter, weil Eigentümer auf Investoren warten und lieber leer stehen lassen. Viele Kommunen ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen, oft mietfrei für ein Jahr. Befragt wurden 400 Kommunen. Reine Einkaufsstraßen haben nach Einschätzung der Autorinnen keine Zukunft; Wohnungen im Erdgeschoss, Ämter und Schulen gehören zu den vorgeschlagenen Lösungen. Eine schnelle Erholung erwarten die Autorinnen nicht.»",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة: Textrekonstruktion — 6 جمل تدخل مكانها."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Prüfungen sind seit Jahrhunderten ein Ritual mit klaren Regeln. {{1}} Wer heute eine Hausarbeit schreibt, kann sie von einem Programm schreiben lassen. {{2}} Solche Aufgaben prüfen nicht mehr, was sie prüfen sollten. {{3}} Das ist der Kern der Debatte: Es geht nicht um Betrug, sondern um die Frage, was eine Prüfung überhaupt zeigt. {{4}} Der Vorschlag klingt einfach, hat aber einen Preis. {{5}} Das Problem verschiebt sich also, statt zu verschwinden. {{6}}"
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 2، 6 أسئلة، 2 نقطة: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E."
+      },
+      {
+       "src": [
+        {
+         "kind": "sections",
+         "items": [
+          {
+           "k": "A",
+           "text": "Die Zahl der Studierenden mit Kind ist in den letzten Jahren gestiegen."
+          },
+          {
+           "k": "B",
+           "text": "Für sie sind verlässliche Zeiten wichtiger als Geld: Ein Seminar um acht Uhr ist mit Kindergarten kaum zu schaffen."
+          },
+          {
+           "k": "C",
+           "text": "Der Engpass sind die Plätze, nicht das Geld: Die Förderung reicht für ein Kind nicht aus, und Betreuungsplätze fehlen."
+          },
+          {
+           "k": "D",
+           "text": "Ein Teilzeitstudium ist rechtlich möglich, in der Praxis selten — es scheitert an Stundenplänen und Fristen."
+          },
+          {
+           "k": "E",
+           "text": "Die Hochschulen haben Beratungsstellen eingerichtet, doch viele Eltern erfahren erst spät davon."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "ar": "الجزء 3، 12 سؤالاً، 2 نقطة: richtig / falsch / nicht im Text."
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Der Anteil des Onlinehandels ist in den vergangenen Jahren deutlich gestiegen. Die Zahl der Geschäfte in den Innenstädten ist dagegen gesunken. Besonders betroffen sind kleinere Städte. Paradoxerweise steigen die Mieten in den Innenstädten weiter, weil Eigentümer auf Investoren warten und lieber leer stehen lassen. Viele Kommunen ermöglichen Zwischennutzungen: Ateliers, Handwerksläden, Bibliotheksfilialen, oft mietfrei für ein Jahr. Befragt wurden 400 Kommunen. Reine Einkaufsstraßen haben nach Einschätzung der Autorinnen keine Zukunft; Wohnungen im Erdgeschoss, Ämter und Schulen gehören zu den vorgeschlagenen Lösungen. Eine schnelle Erholung erwarten die Autorinnen nicht."
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — أي جملة تناسب المكان ▢1؟",
@@ -14451,7 +14666,19 @@
      "type": "mcq",
      "points": 22,
      "teile": 1,
-     "intro": "القواعد والمفردات: 22 فراغاً، 22 نقطة، 4 اختيارات لكل فراغ. الرسالة: «Sehr geehrte Damen und Herren, ich ▢1 mich auf Ihr الكتابة vom 3. Juni. Leider muss ich feststellen, ▢2 mein Antrag abgelehnt wurde. Die Begründung ▢3 für mich nicht nachvollziehbar. Ich hatte die Unterlagen ▢4 eingereicht. ▢5 der Rücksprache mit meinem Arzt möchte ich Einspruch erheben. Ich wäre Ihnen ▢6, wenn Sie den Vorgang erneut prüfen könnten. Bitte ▢7 Sie mir mit, welche Unterlagen fehlen. Die Frist ▢8 am 30. Juni ab. Ich ▢9 mich auf eine Antwort bis Ende des Monats. ▢10 meines Umzugs habe ich das الكتابة nicht erhalten. Ich bin ▢11 davon ausgegangen, dass die Frist gilt. Sollte dies nicht ▢12, werde ich rechtliche Schritte einleiten. Ich bitte um eine ▢13 Bestätigung des Eingangs. Für Rückfragen stehe ich Ihnen gerne ▢14. Der Vorgang ▢15 derzeit von der Fachabteilung geprüft. Ich hoffe, dass sich die Angelegenheit ▢16 lässt. ▢17 ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die ▢18 entschuldigen. Bitte ▢19 Sie mir den Eingang der Unterlagen. Ich ▢20 Ihnen für Ihr Verständnis. Ich hoffe auf eine ▢21 Antwort. Mit freundlichen ▢22»",
+     "intro": [
+      {
+       "ar": "القواعد والمفردات: 22 فراغاً، 22 نقطة، 4 اختيارات لكل فراغ. الرسالة:"
+      },
+      {
+       "src": [
+        {
+         "kind": "p",
+         "text": "Sehr geehrte Damen und Herren, ich {{1}} mich auf Ihr Schreiben vom 3. Juni. Leider muss ich feststellen, {{2}} mein Antrag abgelehnt wurde. Die Begründung {{3}} für mich nicht nachvollziehbar. Ich hatte die Unterlagen {{4}} eingereicht. {{5}} der Rücksprache mit meinem Arzt möchte ich Einspruch erheben. Ich wäre Ihnen {{6}}, wenn Sie den Vorgang erneut prüfen könnten. Bitte {{7}} Sie mir mit, welche Unterlagen fehlen. Die Frist {{8}} am 30. Juni ab. Ich {{9}} mich auf eine Antwort bis Ende des Monats. {{10}} meines Umzugs habe ich das Schreiben nicht erhalten. Ich bin {{11}} davon ausgegangen, dass die Frist gilt. Sollte dies nicht {{12}}, werde ich rechtliche Schritte einleiten. Ich bitte um eine {{13}} Bestätigung des Eingangs. Für Rückfragen stehe ich Ihnen gerne {{14}}. Der Vorgang {{15}} derzeit von der Fachabteilung geprüft. Ich hoffe, dass sich die Angelegenheit {{16}} lässt. {{17}} ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die {{18}} entschuldigen. Bitte {{19}} Sie mir den Eingang der Unterlagen. Ich {{20}} Ihnen für Ihr Verständnis. Ich hoffe auf eine {{21}} Antwort. Mit freundlichen {{22}}"
+        }
+       ]
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — Ich ___ mich auf Ihr Schreiben vom 3. Juni.",

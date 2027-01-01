@@ -404,6 +404,45 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .ex-trainer-link p{margin:.2rem 0 0;font-size:.85rem;color:var(--muted);max-width:60ch}
 .ex-prov{margin:0 0 var(--sp-4);padding:.7rem .85rem;border:1px solid var(--line-2);border-radius:var(--r);
   background:var(--card);font-size:.82rem;line-height:1.75;color:var(--muted)}
+/* ---------- the part intro: three layers, three elements ----------
+   What this replaces: one <p class="small"> that held the Arabic instruction and the
+   German source text in the same string. The paragraph took the page's RTL direction,
+   centred every line, so each line began at a different x and the German had no left
+   edge to read from. Each layer is its own element now, and each one states its own
+   direction: the instruction keeps the Arabic face and the accent colour, the German
+   is a sheet laid on the page (LTR, left aligned, Latin face, its own surface and
+   edge), and the time is its own line under them.
+   The type steps up from .885rem: this is a reading task, and the German is the thing
+   being read, so it is never smaller than the instruction above it. */
+.ex-intro{margin:.35rem 0 .75rem}
+.ex-intro-ar{margin:0 0 .6rem;font-size:1.02rem;line-height:1.9;font-weight:500;color:var(--gold-text);text-align:right}
+.ex-intro-meta{margin:0;display:flex;align-items:baseline;gap:.3rem;justify-content:flex-start;
+  font-size:.85rem;line-height:1.6;color:var(--muted);white-space:nowrap}
+.ex-intro-meta .sep{color:var(--muted-2)}
+.ex-src{margin:0 0 .6rem;padding:.8rem .9rem;background:var(--paper-2);
+  border:1px solid var(--line);border-inline-start:3px solid var(--line);border-radius:var(--r-sm);
+  font-family:var(--f-lat);direction:ltr;unicode-bidi:isolate;text-align:left;hyphens:none;
+  font-size:1.08rem;line-height:1.72;color:var(--ink);letter-spacing:-.006em;overflow-wrap:break-word}
+.ex-src p{margin:0}
+.ex-src-p+.ex-src-p{margin-top:.6rem}
+.ex-src-sec{margin:0;display:block}
+.ex-src-sec+.ex-src-sec{margin-top:.5rem}
+.ex-src-sec .k{font-weight:700;color:var(--gold-text);margin-inline-end:.4em}
+.ex-src-items{list-style:none;margin:.6rem 0 0;padding:0;counter-reset:srcitem}
+.ex-src-items li{counter-increment:srcitem;position:relative;padding-inline-start:1.9em;margin-bottom:.35rem}
+.ex-src-items li::before{content:counter(srcitem) ".";position:absolute;inset-inline-start:0;top:0;
+  font-weight:700;color:var(--gold-text);font-variant-numeric:tabular-nums}
+/* a gap: a numbered blank with its own box and space on both sides, so it reads as a
+   place to put something rather than as a character the font could not find */
+.gm{display:inline-block;min-width:1.75em;margin:0 .3em;padding:.02em .38em .08em;
+  border:1px solid var(--line);border-bottom:2px solid var(--gold);border-radius:5px;
+  background:var(--gold-soft);color:var(--gold-text);font-family:var(--f-lat);font-weight:700;
+  font-size:.8em;line-height:1.55;text-align:center;direction:ltr;unicode-bidi:isolate;
+  vertical-align:.08em;font-variant-numeric:tabular-nums}
+@media(max-width:520px){
+  .ex-src{padding:.72rem .78rem}
+  .ex-intro-ar{font-size:1rem}
+}
 .callout{background:var(--navy-900);color:#F7F4EC;border-radius:var(--r-lg);padding:1.15rem 1.25rem;position:relative;overflow:hidden;border:1px solid rgba(247,244,236,.08)}
 .callout p{color:rgba(247,244,236,.72);font-size:.88rem;margin:.25rem 0 .5rem}
 .callout .btn{margin-top:.6rem}
