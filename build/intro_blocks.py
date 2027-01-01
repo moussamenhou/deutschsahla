@@ -224,6 +224,18 @@ def main(argv):
                             problems.append((ex['id'], part['id'], 'Arabic inside German: %s' % chunk[:60]))
             part['intro'] = segs
             changed.append((ex['id'], part['id'], segs))
+    # every part, not only the eleven with a German source: an intro that is pure
+    # Arabic becomes one {ar:…} layer, so no consumer ever meets two shapes and a
+    # reader of the data cannot flatten a layer list to a string by accident.
+    wrapped = []
+    for ex in data['exams']:
+        for part in ex['parts']:
+            intro = part.get('intro')
+            if isinstance(intro, str) and intro.strip():
+                part['intro'] = [{'ar': tighten(intro)}]
+                wrapped.append((ex['id'], part['id']))
+    if wrapped:
+        print('wrapped as one Arabic layer: %s' % ', '.join('%s/%s' % w for w in wrapped))
     for ex, pid, segs in changed:
         print('=' * 70)
         print('%s / %s' % (ex, pid))

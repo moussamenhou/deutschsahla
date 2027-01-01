@@ -18,7 +18,11 @@
      "type": "listen",
      "minutes": 20,
      "points": 15,
-     "intro": "3 أجزاء · 15 سؤالاً · تسمع كل جملة مرتين",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤالاً · تسمع كل جملة مرتين"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -269,7 +273,11 @@
      "type": "mcq",
      "minutes": 25,
      "points": 15,
-     "intro": "3 أجزاء · 15 سؤال",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤال"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -500,7 +508,11 @@
      "type": "write",
      "minutes": 20,
      "points": 15,
-     "intro": "جزئين: استمارة + رسالة قصيرة",
+     "intro": [
+      {
+       "ar": "جزئين: استمارة + رسالة قصيرة"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-w1",
@@ -541,7 +553,11 @@
      "type": "speak",
      "minutes": 15,
      "points": 15,
-     "intro": "3 أجزاء · مع زميل أو مع الأستاذ",
+     "intro": [
+      {
+       "ar": "3 أجزاء · مع زميل أو مع الأستاذ"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-s1",
@@ -602,7 +618,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · 15 سؤالاً · كل سؤال تسمعه مرتين إن أردت",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤالاً · كل سؤال تسمعه مرتين إن أردت"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -843,7 +863,11 @@
      "type": "mcq",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · 15 سؤالاً · نصوص قصيرة ولافتات ورسائل",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤالاً · نصوص قصيرة ولافتات ورسائل"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -1065,7 +1089,11 @@
      "type": "write",
      "points": 15,
      "teile": 2,
-     "intro": "جزئين: استمارة + رسالة قصيرة",
+     "intro": [
+      {
+       "ar": "جزئين: استمارة + رسالة قصيرة"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-2-w1",
@@ -1107,7 +1135,11 @@
      "type": "speak",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · مع زميل أو مع الأستاذ",
+     "intro": [
+      {
+       "ar": "3 أجزاء · مع زميل أو مع الأستاذ"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-2-s1",
@@ -1162,7 +1194,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · 15 سؤالاً · كل سؤال تسمعه مرتين إن أردت",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤالاً · كل سؤال تسمعه مرتين إن أردت"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -1403,7 +1439,11 @@
      "type": "mcq",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · 15 سؤالاً · نصوص قصيرة ولافتات ورسائل",
+     "intro": [
+      {
+       "ar": "3 أجزاء · 15 سؤالاً · نصوص قصيرة ولافتات ورسائل"
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -1624,7 +1664,11 @@
      "type": "write",
      "points": 15,
      "teile": 2,
-     "intro": "جزئين: استمارة + رسالة قصيرة",
+     "intro": [
+      {
+       "ar": "جزئين: استمارة + رسالة قصيرة"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-3-w1",
@@ -1665,7 +1709,11 @@
      "type": "speak",
      "points": 15,
      "teile": 3,
-     "intro": "3 أجزاء · مع زميل أو مع الأستاذ",
+     "intro": [
+      {
+       "ar": "3 أجزاء · مع زميل أو مع الأستاذ"
+      }
+     ],
      "tasks": [
       {
        "id": "a1-3-s1",
@@ -1712,7 +1760,11 @@
      "minutes": 20,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها مرتين وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو، تسمعها مرة واحدة. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص."
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -2053,7 +2105,7 @@
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Wegen Renovierung bleibt die Bäckerei am Montag geschlossen.» متى المخبزة مغلقة؟",
+       "q": "متى المخبزة مغلقة؟",
        "opts": [
         "يوم الاثنين",
         "يوم الأحد",
@@ -2063,12 +2115,18 @@
        "why": "am Montag geschlossen يعني مسدودة يوم الاثنين.",
        "id": "telc-a2-lesen-t1-1",
        "src": "trainer",
-       "srcId": "m-a2-lesen-1"
+       "srcId": "m-a2-lesen-1",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Wegen Renovierung bleibt die Bäckerei am Montag geschlossen."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Kasse 3: nur Kartenzahlung. Kasse 1 und 2: bar oder Karte.» أين يمكنك أن تدفع نقداً؟",
+       "q": "أين يمكنك أن تدفع نقداً؟",
        "opts": [
         "الكاسة 3",
         "الكاسة 1 و2",
@@ -2078,12 +2136,18 @@
        "why": "bar يعني نقداً، متوفر فقط في الكاسة 1 و2.",
        "id": "telc-a2-lesen-t1-2",
        "src": "trainer",
-       "srcId": "m-a2-lesen-2"
+       "srcId": "m-a2-lesen-2",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Kasse 3: nur Kartenzahlung. Kasse 1 und 2: bar oder Karte."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Sprechstunde Dr. Klein: Dienstag 9 bis 12 Uhr, Donnerstag 15 bis 18 Uhr.» متى يمكنك أن تذهب يوم الخميس؟",
+       "q": "متى يمكنك أن تذهب يوم الخميس؟",
        "opts": [
         "من 9 حتى 12",
         "يوم الخميس مسدود",
@@ -2093,12 +2157,18 @@
        "why": "Donnerstag 15 bis 18 يعني من 3 حتى 6.",
        "id": "telc-a2-lesen-t1-3",
        "src": "trainer",
-       "srcId": "m-a2-lesen-3"
+       "srcId": "m-a2-lesen-3",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Sprechstunde Dr. Klein: Dienstag 9 bis 12 Uhr, Donnerstag 15 bis 18 Uhr."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Bitte benutzen Sie den Hintereingang. Der Haupteingang ist bis Freitag geschlossen.» ماذا عليك أن تفعل؟",
+       "q": "ماذا عليك أن تفعل؟",
        "opts": [
         "تستنى حتى الجمعة",
         "تستعمل الباب الخلفي",
@@ -2108,12 +2178,18 @@
        "why": "Hintereingang يعني الباب الخلفي.",
        "id": "telc-a2-lesen-t1-4",
        "src": "trainer",
-       "srcId": "m-a2-lesen-4"
+       "srcId": "m-a2-lesen-4",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Bitte benutzen Sie den Hintereingang. Der Haupteingang ist bis Freitag geschlossen."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen.» متى يمكنك أن تسأل عن شيء ضاع؟",
+       "q": "متى يمكنك أن تسأل عن شيء ضاع؟",
        "opts": [
         "يوم السبت",
         "يوم الأحد",
@@ -2123,12 +2199,18 @@
        "why": "Mo–Fr 8–13، وweekend مسدود.",
        "id": "telc-a2-lesen-t1-5",
        "src": "trainer",
-       "srcId": "m-a2-lesen-5"
+       "srcId": "m-a2-lesen-5",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Fundbüro: Montag bis Freitag 8 bis 13 Uhr. Am Wochenende geschlossen."
+        }
+       ]
       },
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "«Die Brezel hat die Form einer Schleife.»",
+       "q": "",
        "opts": [
         "richtig (+)",
         "falsch (–)"
@@ -2137,12 +2219,18 @@
        "why": "النص يقول: Sie hat die Form einer Schleife.",
        "id": "telc-a2-lesen-t2-6",
        "src": "trainer",
-       "srcId": "m-a2-lesen-6"
+       "srcId": "m-a2-lesen-6",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die Brezel hat die Form einer Schleife."
+        }
+       ]
       },
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "«In Bayern sagt man «Brezel».»",
+       "q": "»",
        "opts": [
         "richtig (+)",
         "falsch (–)"
@@ -2151,12 +2239,18 @@
        "why": "في بافاريا يقولون «Breze»، لا «Brezel».",
        "id": "telc-a2-lesen-t2-7",
        "src": "trainer",
-       "srcId": "m-a2-lesen-7"
+       "srcId": "m-a2-lesen-7",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "In Bayern sagt man «Brezel"
+        }
+       ]
       },
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "«Die Brezel ist ein neues Gebäck aus dem zwanzigsten Jahrhundert.»",
+       "q": "",
        "opts": [
         "falsch (–)",
         "richtig (+)"
@@ -2165,12 +2259,18 @@
        "why": "النص: aus dem Mittelalter، لا القرن 20.",
        "id": "telc-a2-lesen-t2-8",
        "src": "trainer",
-       "srcId": "m-a2-lesen-8"
+       "srcId": "m-a2-lesen-8",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die Brezel ist ein neues Gebäck aus dem zwanzigsten Jahrhundert."
+        }
+       ]
       },
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "«Man kann die Brezel auch süß essen.»",
+       "q": "",
        "opts": [
         "falsch (–)",
         "richtig (+)"
@@ -2179,12 +2279,18 @@
        "why": "Es gibt sie mit Salz oder süß.",
        "id": "telc-a2-lesen-t2-9",
        "src": "trainer",
-       "srcId": "m-a2-lesen-9"
+       "srcId": "m-a2-lesen-9",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Man kann die Brezel auch süß essen."
+        }
+       ]
       },
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "«Die Brezel ist nur in Deutschland bekannt.»",
+       "q": "",
        "opts": [
         "falsch (–)",
         "richtig (+)"
@@ -2193,7 +2299,13 @@
        "why": "النص يذكر Deutschland, Österreich und der Schweiz.",
        "id": "telc-a2-lesen-t2-10",
        "src": "trainer",
-       "srcId": "m-a2-lesen-10"
+       "srcId": "m-a2-lesen-10",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die Brezel ist nur in Deutschland bekannt."
+        }
+       ]
       },
       {
        "teil": 3,
@@ -2343,7 +2455,11 @@
      "minutes": 20,
      "points": 15,
      "teile": 2,
-     "intro": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، تختار 3 نقاط من 4، 10 نقاط. في الامتحان الحقيقي تكتب على ورقة، هنا اكتب في المربع وقارن مع النموذج.",
+     "intro": [
+      {
+       "ar": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، تختار 3 نقاط من 4، 10 نقاط. في الامتحان الحقيقي تكتب على ورقة، هنا اكتب في المربع وقارن مع النموذج."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-w1",
@@ -2385,7 +2501,11 @@
      "minutes": 15,
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 نقطة، مع طالب آخر وأمام أستاذين، بدون وقت تحضير. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط. استمع إلى النموذج وأعد بصوتك.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 نقطة، مع طالب آخر وأمام أستاذين، بدون وقت تحضير. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط. استمع إلى النموذج وأعد بصوتك."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-s1",
@@ -2472,7 +2592,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات، تسمعها وتعرف المعلومة الناقصة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص."
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -2803,7 +2927,7 @@
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Wegen Renovierung bleibt das Schwimmbad am Montag geschlossen.» متى المسبح مسدود؟",
+       "q": "متى المسبح مسدود؟",
        "opts": [
         "يوم الأحد",
         "كل يوم",
@@ -2812,12 +2936,18 @@
        "a": 2,
        "why": "am Montag geschlossen يعني مسدود نهار الاثنين.",
        "id": "telc-a2-2-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Wegen Renovierung bleibt das Schwimmbad am Montag geschlossen."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Fahrrad zu verkaufen: 21 Gänge, fast neu, 80 Euro. Tel. 0176 55 44 33.» كم ثمن الدراجة؟",
+       "q": "كم ثمن الدراجة؟",
        "opts": [
         "18 يورو",
         "80 يورو",
@@ -2826,12 +2956,18 @@
        "a": 1,
        "why": "80 Euro يعني الثمن 80 يورو.",
        "id": "telc-a2-2-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Fahrrad zu verkaufen: 21 Gänge, fast neu, 80 Euro. Tel. 0176 55 44 33."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Hallo Samir, unser Treffen am Donnerstag ist jetzt am Freitag um 15 Uhr. Bis dann, Lisa.» متى اللقاء؟",
+       "q": "متى اللقاء؟",
        "opts": [
         "الخميس على 15:00",
         "الجمعة على 5:00",
@@ -2840,12 +2976,18 @@
        "a": 2,
        "why": "am Freitag um 15 Uhr يعني الجمعة على 15:00.",
        "id": "telc-a2-2-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Hallo Samir, unser Treffen am Donnerstag ist jetzt am Freitag um 15 Uhr. Bis dann, Lisa."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Supermarkt Frisch: Donnerstag bis 22 Uhr geöffnet.» متى يسد المحل نهار الخميس؟",
+       "q": "متى يسد المحل نهار الخميس؟",
        "opts": [
         "على الساعة 22:00",
         "على الساعة 20:00",
@@ -2854,12 +2996,18 @@
        "a": 0,
        "why": "bis 22 Uhr geöffnet يعني مفتوح حتى 22:00.",
        "id": "telc-a2-2-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Supermarkt Frisch: Donnerstag bis 22 Uhr geöffnet."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Praxis heute geschlossen. Vertretung: Praxis Doktor Roth, Hauptstraße 5.» ماذا تقول اللافتة؟",
+       "q": "ماذا تقول اللافتة؟",
        "opts": [
         "العيادة مفتوحة كيما العادة",
         "العيادة تبدلت للعنوان Hauptstraße 5 نهائياً",
@@ -2868,7 +3016,13 @@
        "a": 2,
        "why": "heute geschlossen يعني مسدودة اليوم، وVertretung يعني عيادة بديلة.",
        "id": "telc-a2-2-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Praxis heute geschlossen. Vertretung: Praxis Doktor Roth, Hauptstraße 5."
+        }
+       ]
       },
       {
        "teil": 2,
@@ -3078,7 +3232,11 @@
      "type": "write",
      "points": 15,
      "teile": 2,
-     "intro": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، 10 نقاط.",
+     "intro": [
+      {
+       "ar": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، 10 نقاط."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-2-w1",
@@ -3121,7 +3279,11 @@
      "type": "speak",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 نقطة. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 نقطة. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-2-s1",
@@ -3202,7 +3364,11 @@
      "type": "listen",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 سؤالاً. الجزء 1: خمس مكالمات قصيرة. الجزء 2: خمس معلومات من الراديو. الجزء 3: حوار واحد تسمعه مرتين. خمسة أشخاص في لوحة من تسعة أماكن من a حتى i. اختر حرف المكان اللي تلقى فيه كل شخص. أربعة أماكن ما كايناش ليها شخص."
+      }
+     ],
      "questions": [
       {
        "teil": 1,
@@ -3533,7 +3699,7 @@
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Am Freitag bleibt die Bank geschlossen.» متى البنك مسدود؟",
+       "q": "متى البنك مسدود؟",
        "opts": [
         "يوم السبت",
         "كل يوم",
@@ -3542,12 +3708,18 @@
        "a": 2,
        "why": "Am Freitag … geschlossen يعني مسدود نهار الجمعة.",
        "id": "telc-a2-3-lesen-t1-1",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Am Freitag bleibt die Bank geschlossen."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Zimmer frei: 350 Euro warm, ab 1. Mai.» كم ثمن الغرفة؟",
+       "q": "كم ثمن الغرفة؟",
        "opts": [
         "35 يورو",
         "350 يورو",
@@ -3556,12 +3728,18 @@
        "a": 1,
        "why": "350 Euro يعني 350 يورو.",
        "id": "telc-a2-3-lesen-t1-2",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Zimmer frei: 350 Euro warm, ab 1. Mai."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Der Deutschkurs beginnt am 4. März, nicht am 4. April.» متى يبدأ الكورس؟",
+       "q": "متى يبدأ الكورس؟",
        "opts": [
         "4 مارس",
         "4 أبريل",
@@ -3570,12 +3748,18 @@
        "a": 0,
        "why": "am 4. März يعني 4 مارس، وnicht am 4. April يعني ماشي أبريل.",
        "id": "telc-a2-3-lesen-t1-3",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Der Deutschkurs beginnt am 4. März, nicht am 4. April."
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Bitte nicht rauchen!» ماذا يعني؟",
+       "q": "ماذا يعني؟",
        "opts": [
         "التدخين مسموح",
         "كاين أكل",
@@ -3584,12 +3768,18 @@
        "a": 2,
        "why": "nicht rauchen يعني ممنوع التدخين.",
        "id": "telc-a2-3-lesen-t1-4",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Bitte nicht rauchen!"
+        }
+       ]
       },
       {
        "teil": 1,
        "teilTitle": "Information und Anzeige (a, b oder c)",
-       "q": "«Apotheke: Samstag bis 14 Uhr geöffnet.» حتى متى الصيدلية مفتوحة نهار السبت؟",
+       "q": "حتى متى الصيدلية مفتوحة نهار السبت؟",
        "opts": [
         "حتى 14:00",
         "حتى 4:00",
@@ -3598,7 +3788,13 @@
        "a": 0,
        "why": "bis 14 Uhr يعني حتى 14:00.",
        "id": "telc-a2-3-lesen-t1-5",
-       "src": "exam"
+       "src": "exam",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Apotheke: Samstag bis 14 Uhr geöffnet."
+        }
+       ]
       },
       {
        "teil": 2,
@@ -3808,7 +4004,11 @@
      "type": "write",
      "points": 15,
      "teile": 2,
-     "intro": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، 10 نقاط.",
+     "intro": [
+      {
+       "ar": "جزءان، 15 نقطة. الجزء 1: تملأ استمارة، 5 نقاط. الجزء 2: رسالة قصيرة حوالي 40 كلمة، 10 نقاط."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-3-w1",
@@ -3850,7 +4050,11 @@
      "type": "speak",
      "points": 15,
      "teile": 3,
-     "intro": "ثلاثة أجزاء، 15 نقطة. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط.",
+     "intro": [
+      {
+       "ar": "ثلاثة أجزاء، 15 نقطة. الجزء 1: التعريف بنفسك، 3 نقاط. الجزء 2: حوار في الحياة اليومية، 6 نقاط. الجزء 3: تتفقان على شيء، 6 نقاط."
+      }
+     ],
      "tasks": [
       {
        "id": "a2-3-s1",
@@ -3925,7 +4129,11 @@
      "minutes": 90,
      "type": "mcq",
      "points": 75,
-     "intro": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x."
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -4455,7 +4663,11 @@
      "minutes": 90,
      "type": "mcq",
      "points": 30,
-     "intro": "جزءان و20 سؤالاً في وحدة واحدة مدتها 90 دقيقة مع القراءة. الجزء 1: رسالة فيها 10 فراغات (قواعد) — 1,5 نقطة لكل جواب. الجزء 2: نص فيه 10 فراغات وكلمات مقترحة (مفردات).",
+     "intro": [
+      {
+       "ar": "جزءان و20 سؤالاً في وحدة واحدة مدتها 90 دقيقة مع القراءة. الجزء 1: رسالة فيها 10 فراغات (قواعد) — 1,5 نقطة لكل جواب. الجزء 2: نص فيه 10 فراغات وكلمات مقترحة (مفردات)."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Leider kann ich am Freitag nicht ___",
@@ -4766,7 +4978,11 @@
      "minutes": 30,
      "type": "listen",
      "points": 75,
-     "intro": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 نصوص قصيرة، 5 نقاط لكل جواب. الجزء 2: حوار، 10 جمل، 2,5 نقطة. الجزء 3: 5 إعلانات، 5 نقاط. كل سؤال فيه الجملة مكتوبة والتسجيل الصوتي الخاص بها: استمع واختر richtig أو falsch. في هذا النموذج كل سؤال له مقطعه الصوتي الخاص به لتستمع إليه من جديد دون الاستماع إلى الحوار كاملاً.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 نصوص قصيرة، 5 نقاط لكل جواب. الجزء 2: حوار، 10 جمل، 2,5 نقطة. الجزء 3: 5 إعلانات، 5 نقاط. كل سؤال فيه الجملة مكتوبة والتسجيل الصوتي الخاص بها: استمع واختر richtig أو falsch. في هذا النموذج كل سؤال له مقطعه الصوتي الخاص به لتستمع إليه من جديد دون الاستماع إلى الحوار كاملاً."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Der Zug nach Hamburg fährt heute von Gleis 7 wie immer",
@@ -5076,7 +5292,11 @@
      "minutes": 30,
      "type": "write",
      "points": 45,
-     "intro": "إيميل واحد (informell أو halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. في telc يُقيَّم على: تغطية النقاط الأربع، التنظيم والتواصل، والصحة اللغوية.",
+     "intro": [
+      {
+       "ar": "إيميل واحد (informell أو halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. في telc يُقيَّم على: تغطية النقاط الأربع، التنظيم والتواصل، والصحة اللغوية."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-w1",
@@ -5104,7 +5324,11 @@
      "minutes": 15,
      "type": "speak",
      "points": 75,
-     "intro": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة مع 20 دقيقة تحضير في امتحان telc الحقيقي. يُؤدّى على حدة، لا مع الجزء الكتابي، 150 دقيقة. هنا كل جزء له نموذج جواب وRedemittel.",
+     "intro": [
+      {
+       "ar": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة مع 20 دقيقة تحضير في امتحان telc الحقيقي. يُؤدّى على حدة، لا مع الجزء الكتابي، 150 دقيقة. هنا كل جزء له نموذج جواب وRedemittel."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-s1",
@@ -5190,7 +5414,11 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x."
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -5716,7 +5944,11 @@
      "type": "mcq",
      "points": 30,
      "teile": 2,
-     "intro": "جزءان و20 سؤالاً في وحدة واحدة مع القراءة. الجزء 1: 10 فراغات في القواعد — 1,5 نقطة لكل جواب. الجزء 2: 10 فراغات في المفردات وحروف الجر.",
+     "intro": [
+      {
+       "ar": "جزءان و20 سؤالاً في وحدة واحدة مع القراءة. الجزء 1: 10 فراغات في القواعد — 1,5 نقطة لكل جواب. الجزء 2: 10 فراغات في المفردات وحروف الجر."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Ich habe gestern einen langen Brief ___",
@@ -6007,7 +6239,11 @@
      "type": "listen",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 إعلانات قصيرة. الجزء 2: 10 حوارات قصيرة. الجزء 3: 5 إعلانات أطول. كل جملة تسمعها مرتين في telc الحقيقي، وهنا يمكنك إعادتها.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 إعلانات قصيرة. الجزء 2: 10 حوارات قصيرة. الجزء 3: 5 إعلانات أطول. كل جملة تسمعها مرتين في telc الحقيقي، وهنا يمكنك إعادتها."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · الباص 5 ماكيتوقفش اليوم فـ Marktplatz",
@@ -6298,7 +6534,11 @@
      "type": "write",
      "points": 45,
      "teile": 1,
-     "intro": "إيميل واحد (halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. في telc يُقيَّم على: تغطية النقاط الأربع، التنظيم والتواصل، والصحة اللغوية.",
+     "intro": [
+      {
+       "ar": "إيميل واحد (halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. في telc يُقيَّم على: تغطية النقاط الأربع، التنظيم والتواصل، والصحة اللغوية."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-2-w1",
@@ -6327,7 +6567,11 @@
      "type": "speak",
      "points": 75,
      "teile": 3,
-     "intro": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة مع 20 دقيقة تحضير في امتحان telc الحقيقي. هنا كل جزء له نموذج جواب وRedemittel.",
+     "intro": [
+      {
+       "ar": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة مع 20 دقيقة تحضير في امتحان telc الحقيقي. هنا كل جزء له نموذج جواب وRedemittel."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-2-s1",
@@ -6412,7 +6656,11 @@
      "type": "mcq",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً، مع القواعد والمفردات في وحدة واحدة مدتها 90 دقيقة بدون توقف. الجزء 1، 5 أسئلة، 5 نقاط لكل جواب: خمسة نصوص قصيرة ولوحة فيها عشرة عناوين من a حتى j. اختر حرف العنوان المناسب لكل نص، وخمسة عناوين ما كايناش ليها نص. الجزء 2، 5 أسئلة، 5 نقاط: نص طويل فوق الأسئلة، أجب عن الأسئلة. الجزء 3، 10 أسئلة، 2,5 نقطة: عشرة مواقف ولوحة فيها اثنا عشر إعلاناً من a حتى l. اختر حرف الإعلان المناسب، وإن لم يكن هناك إعلان مناسب فاختر x."
+      }
+     ],
      "questions": [
       {
        "q": "أي عنوان يناسب النص؟",
@@ -6938,7 +7186,11 @@
      "type": "mcq",
      "points": 30,
      "teile": 2,
-     "intro": "جزءان و20 سؤالاً مع القراءة. الجزء 1: 10 فراغات في القواعد. الجزء 2: 10 فراغات في المفردات وحروف الجر.",
+     "intro": [
+      {
+       "ar": "جزءان و20 سؤالاً مع القراءة. الجزء 1: 10 فراغات في القواعد. الجزء 2: 10 فراغات في المفردات وحروف الجر."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Wir ___ letztes Jahr nach Deutschland gezogen",
@@ -7229,7 +7481,11 @@
      "type": "listen",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 إعلانات قصيرة. الجزء 2: 10 حوارات قصيرة. الجزء 3: 5 إعلانات أطول. في telc تسمع كل نص مرتين، وهنا يمكنك إعادته.",
+     "intro": [
+      {
+       "ar": "3 أجزاء و20 سؤالاً richtig/falsch، حوالي 30 دقيقة. الجزء 1: 5 إعلانات قصيرة. الجزء 2: 10 حوارات قصيرة. الجزء 3: 5 إعلانات أطول. في telc تسمع كل نص مرتين، وهنا يمكنك إعادته."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · القطار لميونخ في وقتو وما تبدلش الرصيف",
@@ -7520,7 +7776,11 @@
      "type": "write",
      "points": 45,
      "teile": 1,
-     "intro": "إيميل واحد (halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. يُقيَّم على تغطية النقاط الأربع، التنظيم، والصحة اللغوية.",
+     "intro": [
+      {
+       "ar": "إيميل واحد (halbformell) بأربع نقاط، 30 دقيقة، 45 نقطة. يُقيَّم على تغطية النقاط الأربع، التنظيم، والصحة اللغوية."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-3-w1",
@@ -7548,7 +7808,11 @@
      "type": "speak",
      "points": 75,
      "teile": 3,
-     "intro": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة. هنا كل جزء له نموذج جواب وRedemittel.",
+     "intro": [
+      {
+       "ar": "الجزء الشفهي: 3 أجزاء، 75 نقطة، حوالي 15 دقيقة. هنا كل جزء له نموذج جواب وRedemittel."
+      }
+     ],
      "tasks": [
       {
        "id": "b1-3-s1",
@@ -8183,7 +8447,7 @@
      ],
      "questions": [
       {
-       "q": "Teil 1 · Grammatik — السؤال 1: «Wenn ich mehr Zeit ___, würde ich den Kurs machen.»",
+       "q": "Teil 1 · Grammatik — السؤال 1",
        "opts": [
         "hatte",
         "hätte",
@@ -8195,10 +8459,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-1",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-1"
+       "srcId": "m-b2-sprachbausteine-1",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Wenn ich mehr Zeit ___, würde ich den Kurs machen."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 2: «Die Unterlagen müssen bis Freitag ___ werden.»",
+       "q": "Teil 1 · Grammatik — السؤال 2",
        "opts": [
         "einreichen",
         "eingereichen",
@@ -8210,10 +8480,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-2",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-2"
+       "srcId": "m-b2-sprachbausteine-2",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die Unterlagen müssen bis Freitag ___ werden."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 3: «Das ist der Kollege, ___ ich das Projekt besprochen habe.»",
+       "q": "Teil 1 · Grammatik — السؤال 3",
        "opts": [
         "mit dem",
         "mit den",
@@ -8225,10 +8501,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-3",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-3"
+       "srcId": "m-b2-sprachbausteine-3",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Das ist der Kollege, ___ ich das Projekt besprochen habe."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 4: «___ die Preise gestiegen sind, kaufen die Kunden weiter.»",
+       "q": "Teil 1 · Grammatik — السؤال 4",
        "opts": [
         "Trotzdem",
         "Obwohl",
@@ -8240,10 +8522,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-4",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-4"
+       "srcId": "m-b2-sprachbausteine-4",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "___ die Preise gestiegen sind, kaufen die Kunden weiter."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 5: «Sie sagte, sie ___ keine Zeit.»",
+       "q": "Teil 1 · Grammatik — السؤال 5",
        "opts": [
         "habe",
         "hat",
@@ -8255,10 +8543,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-5",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-5"
+       "srcId": "m-b2-sprachbausteine-5",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Sie sagte, sie ___ keine Zeit."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 6: «Wir suchen eine ___ Mitarbeiterin.»",
+       "q": "Teil 1 · Grammatik — السؤال 6",
        "opts": [
         "qualifizierten",
         "qualifiziert",
@@ -8270,10 +8564,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-6",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-6"
+       "srcId": "m-b2-sprachbausteine-6",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Wir suchen eine ___ Mitarbeiterin."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 7: «___ der schlechten Zahlen bleibt der Plan unverändert.»",
+       "q": "Teil 1 · Grammatik — السؤال 7",
        "opts": [
         "Trotzdem",
         "Wegen dem",
@@ -8285,10 +8585,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-7",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-7"
+       "srcId": "m-b2-sprachbausteine-7",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "___ der schlechten Zahlen bleibt der Plan unverändert."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 8: «Die ___ Mieten belasten viele Familien.»",
+       "q": "Teil 1 · Grammatik — السؤال 8",
        "opts": [
         "gestiegenen",
         "steigenden",
@@ -8300,10 +8606,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-8",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-8"
+       "srcId": "m-b2-sprachbausteine-8",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die ___ Mieten belasten viele Familien."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 9: «Nach ___ der Daten erhalten Sie den Bescheid.»",
+       "q": "Teil 1 · Grammatik — السؤال 9",
        "opts": [
         "Prüfung",
         "prüfen",
@@ -8315,10 +8627,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-9",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-9"
+       "srcId": "m-b2-sprachbausteine-9",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Nach ___ der Daten erhalten Sie den Bescheid."
+        }
+       ]
       },
       {
-       "q": "Teil 1 · Grammatik — السؤال 10: «Er arbeitet weiter, ohne eine Pause zu ___.»",
+       "q": "Teil 1 · Grammatik — السؤال 10",
        "opts": [
         "macht",
         "gemacht",
@@ -8330,10 +8648,16 @@
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-10",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-10"
+       "srcId": "m-b2-sprachbausteine-10",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Er arbeitet weiter, ohne eine Pause zu ___."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (1): «Leider ___ der Kurs nicht wie beschrieben.»",
+       "q": "Teil 2 · Lexik — الفراغ (1)",
        "opts": [
         "verlief",
         "verliefen",
@@ -8345,10 +8669,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-11",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-11"
+       "srcId": "m-b2-sprachbausteine-11",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Leider ___ der Kurs nicht wie beschrieben."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (2): «Die Lernplattform war an drei Abenden nicht ___.»",
+       "q": "Teil 2 · Lexik — الفراغ (2)",
        "opts": [
         "erreichen",
         "erreichbare",
@@ -8360,10 +8690,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-12",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-12"
+       "srcId": "m-b2-sprachbausteine-12",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Die Lernplattform war an drei Abenden nicht ___."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (3): «… hat auf meine Fragen erst nach einer Woche ___.»",
+       "q": "Teil 2 · Lexik — الفراغ (3)",
        "opts": [
         "beantwortet",
         "geantwortet",
@@ -8375,10 +8711,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-13",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-13"
+       "srcId": "m-b2-sprachbausteine-13",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "… hat auf meine Fragen erst nach einer Woche ___."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (4): «Außerdem ___ die versprochenen Materialien.»",
+       "q": "Teil 2 · Lexik — الفراغ (4)",
        "opts": [
         "fehlte",
         "fehlen",
@@ -8390,10 +8732,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-14",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-14"
+       "srcId": "m-b2-sprachbausteine-14",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Außerdem ___ die versprochenen Materialien."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (5): «… obwohl sie in der Anzeige ausdrücklich genannt ___.»",
+       "q": "Teil 2 · Lexik — الفراغ (5)",
        "opts": [
         "wurden",
         "worden",
@@ -8405,10 +8753,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-15",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-15"
+       "srcId": "m-b2-sprachbausteine-15",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "… obwohl sie in der Anzeige ausdrücklich genannt ___."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (6): «Ich habe den Kurs ___ der zweiten Woche abgebrochen.»",
+       "q": "Teil 2 · Lexik — الفراغ (6)",
        "opts": [
         "nach",
         "seit",
@@ -8420,10 +8774,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-16",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-16"
+       "srcId": "m-b2-sprachbausteine-16",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Ich habe den Kurs ___ der zweiten Woche abgebrochen."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (7): «… ___ ich den Vertrag hiermit und bitte um Rückzahlung.»",
+       "q": "Teil 2 · Lexik — الفراغ (7)",
        "opts": [
         "widerrufen",
         "widerrufe",
@@ -8435,10 +8795,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-17",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-17"
+       "srcId": "m-b2-sprachbausteine-17",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "… ___ ich den Vertrag hiermit und bitte um Rückzahlung."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (8): «___ Sie mir bitte bis Ende des Monats bestätigen, dass …»",
+       "q": "Teil 2 · Lexik — الفراغ (8)",
        "opts": [
         "Können",
         "Könnten",
@@ -8450,10 +8816,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-18",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-18"
+       "srcId": "m-b2-sprachbausteine-18",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "___ Sie mir bitte bis Ende des Monats bestätigen, dass …"
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (9): «Andernfalls ___ ich mich an die Verbraucherzentrale wenden.»",
+       "q": "Teil 2 · Lexik — الفراغ (9)",
        "opts": [
         "würde",
         "wurde",
@@ -8465,10 +8837,16 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-19",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-19"
+       "srcId": "m-b2-sprachbausteine-19",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Andernfalls ___ ich mich an die Verbraucherzentrale wenden."
+        }
+       ]
       },
       {
-       "q": "Teil 2 · Lexik — الفراغ (10): «Ich ___ Ihnen für eine schnelle Antwort.»",
+       "q": "Teil 2 · Lexik — الفراغ (10)",
        "opts": [
         "danke",
         "bedanke",
@@ -8480,7 +8858,13 @@
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-20",
        "src": "trainer",
-       "srcId": "m-b2-sprachbausteine-20"
+       "srcId": "m-b2-sprachbausteine-20",
+       "quote": [
+        {
+         "kind": "p",
+         "text": "Ich ___ Ihnen für eine schnelle Antwort."
+        }
+       ]
       }
      ]
     },
@@ -8491,7 +8875,11 @@
      "minutes": 20,
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة، 5 نقاط لكل واحدة. الجزء 2: 10 جمل من حوار، 2.5 نقطة. الجزء 3: 5 جمل من عرض، 5 نقاط. في telc تسمع النص مرتين متتابعتين؛ هنا كل سؤال له زر الصوت، استمعه ويمكنك أن تعيد. قرر: richtig أو falsch.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة، 5 نقاط لكل واحدة. الجزء 2: 10 جمل من حوار، 2.5 نقطة. الجزء 3: 5 جمل من عرض، 5 نقاط. في telc تسمع النص مرتين متتابعتين؛ هنا كل سؤال له زر الصوت، استمعه ويمكنك أن تعيد. قرر: richtig أو falsch."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — الموعد يوم الخميس سيجري كما كان مخططاً.",
@@ -8802,7 +9190,11 @@
      "minutes": 30,
      "points": 45,
      "teile": 1,
-     "intro": "جزء واحد: إيميل نصف رسمي، 150 كلمة تقريباً · 45 نقطة",
+     "intro": [
+      {
+       "ar": "جزء واحد: إيميل نصف رسمي، 150 كلمة تقريباً · 45 نقطة"
+      }
+     ],
      "tasks": [
       {
        "id": "b2-w1",
@@ -8831,7 +9223,11 @@
      "minutes": 15,
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة + 20 دقيقة تحضير في telc. الجزء 1: تتحدث عن تجربة، ~1.5 دقيقة ثم تجيب عن أسئلة الشريك. الجزء 2: تلخص نصاً وتناقش. الجزء 3: تخطط مع الشريك. هنا تدريب: استمع إلى النموذج، ثم أعد بصوتك وقارن.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة + 20 دقيقة تحضير في telc. الجزء 1: تتحدث عن تجربة، ~1.5 دقيقة ثم تجيب عن أسئلة الشريك. الجزء 2: تلخص نصاً وتناقش. الجزء 3: تخطط مع الشريك. هنا تدريب: استمع إلى النموذج، ثم أعد بصوتك وقارن."
+      }
+     ],
      "tasks": [
       {
        "id": "b2-s1",
@@ -9453,7 +9849,11 @@
      "type": "mcq",
      "points": 30,
      "teile": 2,
-     "intro": "الجزء 1: 10 أسئلة قواعد، 15 نقطة، 1.5 لكل سؤال. الجزء 2: رسالة رسمية فيها 10 فراغات، اختر الكلمة المناسبة، 15 نقطة.",
+     "intro": [
+      {
+       "ar": "الجزء 1: 10 أسئلة قواعد، 15 نقطة، 1.5 لكل سؤال. الجزء 2: رسالة رسمية فيها 10 فراغات، اختر الكلمة المناسبة، 15 نقطة."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Grammatik — Wenn er früher losgefahren ___, hätte er den Zug bekommen.",
@@ -9744,7 +10144,11 @@
      "type": "listen",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة. الجزء 2: 10 جمل من حوار. الجزء 3: 5 جمل من عرض. في telc تسمع النص مرتين؛ هنا كل سؤال فيه زر يسمعك النص مرة أخرى.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة. الجزء 2: 10 جمل من حوار. الجزء 3: 5 جمل من عرض. في telc تسمع النص مرتين؛ هنا كل سؤال فيه زر يسمعك النص مرة أخرى."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — إصلاح المصعد في عمارة B غادي يطول أكثر من المخطط",
@@ -10035,7 +10439,11 @@
      "type": "write",
      "points": 45,
      "teile": 1,
-     "intro": "جزء واحد: إيميل رسمي، 150 كلمة تقريباً · 45 نقطة. يُقيَّم على تغطية النقاط، التنظيم والتواصل، والصحة اللغوية.",
+     "intro": [
+      {
+       "ar": "جزء واحد: إيميل رسمي، 150 كلمة تقريباً · 45 نقطة. يُقيَّم على تغطية النقاط، التنظيم والتواصل، والصحة اللغوية."
+      }
+     ],
      "tasks": [
       {
        "id": "b2-2-w1",
@@ -10063,7 +10471,11 @@
      "type": "speak",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة. الجزء 1: تتحدث عن تجربة. الجزء 2: تناقش موضوعاً. الجزء 3: تخطط مع الشريك.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة. الجزء 1: تتحدث عن تجربة. الجزء 2: تناقش موضوعاً. الجزء 3: تخطط مع الشريك."
+      }
+     ],
      "tasks": [
       {
        "id": "b2-2-s1",
@@ -10681,7 +11093,11 @@
      "type": "mcq",
      "points": 30,
      "teile": 2,
-     "intro": "الجزء 1: 10 أسئلة قواعد، 15 نقطة، 1.5 لكل سؤال. الجزء 2: رسالة رسمية فيها 10 فراغات، اختر الكلمة المناسبة، 15 نقطة.",
+     "intro": [
+      {
+       "ar": "الجزء 1: 10 أسئلة قواعد، 15 نقطة، 1.5 لكل سؤال. الجزء 2: رسالة رسمية فيها 10 فراغات، اختر الكلمة المناسبة، 15 نقطة."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Grammatik — Hätte ich das früher gewusst, ___ ich anders gehandelt.",
@@ -10972,7 +11388,11 @@
      "type": "listen",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة. الجزء 2: 10 جمل من حوار. الجزء 3: 5 جمل من عرض. في telc تسمع النص مرتين؛ هنا كل سؤال فيه زر يسمعك النص مرة أخرى.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 20 سؤالاً، 75 نقطة، حوالي 20 دقيقة. الجزء 1: 5 رسائل قصيرة. الجزء 2: 10 جمل من حوار. الجزء 3: 5 جمل من عرض. في telc تسمع النص مرتين؛ هنا كل سؤال فيه زر يسمعك النص مرة أخرى."
+      }
+     ],
      "questions": [
       {
        "q": "Teil 1 · Globalverstehen — العيادة مسدودة فالعيد",
@@ -11263,7 +11683,11 @@
      "type": "write",
      "points": 45,
      "teile": 1,
-     "intro": "جزء واحد: رسالة رسمية، 150 كلمة تقريباً · 45 نقطة. يُقيَّم على تغطية النقاط، التنظيم والتواصل، والصحة اللغوية.",
+     "intro": [
+      {
+       "ar": "جزء واحد: رسالة رسمية، 150 كلمة تقريباً · 45 نقطة. يُقيَّم على تغطية النقاط، التنظيم والتواصل، والصحة اللغوية."
+      }
+     ],
      "tasks": [
       {
        "id": "b2-3-w1",
@@ -11292,7 +11716,11 @@
      "type": "speak",
      "points": 75,
      "teile": 3,
-     "intro": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة. الجزء 1: تتحدث عن تجربة. الجزء 2: تناقش موضوعاً. الجزء 3: تخطط مع الشريك.",
+     "intro": [
+      {
+       "ar": "3 أجزاء، 75 نقطة، 25 لكل جزء، حوالي 15 دقيقة. الجزء 1: تتحدث عن تجربة. الجزء 2: تناقش موضوعاً. الجزء 3: تخطط مع الشريك."
+      }
+     ],
      "tasks": [
       {
        "id": "b2-3-s1",
@@ -11368,7 +11796,11 @@
      "minutes": 90,
      "points": 48,
      "teile": 3,
-     "intro": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة لكل واحد: Textrekonstruktion — ست جمل يجب أن تدخل مكانها في النص. الجزء 2، 6 أسئلة: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. الجزء 3، 12 سؤالاً: Detailverstehen — 11 جملة richtig/falsch/nicht im Text، وسؤال واحد عن العنوان.",
+     "intro": [
+      {
+       "ar": "القراءة: 3 أجزاء، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع القواعد والمفردات. الجزء 1، 6 أسئلة، 2 نقطة لكل واحد: Textrekonstruktion — ست جمل يجب أن تدخل مكانها في النص. الجزء 2، 6 أسئلة: Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. الجزء 3، 12 سؤالاً: Detailverstehen — 11 جملة richtig/falsch/nicht im Text، وسؤال واحد عن العنوان."
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — أي جملة تناسب المكان ▢1؟",
@@ -11736,7 +12168,11 @@
      "minutes": 25,
      "points": 22,
      "teile": 1,
-     "intro": "القواعد والمفردات: 22 فراغاً، 25–46، 22 نقطة، نقطة لكل فراغ. اقرأ الرسالة كاملة أولاً، ثم اختر الكلمة التي تكمل الجملة. كل فراغ له 4 اختيارات وواحد فقط صحيح. الوقت: حوالي 25 دقيقة من أصل 90 دقيقة المخصصة للقراءة.",
+     "intro": [
+      {
+       "ar": "القواعد والمفردات: 22 فراغاً، 25–46، 22 نقطة، نقطة لكل فراغ. اقرأ الرسالة كاملة أولاً، ثم اختر الكلمة التي تكمل الجملة. كل فراغ له 4 اختيارات وواحد فقط صحيح. الوقت: حوالي 25 دقيقة من أصل 90 دقيقة المخصصة للقراءة."
+      }
+     ],
      "questions": [
       {
        "q": "Lücke 1 — Rückmeldung ___ den Antrag",
@@ -12078,7 +12514,11 @@
      "minutes": 40,
      "points": 48,
      "teile": 3,
-     "intro": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة، 2 نقطة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": [
+      {
+       "ar": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة، 2 نقطة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح."
+      }
+     ],
      "questions": [
       {
        "q": "الشخص 1",
@@ -12646,7 +13086,11 @@
      "minutes": 70,
      "points": 48,
      "teile": 1,
-     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً من الاثنين. عليك أن تأخذ بعين الاعتبار الجملتين المتناقضتين في الموضوع، وتناقشهما، وتقول موقفك. التصحيح يتم على 4 معايير: Aufgabengerechtheit (هل أجبت عن المطلوب)، Korrektheit (الصحة اللغوية)، Repertoire (الثروة اللغوية)، Kommunikative Gestaltung (البناء والتواصل).",
+     "intro": [
+      {
+       "ar": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً من الاثنين. عليك أن تأخذ بعين الاعتبار الجملتين المتناقضتين في الموضوع، وتناقشهما، وتقول موقفك. التصحيح يتم على 4 معايير: Aufgabengerechtheit (هل أجبت عن المطلوب)، Korrektheit (الصحة اللغوية)، Repertoire (الثروة اللغوية)، Kommunikative Gestaltung (البناء والتواصل)."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-w1",
@@ -12693,7 +13137,11 @@
      "minutes": 16,
      "points": 48,
      "teile": 2,
-     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة (في ثنائيات). الجزء 1A: Präsentation على موضوع من موضوعين، 6 نقط. الجزء 1B: تلخيص عرض الشريك + أسئلة، 4 نقط. الجزء 2: مناقشة اقتباس، 6 نقط. و32 نقطة على الجودة اللغوية في المجموع. هنا تدريب: استمع إلى النموذج، ثم أعد بصوتك وقارن.",
+     "intro": [
+      {
+       "ar": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة (في ثنائيات). الجزء 1A: Präsentation على موضوع من موضوعين، 6 نقط. الجزء 1B: تلخيص عرض الشريك + أسئلة، 4 نقط. الجزء 2: مناقشة اقتباس، 6 نقط. و32 نقطة على الجودة اللغوية في المجموع. هنا تدريب: استمع إلى النموذج، ثم أعد بصوتك وقارن."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-s1a",
@@ -13555,7 +14003,11 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة، 2 نقطة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": [
+      {
+       "ar": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة، 2 نقطة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح."
+      }
+     ],
      "questions": [
       {
        "q": "الشخص 1",
@@ -14117,7 +14569,11 @@
      "type": "write",
      "points": 48,
      "teile": 1,
-     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً من الاثنين، وتناقش الجملتين المتناقضتين، وتقول موقفك.",
+     "intro": [
+      {
+       "ar": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً من الاثنين، وتناقش الجملتين المتناقضتين، وتقول موقفك."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-2-w1",
@@ -14165,7 +14621,11 @@
      "type": "speak",
      "points": 48,
      "teile": 2,
-     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. الجزء 1A: عرض. الجزء 1B: تلخيص عرض الشريك وأسئلة. الجزء 2: مناقشة اقتباس.",
+     "intro": [
+      {
+       "ar": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. الجزء 1A: عرض. الجزء 1B: تلخيص عرض الشريك وأسئلة. الجزء 2: مناقشة اقتباس."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-2-s1a",
@@ -15019,7 +15479,11 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
+     "intro": [
+      {
+       "ar": "السمع: 3 أجزاء، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. الجزء 1، 8 أسئلة، 1 نقطة لكل واحد: ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j. اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. الجزء 2، 10 أسئلة: مقابلة. الجزء 3، 10 أسئلة، 2 نقطة لكل واحد: محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح."
+      }
+     ],
      "questions": [
       {
        "q": "الشخص 1",
@@ -15579,7 +16043,11 @@
      "type": "write",
      "points": 48,
      "teile": 1,
-     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً، وتناقش الجملتين المتناقضتين، وتقول موقفك.",
+     "intro": [
+      {
+       "ar": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً، وتناقش الجملتين المتناقضتين، وتقول موقفك."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-3-w1",
@@ -15625,7 +16093,11 @@
      "type": "speak",
      "points": 48,
      "teile": 2,
-     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. الجزء 1A: عرض. الجزء 1B: تلخيص وأسئلة. الجزء 2: مناقشة اقتباس.",
+     "intro": [
+      {
+       "ar": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. الجزء 1A: عرض. الجزء 1B: تلخيص وأسئلة. الجزء 2: مناقشة اقتباس."
+      }
+     ],
      "tasks": [
       {
        "id": "c1-3-s1a",
