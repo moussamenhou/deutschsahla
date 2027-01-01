@@ -154,7 +154,7 @@ export async function examIndex(){
         const r=done[x.id];
         return `<div class="exam-card ready">
           <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
-            <div style="min-width:0"><div class="h3">${titleHtml(x.title)}</div><div class="tag ex-sub" style="margin-top:.15rem">${esc(x.sub)}</div></div>
+            <div style="min-width:0"><div class="h3">${titleHtml(x.title)}</div><div class="tag ex-sub" style="margin-top:.15rem">${mix(esc(x.sub))}</div></div>
             ${r?`<span class="chip ${r.pct>=60?'chip-ok':''}">آخر نتيجة ${r.pct}%</span>`:'<span class="chip chip-gold">جديد</span>'}
           </div>
           <p class="small" style="margin:.2rem 0 0;max-width:66ch">${mix(esc(x.desc))}</p>

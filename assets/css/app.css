@@ -14,6 +14,7 @@
 .brand{display:flex;align-items:center;gap:.6rem;font-family:var(--f-disp);font-weight:800;font-size:1.1rem;letter-spacing:0;line-height:1}
 .brand svg{width:26px;height:26px;flex:none}
 /* the name is Latin now, so it is set in the Latin face, not in the Arabic one */
+.lat{font-family:var(--f-lat)}
 .brand-name{font-family:var(--f-lat);font-weight:800;letter-spacing:-.015em;font-size:1.06rem}
 .brand small{display:block;font-family:var(--f-lat);font-size:.53rem;letter-spacing:.3em;color:var(--muted-2);font-weight:600;margin-top:3px}
 .nav{display:none;gap:.1rem;margin-inline:auto}
