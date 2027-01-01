@@ -56,6 +56,58 @@ OFFICIAL = {
 }
 
 
+
+# The rows we know differ, each with the reason and what it will take. The gate fails
+# on any mismatch that is not on this list, so the list can only shrink: a paper that
+# adds a new row has to come here and say so, in a diff somebody reads.
+ALLOW = {
+    # A1: Lesen Teil 2 is "a oder b" and Teil 3 is richtig/falsch, ours offer three
+    # options in both; Hören Teil 3 is a/b/c and ours offers two. Mechanical: options
+    # out, options in, keys re-derived.
+    ('telc-a1', 'lesen', 2): 'official a oder b, ours 3 options',
+    ('telc-a1', 'lesen', 3): 'official richtig/falsch, ours 3 options',
+    ('telc-a1', 'hoeren', 3): 'official a/b/c, ours 2 options',
+    ('telc-a1-2', 'lesen', 2): 'official a oder b, ours 3 options',
+    ('telc-a1-2', 'lesen', 3): 'official richtig/falsch, ours 3 options',
+    ('telc-a1-2', 'hoeren', 3): 'official a/b/c, ours 2 options',
+    ('telc-a1-3', 'lesen', 2): 'official a oder b, ours 3 options',
+    ('telc-a1-3', 'lesen', 3): 'official richtig/falsch, ours 3 options',
+    ('telc-a1-3', 'hoeren', 3): 'official a/b/c, ours 2 options',
+
+    # A2: Hören Teil 3 is a Zuordnung onto a board; ours is three options per item.
+    ('telc-a2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
+    ('telc-a2-2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
+    ('telc-a2-3', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
+
+    # B1 and B2 Lesen Teil 1: ten headlines a-j for five texts; ours gives a few per item.
+    ('telc-b1', 'lesen', 1): 'official ten-headline board, ours 4 per item',
+    ('telc-b1-2', 'lesen', 1): 'official ten-headline board, ours 4 per item',
+    ('telc-b1-3', 'lesen', 1): 'official ten-headline board, ours 4 per item',
+    ('telc-b2', 'lesen', 1): 'official ten-headline board, ours 3 per item',
+    ('telc-b2-2', 'lesen', 1): 'official ten-headline board, ours 3 per item',
+    ('telc-b2-3', 'lesen', 1): 'official ten-headline board, ours 3 per item',
+
+    # B1 Lesen Teil 2 is a/b/c; ours offers four. Teil 3 is ads a-l with x; ours
+    # offers four advertisements inside each question.
+    ('telc-b1', 'lesen', 2): 'official a/b/c, ours 4 options',
+    ('telc-b1-2', 'lesen', 2): 'official a/b/c, ours 4 options',
+    ('telc-b1-3', 'lesen', 2): 'official a/b/c, ours 4 options',
+    ('telc-b1', 'lesen', 3): 'official ads a-l board + x, ours 4 ads per item',
+    ('telc-b1-2', 'lesen', 3): 'official ads a-l board + x, ours 4-5 ads per item',
+    ('telc-b1-3', 'lesen', 3): 'official ads a-l board + x, ours 4-5 ads per item',
+
+    # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
+    # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
+    # C1 papers use four throughout.
+    ('telc-c1', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
+    ('telc-c1-2', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
+    ('telc-c1-3', 'hoeren', 1): 'official Zuordnung board, ours 2 options per item',
+    ('telc-c1', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
+    ('telc-c1-2', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
+    ('telc-c1-3', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
+    ('telc-c1-3', 'lesen', 1): 'mixed 3 and 4 options, c1 and c1-2 use 4 throughout',
+}
+
 def main():
     data = json.load(open(os.path.join(SITE, 'de', 'data', 'exams.json'), encoding='utf-8'))
     bad = 0
@@ -76,8 +128,14 @@ def main():
                     print('  %-16s T%-3s ours %2d q, %s  official: no row' % (part['id'], t, len(items), opts))
                     continue
                 oq, oo, task = off
-                ok = (len(items) == oq and (oo is None or opts == [oo]))
-                if not ok:
+                # a row the source does not settle cannot pass by default: it has to be
+                # named in the allowlist like any other known difference
+                ok = (oo is not None and len(items) == oq and opts == [oo])
+                known = ALLOW.get((e['id'], part['id'], t))
+                if not ok and known:
+                    ok = True
+                    task = 'KNOWN: ' + known
+                elif not ok:
                     bad += 1
                 print('  %-16s T%-3s ours %2d q, %-9s official %2d q, %-4s %-34s %s'
                       % (part['id'], t, len(items), str(opts), oq,

@@ -98,5 +98,8 @@ if __name__ == '__main__':
         build(s, check)
     # The gate: an item nobody can answer fails the build here, where every data
     # build already passes, rather than in front of a learner.
-    import check_exam_texts
-    sys.exit(check_exam_texts.main(sites))
+    import check_exam_texts, conformance
+    rc = check_exam_texts.main(sites)
+    # the second gate: the shape of every part against the official structure, with the
+    # rows we know about named in conformance.ALLOW and everything else failing
+    sys.exit(conformance.main() or rc)
