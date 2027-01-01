@@ -306,8 +306,8 @@ export async function workLeben(){
     <div class="wk-box">
       <h2 class="h4">الأجر الأدنى</h2>
       <p>الحد الأدنى القانوني للأجر: <b>13,90 يورو في الساعة</b> من 1 يناير 2026، ويصل <b>14,60 يورو</b> من 1 يناير 2027. هذه زيادة إجمالية بـ13,88% على مرحلتين.</p>
-      ${REF('وزارة العمل والشؤون الاجتماعية (BMAS)، 29.10.2025','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/mindestlohn-steigt-zum-ersten-januar-2026.html','2025-10-29')}
-      ${REF('BMAS، بيان 29.12.2026: 14,60 يورو من 1 يناير 2027','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html','2026-12-29')}
+      ${REF('وزارة العمل والشؤون الاجتماعية (BMAS)','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/mindestlohn-steigt-zum-ersten-januar-2026.html','2025-10-29')}
+      ${REF('BMAS، بيان 29.12.2026: 14,60 يورو من 1 يناير 2027','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html')}
     </div>
 
     <div class="wk-box">
@@ -329,14 +329,14 @@ export async function workLeben(){
     <div class="wk-box">
       <h2 class="h4">الوقت والعطلة والتجربة</h2>
       <ul class="wk-ul">
-        <li><b>ساعات العمل:</b> النهار لا يتعدى 8 ساعات، ويمكن أن يصل 10 بشرط أن يكون المعدل 8 ساعات في النهار على 6 شهور أو 24 أسبوعاً. <span class="wk-inline-src">ArbZG § 3</span></li>
-        <li><b>العطلة السنوية:</b> 24 يوماً في السنة على الأقل، أي 4 أسابيع على أساس 6 أيام في الأسبوع. وكثير من العقود تعطي أكثر. <span class="wk-inline-src">BUrlG § 3</span></li>
+        <li><b>ساعات العمل:</b> النهار لا يتعدى 8 ساعات، ويمكن أن يصل 10 بشرط أن يكون المعدل 8 ساعات في النهار على 6 شهور أو 24 أسبوعاً. <span class="wk-inline-src"><bdi class="lat">ArbZG § 3</bdi></span></li>
+        <li><b>العطلة السنوية:</b> 24 يوماً في السنة على الأقل، أي 4 أسابيع على أساس 6 أيام في الأسبوع. وكثير من العقود تعطي أكثر. <span class="wk-inline-src"><bdi class="lat">BUrlG § 3</bdi></span></li>
         <li><b>مدة التجربة:</b> 6 شهور كحد أقصى، وفيها الإشعار أسبوعان. <span class="wk-inline-src"><bdi class="lat">BGB § 622 (3)</bdi></span></li>
         <li><b>الإشعار العادي:</b> 4 أسابيع. ويطول مع الأقدمية إذا كان الفسخ من المشغّل. <span class="wk-inline-src"><bdi class="lat">BGB § 622 (1)</bdi></span></li>
       </ul>
-      ${REF('ArbZG § 3 — قانون ساعات العمل','https://www.gesetze-im-internet.de/arbzg/__3.html')}
-      ${REF('BUrlG § 3 — قانون العطلة','https://www.gesetze-im-internet.de/burlg/__3.html')}
-      ${REF('BGB § 622 — مدة الإشعار','https://www.gesetze-im-internet.de/bgb/__622.html')}
+      ${REF('\u2066ArbZG § 3\u2069 — قانون ساعات العمل','https://www.gesetze-im-internet.de/arbzg/__3.html')}
+      ${REF('\u2066BUrlG § 3\u2069 — قانون العطلة','https://www.gesetze-im-internet.de/burlg/__3.html')}
+      ${REF('\u2066BGB § 622\u2069 — مدة الإشعار','https://www.gesetze-im-internet.de/bgb/__622.html')}
     </div>
 
     <div class="wk-box">
