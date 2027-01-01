@@ -1116,6 +1116,7 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 .wr-src{margin-top:.35rem}
 .wr-src summary{color:var(--gold-text);cursor:pointer;list-style:none}
 .wr-src summary::-webkit-details-marker{display:none}
-.wr-src summary::before{content:"▸ ";font-size:.8em}
+/* the forward direction in a right-to-left list is left, so the closed marker points left */
+.wr-src summary::before{content:"◂ ";font-size:.8em}
 .wr-src[open] summary::before{content:"▾ "}
 .wr-src .wr-tx{max-height:14rem;overflow:auto}
