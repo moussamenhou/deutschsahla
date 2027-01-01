@@ -236,7 +236,7 @@ function mountExam(el,ex,run){
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
           <div class="ex-q">${mix(esc(q.q))}</div>
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
-          <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}><span class="k">${/^X\s*[—–-]/.test(o)?'X':('ABCDE'[j]||'')}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
+          <div class="ex-opts">${q.opts.map((o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}><span class="k">${/^\s*[xX]\s*[—–-]/.test(o)?'x':('ABCDE'[j]||'')}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div></div>`;
       }).join('');
     }else if(p.type==='write'||p.type==='speak'){
       h+=`<div class="ls-note" style="margin-bottom:.7rem">هذا الجزء لا يُصحَّح آلياً ولا يراه مصحح بشري: تقارنه بنموذج الجواب بنفسك.</div>`;
