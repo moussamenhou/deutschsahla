@@ -10513,6 +10513,1190 @@
     "fresh": 74,
     "fromTrainer": 0
    }
+  },
+  {
+   "id": "telc-c1-2",
+   "level": "c1",
+   "format": "c1",
+   "paper": 2,
+   "title": "نموذج 2 على شكل telc C1 Hochschule",
+   "sub": "telc C1 Hochschule · النموذج الثاني · بنية telc، لا ورقة رسمية · نموذج DeutschSahla",
+   "desc": "ورقة ثانية بنفس بنية telc C1 Hochschule: Leseverstehen 3 Teile (24 سؤالاً، 48 نقطة)، Sprachbausteine (22 فراغاً، 22 نقطة)، Hörverstehen 3 Teile (28 سؤالاً، 48 نقطة)، Schreiben مقالان تختار واحداً (48 نقطة)، Sprechen 3 أجزاء (48 نقطة). مواضيعها جديدة: النوم والتعلم، اختيار التخصص، التطوع، والعمل الهجين. وكل جواب فيه سطر يشرح علاش، بالكلمات الألمانية اللي كتحمل الجواب.",
+   "duration": 200,
+   "total": 214,
+   "pass": 128,
+   "items": 74,
+   "content": {
+    "objective": 74,
+    "fresh": 74,
+    "fromTrainer": 0
+   },
+   "parts": [
+    {
+     "id": "lesen",
+     "name": "Leseverstehen",
+     "minutes": 90,
+     "type": "mcq",
+     "points": 48,
+     "teile": 3,
+     "intro": "Leseverstehen: 3 Teile، 24 سؤالاً، 48 نقطة، و90 دقيقة مشتركة مع Sprachbausteine. Teil 1 (6 أسئلة، 2 نقطة لكل واحد): Textrekonstruktion — 6 جمل تدخل مكانها في النص. النص: «Schlaf ist ein Thema, das lange nur die Medizin interessierte. ▢1 Die großen Erhebungen der letzten Jahre zeigen, dass Schlafmangel die Fehlerquote erhöht und die Stimmung senkt. ▢2 Wer zu wenig schläft, erinnert sich schlechter an das, was er gelernt hat. ▢3 Im Tiefschlaf werden die Eindrücke des Tages geordnet und gespeichert; fehlt diese Phase, bleibt Gelerntes unverbunden. ▢4 Wer dauerhaft weniger als sechs Stunden schläft, reagiert langsamer und wird krankheitsanfälliger — der Nutzen des kurzen Schlafs verschwindet. ▢5 Und das ist die eigentliche Nachricht: Schlaf lässt sich nicht durch Willen ersetzen. ▢6» Teil 2 (6 أسئلة، 2 نقطة لكل واحد): Selektives Verstehen — كل سؤال يشير إلى قسم من A حتى E. النص: «A) Wer heute ein Studium beginnt, hat oft eine klare Vorstellung vom Fach — ohne je eine Vorlesung besucht zu haben. B) Die Studienberatung kommt meist erst, wenn die Entscheidung gefallen ist; dann geht es um Schadensbegrenzung. C) Besonders hoch ist die Abbruchquote in den Ingenieurwissenschaften: Dort bricht fast jeder Dritte ab. D) Ein Praktikum zeigt schneller als jede Broschüre, ob der Alltag zum eigenen Bild passt. E) Die Hochschulen haben ihre Beratung ausgebaut, und sie betonen: Ein Abbruch ist kein Urteil über den Menschen.» Teil 3 (12 سؤالاً، 2 نقطة لكل واحد): richtig / falsch / nicht im Text. النص: «Die Zahl der Studierenden ist in den vergangenen zehn Jahren deutlich gestiegen. Die Zahl der Lehrenden wuchs langsamer als die der Studierenden, und das Verhältnis hat sich dadurch verschlechtert. In einzelnen Fächern kommen mehr als fünfzig Studierende auf eine Lehrkraft. Befragt wurden Studierende an zwölf Hochschulen; nur eine Minderheit fühlt sich ausreichend betreut. Die Autorinnen empfehlen kleinere Seminare und mehr Tutorien und fordern eine bessere Finanzierung der Lehre. Die Ergebnisse gelten nur für Universitäten, nicht für Fachhochschulen.»",
+     "questions": [
+      {
+       "q": "Lücke 1 — أي جملة تناسب المكان ▢1؟",
+       "opts": [
+        "Wer wenig schläft, erkältet sich häufiger.",
+        "Erst seit Kurzem gibt es belastbare Zahlen dazu.",
+        "Der Zusammenhang ist seit Langem bekannt, aber lange unterschätzt.",
+        "Die Teilnehmer wurden nach dem Zufallsprinzip ausgewählt."
+       ],
+       "a": 1,
+       "why": "„Erst seit Kurzem gibt es belastbare Zahlen“ كتربط مع اللي من بعدها: الأبحاث الجديدة — الربط الزمني.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-1"
+      },
+      {
+       "q": "Lücke 2 — أي جملة تناسب المكان ▢2؟",
+       "opts": [
+        "Die Ergebnisse überraschten selbst die Forscher.",
+        "Am bekanntesten ist der Einfluss auf das Gedächtnis.",
+        "Die Studie wurde von einer Krankenkasse finanziert.",
+        "Kritik kam vor allem aus der Praxis."
+       ],
+       "a": 1,
+       "why": "„Am bekanntesten ist … das Gedächtnis“ كتجيب مثال معروف قبل ما تدخل التفاصيل.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-2"
+      },
+      {
+       "q": "Lücke 3 — أي جملة تناسب المكان ▢3؟",
+       "opts": [
+        "Dort arbeitet das Gehirn am wenigsten.",
+        "Dort misst man die Körpertemperatur.",
+        "Dort entstehen die meisten Träume.",
+        "Dort werden die Eindrücke des Tages geordnet und gespeichert."
+       ],
+       "a": 3,
+       "why": "„Dort werden die Eindrücke geordnet“ كتفسر علاش النوم مهم للذاكرة — نفس الموضوع.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-3"
+      },
+      {
+       "q": "Lücke 4 — أي جملة تناسب المكان ▢4؟",
+       "opts": [
+        "Die Probanden schliefen in einem Labor.",
+        "Bei chronischem Schlafmangel kehrt sich der Effekt um.",
+        "Das gilt allerdings nur für junge Menschen.",
+        "Die Messungen dauerten drei Nächte."
+       ],
+       "a": 1,
+       "why": "„kehrt sich der Effekt um“ كتجيب الاستثناء بعد القاعدة: „bei chronischem Schlafmangel“.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-4"
+      },
+      {
+       "q": "Lücke 5 — أي جملة تناسب المكان ▢5؟",
+       "opts": [
+        "Die Autoren bezweifeln die Ergebnisse.",
+        "Die Autoren fordern mehr Geld für Labore.",
+        "Die Autoren sprechen von einem vorläufigen Befund.",
+        "Die Autoren empfehlen daher feste Zeiten."
+       ],
+       "a": 3,
+       "why": "„empfehlen daher feste Zeiten“ كتجيب التوصية بعد المشكل — „daher“ كتربط السبب بالنتيجة.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-5"
+      },
+      {
+       "q": "Lücke 6 — أي جملة تناسب المكان ▢6؟",
+       "opts": [
+        "Wer das ignoriert, sollte zum Arzt gehen.",
+        "Ob das reicht, ist damit noch nicht gesagt.",
+        "Die Studie ist damit abgeschlossen.",
+        "Mehr Schlaf ist also keine Frage des Willens allein."
+       ],
+       "a": 3,
+       "why": "„keine Frage des Willens allein“ كتخلص النص بفكرة عامة، ماشي بتفصيل جديد.",
+       "teil": 1,
+       "teilTitle": "Textrekonstruktion",
+       "id": "telc-c1-2-lesen-t1-6"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Viele entscheiden sich für ein Fach, ohne es vorher ausprobiert zu haben?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 0,
+       "why": "القسم A: „ohne je eine Vorlesung besucht zu haben“ يعني بلا ما يحضر حتى درس.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-7"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Die Zahl der Studienabbrecher ist in manchen Fächern besonders hoch?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 2,
+       "why": "القسم C: „in den Ingenieurwissenschaften bricht fast jeder Dritte ab“ يعني الثلث كيحبس.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-8"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Beratung wird oft erst gesucht, wenn es zu spät ist?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 1,
+       "why": "القسم B: „kommen meist erst, wenn die Entscheidung gefallen ist“ يعني كيجيو من بعد ما تقرر.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-9"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Praktika helfen, die Wahl zu prüfen?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 3,
+       "why": "القسم D: „Ein Praktikum zeigt schneller als jede Broschüre“ يعني التجربة كتوري أكثر من الكتيب.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-10"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Die Hochschulen haben ihr Angebot an Beratung ausgeweitet?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 4,
+       "why": "القسم E: „Die Hochschulen haben ihre Beratung ausgebaut“ يعني زادو فالإرشاد.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-11"
+      },
+      {
+       "q": "In welchem Abschnitt steht: Ein Abbruch ist kein endgültiges Scheitern?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "a": 4,
+       "why": "القسم E: „Ein Abbruch ist kein Urteil über den Menschen“ يعني الحبس ماشي حكم على الشخص.",
+       "teil": 2,
+       "teilTitle": "Selektives Verstehen",
+       "id": "telc-c1-2-lesen-t2-12"
+      },
+      {
+       "q": "13. Die Zahl der Studierenden ist in den letzten zehn Jahren gestiegen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Die Zahl der Studierenden ist in den vergangenen zehn Jahren deutlich gestiegen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-13"
+      },
+      {
+       "q": "14. Die Zahl der Lehrenden ist im gleichen Zeitraum stärker gestiegen als die der Studierenden.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Die Zahl der Lehrenden wuchs langsamer als die der Studierenden.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-14"
+      },
+      {
+       "q": "15. Das Betreuungsverhältnis hat sich verbessert.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Das Verhältnis hat sich dadurch verschlechtert.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-15"
+      },
+      {
+       "q": "16. In einigen Fächern kommen mehr als fünfzig Studierende auf eine Lehrkraft.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „In einzelnen Fächern kommen mehr als fünfzig Studierende auf eine Lehrkraft.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-16"
+      },
+      {
+       "q": "17. Die Autorinnen empfehlen kleinere Seminare.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Sie empfehlen kleinere Seminare und mehr Tutorien.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-17"
+      },
+      {
+       "q": "18. Die Autorinnen schlagen vor, die Zahl der Studienplätze zu verringern.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيهضرش على تقليل المقاعد، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-18"
+      },
+      {
+       "q": "19. Die Mehrheit der Befragten fühlt sich ausreichend betreut.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Nur eine Minderheit fühlt sich ausreichend betreut.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-19"
+      },
+      {
+       "q": "20. Die Befragung fand an zwölf Hochschulen statt.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Befragt wurden Studierende an zwölf Hochschulen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-20"
+      },
+      {
+       "q": "21. Studierende in technischen Fächern sind zufriedener als andere.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيقارنش الرضا بين التخصصات، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-21"
+      },
+      {
+       "q": "22. Die Ergebnisse gelten für alle Hochschultypen.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 1,
+       "why": "النص: „Die Ergebnisse gelten nur für Universitäten, nicht für Fachhochschulen.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-22"
+      },
+      {
+       "q": "23. Der Bericht wurde von den Hochschulen selbst in Auftrag gegeben.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 2,
+       "why": "النص ما كيقولش شكون طلب التقرير، إذن „nicht im Text“.",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-23"
+      },
+      {
+       "q": "24. Die Autorinnen fordern eine bessere Finanzierung der Lehre.",
+       "opts": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "a": 0,
+       "why": "النص: „Sie fordern eine bessere Finanzierung der Lehre.“",
+       "teil": 3,
+       "teilTitle": "Detailverstehen und Globalverstehen",
+       "id": "telc-c1-2-lesen-t3-24"
+      }
+     ]
+    },
+    {
+     "id": "sprachbausteine",
+     "name": "Sprachbausteine",
+     "minutes": 25,
+     "type": "mcq",
+     "points": 22,
+     "teile": 1,
+     "intro": "Sprachbausteine: 22 فراغاً، 22 نقطة. اقرأ الرسالة أولاً ثم اختر الكلمة المناسبة لكل فراغ (4 اختيارات). الرسالة: «Sehr geehrte Frau Professorin Neumann, vielen Dank für Ihre Rückmeldung ▢1 den Antrag. Ich ▢2 Ihnen für die schnelle Antwort. Leider muss ich Ihnen mitteilen, ▢3 mein Antrag abgelehnt wurde. Die Gründe ▢4 mir nicht nachvollziehbar. Ich habe die Unterlagen ▢5 eingereicht. ▢6 der Rücksprache mit meiner Betreuerin möchte ich den Antrag erneuern. Ich wäre Ihnen ▢7, wenn Sie den Fall erneut prüfen könnten. Bitte ▢8 Sie mir mit, welche Fristen gelten. Die Frist ▢9 Ende des Monats. Ich ▢10 mich auf Ihre Antwort. ▢11 meines Umzugs habe ich die Post nicht erhalten. Ich bin ▢12 davon ausgegangen, dass die Frist gilt. Sollte dies nicht ▢13, werde ich Einspruch einlegen. Ich bitte um eine ▢14 Bestätigung. Für Rückfragen stehe ich Ihnen gerne ▢15. Die Entscheidung ▢16 von der Kommission geprüft. Ich hoffe, dass sich die Angelegenheit ▢17 lässt. ▢18 ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden. Ich möchte mich für die ▢19 entschuldigen. Bitte ▢20 Sie mir den Eingang der Unterlagen. Ich ▢21 Ihnen für Ihr Verständnis. Mit freundlichen ▢22»",
+     "questions": [
+      {
+       "q": "Lücke 1 — Rückmeldung ___ den Antrag",
+       "opts": [
+        "auf",
+        "zu",
+        "über",
+        "für"
+       ],
+       "a": 1,
+       "why": "„die Rückmeldung zu etwas“ هي التركيبة الصحيحة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-1"
+      },
+      {
+       "q": "Lücke 2 — Ich ___ Ihnen für die schnelle Antwort.",
+       "opts": [
+        "danke",
+        "verdanke",
+        "bedanke",
+        "bedankt"
+       ],
+       "a": 2,
+       "why": "„sich bei jemandem bedanken“ — مع „Ihnen“ كتولي „ich bedanke mich bei Ihnen“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-2"
+      },
+      {
+       "q": "Lücke 3 — Leider muss ich Ihnen mitteilen, ___ mein Antrag abgelehnt wurde.",
+       "opts": [
+        "dass",
+        "ob",
+        "weil",
+        "damit"
+       ],
+       "a": 0,
+       "why": "„mitteilen, dass …“ كتجيب الخبر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-3"
+      },
+      {
+       "q": "Lücke 4 — Die Gründe ___ mir nicht nachvollziehbar.",
+       "opts": [
+        "haben",
+        "werden",
+        "sind",
+        "ist"
+       ],
+       "a": 2,
+       "why": "„Die Gründe“ جمع، إذن „sind“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-4"
+      },
+      {
+       "q": "Lücke 5 — Ich habe die Unterlagen ___ eingereicht.",
+       "opts": [
+        "fristlich",
+        "fristgemäßig",
+        "fristgerecht",
+        "fristbar"
+       ],
+       "a": 2,
+       "why": "„fristgerecht“ يعني فالأجل، وهي الصيغة الرسمية.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-5"
+      },
+      {
+       "q": "Lücke 6 — ___ der Rücksprache mit meiner Betreuerin möchte ich den Antrag erneuern.",
+       "opts": [
+        "Nachdem",
+        "Nach",
+        "Wegen",
+        "Trotz"
+       ],
+       "a": 1,
+       "why": "„nach der Rücksprache“ يعني من بعد المشاورة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-6"
+      },
+      {
+       "q": "Lücke 7 — Ich wäre Ihnen ___ , wenn Sie den Fall erneut prüfen könnten.",
+       "opts": [
+        "dankend",
+        "gedankt",
+        "bedankt",
+        "dankbar"
+       ],
+       "a": 3,
+       "why": "„Ihnen dankbar sein“ هي التركيبة الرسمية.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-7"
+      },
+      {
+       "q": "Lücke 8 — Bitte ___ Sie mir mit, welche Fristen gelten.",
+       "opts": [
+        "teilen",
+        "teil",
+        "teilt",
+        "teilen Sie"
+       ],
+       "a": 0,
+       "why": "„jemandem etwas mitteilen“ — „teilen Sie mir mit“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-8"
+      },
+      {
+       "q": "Lücke 9 — Die Frist ___ Ende des Monats.",
+       "opts": [
+        "geht",
+        "steht",
+        "fährt",
+        "läuft"
+       ],
+       "a": 3,
+       "why": "„Die Frist läuft“ يعني الأجل كيسالي.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-9"
+      },
+      {
+       "q": "Lücke 10 — Ich ___ mich auf Ihre Antwort.",
+       "opts": [
+        "freue",
+        "freuen",
+        "freut",
+        "freue mich"
+       ],
+       "a": 0,
+       "why": "„sich freuen auf“ مع „ich“: „ich freue mich“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-10"
+      },
+      {
+       "q": "Lücke 11 — ___ meines Umzugs habe ich die Post nicht erhalten.",
+       "opts": [
+        "Wegen",
+        "Trotz",
+        "Während",
+        "Innerhalb"
+       ],
+       "a": 0,
+       "why": "„wegen“ + Genitiv: „wegen meines Umzugs“ يعني بسبب النقلة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-11"
+      },
+      {
+       "q": "Lücke 12 — Ich bin ___ davon ausgegangen, dass die Frist gilt.",
+       "opts": [
+        "fälschlichweise",
+        "falschlicherweise",
+        "fälschlicherweise",
+        "fälschlich"
+       ],
+       "a": 2,
+       "why": "„fälschlicherweise“ يعني بالغلط، وهي الصيغة الصحيحة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-12"
+      },
+      {
+       "q": "Lücke 13 — Sollte dies nicht ___ , werde ich Einspruch einlegen.",
+       "opts": [
+        "treffen",
+        "zutrifft",
+        "trefft",
+        "zutreffen"
+       ],
+       "a": 3,
+       "why": "„zutreffen“ يعني يكون صحيح؛ بعد „sollte“ كيجي المصدر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-13"
+      },
+      {
+       "q": "Lücke 14 — Ich bitte um eine ___ Bestätigung.",
+       "opts": [
+        "schriftliche",
+        "schriftlich",
+        "schriftlichen",
+        "schrifftliche"
+       ],
+       "a": 0,
+       "why": "„eine schriftliche Bestätigung“ — صفة مؤنث فالنصب.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-14"
+      },
+      {
+       "q": "Lücke 15 — Für Rückfragen stehe ich Ihnen gerne ___.",
+       "opts": [
+        "zur Verwendung",
+        "zum Verfügung",
+        "in Verfügung",
+        "zur Verfügung"
+       ],
+       "a": 3,
+       "why": "„zur Verfügung stehen“ يعني رهن الإشارة.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-15"
+      },
+      {
+       "q": "Lücke 16 — Die Entscheidung ___ von der Kommission geprüft.",
+       "opts": [
+        "wird",
+        "werden",
+        "ist",
+        "hat"
+       ],
+       "a": 0,
+       "why": "„Die Entscheidung“ مفرد، والمجهول: „wird … geprüft“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-16"
+      },
+      {
+       "q": "Lücke 17 — Ich hoffe, dass sich die Angelegenheit ___ lässt.",
+       "opts": [
+        "klärt",
+        "geklärt",
+        "klären",
+        "klärte"
+       ],
+       "a": 2,
+       "why": "„sich klären lassen“ — بعد „lassen“ كيجي المصدر.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-17"
+      },
+      {
+       "q": "Lücke 18 — ___ ich die Unterlagen früher geschickt hätte, wäre der Antrag bewilligt worden.",
+       "opts": [
+        "Wenn",
+        "Ob",
+        "Als",
+        "Dass"
+       ],
+       "a": 0,
+       "why": "„wenn“ + Konjunktiv II فالماضي: شرط غير حقيقي.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-18"
+      },
+      {
+       "q": "Lücke 19 — Ich möchte mich für die ___ entschuldigen.",
+       "opts": [
+        "Unannehmlichkeit",
+        "Unannehmlichkeiten",
+        "Unannehmlichkeitenkeit",
+        "Unannehmlich"
+       ],
+       "a": 1,
+       "why": "„sich für die Unannehmlichkeiten entschuldigen“ يعني يعتذر على الإزعاج (جمع).",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-19"
+      },
+      {
+       "q": "Lücke 20 — Bitte ___ Sie mir den Eingang der Unterlagen.",
+       "opts": [
+        "bestätigt",
+        "bestätige",
+        "bestätigen",
+        "bestätigung"
+       ],
+       "a": 2,
+       "why": "„bestätigen“ — „bestätigen Sie mir“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-20"
+      },
+      {
+       "q": "Lücke 21 — Ich ___ Ihnen für Ihr Verständnis.",
+       "opts": [
+        "bedanke",
+        "verdanke",
+        "danke",
+        "danken"
+       ],
+       "a": 2,
+       "why": "„ich danke Ihnen“ — بلا „mich“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-21"
+      },
+      {
+       "q": "Lücke 22 — Mit freundlichen ___",
+       "opts": [
+        "Grüße",
+        "Grüßen",
+        "Grüssen",
+        "Grüsse"
+       ],
+       "a": 1,
+       "why": "الختام الرسمي بالضبط: „Mit freundlichen Grüßen“.",
+       "teil": 1,
+       "teilTitle": "Grammatik und Lexik",
+       "id": "telc-c1-2-sprachbausteine-t1-22"
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "name": "Hörverstehen",
+     "minutes": 40,
+     "type": "listen",
+     "points": 48,
+     "teile": 3,
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، نقطة لكل واحد): 8 رسائل قصيرة. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "questions": [
+      {
+       "q": "1. الموظف سيعمل من المنزل غداً.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„ich arbeite von zu Hause aus“ يعني غادي يخدم من الدار، و„morgen“ يعني غداً.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-1",
+       "say": "Guten Morgen Frau Lang, hier ist Tolga Demir. Wegen der Bauarbeiten komme ich morgen nicht ins Büro, ich arbeite von zu Hause aus. Erreichbar bin ich wie immer."
+      },
+      {
+       "q": "2. السيمينار تبدلات بلاصتو ولكن الوقت باقي هو هو.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„nicht in Raum 204 … sondern im Hörsaal C“ يعني تبدلت القاعة، و„Die Uhrzeit bleibt unverändert“ يعني الوقت ما تبدلش.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-2",
+       "say": "Achtung, eine Mitteilung für alle Teilnehmenden des Seminars Wissenschaftliches Schreiben: Der Kurs findet heute nicht in Raum 204 statt, sondern im Hörsaal C. Die Uhrzeit bleibt unverändert."
+      },
+      {
+       "q": "3. المكتبة المركزية تُغلق الأسبوع القادم كاملاً.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„Am kommenden Wochenende“ يعني غير نهاية الأسبوع، ماشي الأسبوع كامل.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-3",
+       "say": "Die Stadtbibliothek informiert: Am kommenden Wochenende bleibt die Zentralbibliothek geschlossen, weil das Dach saniert wird. Die Zweigstellen sind wie gewohnt geöffnet."
+      },
+      {
+       "q": "4. الحافلة 14 غادي تجي متأخرة بسبب التحويلة.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„Wegen einer Umleitung … Verspätungen von bis zu zehn Minuten“ يعني تأخير بسبب التحويلة.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-4",
+       "say": "Information für die Fahrgäste der Linie 14: Wegen einer Umleitung kann es in den nächsten Tagen zu Verspätungen von bis zu zehn Minuten kommen. Bitte planen Sie zusätzliche Zeit ein."
+      },
+      {
+       "q": "5. على المترشح أن يعيد إرسال الوثائق كاملة.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„nur die noch fehlende Bescheinigung“ يعني غير الشهادة الناقصة، والباقي واصل.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-5",
+       "say": "Bewerbungsbüro der Hochschule: Bitte reichen Sie bis Freitag nur die noch fehlende Bescheinigung ein. Alle anderen Unterlagen liegen uns vollständig vor."
+      },
+      {
+       "q": "6. الاجتماع تأجل ليومين.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "من الثلاثاء للخميس يعني جوج أيام، و„zur gleichen Zeit“ يعني نفس الوقت.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-6",
+       "say": "Hallo zusammen, das Treffen am Dienstag müssen wir leider verschieben. Der neue Termin ist Donnerstag zur gleichen Zeit, gleicher Raum."
+      },
+      {
+       "q": "7. التكوين مجاني لجميع المشاركين.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 1,
+       "why": "„ist kostenpflichtig“ يعني مؤدى، و„Ausgenommen sind Studierende“ يعني غير الطلبة استثناء.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-7",
+       "say": "Die Volkshochschule teilt mit: Der Kurs «Deutsch für den Beruf» ist kostenpflichtig. Ausgenommen sind Studierende, die einen Nachweis vorlegen."
+      },
+      {
+       "q": "8. الطبيب كيستقبل غير بالموعد.",
+       "opts": [
+        "richtig — صحيح",
+        "falsch — غالط"
+       ],
+       "a": 0,
+       "why": "„ausschließlich nach Terminvergabe“ يعني غير بالموعد.",
+       "teil": 1,
+       "teilTitle": "Globalverstehen",
+       "id": "telc-c1-2-hoeren-t1-8",
+       "say": "Praxis Doktor Albrecht: In dieser Woche behandeln wir ausschließlich nach Terminvergabe. Akutfälle wenden sich bitte an die Notfallpraxis am Klinikum."
+      },
+      {
+       "q": "1. ما الذي دفع الشركات لتجربة العمل الهجين؟",
+       "opts": [
+        "قانون جديد",
+        "طلب النقابات",
+        "ضغط المنافسة على الكفاءات"
+       ],
+       "a": 2,
+       "why": "„der Druck … weil die Konkurrenz zwei Tage Homeoffice angeboten hat“ يعني الضغط من المنافسة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-1",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "2. كيف تُقاس الإنتاجية حسب Baumann؟",
+       "opts": [
+        "بعدد الساعات",
+        "بعدد الاجتماعات",
+        "بالمهام المنجزة"
+       ],
+       "a": 2,
+       "why": "„nicht in Stunden, sondern in erledigten Aufgaben“ يعني بالمهام ماشي بالساعات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-2",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "3. كم زاد عدد الملفات المنجزة؟",
+       "opts": [
+        "12 بالمائة",
+        "20 بالمائة",
+        "2 بالمائة"
+       ],
+       "a": 0,
+       "why": "„um zwölf Prozent gestiegen“ يعني 12 بالمائة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-3",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "4. ما سبب الزيادة في رأيه؟",
+       "opts": [
+        "زيادة ساعات العمل",
+        "تحسن التنسيق بين الفرق",
+        "تقليل عدد الموظفين"
+       ],
+       "a": 1,
+       "why": "„vor allem ein Effekt besserer Absprachen“ يعني تحسن الاتفاقات/التنسيق.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-4",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "5. ما أكبر مشكل واجهوه؟",
+       "opts": [
+        "الأجهزة والتقنية",
+        "التكاليف",
+        "إدماج الموظفين الجدد"
+       ],
+       "a": 2,
+       "why": "„Nicht die Technik, sondern die Einarbeitung neuer Kollegen“ يعني إدماج الجدد، ماشي التقنية.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-5",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "6. لماذا الإدماج صعب في البيت؟",
+       "opts": [
+        "لأن التعلم يحدث بالإنصات",
+        "لأن الإنترنت ضعيف",
+        "لأن الملفات ناقصة"
+       ],
+       "a": 0,
+       "why": "„Wer neu ist, lernt durch Zuhören“ يعني التعلم كيتم بالإنصات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-6",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "7. ما الحل الذي تعتمده الشركات؟",
+       "opts": [
+        "اجتماعات يومية أونلاين",
+        "أيام مكتب إجبارية للجدد ومرافقة",
+        "تخفيض الأجر"
+       ],
+       "a": 1,
+       "why": "„feste Bürotage … in den ersten sechs Monaten und mit Patenschaften“ يعني أيام مكتب ومرافقة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-7",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "8. ماذا ينصح في النهاية؟",
+       "opts": [
+        "يُدخل كمشروع تجريبي",
+        "يُترك اختيارياً",
+        "يُدخل كقاعدة وليس كمشروع"
+       ],
+       "a": 2,
+       "why": "„nicht als Projekt … sondern als Regel“ يعني كقاعدة.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-8",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "9. ماذا يقول عن الأيام المكتبية الاختيارية؟",
+       "opts": [
+        "تؤدي إلى مكاتب فارغة",
+        "تزيد الإنتاجية",
+        "لا تؤثر"
+       ],
+       "a": 0,
+       "why": "„Wer freiwillig kommen lässt, bekommt leere Büros“ يعني الاختياري كيخلي المكاتب خاوية.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-9",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "10. منذ متى يرافق الشركات؟",
+       "opts": [
+        "سنة واحدة",
+        "ثلاث سنوات",
+        "عشر سنوات"
+       ],
+       "a": 1,
+       "why": "„seit drei Jahren“ يعني من ثلاث سنوات.",
+       "teil": 2,
+       "teilTitle": "Detailverstehen",
+       "id": "telc-c1-2-hoeren-t2-10",
+       "say": "Interviewerin: Herr Baumann, Sie begleiten seit drei Jahren Unternehmen, die hybride Arbeit einführen. Was war der Auslöser? — Baumann: Der Auslöser war selten die Idee, sondern der Druck: Viele Betriebe haben nach der Pandemie Fachkräfte verloren, weil die Konkurrenz zwei Tage Homeoffice angeboten hat. — Und die Produktivität? — Wir messen sie nicht in Stunden, sondern in erledigten Aufgaben. Bei den Teams, die wir begleitet haben, ist die Zahl der abgeschlossenen Vorgänge um zwölf Prozent gestiegen. Das klingt viel, ist aber vor allem ein Effekt besserer Absprachen. — Was war das größte Problem? — Nicht die Technik, sondern die Einarbeitung neuer Kollegen. Wer neu ist, lernt durch Zuhören. Im Homeoffice fehlt dieses Zuhören. — Wie lösen die Betriebe das? — Mit festen Bürotagen für neue Mitarbeitende in den ersten sechs Monaten und mit Patenschaften. — Was empfehlen Sie? — Nicht als Projekt einführen, sondern als Regel, und die Bürotage verbindlich machen. Wer freiwillig kommen lässt, bekommt leere Büros."
+      },
+      {
+       "q": "1. كم شخصاً ينخرط تطوعاً في ألمانيا؟",
+       "opts": [
+        "حوالي 9 ملايين",
+        "حوالي 29 مليوناً",
+        "حوالي 39 مليوناً"
+       ],
+       "a": 1,
+       "why": "„etwa 29 Millionen Menschen“ يعني حوالي 29 مليون.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-1",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "2. ما الفئة الأكثر انخراطاً؟",
+       "opts": [
+        "الشباب تحت 20",
+        "المتقاعدون",
+        "من 30 إلى 49 سنة"
+       ],
+       "a": 2,
+       "why": "„zwischen 30 und 49 Jahren“ يعني من 30 حتى 49.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-2",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "3. لماذا هذه الفئة مثيرة للانتباه حسب المحاضر؟",
+       "opts": [
+        "لأنها الأكثر انشغالاً بالعمل والعائلة",
+        "لأنها الأكثر مالاً",
+        "لأنها تعيش في المدن"
+       ],
+       "a": 0,
+       "why": "„die Gruppe mit der größten beruflichen und familiären Belastung“ يعني الأكثر انشغالاً.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-3",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "4. من يبقى أطول مدة؟",
+       "opts": [
+        "من يشارك في مناسبة واحدة",
+        "من يشتغل من البيت",
+        "من عنده مهمة ثابتة وأوقات واضحة"
+       ],
+       "a": 2,
+       "why": "„die eine feste Aufgabe mit klaren Zeiten haben“ يعني مهمة ثابتة وأوقات واضحة.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-4",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "5. ما أكبر عائق أمام التطوع؟",
+       "opts": [
+        "انعدام الاهتمام",
+        "عدم توافق العروض مع أوقات العمل",
+        "قلة المال"
+       ],
+       "a": 1,
+       "why": "„nicht das Interesse, sondern die Passung“ يعني المشكل التوافق ماشي الاهتمام.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-5",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "6. ماذا يقترح على المنظمات؟",
+       "opts": [
+        "نوعين من العروض: قصير وثابت",
+        "عرضاً واحداً طويلاً",
+        "الاعتماد على المتقاعدين"
+       ],
+       "a": 0,
+       "why": "„zwei Formen anzubieten: kurze Einsätze … und feste Aufgaben“ يعني نوعين.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-6",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "7. ماذا يقول عن التقدير؟",
+       "opts": [
+        "من يُدار فقط لا يبقى",
+        "التقدير غير مهم",
+        "التقدير يعوض الأجر"
+       ],
+       "a": 0,
+       "why": "„Wer nur verwaltet wird, bleibt nicht“ يعني اللي غير كيتدار ما كيبقاش.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-7",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "8. ماذا يقول عن السياسة؟",
+       "opts": [
+        "التطوع يجب أن يُلزم به الجميع",
+        "التطوع لا يعوض العمل المأجور",
+        "التطوع أرخص من الوظائف"
+       ],
+       "a": 1,
+       "why": "„Ehrenamt ersetzt keine bezahlte Arbeit“ يعني التطوع ما كيعوضش الخدمة المؤداة.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-8",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "9. ماذا يحدث إن اعتمدت البلديات على متطوعين؟",
+       "opts": [
+        "النظام كيبقى مستقراً",
+        "النظام كينهار بعد سنتين",
+        "التكاليف كتنقص"
+       ],
+       "a": 1,
+       "why": "„bricht das System nach zwei Jahren zusammen“ يعني كينهار بعد عامين.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-9",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      },
+      {
+       "q": "10. ما فكرة المحاضرة الأساسية؟",
+       "opts": [
+        "التطوع بنية تحتية وليس ترفاً",
+        "التطوع هواية للشباب",
+        "التطوع بديل عن الوظائف"
+       ],
+       "a": 0,
+       "why": "„vom Ehrenamt als Infrastruktur“ يعني التطوع بنية تحتية.",
+       "teil": 3,
+       "teilTitle": "Informationstransfer",
+       "id": "telc-c1-2-hoeren-t3-10",
+       "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen."
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "name": "Schriftlicher Ausdruck",
+     "minutes": 70,
+     "type": "write",
+     "points": 48,
+     "teile": 1,
+     "intro": "جزء واحد: 70 دقيقة، 48 نقطة، مقالة من 350 كلمة على الأقل. تختار موضوعاً واحداً من الاثنين، وتناقش الجملتين المتناقضتين، وتقول موقفك.",
+     "tasks": [
+      {
+       "id": "c1-2-w1",
+       "teil": 1,
+       "teilTitle": "Aufgabe 1: Erörterung",
+       "points": 48,
+       "title": "Aufgabe 1: Schlaf und Leistung — eine Erörterung",
+       "prompt": "اكتب مقالاً (350 كلمة على الأقل، 70 دقيقة) حول السؤال: «Sollten Arbeitgeber Ruhezeiten und Schlaf als Teil der Gesundheit am Arbeitsplatz behandeln?». خذ بعين الاعتبار الجملتين المتناقضتين: «Wer müde ist, macht Fehler — also ist Schlaf eine Frage der Sicherheit.» و«Schlaf ist Privatsache, der Betrieb hat da nichts zu suchen.». ناقش الاثنين، وقل موقفك مع أمثلة. استعمل Aufbau: مقدمة، تحليل، موقف، خاتمة.",
+       "model": "Betreff: Schlaf als betriebliches Thema\n\nEinleitung: Kaum ein Betrieb spricht über Schlaf, obwohl die Folgen im Arbeitsalltag sichtbar sind. Die beiden Aussagen markieren die Grenze des Themas: Sicherheit auf der einen, Privatsphäre auf der anderen Seite.\n\nAnalyse: Wer chronisch zu wenig schläft, macht mehr Fehler, und in Bereichen mit Maschinen oder Fahrzeugen ist das kein individuelles Problem, sondern ein Risiko für andere. Insofern hat der Satz von der Sicherheit recht. Andererseits hat der Betrieb kein Recht, in die Nacht eines Erwachsenen hineinzureden. Wer die Privatsphäre betont, verteidigt zu Recht eine Grenze.\n\nDifferenzierung: Beides lässt sich verbinden, wenn man nicht den Schlaf regelt, sondern die Bedingungen: keine Nachrichten nach 20 Uhr, keine Besprechungen vor 9 Uhr, Ruheräume für Schichtarbeitende, und Vorgesetzte, die Überstunden nicht als Einsatz belohnen. Das sind betriebliche Entscheidungen, nicht private Vorschriften.\n\nEigene Position: Ich halte den zweiten Satz für ein Ausweichargument. Wer Schlafmangel zum Privatproblem erklärt, spart sich die Frage, warum in manchen Abteilungen seit Jahren niemand länger als zwei Jahre bleibt. Gesundheit am Arbeitsplatz ist kein Geschenk, sondern eine Voraussetzung für Qualität.\n\nSchluss: Nicht der Schlaf gehört in den Betrieb, sondern die Rücksicht darauf. Wer das verwechselt, macht aus Fürsorge Kontrolle — und verliert genau die Beschäftigten, die er halten wollte.",
+       "redemittel": [
+        "Einleitung: …",
+        "Die beiden Aussagen markieren …",
+        "Insofern hat der Satz … recht.",
+        "Andererseits …",
+        "Beides lässt sich verbinden, wenn …",
+        "Ich halte … für …",
+        "Nicht … sondern …",
+        "Schluss: …"
+       ]
+      },
+      {
+       "id": "c1-2-w2",
+       "teil": 2,
+       "teilTitle": "Aufgabe 2: Erörterung",
+       "points": 48,
+       "title": "Aufgabe 2: Ehrenamt und Staat",
+       "prompt": "اكتب مقالاً (350 كلمة على الأقل) حول: «Soll der Staat Aufgaben, die bisher freiwillig erledigt wurden, stärker bezahlen oder stärker verlangen?». خذ بعين الاعتبار الجملتين: «Freiwilligkeit ist keine Selbstverständlichkeit, sondern eine Ressource, die man pflegen muss.» و«Wo der Staat Aufgaben abgibt, spart er Geld auf Kosten der Schwächsten.». ناقش، وقل موقفك.",
+       "model": "Betreff: Ehrenamt zwischen Pflege und Ausbeutung\n\nEinleitung: Ehrenamt wird gern gelobt und selten bezahlt. Beide Sätze beschreiben dieselbe Spannung aus zwei Richtungen: Der eine warnt vor dem Verschleiß einer Ressource, der andere vor dem Missbrauch einer Sparmaßnahme.\n\nAnalyse: Wer Freiwillige wie Selbstverständliche behandelt, verliert sie — das zeigen alle Erhebungen: Kurze, klar begrenzte Aufgaben binden mehr Menschen als offene Verpflichtungen. Der erste Satz ist also empirisch richtig. Der zweite Satz trifft einen anderen Punkt: Wo eine Kommune eine Stelle streicht und auf Freiwillige hofft, übernimmt eine unbezahlte Gruppe eine Aufgabe, die vorher bezahlt wurde — meist in der Pflege, in der Betreuung, im Sport.\n\nDifferenzierung: Beide Sätze zusammengenommen ergeben eine klare Trennlinie: Was freiwillig ist, muss freiwillig bleiben dürfen, mit klaren Grenzen. Was pflichtig ist, darf nicht durch Freiwillige ersetzt werden. Die Mischform, die beides verletzt, ist der Regelfall.\n\nEigene Position: Der Staat sollte nicht stärker verlangen, sondern klarer trennen. Ich würde eine einfache Regel vorschlagen: Wer eine Aufgabe übernimmt, die vorher bezahlt war, bekommt eine Aufwandsentschädigung, die mindestens die Hälfte des vorherigen Satzes beträgt. Das macht die Ersetzung sichtbar und teuer.\n\nSchluss: Freiwilligkeit lebt von Freiheit und von Anerkennung. Beides verschwindet, sobald sie zur Lücke im Haushalt wird.",
+       "redemittel": [
+        "Einleitung: …",
+        "Beide Sätze beschreiben …",
+        "Der erste Satz ist also empirisch richtig.",
+        "Der zweite Satz trifft einen anderen Punkt.",
+        "Beide Sätze zusammengenommen ergeben …",
+        "Ich würde … vorschlagen.",
+        "Schluss: …"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "name": "Mündlicher Ausdruck",
+     "minutes": 16,
+     "type": "speak",
+     "points": 48,
+     "teile": 2,
+     "intro": "Mündlicher Ausdruck: 20 دقيقة تحضير + 16 دقيقة. Teil 1A: عرض. Teil 1B: تلخيص عرض الشريك وأسئلة. Teil 2: مناقشة اقتباس.",
+     "tasks": [
+      {
+       "id": "c1-2-s1a",
+       "teil": 1,
+       "teilTitle": "Teil 1A: Präsentation",
+       "points": 6,
+       "title": "Teil 1A: Präsentation — Ehrenamt",
+       "prompt": "قدّم عرضاً (3 دقائق) عن «Ehrenamt: Nutzen und Grenzen». ابدأ بمقدمة، ثم الوضع الحالي بالأرقام، ثم مزايا، ثم مشاكل، ثم خاتمة وموقفك. استعمل Redemittel العرض.",
+       "model": "Ich möchte über das Ehrenamt sprechen. Zuerst ein paar Zahlen: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig. Ich werde zuerst den Nutzen darstellen, dann die Probleme, und am Ende meine Position erklären. Der Nutzen ist doppelt: Für die Gesellschaft, weil viele Angebote ohne Freiwillige nicht existieren würden — Sportvereine, Nachbarschaftshilfe, Kultur. Und für die Freiwilligen selbst, weil sie Kontakte und Erfahrungen gewinnen. Die Probleme beginnen dort, wo Aufgaben übernommen werden, für die früher bezahlt wurde. Dann wird Freiwilligkeit zur Sparmaßnahme. Mein Fazit: Ehrenamt braucht klare Grenzen und Anerkennung — nicht mehr Verpflichtung, sondern bessere Bedingungen.",
+       "redemittel": [
+        "Ich möchte über … sprechen.",
+        "Zuerst ein paar Zahlen: …",
+        "Ich werde zuerst … darstellen, dann …",
+        "Der Nutzen ist doppelt: …",
+        "Die Probleme beginnen dort, wo …",
+        "Mein Fazit: …"
+       ]
+      },
+      {
+       "id": "c1-2-s1b",
+       "teil": 1,
+       "teilTitle": "Teil 1B: Zusammenfassung und Fragen",
+       "points": 4,
+       "title": "Teil 1B: لخّص عرض الشريك واسأل",
+       "prompt": "لخّص عرض الشريك في جملتين، ثم اطرح سؤالين: سؤال على المضمون وسؤال على الموقف.",
+       "model": "Du hast über die Kosten des Ehrenamts gesprochen und drei Punkte genannt: Zeit, Vereinbarkeit mit der Arbeit und die Gefahr, dass bezahlte Stellen ersetzt werden. Habe ich das richtig verstanden? — Zwei Fragen: Erstens, welche Rolle spielt die Anerkennung in deinem Modell? Zweitens, würdest du eine Aufwandsentschädigung befürworten, oder würde das die Freiwilligkeit verändern?",
+       "redemittel": [
+        "Du hast über … gesprochen und … genannt.",
+        "Habe ich das richtig verstanden?",
+        "Zwei Fragen: Erstens … zweitens …",
+        "Welche Rolle spielt …?",
+        "Würdest du … befürworten?"
+       ]
+      },
+      {
+       "id": "c1-2-s2",
+       "teil": 2,
+       "teilTitle": "Teil 2: Diskussion — Zitat",
+       "points": 6,
+       "title": "Teil 2: نقاش — اقتباس",
+       "prompt": "ناقش الاقتباس: «Wer keine Zeit hat, hat auch keine Verantwortung — und wer keine Verantwortung hat, verliert die Verbindung zur Gesellschaft.» قدّم رأيك، دافع عنه، وردّ على اعتراض.",
+       "model": "Das Zitat behauptet einen direkten Zusammenhang zwischen Zeit und Verantwortung. Ich halte den ersten Teil für zu streng: Viele Menschen mit wenig Zeit übernehmen Verantwortung, nur in kleineren Formen — ein Fest, ein Einsatz, eine Fahrt. Der zweite Teil stimmt meiner Meinung nach: Wer über Jahre nichts mit anderen zu tun hat, verliert den Bezug. Aber daraus folgt nicht, dass man Zeit verlangen muss. Es folgt, dass man Formen anbieten muss, die auch mit Schichtarbeit möglich sind. Man könnte einwenden, dass kurze Einsätze keine echte Bindung schaffen. Das stimmt teilweise, aber eine kurze Bindung ist besser als keine.",
+       "redemittel": [
+        "Das Zitat behauptet …",
+        "Ich halte den ersten Teil für …",
+        "Der zweite Teil stimmt meiner Meinung nach.",
+        "Aber daraus folgt nicht, dass …",
+        "Man könnte einwenden, dass …",
+        "Das stimmt teilweise, aber …"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "notice": "نماذجنا مبنية على بنية امتحانات telc الرسمية (الأجزاء، عدد الأسئلة، الوقت، والنقاط)، ولكنها ليست امتحانات telc وليست مواد telc. كل الأسئلة من كتابتنا. تُحتسب النقاط على الأجزاء الموضوعية (Hören و Lesen)، أما الكتابة والمحادثة فتُقارنان بنموذج جواب."
