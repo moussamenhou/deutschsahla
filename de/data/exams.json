@@ -182,14 +182,15 @@
       },
       {
        "teil": 3,
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "متى يمشي القطار لهامبورغ؟",
        "say": "Der Zug nach Hamburg fährt um vierzehn Uhr.",
        "opts": [
-        "صحيح",
-        "غلط"
+        "14:00",
+        "4:00",
+        "16:00"
        ],
-       "a": 1,
-       "why": "القطار في 14:00، والجملة تقول 15:00.",
+       "a": 0,
+       "why": "„vierzehn Uhr“ يعني 14:00، ماشي 4:00.",
        "stmt": "Der Zug fährt um 15 Uhr.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-11",
@@ -198,14 +199,15 @@
       },
       {
        "teil": 3,
-       "q": "هل الجملة صحيحة؟",
+       "q": "أي نهار العيادة مسدودة؟",
        "say": "Die Praxis ist am Freitag geschlossen.",
        "opts": [
-        "غلط",
-        "صحيح"
+        "الاثنين",
+        "الجمعة",
+        "الأحد"
        ],
        "a": 1,
-       "why": "geschlossen يعني مغلقة، والجملة تقول الشيء نفسه.",
+       "why": "„am Freitag geschlossen“ يعني مسدودة نهار الجمعة.",
        "stmt": "Die Praxis ist am Freitag zu.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-12",
@@ -214,14 +216,15 @@
       },
       {
        "teil": 3,
-       "q": "هل الجملة صحيحة؟",
+       "q": "بشحال الغرفة؟",
        "say": "Das Zimmer kostet vierhundertfünfzig Euro.",
        "opts": [
-        "غلط",
-        "صحيح"
+        "450 يورو",
+        "540 يورو",
+        "415 يورو"
        ],
        "a": 0,
-       "why": "الثمن 450، والجملة تقول 540.",
+       "why": "„vierhundertfünfzig Euro“ يعني 450 يورو.",
        "stmt": "Das Zimmer kostet 540 Euro.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-13",
@@ -230,14 +233,15 @@
       },
       {
        "teil": 3,
-       "q": "هل الجملة صحيحة؟",
+       "q": "إمتى خاصو يعيّط؟",
        "say": "Bitte rufen Sie mich morgen an.",
        "opts": [
-        "غلط",
-        "صحيح"
+        "غداً",
+        "اليوم",
+        "بعد أسبوع"
        ],
        "a": 0,
-       "why": "قال «غداً»، والجملة تقول «اليوم».",
+       "why": "„morgen anrufen“ يعني يعيّط غداً.",
        "stmt": "Ich soll heute anrufen.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-14",
@@ -246,14 +250,15 @@
       },
       {
        "teil": 3,
-       "q": "هل الجملة صحيحة؟",
+       "q": "أي نهارين فيه الكورس؟",
        "say": "Der Kurs ist am Dienstag und Donnerstag.",
        "opts": [
-        "غلط",
-        "صحيح"
+        "الثلاثاء والخميس",
+        "الثلاثاء والأربعاء",
+        "الاثنين والخميس"
        ],
-       "a": 1,
-       "why": "مرتان في الأسبوع يعني zweimal pro Woche.",
+       "a": 0,
+       "why": "„Dienstag und Donnerstag“ يعني الثلاثاء والخميس.",
        "stmt": "Der Kurs ist zweimal pro Woche.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-15",
@@ -350,11 +355,10 @@
        "teil": 2,
        "q": "أين يُدفع؟",
        "opts": [
-        "في الباب",
         "في الكاشير",
         "في المكتب"
        ],
-       "a": 1,
+       "a": 0,
        "why": "die Kasse يعني الكاشير.",
        "text": "Zahlen Sie bitte an der Kasse.",
        "teilTitle": "Anzeigen und Schilder",
@@ -366,11 +370,10 @@
        "teil": 2,
        "q": "ماذا عليك أن تُحضر؟",
        "opts": [
-        "التذكرة",
         "الكتاب",
         "الباسبور"
        ],
-       "a": 2,
+       "a": 1,
        "why": "der Pass يعني الباسبور.",
        "text": "Bitte bringen Sie Ihren Pass mit.",
        "teilTitle": "Anzeigen und Schilder",
@@ -383,10 +386,9 @@
        "q": "متى مفتوح؟",
        "opts": [
         "السبت والأحد",
-        "الاثنين فقط",
         "من الاثنين للجمعة"
        ],
-       "a": 2,
+       "a": 1,
        "why": "Montag bis Freitag يعني من الاثنين للجمعة.",
        "text": "Geöffnet: Montag bis Freitag, 9 bis 18 Uhr.",
        "teilTitle": "Anzeigen und Schilder",
@@ -399,7 +401,6 @@
        "q": "ما الممنوع؟",
        "opts": [
         "التدخين",
-        "طعام",
         "التصوير"
        ],
        "a": 0,
@@ -414,11 +415,10 @@
        "teil": 2,
        "q": "كم مرة في الأسبوع؟",
        "opts": [
-        "12 مرة",
         "مرة وحدة",
         "2 مرات"
        ],
-       "a": 2,
+       "a": 1,
        "why": "zweimal يعني مرتان.",
        "text": "Kurs A1: zwölf Wochen, zweimal pro Woche.",
        "teilTitle": "Anzeigen und Schilder",
@@ -428,80 +428,75 @@
       },
       {
        "teil": 3,
-       "q": "ماذا يملك أخوه؟",
+       "q": "أخوه عندو جوج دراري.",
        "opts": [
-        "أخوان",
-        "طفلان",
-        "شقتان"
+        "صحيح",
+        "غلط"
        ],
-       "a": 1,
-       "why": "Kinder يعني أطفال.",
+       "a": 0,
+       "why": "„zwei Kinder“ يعني جوج دراري، وهو متزوج.",
        "text": "Mein Bruder ist verheiratet und hat zwei Kinder.",
-       "teilTitle": "kurze Mitteilungen",
+       "teilTitle": "Richtig oder falsch",
        "id": "telc-a1-lesen-t3-11",
        "src": "trainer",
        "srcId": "m-a1-lesen-11"
       },
       {
        "teil": 3,
-       "q": "ماذا حدث؟",
+       "q": "القطار خرج ف وقتو بلا تأخير.",
        "opts": [
-        "تأخير 20 دقيقة",
-        "القطار غادر",
-        "خرج مبكراً"
+        "صحيح",
+        "غلط"
        ],
-       "a": 0,
-       "why": "Verspätung يعني تأخير.",
+       "a": 1,
+       "why": "„zwanzig Minuten Verspätung“ يعني تأخر عشرين دقيقة، إذن الجملة غالطة.",
        "text": "Der Zug hat zwanzig Minuten Verspätung.",
-       "teilTitle": "kurze Mitteilungen",
+       "teilTitle": "Richtig oder falsch",
        "id": "telc-a1-lesen-t3-12",
        "src": "trainer",
        "srcId": "m-a1-lesen-12"
       },
       {
        "teil": 3,
-       "q": "ماذا يريد؟",
+       "q": "بغا موعد نهار الثلاثاء.",
        "opts": [
-        "موعد يوم الثلاثاء",
-        "موعد يوم الاثنين",
-        "تذكرة"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "Dienstag يعني الثلاثاء.",
+       "why": "„einen Termin am Dienstag“ يعني موعد نهار الثلاثاء.",
        "text": "Ich möchte einen Termin am Dienstag.",
-       "teilTitle": "kurze Mitteilungen",
+       "teilTitle": "Richtig oder falsch",
        "id": "telc-a1-lesen-t3-13",
        "src": "trainer",
        "srcId": "m-a1-lesen-13"
       },
       {
        "teil": 3,
-       "q": "أين سيلتقون؟",
+       "q": "غادي يتلاقاو داخل السينما.",
        "opts": [
-        "في السينما",
-        "قدام السينما",
-        "في المطعم"
+        "صحيح",
+        "غلط"
        ],
        "a": 1,
-       "why": "vor dem Kino يعني قدام السينما.",
+       "why": "„vor dem Kino“ يعني قدام السينما، ماشي داخل.",
        "text": "Wir treffen uns um sieben vor dem Kino.",
-       "teilTitle": "kurze Mitteilungen",
+       "teilTitle": "Richtig oder falsch",
        "id": "telc-a1-lesen-t3-14",
        "src": "trainer",
        "srcId": "m-a1-lesen-14"
       },
       {
        "teil": 3,
-       "q": "كم الإيجار؟",
+       "q": "الكراء ستمية يورو.",
        "opts": [
-        "650 يورو",
-        "600 يورو",
-        "60 يورو"
+        "صحيح",
+        "غلط"
        ],
-       "a": 1,
-       "why": "sechshundert يعني 600.",
+       "a": 0,
+       "why": "„sechshundert Euro“ يعني 600 يورو.",
        "text": "Die Miete ist sechshundert Euro warm.",
-       "teilTitle": "kurze Mitteilungen",
+       "teilTitle": "Richtig oder falsch",
        "id": "telc-a1-lesen-t3-15",
        "src": "trainer",
        "srcId": "m-a1-lesen-15"

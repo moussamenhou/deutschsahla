@@ -64,9 +64,6 @@ ALLOW = {
     # A1: Lesen Teil 2 is "a oder b" and Teil 3 is richtig/falsch, ours offer three
     # options in both; Hören Teil 3 is a/b/c and ours offers two. Mechanical: options
     # out, options in, keys re-derived.
-    ('telc-a1', 'lesen', 2): 'official a oder b, ours 3 options',
-    ('telc-a1', 'lesen', 3): 'official richtig/falsch, ours 3 options',
-    ('telc-a1', 'hoeren', 3): 'official a/b/c, ours 2 options',
     ('telc-a1-2', 'lesen', 2): 'official a oder b, ours 3 options',
     ('telc-a1-2', 'lesen', 3): 'official richtig/falsch, ours 3 options',
     ('telc-a1-2', 'hoeren', 3): 'official a/b/c, ours 2 options',
