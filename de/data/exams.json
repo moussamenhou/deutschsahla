@@ -3195,7 +3195,7 @@
       {
        "teil": 3,
        "teilTitle": "Teil 3 — Anzeigen a bis d zuordnen",
-       "q": "Teil 3 · تحتاج إلى دواء نهار السبت بعد الظهر.",
+       "q": "Teil 3 · تحتاج إلى دواء نهار السبت قبل الظهر.",
        "opts": [
         "a — Apotheke am Ring: montags bis samstags bis 14 Uhr, Sonntag geschlossen",
         "b — Restaurant Sonne: Mittagstisch 12–15 Uhr, auch sonntags",
@@ -3203,8 +3203,8 @@
         "c — Deutschkurs am Abend: dienstags und donnerstags 18–20 Uhr",
         "d — Fahrradwerkstatt: Reparatur und Verkauf, Samstag 9–13 Uhr"
        ],
-       "a": 2,
-       "why": "كل الإعلانات مسدودة بعد الظهر نهار السبت (الصيدلية حتى 14:00)، إذن „X — لا يوجد إعلان مناسب“.",
+       "a": 0,
+       "why": "الإعلان a كيقول „montags bis samstags bis 14 Uhr“ يعني الصيدلية مفتوحة حتى 14:00 نهار السبت، والقبل الظهر داخل فيها. إذن a.",
        "id": "telc-a2-3-lesen-t3-11"
       },
       {
@@ -3255,7 +3255,7 @@
       {
        "teil": 3,
        "teilTitle": "Teil 3 — Anzeigen a bis d zuordnen",
-       "q": "Teil 3 · بغيت تشري دواء نهار الأحد.",
+       "q": "Teil 3 · بغيت نشري حوت طازج نهار الأحد.",
        "opts": [
         "a — Apotheke am Ring: montags bis samstags bis 14 Uhr, Sonntag geschlossen",
         "X — لا يوجد إعلان مناسب",
@@ -3264,7 +3264,7 @@
         "d — Fahrradwerkstatt: Reparatur und Verkauf, Samstag 9–13 Uhr"
        ],
        "a": 1,
-       "why": "الإعلان a كيقول „Sonntag geschlossen“ يعني الأحد مسدود، إذن „X — لا يوجد إعلان مناسب“.",
+       "why": "حتى إعلان ما فيه الحوت: a صيدلية، b ريستوران، c ديال اللغة، d ورشة الدراجات. إذن «X — لا يوجد إعلان مناسب».",
        "id": "telc-a2-3-lesen-t3-15"
       }
      ]
@@ -4623,15 +4623,16 @@
        "id": "telc-b1-2-lesen-t3-11"
       },
       {
-       "q": "Teil 3 · Sie möchten Ihr Auto verkaufen und brauchen dafür ein Gutachten.",
+       "q": "Teil 3 · Sie möchten am Wochenende mit Ihren Kindern schwimmen gehen.",
        "opts": [
         "Auto-Check Nord: Gutachten für Gebrauchtwagen, Termin in 24 Stunden",
         "Autowäsche Blitz: Waschen und Saugen für 9 Euro",
         "Fahrschule Sicher: Führerschein in sechs Wochen",
-        "Reifen Meyer: Winterreifen montiert und eingelagert"
+        "Reifen Meyer: Winterreifen montiert und eingelagert",
+        "x — keine Anzeige passt"
        ],
-       "a": 0,
-       "why": "„Gutachten für Gebrauchtwagen“ يعني تقرير تقني على الطوموبيل المستعملة.",
+       "a": 4,
+       "why": "الأربعة كلهم فالطوموبيل: „Gutachten“ خبرة، „Waschen“ غسيل، „Führerschein“ رخصة السياقة، „Reifen“ العجلات. حتى واحد ما فيه مسبح، إذن «x — keine Anzeige passt».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-2-lesen-t3-12"
@@ -5575,15 +5576,16 @@
        "id": "telc-b1-3-lesen-t3-11"
       },
       {
-       "q": "Teil 3 · Ihre Waschmaschine ist kaputt und Sie möchten sie reparieren lassen, nicht kaufen.",
+       "q": "Teil 3 · Sie möchten abends nach der Arbeit einen Deutschkurs besuchen.",
        "opts": [
         "Reparaturdienst Hausgeräte: Waschmaschinen, Termine innerhalb von zwei Tagen",
         "Elektro-Markt: neue Waschmaschinen im Angebot",
         "Waschsalon: Waschen und Trocknen in einer Stunde",
-        "Umzugsservice: Transport von Möbeln"
+        "Umzugsservice: Transport von Möbeln",
+        "x — keine Anzeige passt"
        ],
-       "a": 0,
-       "why": "„Reparaturdienst … Waschmaschinen“ يعني إصلاح ماشينة الغسيل، ماشي شراء جديدة.",
+       "a": 4,
+       "why": "الأربعة كلهم فالدار: „Hausgeräte“ أجهزة الدار، „Elektro-Markt“ بيوع الأجهزة، „Waschsalon“ غسيل، „Umzugsservice“ نقل الأثاث. حتى واحد ما هو مدرسة لغات، إذن «x — keine Anzeige passt».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b1-3-lesen-t3-12"
@@ -6652,15 +6654,16 @@
        "srcId": "m-b2-lesen-19"
       },
       {
-       "q": "Teil 3 · Selektives Verstehen — Sie möchten Deutsch auf B2-Niveau üben, aber nicht am Wochenende.",
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten am Wochenende mit Ihrer Familie schwimmen gehen und suchen ein Hallenbad.",
        "opts": [
         "A",
         "B",
         "C",
-        "D"
+        "D",
+        "x — keine Anzeige passt"
        ],
-       "a": 0,
-       "why": "B2 + أيام الأسبوع.",
+       "a": 4,
+       "why": "A „Deutsch für den Beruf“، B „Bewerbungstraining“، C „Computerkurs“، D „Präsentieren auf Deutsch“. حتى واحد ما هو مسبح، إذن «x — keine Anzeige passt».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-lesen-t3-20",
@@ -7671,15 +7674,16 @@
        "id": "telc-b2-2-lesen-t3-19"
       },
       {
-       "q": "Teil 3 · Selektives Verstehen — Sie haben tagsüber keine Zeit und möchten Ihr Deutsch für den Beruf verbessern.",
+       "q": "Teil 3 · Selektives Verstehen — Sie suchen einen Handwerker, der Ihre Waschmaschine repariert.",
        "opts": [
         "A",
         "B",
         "C",
-        "D"
+        "D",
+        "x — keine Anzeige passt"
        ],
-       "a": 2,
-       "why": "„19–21 Uhr“ و„B2“ يعني بالليل ومستوى مهني.",
+       "a": 4,
+       "why": "A „Nachhilfe für Kinder“، B „Übersetzungsservice“، C „Deutschkurs B2“، D „Bewerbungsworkshop“. حتى واحد ما كيصلح الأجهزة، إذن «x — keine Anzeige passt».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-2-lesen-t3-20"
@@ -8603,15 +8607,16 @@
        "id": "telc-b2-3-lesen-t3-19"
       },
       {
-       "q": "Teil 3 · Selektives Verstehen — Ihre Kinder sind nach der Schule zwei Stunden allein und Sie suchen eine Lösung.",
+       "q": "Teil 3 · Selektives Verstehen — Sie möchten abends nach der Arbeit einen Deutschkurs besuchen.",
        "opts": [
         "A",
         "B",
         "C",
-        "D"
+        "D",
+        "x — keine Anzeige passt"
        ],
-       "a": 2,
-       "why": "„Kinderbetreuung nach der Schule“ يعني رعاية الدراري من بعد المدرسة.",
+       "a": 4,
+       "why": "A „Steuerhilfe“، B „Umzugsservice“، C „Kinderbetreuung“، D „Reparaturcafé“. حتى واحد ما هو كورس ألمانية، إذن «x — keine Anzeige passt».",
        "teil": 3,
        "teilTitle": "Selektives Verstehen",
        "id": "telc-b2-3-lesen-t3-20"
