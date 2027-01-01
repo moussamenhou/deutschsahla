@@ -31,8 +31,15 @@ function hit(key){
   }catch(e){}
 }
 
+/* our own checks open the site in a driven browser; a real visitor does not. The browser
+   says which it is, so a verification pass never lands in a number a person is shown. */
+function driven(){
+  try{ return navigator.webdriver === true; }catch(e){ return false; }
+}
+
 /* one count per event per page life: a re-render or a scroll never counts twice */
 export function count(key){
+  if(driven())return;
   if(sent.has(key))return;
   sent.add(key);
   if('requestIdleCallback' in window)requestIdleCallback(()=>hit(key), {timeout:2500});
