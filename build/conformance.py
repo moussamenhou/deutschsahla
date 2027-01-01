@@ -22,11 +22,14 @@ SITE = os.path.dirname(HERE)
 # (questions, options, task) per level -> part -> teil
 OFFICIAL = {
     'a1': {
-        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 2, 'richtig/falsch')},
+        # verified: Lesen T1 r/f, T2 "a oder b", T3 r/f; Hören T1 and T3 "a, b oder c"
+        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 3, 'a/b/c')},
         'lesen':  {1: (5, 2, 'richtig/falsch'), 2: (5, 2, 'a oder b'), 3: (5, 2, 'richtig/falsch')},
     },
     'a2': {
-        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, 3, 'a/b/c')},
+        # verified: Lesen T1 a/b/c, T3 "Anzeigen a-h" with one x; Hören T3 is a
+        # Zuordnung onto a board ("Ordnen Sie zu und notieren Sie den Buchstaben")
+        'hoeren': {1: (5, 3, 'a/b/c'), 2: (5, 3, 'a/b/c'), 3: (5, None, 'Zuordnung onto a board')},
         'lesen':  {1: (5, 3, 'a/b/c'), 2: (5, 2, 'richtig/falsch'), 3: (5, 9, 'ads a-h + x')},
     },
     'b1': {
@@ -36,7 +39,7 @@ OFFICIAL = {
         'hoeren': {1: (5, 2, 'richtig/falsch'), 2: (10, 2, 'richtig/falsch'), 3: (5, 2, 'richtig/falsch')},
     },
     'b2': {
-        'lesen':  {1: (5, 4, 'headlines (ours: 4 per item)'), 2: (5, 3, 'a/b/c'),
+        'lesen':  {1: (5, 10, 'ten headlines a-j for five texts'), 2: (5, 3, 'a/b/c'),
                    3: (10, 13, 'ads a-l + x')},
         'sprachbausteine': {1: (10, 3, 'a/b/c'), 2: (10, 3, 'pool a-o')},
         'hoeren': {1: (5, 2, 'richtig/falsch'), 2: (10, 2, 'richtig/falsch'), 3: (5, 2, 'richtig/falsch')},
@@ -44,7 +47,11 @@ OFFICIAL = {
     'c1': {
         'lesen':  {1: (6, 4, 'gaps a-e'), 2: (6, 5, 'sections a-e'), 3: (12, 3, '11 r/f/nit + 1 title')},
         'sprachbausteine': {1: (22, 4, 'a/b/c/d')},
-        'hoeren': {1: (8, 3, 'a/b/c'), 2: (10, 3, 'a/b/c'), 3: (10, 3, 'a/b/c')},
+        # verified from the C1 structure table: T1 Globalverstehen 8 Zuordnungsaufgaben,
+        # T2 Detailverstehen 10 3er-Mehrfachwahl, T3 Informationstransfer 10 Informationen
+        # ergänzen - T3 is a gap-fill, not a multiple choice
+        'hoeren': {1: (8, None, 'Zuordnung onto a board'), 2: (10, 3, 'a/b/c'),
+                   3: (10, None, 'Informationen ergänzen (gap-fill)')},
     },
 }
 
@@ -69,11 +76,12 @@ def main():
                     print('  %-16s T%-3s ours %2d q, %s  official: no row' % (part['id'], t, len(items), opts))
                     continue
                 oq, oo, task = off
-                ok = (len(items) == oq and opts == [oo])
+                ok = (len(items) == oq and (oo is None or opts == [oo]))
                 if not ok:
                     bad += 1
-                print('  %-16s T%-3s ours %2d q, %-9s official %2d q, %-2d  %-22s %s'
-                      % (part['id'], t, len(items), str(opts), oq, oo, task, '' if ok else '<-- MISMATCH'))
+                print('  %-16s T%-3s ours %2d q, %-9s official %2d q, %-4s %-34s %s'
+                      % (part['id'], t, len(items), str(opts), oq,
+                         '-' if oo is None else oo, task, '' if ok else '<-- MISMATCH'))
     print('\n%d mismatched rows' % bad)
     return 1 if bad else 0
 
