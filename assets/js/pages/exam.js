@@ -48,6 +48,19 @@ function introBlock(b){
   if(b.kind==='sections')return `<div class="ex-src-secs">${(b.items||[]).map(x=>`<p class="ex-src-sec"><span class="k">${esc(x.k||'')}</span>${deRun(x.text)}</p>`).join('')}</div>`;
   return `<p class="ex-src-p">${deRun(b.text)}</p>`;
 }
+/* a reading question's German quote, on the same sheet the intro's German uses, so a
+   learner meets one system: the Arabic prompt keeps its own paragraph, the German gets
+   its own LTR surface with a fixed left edge. The data carries it in `quote`, never in
+   `q`: one string cannot be right-aligned as Arabic and left-aligned as German at once,
+   which is what split the closing guillemet across the line in the first place. */
+function qHtml(q){
+  let h='';
+  if(q&&q.q)h+=`<div class="ex-q">${arRun(q.q)}</div>`;
+  if(q&&Array.isArray(q.quote)&&q.quote.length)
+    h+=`<div class="ex-src" dir="ltr" lang="de">${q.quote.map(introBlock).join('')}</div>`;
+  return h;
+}
+
 function introHtml(p){
   let h='<div class="ex-intro">';
   for(const s of introSegments(p)){
@@ -321,7 +334,7 @@ function mountExam(el,ex,run){
         const head=(q.teil&&q.teil!==prev)?`<div class="tag" style="margin-top:var(--sp-5);color:var(--gold-text)">Teil ${q.teil}${q.teilTitle?' · '+esc(q.teilTitle):''}</div>${(()=>{const b=boardOf(p,q.teil);return (p.offersByTeil&&b.length)?`<div class="ex-offers" aria-label="الإعلانات">${b.map(o=>`<div class="ex-offer"><span class="k">${esc(o.k||'')}</span><span class="de" dir="ltr">${esc(o.de||'')}</span></div>`).join('')}</div>`:'';})()}`:'';
         return `${head}<div class="q-block"><div class="q-num">سؤال ${qi+1}</div>
           ${q.text?`<div class="ex-why" style="margin-bottom:.5rem;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
-          <div class="ex-q">${arRun(q.q)}</div>
+          ${qHtml(q)}
           ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}">${ICON.speaker}</button><div class="txt">اسمع الجملة (يمكنك إعادتها)</div></div>`:''}
           ${(()=>{
             /* when the answers are references into a list of advertisements, the option is
@@ -570,7 +583,8 @@ export async function examResult(id){
           const mine=q.gap?answerText(q,a):(a===undefined?undefined:q.opts[a]);
           const right=q.gap?q.gap.answer:q.opts[q.a];
           return `<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2)">
-            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${arRun(q.q)}</div>
+            <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${q.q?arRun(q.q):''}</div>
+            ${Array.isArray(q.quote)&&q.quote.length?`<div class="ex-src" dir="ltr" lang="de">${q.quote.map(introBlock).join('')}</div>`:''}
             <div class="tiny" style="margin-top:.2rem">جوابك: <b style="color:${ok?'var(--ok)':'var(--err)'}">${(mine===undefined||mine===null||mine==='')?'بلا جواب':esc(mine)}</b>
             ${ok?'':' · الصحيح: <b style="color:var(--ok)">'+esc(right)+'</b>'}</div>
             ${q.why?`<div class="tiny">${mix(esc(q.why))}</div>`:''}

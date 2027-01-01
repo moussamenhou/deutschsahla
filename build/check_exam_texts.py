@@ -99,13 +99,34 @@ def shared_passage(part, teil, q):
     return ''
 
 
+
+def quote_text(q):
+    """A question's German quote as one string.
+
+    The German left the question's `q` when it moved onto its own sheet
+    (build/question_blocks.py), so a check that wants the words the learner can read
+    has to look in `quote` as well. `src` is not it: that is the pool, "exam" or
+    "trainer"."""
+    out = []
+    for b in q.get('quote') or []:
+        if not isinstance(b, dict):
+            continue
+        if b.get('kind') in ('sections', 'items'):
+            out += [str(x.get('text') or x) if isinstance(x, dict) else str(x)
+                    for x in b.get('items') or []]
+        else:
+            out.append(str(b.get('text') or ''))
+    return ' '.join(out)
+
+
 def check_exam(exam, verbose=False):
     fails, warnings = [], []
     for part in exam.get('parts') or []:
         for i, q in enumerate(part.get('questions') or [], 1):
             teil = q.get('teil')
             own = ' '.join([str(q.get('text') or ''), str(q.get('say') or ''),
-                            str(q.get('q') or ''), ' '.join(q.get('opts') or [])])
+                            str(q.get('q') or ''), ' '.join(q.get('opts') or []),
+                            quote_text(q)])
             shared = shared_passage(part, teil, q)
             visible = own + ' ' + shared + ' ' + offers_text(part)
             hay = ' ' + visible.lower() + ' '
