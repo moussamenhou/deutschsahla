@@ -1061,3 +1061,10 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 /* ghost buttons inside the dark hero: the light-page ghost is a dark outline on dark navy */
 .qs .btn-ghost,.hero-cta .btn-ghost{color:#F7F4EC;border-color:rgba(247,244,236,.3)}
 .qs .btn-ghost:hover,.hero-cta .btn-ghost:hover{border-color:rgba(240,217,160,.65);color:#F0D9A0}
+
+/* the explanation sits under the question on a first visit, quieter than it was above it */
+.qs-lead{font-size:.95rem;margin-top:var(--sp-5);color:rgba(247,244,236,.66)}
+/* a ghost button on the navy completion card: the light-page ghost is a dark outline on
+   dark navy, which is a smudge rather than a disabled door */
+.callout .btn-ghost{color:#F7F4EC;border-color:rgba(247,244,236,.32)}
+.callout .btn-ghost:hover{border-color:rgba(240,217,160,.6);color:#F0D9A0}

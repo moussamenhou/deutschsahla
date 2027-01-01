@@ -3,7 +3,7 @@
    Same exercises, same blocks, same sentence under a wrong answer: the difference is the
    length. It exists so the first thing a beginner meets is something they can finish in a
    minute, and it ends by pointing at the whole lesson rather than pretending to be it. */
-import {ICON,esc,store,toast,addXp,arN,arNP} from '../core.js';
+import {ICON,esc,store,toast,addXp,creditMinutes,arN,arNP} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {exerciseList,wireExercises} from '../exercise.js';
@@ -39,17 +39,29 @@ export default async function quickPage(id){
   return {html,mount:(el)=>{
     metric('lesson');
     const bar=el.querySelector('#qbar'),done=el.querySelector('#qdone');
-    const state={answered:0,correct:0};
+    const state={answered:0,correct:0,cut:{}};
+    const perItem=les.minutes/Math.max(1,(les.exercises||[]).length+(les.quiz||[]).length);
     const upd=()=>{bar.style.width=Math.round(state.answered/n*100)+'%';};
     const mark=(box,ok)=>{
       if(box.dataset.done)return;
       box.dataset.done='1';
       state.answered++;if(ok){state.correct++;addXp(10);}
+      /* the work counts towards the day's goal, and the lesson is told which items were
+         answered here so it does not ask them again as if nothing happened */
+      creditMinutes(perItem);
+      state.cut[box.dataset.ex]=ok;
       const why=box.querySelector('.ex-why');if(why)why.hidden=false;
       upd();
       if(state.answered>=n)finish();
     };
     const finish=()=>{
+      /* the lesson's record, merged, with these answers marked as coming from the cut */
+      const prev=(store.s.exProgress&&store.s.exProgress[les.id])||{ids:[],correct:0,rev:[]};
+      const cut={...(prev.cut||{}),...state.cut};
+      store.s.exProgress=store.s.exProgress||{};
+      store.s.exProgress[les.id]={ids:[...new Set([...(prev.ids||[]),...Object.keys(cut)])],
+        correct:(prev.correct||0)+state.correct,rev:prev.rev||[],cut};
+      store.save();
       done.hidden=false;
       done.innerHTML=`<div class="callout" style="display:block;margin-top:var(--sp-5)">
         <div class="h4">خلصت ${n} ${arN(n,'exercise')} — ${state.correct} من ${n} صحيح</div>

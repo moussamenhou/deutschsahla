@@ -70,12 +70,12 @@ export default async function home(){
       <div class="flagline"></div>
       <div class="kicker">${mix(esc('منهج '))}<span class="k-brand">telc</span>${mix(esc(' · A1 → C1 · بالعربية'))}</div>
       <h1 class="disp">الألمانية من الصفر،<br><em>إلى C1</em> بالعربية.</h1>
-      <p class="lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>
       ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
         id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
         solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length,
         todayMin:Math.floor(minutesOn(todayStr())),goal:dailyGoal(),streak:store.s.streak.count
       }:null})}
+      ${anyDone?'':`<p class="lead qs-lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>`}
       <div class="hero-note">
         <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
         <span>${ICON.check} بلا تسجيل</span>

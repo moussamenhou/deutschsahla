@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,checkBadges,playText,todayStr,loadAudioManifest,norm, arN, arNGen, arNP} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,creditMinutes,checkBadges,playText,todayStr,loadAudioManifest,norm, arN, arNGen, arNP} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -224,6 +224,7 @@ function mountLesson(el,les,total,next){
   };
   /* one sentence under a wrong answer: what the learner picked, and what the answer is */
   const say=(box,text)=>{const n=box.querySelector('.ex-say');if(n){n.textContent=text;n.hidden=false;}};
+  const perItem=les.minutes/Math.max(1,total);
   const mark=(box,ok,how)=>{
     if(box.dataset.done)return;
     box.dataset.done='1';
@@ -231,6 +232,7 @@ function mountLesson(el,les,total,next){
     state.answered.add(box.dataset.ex);
     if(how==='revealed')state.revealed.add(box.dataset.ex);
     if(ok)state.correct++;
+    creditMinutes(perItem);
     saveEx();
     const why=box.querySelector('.ex-why');if(why)why.hidden=false;
     if(ok)addXp(10);
@@ -239,6 +241,26 @@ function mountLesson(el,les,total,next){
   /* the exercises themselves are wired in one shared place: the same blocks, the same
      sentences under a wrong answer, on this page and in the quick start */
   wireExercises(el, mark);
+  /* items answered in the five-exercise cut are already answered here: they are shown with
+     the answer and a line saying where it came from, not asked again as if nothing happened */
+  const cut=(saved&&saved.cut)||null;
+  if(cut)for(const [i,ok] of Object.entries(cut)){
+    const box=el.querySelector(`[data-ex="${i}"]`);
+    if(!box||box.dataset.done)continue;
+    box.dataset.done='1';
+    const a=+box.dataset.a;
+    box.querySelectorAll('[data-pick]').forEach(x=>{x.disabled=true;if(+x.dataset.pick===a)x.classList.add('right');});
+    const inp=box.querySelector('input');if(inp){inp.value=box.dataset.a;inp.disabled=true;}
+    const btn=box.querySelector('[data-check]');if(btn)btn.disabled=true;
+    const rv=box.querySelector('[data-show-answer]');if(rv)rv.disabled=true;
+    /* a multiple choice stores the index of the right option, not its text */
+    const right=(box.dataset.type==='mcq'||box.dataset.type==='listen')
+      ? (box.querySelector(`[data-pick="${a}"] span:last-child`)||{}).textContent
+      : box.dataset.a;
+    const say=box.querySelector('.ex-say');
+    if(say){say.textContent=`أجبت عنه في البداية السريعة. الجواب: «${(right||'').trim()}».`;say.hidden=false;}
+    const why=box.querySelector('.ex-why');if(why)why.hidden=false;
+  }
   el.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{
     const de=b.dataset.card;
     if(hasCard(de)){removeCard(keyOf(de));b.classList.remove('on');b.innerHTML=ICON.plus;toast('تحيدت من البطاقات');}

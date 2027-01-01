@@ -119,7 +119,22 @@ export function startClock(){
     window.addEventListener(ev,noteActivity,{passive:true}));
   document.addEventListener('visibilitychange',()=>{noteActivity();lastTick=Date.now();});
 }
-export const minutesOn=d=>Math.round(((store.s.days[d]||{}).m||0));
+/* minutes for a day: the larger of the time the tab was really open (d.m) and the time the
+   work itself is worth (d.mx, credited per finished exercise). Larger, never the sum: the
+   same minute must not be counted twice. */
+export const minutesOn=d=>Math.round(Math.max((store.s.days[d]||{}).m||0,(store.s.days[d]||{}).mx||0));
+/* an exercise is worth a slice of its lesson's estimate: doing the work is doing the work,
+   even when the reader is faster than the estimate */
+export function creditMinutes(min){
+  if(!(min>0))return;
+  const d=dayOf();
+  d.mx=Math.round(((d.mx||0)+min)*10)/10;
+  store.save();
+  /* the goal in the top bar moves now, not after a reload: a learner who just did the work
+     should see the bar acknowledge it while they are still on the page */
+  const now=minutesOn(todayStr());
+  document.querySelectorAll('[data-goal-min]').forEach(n=>{n.textContent=now;});
+}
 export function minutesBetween(days){
   let m=0,lessons=0,xp=0;
   for(const d of days){const e=store.s.days[d]||{};m+=e.m||0;lessons+=e.lessons||0;xp+=e.xp||0;}

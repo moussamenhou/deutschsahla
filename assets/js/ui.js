@@ -82,7 +82,7 @@ export function topbar(active){
     <div class="topbar-actions">
       <span class="hud hud-gold" title="نقاطك"><b data-xp>${s.xp}</b> XP</span>
       ${s.streak.count?`<span class="hud" title="أيام متتالية">${ICON.flame}<b>${s.streak.count}</b></span>`:''}
-      <span class="hud hud-goal" title="دقائق اليوم من هدفك"><span class="hud-goal-n" dir="ltr"><b>${mins}</b>/<span data-goal-num>${goal}</span></span><span class="hud-lbl">اليوم</span></span>
+      <span class="hud hud-goal" title="دقائق اليوم من هدفك"><span class="hud-goal-n" dir="ltr"><b data-goal-min>${mins}</b>/<span data-goal-num>${goal}</span></span><span class="hud-lbl">اليوم</span></span>
       <button class="icon-btn" data-theme-toggle aria-label="${dark?'الوضع النهاري':'الوضع الليلي'}" aria-pressed="${dark}">${dark?ICON.sun:ICON.moon}</button>
     </div>
   </div></header>`;
