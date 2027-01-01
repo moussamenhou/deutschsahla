@@ -81,11 +81,18 @@ SPEC = {
 # clause that wrapped are the same defect the separator dot had.
 TERMS = ['Selektives Verstehen', 'richtig / falsch / nicht im Text.', 'Mündlicher Ausdruck:']
 
+# copy: a digit that follows a Latin task name reads as a bare figure at phone size,
+# because the Latin run and the dash beside it are neutrals in the bidi run. The word
+# cannot be misread as a part number.
+AR_COPY = [('Textrekonstruktion — 6 جمل', 'Textrekonstruktion — ست جمل')]
+
 
 def tighten(s):
     s = str(s)
     for t in TERMS:
         s = s.replace(t, t.replace(' ', '\u00a0'))
+    for a, b in AR_COPY:
+        s = s.replace(a, b)
     return s
 
 
