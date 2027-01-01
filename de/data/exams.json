@@ -186,16 +186,15 @@
       },
       {
        "teil": 3,
-       "q": "متى يمشي القطار لهامبورغ؟",
-       "say": "Der Zug nach Hamburg fährt um vierzehn Uhr.",
+       "q": "من أي رصيف يمشي قطار هامبورغ؟",
+       "say": "Willkommen bei der Auskunft der Bahn. Der Zug nach Hamburg fährt heute von Gleis neun.",
        "opts": [
-        "14:00",
-        "4:00",
-        "16:00"
+        "الرصيف 9",
+        "الرصيف 19",
+        "الرصيف 4"
        ],
        "a": 0,
-       "why": "„vierzehn Uhr“ يعني 14:00، ماشي 4:00.",
-       "stmt": "Der Zug fährt um 15 Uhr.",
+       "why": "«Gleis neun» يعني الرصيف 9، و«neunzehn» كتكون 19.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-11",
        "src": "exam"
@@ -203,47 +202,44 @@
       {
        "teil": 3,
        "q": "أي نهار العيادة مسدودة؟",
-       "say": "Die Praxis ist am Freitag geschlossen.",
+       "say": "Guten Tag, hier ist die Praxis Doktor Weber. Am Freitag ist die Praxis geschlossen. Bitte rufen Sie am Montag wieder an.",
        "opts": [
         "الاثنين",
         "الجمعة",
         "الأحد"
        ],
        "a": 1,
-       "why": "„am Freitag geschlossen“ يعني مسدودة نهار الجمعة.",
-       "stmt": "Die Praxis ist am Freitag zu.",
+       "why": "«am Freitag geschlossen» يعني مسدودة نهار الجمعة، والاثنين هو نهار الاتصال.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-12",
        "src": "exam"
       },
       {
        "teil": 3,
-       "q": "بشحال الغرفة؟",
-       "say": "Das Zimmer kostet vierhundertfünfzig Euro.",
+       "q": "متى يغلق المحل اليوم؟",
+       "say": "Guten Tag, hier ist die Bäckerei Sonne. Unser Geschäft schließt heute schon um achtzehn Uhr.",
        "opts": [
-        "450 يورو",
-        "540 يورو",
-        "415 يورو"
+        "18:00",
+        "8:00",
+        "20:00"
        ],
        "a": 0,
-       "why": "„vierhundertfünfzig Euro“ يعني 450 يورو.",
-       "stmt": "Das Zimmer kostet 540 Euro.",
+       "why": "«achtzehn Uhr» يعني 18:00، ماشي 8:00.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-13",
        "src": "exam"
       },
       {
        "teil": 3,
-       "q": "إمتى خاصو يعيّط؟",
-       "say": "Bitte rufen Sie mich morgen an.",
+       "q": "شنو رقم الغرفة؟",
+       "say": "Guten Abend, hier ist das Hotel Adler. Ihr Zimmer ist Nummer dreihundertfünfzig. Der Schlüssel liegt an der Rezeption.",
        "opts": [
-        "غداً",
-        "اليوم",
-        "بعد أسبوع"
+        "رقم 350",
+        "رقم 315",
+        "رقم 530"
        ],
        "a": 0,
-       "why": "„morgen anrufen“ يعني يعيّط غداً.",
-       "stmt": "Ich soll heute anrufen.",
+       "why": "«dreihundertfünfzig» يعني 350.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-14",
        "src": "exam"
@@ -251,15 +247,14 @@
       {
        "teil": 3,
        "q": "أي نهارين فيه الكورس؟",
-       "say": "Der Kurs ist am Dienstag und Donnerstag.",
+       "say": "Guten Tag, hier ist die Sprachschule Mitte. Der Kurs ist am Dienstag und am Donnerstag.",
        "opts": [
         "الثلاثاء والخميس",
         "الثلاثاء والأربعاء",
         "الاثنين والخميس"
        ],
        "a": 0,
-       "why": "„Dienstag und Donnerstag“ يعني الثلاثاء والخميس.",
-       "stmt": "Der Kurs ist zweimal pro Woche.",
+       "why": "«Dienstag und Donnerstag» يعني الثلاثاء والخميس.",
        "teilTitle": "Ansagen am Telefon",
        "id": "telc-a1-hoeren-t3-15",
        "src": "exam"
@@ -837,49 +832,46 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "متى يبدا الكورس؟",
+       "q": "متى يمشي قطار بون؟",
        "opts": [
-        "10:00",
-        "12:00",
-        "22:00"
+        "14:30",
+        "14:00",
+        "14:40"
        ],
        "a": 0,
-       "why": "„um zehn Uhr“ يعني 10:00.",
+       "why": "«vierzehn Uhr dreißig» يعني 14:30، والتأخير عشر دقائق.",
        "id": "telc-a1-2-hoeren-t3-11",
-       "say": "Der Kurs beginnt um zehn Uhr.",
-       "stmt": "Der Kurs beginnt um neun Uhr.",
+       "say": "Achtung, eine Information der Bahn: Der Zug nach Bonn hat heute zehn Minuten Verspätung. Er fährt um vierzehn Uhr dreißig.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "بشحال الغرفة في الشهر؟",
+       "q": "إمتى الموعد الجديد؟",
        "opts": [
-        "300 يورو",
-        "330 يورو",
-        "30 يورو"
+        "الخميس 11:00",
+        "الأربعاء 11:00",
+        "الخميس 12:00"
        ],
        "a": 0,
-       "why": "„dreihundert Euro“ يعني 300 يورو.",
+       "why": "«am Donnerstag um elf» يعني الخميس 11:00، وموعد الأربعاء تلغى.",
        "id": "telc-a1-2-hoeren-t3-12",
-       "say": "Das Zimmer kostet dreihundert Euro pro Monat.",
-       "stmt": "Das Zimmer kostet 300 Euro.",
+       "say": "Guten Tag, hier ist die Praxis Doktor Klein. Der Termin am Mittwoch fällt aus. Sie können am Donnerstag um elf Uhr kommen.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "إمتى كيجي الطبيب؟",
+       "q": "متى تفتح المخبزة نهار الأحد؟",
        "opts": [
-        "الاثنين",
-        "الثلاثاء",
-        "الأحد"
+        "7:00",
+        "9:00",
+        "17:00"
        ],
-       "a": 1,
-       "why": "„am Montag nicht da … am Dienstag“ يعني كيجي نهار الثلاثاء.",
+       "a": 0,
+       "why": "«um sieben Uhr» يعني 7:00، ماشي 17:00.",
        "id": "telc-a1-2-hoeren-t3-13",
-       "say": "Der Arzt ist am Montag nicht da. Er kommt am Dienstag.",
-       "stmt": "Der Arzt ist am Montag da.",
+       "say": "Hier ist die Bäckerei Wolf. Am Sonntag öffnen wir schon um sieben Uhr.",
        "src": "exam"
       },
       {
@@ -889,29 +881,27 @@
        "opts": [
         "قدام السينما",
         "داخل السينما",
-        "في المطعم"
+        "فالمطعم"
        ],
        "a": 0,
-       "why": "„vor dem Kino“ يعني قدام السينما.",
+       "why": "«vor dem Kino» يعني قدام السينما.",
        "id": "telc-a1-2-hoeren-t3-14",
-       "say": "Wir treffen uns um sechs vor dem Kino.",
-       "stmt": "Wir treffen uns um sechs.",
+       "say": "Hallo Anna, hier ist Karim. Wir treffen uns heute um sechs vor dem Kino. Bis später!",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "كيفاش كتهضر الألمانية؟",
+       "q": "شنو خاصك تجيب معاك؟",
        "opts": [
-        "مزيان",
-        "شوية برك",
-        "ماشي مزيان"
+        "الباسبور وصورة",
+        "البطاقة الوطنية",
+        "الوصفة الطبية"
        ],
        "a": 0,
-       "why": "„spricht gut Deutsch“ يعني كتهضر مزيان.",
+       "why": "«Pass und ein Foto» يعني الباسبور وصورة.",
        "id": "telc-a1-2-hoeren-t3-15",
-       "say": "Sie spricht gut Deutsch.",
-       "stmt": "Sie spricht Deutsch.",
+       "say": "Guten Tag, hier ist das Bürgerbüro. Für den Termin brauchen Sie Ihren Pass und ein Foto.",
        "src": "exam"
       }
      ]
@@ -1473,81 +1463,76 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "متى كيتحل المحل؟",
+       "q": "من أي رصيف يمشي قطار برلين؟",
        "opts": [
-        "9:00",
-        "19:00",
-        "8:00"
+        "الرصيف 12",
+        "الرصيف 2",
+        "الرصيف 20"
        ],
        "a": 0,
-       "why": "„um neun Uhr“ يعني 9:00.",
+       "why": "«Gleis zwölf» يعني الرصيف 12، ماشي الرصيف 2.",
        "id": "telc-a1-3-hoeren-t3-11",
-       "say": "Das Geschäft öffnet um neun Uhr.",
-       "stmt": "Das Geschäft öffnet um neun Uhr.",
+       "say": "Achtung, eine Änderung: Der Zug nach Berlin fährt heute von Gleis zwölf, nicht von Gleis zwei.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "متى كيبدا الفيلم؟",
+       "q": "بشحال كيلو التفاح اليوم؟",
        "opts": [
-        "8:30",
-        "9:30",
-        "8:00"
+        "1,50 يورو",
+        "1,15 يورو",
+        "5 يورو"
        ],
        "a": 0,
-       "why": "„halb neun“ يعني 8:30.",
+       "why": "«ein Euro fünfzig» يعني 1,50 يورو.",
        "id": "telc-a1-3-hoeren-t3-12",
-       "say": "Der Film beginnt um halb neun.",
-       "stmt": "Der Film beginnt um acht Uhr.",
+       "say": "Guten Tag, hier ist der Obstladen am Markt. Die Äpfel kosten heute ein Euro fünfzig das Kilo.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "متى ياكلو؟",
+       "q": "إمتى محجوز الطاولة؟",
        "opts": [
-        "7:00",
-        "17:00",
-        "6:00"
+        "السبت 19:30",
+        "السبت 20:30",
+        "الأحد 19:30"
        ],
        "a": 0,
-       "why": "„um sieben Uhr“ يعني 7:00.",
+       "why": "«Samstag um halb acht» يعني السبت 19:30، حيت «halb acht» هي نص ساعة قبل الثمانية.",
        "id": "telc-a1-3-hoeren-t3-13",
-       "say": "Wir essen um sieben Uhr.",
-       "stmt": "Wir essen um sieben Uhr.",
+       "say": "Guten Abend, hier ist das Restaurant Lindenhof. Ihr Tisch ist am Samstag um halb acht reserviert.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "بشحال كيجي الطوبيس؟",
+       "q": "إمتى تقدر تاخد الدوا؟",
        "opts": [
-        "20 دقيقة",
-        "12 دقيقة",
-        "دقيقتين"
+        "غداً",
+        "اليوم",
+        "بعد أسبوع"
        ],
        "a": 0,
-       "why": "„in zwanzig Minuten“ يعني عشرين دقيقة.",
+       "why": "«ab morgen abholen» يعني من غداً.",
        "id": "telc-a1-3-hoeren-t3-14",
-       "say": "Der Bus kommt in zwanzig Minuten.",
-       "stmt": "Der Bus kommt in zehn Minuten.",
+       "say": "Guten Tag, hier ist die Apotheke am Bahnhof. Ihre Medikamente sind da. Sie können sie ab morgen abholen.",
        "src": "exam"
       },
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "فين كتسكن؟",
+       "q": "بشحال الكراء؟",
        "opts": [
-        "هامبورغ",
-        "برلين",
-        "ميونخ"
+        "400 يورو",
+        "140 يورو",
+        "440 يورو"
        ],
        "a": 0,
-       "why": "„in Hamburg“ يعني في هامبورغ.",
+       "why": "«vierhundert Euro» يعني 400 يورو.",
        "id": "telc-a1-3-hoeren-t3-15",
-       "say": "Sie wohnt in Hamburg.",
-       "stmt": "Sie wohnt in Hamburg.",
+       "say": "Hallo, hier ist Frau Schulz. Die Wohnung ist frei ab dem ersten Mai. Die Miete kostet vierhundert Euro.",
        "src": "exam"
       }
      ]
