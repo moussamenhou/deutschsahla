@@ -375,7 +375,9 @@ html[data-theme="dark"] .q-num{color:var(--gold-2)}
 .skill-list{display:grid;gap:.7rem;margin-top:var(--sp-5)}
 .skill{display:grid;grid-template-columns:6.5rem 1fr auto;align-items:center;gap:.7rem;font-size:.85rem}
 .skill .v{font-family:var(--f-lat);font-size:.78rem;color:var(--muted);text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
-.skill>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* a label that does not fit wraps onto a second line instead of being cut mid-word:
+   «القواعد والمفردات (2 Teile)» was reading «القواعد والمفردا…» on a 390px screen */
+.skill>span:first-child{white-space:normal;overflow-wrap:normal}
 
 /* ---------- misc ---------- */
 .list-plain{display:grid;gap:.6rem}
@@ -1068,3 +1070,41 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
    dark navy, which is a smudge rather than a disabled door */
 .callout .btn-ghost{color:#F7F4EC;border-color:rgba(247,244,236,.32)}
 .callout .btn-ghost:hover{border-color:rgba(240,217,160,.6);color:#F0D9A0}
+
+/* ---------- «فين غلطتي»: the mistakes, one row each ---------- */
+.wrong-list{display:grid;gap:.5rem;margin-top:.7rem}
+.wrong-row{border:1px solid var(--line);border-radius:var(--r-sm);padding:.55rem .7rem;background:var(--paper)}
+.wr-head{display:flex;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--muted)}
+.wr-part{font-weight:600}
+.wr-a{display:grid;grid-template-columns:3.6em minmax(0,1fr);align-items:baseline;gap:.15rem .5rem;margin-top:.3rem;font-size:.9rem}
+.wr-lab{font-size:.72rem;color:var(--muted-2);text-align:start}
+.wr-bad{color:var(--err);text-decoration:line-through;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.wr-arrow{color:var(--muted-2)}
+.wr-good{color:var(--ok);font-weight:600;overflow-wrap:anywhere}
+.wr-why{font-size:.82rem;color:var(--muted);margin-top:.4rem;line-height:1.7;border-inline-start:2px solid var(--gold-soft);padding-inline-start:.5rem}
+.wr-q{font-size:.84rem;color:var(--ink-2);margin-top:.3rem;line-height:1.65}
+
+/* the breakdown column was too narrow for «القواعد والمفردات (2 Teile)» and let the
+   result page be nudged sideways at 390 */
+.skill span{min-width:0}
+.skill .tiny{white-space:normal}
+
+/* ---------- the top bar on a narrow phone ----------
+   With XP, a streak and the day's goal all showing, the bar was 31px wider than a 390px
+   screen: the page itself could be nudged sideways, and the fixed tab bar (sized from the
+   widened viewport) stretched with it. Everything still fits; it just sits tighter. */
+@media(max-width:430px){
+  .topbar-in{padding-inline:.7rem;gap:.45rem}
+  .topbar-actions{gap:.3rem}
+  .hud{padding:.22rem .42rem;font-size:.74rem}
+  .brand{gap:.4rem}
+  .brand-name{font-size:.97rem}
+  .brand svg{width:23px;height:23px}
+}
+@media(max-width:380px){
+  .topbar-in{padding-inline:.55rem;gap:.35rem}
+  .topbar-actions{gap:.24rem}
+  .hud{padding:.2rem .36rem;font-size:.71rem}
+  .brand-name{font-size:.9rem}
+  .hud-lbl{font-size:.68rem}
+}

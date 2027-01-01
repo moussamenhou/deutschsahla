@@ -102,3 +102,36 @@ is missing three modules that `app.js` imports statically: `assets/js/wafloat.js
 still boots because the runtime cache picks them up after one online visit, but a fresh
 install that goes offline before visiting home will fail on them. A generator that walks
 the static import graph of `app.js` would have found all three; a hand list did not.
+
+## The exam attempt, as a record
+
+A finished paper writes one object into `store.s.exams[<exam id>]`. It is the shape a
+database can take as-is later; nothing leaves the browser today.
+
+```json
+{
+  "exam": "telc-b1",
+  "pct": 45, "right": 27, "max": 60,
+  "parts": { "lesen": { "right": 7, "max": 20, "points": 26.5, "pointsMax": 75, "teile": 3 } },
+  "points": 81.5, "pointsMax": 180, "passMark": 108, "passed": false,
+  "at": "2027-01-01", "duration": 165,
+  "timedOut": [], "spent": 5,
+  "review": [
+    { "part": "lesen", "teil": 1, "item": 2, "qid": "b1-l-2",
+      "chosen": 1, "correct": 3,
+      "chosenText": "…", "correctText": "…",
+      "why": "kostenlos + keine Anmeldung = بدون مال وبدون تسجيل." }
+  ]
+}
+```
+
+`review` holds the wrong items only, one entry each: which part, which Teil, which item
+(1-based within the part), the item id, the option index chosen (`null` when the learner
+left it blank), the correct index, both option texts as they were shown, and the one-line
+Darija reason. Right answers are not stored: they are recomputed from the paper, and a
+record without `review` (written before this change) still renders by rebuilding the list
+from the run's own answers.
+
+The result screen puts that list first, under «فين غلطتي», before the per-part breakdown;
+the full question-by-question review stays folded below it. `examHistory` keeps the scores
+of earlier runs and deliberately carries no review, so history stays small.

@@ -9,6 +9,9 @@ const PART_AR={hoeren:'السمع',lesen:'القراءة',sprachbausteine:'ال�
   'sprechen-1':'المحادثة · Teil 1','sprechen-2':'المحادثة · Teil 2','sprechen-3':'المحادثة · Teil 3',
   sprechen_1:'المحادثة · Teil 1',sprechen_2:'المحادثة · Teil 2',sprechen_3:'المحادثة · Teil 3'};
 const partLabel=(id)=>PART_AR[String(id||'').toLowerCase()]||String(id||'');
+/* a reading item carries its whole notice in the question text: the review shows the
+   opening of it, and the full wording is one tap away in the folded review below */
+const clip=(t,n)=>{const s=String(t||'');return s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;};
 /* a title wraps as «نموذج على شكل» / «telc A1»: the model token never leaves its
    level alone on a line, and a date is one unbreakable token */
 const titleHtml=t=>{
@@ -329,9 +332,26 @@ function finish(ex,answers,lockedParts,partEnds){
       parts[p.id]={right:null,max:null,points:0,pointsMax:p.points||0,self:true,teile:p.teile||1};
     }
   }
+  /* the mistakes as data, not as a number: one entry per wrong item, with the part, the
+     item, what was chosen and what is right. Nothing stores it yet beyond this browser, but
+     when the database lands the shape it needs is already here. */
+  const review=[];
+  for(const p of ex.parts){
+    if(p.type!=='mcq'&&p.type!=='listen')continue;
+    p.questions.forEach((q,qi)=>{
+      const chosen=answers[p.id+':'+qi];
+      if(chosen===q.a)return;
+      review.push({part:p.id,teil:q.teil||null,item:qi+1,qid:q.id||null,
+        chosen:chosen===undefined?null:chosen,
+        correct:q.a,
+        chosenText:chosen===undefined?null:(q.opts[chosen]||null),
+        correctText:q.opts[q.a]||null,
+        why:q.why||null});
+    });
+  }
   const pct=max?Math.round(right/max*100):0;
   const passMark=pointsMax?Math.round(pointsMax*0.6*2)/2:null;
-  const rec={pct,right,max,parts,points,pointsMax,passMark,
+  const rec={exam:ex.id,pct,right,max,parts,points,pointsMax,passMark,review,
     passed:passMark!=null?points>=passMark:null,at:todayStr(),duration:ex.duration,
     telcTotal:ex.total||null,telcPass:ex.pass||null,
     timedOut:(lockedParts||[]).map(i=>ex.parts[i]&&ex.parts[i].id).filter(Boolean),
@@ -364,12 +384,54 @@ export async function examResult(id){
         <span class="chip">${esc(rec.at)}</span>
       </div>
     </div>
+    ${(()=>{
+      /* the learner asked for «فين غلطتي بالضبط، ماشي غير النقطة»: the wrong items come
+         before the breakdown, each with what was chosen, what is right, and one line why.
+         Records written before this change have no review array, so it is rebuilt from the
+         run's own answers rather than showing an empty box. */
+      const wrong=rec.review||(()=>{
+        const out=[];
+        for(const p of ex.parts){
+          if(p.type!=='mcq'&&p.type!=='listen')continue;
+          p.questions.forEach((q,qi)=>{
+            const chosen=run.answers[p.id+':'+qi];
+            if(chosen===q.a)return;
+            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:(q.opts[chosen]||null),
+              correctText:q.opts[q.a]||null,why:q.why||null});
+          });
+        }
+        return out;
+      })();
+      if(!wrong.length)return `<div class="card card-pad" style="margin-top:var(--sp-5)">
+        <div class="h4">${ICON.check} ما فيها غلطة</div>
+        <p class="small" style="margin:.3rem 0 0">كل أجوبة الأجزاء الموضوعية صحيحة. جرّب النموذج الآخر، أو ارفع المستوى.</p></div>`;
+      return `<div class="card card-pad" style="margin-top:var(--sp-5)" id="wrongCard">
+        <div class="row-between" style="flex-wrap:wrap;gap:.5rem">
+          <div class="h4">فين غلطتي — ${wrong.length} ${arN(wrong.length,'question')}</div>
+          <span class="tiny">السؤال، بعدها اللي جاوبت والصحيح وعلاش</span>
+        </div>
+        <div class="wrong-list">
+        ${wrong.map(w=>{
+          /* the question itself comes from the paper, not from the record: the record keeps
+             the identifiers, and the wording stays in one place */
+          const pp=ex.parts.find(x=>x.id===w.part);
+          const qq=pp&&pp.questions?pp.questions[w.item-1]:null;
+          return `<div class="wrong-row">
+          <div class="wr-head"><span class="wr-part">${esc(partLabel(w.part))}${w.teil?' · Teil '+esc(String(w.teil)):''}</span><span class="wr-n">سؤال ${w.item}</span></div>
+          ${qq&&qq.q?`<div class="wr-q">${mix(esc(clip(qq.q,220)))}</div>`:''}
+          <div class="wr-a"><span class="wr-lab">جاوبت</span><span class="wr-bad">${w.chosenText?esc(w.chosenText):'بلا جواب'}</span></div>
+          <div class="wr-a"><span class="wr-lab">والصحيح</span><span class="wr-good">${esc(w.correctText||'')}</span></div>
+          ${w.why?`<div class="wr-why">${mix(esc(w.why))}</div>`:''}
+        </div>`;}).join('')}
+        </div>
+      </div>`;
+    })()}
     <div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">التفصيل حسب الجزء</div>
       <div class="skill-list">
         ${Object.entries(rec.parts).map(([k,v])=>v.self?`<div class="skill"><span>${partLabel(k)}</span>
             <div class="bar"><i style="width:0%"></i></div><span class="v">بلا رقم</span></div>`:
-          `<div class="skill"><span>${partLabel(k)}${v.teile>1?` <span class="tiny">(${v.teile} Teile)</span>`:''}</span>
+          `<div class="skill"><span>${partLabel(k)}${v.teile>1?` <span class="tiny" dir="ltr">(${v.teile} Teile)</span>`:''}</span>
             <div class="bar"><i style="width:${v.max?Math.round(v.right/v.max*100):0}%"></i></div>
             <span class="v num">${v.right}/${v.max}${v.pointsMax?` · ${v.points}/${v.pointsMax} ن`:''}</span></div>`).join('')}
       </div>
@@ -394,8 +456,8 @@ export async function examResult(id){
         <a class="btn btn-sm btn-ghost" href="#/me">شاهد التقدم</a>
       </div>
     </div>
-    <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="h4">مراجعة الأجوبة</div>
+    <details class="card card-pad" style="margin-top:var(--sp-5)">
+      <summary class="h4" style="cursor:pointer">مراجعة كل الأسئلة، واحدة واحدة</summary>
       <p class="tiny" style="margin:.2rem 0 .6rem">نموذج DeutschSahla على بنية telc الرسمية، لكنه ليس ورقة امتحان من telc. والأسئلة كلها مكتوبة عندنا.</p>
       ${ex.parts.filter(p=>p.type==='mcq'||p.type==='listen').map(p=>`<div style="margin-top:.9rem">
         <div class="tag">${esc(p.name)}</div>
@@ -408,7 +470,7 @@ export async function examResult(id){
             ${q.why?`<div class="tiny">${mix(esc(q.why))}</div>`:''}
           </div>`}).join('')}
       </div>`).join('')}
-    </div>
+    </details>
   </div>`,{active:'exam'});
   return {html,mount:(el)=>{
     el.querySelectorAll('[data-self]').forEach(c=>c.addEventListener('change',()=>{
