@@ -23,7 +23,7 @@ A1_H=[
  LQ(2,"إيمتى الموعد؟","Der Termin ist am Donnerstag um zehn Uhr.",["الخميس 10:00","الثلاثاء 10:00","الخميس 12:00"],0,"Donnerstag = الخميس."),
  LQ(2,"فين كيمشي؟","Ich fahre mit dem Bus zum Bahnhof.",["لمحطة القطار","للمدرسة","للمطعم"],0,"Bahnhof = محطة القطار."),
  LQ(2,"شحال الثمن؟","Das kostet neunzehn Euro fünfzig.",["19,50","90,50","19,05"],0,"neunzehn = 19."),
- LQ(2,"شنو كيوجعو؟","Mir tut der Kopf weh.",["الراس","الكرش","الرجل"],0,"der Kopf = الراس."),
+ LQ(2,"شنو كيوجعو؟","Mir tut der Kopf weh.",["الراس","الكرش","الساق"],0,"der Kopf = الراس."),
  LQ(3,"من أي رصيف يمشي قطار هامبورغ؟","Willkommen bei der Auskunft der Bahn. Der Zug nach Hamburg fährt heute von Gleis neun.",["الرصيف 9", "الرصيف 19", "الرصيف 4"],0,"«Gleis neun» يعني الرصيف 9، و«neunzehn» كتكون 19."),
  LQ(3,"أي نهار العيادة مسدودة؟","Guten Tag, hier ist die Praxis Doktor Weber. Am Freitag ist die Praxis geschlossen. Bitte rufen Sie am Montag wieder an.",["الاثنين", "الجمعة", "الأحد"],1,"«am Freitag geschlossen» يعني مسدودة نهار الجمعة، والاثنين هو نهار الاتصال."),
  LQ(3,"متى يغلق المحل اليوم؟","Guten Tag, hier ist die Bäckerei Sonne. Unser Geschäft schließt heute schon um achtzehn Uhr.",["18:00", "8:00", "20:00"],0,"«achtzehn Uhr» يعني 18:00، ماشي 8:00."),
