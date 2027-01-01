@@ -68,6 +68,32 @@ function histCard(exams){
   </div>`;
 }
 
+/* a gap-fill answer is typed, not chosen, so it is compared as text. One normaliser, in one
+   place: trim, collapse spaces, case-fold, fold umlauts to their digraph so "Bär" and "Baer"
+   and "ss" and "ß" are one answer, drop punctuation, and drop a leading article. The accepted
+   forms live in the item's own key beside the canonical answer, so the why can always show
+   the form that would have been right. */
+function normAns(s){
+  let t=String(s==null?'':s).toLowerCase();
+  t=t.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
+  t=t.replace(/[.,;:!?'"„“”«»()\[\]{}\-–—\/]/g,' ');
+  t=t.replace(/\s+/g,' ').trim();
+  t=t.replace(/^(der|die|das|den|dem|des|ein|eine|einen|einem|einer)\s+/,'');
+  return t;
+}
+function isRight(q,chosen){
+  if(q&&q.gap){
+    if(chosen==null||chosen==='')return false;
+    const set=[q.gap.answer].concat(q.gap.accept||[]).map(normAns);
+    return set.indexOf(normAns(chosen))>=0;
+  }
+  return chosen===q.a;
+}
+function answerText(q,chosen){
+  if(q&&q.gap)return (chosen==null||chosen==='')?null:String(chosen);
+  return null;
+}
+
 /* an option is either the whole advertisement or a letter pointing at one listed above
    the questions. The review should always read as the advertisement, never as a bare
    letter, so both shapes resolve through here. */
@@ -265,8 +291,9 @@ function mountExam(el,ex,run){
             /* when the answers are references into a list of advertisements, the option is
                the letter itself: a compact row of letters reads faster than nine buttons
                each repeating a letter it already carries. */
-            const compact=q.opts.every(o=>String(o).length<=3);
+            const compact=(q.opts||[]).every(o=>String(o).length<=3);
             const btn=(o,j)=>`<button class="opt ${answers[k]===j?'sel':''}" data-ans="${k}" data-v="${j}" ${isLocked?'disabled':''}>${compact?`<span class="k only" dir="ltr">${esc(String(o))}</span>`:`<span class="k">${/^\s*[xX]\s*[—–-]/.test(o)?'x':('ABCDE'[j]||'')}</span><span dir="auto">${esc(o)}</span>`}</button>`;
+            if(q.gap)return `<div class="ex-gap"><input class="input" dir="ltr" data-gap="${k}" value="${esc(answers[k]||'')}" ${isLocked?'disabled':''} placeholder="…" autocomplete="off" spellcheck="false">${q.gap.hint?`<div class="tiny">${mix(esc(q.gap.hint))}</div>`:''}</div>`;
             return `<div class="ex-opts${compact?' ex-opts-letters':''}">${q.opts.map(btn).join('')}</div>`;
           })()}</div>`;
       }).join('');
@@ -291,6 +318,12 @@ function mountExam(el,ex,run){
       persist();
       b.closest('.ex-opts').querySelectorAll('[data-ans]').forEach(x=>x.classList.remove('sel'));
       b.classList.add('sel');prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
+    }));
+    stage.querySelectorAll('[data-gap]').forEach(t=>t.addEventListener('input',()=>{
+      if(locked.has(cur))return;
+      answers[t.dataset.gap]=t.value;
+      persist();
+      prog.textContent=`${answeredCount()}/${totalQ} مسجّل`;
     }));
     stage.querySelectorAll('[data-write]').forEach(t=>t.addEventListener('input',()=>{
       if(locked.has(cur))return;
@@ -355,7 +388,7 @@ function finish(ex,answers,lockedParts,partEnds){
   for(const p of ex.parts){
     if(p.type==='mcq'||p.type==='listen'){
       let r=0;
-      p.questions.forEach((q,qi)=>{if(answers[p.id+':'+qi]===q.a)r++;});
+      p.questions.forEach((q,qi)=>{if(isRight(q,answers[p.id+':'+qi]))r++;});
       const pp=p.points!=null?p.points:p.questions.length;
       const earned=p.questions.length?Math.round(r/p.questions.length*pp*2)/2:0;
       parts[p.id]={right:r,max:p.questions.length,points:earned,pointsMax:pp,teile:p.teile||1};
@@ -372,12 +405,12 @@ function finish(ex,answers,lockedParts,partEnds){
     if(p.type!=='mcq'&&p.type!=='listen')continue;
     p.questions.forEach((q,qi)=>{
       const chosen=answers[p.id+':'+qi];
-      if(chosen===q.a)return;
+      if(isRight(q,chosen))return;
       review.push({part:p.id,teil:q.teil||null,item:qi+1,qid:q.id||null,
         chosen:chosen===undefined?null:chosen,
-        correct:q.a,
-        chosenText:chosen===undefined?null:optText(p,q.opts,chosen,q.teil),
-        correctText:optText(p,q.opts,q.a,q.teil),
+        correct:q.gap?null:q.a,
+        chosenText:q.gap?answerText(q,chosen):(chosen===undefined?null:optText(p,q.opts,chosen,q.teil)),
+        correctText:q.gap?q.gap.answer:optText(p,q.opts,q.a,q.teil),
         why:q.why||null});
     });
   }
@@ -427,9 +460,10 @@ export async function examResult(id){
           if(p.type!=='mcq'&&p.type!=='listen')continue;
           p.questions.forEach((q,qi)=>{
             const chosen=run.answers[p.id+':'+qi];
-            if(chosen===q.a)return;
-            out.push({part:p.id,item:qi+1,chosenText:chosen===undefined?null:optText(p,q.opts,chosen,q.teil),
-              correctText:optText(p,q.opts,q.a,q.teil),why:q.why||null});
+            if(isRight(q,chosen))return;
+            out.push({part:p.id,item:qi+1,
+              chosenText:q.gap?answerText(q,chosen):(chosen===undefined?null:optText(p,q.opts,chosen,q.teil)),
+              correctText:q.gap?q.gap.answer:optText(p,q.opts,q.a,q.teil),why:q.why||null});
           });
         }
         return out;
@@ -496,11 +530,13 @@ export async function examResult(id){
       ${ex.parts.filter(p=>p.type==='mcq'||p.type==='listen').map(p=>`<div style="margin-top:.9rem">
         <div class="tag">${esc(p.name)}</div>
         ${p.questions.map((q,qi)=>{
-          const a=run.answers[p.id+':'+qi];const ok=a===q.a;
+          const a=run.answers[p.id+':'+qi];const ok=isRight(q,a);
+          const mine=q.gap?answerText(q,a):(a===undefined?undefined:q.opts[a]);
+          const right=q.gap?q.gap.answer:q.opts[q.a];
           return `<div style="padding:.5rem 0;border-bottom:1px solid var(--line-2)">
             <div class="small" style="color:var(--ink);font-weight:600">${qi+1}. ${mix(esc(q.q))}</div>
-            <div class="tiny" style="margin-top:.2rem">جوابك: <b style="color:${ok?'var(--ok)':'var(--err)'}">${a===undefined?'بلا جواب':esc(q.opts[a])}</b>
-            ${ok?'':' · الصحيح: <b style="color:var(--ok)">'+esc(q.opts[q.a])+'</b>'}</div>
+            <div class="tiny" style="margin-top:.2rem">جوابك: <b style="color:${ok?'var(--ok)':'var(--err)'}">${(mine===undefined||mine===null||mine==='')?'بلا جواب':esc(mine)}</b>
+            ${ok?'':' · الصحيح: <b style="color:var(--ok)">'+esc(right)+'</b>'}</div>
             ${q.why?`<div class="tiny">${mix(esc(q.why))}</div>`:''}
           </div>`}).join('')}
       </div>`).join('')}

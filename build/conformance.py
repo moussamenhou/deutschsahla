@@ -58,7 +58,7 @@ OFFICIAL = {
         # carries no Hören task page. Eight people, ten statements, two unused.
         'hoeren': {1: (8, 10, 'a-j, 8 people, 2 unused (shape from the instruction)'),
                    2: (10, 3, 'a/b/c'),
-                   3: (10, None, 'Informationen ergänzen (gap-fill)')},
+                   3: (10, 0, 'Informationen ergänzen: 10 typed answers')},
     },
 }
 
@@ -75,9 +75,6 @@ ALLOW = {
     # C1: Hören Teil 1 is a board of eight and Teil 3 is a gap-fill, not a multiple
     # choice; and c1-3 Lesen Teil 1 mixes three and four options where the other two
     # C1 papers use four throughout.
-    ('telc-c1', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
-    ('telc-c1-2', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
-    ('telc-c1-3', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
 }
 
 def main():

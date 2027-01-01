@@ -11985,7 +11985,7 @@
      "minutes": 40,
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. في telc تسمع كل نص مرة واحدة (Teil 1) أو مرتين (Teil 2 و3)؛ هنا كل سؤال له زر الصوت ويمكنك أن تعيد.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",
@@ -12322,154 +12322,183 @@
        "src": "exam"
       },
       {
-       "q": "1. كم درجة تفصل بين حي فيه أشجار وحي بدون أشجار في المدينة نفسها؟",
+       "q": "1. Temperaturunterschied zwischen begrüntem und unbepflanztem Quartier: bis zu ____ Grad.",
        "say": "Guten Abend. Mein Vortrag handelt von Stadtbäumen als Infrastruktur. Eine Zahl vorweg: Der Temperaturunterschied zwischen einem dicht begrünten Quartier und einem unbepflanzten Quartier derselben Stadt beträgt an heißen Tagen bis zu acht Grad.",
-       "opts": [
-        "حتى 2 درجات",
-        "حتى 8 درجات",
-        "حتى 15 درجة"
-       ],
-       "a": 1,
-       "why": "bis zu acht Grad.",
+       "opts": [],
+       "why": "„bis zu acht Grad“ — الرقم اللي بدا بيه المحاضر.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-19",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "acht",
+        "accept": [
+         "acht",
+         "8"
+        ]
+       }
       },
       {
-       "q": "2. لماذا تُبرّد الأشجار المكان؟",
+       "q": "2. Ein Baum kühlt nicht durch Schatten, sondern vor allem durch ____.",
        "say": "Bäume kühlen nicht in erster Linie durch Schatten, sondern durch Verdunstung. Ein ausgewachsener Baum verdunstet an einem heißen Tag mehrere hundert Liter Wasser und entzieht der Luft dabei Wärme.",
-       "opts": [
-        "بالظل فقط",
-        "بالتبخر، لا بالظل فقط",
-        "بالهواء الدائر"
-       ],
-       "a": 1,
-       "why": "nicht in erster Linie durch Schatten, sondern durch Verdunstung.",
+       "opts": [],
+       "why": "„nicht in erster Linie durch Schatten, sondern durch Verdunstung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-20",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Verdunstung",
+        "accept": [
+         "verdunstung"
+        ]
+       }
       },
       {
-       "q": "3. ماذا يحدث مع الأسفلت بالنسبة للماء؟",
+       "q": "3. Asphalt und Beton nehmen kaum ____ auf.",
        "say": "Asphalt und Beton nehmen kaum Wasser auf. Regen fließt ab, verdunstet nicht, und die Fläche heizt sich am nächsten Tag erneut auf. Begrünung unterbricht diesen Kreislauf.",
-       "opts": [
-        "يشرب الماء كثيراً",
-        "يبرّد السطح",
-        "لا يمتص الماء، فالماء يجري ويسخّن السطح"
-       ],
-       "a": 2,
-       "why": "Asphalt nimmt kaum Wasser auf + heizt sich erneut auf.",
+       "opts": [],
+       "why": "„Asphalt und Beton nehmen kaum Wasser auf“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-21",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Wasser",
+        "accept": [
+         "wasser"
+        ]
+       }
       },
       {
-       "q": "4. ما المشكلة الرئيسية مع الأشجار الجديدة؟",
+       "q": "4. In den ersten ____ Jahren braucht ein Straßenbaum Wasser, Pflege und Schutz.",
        "say": "Das Problem ist nicht das Pflanzen, sondern das Anwachsen. In den ersten fünf Jahren braucht ein Straßenbaum Wasser, Pflege und Schutz. Genau in diesen fünf Jahren wird an Pflege am meisten gespart.",
-       "opts": [
-        "السنوات الخمس الأولى من النمو",
-        "ثمن الشجرة",
-        "اختيار النوع"
-       ],
-       "a": 0,
-       "why": "In den ersten fünf Jahren ... wird an Pflege am meisten gespart.",
+       "opts": [],
+       "why": "„In den ersten fünf Jahren braucht ein Straßenbaum …“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-22",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "fünf",
+        "accept": [
+         "fünf",
+         "5",
+         "fuenf"
+        ]
+       }
       },
       {
-       "q": "5. كم تعيش شجرة في المدينة في المتوسط؟",
+       "q": "5. Lebensdauer eines Straßenbaums in der Stadt: etwa ____ Jahre.",
        "say": "Die durchschnittliche Lebensdauer eines Straßenbaums in deutschen Städten liegt bei etwa dreißig Jahren. Auf dem Land werden dieselben Arten hundert Jahre und älter. Der Unterschied liegt an den Bedingungen, nicht an der Art.",
-       "opts": [
-        "حوالي 100 عام",
-        "حوالي 5 سنوات",
-        "حوالي 30 عام"
-       ],
-       "a": 2,
-       "why": "etwa dreißig Jahren مقابل hundert Jahre في الريف.",
+       "opts": [],
+       "why": "„liegt bei etwa dreißig Jahren“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-23",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "dreißig",
+        "accept": [
+         "dreißig",
+         "30",
+         "dreissig"
+        ]
+       }
       },
       {
-       "q": "6. ماذا تقول عن الأبحاث حول النوع المناسب؟",
+       "q": "6. Empfohlen wird bei der Artenwahl eine ____ , weil einzelne Arten unterschiedlich reagieren.",
        "say": "Bei der Artenwahl gibt es keine einfache Antwort. Studien empfehlen eine Mischung, weil einzelne Arten auf Hitze, Trockenheit und Schädlinge unterschiedlich reagieren. Monokulturen fallen schneller aus.",
-       "opts": [
-        "خاص نوع واحد",
-        "لا توجد دراسة",
-        "خاص يمزجو الأنواع"
-       ],
-       "a": 2,
-       "why": "Studien empfehlen eine Mischung.",
+       "opts": [],
+       "why": "„Studien empfehlen eine Mischung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-24",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Mischung",
+        "accept": [
+         "mischung"
+        ]
+       }
       },
       {
-       "q": "7. من يتحمل التكلفة حسب المحاضرة؟",
+       "q": "7. Ein Straßenbaum kostet über seine Lebensdauer zwischen dreitausend und ____ Euro.",
        "say": "Die Kosten sind der politische Kern. Ein Straßenbaum kostet über seine Lebensdauer gerechnet zwischen dreitausend und achttausend Euro. Kommunen tragen diese Kosten, während der Nutzen dem ganzen Quartier zugutekommt.",
-       "opts": [
-        "السكان يدفعون",
-        "الشركات الخاصة",
-        "البلديات تتحمل التكلفة، والنفع للحي كله"
-       ],
-       "a": 2,
-       "why": "Kommunen tragen diese Kosten + Nutzen dem Quartier.",
+       "opts": [],
+       "why": "„zwischen dreitausend und achttausend Euro“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-25",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "achttausend",
+        "accept": [
+         "achttausend",
+         "8000",
+         "8.000"
+        ]
+       }
       },
       {
-       "q": "8. ماذا يقترح لحل مشكلة التمويل؟",
+       "q": "8. Vorschlag des Vortrags: ein ____ , in den alle profitierenden Grundstücke einzahlen.",
        "say": "Mein Vorschlag ist ein Fonds, in den alle profitierenden Grundstücke einzahlen. Wer von Kühlung profitiert, beteiligt sich an den Kosten. In zwei Städten wird das bereits erprobt, die Ergebnisse sind vielversprechend.",
-       "opts": [
-        "زيادة الضرائب على الساكنة",
-        "تبرعات",
-        "صندوق تدفع فيه كل العقارات المستفيدة"
-       ],
-       "a": 2,
-       "why": "ein Fonds, in den alle profitierenden Grundstücke einzahlen.",
+       "opts": [],
+       "why": "„Mein Vorschlag ist ein Fonds“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-26",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Fonds",
+        "accept": [
+         "fonds"
+        ]
+       }
       },
       {
-       "q": "9. ماذا يقول عن تجربة إزالة الأشجار؟",
+       "q": "9. Eine Stadt fällte aus Sicherheitsgründen mehrere hundert Bäume in den ____ Jahren.",
        "say": "Ein warnendes Beispiel: Eine Stadt hat in den neunziger Jahren aus Sicherheitsgründen mehrere hundert Straßenbäume gefällt. Die Temperaturen in diesen Straßen stiegen, und die Renovierung der Fassaden wurde teurer. Heute pflanzt dieselbe Stadt wieder.",
-       "opts": [
-        "لم يحدث شيء",
-        "الحرارة ارتفعت والصيانة غلت، والآن أعادوا الغرس",
-        "المدينة لم تعد تزرع"
-       ],
-       "a": 1,
-       "why": "Temperaturen stiegen + Fassaden teurer + pflanzt wieder.",
+       "opts": [],
+       "why": "„in den neunziger Jahren“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-27",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "neunziger",
+        "accept": [
+         "neunziger",
+         "90er",
+         "neunziger jahren"
+        ]
+       }
       },
       {
-       "q": "10. ما خلاصة المحاضرة؟",
+       "q": "10. Bäume sind keine Dekoration, sondern ____ .",
        "say": "Meine Schlussfolgerung: Bäume sind keine Dekoration, sondern Infrastruktur. Wer sie so behandelt wie eine Wasserleitung, also plant, finanziert und pflegt, spart an anderer Stelle ein Vielfaches.",
-       "opts": [
-        "الأشجار بنية تحتية، لا ديكور",
-        "الشجر ديكور فقط",
-        "خاص نحيّدو الشجر من المدن"
-       ],
-       "a": 0,
-       "why": "Bäume sind keine Dekoration, sondern Infrastruktur.",
+       "opts": [],
+       "why": "„Bäume sind keine Dekoration, sondern Infrastruktur“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-hoeren-t3-28",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Infrastruktur",
+        "accept": [
+         "infrastruktur"
+        ]
+       }
       }
      ],
      "offersByTeil": {
@@ -13366,7 +13395,7 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة، 2 نقطة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",
@@ -13703,154 +13732,177 @@
        "src": "exam"
       },
       {
-       "q": "1. كم شخصاً ينخرط تطوعاً في ألمانيا؟",
-       "opts": [
-        "حوالي 9 ملايين",
-        "حوالي 29 مليوناً",
-        "حوالي 39 مليوناً"
-       ],
-       "a": 1,
-       "why": "„etwa 29 Millionen Menschen“ يعني حوالي 29 مليون.",
+       "q": "1. In Deutschland engagieren sich etwa ____ Millionen Menschen freiwillig.",
+       "opts": [],
+       "why": "„etwa 29 Millionen Menschen“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-19",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "29",
+        "accept": [
+         "29",
+         "neunundzwanzig"
+        ]
+       }
       },
       {
-       "q": "2. ما الفئة الأكثر انخراطاً؟",
-       "opts": [
-        "الشباب تحت 20",
-        "المتقاعدون",
-        "من 30 إلى 49 سنة"
-       ],
-       "a": 2,
-       "why": "„zwischen 30 und 49 Jahren“ يعني من 30 حتى 49.",
+       "q": "2. Das ist mehr als ein ____ der Bevölkerung.",
+       "opts": [],
+       "why": "„mehr als ein Drittel der Bevölkerung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-20",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Drittel",
+        "accept": [
+         "drittel"
+        ]
+       }
       },
       {
-       "q": "3. لماذا هذه الفئة مثيرة للانتباه حسب المحاضر؟",
-       "opts": [
-        "لأنها الأكثر انشغالاً بالعمل والعائلة",
-        "لأنها الأكثر مالاً",
-        "لأنها تعيش في المدن"
-       ],
-       "a": 0,
-       "why": "„die Gruppe mit der größten beruflichen und familiären Belastung“ يعني الأكثر انشغالاً.",
+       "q": "3. Am häufigsten engagieren sich Menschen zwischen 30 und ____ Jahren.",
+       "opts": [],
+       "why": "„zwischen 30 und 49 Jahren“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-21",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "49",
+        "accept": [
+         "49",
+         "neunundvierzig"
+        ]
+       }
       },
       {
-       "q": "4. من يبقى أطول مدة؟",
-       "opts": [
-        "من يشارك في مناسبة واحدة",
-        "من يشتغل من البيت",
-        "من عنده مهمة ثابتة وأوقات واضحة"
-       ],
-       "a": 2,
-       "why": "„die eine feste Aufgabe mit klaren Zeiten haben“ يعني مهمة ثابتة وأوقات واضحة.",
+       "q": "4. Am längsten bleiben Menschen mit einer festen Aufgabe und klaren ____ .",
+       "opts": [],
+       "why": "„eine feste Aufgabe mit klaren Zeiten“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-22",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Zeiten",
+        "accept": [
+         "zeiten"
+        ]
+       }
       },
       {
-       "q": "5. ما أكبر عائق أمام التطوع؟",
-       "opts": [
-        "انعدام الاهتمام",
-        "عدم توافق العروض مع أوقات العمل",
-        "قلة المال"
-       ],
-       "a": 1,
-       "why": "„nicht das Interesse, sondern die Passung“ يعني المشكل التوافق ماشي الاهتمام.",
+       "q": "5. Das größte Hindernis ist nicht das Interesse, sondern die ____ .",
+       "opts": [],
+       "why": "„Das größte Hindernis ist nicht das Interesse, sondern die Passung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-23",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Passung",
+        "accept": [
+         "passung"
+        ]
+       }
       },
       {
-       "q": "6. ماذا يقترح على المنظمات؟",
-       "opts": [
-        "نوعين من العروض: قصير وثابت",
-        "عرضاً واحداً طويلاً",
-        "الاعتماد على المتقاعدين"
-       ],
-       "a": 0,
-       "why": "„zwei Formen anzubieten: kurze Einsätze … und feste Aufgaben“ يعني نوعين.",
+       "q": "6. Viele Angebote verlangen regelmäßige Einsätze, die sich mit ____ nicht vereinbaren lassen.",
+       "opts": [],
+       "why": "„die sich mit Schichtarbeit nicht vereinbaren lassen“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-24",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Schichtarbeit",
+        "accept": [
+         "schichtarbeit"
+        ]
+       }
       },
       {
-       "q": "7. ماذا يقول عن التقدير؟",
-       "opts": [
-        "من يُدار فقط لا يبقى",
-        "التقدير غير مهم",
-        "التقدير يعوض الأجر"
-       ],
-       "a": 0,
-       "why": "„Wer nur verwaltet wird, bleibt nicht“ يعني اللي غير كيتدار ما كيبقاش.",
+       "q": "7. Empfehlung: kurze Einsätze ohne Bindung und feste Aufgaben mit ____ .",
+       "opts": [],
+       "why": "„feste Aufgaben mit Planungssicherheit“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-25",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Planungssicherheit",
+        "accept": [
+         "planungssicherheit"
+        ]
+       }
       },
       {
-       "q": "8. ماذا يقول عن السياسة؟",
-       "opts": [
-        "التطوع يجب أن يُلزم به الجميع",
-        "التطوع لا يعوض العمل المأجور",
-        "التطوع أرخص من الوظائف"
-       ],
-       "a": 1,
-       "why": "„Ehrenamt ersetzt keine bezahlte Arbeit“ يعني التطوع ما كيعوضش الخدمة المؤداة.",
+       "q": "8. Neben der Aufgabe zählt die ____ : Wer nur verwaltet wird, bleibt nicht.",
+       "opts": [],
+       "why": "„Wichtig ist auch die Anerkennung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-26",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Anerkennung",
+        "accept": [
+         "anerkennung"
+        ]
+       }
       },
       {
-       "q": "9. ماذا يحدث إن اعتمدت البلديات على متطوعين؟",
-       "opts": [
-        "النظام كيبقى مستقراً",
-        "النظام كينهار بعد سنتين",
-        "التكاليف كتنقص"
-       ],
-       "a": 1,
-       "why": "„bricht das System nach zwei Jahren zusammen“ يعني كينهار بعد عامين.",
+       "q": "9. Wenn Kommunen ____ streichen und auf Freiwillige hoffen, bricht das System zusammen.",
+       "opts": [],
+       "why": "„Wo Kommunen Stellen streichen …“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-27",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Stellen",
+        "accept": [
+         "stellen"
+        ]
+       }
       },
       {
-       "q": "10. ما فكرة المحاضرة الأساسية؟",
-       "opts": [
-        "التطوع بنية تحتية وليس ترفاً",
-        "التطوع هواية للشباب",
-        "التطوع بديل عن الوظائف"
-       ],
-       "a": 0,
-       "why": "„vom Ehrenamt als Infrastruktur“ يعني التطوع بنية تحتية.",
+       "q": "10. Das System bricht nach ____ Jahren zusammen.",
+       "opts": [],
+       "why": "„bricht das System nach zwei Jahren zusammen“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-2-hoeren-t3-28",
        "say": "Guten Abend. Mein Vortrag handelt vom Ehrenamt als Infrastruktur. Eine Zahl vorweg: In Deutschland engagieren sich etwa 29 Millionen Menschen freiwillig, das sind mehr als ein Drittel der Bevölkerung. Interessant ist nicht die Zahl, sondern ihre Verteilung: Am häufigsten engagieren sich Menschen zwischen 30 und 49 Jahren, also die Gruppe mit der größten beruflichen und familiären Belastung. Wer wenig Zeit hat, engagiert sich häufig kurz und punktuell, zum Beispiel bei einem Fest oder einem Einsatz. Am längsten bleiben Menschen, die eine feste Aufgabe mit klaren Zeiten haben. Das größte Hindernis ist nicht das Interesse, sondern die Passung: Viele Angebote verlangen regelmäßige Einsätze, die sich mit Schichtarbeit nicht vereinbaren lassen. Deshalb empfehle ich Organisationen, zwei Formen anzubieten: kurze Einsätze ohne Bindung und feste Aufgaben mit Planungssicherheit. Wichtig ist auch die Anerkennung: Wer nur verwaltet wird, bleibt nicht. Und ein Hinweis an die Politik: Ehrenamt ersetzt keine bezahlte Arbeit. Wo Kommunen Stellen streichen und auf Freiwillige hoffen, bricht das System nach zwei Jahren zusammen.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "zwei",
+        "accept": [
+         "zwei",
+         "2"
+        ]
+       }
       }
      ],
      "offersByTeil": {
@@ -14740,7 +14792,7 @@
      "type": "listen",
      "points": 48,
      "teile": 3,
-     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة): محاضرة. كل سؤال له زر يسمعك النص.",
+     "intro": "Hörverstehen: 3 Teile، 28 سؤالاً، 48 نقطة، حوالي 40 دقيقة. Teil 1 (8 أسئلة، 1 نقطة لكل واحد): ثمانية أشخاص، ولوحة فيها عشرة تصريحات من a حتى j؛ اختر حرف التصريح اللي كيقولو كل شخص، وكل تصريح كيتستعمل مرة وحدة، وجوج ما كايناش ليهم شخص. Teil 2 (10 أسئلة): مقابلة. Teil 3 (10 أسئلة، 2 نقطة لكل واحد): محاضرة واحدة، وعشرة ملاحظات ناقصة. سمع المحاضرة وكمّل كل ملاحظة بالكلمة أو الرقم اللي ناقص، مكتوب. الجواب يكون رقم ولا وقت ولا كلمة وحدة، والتصحيح بالمقارنة مع الجواب الصحيح.",
      "questions": [
       {
        "q": "الشخص 1",
@@ -15077,154 +15129,175 @@
        "src": "exam"
       },
       {
-       "q": "1. ما الفرق الذي يبدأ به المحاضر؟",
-       "opts": [
-        "الموسيقى كتضر دائماً",
-        "الموسيقى كتستدعي ذكريات وكتعاون فالتعلم",
-        "الموسيقى ما كتأثرش"
-       ],
-       "a": 1,
-       "why": "„Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen“ يعني جوج وظائف.",
+       "q": "1. Ein Lied aus der ____ weckt Bilder, die jahrelang nicht abgerufen wurden.",
+       "opts": [],
+       "why": "„Ein Lied aus der Jugend weckt Bilder“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-19",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Jugend",
+        "accept": [
+         "jugend"
+        ]
+       }
       },
       {
-       "q": "2. ما المعروف أصلاً؟",
-       "opts": [
-        "الموسيقى كتحسن الحفظ",
-        "الأغاني كترجع صور قديمة",
-        "الموسيقى كتنقص التركيز"
-       ],
-       "a": 1,
-       "why": "„Ein Lied aus der Jugend weckt Bilder“ يعني الأغاني كترجع الذكريات.",
+       "q": "2. Musik hilft beim Lernen nur, wenn sie leise ist und keine ____ enthält.",
+       "opts": [],
+       "why": "„nur, wenn die Musik leise ist und keine Sprache enthält“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-20",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Sprache",
+        "accept": [
+         "sprache"
+        ]
+       }
       },
       {
-       "q": "3. ما المختلف عليه؟",
-       "opts": [
-        "واش الموسيقى موجودة",
-        "واش الموسيقى كتسمع",
-        "واش الموسيقى كتعاون فالتعلم"
-       ],
-       "a": 2,
-       "why": "„Das zweite ist umstritten“ يعني الجزء الثاني (التعلم) مختلف عليه.",
+       "q": "3. Bei lauter Musik oder Liedtexten sinkt die ____ .",
+       "opts": [],
+       "why": "„sinkt die Leistung“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-21",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Leistung",
+        "accept": [
+         "leistung"
+        ]
+       }
       },
       {
-       "q": "4. متى كيتعلمو الناس أحسن؟",
-       "opts": [
-        "موسيقى قوية",
-        "موسيقى فيها كلام",
-        "موسيقى هادية بلا كلام"
-       ],
-       "a": 2,
-       "why": "„wenn die Musik leise ist und keine Sprache enthält“ يعني هادية وبلا كلام.",
+       "q": "4. Das Gehirn verarbeitet die Sprache und konkurriert dabei mit dem ____ .",
+       "opts": [],
+       "why": "„konkurriert … mit dem Lernstoff“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-22",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Lernstoff",
+        "accept": [
+         "lernstoff"
+        ]
+       }
       },
       {
-       "q": "5. لماذا الضو القوي كيضر؟",
-       "opts": [
-        "لأن الدماغ كيعالج اللغة وكتنافس الحفظ",
-        "لأن الموسيقى كتعب",
-        "لأن الصوت عالي"
-       ],
-       "a": 0,
-       "why": "„weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert“ يعني منافسة.",
+       "q": "5. Wer Musik nur vor dem Lernen hört, erinnert sich besser an die ____ , aber nicht an den Inhalt.",
+       "opts": [],
+       "why": "„erinnert sich später besser an die Stimmung, aber nicht an den Inhalt“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-23",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Stimmung",
+        "accept": [
+         "stimmung"
+        ]
+       }
       },
       {
-       "q": "6. ماذا يقول عن السماع قبل التعلم؟",
-       "opts": [
-        "كتتذكر المحتوى",
-        "كتتذكر المزاج ماشي المحتوى",
-        "ما كتأثرش"
-       ],
-       "a": 1,
-       "why": "„erinnert sich später besser an die Stimmung, aber nicht an den Inhalt“ يعني المزاج ماشي المحتوى.",
+       "q": "6. Musik kann auch falsche ____ verstärken, weil sie Emotionen weckt.",
+       "opts": [],
+       "why": "„Musik kann auch falsche Erinnerungen verstärken“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-24",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Erinnerungen",
+        "accept": [
+         "erinnerungen"
+        ]
+       }
       },
       {
-       "q": "7. ما الخطر الرابع الذي يذكره؟",
-       "opts": [
-        "الموسيقى كتضعف السمع",
-        "الموسيقى كتقوي ذكريات غالطة",
-        "الموسيقى كتنقص الذكاء"
-       ],
-       "a": 1,
-       "why": "„Musik kann auch falsche Erinnerungen verstärken“ يعني كتقوي ذكريات غالطة.",
+       "q": "7. Empfehlung beim Wiederholen: leise Musik ohne ____ .",
+       "opts": [],
+       "why": "„leise Musik ohne Text beim Wiederholen“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-25",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Text",
+        "accept": [
+         "text"
+        ]
+       }
       },
       {
-       "q": "8. ماذا ينصح عند المراجعة؟",
-       "opts": [
-        "موسيقى هادية بلا كلام",
-        "بلا موسيقى",
-        "موسيقى قوية"
-       ],
-       "a": 0,
-       "why": "„leise Musik ohne Text beim Wiederholen“ يعني هادية بلا كلام.",
+       "q": "8. Beim Einprägen empfiehlt der Vortrag ____ .",
+       "opts": [],
+       "why": "„Stille beim Einprägen“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-26",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Stille",
+        "accept": [
+         "stille"
+        ]
+       }
       },
       {
-       "q": "9. ماذا ينصح عند الحفظ؟",
-       "opts": [
-        "الموسيقى",
-        "السكوت",
-        "الكلام"
-       ],
-       "a": 1,
-       "why": "„Stille beim Einprägen“ يعني السكوت عند الحفظ.",
+       "q": "9. Keine Musik, wenn es auf ____ ankommt.",
+       "opts": [],
+       "why": "„keine Musik, wenn es auf Genauigkeit ankommt“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-27",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Genauigkeit",
+        "accept": [
+         "genauigkeit"
+        ]
+       }
       },
       {
-       "q": "10. ما الخلاصة العملية؟",
-       "opts": [
-        "بلا موسيقى منين كتحتاج الدقة",
-        "الموسيقى دايماً",
-        "الموسيقى غير للترفيه"
-       ],
-       "a": 0,
-       "why": "„keine Musik, wenn es auf Genauigkeit ankommt“ يعني بلا موسيقى فالدقة.",
+       "q": "10. Das Thema des Vortrags ist Musik und ____ .",
+       "opts": [],
+       "why": "„wie Musik das Gedächtnis beeinflusst“.",
        "teil": 3,
        "teilTitle": "Informationstransfer",
        "id": "telc-c1-3-hoeren-t3-28",
        "say": "Guten Abend. Mein Vortrag handelt davon, wie Musik das Gedächtnis beeinflusst. Zuerst eine Unterscheidung: Musik kann Erinnerungen auslösen, und Musik kann beim Lernen helfen. Das erste ist bekannt: Ein Lied aus der Jugend weckt Bilder, die jahrelang nicht abgerufen wurden. Das zweite ist umstritten. In Versuchen lernen Menschen Wörter besser, wenn im Hintergrund Musik läuft, die sie mögen — aber nur, wenn die Musik leise ist und keine Sprache enthält. Bei lauter Musik oder Liedtexten sinkt die Leistung, weil das Gehirn die Sprache verarbeitet und dabei mit dem Lernstoff konkurriert. Interessant ist ein dritter Befund: Wer Musik nur vor dem Lernen hört, nicht währenddessen, erinnert sich später besser an die Stimmung, aber nicht an den Inhalt. Und ein vierter Punkt, der oft übersehen wird: Musik kann auch falsche Erinnerungen verstärken, weil sie Emotionen weckt, die wir nachträglich mit Inhalten verbinden. Meine Empfehlung ist deshalb unspektakulär: leise Musik ohne Text beim Wiederholen, Stille beim Einprägen, und keine Musik, wenn es auf Genauigkeit ankommt.",
-       "src": "exam"
+       "src": "exam",
+       "text": null,
+       "gap": {
+        "answer": "Gedächtnis",
+        "accept": [
+         "gedächtnis",
+         "gedaechtnis"
+        ]
+       }
       }
      ],
      "offersByTeil": {

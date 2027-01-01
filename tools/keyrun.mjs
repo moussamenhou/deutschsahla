@@ -14,7 +14,10 @@ import {createRequire} from 'node:module';
 const require = createRequire(import.meta.url);
 const {CHROME_ARGS} = require('./chrome-args.cjs');
 
-const [paper, base='http://127.0.0.1:8899/de/', w='390', out=''] = process.argv.slice(2);
+const argv = process.argv.slice(2);
+const modeArg = argv.find(a=>a.startsWith('--mode='));
+const MODE = modeArg ? modeArg.split('=')[1] : 'canonical';   // canonical | variant | nearmiss
+const [paper, base='http://127.0.0.1:8899/de/', w='390', out=''] = argv.filter(a=>!a.startsWith('--'));
 if(!paper){ console.error('usage: keyrun.mjs <paperId> [base-url] [width] [out.png]'); process.exit(2); }
 const port = 9300 + Math.floor(Math.random()*300);
 const dir = '/tmp/chr-kr-'+port;
@@ -45,7 +48,19 @@ const script = `(async()=>{
   const data=await (await fetch('data/exams.json')).json();
   const ex=data.exams.find(e=>e.id===id);
   if(!ex) return JSON.stringify({error:'paper not in data'});
-  const keys=ex.parts.map(p=>(p.questions||[]).map(q=>q.a));
+  const MODE=${JSON.stringify(MODE)};
+  /* a typed answer is not an index. canonical types the key's own answer, variant types an
+     accepted form that is not the canonical one, nearmiss types something close that must be
+     marked wrong. A free-text type that has only ever been tried with its own answer proves
+     nothing. */
+  const gapValue=q=>{
+    const g=q.gap||{};
+    const acc=(g.accept||[]).filter(x=>String(x)!==String(g.answer));
+    if(MODE==='variant')return acc.length?String(acc[0]):String(g.answer);
+    if(MODE==='nearmiss')return String(g.answer)+'x';
+    return String(g.answer);
+  };
+  const keys=ex.parts.map(p=>(p.questions||[]).map(q=>q.gap?gapValue(q):q.a));
   /* what each keyed answer should READ as on the page. A letter answer is only right if
      the board the learner is looking at carries that letter with the intended text: a
      swapped board keeps the index and changes the meaning, and an index check cannot see
@@ -53,6 +68,7 @@ const script = `(async()=>{
   const exp=ex.parts.map(p=>{
     const by=p.offersByTeil||{};
     return (p.questions||[]).map(q=>{
+      if(q.gap)return null;
       const o=q.opts&&q.opts[q.a]; if(o==null)return null;
       const t=String(o).trim(); if(t.length>3)return null;
       const board=by[String(q.teil)]||by[q.teil]||p.offers||[];
@@ -64,7 +80,7 @@ const script = `(async()=>{
   const st=await waitFor('#startExam'); if(!st) return JSON.stringify({error:'no start button'});
   st.click(); await sleep(1400);
   const nav=[...document.querySelectorAll('#pnav button')];
-  const out={paper:id, driven:!!navigator.webdriver, parts:keys.length, clicked:0, missing:[], board:0, boardErrors:[]};
+  const out={paper:id, mode:MODE, driven:!!navigator.webdriver, parts:keys.length, clicked:0, missing:[], board:0, boardErrors:[]};
   const used=new Set();
   for(let i=0;i<nav.length;i++){
     nav[i].click(); await sleep(320);
@@ -74,6 +90,15 @@ const script = `(async()=>{
     if(pi<0){ out.missing.push('part '+i+' with '+blocks.length+' blocks has no key list'); continue; }
     used.add(pi);
     for(let qi=0;qi<blocks.length;qi++){
+      const qq=ex.parts[pi].questions[qi];
+      if(qq.gap){
+        const inp=blocks[qi].querySelector('[data-gap]');
+        if(!inp){ out.missing.push('item '+(qi+1)+' of part '+i+' has no input'); continue; }
+        inp.value=keys[pi][qi];
+        inp.dispatchEvent(new Event('input',{bubbles:true}));
+        out.clicked++; await sleep(20);
+        continue;
+      }
       const b=blocks[qi].querySelector('.opt[data-v="'+keys[pi][qi]+'"]');
       if(!b){ out.missing.push('item '+(qi+1)+' of part '+i+' has no option '+keys[pi][qi]); continue; }
       const want=exp[pi][qi];
