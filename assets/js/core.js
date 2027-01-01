@@ -137,7 +137,9 @@ export function creditMinutes(min){
 }
 export function minutesBetween(days){
   let m=0,lessons=0,xp=0;
-  for(const d of days){const e=store.s.days[d]||{};m+=e.m||0;lessons+=e.lessons||0;xp+=e.xp||0;}
+  /* minutesOn, not e.m: the week and month cards must count what the day total counts,
+     otherwise the same day reads 14 in the ring and 1 in the card beside it */
+  for(const d of days){const e=store.s.days[d]||{};m+=minutesOn(d);lessons+=e.lessons||0;xp+=e.xp||0;}
   return {m:Math.round(m),lessons,xp};
 }
 export const dailyGoal=()=>Math.max(5,Number(store.s.profile.minutes)||20);

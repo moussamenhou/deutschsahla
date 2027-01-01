@@ -1,7 +1,7 @@
 /* DeutschSahla — shell + shared UI */
 import {levelArt} from './levelart.js';
 import {iconImg,iconArt} from './iconart.js';
-import {ICON,store,rank,todayStr,esc,arCount, arN, grp} from './core.js';
+import {ICON,store,rank,todayStr,esc,arCount, arN, grp, minutesOn} from './core.js';
 import {getLang,getSite} from './data.js';
 
 const NAV=[
@@ -70,8 +70,9 @@ export function topbar(active){
   const s=store.s,r=rank();
   /* the day's minutes against the goal the learner chose in the sixty-second start:
      a number that means something, instead of a bare count */
-  const dnow=store.s.days[todayStr()]||{};
-  const mins=Math.floor(dnow.m||0),goal=(s.profile&&s.profile.minutes)||20;
+  /* the chip and the ring on the dashboard are the same number: minutesOn takes the larger of
+     the time the tab was open and the work credited for finished exercises */
+  const mins=minutesOn(todayStr()),goal=(s.profile&&s.profile.minutes)||20;
   const dark=s.theme==='dark';
   return `<header class="topbar"><div class="topbar-in">
     <a href="#/" class="brand" aria-label="DeutschSahla">

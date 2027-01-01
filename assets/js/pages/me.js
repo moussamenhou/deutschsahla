@@ -23,8 +23,14 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
   const doneToday=(store.s.days[t]||{}).lessons||0;
   const itemsToday=(store.s.days[t]||{}).items||0;
   const days=Array.from({length:56},(_,i)=>addDays(i-55));
-  const cell=d=>{const e=store.s.days[d]||{};const m=e.m||0;const lvl=m>=goal?3:m>=goal/2?2:m>0?1:0;
-    return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${d} · ${arNP(Math.round(m),'minute')}${e.lessons?` · ${e.lessons} ${arN(e.lessons,'lesson')}`:''}"></i>`};
+  /* a square is a day the learner worked, not a day the tab was open: the minutes are the
+     same minutes the day total shows (clock or credited, whichever is larger), and a day with
+     a finished lesson is lit even when the learner closed the tab the moment they were done */
+  const cell=d=>{const e=store.s.days[d]||{};const m=minutesOn(d);const worked=(e.lessons||0)>0||(e.xp||0)>0;
+    const lvl=m>=goal?3:m>=goal/2?2:(m>0||worked)?1:0;
+    const mins=m>0?`${arNP(Math.round(m),'minute')}`:'';
+    const lsn=e.lessons?`${e.lessons} ${arN(e.lessons,'lesson')}`:'';
+    return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${[d,mins,lsn].filter(Boolean).join(' · ')}"></i>`};
   const tasks=[
     {href:`#/lesson/${(lastLes&&!doneToday?lastLes.lesson.id:nextLes.lesson.id)}`,
      label:lastLes&&!doneToday?'كمّل الدرس الذي بدأته':'الدرس التالي',
@@ -104,7 +110,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
           <div><b class="num">${weekStat.lessons}</b><span>درساً هذا الأسبوع</span></div>
           <div><b class="num">${monthStat.lessons}</b><span>درساً هذا الشهر</span></div>
         </div>
-        <p class="tiny" style="margin:.6rem 0 0">الوقت يُحسب من جلوسك فعلاً على الموقع: ثوانٍ حقيقية والتافذة مفتوحة، لا تقدير.</p>
+        <p class="tiny" style="margin:.6rem 0 0">لكل يوم الوقت الأكبر من جلوسك على الموقع ومن قيمة العمل الذي أنجزته، ولا يُجمع الاثنان. والمربع يُضاء في يوم أنهيت فيه درساً ولو أغلقت النافذة فوراً.</p>
       </div>
     </div>
   </div>`;
