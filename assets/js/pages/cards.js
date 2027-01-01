@@ -82,7 +82,7 @@ export async function cardsHub(){
       </div>
     </div>
 
-    <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':grp(ses.q.length)+' كلمة'}</span></div>
+    <div class="rv-list-head row-between"><span class="h4">الطابور</span><span class="tiny">${ses.q.length>40?'أول 40 كلمة':grp(ses.q.length)+' '+arN(ses.q.length,'word')}</span></div>
     <ol class="rv-list">${rows}</ol>
     ${ses.q.length>40?`<p class="tiny center">بقي ${grp(ses.q.length-40)} ${arN(ses.q.length-40,'word')} بعد هذه.</p>`:''}
     `:`<div class="rv-start">

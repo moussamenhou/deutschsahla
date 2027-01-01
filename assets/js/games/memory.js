@@ -2,7 +2,7 @@
    A sentence is shown for a moment, then its words leave one by one, and one gap
    stays behind. Nothing else on the site asks the learner to hold a whole German
    sentence in the head — which is what listening to a native speaker needs. */
-import {esc} from '../core.js';
+import {esc,arN} from '../core.js';
 import {shell} from '../ui.js';
 import {sentences,tokens,latLang} from './bank.js';
 import {roundHead,timebar,countdown,setScore,setClock,setBar,resultCard,recordRound,shuffle,mmss,byId} from './kit.js';
@@ -90,7 +90,7 @@ export default function memoryGame(){
 
           qBox.innerHTML=`
             <div class="gx-q">
-              <div class="q-num">جملة ${idx+1} من ${ITEMS} · ${toks.length} كلمات</div>
+              <div class="q-num">جملة ${idx+1} من ${ITEMS} · ${arN(toks.length,'word')}</div>
               <div class="gx-flash" dir="ltr" data-flash>
                 ${toks.map((t,i)=>`<span class="gx-w${i===target?' target':''}" data-w="${i}">${esc(t)}</span>`).join(' ')}
               </div>

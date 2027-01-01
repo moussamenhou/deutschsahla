@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast, arN, arNP} from '../core.js';
+import {ICON,esc,mix,store,toast, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
 import {levelDone,nextLesson} from '../progress.js';
@@ -98,7 +98,7 @@ export async function levelPage(level){
     </div>
     ${lvNext?`<div class="lv-start">
       <a class="btn btn-primary" href="#/lesson/${lvNext.l.id}">${d.done?'واصل':'ابدأ'} — ${esc(lvNext.l.title)} ${ICON.arrow}</a>
-      <span class="tiny">${d.done?`${d.done} من ${d.total} درس مكتمل`:`أول درس في ${lv.name} · ${arNP(lvNext.l.minutes,'minute')}`}</span>
+      <span class="tiny">${d.done?`${grp(d.done)} من ${grp(d.total)} ${arN(d.total,'lesson')} مكتمل`:`أول درس في ${lv.name} · ${arNP(lvNext.l.minutes,'minute')}`}</span>
     </div>`:''}
     <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>
     ${skillCards({skills,level:lv.name,byLevel:(st&&st.byLevel)||null})}

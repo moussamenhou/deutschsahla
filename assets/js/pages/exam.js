@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN, arNP} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {count} from '../metrics.js';
@@ -283,7 +283,7 @@ function mountExam(el,ex,run){
     el.querySelector('#tlabel').textContent='لم يبدأ بعد';
     stage0.innerHTML=`<div class="card card-pad" style="margin-top:var(--sp-5)">
       <div class="h4">${esc(ex.title)}</div>
-      <p class="small" style="margin:.4rem 0 .6rem">هذه الورقة ${ex.duration} دقيقة. المؤقّت لا يعمل حتى تضغط «ابدأ الآن»، ويتوقّف إن خرجت من الصفحة ويرجع كما كان عندما تعود. وما تسجّله محفوظ.</p>
+      <p class="small" style="margin:.4rem 0 .6rem">هذه الورقة ${grp(ex.duration)} ${arN(ex.duration,'minute')}. المؤقّت لا يعمل حتى تضغط «ابدأ الآن»، ويتوقّف إن خرجت من الصفحة ويرجع كما كان عندما تعود. وما تسجّله محفوظ.</p>
       <button class="btn btn-primary" id="startExam">ابدأ الآن</button></div>`;
     let cleanup=()=>{};
     stage0.querySelector('#startExam').addEventListener('click',()=>{

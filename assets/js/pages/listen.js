@@ -77,7 +77,7 @@ export async function listenIndex(){
       <div class="row-between" style="flex-wrap:wrap;gap:.6rem">
         <div>
           <div class="ar-kicker" style="color:rgba(245,241,230,.55)">${sessions?'كمّل من هنا':'ابدا من هنا'} · ${lvLabel(level)}</div>
-          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">جلسة ${LS.SESSION} عناصر، ثم نتيجة قصيرة</div>
+          <div class="h3" style="color:#F7F4EC;margin-top:.2rem">جلسة ${grp(LS.SESSION)} ${arN(LS.SESSION,'item')}، ثم نتيجة قصيرة</div>
         </div>
         <div class="row" style="gap:.4rem;flex-wrap:wrap">
           <a class="btn btn-primary" href="#/listen/dictate">إملاء ${ICON.arrow}</a>

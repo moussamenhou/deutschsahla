@@ -1,5 +1,5 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
-  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP} from '../core.js';
+  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP,grp} from '../core.js';
 import {nextLesson} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
@@ -73,7 +73,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
             <span class="mod-t"><b>${esc(m.title)}</b><i class="de">${esc(m.titleDe)}</i></span>
             <span class="mod-p"><span class="bar"><i style="width:${p}%"></i></span><span class="tiny num">${done}/${m.lessons.length}</span></span>
           </a>`}).join('')}</div>
-          ${lvMods.length>near.length?`<a class="tiny" href="#/learn/${curLv?curLv.id:''}" style="display:inline-block;margin-top:.4rem;color:var(--muted)">و ${lvMods.length-near.length} وحدات أخرى في هذا المستوى</a>`:''}`:''})()}
+          ${lvMods.length>near.length?`<a class="tiny" href="#/learn/${curLv?curLv.id:''}" style="display:inline-block;margin-top:.4rem;color:var(--muted)">و${grp(lvMods.length-near.length)} ${arN(lvMods.length-near.length,'module')} أخرى في هذا المستوى</a>`:''}`:''})()}
         <a class="btn btn-ghost btn-sm" style="margin-top:.5rem" href="#/learn/${curLv?curLv.id:''}">افتح المستوى</a>
       </div>
 
@@ -358,7 +358,7 @@ export async function placementPage(){
       <p class="lead" style="margin:0">أجب بحسب ما تفهم. لا وقت محدد ولا غش: النتيجة تُظهر لك من أين تبدأ.</p>
       <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-4)">
         <a class="btn btn-ghost" href="#/lesson/${esc(fresh)}">جديد تماماً — ابدأ من الدرس الأول</a>
-        <span class="tiny" style="align-self:center">ما محتاجش تجاوب على ${qs.length} سؤال باش تبدا.</span>
+        <span class="tiny" style="align-self:center">ما محتاجش تجاوب على ${grp(qs.length)} ${arN(qs.length,'question')} باش تبدا.</span>
       </div></div>
     <div class="bar" style="margin-bottom:var(--sp-5)"><i id="pbar" style="width:0%"></i></div>
     <div id="stage"></div>

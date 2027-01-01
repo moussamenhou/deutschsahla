@@ -7,7 +7,7 @@
    (data/stories.json), the headwords (data/vocab.json + each film's own
    vocabulary rows) and the clips (data/audio.json). words.js does the matching
    and says plainly when a form has no entry. */
-import {ICON,esc,loadAudioManifest,audioUrl,toast, arN} from '../core.js';
+import {ICON,esc,loadAudioManifest,audioUrl,toast, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {srs,addCard,hasCard,removeCard,keyOf,setSrsLang} from '../srs.js';
@@ -375,7 +375,7 @@ export async function watchShelf(){
           <img src="${esc(D.media(f.cover))}" alt="" loading="lazy" width="720" height="1280">
           <span class="story-chip">${esc(f.level||'')}</span>
           <span class="story-scrim"><b>${esc(f.title_ar)}</b><i class="lat">${esc(f.title_de)}</i>
-          <em>${n?n+' كلمة مجمّعة':mmss(f.duration_s)}</em></span>
+          <em>${n?grp(n)+' '+arN(n,'word')+' مجمّعة':mmss(f.duration_s)}</em></span>
         </a>`;}).join('')}
     </div>
   </div>`,{active:'stories'});

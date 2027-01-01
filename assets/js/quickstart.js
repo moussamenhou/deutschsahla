@@ -8,7 +8,7 @@
 
    No account, no cookie: the two answers live in the same local store as the XP and the
    streak, and the minutes become the daily goal in the top bar. */
-import {esc,store,ICON,arNP} from './core.js';
+import {esc,store,ICON,arNP,arN,grp} from './core.js';
 
 const LEVELS=[
   {id:'new', t:'والو، كنبدا من الصفر', s:'A1 من أول درس'},
@@ -46,7 +46,7 @@ export function quickStartHTML({lesson,lesson13,done}){
 }
 
 function resumeHTML(r){
-  const p=r.solved?` · ${r.solved} تمرين محلول`:'';
+  const p=r.solved?` · ${grp(r.solved)} ${arN(r.solved,'exercise')} محلول`:'';
   return `<div class="qs qs-resume" id="qs">
     <div class="qs-k">تابع من وين وقفت · ${esc(r.module)}</div>
     <div class="qs-resume-t">${esc(r.title)}</div>

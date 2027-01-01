@@ -3,7 +3,7 @@
    Same exercises, same blocks, same sentence under a wrong answer: the difference is the
    length. It exists so the first thing a beginner meets is something they can finish in a
    minute, and it ends by pointing at the whole lesson rather than pretending to be it. */
-import {ICON,esc,store,toast,addXp,creditMinutes,arN,arNP} from '../core.js';
+import {ICON,esc,store,toast,addXp,creditMinutes,arN,arNP,grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {exerciseList,wireExercises} from '../exercise.js';
@@ -33,7 +33,7 @@ export default async function quickPage(id){
     <div class="bar" style="margin-bottom:var(--sp-4)"><i id="qbar" style="width:0%"></i></div>
     <div id="qlist">${exerciseList(pool)}</div>
     <div id="qdone" hidden></div>
-    <p class="tiny" style="margin-top:var(--sp-5)">هذه خمسة من تمارين الدرس نفسه. الدرس الكامل فيه ${esc(String((les.vocab||[]).length))} كلمات، والقاعدة، والحوار، و${n} تمريناً مثل هذه.</p>
+    <p class="tiny" style="margin-top:var(--sp-5)">هذه خمسة من تمارين الدرس نفسه. الدرس الكامل فيه ${grp((les.vocab||[]).length)} ${arN((les.vocab||[]).length,'word')}، والقاعدة، والحوار، و${grp(n)} ${arN(n,'exercise')} مثل هذه.</p>
   </div>`,{active:'learn'});
 
   return {html,mount:(el)=>{

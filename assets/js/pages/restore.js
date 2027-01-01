@@ -1,7 +1,7 @@
 /* DeutschSahla — putting progress back from a link. The site has no account, so the
    learner's own link is the account: it carries the XP, the streak, the goal and the
    lessons done. Nothing is deleted here; a restore only adds. */
-import {esc,store,toast,arN} from '../core.js';
+import {esc,store,toast,arN,grp} from '../core.js';
 import {shell} from '../ui.js';
 import {readProgress,applyProgress} from '../keep.js';
 
@@ -27,7 +27,7 @@ export default function restorePage(code){
   return {html,mount:(el)=>{
     el.querySelector('#restoreGo').addEventListener('click',()=>{
       const r=applyProgress(o);
-      toast(`رجعنا ${r.xp} نقطة و${r.lessons} دروس`);
+      toast(`رجعنا ${grp(r.xp)} ${arN(r.xp,'point')} و${grp(r.lessons)} ${arN(r.lessons,'lesson')}`);
       location.hash='#/';
     });
   }};

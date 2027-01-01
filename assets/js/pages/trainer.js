@@ -1,6 +1,6 @@
 /* DeutschSahla — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
    البنية بنية telc، والأسئلة كلها من عندنا. */
-import {ICON,esc,store,toast,addXp,checkBadges,playText, arN, arNP} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,playText, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -161,7 +161,7 @@ export async function trainerIndex() {
             ${parts.map(p => `<span class="chip">${p.nameAr}${p.extra ? ' +' : ''}</span>`).join('')}
           </div>
           <div class="lc-foot">
-            <span class="tiny">${parts.reduce((n, p) => n + poolOf(p).length, 0)} ${arN(parts.reduce((n, p) => n + poolOf(p).length, 0),'question')} ومهمة</span>
+            <span class="tiny">${(()=>{const n=parts.reduce((a,p)=>a+poolOf(p).length,0);const exN=parts.filter(p=>p.extra).length;return grp(n)+' '+arN(n,'question')+(exN?' و'+arN(exN,'task'):'');})()}</span>
             <span class="btn btn-sm btn-ghost">${weak ? `أضعف: ${weak.p.nameAr}` : 'شاهد الأجزاء'}</span>
           </div>
         </a>`;
@@ -512,8 +512,8 @@ function mountRun(el, ctx) {
         <div class="row-between tiny" style="margin-top:.3rem;gap:.5rem;flex-wrap:wrap">
           <span>الكلمات: <b class="num" id="tr-wc">${words}</b>
             · الجمل: <b class="num" id="tr-sc">${sentences}</b>
-            ${(function(){const m=/(\d+)\s*كلمة/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · المطلوب نحو ${m[1]} كلمة</span>`:'';})()}
-            ${(function(){const m=/(\d+)\s*(?:-|–|إلى)\s*(\d+)\s*جمل/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · ${m[1]}-${m[2]} جمل</span>`:'';})()}
+            ${(function(){const m=/(\d+)\s*كلمة/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · المطلوب نحو ${grp(m[1])} ${arN(m[1],'word')}</span>`:'';})()}
+            ${(function(){const m=/(\d+)\s*(?:-|–|إلى)\s*(\d+)\s*جمل/.exec(it.prompt||'');return m?`<span style="color:var(--muted-2)"> · ${grp(m[1])}-${grp(m[2])} ${arN(m[2],'sentence')}</span>`:'';})()}
           </span>
           <span style="color:var(--muted)">لا تصحيح آلي للنص</span>
         </div>`
