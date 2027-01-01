@@ -25,7 +25,7 @@ const TABS=[
 /* the bottom bar carries five thumb-sized targets; everything else lives under
    «المزيد». Any route that is not one of the five lights that tab, so the bar
    never loses its place while the learner is inside a section. */
-const MORE_IDS=['dict','stories','play','listen','speak','me','plan','placement','premium','sources','read','write','translate','mistakes','match','trainer','cert','work','contact'];
+const MORE_IDS=['dict','stories','play','listen','speak','me','plan','placement','premium','sources','read','write','translate','mistakes','match','trainer','cert','work','road','contact'];
 const tabFor=active=>TABS.some(t=>t.id===active)?active:(MORE_IDS.includes(active)?'more':'');
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
 

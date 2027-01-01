@@ -34,6 +34,10 @@ const LEVEL_TEXT = {
 };
 
 const OTHER = {
+  road: {
+    title: 'الطريق إلى ألمانيا، من أول درس حتى الخدمة',
+    desc: 'خمس مراحل: تعلّم الألمانية، أثبت المستوى، ابنِ الملف، تحضّر المقابلة، وتوصل وتخدم. كل مرحلة بمعناها، وكل شرط بمصدره الرسمي وتاريخ تحققه.'
+  },
   work: {
     title: 'العمل وألمانيا — أخبار سوق العمل والتدريب بمصادرها',
     desc: 'قسم عن العمل في ألمانيا: أخبار سوق التدريب بمصادرها وتواريخها، قصص حقيقية، مسارات الوصول، المشغلون، وأحوال العمل والأجر.'
@@ -171,7 +175,7 @@ async function storiesView() {
   return {
     title: 'قصص قصيرة بالألمانية — ' + count + ' A2 إلى B1 | DeutschSahla',
     desc: (n ? n + ' قصص أصلية' : 'قصص أصلية') + ' بالألمانية بترجمة عربية ومفردات ونص كامل: اسمع، تابع الترجمة، وتعلم الكلمات الجديدة من السياق.',
-    url: SITE + 'stories'
+    url: SITE + 'stories/'
   };
 }
 
@@ -185,7 +189,7 @@ async function watchView(id) {
   return {
     title: (t ? t + ' — ' : '') + 'شاهد الأفلام وتصفّح الكلمات في الألمانية | DeutschSahla',
     desc: (t ? t + ' (' + de + '): ' : '') + 'شاهد الفيلم الألماني واضغط على أي كلمة في السطر: المعنى بالعربية، النطق، وتُضاف الكلمة إلى البطاقات مع الجملة التي وردت فيها.',
-    url: SITE + 'stories'
+    url: SITE + 'stories/'
   };
 }
 
@@ -256,6 +260,28 @@ const SITE_ROUTE_TEXT = {
   }
 };
 
+/* One address per view. A hash route is not a URL a crawler indexes, so every view that has
+   a generated static page (build/seo_lessons.py) declares that page as its canonical. Without
+   this, the lesson rendered at /de/#/lesson/a1-m01-l1 and the page at /de/lesson/a1-m01-l1/
+   would both describe the same lesson. With it, they are one address and one page. */
+const DE = SITE + 'de/';   /* the German site lives one level down, not at the Pages root */
+
+function staticFor(p) {
+  let m = p.match(/^\/lesson\/([a-z0-9-]+)$/);
+  if (m) return DE + 'lesson/' + m[1] + '/';
+  m = p.match(/^\/watch\/([a-z0-9-]+)$/);
+  if (m) return DE + 'story/' + m[1] + '/';
+  m = p.match(/^\/learn\/([a-z0-9-]+)$/);
+  if (m) return DE + 'learn/' + m[1] + '/';
+  m = p.match(/^\/exam\/telc-([a-z0-9]+)$/);
+  if (m) return DE + 'exam/' + m[1] + '/';
+  if (p === '/learn') return DE + 'learn/';
+  if (p === '/exam') return DE + 'exam/';
+  if (p === '/dict') return DE + 'wortschatz/';
+  if (p === '/stories' || p === '/watch') return DE + 'stories/';
+  return null;
+}
+
 export async function applyMeta(path) {
   try {
     const p = (path || '/').replace(/\/+$/, '') || '/';
@@ -284,7 +310,7 @@ export async function applyMeta(path) {
     } else if (p.startsWith('/lesson/')) {
       m = await lessonView(p.split('/')[2]);
     } else if (p === '/watch') {
-      m = { title: OTHER.watch.title + ' | DeutschSahla', desc: OTHER.watch.desc, url: SITE + 'stories' };
+      m = { title: OTHER.watch.title + ' | DeutschSahla', desc: OTHER.watch.desc, url: SITE + 'stories/' };
     } else if (p.startsWith('/watch/')) {
       m = await watchView(p.split('/')[2]);
     } else if (p === '/stories') {
@@ -310,6 +336,8 @@ export async function applyMeta(path) {
     const siteKey = (typeof window !== 'undefined' && window.ALMANITI_SITE) || null;
     const own = siteKey && SITE_ROUTE_TEXT[siteKey] && SITE_ROUTE_TEXT[siteKey][p];
     if (own) m = { title: own[0] + ' | DeutschSahla', desc: own[1], url: SITE + p.replace(/^\//, '') };
+    const stat = (!siteKey || siteKey === 'de') ? staticFor(p) : null;
+    if (m && stat) m = Object.assign({}, m, { url: stat });
     if (m) apply(m);
   } catch (e) {}
 }

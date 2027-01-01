@@ -42,8 +42,14 @@ async function tasks(){
   return out;
 }
 
+const mmss=s=>{const t=Math.max(0,Math.round(s));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+
 export async function writeShelf(){
   const list=await tasks();
+  /* the explainer films: short Darija videos on how to work with the site. They are
+     content, so a missing file must not take the workshop down with it. */
+  let films=[];
+  try{const h=await D.how();films=(h&&h.films)||[];}catch(e){films=[];}
   const dr=W();
   const filled=list.filter(t=>(dr[t.id]||{}).text&&(dr[t.id].text||'').trim()).length;
   const byLevel=LEVELS.map(l=>({l,n:list.filter(t=>t.level===l).length})).filter(x=>x.n);
@@ -59,6 +65,27 @@ export async function writeShelf(){
       <div class="stat"><div class="k">مسودات</div><b>${filled}</b><div class="sub">كتبت فيها شيئاً</div></div>
       <div class="stat"><div class="k">الحفظ</div><b class="tx">في متصفحك</b><div class="sub">بلا حساب وبلا رفع</div></div>
     </div>
+    ${films.length?`<section class="how-band" aria-labelledby="how-h">
+      <div class="how-head">
+        <div class="kicker">كيفاش تخدم</div>
+        <h2 class="h3" id="how-h" style="margin:.15rem 0 .2rem">شوف الفيلم، ومن بعد خدم</h2>
+        <p class="small" style="margin:0">فيديوهات قصيرة بالدارجة: من فين تبدا، كيفاش تقرا درس، وكيفاش تخدم بالبطاقات. الصوت عربي مغربي، والصورة من الموقع نفسه.</p>
+      </div>
+      <div class="how-strip">
+        ${films.map(f=>`<button class="how-card" type="button" data-how="${esc(f.id)}"
+            data-src="${esc(D.media(f.src))}" data-poster="${esc(D.media(f.poster))}" data-title="${esc(f.title_ar)}">
+          <span class="how-thumb">
+            <img src="${esc(D.media(f.poster))}" alt="" loading="lazy" width="1280" height="720">
+            <i class="how-dur">${mmss(f.seconds)}</i>
+            <b class="how-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></b>
+          </span>
+          <span class="how-body">
+            <b class="how-t">${esc(f.title_ar)}</b>
+            <span class="how-k">${esc(f.kicker_ar||'')}</span>
+          </span>
+        </button>`).join('')}
+      </div>
+    </section>`:''}
     ${LEVELS.map(lid=>{
       const items=list.filter(t=>t.level===lid);
       if(!items.length)return '';
@@ -97,8 +124,55 @@ export async function writeShelf(){
       </div>`;
     }).join('')}
     <p class="tiny" style="margin-top:var(--sp-5)">المهام والنماذج من بيانات الموقع نفسه (بنك تدريب Schreiben). وما تكتبه يبقى في هذا المتصفح وحده.</p>
-  </div>`,{active:'learn'});
+  </div>
+  ${films.length?`<div class="how-lb" data-how-lb hidden>
+    <div class="how-lb-box" role="dialog" aria-modal="true" aria-label="فيديو الشرح">
+      <button class="how-lb-x" type="button" data-how-close aria-label="سد الفيديو">✕</button>
+      <video class="how-lb-v" playsinline preload="none" data-how-v></video>
+      <div class="how-ctl">
+        <button class="how-btn" type="button" data-how-play aria-label="شغل">${ICON.play||'▶'}</button>
+        <div class="how-bar" data-how-bar role="slider" tabindex="0" aria-label="الوقت"><i data-how-fill></i></div>
+        <span class="how-time" data-how-time>0:00</span>
+        <button class="how-btn" type="button" data-how-full aria-label="شاشة كاملة">⛶</button>
+      </div>
+      <div class="how-lb-t" data-how-t></div>
+    </div>
+  </div>`:''}`,{active:'learn'});
   return {html,mount:(el)=>{
+    /* the film band: one player, opened from any card, closed on ✕, Esc or the backdrop.
+       The video is stopped and emptied on close so nothing keeps loading behind the page. */
+    const lb=el.querySelector('[data-how-lb]'),vid=el.querySelector('[data-how-v]'),lbt=el.querySelector('[data-how-t]');
+    if(lb&&vid){
+      /* the player carries its own controls, drawn in the site's own hand, because the
+         browser's bar sits on top of the picture and the caption lives in the bottom
+         strip of the frame - a native control hides the very words it is explaining. */
+      const bPlay=lb.querySelector('[data-how-play]'),bar=lb.querySelector('[data-how-bar]'),
+            fill=lb.querySelector('[data-how-fill]'),tt=lb.querySelector('[data-how-time]'),
+            bFull=lb.querySelector('[data-how-full]');
+      const mark=()=>{const d=vid.duration||0;if(fill)fill.style.width=d?(vid.currentTime/d*100)+'%':'0%';
+        if(tt)tt.textContent=mmss(vid.currentTime||0)+' / '+mmss(d||0);
+        if(bPlay)bPlay.textContent=vid.paused?'▶':'❚❚';};
+      const open=(card)=>{vid.poster=card.dataset.poster||'';vid.src=card.dataset.src;if(lbt)lbt.textContent=card.dataset.title||'';
+        lb.hidden=false;document.documentElement.classList.add('how-open');
+        vid.play().catch(()=>{});mark();(lb.querySelector('[data-how-close]')||lb).focus();};
+      const close=()=>{try{vid.pause();}catch(e){}vid.removeAttribute('src');vid.load();lb.hidden=true;
+        document.documentElement.classList.remove('how-open');};
+      if(bPlay)bPlay.addEventListener('click',()=>{if(vid.paused)vid.play().catch(()=>{});else vid.pause();mark();});
+      vid.addEventListener('timeupdate',mark); vid.addEventListener('play',mark); vid.addEventListener('pause',mark);
+      vid.addEventListener('loadedmetadata',mark);
+      if(bar)bar.addEventListener('click',e=>{const r=bar.getBoundingClientRect();
+        const x=(e.clientX-r.left)/r.width;if(vid.duration)vid.currentTime=Math.max(0,Math.min(1,x))*vid.duration;mark();});
+      if(bFull)bFull.addEventListener('click',()=>{const bx=lb.querySelector('.how-lb-box');
+        if(document.fullscreenElement)document.exitFullscreen();else if(bx&&bx.requestFullscreen)bx.requestFullscreen().catch(()=>{});});
+      el.querySelectorAll('[data-how]').forEach(c=>c.addEventListener('click',()=>open(c)));
+      const x=lb.querySelector('[data-how-close]'); if(x)x.addEventListener('click',close);
+      lb.addEventListener('click',e=>{if(e.target===lb)close();});
+      const onKey=e=>{if(e.key==='Escape'&&!lb.hidden)close();};
+      document.addEventListener('keydown',onKey);
+      if(el.__howCleanup)document.removeEventListener('keydown',el.__howCleanup);
+      el.__howCleanup=onKey;
+      close();
+    }
     const dr=W();
     el.querySelectorAll('[data-draft]').forEach(ta=>{
       const id=ta.dataset.draft;

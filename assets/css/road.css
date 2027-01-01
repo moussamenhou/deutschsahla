@@ -1,0 +1,198 @@
+/* ==========================================================================
+   DeutschSahla — «الطريق» (the road)
+   The spine: five stages from «بغيت نتعلم الألمانية» to «وصلت لألمانيا وخدمت».
+   Same language as base.css: one gold accent, hairlines instead of borders,
+   the editorial-table idiom the .levels and .steps blocks already use.
+   Loaded after landing.css. Nothing here redefines an existing class.
+   ========================================================================== */
+
+/* ---------- the rail in the first screen: the road, in one card ---------- */
+.rd-panel{background:rgba(247,244,236,.045);border:1px solid rgba(247,244,236,.15);
+  border-radius:var(--r-lg);padding:.5rem .6rem .35rem;
+  box-shadow:0 30px 70px -40px rgba(0,0,0,.9)}
+.rd-panel-h{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;
+  padding:.5rem .5rem .6rem;border-bottom:1px solid rgba(247,244,236,.13)}
+.rd-panel-h .t{font-family:var(--f-disp);font-weight:700;font-size:.86rem;color:#F7F4EC}
+.rd-panel-h .t span{display:block;font-family:var(--f-lat);font-size:.57rem;letter-spacing:.18em;
+  color:rgba(247,244,236,.45);font-weight:600;margin-top:3px}
+.rd-panel-h .c{font-family:var(--f-lat);font-size:.66rem;font-weight:700;letter-spacing:.1em;
+  color:#F2C14E;white-space:nowrap}
+
+.rd-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.7rem;
+  padding:.6rem .5rem;border-bottom:1px solid rgba(247,244,236,.085);
+  text-decoration:none;transition:background .16s var(--ease)}
+.rd-item:last-child{border-bottom:0}
+.rd-item:hover,.rd-item:focus-visible{background:rgba(247,244,236,.06)}
+.rd-item .n{font-family:var(--f-lat);font-size:.66rem;font-weight:700;letter-spacing:.06em;
+  color:#F2C14E;opacity:.78;font-variant-numeric:tabular-nums;min-width:1.25rem}
+.rd-item .t{min-width:0}
+.rd-item b{display:block;font-family:var(--f-disp);font-weight:700;font-size:.9rem;
+  color:#F7F4EC;line-height:1.32}
+.rd-item i{display:block;font-style:normal;font-size:.71rem;line-height:1.5;
+  color:rgba(247,244,236,.52);margin-top:1px}
+.rd-item .go{width:14px;height:14px;flex:none;color:rgba(242,193,78,.85);opacity:.7;
+  transition:opacity .16s,transform .16s}
+.rd-item:hover .go{opacity:1;transform:translateX(-2px)}
+
+/* ---------- the road, as rows (landing section and road page) ---------- */
+.rd-list{display:grid;border-top:1px solid var(--line)}
+.rd-stage{display:grid;grid-template-columns:1.85rem minmax(0,1fr);gap:.85rem;
+  padding:1.5rem 0;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--bar) + 16px)}
+@media(min-width:760px){
+  .rd-stage{grid-template-columns:3.1rem minmax(0,1fr);gap:1.5rem;padding:2rem 0}
+}
+.rd-stage-full{border-bottom:0;padding-top:0}
+.rd-num{font-family:var(--f-lat);font-size:.92rem;font-weight:600;letter-spacing:.05em;
+  color:var(--gold-ink);font-variant-numeric:tabular-nums;padding-top:.2rem;line-height:1}
+html[data-theme="dark"] .rd-num{color:var(--gold-2)}
+@media(min-width:760px){.rd-num{font-size:1.05rem;padding-top:.35rem}}
+.rd-body{min-width:0}
+.rd-h{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.15rem}
+.rd-h h2,.rd-h h3{margin:0}
+.rd-tag{font-size:.75rem;font-weight:600;color:var(--muted-2);margin-bottom:.55rem}
+.rd-lead{font-size:.92rem;line-height:1.9;color:var(--ink-2);max-width:62ch;margin:0}
+@media(min-width:760px){.rd-lead{font-size:.95rem}}
+
+.rd-pair{display:grid;gap:.9rem;margin-top:1.1rem}
+@media(min-width:720px){.rd-pair{grid-template-columns:1fr 1fr;gap:1.6rem}}
+.rd-col h3{font-family:var(--f-disp);font-weight:700;font-size:.83rem;color:var(--muted-2);
+  margin:0 0 .45rem;letter-spacing:.01em}
+.rd-col ul{display:grid;gap:.1rem}
+.rd-col li{display:flex;gap:.5rem;font-size:.865rem;line-height:1.72;color:var(--ink-2);
+  padding:.16rem 0}
+.rd-col li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);
+  flex:none;margin-top:.62em}
+/* what it unlocks reads as a step forward, not another bullet: the marker is an arrow */
+.rd-col-next li::before{content:"←";width:auto;height:auto;border-radius:0;background:none;
+  font-family:var(--f-ar);font-size:.8rem;line-height:1.6;color:var(--gold-ink);margin-top:0}
+html[data-theme="dark"] .rd-col-next li::before{color:var(--gold-2)}
+
+.rd-acts{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.1rem;margin-top:1.1rem}
+.rd-acts .btn{white-space:normal;text-align:start}
+/* the four secondary doors are text, not buttons: one action per stage */
+.rd-tlinks{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.15rem .55rem;font-size:.83rem;line-height:1.95}
+.rd-tlink{color:var(--muted);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;
+  transition:color .15s}
+.rd-tlink:hover,.rd-tlink:focus-visible{color:var(--ink)}
+.rd-dot{color:var(--muted-2);opacity:.45}
+
+.rd-note{margin:1rem 0 0;font-size:.79rem;line-height:1.8;color:var(--muted-2);
+  border-inline-start:2px solid rgba(201,155,46,.45);padding-inline-start:.7rem;max-width:64ch}
+
+/* ---------- facts, each with its source ---------- */
+.rd-facts{display:grid;border-top:1px solid var(--line);margin-top:1.2rem}
+.rd-fact{display:grid;gap:.1rem;padding:.7rem 0;border-bottom:1px solid var(--line-2)}
+@media(min-width:640px){
+  .rd-fact{grid-template-columns:minmax(8rem,13rem) minmax(0,1fr);gap:1.1rem;align-items:baseline}
+}
+.rd-fact .k{font-size:.78rem;font-weight:700;color:var(--muted-2);line-height:1.6}
+.rd-fact .v{font-size:.865rem;line-height:1.75;color:var(--ink-2)}
+.rd-src{display:block;margin-top:.15rem;font-size:.72rem;line-height:1.6;color:var(--muted-2)}
+.rd-src a{color:var(--gold-ink);text-decoration:underline;text-underline-offset:2px}
+.rd-src a:hover{color:var(--ink)}
+html[data-theme="dark"] .rd-src a{color:var(--gold-2)}
+html[data-theme="dark"] .rd-src a:hover{color:var(--ink)}
+
+/* ---------- the five stages as an index at the top of the road page ---------- */
+.rd-map{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.6rem}
+.rd-map a{display:inline-flex;align-items:baseline;gap:.45rem;padding:.42rem .7rem;
+  border:1px solid var(--line);border-radius:var(--r-pill);font-size:.79rem;font-weight:600;
+  color:var(--ink-2);transition:border-color .16s,background .16s}
+.rd-map a .n{font-family:var(--f-lat);font-size:.66rem;font-weight:700;color:var(--gold-ink);
+  font-variant-numeric:tabular-nums}
+html[data-theme="dark"] .rd-map a .n{color:var(--gold-2)}
+.rd-map a:hover,.rd-map a:focus-visible{border-color:var(--gold);background:var(--gold-soft)}
+
+/* ---------- what each level is worth in the file ---------- */
+.rd-levels{display:grid;border-top:1px solid var(--line);margin-top:.4rem}
+.rd-lv{padding:1.05rem 0;border-bottom:1px solid var(--line);display:grid;gap:.3rem}
+@media(min-width:760px){
+  .rd-lv{grid-template-columns:5rem minmax(0,1fr) minmax(0,1fr);gap:1.3rem;
+    align-items:start;padding:1.2rem 0}
+}
+.rd-lv .code{font-family:var(--f-lat);font-size:1.28rem;font-weight:600;letter-spacing:-.01em;
+  color:var(--ink);line-height:1.1}
+.rd-lv .nm{display:block;font-family:var(--f-ar);font-size:.71rem;font-weight:600;
+  color:var(--muted-2);letter-spacing:0;margin-top:2px}
+.rd-lv .can{font-size:.85rem;line-height:1.72;color:var(--ink-2)}
+.rd-lv .buys{font-size:.85rem;line-height:1.72;color:var(--ink);font-weight:600}
+.rd-lv.none .buys{font-weight:400;color:var(--muted-2)}
+
+/* ---------- a section inside the road page ---------- */
+.rd-sec{margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid var(--line)}
+.rd-sec .h3{margin:.5rem 0 .5rem}
+.rd-sec .small{max-width:64ch}
+
+/* ---------- previous / next stage ---------- */
+.rd-nav{display:grid;gap:.55rem;margin-top:2rem}
+@media(min-width:640px){.rd-nav{grid-template-columns:1fr 1fr}}
+.rd-nav a{display:flex;flex-direction:column;gap:.2rem;padding:.85rem 1rem;
+  border:1px solid var(--line);border-radius:var(--r);transition:border-color .16s,background .16s}
+.rd-nav a:hover,.rd-nav a:focus-visible{border-color:var(--gold);background:var(--gold-soft)}
+.rd-nav .k{font-size:.71rem;font-weight:600;color:var(--muted-2)}
+.rd-nav .t{font-family:var(--f-disp);font-weight:700;font-size:.92rem;color:var(--ink)}
+
+/* ---------- the first screen at 390 ---------- */
+@media(max-width:520px){
+  .rd-panel{padding:.45rem .5rem .3rem}
+  .rd-item{padding:.55rem .35rem;gap:.55rem}
+  .rd-item b{font-size:.86rem}
+  .rd-item i{font-size:.69rem}
+  .rd-stage{padding:1.35rem 0}
+  .rd-lead{font-size:.89rem}
+  .rd-col li{font-size:.84rem}
+}
+
+/* motion: the same quiet rise the hero already uses */
+@media(prefers-reduced-motion:no-preference){
+  .rd-item{animation:rise .7s var(--ease-out) both}
+  .rd-item:nth-child(2){animation-delay:.05s}
+  .rd-item:nth-child(3){animation-delay:.1s}
+  .rd-item:nth-child(4){animation-delay:.15s}
+  .rd-item:nth-child(5){animation-delay:.2s}
+  .rd-item:nth-child(6){animation-delay:.25s}
+}
+
+/* ---------- the try-it section: the working exercise beside real dialogue ---------- */
+.rd-try{display:grid;gap:1.1rem}
+@media(min-width:900px){.rd-try{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:start}}
+/* the panel was built for the navy hero; on paper it needs its own edge, not a 90px shadow */
+.sect .demo-panel{box-shadow:0 18px 44px -28px rgba(11,20,36,.45);border-color:var(--line)}
+/* the go mark in the hero rail */
+.rd-item .go{display:inline-flex;align-items:center;justify-content:center}
+.rd-item svg{width:14px;height:14px}
+
+/* ---------- the rail: one hairline through the whole list ----------
+   The number is the node; the line runs behind it so the five stages read as one
+   road and not as five cards. Only inside .rd-list (the road page and the landing),
+   never on a single stage page, where there is no list to connect. */
+.rd-list .rd-stage{position:relative}
+.rd-list .rd-stage::before{content:"";position:absolute;inset-block:0;inset-inline-start:.4rem;
+  width:1px;background:var(--line);pointer-events:none}
+.rd-list .rd-num{position:relative;z-index:1;background:var(--paper);padding-block:.15rem .4rem;
+  width:1.85rem;box-sizing:border-box}
+/* a stage page has no number column: the head above it already says which stage it is */
+.rd-stage-solo{grid-template-columns:minmax(0,1fr) !important}
+
+/* a stage page: the head above already carries the title, the lead and the chips, so the
+   block below starts tight and only says the rest */
+.rd-stage-solo{padding-top:.35rem}
+.rd-stage-solo .rd-tag{margin-bottom:.2rem}
+/* the two chips stay together when the row wraps, so a stage never ends up with one
+   lonely pill on its own line above the tag */
+.rd-chips{display:inline-flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+
+/* ---------- the hero, with the road in it ----------
+   The headline is two quoted sentences now, not a two-word slogan, so it is set to the
+   column instead of to the viewport: at the old clamp the phrase broke inside its own
+   guillemets («بغيت نتعلم / الألمانية»), which reads as a typo. Overrides .hero .disp
+   from landing.css for this sentence only; nothing else about the hero changes. */
+.hero .disp{font-size:clamp(1.52rem,2.9vw,2.42rem);line-height:1.24}
+/* the copy column is much taller than the five-row rail: centring it left a hole in the
+   top corner, so both columns start on the same line */
+@media(min-width:980px){
+  .hero-in{align-items:start}
+  .rd-panel{margin-top:.4rem}
+}
+/* on a stage page the tag sits in the head, directly under the chips */
+.page-head .rd-tag{margin:.1rem 0 0}

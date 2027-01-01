@@ -1,0 +1,10 @@
+{
+ "owner": "road",
+ "note": "The «الطريق» spine: the stages data, its renderer and its stylesheet. road.css is loaded by de/, en/ and fr/index.html because the route table is shared; only /de/ links to it. No worker and no VERSION here: build/stamp_sw.py unions this into the shell list.",
+ "paths": [
+  "assets/css/road.css",
+  "assets/js/spine.js",
+  "assets/js/pages/road.js",
+  "de/road/index.html"
+ ]
+}

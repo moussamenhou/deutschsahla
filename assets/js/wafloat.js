@@ -30,6 +30,22 @@ function whenRevealed(cb){
   setTimeout(go,4000);   /* the splash has its own 3.5s ceiling; this is only a backstop */
 }
 
+/* The hero ends with its own call to action and the pill sits at the bottom of the
+   viewport, so on a phone the two landed on top of each other on the first screen.
+   While any part of the hero is on screen the pill steps aside and takes no tap; it comes
+   back on scroll. Clearance was the other option and it does not survive a longer button
+   or a longer translation, so the pill yields instead. */
+let heroIO=null;
+function guardHero(a){
+  if(heroIO){heroIO.disconnect();heroIO=null;}
+  const hero=document.querySelector('.hero');
+  if(!hero||!window.IntersectionObserver)return;
+  heroIO=new IntersectionObserver(es=>{
+    for(const e of es)a.classList.toggle('is-hero',e.isIntersecting);
+  },{threshold:0});
+  heroIO.observe(hero);
+}
+
 let pill=null, frame=0, cv=null;
 
 function stop(){
@@ -190,14 +206,20 @@ export function syncChannelFloat(isHome){
     document.body.classList.add('has-wa');
     const fresh=pill;
     fresh.style.pointerEvents='none';   /* nothing to tap until it is whole */
+    /* syncChannelFloat runs before the new page is rendered, so the hero does not exist
+       yet at this point: the guard has to be attached after the splash leaves, which is
+       after the first render, with one frame in hand for the router to finish. */
     whenRevealed(()=>{
       if(pill!==fresh)return;
       if(!onHome()){pill=null;fresh.remove();document.body.classList.remove('has-wa');return;}
       assemble(fresh);
+      guardHero(fresh);
+      requestAnimationFrame(()=>{if(pill===fresh)guardHero(fresh);});
     });
     return;
   }
   document.body.classList.remove('has-wa');
+  if(heroIO){heroIO.disconnect();heroIO=null;}
   if(!pill)return;
   const gone=pill;
   pill=null;

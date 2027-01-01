@@ -784,80 +784,19 @@ def patch_index_jsonld(out_root, jsonld):
     return False
 
 
-SHELL_FILES = [
-    'index.html', 'manifest.webmanifest', 'assets/css/base.css', 'assets/css/app.css',
-    'assets/css/landing.css', 'assets/css/prerender.css', 'assets/fonts/fonts.css',
-    'assets/js/app.js', 'assets/js/core.js', 'assets/js/ui.js', 'assets/js/data.js',
-    'assets/js/meta.js', 'assets/js/srs.js', 'assets/js/pages/home.js', 'assets/js/pages/learn.js',
-    'assets/js/pages/lesson.js', 'assets/js/pages/study.js', 'assets/js/pages/exam.js',
-    'assets/js/pages/me.js',
-    # pages and modules added by the workshop wave: without them a change to one of these
-    # would not move the stamp, and a deploy would sit in the old cache
-    'assets/js/pages/cards.js', 'assets/js/pages/trainer.js', 'assets/js/pages/games.js',
-    'assets/js/pages/listen.js', 'assets/js/pages/stories.js', 'assets/js/pages/check.js',
-    'assets/js/games/kit.js', 'assets/js/games/bank.js', 'assets/js/games/pairs.js',
-    'assets/js/games/listen.js', 'assets/js/games/build.js', 'assets/js/games/blitz.js',
-    # the four rounds the games workshop added: without them here a deploy that only
-    # touches one of these files would leave the old cache in place
-    'assets/js/games/spell.js', 'assets/js/games/cloze.js',
-    'assets/js/games/memory.js', 'assets/js/games/dialog.js',
-    'assets/js/listen.js',
-    'assets/css/cards.css', 'assets/css/trainer.css', 'assets/css/games.css',
-    # the three modules added after the shell list was first written: without them a deploy
-    # that only changes one of these would not move the stamp
-    'assets/js/words.js', 'assets/js/pages/watch.js', 'assets/js/pages/speak.js',
-    # the work section: its page module and its stylesheet were never added here, so a
-    # deploy that changed only those two sat in the old cache
-    'assets/js/pages/work.js', 'assets/css/work.css',
-    # the reading lab and the writing workshop: both changed with the reading/writing
-    # corpus, and neither was in this list, so a deploy of only those files kept the old cache
-    'assets/js/pages/read.js', 'assets/js/pages/write.js',
-    # the corpus those two pages read: cached on first open, so a change to it has to
-    # move the stamp or a returning visitor keeps the old texts
-    'de/data/reading.json', 'de/data/writing.json',
-    'en/data/reading.json', 'en/data/writing.json',
-    'fr/data/reading.json', 'fr/data/writing.json',
-]
+# The shell list lives in build/shell/*.json, one file per workshop, and sw.js carries
+# the union of them as a plain static array (build/stamp_sw.py writes it). A workshop
+# adds a file to its own manifest and never touches this list or sw.js.
+import stamp_sw as shell_manifests  # noqa: E402  (build/ is on the path when this runs)
+SHELL_FILES = shell_manifests.shell_paths() + shell_manifests.STAMP_EXTRA
 
 
 def stamp_sw(out_root):
-    """sw.js carries a short hash of the shell files, so a deploy lands in a fresh cache."""
-    h = hashlib.sha256()
-    for rel in SHELL_FILES:
-        p = os.path.join(out_root, rel)
-        if os.path.exists(p):
-            h.update(rel.encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    # the course itself: a lesson file or the dictionary changes what a returning
-    # visitor sees, and both are cached on first open, so they move the stamp too
-    import glob as _glob
-    for pat in ('de/data/lessons/*.json', 'de/data/course.json', 'de/data/dict.json'):
-        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
-            h.update(os.path.basename(p).encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    # the generated static pages: a returning visitor has the same page cached, so a
-    # change to one of them has to move the stamp too
-    for pat in ('de/index.html', 'en/index.html', 'fr/index.html',
-                'learn/index.html', 'learn/*/index.html', 'learn/*/*/index.html',
-                'exam/index.html', 'exam/*/index.html'):
-        for p in sorted(_glob.glob(os.path.join(out_root, pat))):
-            h.update(os.path.relpath(p, out_root).encode())
-            with open(p, 'rb') as f:
-                h.update(f.read())
-    digest = h.hexdigest()[:10]
-    path = os.path.join(out_root, 'sw.js')
-    if not os.path.exists(path):
-        return digest
-    with open(path, encoding='utf-8') as f:
-        src = f.read()
-    new = re.sub(r"const VERSION = '[^']*'; /\* seo:stamp \*/",
-                 f"const VERSION = 'v2-{digest}'; /* seo:stamp */", src)
-    if new != src:
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write(new)
-    return digest
+    """sw.js carries a short hash of the shell files, so a deploy lands in a fresh cache.
+    The shell list itself comes from build/shell/*.json; both halves are done in one place."""
+    shell_manifests.write_shell(out_root)
+    shell_manifests.stamp(out_root)
+    return shell_manifests.digest(out_root)
 
 
 def write(out_root, rel, content):
@@ -866,6 +805,103 @@ def write(out_root, rel, content):
     with open(path, 'w', encoding='utf-8') as f:
         f.write(content)
     return rel
+
+
+def road_page(base):
+    """The road, as a page a crawler and a no-JS visitor can read.
+
+    Same five stages as assets/js/spine.js, read through build/road_data.py so the copy
+    exists once. It says what the app says and nothing more: the stage names, what each
+    one unlocks, the sourced facts with the day they were checked, and the note that the
+    lessons issue no certificate. build/check_road.py fails if this page and spine.js
+    disagree, which is the failure that would matter: two versions of the same five
+    stages, and the wrong one is the one a stranger reads first.
+    """
+    import road_data as R
+    st, lv, src, chk = R.stages(), R.levels(), R.sources(), R.checked()
+
+    title = 'الطريق إلى ألمانيا: خمس مراحل من تعلّم الألمانية حتى العمل | DeutschSahla'
+    desc = ('خمس مراحل من أول درس ألمانية حتى العمل في ألمانيا: تعلّم اللغة، أثبت المستوى، '
+            'ابنِ الملف، تحضّر المقابلة، وتوصل وتخدم. كل شرط بمصدره الرسمي وتاريخ تحققه، '
+            'وما لم نتحقق منه لا نكتبه.')
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {'@type': 'CollectionPage', '@id': base + 'road/#page', 'name': title,
+             'description': desc, 'url': base + 'road/', 'inLanguage': 'ar',
+             'isPartOf': {'@id': base + '#website'}},
+            {'@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': base},
+                {'@type': 'ListItem', 'position': 2, 'name': 'الطريق', 'item': base + 'road/'}]},
+        ],
+    }
+
+    def absu(href):
+        return href if href.startswith('http') else base + href
+
+    def srcline(key):
+        d = src.get(key)
+        if not d:
+            return ''
+        return ('<br><small>المصدر: <a href="%s" rel="noopener">%s</a> · تحقق %s</small>'
+                % (esc(d['url']), esc(d['label']), esc(chk)))
+
+    parts = ['<article class="prose">']
+    parts.append('<h1 class="h1">الطريق إلى ألمانيا: خمس مراحل من أول درس حتى الخدمة</h1>')
+    parts.append('<p>هذا ماشي غير كورس ألمانية. المواقع الأخرى كتوقف عند الامتحان؛ هنا '
+                 'الطريق كامل، وكل مرحلة كتقول ليك شنو غادي تعرف دير فيها وشنو كتفتح ليك '
+                 'اللي من بعدها. الألمانية مرحلة وحدة من خمس، وهي اللي كتفتح الباقي.</p>')
+    parts.append('<div class="callout"><p>كل شرط وكل رقم فهاد الصفحة معاه المصدر الرسمي '
+                 'ديالو وتاريخ التحقق (%s). شنو ما لقيناش ليه مصدر، ما كتبناهش.</p></div>' % esc(chk))
+
+    for x in st:
+        parts.append('<h2 id="rd-%s" data-stage="%s">%s · %s <span class="more">%s</span></h2>'
+                     % (esc(x['id']), esc(x['id']), esc(x['n']), esc(x['title']), esc(x['range'])))
+        parts.append('<p>%s</p>' % esc(x['lead']))
+        parts.append('<h3>شنو كتعرف دير هنا</h3><ul>%s</ul>'
+                     % ''.join('<li>%s</li>' % esc(i) for i in x['can']))
+        parts.append('<h3>شنو كتفتح ليك</h3><ul>%s</ul>'
+                     % ''.join('<li>%s</li>' % esc(i) for i in x['opens']))
+        if x['facts']:
+            parts.append('<div class="tbl"><table><tbody>%s</tbody></table></div>'
+                         % ''.join('<tr><th>%s</th><td>%s%s</td></tr>'
+                                   % (esc(f['k']), esc(f['v']), srcline(f['src'])) for f in x['facts']))
+        if x['links']:
+            first, rest = x['links'][0], x['links'][1:]
+            parts.append('<p><a class="btn" href="%s"%s>%s</a></p>'
+                         % (esc(absu(first['href'])),
+                            ' target="_blank" rel="noopener"' if first['ext'] else '',
+                            esc(first['label'])))
+            if rest:
+                parts.append('<p><small>%s</small></p>'
+                             % ' · '.join('<a href="%s"%s>%s</a>'
+                                          % (esc(absu(l['href'])),
+                                             ' target="_blank" rel="noopener"' if l['ext'] else '',
+                                             esc(l['label'])) for l in rest))
+        if x['note']:
+            parts.append('<p><small>%s</small></p>' % esc(x['note']))
+
+    parts.append('<h2>المستويات، وشنو كتسوى بيه كل واحد</h2>')
+    parts.append('<p>المستوى ماشي غير رقم كتزيدو: كل مستوى كيسدّ حاجة معينة ف الملف. '
+                 'وهاد الجدول كيقول شنو كيسدّ بالضبط، ومنين جبنا الخبر.</p>')
+    parts.append('<div class="tbl"><table><thead><tr><th>المستوى</th><th>شنو كتعرف دير</th>'
+                 '<th>شنو كتسوى بيه</th></tr></thead><tbody>%s</tbody></table></div>'
+                 % ''.join('<tr><td>%s</td><td>%s</td><td>%s%s</td></tr>'
+                           % (esc(l['code']), esc(l['can']), esc(l['buys']), srcline(l['src']))
+                           for l in lv))
+    parts.append('<h2>كيف كنكتبو</h2><ul>'
+                 '<li>كل شرط وكل رقم معاه المصدر الرسمي ديالو والتاريخ اللي تحققنا فيه.</li>'
+                 '<li>ما كاينش هنا وعد بفيزا ولا ضمان بعقد: القرار ديال السفارة والمشغّل.</li>'
+                 '<li>ما كاينش شهادة معتمدة كندّعيوها، ولا أرقام طلبة، ولا شهادات مزيفة.</li>'
+                 '<li>اللي ما لقيناش ليه مصدر، كنقولو إننا ما لقيناهش، وكنسكتو عليه.</li></ul>')
+    parts.append('<p><a class="btn" href="%s#/road">افتح الطريق فالتطبيق</a> '
+                 '<a class="btn" href="%slearn/">ابدا من المرحلة 01</a></p>' % (esc(base), esc(base)))
+    parts.append('</article>')
+
+    return (head(base=base, title=title, desc=desc, path='road/', jsonld=jsonld)
+            + chrome_top(base, [('الرئيسية', base), ('الطريق', '')], '')
+            + '\n'.join(parts)
+            + chrome_bottom(base))
 
 
 def main():
@@ -895,6 +931,7 @@ def main():
     for lv in levels:
         files[f"de/learn/{lv['id']}/index.html"] = level_page(de_base, lv, course)
     files['de/exam/index.html'] = exam_page(de_base, exams, levels)
+    files['de/road/index.html'] = road_page(de_base)
 
     fr_course, fr_words = load_fr()
     fr_base = base + 'fr/'

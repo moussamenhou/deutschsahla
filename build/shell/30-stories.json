@@ -1,0 +1,7 @@
+{
+ "owner": "stories",
+ "note": "Files the story workshop owns that the offline shell must carry: the stories stylesheet, which de/, en/ and fr/index.html load. The stories data is deliberately NOT here: de/data/stories.json is fetched at runtime and cached the first time a story is opened, which is the promise the download page makes ('offline for what you opened'). A check that expects stories.json in the install set would be wrong, not the file.",
+ "paths": [
+  "assets/css/stories.css"
+ ]
+}

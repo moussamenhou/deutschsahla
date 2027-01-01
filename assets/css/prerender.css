@@ -397,3 +397,73 @@ html[data-theme="dark"] .prose th{background:rgba(247,244,236,.06)}
   .prose td:first-child{padding-top:0;font-weight:700;color:var(--ink)}
   html[data-theme="dark"] .prose tr{background:rgba(247,244,236,.04)}
 }
+
+/* ---------- lesson / grammar / dictionary / story / exam pages ----------
+   Added by build/seo_lessons.py. Two things were referenced but never defined
+   before (--gold-ink, --paper-2), so the guide pages' link colour and the table
+   header background were falling back to the browser default. */
+:root { --gold-ink: #8A6414; --paper-2: #F2EEE3 }
+
+/* a German word or sentence inside an Arabic line: its own direction, its own font,
+   and isolated so the bidi algorithm cannot reorder the punctuation around it */
+.prose .ltr, .prose .ltrb, .lead-de, .meta-line, .exar {
+  font-family: var(--f-lat);
+  unicode-bidi: isolate;
+}
+.prose .ltr { direction: ltr; display: inline-block; font-size: .97em; color: var(--ink) }
+.prose .ltrb { direction: ltr; text-align: left; font-size: 1rem; line-height: 1.95; color: var(--ink-2);
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .9rem 1rem; margin: 1rem 0 }
+.lead-de { direction: ltr; display: block; text-align: left; font-size: 1.02rem; color: var(--muted); margin: .2rem 0 .6rem }
+.meta-line { font-size: .86rem; color: var(--muted); margin: .1rem 0 1.4rem }
+.exar { direction: rtl; display: block; font-family: var(--f-ar); font-size: .86rem; color: var(--muted) }
+
+/* the section nav: one row of small links under the breadcrumb, wrapping on a phone */
+.xnav { display: flex; flex-wrap: wrap; gap: .35rem .85rem; margin: .1rem 0 1.5rem;
+  padding-bottom: .7rem; border-bottom: 1px solid var(--line); font-size: .88rem }
+.xnav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent }
+.xnav a:hover { color: var(--ink) }
+.xnav a[aria-current="page"] { color: var(--gold-ink); border-bottom-color: var(--gold); font-weight: 700 }
+
+/* exercise blocks: the question, the options, and the answer behind a tap */
+.prose .q { font-weight: 700; color: var(--ink); margin: 1.1rem 0 .3rem }
+.prose ol.opts { padding-inline-start: 1.7rem; margin: .2rem 0 .5rem; font-size: .96rem }
+details.ans { margin: .3rem 0 .9rem; border: 1px solid var(--line); border-radius: 12px;
+  padding: .45rem .8rem; background: var(--card) }
+details.ans summary { cursor: pointer; font-weight: 700; font-size: .9rem; color: var(--gold-ink) }
+details.ans p { margin: .45rem 0 .2rem; font-size: .95rem }
+
+/* the dictionary letter grid */
+ul.letters { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: .5rem;
+  grid-template-columns: repeat(auto-fill, minmax(5.2rem, 1fr)) }
+ul.letters li a { display: block; text-align: center; padding: .6rem .4rem; border: 1px solid var(--line);
+  border-radius: 12px; background: var(--card); text-decoration: none; color: var(--ink) }
+ul.letters li a b { display: block; font-size: 1.15rem; font-family: var(--f-lat) }
+ul.letters li a span { display: block; font-size: .72rem; color: var(--muted); margin-top: .15rem }
+.prose h2 .more { font-size: .8rem; font-weight: 400; color: var(--muted); margin-inline-start: .6rem;
+  text-decoration: none; border-bottom: 1px solid var(--line) }
+
+@media (prefers-color-scheme: dark) {
+  :root { --gold-ink: #F0C862; --paper-2: rgba(247, 244, 236, .06) }
+  .prose .ltrb { background: #101D33; border-color: rgba(242, 244, 249, .13); color: #D6DCE9 }
+  ul.letters li a { background: #101D33; border-color: rgba(242, 244, 249, .13); color: #F2F4F9 }
+  details.ans { background: #101D33; border-color: rgba(242, 244, 249, .13) }
+  .prose .ltr, .prose .ltrb, .lead-de { color: #E7EBF4 }
+}
+
+/* the dictionary word list: a table with five columns cannot be read at 390px, so each
+   word is its own row block instead */
+ul.words { list-style: none; padding: 0; margin: 1.1rem 0 }
+ul.words li { padding: .65rem .1rem; border-bottom: 1px solid var(--line) }
+ul.words .w { font-family: var(--f-lat); direction: ltr; unicode-bidi: isolate; font-weight: 700;
+  color: var(--ink); font-size: 1rem }
+ul.words .ar { color: var(--ink-2); margin-inline-start: .55rem }
+ul.words .lv { font-size: .7rem; font-weight: 700; color: var(--gold-ink); background: var(--gold-soft);
+  border-radius: 999px; padding: .05rem .45rem; margin-inline-start: .45rem; vertical-align: .1em }
+ul.words .sub { display: block; font-size: .82rem; color: var(--muted); margin-top: .2rem; line-height: 1.7 }
+ul.words .sub a { color: var(--muted) }
+.prose td .ltr, .prose th .ltr { max-width: 100%; overflow-wrap: anywhere }
+
+/* multiple-choice options: markers and Latin words on the same side, or the letter
+   ends up printed after the word it belongs to */
+.prose ol.opts { direction: ltr; text-align: left }
+.cta-note { display: block; font-size: .82rem; color: var(--muted); margin-top: .45rem }
