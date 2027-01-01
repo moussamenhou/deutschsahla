@@ -33,7 +33,7 @@ OFFICIAL = {
         'lesen':  {1: (5, 3, 'a/b/c'), 2: (5, 2, 'richtig/falsch'), 3: (5, 9, 'ads a-h + x')},
     },
     'b1': {
-        'lesen':  {1: (5, 4, 'headlines (ours: 4 per item)'), 2: (5, 3, 'a/b/c'),
+        'lesen':  {1: (5, 10, 'ten headlines a-j for five texts'), 2: (5, 3, 'a/b/c'),
                    3: (10, 13, 'ads a-l + x')},
         'sprachbausteine': {1: (10, 3, 'a/b/c'), 2: (10, 3, 'pool a-o')},
         'hoeren': {1: (5, 2, 'richtig/falsch'), 2: (10, 2, 'richtig/falsch'), 3: (5, 2, 'richtig/falsch')},
