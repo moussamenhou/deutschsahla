@@ -507,12 +507,22 @@ export async function certPage(level){
   const lessons=c.modules.filter(m=>m.level===lv.id).flatMap(m=>m.lessons);
   const done=lessons.filter(l=>store.s.lessons[l.id]).length;
   const pct=lessons.length?Math.round(done/lessons.length*100):0;
-  /* a certificate with no name on it is not a certificate: a fresh account used to print
-     «تشهد المنصة أن —» with a dash where the name goes. The document is only built once
-     there is a name, and until then the page asks for one. */
   const named=()=>String(store.s.profile.name||'').trim();
   const ok=pct>=80;
+  /* the document is drawn only when it is earned: below 80% the page shows what is left to do
+     instead of a certificate, and above it the certificate asks for a name before it prints
+     one (a fresh account used to print «تشهد المنصة أن —» with a dash where the name goes). */
   const certBody=()=>{
+    if(!ok){
+      const next=lessons.find(l=>!store.s.lessons[l.id])||lessons[0];
+      return `<div class="card card-pad" id="certLocked">
+      <div class="h4">الشهادة تُفتح عند 80%</div>
+      <p class="small" style="margin:.35rem 0 .6rem">${done===0?`لم تبدأ مستوى ${esc(lv.name)} بعد.`:`أكملت ${done} من ${lessons.length} ${arN(lessons.length,'lesson')}اً في مستوى ${esc(lv.name)}.`} تُفتح الشهادة عند إتمام 80% من دروس المستوى.</p>
+      <div class="bar" style="margin:.2rem 0 .35rem"><i style="width:${pct}%"></i></div>
+      <div class="row-between tiny"><span>${done} من ${lessons.length}</span><span class="num">${pct}%</span></div>
+      <a class="btn btn-primary" style="margin-top:1rem" href="#/lesson/${next.id}">${done===0?'ابدأ أول درس':'تابع الدرس التالي'}</a>
+    </div>`;
+    }
     const name=named();
     if(!name) return `<div class="card card-pad" id="certNeedName">
       <div class="h4">الشهادة تُطبع باسمك</div>
@@ -537,15 +547,13 @@ export async function certPage(level){
     </div>`;
   };
   const html=shell(`<div class="page page-narrow">
-    <div class="crumb"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
+    <div class="crumb no-print"><a href="#/me">تقدمي</a><span class="sep">/</span><span>شهادة ${lv.name}</span></div>
     <div id="certWrap">${certBody()}</div>
     <div class="row no-print" style="gap:.5rem;justify-content:center;margin-top:var(--sp-5);flex-wrap:wrap">
       ${named()&&ok?`<button class="btn btn-navy" onclick="window.print()">اطبع أو أرسل PDF</button>`:''}
       ${named()?`<a class="btn btn-ghost" href="#/plan">غيّر الاسم</a>`:''}
-      ${ok?'':`<a class="btn btn-primary" href="#/learn/${lv.id}">أكمل الدروس (${pct}% حتى الآن)</a>`}
       <a class="btn btn-ghost" href="#/me">ارجع</a>
     </div>
-    ${ok?'':`<p class="tiny center" style="margin-top:.6rem">تُفتح الشهادة حين تكمل 80% من الدروس.</p>`}
   </div>`,{active:'me'});
   return {html,mount:(el)=>{
     const f=el.querySelector('#certNameForm');
