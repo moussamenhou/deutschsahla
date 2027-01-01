@@ -2704,10 +2704,11 @@
         "a — Bäckerei Sonne: auch sonntags von 7 bis 12 Uhr, frisches Brot",
         "b — Werkstatt Fix: Reparatur von Fahrrädern, montags bis freitags 9–18 Uhr",
         "c — Sprachschule Lingua: Deutschkurs am Samstag, 9–12 Uhr, Anfänger",
-        "d — Flohmarkt am Sonntag im Park: Standplatz 10 Euro"
+        "d — Flohmarkt am Sonntag im Park: Standplatz 10 Euro",
+        "X — لا يوجد إعلان مناسب"
        ],
-       "a": 0,
-       "why": "„Post im Supermarkt Frisch, samstags bis 18 Uhr“ يعني البريد فالمحل حتى السبت.",
+       "a": 4,
+       "why": "الإعلانات كلها ماشي بريد: الخبازة، ورشة الدراجات، مدرسة اللغات والسوق. إذن «X — لا يوجد إعلان مناسب».",
        "id": "telc-a2-2-lesen-t3-15"
       }
      ]
@@ -3488,7 +3489,8 @@
        "teilTitle": "Detailverstehen",
        "id": "telc-b1-lesen-t2-6",
        "src": "trainer",
-       "srcId": "m-b1-lesen-6"
+       "srcId": "m-b1-lesen-6",
+       "text": "Teil 2 · Familie Krämer wohnt seit zwölf Jahren in einer Kleinstadt bei Bremen. Bis letztes Jahr hatten sie zwei Autos. Das zweite Auto stand die meiste Zeit vor der Tür, weil beide Eltern mit dem Rad zur Arbeit fahren können. Deshalb haben sie es im Frühjahr verkauft. Frau Krämer fährt seitdem jeden Morgen mit dem Fahrrad zu ihrer Arbeitsstelle im Büro. Die Kinder gehen zu Fuß zur Schule, sie ist nur zehn Minuten entfernt. Für den Wocheneinkauf haben sie sich ein Lastenrad gekauft, mit dem sie größere Einkäufe transportiert. Das Geld, das sie für Benzin und Versicherung sparen, legen sie für den Urlaub zurück. Ein eigenes Auto brauchen sie nur noch selten: Wenn die Familie Verwandte in einem Dorf besucht, mieten sie für ein Wochenende ein Auto."
       },
       {
        "q": "Teil 2 · كيف تذهب Frau Krämer إلى العمل الآن؟",
