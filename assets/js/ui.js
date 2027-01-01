@@ -171,7 +171,7 @@ export function skillCards({skills=null,level=null,byLevel=null}={}){
   const n2 = k => { if(per && typeof per[k] === 'number') return per[k]; return n(k); };
   const say = (k,forms) => { const v=n2(k); return v===null ? null : (v? `${grp(v)} ${arCount(v,forms)}` : 0); };
   return `<div class="secx">
-    ${one('#/listen','ear','Hören','مختبر السمع: جملة تسمعها وتكتبها', say('listen',{one:'جملة بالصوت',two:'جملتان بالصوت',few:'جمل بالصوت',many:'جملة بالصوت'}), n2('listen'))}
+    ${one('#/listen','ear','Hören','مختبر السمع: جملة تسمعها وتكتبها', say('listen',{one:'جملة تسمعها',two:'جملتان تسمعانهما',few:'جمل تسمعها',many:'جملة تسمعها'}), n2('listen'))}
     ${one('#/read','book','Lesen','نصوص الموقع فقرة فقرة، والترجمة عند الحاجة', say('read',{one:'نص',two:'نصان',few:'نصوص',many:'نصاً'}), n2('read'))}
     ${one('#/write','pen','Schreiben','مهمة، ونموذج جواب، وقائمة تحقق بيدك', say('write',{one:'مهمة',two:'مهمتان',few:'مهام',many:'مهمة'}), n2('write'))}
     ${one('#/speak','mic','Sprechen','جملة تقولها وتسمع نفسك', say('speak',{one:'جملة',two:'جملتان',few:'جمل',many:'جملة'}), n2('speak'))}

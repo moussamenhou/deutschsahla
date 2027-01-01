@@ -158,7 +158,7 @@ export async function trainerIndex() {
           <div class="row-between"><div class="lvl">${LEVEL_AR[lid]}<em>${esc(L.name)}</em></div>
             ${best !== null ? `<span class="tag num">${Math.round(best)}%</span>` : `<span class="chip chip-gold">جديد</span>`}</div>
           <div class="exam-meta">
-            ${parts.map(p => `<span class="chip">${p.nameAr}${p.extra ? ' +' : ''}</span>`).join('')}
+            ${parts.map(p => `<span class="chip">${p.nameAr}${p.extra ? ' + مهمة' : ''}</span>`).join('')}
           </div>
           <div class="lc-foot">
             <span class="tiny">${(()=>{const n=parts.reduce((a,p)=>a+poolOf(p).length,0);const exN=parts.filter(p=>p.extra).length;return grp(n)+' '+arN(n,'question')+(exN?' و'+arN(exN,'task'):'');})()}</span>
