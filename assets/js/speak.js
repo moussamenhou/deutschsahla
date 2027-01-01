@@ -191,7 +191,7 @@ const TIPS=[
   {re:/er$/,t:'-er في الآخر تُنطق «ا» خفيفة (Lehrer، Kinder).'},
   {re:/ng/,t:'ng = «نغ» وحدة بلا g زايدة (singen).'},
   {re:/tion/,t:'-tion = «تسيون» (Information).'},
-  {re:/r/i,t:'r الألمانية تخرج من الحلق، وليست مكسّرة ولا طويلة.'}
+  {re:/r/i,t:'r الألمانية تخرج من الحلق، وليست مكرّرة ولا طويلة.'}
 ];
 export function tipsFor(word){
   const w=String(word||'').toLowerCase();
