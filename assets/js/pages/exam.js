@@ -67,7 +67,7 @@ function introHtml(p){
     if(s&&Array.isArray(s.src)&&s.src.length)h+=`<div class="ex-src" dir="ltr" lang="de">${s.src.map(introBlock).join('')}</div>`;
     else if(s&&s.ar)h+=`<p class="ex-intro-ar">${arRun(s.ar)}</p>`;
   }
-  if(p&&p.minutes)h+=`<p class="ex-intro-meta"><span class="sep" aria-hidden="true">·</span>\u00a0${arNP(p.minutes,'minute')}\u00a0لهذا\u00a0الجزء</p>`;
+  if(p&&p.minutes)h+=`<p class="ex-intro-meta">${arNP(p.minutes,'minute')}\u00a0لهذا\u00a0الجزء</p>`;
   return h+'</div>';
 }
 
