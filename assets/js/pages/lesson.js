@@ -145,13 +145,13 @@ export default async function lessonPage(idIn){
             <div class="body"><div class="de">${esc(d.de)}</div><div class="ar">${esc(d.ar)}</div></div>
             <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
           </div>`).join('')}
-        </div>
-        <div class="dialog-bar">
-          <button class="btn btn-sm btn-navy" id="playDlg">${ICON.play} سمع الحوار كامل</button>
-          <button class="btn btn-sm btn-ghost" data-toggle-ar>خفي الترجمة</button>
-          <a class="btn btn-sm btn-ghost" href="#/listen/dictate">تمرّن على السمع ${ICON.arrow}</a>
-          <a class="btn btn-sm btn-ghost" href="#/speak/lesson/${les.id}">${ICON.mic} تمرّن على النطق</a>
-          <span class="tiny">${les.dialog.length} ${arN(les.dialog.length,'sentence')} · كل جملة بصوتها</span>
+          <div class="dialog-bar">
+            <button class="btn btn-sm btn-navy" id="playDlg">${ICON.play} سمع الحوار كامل</button>
+            <button class="btn btn-sm btn-ghost" data-toggle-ar>خفي الترجمة</button>
+            <a class="btn btn-sm btn-ghost" href="#/listen/dictate">تمرّن على السمع ${ICON.arrow}</a>
+            <a class="btn btn-sm btn-ghost" href="#/speak/lesson/${les.id}">${ICON.mic} تمرّن على النطق</a>
+            <span class="tiny">${les.dialog.length} ${arN(les.dialog.length,'sentence')} · كل جملة بصوتها</span>
+          </div>
         </div>
       </section>
 

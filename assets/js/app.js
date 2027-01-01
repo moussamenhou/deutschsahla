@@ -293,7 +293,20 @@ document.addEventListener('click',async e=>{
   const rev=e.target.closest('.demo-row [data-reveal]');
   if(rev){const row=rev.closest('.demo-row');if(!row)return;row.classList.toggle('open');rev.textContent=row.classList.contains('open')?'إخفاء':'الترجمة';return;}
   const ar=e.target.closest('[data-toggle-ar]');
-  if(ar){const p=ar.closest('.dline')||ar.closest('[data-ar-block]');if(p)p.classList.toggle('show-ar');return;}
+  if(ar){
+    /* The button sits in .dialog-bar, outside every .dline, and the rule that hides a
+       translation is `.dline.show-ar .ar` — so the class has to land on the lines, and
+       the block has to be findable even from a bar that is a sibling of it. Without
+       both, this control exists and does nothing, with no error and no trace. */
+    const box=ar.closest('.dline')||ar.closest('[data-ar-block]')
+      ||(ar.closest('section')||document).querySelector('.dialog[data-ar-block]');
+    if(box){const lines=[...box.querySelectorAll('.dline')];
+      const hide=lines.length?lines.some(d=>d.classList.contains('show-ar')):!box.classList.contains('show-ar');
+      if(lines.length)lines.forEach(d=>d.classList.toggle('show-ar',!hide));
+      else box.classList.toggle('show-ar');
+      if(ar.hasAttribute('data-toggle-ar')&&lines.length)ar.textContent=hide?'أظهر الترجمة':'خفي الترجمة';
+    }
+    return;}
 });
 
 window.addEventListener('scroll',syncScroll,{passive:true});
