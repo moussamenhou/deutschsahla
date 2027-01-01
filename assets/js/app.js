@@ -1,32 +1,68 @@
-
-/* DeutschSahla — router + global behaviour */
+/* DeutschSahla — router + global behaviour.
+   Every page is fetched when its route is opened, never before: the first screen used to
+   carry the whole app (forty-odd modules) before it could paint anything. The map below is
+   the only place that knows which file a route lives in. */
 import {store,applyTheme,toggleTheme,playText,loadAudioManifest,toast,ICON,esc,startClock,noteActivity} from './core.js';
-import home from './pages/home.js';
-import {learnIndex,levelPage} from './pages/learn.js';
-import lessonPage from './pages/lesson.js';
-import {dictPage,dictQuiz} from './pages/study.js';
-import {cardsHub,reviewPage,vocabProgress} from './pages/cards.js';
-import {trainerIndex,trainerLevel,trainerRun,trainerResult} from './pages/trainer.js';
-import {gamesIndex,playPage} from './pages/games.js';
-import {listenIndex,dictatePage,earPage,listenResult} from './pages/listen.js';
-import {storiesShelf,storyPage} from './pages/stories.js';
-import {checkPage} from './pages/check.js';
 import {setLang,getLang,getSite,idLang} from './data.js';
 import {applyMeta} from './meta.js';
-import {examIndex,examRun,examResult} from './pages/exam.js';
-import {progressPage,planPage,placementPage,premiumPage,certPage,sourcesPage} from './pages/me.js';
-import {readShelf,readText} from './pages/read.js';
-import {writeShelf} from './pages/write.js';
-import {morePage} from './pages/more.js';
-import {contactPage} from './pages/contact.js';
 import {syncChannelFloat} from './wafloat.js';
-import {workHub,workAusbildung,workWege,workFirmen,workLeben,workAraa2} from './pages/work.js';
-import {downloadPage} from './pages/download.js';
-import {speakIndex,speakRun,speakLesson} from './pages/speak.js';
-import {watchPage,watchShelf} from './pages/watch.js';
-import translatePage,{mistakesPage} from './pages/translate.js';
-import matchPage from './pages/match.js';
 import {shell} from './ui.js';
+
+const P={
+  home:      ()=>import('./pages/home.js').then(m=>m.default),
+  learnIndex:()=>import('./pages/learn.js').then(m=>m.learnIndex),
+  levelPage: ()=>import('./pages/learn.js').then(m=>m.levelPage),
+  lessonPage:()=>import('./pages/lesson.js').then(m=>m.default),
+  quickPage: ()=>import('./pages/quick.js').then(m=>m.default),
+  restorePage:()=>import('./pages/restore.js').then(m=>m.default),
+  translatePage:()=>import('./pages/translate.js').then(m=>m.default),
+  mistakesPage:()=>import('./pages/translate.js').then(m=>m.mistakesPage),
+  dictQuiz:  ()=>import('./pages/study.js').then(m=>m.dictQuiz),
+  matchPage: ()=>import('./pages/match.js').then(m=>m.default),
+  dictPage:  ()=>import('./pages/study.js').then(m=>m.dictPage),
+  cardsHub:  ()=>import('./pages/cards.js').then(m=>m.cardsHub),
+  reviewPage:()=>import('./pages/cards.js').then(m=>m.reviewPage),
+  vocabProgress:()=>import('./pages/cards.js').then(m=>m.vocabProgress),
+  trainerIndex:()=>import('./pages/trainer.js').then(m=>m.trainerIndex),
+  trainerResult:()=>import('./pages/trainer.js').then(m=>m.trainerResult),
+  trainerRun:()=>import('./pages/trainer.js').then(m=>m.trainerRun),
+  trainerLevel:()=>import('./pages/trainer.js').then(m=>m.trainerLevel),
+  gamesIndex:()=>import('./pages/games.js').then(m=>m.gamesIndex),
+  playPage:  ()=>import('./pages/games.js').then(m=>m.playPage),
+  listenIndex:()=>import('./pages/listen.js').then(m=>m.listenIndex),
+  dictatePage:()=>import('./pages/listen.js').then(m=>m.dictatePage),
+  earPage:   ()=>import('./pages/listen.js').then(m=>m.earPage),
+  listenResult:()=>import('./pages/listen.js').then(m=>m.listenResult),
+  readShelf: ()=>import('./pages/read.js').then(m=>m.readShelf),
+  readText:  ()=>import('./pages/read.js').then(m=>m.readText),
+  writeShelf:()=>import('./pages/write.js').then(m=>m.writeShelf),
+  morePage:  ()=>import('./pages/more.js').then(m=>m.morePage),
+  contactPage:()=>import('./pages/contact.js').then(m=>m.contactPage),
+  downloadPage:()=>import('./pages/download.js').then(m=>m.downloadPage),
+  storiesShelf:()=>import('./pages/stories.js').then(m=>m.storiesShelf),
+  storyPage: ()=>import('./pages/stories.js').then(m=>m.storyPage),
+  watchShelf:()=>import('./pages/watch.js').then(m=>m.watchShelf),
+  watchPage: ()=>import('./pages/watch.js').then(m=>m.watchPage),
+  checkPage: ()=>import('./pages/check.js').then(m=>m.checkPage),
+  examIndex: ()=>import('./pages/exam.js').then(m=>m.examIndex),
+  examResult:()=>import('./pages/exam.js').then(m=>m.examResult),
+  examRun:   ()=>import('./pages/exam.js').then(m=>m.examRun),
+  workHub:   ()=>import('./pages/work.js').then(m=>m.workHub),
+  workAusbildung:()=>import('./pages/work.js').then(m=>m.workAusbildung),
+  workWege:  ()=>import('./pages/work.js').then(m=>m.workWege),
+  workFirmen:()=>import('./pages/work.js').then(m=>m.workFirmen),
+  workLeben: ()=>import('./pages/work.js').then(m=>m.workLeben),
+  workAraa2: ()=>import('./pages/work.js').then(m=>m.workAraa2),
+  progressPage:()=>import('./pages/me.js').then(m=>m.progressPage),
+  speakIndex:()=>import('./pages/speak.js').then(m=>m.speakIndex),
+  speakRun:  ()=>import('./pages/speak.js').then(m=>m.speakRun),
+  speakLesson:()=>import('./pages/speak.js').then(m=>m.speakLesson),
+  planPage:  ()=>import('./pages/me.js').then(m=>m.planPage),
+  placementPage:()=>import('./pages/me.js').then(m=>m.placementPage),
+  premiumPage:()=>import('./pages/me.js').then(m=>m.premiumPage),
+  certPage:  ()=>import('./pages/me.js').then(m=>m.certPage),
+  sourcesPage:()=>import('./pages/me.js').then(m=>m.sourcesPage)
+};
 
 /* a shell cached before the three-site split boots without ALMANITI_SITE and then
    runs today's assets underneath yesterday's document. Under /almaniti/ that is a
@@ -75,57 +111,59 @@ const notFound=()=>shell(`<div class="page page-narrow">
 </div>`,{active:''});
 
 const routes=[
-  [/^\/?$/,home],
-  [/^\/learn\/?$/,learnIndex],
-  [/^\/learn\/([a-z0-9-]+)\/?$/,levelPage],
-  [/^\/lesson\/([a-z0-9-]+)\/?$/,lessonPage],
-  [/^\/translate\/([a-z0-9-]+)\/?$/,translatePage],
-  [/^\/mistakes\/?$/,mistakesPage],
-  [/^\/dict\/quiz\/?$/,dictQuiz],
-  [/^\/match\/?$/,matchPage],
-  [/^\/dict\/?$/,dictPage],
-  [/^\/cards\/?$/,cardsHub],
-  [/^\/cards\/review\/?$/,reviewPage],
-  [/^\/cards\/progress\/?$/,vocabProgress],
-  [/^\/trainer\/?$/,trainerIndex],
-  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/result\/?$/,trainerResult],
-  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/?$/,trainerRun],
-  [/^\/trainer\/([a-z0-9]+)\/?$/,trainerLevel],
-  [/^\/play\/?$/,gamesIndex],
-  [/^\/play\/([a-z]+)\/?$/,playPage],
-  [/^\/listen\/?$/,listenIndex],
-  [/^\/listen\/dictate\/?$/,dictatePage],
-  [/^\/listen\/ear\/?$/,earPage],
-  [/^\/listen\/result\/?$/,listenResult],
-  [/^\/read\/?$/,readShelf],
-  [/^\/read\/([a-z0-9-]+)\/?$/,readText],
-  [/^\/write\/?$/,writeShelf],
-  [/^\/more\/?$/,morePage],
-  [/^\/contact\/?$/,contactPage],
-  [/^\/download\/?$/,downloadPage],
-  [/^\/stories\/?$/,storiesShelf],
-  [/^\/stories\/([a-z0-9-]+)\/?$/,storyPage],
-  [/^\/watch\/?$/,watchShelf],
-  [/^\/watch\/([a-z0-9-]+)\/?$/,watchPage],
-  [/^\/check\/?$/,checkPage],
-  [/^\/exam\/?$/,examIndex],
-  [/^\/exam\/([a-z0-9-]+)\/result\/?$/,examResult],
-  [/^\/exam\/([a-z0-9-]+)\/?$/,examRun],
-  [/^\/work\/?$/,workHub],
-  [/^\/work\/ausbildung\/?$/,workAusbildung],
-  [/^\/work\/wege\/?$/,workWege],
-  [/^\/work\/firmen\/?$/,workFirmen],
-  [/^\/work\/leben\/?$/,workLeben],
-  [/^\/work\/araa2\/?$/,workAraa2],
-  [/^\/me\/?$/,progressPage],
-  [/^\/speak\/?$/,speakIndex],
-  [/^\/speak\/run\/?$/,speakRun],
-  [/^\/speak\/lesson\/([a-z0-9-]+)\/?$/,speakLesson],
-  [/^\/plan\/?$/,planPage],
-  [/^\/placement\/?$/,placementPage],
-  [/^\/premium\/?$/,premiumPage],
-  [/^\/cert\/([a-z0-9]+)\/?$/,certPage],
-  [/^\/sources\/?$/,sourcesPage]
+  [/^\/?$/,'home'],
+  [/^\/learn\/?$/,'learnIndex'],
+  [/^\/learn\/([a-z0-9-]+)\/?$/,'levelPage'],
+  [/^\/lesson\/([a-z0-9-]+)\/?$/,'lessonPage'],
+  [/^\/quick\/([a-z0-9-]+)\/?$/,'quickPage'],
+  [/^\/restore\/([A-Za-z0-9_-]+)\/?$/,'restorePage'],
+  [/^\/translate\/([a-z0-9-]+)\/?$/,'translatePage'],
+  [/^\/mistakes\/?$/,'mistakesPage'],
+  [/^\/dict\/quiz\/?$/,'dictQuiz'],
+  [/^\/match\/?$/,'matchPage'],
+  [/^\/dict\/?$/,'dictPage'],
+  [/^\/cards\/?$/,'cardsHub'],
+  [/^\/cards\/review\/?$/,'reviewPage'],
+  [/^\/cards\/progress\/?$/,'vocabProgress'],
+  [/^\/trainer\/?$/,'trainerIndex'],
+  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/result\/?$/,'trainerResult'],
+  [/^\/trainer\/([a-z0-9]+)\/([a-z0-9-]+)\/?$/,'trainerRun'],
+  [/^\/trainer\/([a-z0-9]+)\/?$/,'trainerLevel'],
+  [/^\/play\/?$/,'gamesIndex'],
+  [/^\/play\/([a-z]+)\/?$/,'playPage'],
+  [/^\/listen\/?$/,'listenIndex'],
+  [/^\/listen\/dictate\/?$/,'dictatePage'],
+  [/^\/listen\/ear\/?$/,'earPage'],
+  [/^\/listen\/result\/?$/,'listenResult'],
+  [/^\/read\/?$/,'readShelf'],
+  [/^\/read\/([a-z0-9-]+)\/?$/,'readText'],
+  [/^\/write\/?$/,'writeShelf'],
+  [/^\/more\/?$/,'morePage'],
+  [/^\/contact\/?$/,'contactPage'],
+  [/^\/download\/?$/,'downloadPage'],
+  [/^\/stories\/?$/,'storiesShelf'],
+  [/^\/stories\/([a-z0-9-]+)\/?$/,'storyPage'],
+  [/^\/watch\/?$/,'watchShelf'],
+  [/^\/watch\/([a-z0-9-]+)\/?$/,'watchPage'],
+  [/^\/check\/?$/,'checkPage'],
+  [/^\/exam\/?$/,'examIndex'],
+  [/^\/exam\/([a-z0-9-]+)\/result\/?$/,'examResult'],
+  [/^\/exam\/([a-z0-9-]+)\/?$/,'examRun'],
+  [/^\/work\/?$/,'workHub'],
+  [/^\/work\/ausbildung\/?$/,'workAusbildung'],
+  [/^\/work\/wege\/?$/,'workWege'],
+  [/^\/work\/firmen\/?$/,'workFirmen'],
+  [/^\/work\/leben\/?$/,'workLeben'],
+  [/^\/work\/araa2\/?$/,'workAraa2'],
+  [/^\/me\/?$/,'progressPage'],
+  [/^\/speak\/?$/,'speakIndex'],
+  [/^\/speak\/run\/?$/,'speakRun'],
+  [/^\/speak\/lesson\/([a-z0-9-]+)\/?$/,'speakLesson'],
+  [/^\/plan\/?$/,'planPage'],
+  [/^\/placement\/?$/,'placementPage'],
+  [/^\/premium\/?$/,'premiumPage'],
+  [/^\/cert\/([a-z0-9]+)\/?$/,'certPage'],
+  [/^\/sources\/?$/,'sourcesPage']
 ];
 
 let currentCleanup=null;
@@ -189,13 +227,15 @@ export async function render(){
      has to say what the site is before it shows a dashboard of zeroes */
   let landingIntro=false;
   if(getLang()!=='de'&&path==='/'){path='/learn';landingIntro=true;}
-  let page=null,params=[];
-  for(const [re,fn] of routes){const m=path.match(re);if(m){page=fn;params=m.slice(1);break;}}
-  if(!page){page=notFound;params=[];}
-  else if(landingIntro&&page===learnIndex)params=['home'];
+  let pageName=null,params=[];
+  for(const [re,name] of routes){const m=path.match(re);if(m){pageName=name;params=m.slice(1);break;}}
+  if(!pageName){pageName='notFound';params=[];}
+  else if(landingIntro&&pageName==='learnIndex')params=['home'];
   try{
     if(currentCleanup){try{currentCleanup()}catch(e){} currentCleanup=null;}
     window.scrollTo({top:0,behavior:'instant'});
+    /* the page's own module, fetched now */
+    const page=pageName==='notFound'?notFound:await P[pageName]();
     const out=await page(...params);
     const html=typeof out==='string'?out:out.html;
     app.innerHTML=html;
@@ -246,8 +286,12 @@ document.addEventListener('click',async e=>{
   if(lg){e.preventDefault();setLang(lg.dataset.lang);if(location.hash==='#/learn'||location.hash==='#/'){render();}else{location.hash='#/learn';}return;}
   const th=e.target.closest('[data-theme-toggle]');
   if(th){toggleTheme();render();return;}
-  const rev=e.target.closest('[data-reveal]');
-  if(rev){const row=rev.closest('.demo-row');row.classList.toggle('open');rev.textContent=row.classList.contains('open')?'إخفاء':'الترجمة';return;}
+  /* scoped to the home page's demo rows on purpose: a bare [data-reveal] on the document
+     catches every future control that happens to use the same name, and one of them
+     (the «أرني الجواب» button in a lesson) threw on every press because it has no
+     .demo-row above it. Ask for the row first, then the button inside it. */
+  const rev=e.target.closest('.demo-row [data-reveal]');
+  if(rev){const row=rev.closest('.demo-row');if(!row)return;row.classList.toggle('open');rev.textContent=row.classList.contains('open')?'إخفاء':'الترجمة';return;}
   const ar=e.target.closest('[data-toggle-ar]');
   if(ar){const p=ar.closest('.dline')||ar.closest('[data-ar-block]');if(p)p.classList.toggle('show-ar');return;}
 });
@@ -256,6 +300,10 @@ window.addEventListener('scroll',syncScroll,{passive:true});
 window.addEventListener('hashchange',render);
 loadAudioManifest();
 render();
+/* the use counters: after the first screen is on the glass, never in front of it, and
+   never a hard dependency of the app shell — a counter is not worth breaking a cold
+   offline start over, so it is fetched when it is needed and its absence is silent */
+import('./metrics.js').then(m=>m.opened()).catch(()=>{});
 
 /* an entrance animation that never starts leaves the page at opacity 0, and the
    learner sees a blank page with the right title. Nothing may stay invisible. */

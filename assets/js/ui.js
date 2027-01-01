@@ -68,6 +68,10 @@ const tabs=()=>{const l=getLang();
   return TABS;};
 export function topbar(active){
   const s=store.s,r=rank();
+  /* the day's minutes against the goal the learner chose in the sixty-second start:
+     a number that means something, instead of a bare count */
+  const dnow=store.s.days[todayStr()]||{};
+  const mins=Math.floor(dnow.m||0),goal=(s.profile&&s.profile.minutes)||20;
   const dark=s.theme==='dark';
   return `<header class="topbar"><div class="topbar-in">
     <a href="#/" class="brand" aria-label="DeutschSahla">
@@ -78,6 +82,7 @@ export function topbar(active){
     <div class="topbar-actions">
       <span class="hud hud-gold" title="نقاطك"><b data-xp>${s.xp}</b> XP</span>
       ${s.streak.count?`<span class="hud" title="أيام متتالية">${ICON.flame}<b>${s.streak.count}</b></span>`:''}
+      <span class="hud hud-goal" title="دقائق اليوم من هدفك"><span class="hud-goal-n" dir="ltr"><b>${mins}</b>/<span data-goal-num>${goal}</span></span><span class="hud-lbl">اليوم</span></span>
       <button class="icon-btn" data-theme-toggle aria-label="${dark?'الوضع النهاري':'الوضع الليلي'}" aria-pressed="${dark}">${dark?ICON.sun:ICON.moon}</button>
     </div>
   </div></header>`;

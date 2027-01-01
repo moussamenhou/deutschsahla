@@ -1,6 +1,7 @@
 import {ICON,esc,mix,store,toast,addXp,todayStr,checkBadges, arN, arNP} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
+import {count} from '../metrics.js';
 
 const PART_AR={hoeren:'السمع',lesen:'القراءة',sprachbausteine:'القواعد والمفردات',schreiben:'الكتابة',sprechen:'المحادثة',
   hoerverstehen:'السمع',leseverstehen:'القراءة',
@@ -184,6 +185,8 @@ function mountExam(el,ex,run){
       <button class="btn btn-primary" id="startExam">ابدأ الآن</button></div>`;
     let cleanup=()=>{};
     stage0.querySelector('#startExam').addEventListener('click',()=>{
+      /* a paper counts as sat when the clock starts, not when it is opened */
+      count('exam');
       saveRun(ex.id,{answers:{},endsAt:Date.now()+ex.duration*60000,partEnds:{},locked:[],startedAt:Date.now(),seenAt:Date.now()});
       cleanup=mountExam(el,ex,loadRun(ex.id));
     });
@@ -266,6 +269,7 @@ function mountExam(el,ex,run){
   el.querySelector('#submit').addEventListener('click',()=>{
     const un=totalQ-answeredCount();
     if(un>0&&!confirm(`بقي ${un} ${arN(un,'question')} بلا جواب. هل تريد التسليم؟`))return;
+    count('exam_done');
     finish(ex,answers,[...locked],partEnds);
   });
   const lockPart=i=>{

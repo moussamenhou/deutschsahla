@@ -1,19 +1,7 @@
 import {ICON,esc,mix,store,toast, arN, arNP} from '../core.js';
 import * as D from '../data.js';
 import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
-
-function levelDone(level,modules){
-  const want=Array.isArray(level)?level:[level];
-  const ids=modules.filter(m=>want.includes(m.level)&&m.status==='ready').flatMap(m=>m.lessons.map(l=>l.id));
-  const done=ids.filter(id=>store.s.lessons[id]).length;
-  return {done,total:ids.length};
-}
-export function nextLesson(course){
-  const ready=course.modules.filter(m=>m.status==='ready');
-  for(const m of ready)for(const l of m.lessons)if(!store.s.lessons[l.id])return {module:m,lesson:l};
-  const m=ready[ready.length-1];
-  return {module:m,lesson:m.lessons[m.lessons.length-1]};
-}
+import {levelDone,nextLesson} from '../progress.js';
 
 export async function learnIndex(landing){
   const [c,st]=await Promise.all([D.course(),D.statsFile().catch(()=>null)]);
@@ -90,6 +78,12 @@ export async function levelPage(level){
   const mods=c.modules.filter(m=>m.level===level);
   const d=levelDone(level,c.modules);
   const pct=d.total?Math.round(d.done/d.total*100):0;
+  /* the lesson list sits below the four skill cards, so the level page hands the reader
+     the next lesson to open before it asks them to choose a skill */
+  const lvMods=mods.filter(m=>m.status==='ready');
+  let lvNext=null;
+  for(const m of lvMods){const l=m.lessons.find(l=>!store.s.lessons[l.id]);if(l){lvNext={m,l};break;}}
+  if(!lvNext&&lvMods.length){const m=lvMods[0];lvNext={m,l:m.lessons[0]};}
   const html=shell(`
   <div class="page">
     <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><span>${lv.name}</span></div>
@@ -102,6 +96,10 @@ export async function levelPage(level){
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
     </div>
+    ${lvNext?`<div class="lv-start">
+      <a class="btn btn-primary" href="#/lesson/${lvNext.l.id}">${d.done?'واصل':'ابدأ'} — ${esc(lvNext.l.title)} ${ICON.arrow}</a>
+      <span class="tiny">${d.done?`${d.done} من ${d.total} درس مكتمل`:`أول درس في ${lv.name} · ${arNP(lvNext.l.minutes,'minute')}`}</span>
+    </div>`:''}
     <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>
     ${skillCards({skills,level:lv.name,byLevel:(st&&st.byLevel)||null})}
     ${lv.status!=='ready'?`<div class="soon-box" style="margin-bottom:var(--sp-5)">

@@ -1,6 +1,6 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
   minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP} from '../core.js';
-import {nextLesson} from './learn.js';
+import {nextLesson} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
@@ -348,11 +348,18 @@ function renderPlan(plan,lessons){
 }
 
 export async function placementPage(){
-  const data=await D.placement();
+  const [data,c]=await Promise.all([D.placement(),D.course()]);
   const qs=data.questions;
+  /* someone who has never learned German should not have to guess through 34 questions to
+     reach lesson one: the door out is here, named, and it opens the first lesson */
+  const fresh=nextLesson(c).lesson.id;
   const html=shell(`<div class="page page-narrow">
     <div class="page-head"><div class="kicker">اختبار تحديد المستوى</div><h1 class="h2">${qs.length} ${arN(qs.length,'question')}، ${esc(data.range||'من A1 حتى B2')}</h1>
-      <p class="lead" style="margin:0">أجب بحسب ما تفهم. لا وقت محدد ولا غش: النتيجة تُظهر لك من أين تبدأ.</p></div>
+      <p class="lead" style="margin:0">أجب بحسب ما تفهم. لا وقت محدد ولا غش: النتيجة تُظهر لك من أين تبدأ.</p>
+      <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:var(--sp-4)">
+        <a class="btn btn-ghost" href="#/lesson/${esc(fresh)}">جديد تماماً — ابدأ من الدرس الأول</a>
+        <span class="tiny" style="align-self:center">ما محتاجش تجاوب على ${qs.length} سؤال باش تبدا.</span>
+      </div></div>
     <div class="bar" style="margin-bottom:var(--sp-5)"><i id="pbar" style="width:0%"></i></div>
     <div id="stage"></div>
   </div>`,{active:'me'});
