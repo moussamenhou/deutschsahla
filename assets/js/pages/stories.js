@@ -14,6 +14,11 @@ const isNew=f=>{const a=f&&f.added;return !!a&&(Date.now()-Date.parse(a+'T00:00:
 
 async function hasAudio(){try{const m=await loadAudioManifest();return t=>!!m[t];}catch(e){return ()=>false;}}
 
+/* the first sentence of the German, for the tile: the cover carries the art now, so the
+   words are the page's job and they get the floor size like every other target-language line */
+const firstLine=s=>{const t=String(s||'').replace(/\s+/g,' ').trim();
+  const m=t.match(/^.{12,120}?[.!?](\s|$)/); return (m?m[0]:t.slice(0,110)).trim();};
+
 export async function storiesShelf(){
   const d=await D.stories();
   const films=d.films||[];
@@ -36,6 +41,7 @@ export async function storiesShelf(){
         <span class="story-scrim">
           <b>${esc(f.title_ar)}</b>
           <i class="lat">${esc(f.title_de)}</i>
+          <span class="story-ex">${esc(firstLine(f.transcript_de))}</span>
           <em>${film?mmss(f.duration_s):'قراءة · '+wc(f.transcript_de)+' كلمة'}</em>
         </span>
       </a>`;}).join('')}

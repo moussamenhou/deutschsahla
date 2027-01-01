@@ -629,6 +629,9 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .story-scrim b{color:#F7F4EC;font-family:var(--f-disp);font-size:.9rem;line-height:1.35}
 .story-scrim i{color:rgba(247,244,236,.92);font-style:normal;font-size:var(--fs-floor);font-family:var(--f-lat)}
 .story-scrim em{color:var(--gold-2);font-style:normal;font-size:.66rem;font-family:var(--f-lat)}
+.story-scrim .story-ex{color:rgba(247,244,236,.86);font-size:var(--fs-floor);line-height:1.45;
+  font-family:var(--f-lat);direction:ltr;text-align:start;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden;margin:.15rem 0 .1rem}
 .story-video{width:100%;aspect-ratio:9/16;max-height:74vh;border-radius:var(--r-lg);background:var(--navy-950);display:block;margin:0 auto;object-fit:contain}
 .story-beat{margin:0 0 .7rem;display:flex;flex-direction:column;gap:.15rem}
 .story-beat span{font-size:.9rem;line-height:1.75}
