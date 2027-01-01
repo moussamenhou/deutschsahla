@@ -135,3 +135,24 @@ from the run's own answers.
 The result screen puts that list first, under «فين غلطتي», before the per-part breakdown;
 the full question-by-question review stays folded below it. `examHistory` keeps the scores
 of earlier runs and deliberately carries no review, so history stays small.
+
+## Where the right answer sits
+
+A paper where the correct option is always first is not a paper: it measures the habit of
+tapping the top button. All six papers were reordered so the correct answer is spread flat
+across the options — for four-option items a quarter each, for three-option items a third
+each — with the sequence shuffled so it carries no pattern either.
+
+The items that keep a fixed option order are the ones where the order is the format:
+`richtig / falsch` and `richtig / falsch / nicht im Text`. Their order is conventional and
+a learner expects it, so the balance there comes from the statements, not the positions
+(about half of them are false). A true/false item gives a coin-flipper 50% of itself, which
+is why every paper's «tap the first option» score still sits near 40%: that is the format,
+not a leftover bias.
+
+**If a paper is ever reordered again, the stored attempts stop lining up.** An attempt kept
+in a browser holds `chosen` as an option index per item; after a reorder the same index
+means a different option, so an old review would show the wrong mistake. Nothing is
+published, nobody has an account, and no attempt exists outside the browsers that made
+them — so this was safe to do once. Do not reorder again once attempts are in the wild;
+change the paper's id instead.
