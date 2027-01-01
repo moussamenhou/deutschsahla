@@ -24,7 +24,7 @@
      "ar": "الخصم",
      "pl": "die Abbuchungen",
      "ex": "Die Abbuchung war doppelt.",
-     "exAr": "الخصم تدار مرتين."
+     "exAr": "كان الخصم مزدوجاً."
     },
     {
      "de": "der Dauerauftrag",
@@ -342,11 +342,11 @@
     "examples": [
      {
       "de": "Während der Umstellung wurde der alte Tarif doppelt berechnet.",
-      "ar": "خلال التغيير تحسب العرض القديم مرتين."
+      "ar": "خلال التغيير حُسب العرض القديم مرتين."
      },
      {
       "de": "Seitdem ich die App habe, bezahle ich alles digital.",
-      "ar": "منذ أن عندي التطبيق، أدفع كل شيء رقمياً."
+      "ar": "منذ أن صار عندي التطبيق، أدفع كل شيء رقمياً."
      }
     ]
    },

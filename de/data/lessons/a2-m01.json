@@ -116,7 +116,7 @@
     {
      "who": "Samira",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Stelle noch frei?",
-     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الوظيفة لا تزال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الوظيفة لا تزال شاغرة؟"
     },
     {
      "who": "Herr Klein",
@@ -264,7 +264,7 @@
      "ar": "الشركة",
      "pl": "die Firmen",
      "ex": "Die Firma hat vierzig Mitarbeiter.",
-     "exAr": "الشركة عندها ربعين عامل."
+     "exAr": "الشركة فيها أربعون موظفاً."
     },
     {
      "de": "die Aufgabe",

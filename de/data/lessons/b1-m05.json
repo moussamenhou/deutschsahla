@@ -262,14 +262,14 @@
      "ar": "الربط (القطار الموالي)",
      "pl": "die Anschlüsse",
      "ex": "Ich habe den Anschluss verpasst.",
-     "exAr": "فاتتني القطارة الموالية."
+     "exAr": "فاتني القطار الموصل."
     },
     {
      "de": "die Reklamation",
      "ar": "الشكوى (من خدمة)",
      "pl": "die Reklamationen",
      "ex": "Ich habe eine Reklamation wegen des Hotels.",
-     "exAr": "عندي شكاية على الأوتيل."
+     "exAr": "عندي شكوى بشأن الفندق."
     },
     {
      "de": "verloren gehen",

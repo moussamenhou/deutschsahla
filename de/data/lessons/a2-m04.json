@@ -52,7 +52,7 @@
      "ar": "المبيت (ليلة في الفندق)",
      "pl": "die Übernachtungen",
      "ex": "Eine Übernachtung kostet achtzig Euro.",
-     "exAr": "ليلة وحدة بتمنية وتمانين يورو."
+     "exAr": "الليلة الواحدة بثمانين يورو."
     },
     {
      "de": "der Koffer",
@@ -319,14 +319,14 @@
      "ar": "الإعلان (في المحطة/القطار)",
      "pl": "die Durchsagen",
      "ex": "Die Durchsage war sehr laut.",
-     "exAr": "كان الإعلان عالياً جداً."
+     "exAr": "كان الإعلان الصوتي عالياً جداً."
     },
     {
      "de": "verpassen",
      "ar": "يفوت",
      "pl": "",
      "ex": "Ich habe den Zug verpasst.",
-     "exAr": "فوّت على القطار."
+     "exAr": "فاتني القطار."
     },
     {
      "de": "der Bahnsteig",
@@ -406,7 +406,7 @@
     {
      "who": "Youssef",
      "de": "Entschuldigung, die Durchsage war zu schnell. Hat der Zug nach Köln Verspätung?",
-     "ar": "عذراً، كان الإعلان سريعاً جداً. هل القطار إلى كولونيا متأخر؟"
+     "ar": "عذراً، كان الإعلان الصوتي سريعاً جداً. هل القطار إلى كولونيا متأخر؟"
     },
     {
      "who": "Frau Krüger",

@@ -66,7 +66,7 @@
      "ar": "بعد ذلك",
      "pl": "",
      "ex": "Danach sind wir nach Hause gefahren.",
-     "exAr": "من بعد مشينا للدار."
+     "exAr": "بعد ذلك ذهبنا إلى البيت."
     },
     {
      "de": "die Woche",
@@ -187,7 +187,7 @@
     {
      "who": "Youssef",
      "de": "Nein, ich bin früh aufgestanden. Ich habe für die Prüfung gelernt.",
-     "ar": "لا، استيقظت مبكراً. قرأت للامتحان."
+     "ar": "لا، استيقظت مبكراً. درست للامتحان."
     }
    ],
    "exercises": [
@@ -421,7 +421,7 @@
     {
      "who": "Youssef",
      "de": "Ich war zehn Jahre alt, als wir in ein Dorf gezogen sind. Es war sehr ruhig.",
-     "ar": "كان عمري عشر سنوات عندما انتقلنا إلى قرية. كان هادئاً جداً."
+     "ar": "كان عمري عشر سنوات عندما انتقلنا إلى قرية. كانت هادئة جداً."
     },
     {
      "who": "Samira",

@@ -45,7 +45,7 @@
      "ar": "الجهاز",
      "pl": "die Geräte",
      "ex": "Das Gerät ist zwei Jahre alt.",
-     "exAr": "الجهاز لديه عامين."
+     "exAr": "الجهاز عمره عامان."
     },
     {
      "de": "herunterladen",
@@ -264,14 +264,14 @@
      "ar": "الإعلان",
      "pl": "die Werbungen",
      "ex": "Im Internet gibt es zu viel Werbung.",
-     "exAr": "على الإنترنت يوجد إعلان كثير."
+     "exAr": "على الإنترنت توجد إعلانات أكثر من اللازم."
     },
     {
      "de": "veröffentlichen",
      "ar": "ينشر",
      "pl": "",
      "ex": "Der Artikel wurde gestern veröffentlicht.",
-     "exAr": "المقال تنشر أمس."
+     "exAr": "نُشر المقال أمس."
     },
     {
      "de": "die Sicherheit",

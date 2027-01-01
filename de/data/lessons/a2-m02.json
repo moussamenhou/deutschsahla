@@ -24,7 +24,7 @@
      "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete ist 780 Euro warm.",
-     "exAr": "الإيجار 780 يورو بالعربون."
+     "exAr": "الإيجار 780 يورو شامل المصاريف."
     },
     {
      "de": "die Nebenkosten",
@@ -157,12 +157,12 @@
     {
      "who": "Samira",
      "de": "Guten Tag, ich rufe wegen der Wohnung an. Ist sie noch frei?",
-     "ar": "يوم سعيد، أتصل بخصوص الشقة. لا تزال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الشقة. لا تزال شاغرة؟"
     },
     {
      "who": "Herr Roth",
      "de": "Ja, die Wohnung ist noch frei. Sie ist im zweiten Stock.",
-     "ar": "نعم، الشقة لا تزال خاوية. موجودة في الطابق الثاني."
+     "ar": "نعم، الشقة لا تزال شاغرة. موجودة في الطابق الثاني."
     },
     {
      "who": "Samira",
@@ -172,7 +172,7 @@
     {
      "who": "Herr Roth",
      "de": "Achthundert Euro warm. Die Kaution ist zwei Monatsmieten.",
-     "ar": "ثمانمئة يورو بالعربون. الضمان شهران."
+     "ar": "ثمانمئة يورو شامل المصاريف. الضمان إيجار شهرين."
     },
     {
      "who": "Samira",
@@ -298,7 +298,7 @@
      "ar": "الإلغاء (فسخ العقد)",
      "pl": "die Kündigungen",
      "ex": "Die Kündigung muss schriftlich sein.",
-     "exAr": "يجب أن يكون الإلغاء مكتوباً."
+     "exAr": "يجب أن يكون إشعار الإنهاء مكتوباً."
     },
     {
      "de": "der Nachbar",

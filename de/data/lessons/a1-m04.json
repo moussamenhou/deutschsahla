@@ -112,12 +112,12 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
-     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الشقة لا تزال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. الشقة لا تزال شاغرة؟"
     },
     {
      "who": "Vermieter",
      "de": "Ja, die Wohnung ist frei. Sie hat 45 Quadratmeter.",
-     "ar": "نعم، الشقة خاوية. فيها 45 متراً مربعاً."
+     "ar": "نعم، الشقة شاغرة. فيها 45 متراً مربعاً."
     },
     {
      "who": "Youssef",
@@ -162,12 +162,12 @@
      "type": "mcq",
      "q": "„Die Wohnung ist frei“ =",
      "opts": [
-      "الشقة خاوية",
+      "الشقة شاغرة",
       "الشقة مبنية",
       "الشقة مفرشة"
      ],
      "a": 0,
-     "why": "frei = خاوية/متاحة."
+     "why": "frei = شاغرة/متاحة."
     },
     {
      "type": "fill",
@@ -281,7 +281,7 @@
      "ar": "بهدوء",
      "pl": "",
      "ex": "Bitte seid leise nach 22 Uhr.",
-     "exAr": "عافاكم هدو بعد 22."
+     "exAr": "كونوا هادئين بعد الساعة 22 من فضلك."
     },
     {
      "de": "helfen",
@@ -334,7 +334,7 @@
     "examples": [
      {
       "de": "Machen Sie die Musik bitte leiser.",
-      "ar": "عافاكم نقصو من الصوت."
+      "ar": "اخفض صوت الموسيقى من فضلك."
      },
      {
       "de": "Komm bitte rein!",
@@ -371,7 +371,7 @@
     {
      "who": "Nachbarin",
      "de": "Im Hof. Und bitte: die Musik nach 22 Uhr nicht so laut.",
-     "ar": "في الفناء. ومن فضلك: الموسيقى بعد 22 ليست عالية."
+     "ar": "في الفناء. ومن فضلك: لا تجعل الموسيقى عالية بعد الساعة 22."
     }
    ],
    "exercises": [

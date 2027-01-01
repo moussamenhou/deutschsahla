@@ -109,7 +109,7 @@
      },
      {
       "de": "Wenn ich genug Erfahrung hätte, würde ich mein eigenes Geschäft eröffnen.",
-      "ar": "لو كانت عندي الخبرة الكافية، لكنت سأفتح مشروعاً خاصاً بي."
+      "ar": "لو كانت عندي الخبرة الكافية، لكنت فتحت مشروعاً خاصاً بي."
      }
     ]
    },
@@ -127,7 +127,7 @@
     {
      "who": "Salma",
      "de": "Und wenn es nicht klappt?",
-     "ar": "وإلا ما مشاتش؟"
+     "ar": "وإذا لم تنجح؟"
     },
     {
      "who": "Youssef",
@@ -142,7 +142,7 @@
     {
      "who": "Youssef",
      "de": "Wenn ich genug Erfahrung hätte, würde ich mein eigenes kleines Geschäft eröffnen.",
-     "ar": "لو كانت عندي الخبرة الكافية، لكنت سأفتح مشروعاً صغيراً خاصاً بي."
+     "ar": "لو كانت عندي الخبرة الكافية، لكنت فتحت مشروعاً صغيراً خاصاً بي."
     }
    ],
    "exercises": [
@@ -269,7 +269,7 @@
      "ar": "النص المقروء",
      "pl": "die Lesetexte",
      "ex": "Lies den Lesetext zuerst, dann die Aufgaben.",
-     "exAr": "اقرا النص الأول، من بعد الأسئلة."
+     "exAr": "اقرأ النص أولاً، ثم الأسئلة."
     },
     {
      "de": "der Lösungsschlüssel",

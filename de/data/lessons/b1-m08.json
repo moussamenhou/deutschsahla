@@ -104,7 +104,7 @@
      },
      {
       "de": "Der Antrag kann online gestellt werden.",
-      "ar": "الطلب يمكن يتقدم أونلاين."
+      "ar": "يمكن تقديم الطلب عبر الإنترنت."
      }
     ]
    },
@@ -333,7 +333,7 @@
     "examples": [
      {
       "de": "Wegen des Straßenfests ist die Hauptstraße gesperrt.",
-      "ar": "بسبب عيد في الزقاق، الطريق الرئيسية مسدودة."
+      "ar": "بسبب مهرجان الشارع، الطريق الرئيسي مغلق."
      },
      {
       "de": "Trotz des Regens kommen viele Leute.",

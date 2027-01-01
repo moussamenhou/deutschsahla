@@ -522,7 +522,7 @@
      "ar": "المطلب",
      "pl": "die Forderungen",
      "ex": "Die Forderung der Mieter ist klar: bezahlbare Wohnungen.",
-     "exAr": "مطلب السكان واضح: شقق بالثمن."
+     "exAr": "مطلب المستأجرين واضح: شقق بأسعار معقولة."
     },
     {
      "de": "der Kompromiss",
@@ -635,7 +635,7 @@
     {
      "who": "Gegenseite",
      "de": "Eine solche Maßnahme würde den Wohnungsbau bremsen.",
-     "ar": "إجراء مثل هذا سيوقف البناء."
+     "ar": "إجراء مثل هذا سيُبطئ بناء المساكن."
     },
     {
      "who": "Youssef",

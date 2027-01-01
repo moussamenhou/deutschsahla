@@ -24,7 +24,7 @@
      "ar": "الجزء",
      "pl": "die Teile",
      "ex": "Teil zwei ist schwieriger.",
-     "exAr": "الجزء التاني صعب أكثر."
+     "exAr": "الجزء الثاني أصعب."
     },
     {
      "de": "die Lösung",
@@ -38,7 +38,7 @@
      "ar": "المثال",
      "pl": "die Beispiele",
      "ex": "Lesen Sie zuerst das Beispiel.",
-     "exAr": "قرا المثال أولاً."
+     "exAr": "اقرأ المثال أولاً."
     },
     {
      "de": "ankreuzen",
@@ -321,7 +321,7 @@
      "ar": "الجملة",
      "pl": "die Sätze",
      "ex": "Schreib einen kurzen Satz.",
-     "exAr": "كتب جملة قصيرة."
+     "exAr": "اكتب جملة قصيرة."
     },
     {
      "de": "verbinden",
@@ -335,7 +335,7 @@
      "ar": "الكلمة",
      "pl": "die Wörter",
      "ex": "Schreiben Sie circa vierzig Wörter.",
-     "exAr": "كتب تقريباً ربعين كلمة."
+     "exAr": "اكتب تقريباً أربعين كلمة."
     },
     {
      "de": "das Buch",
@@ -405,7 +405,7 @@
     },
     {
      "who": "Youssef",
-     "de": "«Lieber Thomas» is besser für einen Freund. Und am Schluss «Viele Grüße» und dein Name.",
+     "de": "«Lieber Thomas» ist besser für einen Freund. Und am Schluss «Viele Grüße» und dein Name.",
      "ar": "«Lieber Thomas» أحسن لصاحبك. وفالآخر «Viele Grüße» وسميتك."
     },
     {

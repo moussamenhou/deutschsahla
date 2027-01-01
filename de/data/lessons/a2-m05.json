@@ -31,7 +31,7 @@
      "ar": "الضمان",
      "pl": "die Garantien",
      "ex": "Auf das Handy gibt es zwei Jahre Garantie.",
-     "exAr": "التليفون لديه عامين ضمان."
+     "exAr": "للتليفون ضمان عامين."
     },
     {
      "de": "der Kassenbon",
@@ -299,7 +299,7 @@
      "ar": "الطرد",
      "pl": "die Pakete",
      "ex": "Das Paket ist heute angekommen.",
-     "exAr": "الحقيبة وصلت اليوم."
+     "exAr": "الطرد وصل اليوم."
     },
     {
      "de": "die Adresse",
@@ -390,7 +390,7 @@
     {
      "who": "Youssef",
      "de": "Vier drei zwei eins. Das Paket ist immer noch nicht da.",
-     "ar": "أربعة ثلاثة اثنان واحد. الحقيبة لم تصل بعد."
+     "ar": "أربعة ثلاثة اثنان واحد. الطرد لم يصل بعد."
     },
     {
      "who": "Herr Vogt",

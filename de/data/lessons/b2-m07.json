@@ -391,7 +391,7 @@
     {
      "who": "Youssef",
      "de": "«Die Durchführung der Prüfung» ist schwer. Schreib: «Wir prüfen die Daten».",
-     "ar": "«Die Durchführung der Prüfung» ثقيلة. كتب: «Wir prüfen die Daten»."
+     "ar": "«Die Durchführung der Prüfung» ثقيلة. اكتب: «Wir prüfen die Daten»."
     },
     {
      "who": "Kollegin",
@@ -526,7 +526,7 @@
     },
     {
      "de": "sowohl … als auch",
-     "ar": "سواء… أو أيضاً",
+     "ar": "… و… على حد سواء",
      "pl": "",
      "ex": "Das ist sowohl teuer als auch riskant.",
      "exAr": "هذا غالٍ وخطر في آن واحد."

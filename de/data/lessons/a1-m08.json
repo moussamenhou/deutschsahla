@@ -31,7 +31,7 @@
      "ar": "الحافلة",
      "pl": "die Busse",
      "ex": "Der Bus kommt in fünf Minuten.",
-     "exAr": "الحافلة تصل بعد عشر دقائق."
+     "exAr": "الحافلة تصل بعد خمس دقائق."
     },
     {
      "de": "die Fahrkarte",
@@ -157,7 +157,7 @@
     {
      "who": "Beamter",
      "de": "Um neun Uhr zwanzig, Gleis fünf.",
-     "ar": "في التاسعة والعشرين، الرصيف خمسة."
+     "ar": "في التاسعة وعشرين دقيقة، الرصيف خمسة."
     },
     {
      "who": "Youssef",
@@ -167,7 +167,7 @@
     {
      "who": "Beamter",
      "de": "Nein, der Zug fährt direkt.",
-     "ar": "لا، القطار يمشي مباشرة."
+     "ar": "لا، القطار يسير مباشرة."
     },
     {
      "who": "Youssef",
@@ -177,7 +177,7 @@
     {
      "who": "Beamter",
      "de": "Acht Euro vierzig.",
-     "ar": "تمنية وأربعين."
+     "ar": "ثمانية يورو وأربعين."
     }
    ],
    "exercises": [

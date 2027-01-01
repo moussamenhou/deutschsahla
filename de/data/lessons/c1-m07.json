@@ -292,7 +292,7 @@
      "ar": "الاعتراض",
      "pl": "die Einwände",
      "ex": "Der Einwand ist berechtigt, greift aber zu kurz.",
-     "exAr": "الاعتراض صحيح، لكنه قصير جداً."
+     "exAr": "الاعتراض صحيح، لكنه لا يذهب بعيداً بما يكفي."
     },
     {
      "de": "überzeugend",
@@ -398,7 +398,7 @@
     {
      "who": "Sara",
      "de": "Dann schreib das so, und schließe mit einer klaren Folgerung.",
-     "ar": "إذن كتبها هكاك، وسالي باستنتاج واضح."
+     "ar": "إذن اكتبها هكذا، واختم باستنتاج واضح."
     },
     {
      "who": "Youssef",

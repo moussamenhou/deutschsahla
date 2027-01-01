@@ -45,7 +45,7 @@
      "ar": "الشرط المسبق",
      "pl": "die Voraussetzungen",
      "ex": "Eine abgeschlossene Ausbildung ist die Voraussetzung für die Stelle.",
-     "exAr": "تكوين مكمّل هو الشرط المسبق للخدمة."
+     "exAr": "التكوين المكتمل هو الشرط المسبق للوظيفة."
     },
     {
      "de": "die Senkung",
@@ -371,11 +371,11 @@
      },
      {
       "de": "Wenn die Frist berücksichtigt wird, kann das Verfahren fortgesetzt werden.",
-      "ar": "إذا روعيت المدة، يمكن للقاعدة أن تكمل."
+      "ar": "إذا روعي الأجل، يمكن متابعة الإجراء."
      },
      {
       "de": "Die Regelung kommt erst zur Anwendung, wenn der Vertrag unterschrieben ist.",
-      "ar": "يُطبَّق التنظيم فقط عندما يُنتظر العقد."
+      "ar": "لا يُطبَّق التنظيم إلا بعد توقيع العقد."
      }
     ]
    },

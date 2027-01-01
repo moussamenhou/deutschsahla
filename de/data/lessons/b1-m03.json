@@ -17,7 +17,7 @@
      "ar": "الأعراض (الشكاوى)",
      "pl": "",
      "ex": "Ich habe seit drei Tagen Beschwerden im Hals.",
-     "exAr": "أشعر منذ ثلاثة أيام بأعراض في العنق."
+     "exAr": "أشعر منذ ثلاثة أيام بأعراض في الحلق."
     },
     {
      "de": "die Krankmeldung",
@@ -142,7 +142,7 @@
     {
      "who": "Youssef",
      "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.",
-     "ar": "عندي منذ ثلاثة أيام حرارة وحرقة في العنق."
+     "ar": "عندي منذ ثلاثة أيام حرارة وحرقة في الحلق."
     },
     {
      "who": "Ärztin",
@@ -372,7 +372,7 @@
      },
      {
       "de": "Die Versichertenkarte muss mitgebracht werden.",
-      "ar": "بطاقة التأمين يجب أن تُحضر معك."
+      "ar": "يجب إحضار بطاقة التأمين معك."
      }
     ]
    },

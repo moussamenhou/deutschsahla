@@ -52,7 +52,7 @@
      "ar": "الإعلان",
      "pl": "die Werbungen",
      "ex": "Es gibt zu viel Werbung.",
-     "exAr": "يوجد إعلان كثير."
+     "exAr": "هناك إعلانات أكثر من اللازم."
     },
     {
      "de": "informieren",
@@ -157,7 +157,7 @@
     {
      "who": "Youssef",
      "de": "Ich informiere mich lieber online. Die Zeitung kostet mehr und hat viel Werbung.",
-     "ar": "أفضل التعرف على الأخبار عبر الإنترنت. الجريدة غالية وفيها إعلان كثير."
+     "ar": "أفضل التعرف على الأخبار عبر الإنترنت. الجريدة أغلى وفيها إعلانات كثيرة."
     },
     {
      "who": "Samira",
@@ -304,7 +304,7 @@
      "ar": "النقاش",
      "pl": "die Diskussionen",
      "ex": "Die Diskussion war lang.",
-     "exAr": "النقاش كان طويل."
+     "exAr": "كان النقاش طويلاً."
     },
     {
      "de": "stimmen",

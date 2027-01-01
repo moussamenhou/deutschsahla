@@ -52,7 +52,7 @@
      "ar": "النشاط / التظاهرة",
      "pl": "die Veranstaltungen",
      "ex": "Der Verein organisiert Veranstaltungen.",
-     "exAr": "الجمعية كتنظم أنشطة."
+     "exAr": "الجمعية تنظّم أنشطة."
     },
     {
      "de": "der Trainer",
@@ -100,7 +100,7 @@
     "examples": [
      {
       "de": "Je öfter ich trainiere, desto besser werde ich.",
-      "ar": "كلما تمرنت أكثر، كلما وليت أحسن."
+      "ar": "كلما تمرنت أكثر، كلما صرت أفضل."
      },
      {
       "de": "Je früher du kommst, desto mehr Plätze hast du.",
@@ -264,7 +264,7 @@
      "ar": "المتطوع",
      "pl": "die Freiwilligen",
      "ex": "Die Freiwilligen helfen beim Fest.",
-     "exAr": "المتطوعون يساعدون في العيد."
+     "exAr": "المتطوعون يساعدون في المهرجان."
     },
     {
      "de": "die Hilfe",
@@ -285,7 +285,7 @@
      "ar": "المجتمع",
      "pl": "die Gemeinschaften",
      "ex": "Das Fest stärkt die Gemeinschaft.",
-     "exAr": "العيد يقوّي الجماعة."
+     "exAr": "المهرجان يقوّي الجماعة."
     },
     {
      "de": "der Einsatz",
@@ -299,7 +299,7 @@
      "ar": "مفيد / ذو معنى",
      "pl": "",
      "ex": "Die Arbeit ist sinnvoll und macht Spaß.",
-     "exAr": "العمل مفيد ويعجب."
+     "exAr": "العمل مفيد وممتع."
     }
    ],
    "grammar": {

@@ -52,7 +52,7 @@
      "ar": "القرار",
      "pl": "die Beschlüsse",
      "ex": "Der Beschluss wurde mit sieben Stimmen gefasst.",
-     "exAr": "القرار تخد بسبعة أصوات."
+     "exAr": "اتُّخذ القرار بسبعة أصوات."
     },
     {
      "de": "vertagen",
@@ -128,7 +128,7 @@
     {
      "who": "Protokollantin",
      "de": "Ich habe geschrieben: Leider waren viele nicht vorbereitet, und die Diskussion war chaotisch.",
-     "ar": "كتبت: للأسف كثيرون لم يكونوا محضرين، والنقاش كان فوضى."
+     "ar": "كتبت: للأسف كثيرون لم يكونوا مستعدين، والنقاش كان فوضى."
     },
     {
      "who": "Youssef",
@@ -375,7 +375,7 @@
     {
      "who": "Youssef",
      "de": "Dann liest ihn niemand zu Ende. Schreib: Der Beitrag greift zu kurz, weil er die Kosten nennt, aber nicht die Folgen.",
-     "ar": "إذن لن يقرأه أحد حتى النهاية. اكتب: المقال قصير جداً، لأنه يذكر التكاليف ولكن لا التبعات."
+     "ar": "إذن لن يقرأه أحد حتى النهاية. اكتب: المقال لا يذهب بعيداً بما يكفي، لأنه يذكر التكاليف ولكن لا التبعات."
     },
     {
      "who": "Freund",

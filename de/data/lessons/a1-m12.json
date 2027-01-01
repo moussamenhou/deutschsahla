@@ -122,7 +122,7 @@
     {
      "who": "Sara",
      "de": "Welcher Teil ist schwer für dich?",
-     "ar": "أناي جزء صعب عليك؟"
+     "ar": "أي جزء صعب عليك؟"
     },
     {
      "who": "Youssef",
@@ -282,21 +282,21 @@
      "ar": "الخطاب",
      "pl": "die Briefe",
      "ex": "Schreiben Sie einen kurzen Brief.",
-     "exAr": "كتب رسالة قصيرة."
+     "exAr": "اكتب رسالة قصيرة."
     },
     {
      "de": "die Anrede",
      "ar": "التحية في بداية الرسالة",
      "pl": "die Anreden",
      "ex": "Die Anrede ist „Liebe Anna“.",
-     "exAr": "البداية هي „Liebe Anna“."
+     "exAr": "التحية في البداية هي „Liebe Anna“."
     },
     {
      "de": "der Gruß",
      "ar": "التحية في الختام",
      "pl": "die Grüße",
      "ex": "Der Gruß ist „Viele Grüße“.",
-     "exAr": "الختام هو „Viele Grüße“."
+     "exAr": "التحية في الختام هي „Viele Grüße“."
     },
     {
      "de": "die Punkte",
@@ -317,7 +317,7 @@
      "ar": "هادئ",
      "pl": "",
      "ex": "Bleiben Sie ruhig!",
-     "exAr": "بقى مطمئن!"
+     "exAr": "ابقَ مطمئناً!"
     }
    ],
    "grammar": {
@@ -356,7 +356,7 @@
     "examples": [
      {
       "de": "Bleiben Sie ruhig und lesen Sie die Aufgabe genau.",
-      "ar": "بقى مطمئن وقرا التمرين بالتفصيل."
+      "ar": "ابقَ مطمئناً واقرأ التمرين بالتفصيل."
      },
      {
       "de": "Viele Grüße, Youssef",
@@ -388,7 +388,7 @@
     {
      "who": "Prüferin",
      "de": "Atmen Sie ruhig und lesen Sie langsam.",
-     "ar": "تنفس بهدوء وقرا بالشوية."
+     "ar": "تنفس بهدوء واقرأ ببطء."
     },
     {
      "who": "Youssef",

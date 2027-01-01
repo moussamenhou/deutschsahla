@@ -17,14 +17,14 @@
      "ar": "الإيجار",
      "pl": "die Mieten",
      "ex": "Die Miete beträgt 720 Euro warm.",
-     "exAr": "الكراء 720 يورو شامل المصاريف."
+     "exAr": "الإيجار 720 يورو شامل المصاريف."
     },
     {
      "de": "die Kaution",
      "ar": "الضمان",
      "pl": "die Kautionen",
      "ex": "Die Kaution ist drei Monatsmieten.",
-     "exAr": "الضمان هو ثلاثة أشهر كراء."
+     "exAr": "الضمان هو ثلاثة أشهر إيجار."
     },
     {
      "de": "die Nebenkosten",
@@ -117,12 +117,12 @@
     {
      "who": "Youssef",
      "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch frei?",
-     "ar": "يوم سعيد، أتصل بخصوص الإعلان. هل الشقة لا تزال خاوية؟"
+     "ar": "يوم سعيد، أتصل بخصوص الإعلان. هل الشقة لا تزال شاغرة؟"
     },
     {
      "who": "Herr Brandt",
      "de": "Ja, die Wohnung, die Sie gesehen haben, ist noch frei.",
-     "ar": "نعم، الشقة التي رأيتها لا تزال خاوية."
+     "ar": "نعم، الشقة التي رأيتها لا تزال شاغرة."
     },
     {
      "who": "Youssef",
@@ -132,7 +132,7 @@
     {
      "who": "Herr Brandt",
      "de": "720 Euro warm, Wasser und Heizung sind inklusive. Die Kaution ist drei Monatsmieten.",
-     "ar": "720 يورو شامل، الماء والتسخين داخلين. الضمان ثلاثة أشهر كراء."
+     "ar": "720 يورو شامل، الماء والتسخين داخلين. الضمان ثلاثة أشهر إيجار."
     },
     {
      "who": "Youssef",
@@ -298,7 +298,7 @@
      "ar": "إدارة البناية",
      "pl": "die Verwaltungen",
      "ex": "Die Verwaltung hat einen Brief geschickt.",
-     "exAr": "الإدارة صيفطت برية."
+     "exAr": "أرسلت الإدارة رسالة."
     },
     {
      "de": "sich einigen",
@@ -347,7 +347,7 @@
      },
      {
       "de": "Ich habe ihn freundlich gebeten. Trotzdem ist es laut geblieben.",
-      "ar": "طلبت منو بلطف. مع ذلك بقا الضجيج."
+      "ar": "طلبت منه بلطف. ومع ذلك بقي الضجيج عالياً."
      }
     ]
    },
@@ -365,7 +365,7 @@
     {
      "who": "Youssef",
      "de": "Obwohl die Hausordnung nach 22 Uhr Ruhe verlangt, ist die Musik ziemlich laut.",
-     "ar": "رغم أن قواعد العمارة تطلب الهدوء بعد 22، الموسيقى عالية قليلاً."
+     "ar": "رغم أن قواعد العمارة تطلب الهدوء بعد 22، الموسيقى عالية إلى حد كبير."
     },
     {
      "who": "Herr Petrov",

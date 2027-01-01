@@ -31,7 +31,7 @@
      "ar": "طلب التوظيف (الملف)",
      "pl": "die Bewerbungen",
      "ex": "Ich schicke meine Bewerbung per E-Mail.",
-     "exAr": "أرسل ملفي بالبريد الإلكتروني."
+     "exAr": "أرسل طلب التوظيف بالبريد الإلكتروني."
     },
     {
      "de": "der Lebenslauf",
@@ -109,7 +109,7 @@
      },
      {
       "de": "Das ist die Anzeige, die ich gelesen habe.",
-      "ar": "هذا هو الإعلان الذي قرأت."
+      "ar": "هذا هو الإعلان الذي قرأته."
      }
     ]
    },
@@ -137,7 +137,7 @@
     {
      "who": "Salma",
      "de": "Ja, schreib das in den Lebenslauf. Und die Bewerbung schickst du per E-Mail.",
-     "ar": "نعم، اكتب هذا في السيرة الذاتية. والملف أرسله بالبريد الإلكتروني."
+     "ar": "نعم، اكتب هذا في السيرة الذاتية. وطلب التوظيف أرسله بالبريد الإلكتروني."
     },
     {
      "who": "Youssef",

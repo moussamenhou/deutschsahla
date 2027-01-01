@@ -66,7 +66,7 @@
      "ar": "الموقف",
      "pl": "die Standpunkte",
      "ex": "Wir haben unterschiedliche Standpunkte.",
-     "exAr": "عندنا مواقف مختالفة."
+     "exAr": "عندنا مواقف مختلفة."
     }
    ],
    "grammar": {
@@ -269,7 +269,7 @@
      "ar": "الحل الوسط",
      "pl": "die Kompromisse",
      "ex": "Wir haben einen Kompromiss gefunden.",
-     "exAr": "لقينا حل وسط."
+     "exAr": "وجدنا حلاً وسطاً."
     },
     {
      "de": "die Diskussion",
@@ -283,7 +283,7 @@
      "ar": "يقنع",
      "pl": "",
      "ex": "Das Argument hat mich überzeugt.",
-     "exAr": "الحجة قنعاتني."
+     "exAr": "أقنعتني الحجة."
     },
     {
      "de": "der Vorschlag",

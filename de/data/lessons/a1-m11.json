@@ -127,7 +127,7 @@
     {
      "who": "Anna",
      "de": "Und am Nachmittag?",
-     "ar": "وفي المساء؟"
+     "ar": "وفي بعد الظهر؟"
     },
     {
      "who": "Youssef",
@@ -258,7 +258,7 @@
      "ar": "يقود",
      "pl": "",
      "ex": "Wir sind nach Berlin gefahren.",
-     "exAr": "مشينا لبرلين."
+     "exAr": "ذهبنا إلى برلين."
     },
     {
      "de": "kommen",
