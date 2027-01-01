@@ -64,12 +64,6 @@ ALLOW = {
     # A1: Lesen Teil 2 is "a oder b" and Teil 3 is richtig/falsch, ours offer three
     # options in both; Hören Teil 3 is a/b/c and ours offers two. Mechanical: options
     # out, options in, keys re-derived.
-    ('telc-a1-2', 'lesen', 2): 'official a oder b, ours 3 options',
-    ('telc-a1-2', 'lesen', 3): 'official richtig/falsch, ours 3 options',
-    ('telc-a1-2', 'hoeren', 3): 'official a/b/c, ours 2 options',
-    ('telc-a1-3', 'lesen', 2): 'official a oder b, ours 3 options',
-    ('telc-a1-3', 'lesen', 3): 'official richtig/falsch, ours 3 options',
-    ('telc-a1-3', 'hoeren', 3): 'official a/b/c, ours 2 options',
 
     # A2: Hören Teil 3 is a Zuordnung onto a board; ours is three options per item.
     ('telc-a2', 'hoeren', 3): 'official Zuordnung board, ours 3 options per item',
@@ -102,7 +96,6 @@ ALLOW = {
     ('telc-c1', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
     ('telc-c1-2', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
     ('telc-c1-3', 'hoeren', 3): 'official Informationen ergaenzen (gap-fill), ours multiple choice',
-    ('telc-c1-3', 'lesen', 1): 'mixed 3 and 4 options, c1 and c1-2 use 4 throughout',
 }
 
 def main():

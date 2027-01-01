@@ -757,13 +757,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "متى يبدا الكورس؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "10:00",
+        "12:00",
+        "22:00"
        ],
-       "a": 1,
-       "why": "الجملة تقول 9:00 والمسجل كيقول zehn Uhr يعني 10:00، إذن غلط.",
+       "a": 0,
+       "why": "„um zehn Uhr“ يعني 10:00.",
        "id": "telc-a1-2-hoeren-t3-11",
        "say": "Der Kurs beginnt um zehn Uhr.",
        "stmt": "Der Kurs beginnt um neun Uhr."
@@ -771,13 +772,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "بشحال الغرفة في الشهر؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "300 يورو",
+        "330 يورو",
+        "30 يورو"
        ],
        "a": 0,
-       "why": "dreihundert Euro يعني 300 يورو، إذن صحيح.",
+       "why": "„dreihundert Euro“ يعني 300 يورو.",
        "id": "telc-a1-2-hoeren-t3-12",
        "say": "Das Zimmer kostet dreihundert Euro pro Monat.",
        "stmt": "Das Zimmer kostet 300 Euro."
@@ -785,13 +787,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "إمتى كيجي الطبيب؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "الاثنين",
+        "الثلاثاء",
+        "الأحد"
        ],
        "a": 1,
-       "why": "المسجل كيقول „am Montag nicht da“ يعني ماشي الاثنين، إذن غلط.",
+       "why": "„am Montag nicht da … am Dienstag“ يعني كيجي نهار الثلاثاء.",
        "id": "telc-a1-2-hoeren-t3-13",
        "say": "Der Arzt ist am Montag nicht da. Er kommt am Dienstag.",
        "stmt": "Der Arzt ist am Montag da."
@@ -799,13 +802,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "فين غادي يتلاقاو؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "قدام السينما",
+        "داخل السينما",
+        "في المطعم"
        ],
        "a": 0,
-       "why": "um sechs يعني على 6، إذن صحيح.",
+       "why": "„vor dem Kino“ يعني قدام السينما.",
        "id": "telc-a1-2-hoeren-t3-14",
        "say": "Wir treffen uns um sechs vor dem Kino.",
        "stmt": "Wir treffen uns um sechs."
@@ -813,13 +817,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "كيفاش كتهضر الألمانية؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "مزيان",
+        "شوية برك",
+        "ماشي مزيان"
        ],
        "a": 0,
-       "why": "„spricht gut Deutsch“ يعني كتهضر ألمانية، إذن صحيح.",
+       "why": "„spricht gut Deutsch“ يعني كتهضر مزيان.",
        "id": "telc-a1-2-hoeren-t3-15",
        "say": "Sie spricht gut Deutsch.",
        "stmt": "Sie spricht Deutsch."
@@ -906,8 +911,7 @@
        "q": "أين يُدفع؟",
        "opts": [
         "في الكاشير",
-        "في الباب",
-        "في المطبخ"
+        "في الباب"
        ],
        "a": 0,
        "why": "die Kasse يعني الكاشير.",
@@ -920,8 +924,7 @@
        "q": "ماذا ممنوع؟",
        "opts": [
         "الأكل",
-        "التدخين",
-        "الكلام"
+        "التدخين"
        ],
        "a": 1,
        "why": "nicht rauchen يعني ممنوع التدخين.",
@@ -934,8 +937,7 @@
        "q": "ماذا تفعل في حالة طارئة؟",
        "opts": [
         "تمشي للعيادة",
-        "تعيّط على 112",
-        "تنتظر حتى غدا"
+        "تعيّط على 112"
        ],
        "a": 1,
        "why": "Notfall: 112 يعني فالحالة الطارئة عيّط على 112.",
@@ -948,8 +950,7 @@
        "q": "كيف تخلص اليوم؟",
        "opts": [
         "بالبطاقة",
-        "بالكاش",
-        "بشيك"
+        "بالكاش"
        ],
        "a": 1,
        "why": "Barzahlung يعني الخلاص بالكاش.",
@@ -962,81 +963,75 @@
        "q": "هل المحل مفتوح نهار الأحد؟",
        "opts": [
         "نعم، مفتوح",
-        "نعم، حتى 18:00",
         "لا، مسدود"
        ],
-       "a": 2,
+       "a": 1,
        "why": "Öffnungszeiten من الاثنين للجمعة يعني الأحد مسدود.",
        "id": "telc-a1-2-lesen-t2-10",
        "text": "Öffnungszeiten: Montag bis Freitag 9–18 Uhr."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "متى تجي سارة؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "اللي كتب جاي على الثمانية.",
        "opts": [
-        "على 8:00",
-        "على 9:00",
-        "على 18:00"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "um acht Uhr يعني على 8:00.",
+       "why": "„ich komme um acht Uhr“ يعني كيجي على 8:00.",
        "id": "telc-a1-2-lesen-t3-11",
        "text": "Hallo Ali, ich komme um acht Uhr. Wir essen zusammen. Bis später, Sara."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "متى الموعد الجديد؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "الموعد تبدّل من الثلاثاء للأربعاء.",
        "opts": [
-        "الثلاثاء",
-        "الجمعة",
-        "الأربعاء"
+        "صحيح",
+        "غلط"
        ],
-       "a": 2,
-       "why": "jetzt am Mittwoch يعني الموعد ولّى الأربعاء.",
+       "a": 0,
+       "why": "„jetzt am Mittwoch“ يعني ولّى نهار الأربعاء.",
        "id": "telc-a1-2-lesen-t3-12",
        "text": "Liebe Frau Klein, der Termin am Dienstag ist jetzt am Mittwoch."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "ماذا يطلب؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "بغا يسلف عشرين يورو.",
        "opts": [
-        "12 يورو",
-        "طماطم",
-        "20 يورو"
+        "صحيح",
+        "غلط"
        ],
-       "a": 2,
-       "why": "zwanzig Euro leihen يعني يسلفني 20 يورو.",
+       "a": 0,
+       "why": "„zwanzig Euro leihen“ يعني يسلف 20 يورو.",
        "id": "telc-a1-2-lesen-t3-13",
        "text": "Ich habe kein Geld. Kannst du mir zwanzig Euro leihen?"
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "متى يرجعو؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "غادي يرجعو نهار الاثنين.",
        "opts": [
-        "الجمعة",
-        "الاثنين",
-        "الأحد"
+        "صحيح",
+        "غلط"
        ],
-       "a": 2,
-       "why": "am Sonntag zurück يعني كيرجعو الأحد.",
+       "a": 1,
+       "why": "„kommen am Sonntag zurück“ يعني كيرجعو نهار الأحد.",
        "id": "telc-a1-2-lesen-t3-14",
        "text": "Wir fahren am Freitag in den Urlaub. Wir kommen am Sonntag zurück."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "ماذا عند أخوه؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "أخوه عندو شقة في برلين.",
        "opts": [
-        "طوموبيل",
-        "شقة",
-        "دكان"
+        "صحيح",
+        "غلط"
        ],
-       "a": 1,
-       "why": "eine Wohnung يعني شقة.",
+       "a": 0,
+       "why": "„eine Wohnung in Berlin“ يعني شقة في برلين.",
        "id": "telc-a1-2-lesen-t3-15",
        "text": "Mein Bruder hat eine Wohnung in Berlin."
       }
@@ -1291,13 +1286,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "متى كيتحل المحل؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "9:00",
+        "19:00",
+        "8:00"
        ],
        "a": 0,
-       "why": "الجملة والمسجل كيقولو نفس الشي: neun Uhr يعني 9:00.",
+       "why": "„um neun Uhr“ يعني 9:00.",
        "id": "telc-a1-3-hoeren-t3-11",
        "say": "Das Geschäft öffnet um neun Uhr.",
        "stmt": "Das Geschäft öffnet um neun Uhr."
@@ -1305,13 +1301,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "متى كيبدا الفيلم؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "8:30",
+        "9:30",
+        "8:00"
        ],
-       "a": 1,
-       "why": "المسجل كيقول „halb neun“ يعني 8:30، ماشي 8:00.",
+       "a": 0,
+       "why": "„halb neun“ يعني 8:30.",
        "id": "telc-a1-3-hoeren-t3-12",
        "say": "Der Film beginnt um halb neun.",
        "stmt": "Der Film beginnt um acht Uhr."
@@ -1319,13 +1316,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "متى ياكلو؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "7:00",
+        "17:00",
+        "6:00"
        ],
        "a": 0,
-       "why": "الجملة والمسجل: sieben Uhr يعني 7:00.",
+       "why": "„um sieben Uhr“ يعني 7:00.",
        "id": "telc-a1-3-hoeren-t3-13",
        "say": "Wir essen um sieben Uhr.",
        "stmt": "Wir essen um sieben Uhr."
@@ -1333,13 +1331,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "بشحال كيجي الطوبيس؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "20 دقيقة",
+        "12 دقيقة",
+        "دقيقتين"
        ],
-       "a": 1,
-       "why": "المسجل كيقول „zwanzig Minuten“ يعني 20 دقيقة، ماشي 10.",
+       "a": 0,
+       "why": "„in zwanzig Minuten“ يعني عشرين دقيقة.",
        "id": "telc-a1-3-hoeren-t3-14",
        "say": "Der Bus kommt in zwanzig Minuten.",
        "stmt": "Der Bus kommt in zehn Minuten."
@@ -1347,13 +1346,14 @@
       {
        "teil": 3,
        "teilTitle": "Ansagen am Telefon",
-       "q": "هل الجملة التي تراها صحيحة؟",
+       "q": "فين كتسكن؟",
        "opts": [
-        "صحيح",
-        "غلط"
+        "هامبورغ",
+        "برلين",
+        "ميونخ"
        ],
        "a": 0,
-       "why": "الجملة والمسجل: in Hamburg يعني فهامبورغ.",
+       "why": "„in Hamburg“ يعني في هامبورغ.",
        "id": "telc-a1-3-hoeren-t3-15",
        "say": "Sie wohnt in Hamburg.",
        "stmt": "Sie wohnt in Hamburg."
@@ -1440,8 +1440,7 @@
        "q": "متى يفتح المحل؟",
        "opts": [
         "20:00",
-        "8:00",
-        "12:00"
+        "8:00"
        ],
        "a": 1,
        "why": "8–20 Uhr يعني كيتفتح على 8:00.",
@@ -1453,11 +1452,10 @@
        "teilTitle": "Anzeigen und Schilder",
        "q": "ماذا تفعل؟",
        "opts": [
-        "تدخل نيشان",
         "تعيّط على البائع",
         "توقف فالطابور"
        ],
-       "a": 2,
+       "a": 1,
        "why": "anstellen يعني توقف فالطابور.",
        "id": "telc-a1-3-lesen-t2-7",
        "text": "Bitte hier anstellen!"
@@ -1468,10 +1466,9 @@
        "q": "ماذا يعني؟",
        "opts": [
         "الماء صالح للشرب",
-        "كاين ماء سخون",
         "الماء ماشي للشرب"
        ],
-       "a": 2,
+       "a": 1,
        "why": "kein Trinkwasser يعني الماء ماشي للشرب.",
        "id": "telc-a1-3-lesen-t2-8",
        "text": "Kein Trinkwasser."
@@ -1481,11 +1478,10 @@
        "teilTitle": "Anzeigen und Schilder",
        "q": "ماذا ماشي خدام؟",
        "opts": [
-        "الباب",
         "الضو",
         "المصعد"
        ],
-       "a": 2,
+       "a": 1,
        "why": "Aufzug يعني المصعد، وaußer Betrieb يعني ماشي خدام.",
        "id": "telc-a1-3-lesen-t2-9",
        "text": "Aufzug außer Betrieb."
@@ -1496,8 +1492,7 @@
        "q": "كيفاش تاخد موعد؟",
        "opts": [
         "بالتسجيل",
-        "بلا تسجيل",
-        "غير نهار الاثنين"
+        "بلا تسجيل"
        ],
        "a": 0,
        "why": "nur mit Anmeldung يعني غير بالتسجيل.",
@@ -1506,71 +1501,66 @@
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "متى ياكلو؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "غادي يكلو على الثمانية.",
        "opts": [
-        "7:00",
-        "8:00",
-        "18:00"
+        "صحيح",
+        "غلط"
        ],
-       "a": 1,
-       "why": "um acht يعني على 8:00.",
+       "a": 0,
+       "why": "„Wir essen um acht“ يعني الماكلة على 8:00.",
        "id": "telc-a1-3-lesen-t3-11",
        "text": "Hallo Mama, ich komme heute später. Wir essen um acht. Bis bald, Amir."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "متى هو في برلين؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "غادي يكون في برلين نهار السبت.",
        "opts": [
-        "الأحد",
-        "السبت",
-        "الجمعة"
+        "صحيح",
+        "غلط"
        ],
-       "a": 1,
-       "why": "am Samstag يعني نهار السبت.",
+       "a": 0,
+       "why": "„am Samstag in Berlin“ يعني نهار السبت في برلين.",
        "id": "telc-a1-3-lesen-t3-12",
        "text": "Liebe Anna, ich bin am Samstag in Berlin. Hast du Zeit für einen Kaffee?"
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "كم ليلة بغى؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "بغا بيت لليلتين.",
        "opts": [
-        "ليلتين",
-        "ليلة واحدة",
-        "ثلاثة ليالي"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "zwei Nächte يعني جوج ليالي.",
+       "why": "„für zwei Nächte“ يعني جوج ليالي.",
        "id": "telc-a1-3-lesen-t3-13",
        "text": "Ich brauche ein Zimmer für zwei Nächte. Was kostet das?"
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "ماذا حدث للقطار؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "القطار تلغى.",
        "opts": [
-        "تلغى",
-        "تأخر 15 دقيقة",
-        "خرج بكري"
+        "صحيح",
+        "غلط"
        ],
        "a": 1,
-       "why": "Verspätung يعني تأخير، وfünfzehn Minuten يعني 15 دقيقة.",
+       "why": "„fünfzehn Minuten Verspätung“ يعني تأخر 15 دقيقة، ماشي تلغى.",
        "id": "telc-a1-3-lesen-t3-14",
        "text": "Der Zug nach München hat fünfzehn Minuten Verspätung."
       },
       {
        "teil": 3,
-       "teilTitle": "kurze Mitteilungen",
-       "q": "كم عندها من طفل؟",
+       "teilTitle": "Richtig oder falsch",
+       "q": "أختو عندها جوج دراري.",
        "opts": [
-        "جوج",
-        "ثلاثة",
-        "واحد"
+        "صحيح",
+        "غلط"
        ],
        "a": 0,
-       "why": "zwei Kinder يعني جوج دراري.",
+       "why": "„zwei Kinder“ يعني جوج دراري.",
        "id": "telc-a1-3-lesen-t3-15",
        "text": "Meine Schwester hat zwei Kinder."
       }
@@ -12368,7 +12358,8 @@
        "opts": [
         "Mündliche Prüfungen sind billiger als schriftliche.",
         "Das aber verschiebt das Problem nur.",
-        "Denn mündlich lässt sich nicht flächendeckend prüfen, und die Bewertung wird subjektiv."
+        "Denn mündlich lässt sich nicht flächendeckend prüfen, und die Bewertung wird subjektiv.",
+        "Das Problem betrifft nur die Geisteswissenschaften."
        ],
        "a": 2,
        "why": "„Denn mündlich lässt sich nicht flächendeckend prüfen“ كتجيب الاعتراض على الحل — „denn“ كتعلل.",
