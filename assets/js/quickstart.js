@@ -52,8 +52,13 @@ function resumeHTML(r){
     <div class="qs-resume-t">${esc(r.title)}</div>
     <div class="qs-resume-s">${esc(r.minutes)} دقيقة${p}</div>
     <div class="qs-resume-goal">
-      <span class="qs-goal-n" dir="ltr"><b>${r.todayMin}</b>/${r.goal}</span><span class="qs-goal-l">دقيقة اليوم</span>
-      ${r.streak?`<span class="qs-dot"></span><span class="qs-streak">${r.streak} ${r.streak===1?'يوم':'أيام'} متتالية</span>`:''}
+      ${r.todayMin>0
+        ? `<span class="qs-goal-n" dir="ltr"><b>${r.todayMin}</b>/${r.goal}</span><span class="qs-goal-l">دقيقة اليوم</span>`
+        /* a learner who has just finished something and reads "0 من 15" thinks the site did
+           not notice. The minutes are real time on task, so they can honestly be zero; the
+           line says what did happen instead of a zero. */
+        : `<span class="qs-goal-l">بدأت اليوم</span><span class="qs-goal-n" dir="ltr">${r.goal}</span><span class="qs-goal-l">دقيقة هدفك</span>`}
+      ${r.streak?`<span class="qs-dot"></span><span class="qs-streak">${r.streak===1?'يوم واحد':`${r.streak} أيام`} متتالية</span>`:''}
     </div>
     <div class="qs-go">
       <a class="btn btn-primary btn-lg" href="#/lesson/${esc(r.id)}">واصل الدرس ${ICON.arrow}</a>
