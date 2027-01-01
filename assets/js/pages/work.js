@@ -28,7 +28,7 @@ const noData=()=>shell(`<div class="page page-narrow"><div class="card card-pad 
 /* the six entries of the section, in the order the section itself is built */
 const CARDS=[
   {href:'#/work/ausbildung',t:'التدريب المهني',d:'كيف يعمل النظام المزدوج، وكم يُدفع، وأي فيزا'},
-  {href:'#/work/wege',t:'طرق الوصول',d:'Chancenkarte، فيزا التدريب، عقد خدمة، والاعتراف بالشهادة'},
+  {href:'#/work/wege',t:'طرق الوصول',d:'فيزا التدريب، عقد خدمة، Chancenkarte، والاعتراف بالشهادة'},
   {href:'#/work/firmen',t:'المشغلون',d:'من يوظف، القنوات الرسمية، وكيف تتأكد من مشغّل'},
   {href:'#/work/leben',t:'أحوال ألمانيا',d:'الأجر، الاقتطاعات، السكن، الوقت، والعطلة'},
   {href:'#/work/araa2',t:'آراء الزوار',d:'اكتب تجربتك، محفوظة عندك وحدك'},
