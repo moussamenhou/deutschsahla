@@ -1108,3 +1108,6 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
   .brand-name{font-size:.9rem}
   .hud-lbl{font-size:.68rem}
 }
+/* the passage an item is about, kept quieter than the question under it */
+.wr-tx{font-size:.82rem;color:var(--muted);margin-top:.35rem;line-height:1.6;
+  border-inline-start:2px solid var(--line);padding-inline-start:.5rem}
