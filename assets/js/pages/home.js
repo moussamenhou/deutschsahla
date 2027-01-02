@@ -75,7 +75,7 @@ export default async function home(){
       ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
         id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
         solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length,
-        complete:nl.complete,anyDone:nl.anyDone,
+        complete:nl.complete,anyDone:nl.anyDone,allDone:nl.allDone,
         todayMin:Math.floor(minutesOn(todayStr())),goal:dailyGoal(),streak:store.s.streak.count
       }:null})}
       ${anyDone?'':`<p class="lead qs-lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>`}

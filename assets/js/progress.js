@@ -20,11 +20,22 @@ export function nextLesson(course){
    history, and only the dashboard's «آخر درس» line asks for it */
 export function lastCompleted(course){
   const ready=course.modules.filter(m=>m.status==='ready');
-  const find=id=>{for(const m of ready)for(const l of m.lessons)if(l.id===id)return {module:m,lesson:l};return null;};
   const rec=store.s.lessons||{};
-  const last=Object.entries(rec).sort((a,b)=>String(b[1].at||'').localeCompare(String(a[1].at||'')))[0];
-  const hit=last?find(last[0]):null;
-  return hit?{...hit,at:last[1].at||''}:null;
+  /* Walked in course order rather than sorted by date, because equal dates are the normal
+     case (a seed that marks every lesson done on one day, a learner who finishes two in one
+     sitting) and a date sort then answers with whichever key happened to come first — which
+     was lesson one. A tie goes to the later lesson in the course, so «آخر درس» can never be
+     the first one. */
+  let best=null,i=0;
+  for(const m of ready)for(const l of m.lessons){
+    const r=rec[l.id];
+    if(r){
+      const at=String(r.at||'');
+      if(!best||at>best.at||(at===best.at&&i>best.i))best={module:m,lesson:l,at,i};
+    }
+    i++;
+  }
+  return best?{module:best.module,lesson:best.lesson,at:best.at}:null;
 }
 
 /* One answer to "where is the reader going next", asked by the home card, the path page
@@ -43,7 +54,7 @@ export function resume(course){
   else if(allDone&&last)base=last;
   else base=nextLesson(course);
   const r=rec[base.lesson.id]||null;
-  return {...base,complete:!!(r&&r.done),at:(r&&r.at)||'',anyDone:Object.keys(rec).length>0};
+  return {...base,complete:!!(r&&r.done),at:(r&&r.at)||'',anyDone:Object.keys(rec).length>0,allDone};
 }
 
 /* the one verb: أعد only when the target is complete, ابدأ when there is no record at all */

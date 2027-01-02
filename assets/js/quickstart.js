@@ -49,7 +49,7 @@ export function quickStartHTML({lesson,lesson13,done}){
 function resumeHTML(r){
   const p=r.solved?` · ${grp(r.solved)} ${arN(r.solved,'exercise')} محلول`:'';
   return `<div class="qs qs-resume" id="qs">
-    <div class="qs-k">${r.complete?'آخر درس':'الدرس التالي'} · ${esc(r.module)}</div>
+    <div class="qs-k">${r.allDone?'أكملت المسار':(r.complete?'آخر درس':'الدرس التالي')} · ${esc(r.module)}</div>
     <div class="qs-resume-t">${esc(r.title)}</div>
     <div class="qs-resume-s">${esc(r.minutes)} دقيقة${p}</div>
     <div class="qs-resume-goal">
