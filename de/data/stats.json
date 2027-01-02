@@ -29,7 +29,7 @@
  "skills": {
   "listen": 1917,
   "speak": 1917,
-  "read": 49,
+  "read": 50,
   "write": 50
  },
  "byLevel": {
@@ -54,7 +54,7 @@
   "B2": {
    "listen": 384,
    "speak": 384,
-   "read": 4,
+   "read": 5,
    "write": 10
   },
   "C1": {
