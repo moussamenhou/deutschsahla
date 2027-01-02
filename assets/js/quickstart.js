@@ -70,7 +70,7 @@ export function mountQuickStart(el,{lesson,lesson13}){
   const stepTime=box.querySelector('[data-step="time"]');
   const go=box.querySelector('#qsGo'),full=box.querySelector('#qsFull'),note=box.querySelector('#qsNote');
   let target=lesson;
-  box.querySelectorAll('[data-level]').forEach(b=>b.addEventListener('click',()=>{
+  const chooseLevel=(b,{scroll=true}={})=>{
     const id=b.dataset.level;
     if(id==='know'){location.hash='#/placement';return;}
     target=id==='some'&&lesson13?lesson13:lesson;
@@ -89,7 +89,11 @@ export function mountQuickStart(el,{lesson,lesson13}){
       stepLevel.appendChild(line);
     }
     stepTime.hidden=false;
-    stepTime.scrollIntoView({behavior:'smooth',block:'nearest'});
+    if(scroll)stepTime.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  box.querySelectorAll('[data-level]').forEach(b=>b.addEventListener('click',()=>{
+    store.s.profile.start=b.dataset.level;store.save();
+    chooseLevel(b);
   }));
   let days=store.s.profile.days||5;
   let mins=store.s.profile.minutes||10;
@@ -112,4 +116,17 @@ export function mountQuickStart(el,{lesson,lesson13}){
     mins=m;paintNote();
     go.parentElement.scrollIntoView({behavior:'smooth',block:'nearest'});
   }));
+  /* a visitor who answered before comes back to the answers, not to the questions: the
+     three choices are in the store, so the two numbers are already chosen and the way in
+     is already open. Nothing is locked: every chip still answers again. */
+  if(store.s.profile.start){
+    const b=box.querySelector(`[data-level="${store.s.profile.start}"]`);
+    if(b)chooseLevel(b,{scroll:false});
+  }
+  if(store.s.profile.minutes){
+    box.querySelectorAll('[data-day]').forEach(x=>x.classList.toggle('on',+x.dataset.day===days));
+    box.querySelectorAll('[data-min]').forEach(x=>x.classList.toggle('on',+x.dataset.min===mins));
+    go.parentElement.hidden=false;
+    paintNote();
+  }
 }

@@ -180,7 +180,10 @@ export async function progressPage(){
       <div class="stat"><div class="k">دروس مكملة</div><b>${doneIds.length}<span style="font-size:.9rem;color:var(--muted-2)">/${lessons.length}</span></b><div class="sub">${readyLv.map(l=>l.name).join(' · ')} · ${pct}%</div></div>
       <div class="stat"><div class="k">بطاقات</div><b>${cs.total}</b><div class="sub">${cs.known} متمكنة · ${cs.due} للمراجعة</div></div>
       <div class="stat"><div class="k">امتحانات</div><b>${exams.length}</b><div class="sub">${exams.length?`أفضل نتيجة ${Math.max(...exams.map(([,v])=>v.pct))}%`:'لم تجرّب بعد'}</div></div>
-      <div class="stat"><div class="k">الهدف</div><b class="tx">${store.s.profile.targetDate?fmtDate(store.s.profile.targetDate):'لم يُحدَّد'}</b><div class="sub"><a href="#/plan" style="color:var(--gold-text);font-weight:700">${store.s.profile.targetDate?'غيّر الخطة':'حدّد خطة'}</a></div></div>
+      <!-- the same two numbers the wizard wrote and the home page reads: this tile used to
+           read profile.targetDate, which the wizard never sets, so a learner who had just
+           answered «15 دقيقة، 5 أيام» was told here that no goal had been set -->
+      <div class="stat"><div class="k">هدفك اليومي</div><b class="tx">${dailyGoal()} دقيقة</b><div class="sub">${store.s.profile.days||5} أيام فالأسبوع${store.s.profile.targetDate?` · امتحانك ${fmtDate(store.s.profile.targetDate)}`:' · <a href="#/plan" style="color:var(--gold-text);font-weight:700">حدّد تاريخ امتحانك</a>'}</div></div>
     </div>
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">

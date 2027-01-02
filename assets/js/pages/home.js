@@ -3,7 +3,7 @@ import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
-import {resume,resumeVerb} from '../progress.js';
+import {resume} from '../progress.js';
 import {quickStartHTML,mountQuickStart} from '../quickstart.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
@@ -36,7 +36,6 @@ export default async function home(){
   const a1=c.modules.filter(m=>m.status==='ready'&&m.level==='a1').flatMap(m=>m.lessons);
   const lesson13=a1[12]||nl.lesson;
   const anyDone=Object.keys(store.s.lessons||{}).length>0;
-  const startHref=`#/lesson/${nl.lesson.id}`;
   const demo=les.dialog.slice(0,3);
   const audioCount='…';
   const wa=`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`;
@@ -58,9 +57,11 @@ export default async function home(){
     <a href="#/learn">المسار</a><a href="#/dict">القاموس</a><a href="#/stories">قصص</a><a href="#/play">الألعاب</a><a href="#/listen">مختبر السمع</a><a href="#/exam">الامتحان</a>
     <a href="#pricing" data-scroll="#pricing">الدعم</a>
   </nav>
+  <!-- the hero below already carries the one action into the lesson, with the same verb and
+       the same target; a second copy of it in the header made the page offer the same button
+       twice on one screen -->
   <div class="lp-nav-cta">
     <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
-    <a class="btn btn-sm btn-primary" href="${startHref}">${resumeVerb(nl)}</a>
   </div>
 </div></header>
 
