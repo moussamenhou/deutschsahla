@@ -155,10 +155,6 @@ export function addMinutes(min){
   const d=dayOf();
   d.m=Math.round(((d.m||0)+min)*10)/10;
   store.save();
-  /* the tick moves today's minutes, so the ring and the sentence move with it: without
-     this they kept the numbers from the last paint and the three could drift apart
-     again while the page sat open */
-  paintGoal();
 }
 /* one call per 30 s while the page is visible and the learner touched it in the last
    three minutes; a tab left open all evening does not count as study time */
