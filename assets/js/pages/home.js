@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store, arN, arNP, grp, todayStr, dailyGoal, minutesOn} from '../core.js';
+import {ICON,esc,mix,store,quoted, arN, arNP, grp, todayStr, dailyGoal, minutesOn} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
@@ -303,7 +303,7 @@ export default async function home(){
       /* a wrong pick says in words what it was and what the right one is, before the rule */
       if(why&&rule.trim()){
         const txt=n=>n.querySelector('span:last-child').textContent.trim();
-        why.innerHTML=(j!==a?`<span class="ex-say-t">إجابتك «${esc(txt(b))}» غير صحيحة — الصحيح «${esc(txt(q.querySelector('[data-pick="'+a+'"]')))}».</span> `:'')+rule;
+        why.innerHTML=(j!==a?`<span class="ex-say-t">${mix(esc(`إجابتك «${txt(b)}» غير صحيحة — الصحيح ${quoted(txt(q.querySelector('[data-pick="'+a+'"]')))}`))}</span> `:'')+rule;
         why.hidden=false;
       }
     }));

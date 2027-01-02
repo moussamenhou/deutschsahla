@@ -1,4 +1,4 @@
-import {ICON,esc,mix,store,toast,addXp,creditMinutes,checkBadges,playText,todayStr,loadAudioManifest,norm, arN, arNGen, arNP} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,creditMinutes,checkBadges,playText,todayStr,loadAudioManifest,norm,quoted, arN, arNGen, arNP} from '../core.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell} from '../ui.js';
@@ -223,7 +223,7 @@ function mountLesson(el,les,total,next){
     el.querySelector('#scoretxt').textContent=n?`${state.correct} من ${total} صحيح${rev?` · ${rev===1?'وتمرين واحد شفت جوابه':`و${rev} ${arN(rev,'exercise')} شفت جوابها`}`:''} · أجبت عن ${n}`:'أجب على التمارين لترى النتيجة';
   };
   /* one sentence under a wrong answer: what the learner picked, and what the answer is */
-  const say=(box,text)=>{const n=box.querySelector('.ex-say');if(n){n.textContent=text;n.hidden=false;}};
+  const say=(box,text)=>{const n=box.querySelector('.ex-say');if(n){n.innerHTML=mix(esc(text));n.hidden=false;}};
   const perItem=les.minutes/Math.max(1,total);
   const mark=(box,ok,how)=>{
     if(box.dataset.done)return;
@@ -258,7 +258,7 @@ function mountLesson(el,les,total,next){
       ? (box.querySelector(`[data-pick="${a}"] span:last-child`)||{}).textContent
       : box.dataset.a;
     const say=box.querySelector('.ex-say');
-    if(say){say.textContent=`أجبت عنه في البداية السريعة. الجواب: «${(right||'').trim()}».`;say.hidden=false;}
+    if(say){say.innerHTML=mix(esc(`أجبت عنه في البداية السريعة. الجواب: ${quoted((right||'').trim())}`));say.hidden=false;}
     const why=box.querySelector('.ex-why');if(why)why.hidden=false;
   }
   el.querySelectorAll('[data-card]').forEach(b=>b.addEventListener('click',()=>{

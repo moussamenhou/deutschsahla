@@ -321,7 +321,7 @@ html[data-theme="dark"] .dline .who{color:var(--gold-2)}
 .opt.wrong[disabled]:hover{border-color:var(--err)}
 .ex-fill{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .ex-fill .input{max-width:230px;font-family:var(--f-lat);direction:ltr;text-align:left}
-.ex-why{font-size:.83rem;color:var(--ink-2);background:var(--line-2);border-radius:var(--r-sm);padding:.55rem .7rem;margin-top:.65rem;line-height:1.7;unicode-bidi:plaintext}
+.ex-why{font-size:.83rem;color:var(--ink-2);background:var(--line-2);border-radius:var(--r-sm);padding:.55rem .7rem;margin-top:.65rem;line-height:1.7;unicode-bidi:plaintext;text-align:right}
 .ex-why b{color:var(--ok)}
 .words{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.5rem}
 .words button{padding:.4rem .6rem;border-radius:var(--r-sm);border:1px solid var(--line);background:transparent;font-family:var(--f-lat);font-size:.82rem;direction:ltr;transition:.15s}
@@ -1088,8 +1088,10 @@ body.has-wa .toast{bottom:calc(var(--tab) + 62px)}
 @media(prefers-reduced-motion:reduce){.wa-float{transition:none}}
 
 /* a wrong answer, said in words: what was picked, what is right, then the rule */
+/* the sentence under a wrong answer is an Arabic sentence with a German quote inside,
+   so it aligns with the card like every other line and plaintext keeps the German order */
 .ex-say{font-size:.86rem;color:var(--ink);background:var(--err-soft);border-radius:var(--r-sm);
-  padding:.5rem .7rem;margin-top:.6rem;line-height:1.75;unicode-bidi:plaintext}
+  padding:.5rem .7rem;margin-top:.6rem;line-height:1.75;unicode-bidi:plaintext;text-align:right}
 .ex-say-t{display:block;color:var(--err);font-weight:600;margin-bottom:.15rem}
 .hero-pick{font-size:.86rem;color:rgba(247,244,236,.74);margin-top:.75rem}
 .hero-pick b{color:#F7F4EC;font-weight:600}

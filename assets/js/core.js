@@ -25,13 +25,23 @@ export const mix=s=>String(s??'').replace(LATIN_RUN,(m,off,src)=>{
      German-only line legitimately ends in «=» or «:», and so does a trainer prompt. */
   if(!tail){
     const before=String(src).slice(0,off),after=String(src).slice(off+m.length);
-    const t=core.match(/[:=]+$/);
-    if(t&&AR_ONE.test(before)&&!/[A-Za-z\u00C0-\u024F\u0600-\u06FF]/.test(after)){tail=t[0];core=core.slice(0,-tail.length);}
+    const t=core.match(/[:=]+$/),next=after.replace(/^[\s\u00A0]+/,'');
+    /* a separator between the German run and the Arabic beside it belongs between them,
+       so it stays outside the island on either side: «Guten Abend = مساء الخير» */
+    if(t&&(AR_ONE.test(next.charAt(0))||(AR_ONE.test(before)&&!/[A-Za-z\u00C0-\u024F\u0600-\u06FF]/.test(after)))){tail=t[0];core=core.slice(0,-tail.length);}
   }
   const prev=String(src).slice(0,off).replace(/[\s\u00A0]+$/,'');
-  if(AR_ONE.test(prev.charAt(prev.length-1))){const h=core.match(/^[)\]}>»›]+/);if(h){head=h[0];core=core.slice(head.length);}}
+  /* …and a separator that opens the Arabic sentence's quote belongs there too: in
+     «الجملة الصحيحة: «Ich wohne in Berlin.»» the colon must sit next to the Arabic, not
+     at the far end of the island. */
+  if(AR_ONE.test(prev.charAt(prev.length-1))){const h=core.match(/^[:=]+|^[)\]}>»›]+/);if(h){head=h[0];core=core.slice(head.length);}}
   return head+(/[A-Za-z\u00C0-\u024F]/.test(core)?`<bdi class="lat">${core}</bdi>`:core)+tail;
 }).replace(/(<\/bdi>)([\u060C\u061B])/g,'$1\u2060$2');
+/* A quoted sentence closes itself. An answer that already ends in . ! or ؟ keeps its
+   own stop; one that does not gets a full stop after the guillemet. Every sentence the
+   site says back to a learner goes through this, so «Ich wohne in Berlin.» is never
+   printed as «Ich wohne in Berlin.». */
+export const quoted=t=>{const s=String(t??'');return /[\u061F.!?]$/.test(s)?`«${s}»`:`«${s}».`;};
 /* one way to print a count: 1307 -> 1.307. Every count on the site goes through
    this, so a new figure is grouped without anyone remembering to group it. */
 export const grp=n=>String(Math.round(Number(n)||0)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
