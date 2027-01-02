@@ -128,8 +128,8 @@ export default async function lessonPage(idIn){
         <div class="grammar">
           <h3>${esc(les.grammar.title)}</h3>
           <p>${mix(esc(les.grammar.body))}</p>
-          ${les.grammar.table?`<table class="gtable"><thead><tr>${les.grammar.table.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead>
-            <tbody>${les.grammar.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
+          ${les.grammar.table?`<table class="gtable"><thead><tr>${les.grammar.table.cols.map(c=>`<th>${mix(esc(c))}</th>`).join('')}</tr></thead>
+            <tbody>${les.grammar.table.rows.map(r=>`<tr>${r.map(c=>`<td>${mix(esc(c))}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
           ${les.grammar.tip?`<div class="tip"><span class="tip-ic">${ICON.bulb}</span><span>${mix(esc(les.grammar.tip))}</span></div>`:''}
           ${les.grammar.examples?`<div class="g-ex">${les.grammar.examples.map(e=>`<div class="row" style="gap:.55rem">
             <button class="audio-btn" data-say="${esc(e.de)}" aria-label="اسمع">${ICON.speaker}</button>
