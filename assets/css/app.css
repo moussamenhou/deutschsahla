@@ -327,6 +327,10 @@ html[data-theme="dark"] .dline .who{color:var(--gold-2)}
 .ex-fill{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .ex-fill .input{max-width:230px;font-family:var(--f-lat);direction:ltr;text-align:left}
 .ex-why{font-size:.83rem;color:var(--ink-2);background:var(--line-2);border-radius:var(--r-sm);padding:.55rem .7rem;margin-top:.65rem;line-height:1.7;unicode-bidi:plaintext;text-align:right}
+/* a German block inside the explanation — a model answer, a Lesen text — is German
+   prose, not an Arabic line: it keeps its own LTR base and left edge, whatever the
+   box around it does. Same shape as .ex-offer .de. */
+.ex-why .de{direction:ltr;text-align:left;unicode-bidi:plaintext}
 .ex-why b{color:var(--ok)}
 .words{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.5rem}
 .words button{padding:.4rem .6rem;border-radius:var(--r-sm);border:1px solid var(--line);background:transparent;font-family:var(--f-lat);font-size:.82rem;direction:ltr;transition:.15s}
