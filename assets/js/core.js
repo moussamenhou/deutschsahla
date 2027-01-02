@@ -201,6 +201,31 @@ export function minutesBetween(days){
 export const dailyGoal=()=>Math.max(5,Number(store.s.profile.minutes)||20);
 export function setDailyGoal(min){store.s.profile.minutes=Math.max(5,Math.min(120,Math.round(min)));store.save();}
 
+/* One painter for the daily goal. Three places show it — the header chip, the dashboard
+   ring and the «باقي X دقيقة» sentence — and before this each writer repainted one of
+   them, so changing the goal on the dashboard left the sentence reading the previous
+   goal (1/45 in the ring, «باقي 29» under it). Every writer calls this instead:
+   the wizard, the plan form and the dashboard chips. It reads the two numbers and
+   writes all three, so they cannot disagree. It never writes plan.minutes: nothing
+   reads the plan for the goal. */
+export function paintGoal(){
+  const g=Math.max(0,Math.round(dailyGoal()||0));
+  const today=minutesOn(todayStr());
+  const pct=g>0?Math.min(100,Math.round(today/g*100)):(today>0?100:0);
+  const say=g<=0?'لم تحدّد هدفاً بعد.':(today>=g?'أتممت هدف اليوم.':'باقي '+arNP(Math.max(0,g-today),'minute')+' للوصول إلى هدفك.');
+  document.querySelectorAll('[data-goal-num]').forEach(n=>{n.textContent=g;});
+  document.querySelectorAll('[data-goal-min]').forEach(n=>{n.textContent=today;});
+  document.querySelectorAll('[data-goal-say]').forEach(n=>{n.textContent=say;});
+  document.querySelectorAll('.dash-goal .ring').forEach(r=>{
+    r.style.setProperty('--p',pct);
+    const b=r.querySelector('b');
+    if(b)b.innerHTML=`${today}<span>/${g}</span>`;
+  });
+  document.querySelectorAll('[data-goal]').forEach(x=>{
+    x.classList.toggle('chip-gold',Number(x.dataset.goal)===g);
+  });
+}
+
 /* ---------- badges ---------- */
 export const BADGES=[
   {id:'first',name:'الخطوة الأولى',desc:'أول درس كامل',ic:'play',check:s=>Object.keys(s.lessons).length>=1},

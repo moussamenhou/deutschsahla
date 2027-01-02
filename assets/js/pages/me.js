@@ -1,5 +1,5 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
-  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP,grp,streakPhrase} from '../core.js';
+  minutesOn,minutesBetween,dailyGoal,setDailyGoal,paintGoal, arN, arNP,grp,streakPhrase} from '../core.js';
 import {nextLesson,resume,lastCompleted,resumeVerb} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
@@ -51,7 +51,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
         <div class="ring" style="--p:${goalPct}"><b>${todayMin}<span>/${goal}</span></b><i>دقيقة</i></div>
         <div style="min-width:0">
           <div class="h4" style="margin:0">هدف اليوم</div>
-          <p class="small" style="margin:.15rem 0 .5rem">${goalPct>=100?'أتممت هدف اليوم.':'باقي '+Math.max(0,goal-todayMin)+' دقيقة للوصول إلى هدفك.'}</p>
+          <p class="small" style="margin:.15rem 0 .5rem" data-goal-say>${goalPct>=100?'أتممت هدف اليوم.':'باقي '+arNP(Math.max(0,goal-todayMin),'minute')+' للوصول إلى هدفك.'}</p>
           <div class="row" style="gap:.3rem;flex-wrap:wrap">
             ${[10,20,30,45].map(v=>`<button class="chip ${v===goal?'chip-gold':''}" data-goal="${v}" style="cursor:pointer">${v} د</button>`).join('')}
           </div>
@@ -254,10 +254,9 @@ export async function progressPage(){
     el.querySelectorAll('[data-goal]').forEach(btn=>btn.addEventListener('click',()=>{
       const g=Number(btn.dataset.goal);if(!g)return;
       setDailyGoal(g);
-      const ring=el.querySelector('.dash-goal .ring');
-      if(ring){ring.querySelector('b').innerHTML=`${todayMin}<span>/${g}</span>`;
-        ring.style.setProperty('--p',Math.min(100,Math.round(todayMin/g*100)));}
-      el.querySelectorAll('[data-goal]').forEach(x=>x.classList.toggle('chip-gold',Number(x.dataset.goal)===g));
+      /* ring, sentence and header chip are one painter now: changing the goal here used
+         to leave the sentence and the header reading the previous number */
+      paintGoal();
       toast(`هدف اليوم: ${arNP(g,'minute')}`);
     }));
   }};
@@ -308,6 +307,7 @@ export async function planPage(){
       store.s.profile.targetDate=f.get('target');
       const plan=buildPlan(lessons,store.s.profile);
       store.s.plan=plan;store.save();
+      paintGoal();
       el.querySelector('#planOut').innerHTML=renderPlan(plan,lessons);
       toast('أُنشئت الخطة');
       el.querySelector('#planOut').scrollIntoView({behavior:'smooth'});

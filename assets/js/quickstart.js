@@ -8,7 +8,7 @@
 
    No account, no cookie: the two answers live in the same local store as the XP and the
    streak, and the minutes become the daily goal in the top bar. */
-import {esc,store,ICON,arNP,arN,grp,streakPhrase} from './core.js';
+import {esc,store,ICON,arNP,arN,grp,streakPhrase,paintGoal} from './core.js';
 import {resumeVerb} from './progress.js';
 
 const LEVELS=[
@@ -116,8 +116,9 @@ export function mountQuickStart(el,{lesson,lesson13}){
     const m=+b.dataset.min;
     box.querySelectorAll('[data-min]').forEach(x=>x.classList.toggle('on',x===b));
     store.s.profile.minutes=m;store.s.profile.days=days;store.save();
-    /* the header shows the goal now, not after a reload */
-    document.querySelectorAll('[data-goal-num]').forEach(n=>{n.textContent=m;});
+    /* the header shows the goal now, not after a reload: same painter the dashboard and
+       the plan form use, so all three numbers move together */
+    paintGoal();
     go.parentElement.hidden=false;
     mins=m;paintNote();
     go.parentElement.scrollIntoView({behavior:'smooth',block:'nearest'});
