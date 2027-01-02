@@ -9359,11 +9359,11 @@
        "q": "Teil 1 · Grammatik — السؤال 5",
        "opts": [
         "habe",
-        "hat",
-        "hätte"
+        "haben",
+        "habest"
        ],
        "a": 0,
-       "why": "النقل غير المباشر: Konjunktiv I يعني habe.",
+       "why": "النقل غير المباشر: Konjunktiv I «habe» — و«haben/habest» ماشي فبلاصتها مع «sie».",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-5",
@@ -9422,11 +9422,11 @@
        "q": "Teil 1 · Grammatik — السؤال 8",
        "opts": [
         "gestiegenen",
-        "steigenden",
-        "steigende"
+        "steigende",
+        "steigend"
        ],
-       "a": 1,
-       "why": "Partizip I + en للجمع.",
+       "a": 0,
+       "why": "Partizip II + en للجمع: «Die gestiegenen Mieten». و«steigende/steigend» ما كيمشيوش مع «Die … Mieten».",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-sprachbausteine-t1-8",
@@ -9631,12 +9631,12 @@
       {
        "q": "Teil 2 · Lexik — الفراغ (8)",
        "opts": [
-        "Können",
         "Könnten",
+        "Konnte",
         "Konnten"
        ],
-       "a": 1,
-       "why": "طلب مهذب: Könnten.",
+       "a": 0,
+       "why": "طلب مهذب: «Könnten Sie …» — و«Konnte/Konnten» زمن ماضي، ماشي طلب.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-18",
@@ -9652,12 +9652,12 @@
       {
        "q": "Teil 2 · Lexik — الفراغ (9)",
        "opts": [
-        "würde",
+        "werde",
         "wurde",
-        "werde"
+        "würden"
        ],
-       "a": 2,
-       "why": "المستقبل/النية: werde … wenden.",
+       "a": 0,
+       "why": "المستقبل/النية: «werde ich mich … wenden» — و«wurde» ماضي، و«würden» ماشي مع «ich».",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-sprachbausteine-t2-19",
@@ -11118,7 +11118,7 @@
         "Ihren"
        ],
        "a": 0,
-       "why": "„einer Antwort entgegensehen“ كتاخد Genitiv: „Ihrer Antwort“.",
+       "why": "«jemandem entgegensehen» كتاخد Dativ: «Ihrer Antwort» — مؤنث مفرد فالداتيف.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b2-2-sprachbausteine-t2-18",
@@ -11126,7 +11126,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "___ Ihrer Antwort sehe ich bis Ende der Woche entgegen."
+         "text": "___ Antwort sehe ich bis Ende der Woche entgegen."
         }
        ]
       },
@@ -11228,7 +11228,7 @@
        "src": "exam"
       },
       {
-       "q": "الموعد تدار حيت الطبيب مريض",
+       "q": "الموعد تأجل حيت الطبيب مريض",
        "opts": [
         "richtig — صحيح",
         "falsch — غالط"
@@ -12332,7 +12332,7 @@
         "dass"
        ],
        "a": 0,
-       "why": "„tun, als ob“ / „als“ + Konjunktiv II يعني كيدير راسو.",
+       "why": "«als ob» + Konjunktiv II — و«wie/dass» ما كيدخلوش هنا.",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-3-sprachbausteine-t1-6",
@@ -12340,7 +12340,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "Er tut so, ___ er nichts davon wüsste."
+         "text": "Er tut so, ___ ob er nichts davon wüsste."
         }
        ]
       },
@@ -12352,7 +12352,7 @@
         "deren"
        ],
        "a": 2,
-       "why": "„deren“ كترجع للجمع المؤنث „die Firma“ فالـGenitiv.",
+       "why": "«deren» كترجع لـ«die Firma»: مؤنث مفرد، والـGenitiv ديالها «deren».",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "telc-b2-3-sprachbausteine-t1-7",
@@ -12440,7 +12440,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "Ich möchte mich für die Fortbildung ___"
+         "text": "Ich möchte mich für die Fortbildung ___."
         }
        ]
       },

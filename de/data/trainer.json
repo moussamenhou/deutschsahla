@@ -5302,12 +5302,12 @@
       {
        "q": "Teil 1 · Grammatik — السؤال 5: «Sie sagte, sie ___ keine Zeit.»",
        "opts": [
-        "hat",
-        "hätte",
-        "habe"
+        "habe",
+        "haben",
+        "habest"
        ],
-       "a": 2,
-       "why": "النقل غير المباشر: Konjunktiv I = habe.",
+       "a": 0,
+       "why": "النقل غير المباشر: Konjunktiv I «habe» — و«haben/habest» ماشي فبلاصتها مع «sie».",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "m-b2-sprachbausteine-5",
@@ -5350,12 +5350,12 @@
       {
        "q": "Teil 1 · Grammatik — السؤال 8: «Die ___ Mieten belasten viele Familien.»",
        "opts": [
-        "steigenden",
         "gestiegenen",
-        "steigende"
+        "steigende",
+        "steigend"
        ],
        "a": 0,
-       "why": "Partizip I + en للجمع.",
+       "why": "Partizip II + en للجمع: «Die gestiegenen Mieten». و«steigende/steigend» ما كيمشيوش مع «Die … Mieten».",
        "teil": 1,
        "teilTitle": "Grammatik",
        "id": "m-b2-sprachbausteine-8",
@@ -5510,12 +5510,12 @@
       {
        "q": "Teil 2 · Lexik — الفراغ (8): «___ Sie mir bitte bis Ende des Monats bestätigen, dass …»",
        "opts": [
-        "Können",
+        "Konnte",
         "Könnten",
         "Konnten"
        ],
        "a": 1,
-       "why": "طلب مهذب: Könnten.",
+       "why": "طلب مهذب: «Könnten Sie …» — و«Konnte/Konnten» زمن ماضي، ماشي طلب.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "m-b2-sprachbausteine-18",
@@ -5526,12 +5526,12 @@
       {
        "q": "Teil 2 · Lexik — الفراغ (9): «Andernfalls ___ ich mich an die Verbraucherzentrale wenden.»",
        "opts": [
-        "würde",
+        "wurden",
         "wurde",
         "werde"
        ],
        "a": 2,
-       "why": "المستقبل/النية: werde … wenden.",
+       "why": "المستقبل/النية: «werde ich mich … wenden» — و«wurde» ماضي، و«würden» ماشي مع «ich».",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "m-b2-sprachbausteine-19",
