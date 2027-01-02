@@ -43,7 +43,7 @@ export async function learnIndex(landing){
       <div class="row-between"><div class="kicker">المسار</div><a class="chip band-chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
       <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} إلى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
       <p class="lead" style="margin:0">اختر المستوى، وادخل إلى الوحدات. كل درس فيه مفردات، وقاعدة، وحوار، وتمارين تصحح نفسها.</p>
-      ${nl.allDone?`<p class="small" style="margin:.35rem 0 0;color:#F7F4EC">أكملت دروس المسار كلها — ${all.done} من ${all.total}. القائمة تحت مفتوحة للمراجعة، وآخر درس وصلت إليه هو اللي فوق.</p>`:''}
+      ${nl.allDone?`<p class="small" style="margin:.35rem 0 0;color:#F7F4EC">أكملت دروس المسار كلها — ${all.done} من ${all.total}. القائمة تحت مفتوحة للمراجعة، وآخر درس وصلت إليه هو اللي فوق. الخطوة اللي بعدها هي <a href="#/exam" style="color:#F0D9A0;font-weight:700">الامتحانات</a>.</p>`:''}
     </div>
   </div>`;
   return shell(`

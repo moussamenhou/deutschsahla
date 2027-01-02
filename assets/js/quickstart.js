@@ -57,8 +57,14 @@ function resumeHTML(r){
       ${r.streak?`<span class="qs-dot"></span><span class="qs-streak">${streakPhrase(r.streak)}</span>`:''}
     </div>
     <div class="qs-go">
-      <a class="btn btn-primary btn-lg" href="#/lesson/${esc(r.id)}">${resumeVerb(r)} ${ICON.arrow}</a>
-      <a class="btn btn-ghost btn-lg" href="#/quick/${esc(r.id)}">خمس تمارين سريعة</a>
+      ${r.allDone
+        /* a learner who finished all 130 lessons is not sent back to lesson one: the next
+           real thing this site has for them is the papers, so the way in is the exam shelf
+           and the lesson they just finished is the smaller control underneath */
+        ? `<a class="btn btn-primary btn-lg" href="#/exam">امتحاناتك${r.level?`: ${esc(String(r.level).toUpperCase())}`:''} ${ICON.arrow}</a>
+           <a class="btn btn-ghost btn-sm" href="#/lesson/${esc(r.id)}">أعد الدرس</a>`
+        : `<a class="btn btn-primary btn-lg" href="#/lesson/${esc(r.id)}">${resumeVerb(r)} ${ICON.arrow}</a>
+           <a class="btn btn-ghost btn-lg" href="#/quick/${esc(r.id)}">خمس تمارين سريعة</a>`}
     </div>
   </div>`;
 }
