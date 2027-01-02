@@ -9,7 +9,7 @@
    - never serves a stale build after a deploy: HTML, JS, CSS and data go to the network
      first with cache revalidation, and only fall back to the cache when the network fails
 */
-const VERSION = 'v2-922d1f86c4'; /* seo:stamp */
+const VERSION = 'v2-6f4a74c143'; /* seo:stamp */
 const ROOT = new URL('./', self.location).pathname; /* /almaniti/ */
 /* en and fr are still served if someone has an old link, but they are unlinked and
    noindexed, so their shells are not precached any more: that was en's 445KB

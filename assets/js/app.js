@@ -285,7 +285,19 @@ document.addEventListener('click',async e=>{
   const lg=e.target.closest('[data-lang]');
   if(lg){e.preventDefault();setLang(lg.dataset.lang);if(location.hash==='#/learn'||location.hash==='#/'){render();}else{location.hash='#/learn';}return;}
   const th=e.target.closest('[data-theme-toggle]');
-  if(th){toggleTheme();render();return;}
+  if(th){
+    /* The theme is one attribute on <html>, and the only thing drawn from it is this
+       button's own icon — so repaint the icon and stop there. Re-rendering the route
+       here re-mounted the page under the learner: a matching round lost its board and
+       its score, an ordering round restarted with a new sentence, and an exam would
+       have gone back to question one. */
+    toggleTheme();
+    const dark=document.documentElement.dataset.theme==='dark';
+    th.innerHTML=dark?ICON.sun:ICON.moon;
+    th.setAttribute('aria-label',dark?'الوضع النهاري':'الوضع الليلي');
+    th.setAttribute('aria-pressed',String(dark));
+    return;
+  }
   /* scoped to the home page's demo rows on purpose: a bare [data-reveal] on the document
      catches every future control that happens to use the same name, and one of them
      (the «أرني الجواب» button in a lesson) threw on every press because it has no
