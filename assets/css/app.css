@@ -640,7 +640,17 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 /* the film used to take the whole first screen: at 390 its 9:16 panel ran to 861px under a
    237px head, so a reader who tapped a story saw art and no story. The cap leaves the first
    German line of the translation above the fold at 390; the film keeps its 9:16 shape and
-   is letterboxed, never cropped. */
+   is letterboxed, never cropped.
+   Measured, so nobody has to rediscover it:
+     390x844  film 270, first German line of the translation at 761  (above the fold)
+     390x844  the same with a two-line title: 736
+     320x640  film 270, that line at 761                            (below the fold)
+     320x568  film 270, that line at 761, and 819 when the title wraps to two lines
+   At 320 the head is 237 and the button, the note and the card head take about 250 more, so
+   putting that line above a 568 fold needs the film at about 80px, or the button and the
+   note dropped, or the film moved under the text. All three are a redesign of the page for
+   a width the audience barely holds, so it stays as it is: at 320 the first screen shows the
+   title, the film and the button, which is the thing that was broken before. */
 .story-video{width:100%;aspect-ratio:9/16;max-height:min(74vh,270px);border-radius:var(--r-lg);background:var(--navy-950);display:block;margin:0 auto;object-fit:contain}
 .story-beat{margin:0 0 .7rem;display:flex;flex-direction:column;gap:.15rem}
 .story-beat span{font-size:.9rem;line-height:1.75}
