@@ -134,7 +134,7 @@ function mount(el,c,rec){
       stage.innerHTML=`${head}${bar(done)}<div class="card card-pad">
         <div class="row-between"><span class="q-num">سؤال ${qi+1} من ${p.questions.length}</span><span class="chip">${esc(p.name)}</span></div>
         ${q.text?`<div class="ex-why" style="margin:.5rem 0;background:var(--line-2)"><div class="de" style="white-space:pre-line">${esc(q.text)}</div></div>`:''}
-        <div class="ex-q" style="margin-top:.4rem">${esc(q.q)}</div>
+        <div class="ex-q" style="margin-top:.4rem">${mix(esc(q.q))}</div>
         ${q.say?`<div class="listen-box"><button class="audio-btn" data-say="${esc(q.say)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اضغط لتسمع (ويمكنك الإعادة)</div></div>`:''}
         <div class="ex-opts" style="margin-top:.6rem">${q.opts.map((o,j)=>`<button class="opt" data-p="${j}"><span class="k">${'ABCD'[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
         <div class="ex-why" id="why" hidden></div>
