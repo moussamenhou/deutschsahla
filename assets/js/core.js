@@ -19,6 +19,15 @@ export const mix=s=>String(s??'').replace(LATIN_RUN,(m,off,src)=>{
      belongs to, so «Er ist ___. (عازب)» keeps its pair around عازب. */
   const next=String(src).slice(off+m.length).replace(/^[\s\u00A0]+/,'').charAt(0);
   if(AR_ONE.test(next)){const t=core.match(/[({\[«‹]+$/);if(t){tail=t[0];core=core.slice(0,-tail.length);}}
+  /* A separator that closes an Arabic sentence is not part of the German run either:
+     «الفرق بين du و Sie:» wants its colon at the end of the Arabic line, not at the far
+     end of the island. Only when Arabic precedes the run and nothing follows it — a
+     German-only line legitimately ends in «=» or «:», and so does a trainer prompt. */
+  if(!tail){
+    const before=String(src).slice(0,off),after=String(src).slice(off+m.length);
+    const t=core.match(/[:=]+$/);
+    if(t&&AR_ONE.test(before)&&!/[A-Za-z\u00C0-\u024F\u0600-\u06FF]/.test(after)){tail=t[0];core=core.slice(0,-tail.length);}
+  }
   const prev=String(src).slice(0,off).replace(/[\s\u00A0]+$/,'');
   if(AR_ONE.test(prev.charAt(prev.length-1))){const h=core.match(/^[)\]}>»›]+/);if(h){head=h[0];core=core.slice(head.length);}}
   return head+(/[A-Za-z\u00C0-\u024F]/.test(core)?`<bdi class="lat">${core}</bdi>`:core)+tail;
