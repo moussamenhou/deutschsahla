@@ -27,7 +27,7 @@ export default async function home(){
   const lvNames=a=>a.map(x=>x.name).join(' · ');
   /* the exam count and its level list are filled after the first paint */
   const examsLabel=n=>n==='…'?'…':arN(n,'exam');
-  const levelsLabel=()=>examLevels.length?' ('+examLevels.join(' · ')+')':'';
+  const levelsLabel=()=>examLevels.length?'('+examLevels.join(' · ')+')':'';
   const les=l1.lessons[0];
   /* the front door opens the lesson the reader is actually on, not a level picker:
      a stranger should not have to decide what level they are before they see one */
@@ -46,6 +46,32 @@ export default async function home(){
   const heroQ=pool.find(x=>(x.type==='mcq'||x.type==='listen')&&x.opts&&x.opts.length)||null;
   const heroLine=les.dialog[0];
   const mod=c.modules.find(m=>m.id==='a1-m01')||{};
+
+  /* the demo panel is the stranger's door. A learner who has opened a lesson already has
+     the continue card above it, and lesson one a second time is an invitation backwards. */
+  const demoPanel=anyDone?'':`    <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
+      <div class="dp-top">
+        <div class="t">الوحدة 1 · الدرس 1<span>${esc(mod.titleDe||'A1')}</span></div>
+        <span class="chip">${arNP(les.minutes,'minute')}</span>
+      </div>
+      <div class="dp-sentence">
+        <div class="say">
+          <div class="de">${esc(heroLine.de)}</div>
+          <div class="ar">${esc(heroLine.ar)}</div>
+        </div>
+        <button class="audio-btn" data-say="${esc(heroLine.de)}" aria-label="اسمع الجملة">${ICON.speaker}</button>
+      </div>
+      ${heroQ?`<div class="dp-q" id="dpq" data-a="${heroQ.a}">
+        <div class="q">${mix(esc(heroQ.q))}</div>
+        <div class="opts">${heroQ.opts.map((o,j)=>`<button class="dp-opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span>${mix(esc(o))}</span></button>`).join('')}</div>
+        <div class="dp-why" id="dpwhy" hidden>${heroQ.why?mix(esc(heroQ.why)):''}</div>
+      </div>`:''}
+      <div class="dp-foot">
+        <span class="pip"></span>
+        <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${grp(audioCount)}</span> ملف صوتي</span>
+        <a class="go" href="#/lesson/a1-m01-l1">افتح الدرس ${ICON.arrow}</a>
+      </div>
+    </div>`;
 
   const html=`
 <header class="lp-nav"><div class="wrap">
@@ -89,29 +115,7 @@ export default async function home(){
       ${skillStrip()}
     </div>
 
-    <div class="demo-panel" aria-label="عيّنة من الدرس الأول">
-      <div class="dp-top">
-        <div class="t">الوحدة 1 · الدرس 1<span>${esc(mod.titleDe||'A1')}</span></div>
-        <span class="chip">${arNP(les.minutes,'minute')}</span>
-      </div>
-      <div class="dp-sentence">
-        <div class="say">
-          <div class="de">${esc(heroLine.de)}</div>
-          <div class="ar">${esc(heroLine.ar)}</div>
-        </div>
-        <button class="audio-btn" data-say="${esc(heroLine.de)}" aria-label="اسمع الجملة">${ICON.speaker}</button>
-      </div>
-      ${heroQ?`<div class="dp-q" id="dpq" data-a="${heroQ.a}">
-        <div class="q">${mix(esc(heroQ.q))}</div>
-        <div class="opts">${heroQ.opts.map((o,j)=>`<button class="dp-opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span>${mix(esc(o))}</span></button>`).join('')}</div>
-        <div class="dp-why" id="dpwhy" hidden>${heroQ.why?mix(esc(heroQ.why)):''}</div>
-      </div>`:''}
-      <div class="dp-foot">
-        <span class="pip"></span>
-        <span><span data-st="lessons">${st.lessons}</span> درس · <span data-st="audio">${grp(audioCount)}</span> ملف صوتي</span>
-        <a class="go" href="#/lesson/a1-m01-l1">افتح الدرس ${ICON.arrow}</a>
-      </div>
-    </div>
+    ${demoPanel}
   </div>
 </section>
 
@@ -155,7 +159,7 @@ export default async function home(){
     </div>`).join('')}
     <div class="row-between" style="margin-top:var(--sp-5);flex-wrap:wrap;gap:.6rem">
       <span class="tiny">هذه ${demo.length} ${arN(demo.length,'sentence')} من أصل <span data-st="lessons">${st.lessons}</span> درساً. والباقي في المسار.</span>
-      <a class="btn btn-sm btn-primary" href="#/lesson/a1-m01-l1">افتح الدرس كامل ${ICON.arrow}</a>
+      <a class="btn btn-sm btn-primary" href="${anyDone?'#/exam':'#/lesson/a1-m01-l1'}">${anyDone?'افتح الامتحان':'افتح الدرس كامل'} ${ICON.arrow}</a>
     </div>
   </div>
 </div></section>
@@ -182,7 +186,7 @@ export default async function home(){
       <li><span data-st="lessons">${st.lessons}</span> درساً كاملاً في ${ready.length} مستويات: مفردات، قواعد، حوارات، وتمارين</li>
       <li>قاموس <span data-st="words">${grp(st.words)}</span> كلمة بالنطق الألماني</li>
       <li>بطاقات مفردات بمراجعة متباعدة</li>
-      <li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span> بنماذج جواب</li>
+      <li><span><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت بنماذج جواب <span class="lv-nowrap" data-st="examLevels">${levelsLabel()}</span></span></li>
       <li>خطة دراسة حسب هدفك ووقتك</li>
       <li>شهادة إتمام داخلية لكل مستوى (من DeutschSahla، وليست من telc)</li>
     </ul></div>
@@ -204,7 +208,7 @@ export default async function home(){
     <div class="plan">
       <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${grp(st.words)}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت<span data-st="examLevels">${levelsLabel()}</span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
+      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${grp(st.words)}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت <span class="lv-nowrap" data-st="examLevels">${levelsLabel()}</span></span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
       <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
       <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
     </div>
@@ -284,7 +288,7 @@ export default async function home(){
         set('examsLabel',arN(n,'exam'));
         set('audio',s2.audioFiles||0);
         const lvls=s2.examLevels||[];
-        set('examLevels',lvls.length?' ('+lvls.join(' · ')+')':'');
+        set('examLevels',lvls.length?'('+lvls.join(' · ')+')':'');
       }).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(fill,{timeout:1200});else setTimeout(fill,300);
