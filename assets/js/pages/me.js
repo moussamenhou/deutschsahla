@@ -6,7 +6,8 @@ import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
 import {cardStats} from '../srs.js';
 import * as SPK from '../speak.js';
-import {PAY_LINK,SUPPORT_AMOUNTS,waSupport} from '../support.js';
+import {PREMIUM_PLANS,premiumIntentUrl} from '../support.js';
+import {isPremiumConfigured,getMembershipState,requestPremiumLogin} from '../premium.js';
 
 /* level ids are language-prefixed in English (en-a1 …); German ones are bare (a1 …) */
 function lvHref(id){const l=D.getLang();if(l==='de')return id;return new RegExp('^'+l+'-').test(id)?id:l+'-'+id;}
@@ -170,7 +171,7 @@ export async function progressPage(){
         <a class="chip" href="#/plan" style="text-decoration:none">${ICON.target||''} خطة الدراسة</a>
         <a class="chip" href="#/read" style="text-decoration:none">القراءة</a>
         <a class="chip" href="#/write" style="text-decoration:none">الكتابة</a>
-        <a class="chip" href="#/premium" style="text-decoration:none">الدعم والشكر</a>
+        <a class="chip" href="#/premium" style="text-decoration:none">Premium</a>
       </div>
     </div>
 
@@ -450,69 +451,87 @@ export async function placementPage(){
 
 export async function premiumPage(){
   const site=await D.site();
-  const wa=waSupport(site.whatsapp,0);
+  const priceCard=plan=>`<div class="plan${plan.id==='yearly'?' hot':''}">
+      <div class="row-between"><div class="h3"${plan.id==='yearly'?' style="color:#F8F6EF"':''}>${plan.label}</div>${plan.badge?`<span class="chip chip-gold">${plan.badge}</span>`:''}</div>
+      <div class="price">${plan.amount} <small>درهم / ${plan.unit}</small></div>
+      <p class="small"${plan.id==='yearly'?' style="color:rgba(247,244,236,.72)"':''}>وصول Premium المقترح لكل دروس A1–C1 والتمارين والامتحانات والملفات الصوتية.</p>
+      <div class="row" style="gap:.5rem;flex-wrap:wrap;margin-top:auto">
+        <a class="btn btn-primary" href="${premiumIntentUrl(site.whatsapp,plan.id,'mastercard')}" target="_blank" rel="noopener">استفسر عبر Mastercard</a>
+        <a class="btn btn-ghost" style="${plan.id==='yearly'?'color:#F8F6EF;border-color:rgba(247,244,236,.4);':''}" href="${premiumIntentUrl(site.whatsapp,plan.id,'cashplus')}" target="_blank" rel="noopener">استفسر عبر Cash Plus</a>
+      </div>
+    </div>`;
   const html=shell(`<div class="page page-narrow">
-    <div class="page-head"><div class="kicker">الدعم</div><h1 class="h2">ادعم DeutschSahla</h1>
-      <p class="lead" style="margin:0">كل ما على الموقع مفتوح: بلا تسجيل، بلا إعلانات، وبلا محتوى مقفل. من أراد أن يساهم في استمراره فله ذلك، ولا شيء هنا مقابل مال.</p></div>
+    <div class="page-head"><div class="kicker">DeutschSahla Premium</div><h1 class="h2">تعلّم من A1 إلى C1 بخطّة واحدة</h1>
+      <p class="lead" style="margin:0">نسخة Premium ستجمع الدروس الكاملة والتمارين والامتحانات والسمع والنطق في عضوية واحدة، مع بداية مجانية بسيطة للمتعلمين الجدد.</p></div>
 
     <div class="card card-pad">
-      <div class="h4">اختر مبلغاً</div>
-      <p class="small" style="margin:.3rem 0 .9rem">${SUPPORT_AMOUNTS.join(' أو ')} درهم، أو مبلغ آخر تكتبه أنت. الضغط على المبلغ يفتح واتساب برسالة فيها المبلغ.</p>
-      <div class="sup-amts">
-        ${SUPPORT_AMOUNTS.map(n=>`<a class="sup-amt" href="${waSupport(site.whatsapp,n)}" target="_blank" rel="noopener"><b>${n}</b><small>درهم</small></a>`).join('')}
-        <button class="sup-amt sup-amt-other" type="button" data-sup-other>مبلغ آخر</button>
-      </div>
-      <div class="sup-other" data-sup-box hidden>
-        <label class="field"><span>المبلغ بالدرهم</span><input class="input" type="number" min="1" step="1" inputmode="numeric" placeholder="مثلاً 75" data-sup-amt></label>
-        <a class="btn btn-primary" data-sup-go href="${wa}" target="_blank" rel="noopener">أرسل على واتساب</a>
-        <p class="tiny" data-sup-hint style="flex-basis:100%;margin:.1rem 0 0">اكتب المبلغ أولاً.</p>
-      </div>
-      ${PAY_LINK?`<a class="btn btn-navy btn-block" style="margin-top:.8rem" href="${PAY_LINK}" target="_blank" rel="noopener">ادفع عبر الإنترنت</a>`:''}
-      <div class="note">الدفع لا يقع على الموقع: لا نطلب منك بطاقة هنا، ولا يخصم الموقع أي مبلغ. يُتفق عليه في واتساب بإحدى طريقتين: تحويل بنكي إلى CIH، أو بطاقة Mastercard.</div>
+      <div class="row-between" style="gap:.8rem;flex-wrap:wrap"><div><div class="h4">النسخة المجانية</div><p class="small" style="margin:.3rem 0 0">بداية بسيطة من A1 مع عيّنة من الدروس والتمارين.</p></div><span class="chip chip-ok">مجانية</span></div>
+      <div class="note" style="margin-top:.9rem">${isPremiumConfigured()?'سجّل الدخول أدناه للتحقق من عضويتك.':'العضوية المدفوعة قيد التجهيز. كل المواد المنشورة حالياً ما زالت مفتوحة إلى أن يكتمل نظام الوصول الآمن.'}</div>
+    </div>
+
+    <div class="secx-head"><div class="kicker">الأسعار المقترحة</div><span class="tiny">بالدرهم المغربي</span></div>
+    <div class="plans">${PREMIUM_PLANS.map(priceCard).join('')}</div>
+
+    <div class="card card-pad" style="margin-top:var(--sp-5)">
+      <div class="h4">دخول أعضاء Premium</div>
+      <p class="small" data-premium-status style="margin:.35rem 0 .8rem">${isPremiumConfigured()?'أدخل بريدك الإلكتروني لنرسل لك رابط دخول آمن.':'تسجيل الدخول سيتاح بعد إعداد مشروع العضوية.'}</p>
+      <form id="premiumLoginForm" class="row" style="gap:.5rem;flex-wrap:wrap">
+        <label class="field" style="flex:1 1 230px"><span>البريد الإلكتروني</span><input class="input" type="email" name="email" autocomplete="email" required placeholder="name@example.com"${isPremiumConfigured()?'':' disabled'}></label>
+        <button class="btn btn-navy" type="submit"${isPremiumConfigured()?'':' disabled'}>أرسل رابط الدخول</button>
+      </form>
     </div>
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="h4">على ماذا يذهب الدعم</div>
+      <div class="h4">طرق الدفع عند الإطلاق</div>
       <ul class="list-plain" style="margin-top:.4rem">
-        <li><span class="ic">•</span><span>استضافة الموقع والنطاق، حتى يبقى مفتوحاً للجميع.</span></li>
-        <li><span class="ic">•</span><span>تجهيز الملفات الصوتية: التسجيل والمراجعة.</span></li>
-        <li><span class="ic">•</span><span>كتابة الدروس ونماذج الامتحانات الجديدة.</span></li>
+        <li><span class="ic">•</span><span>Mastercard عبر صفحة دفع تجارية آمنة.</span></li>
+        <li><span class="ic">•</span><span>Cash Plus عبر رمز دفع خاص بالطلب.</span></li>
       </ul>
-      <p class="small" style="margin:.6rem 0 0">ولا يشتري الدعم شيئاً مقفلاً: من لم يدفع يرى ما يرى من دفع.</p>
+      <p class="small" style="margin:.6rem 0 0">زر واتساب يسجّل اهتمامك بالخطة وطريقة الدفع فقط. لا ترسل رقم البطاقة أو رمزها في واتساب.</p>
     </div>
 
     <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="h4">شكراً</div>
-      <p class="small" style="margin:.4rem 0 0">لا يوجد داعمون بعد، فهذا القسم فارغ اليوم. وأول من يدعم يُكتب اسمه هنا إن أراد، أو يبقى الدعم بلا اسم.</p>
-    </div>
-
-    <div class="card card-pad" style="margin-top:var(--sp-5)">
-      <div class="h4">ما لن نقوله</div>
+      <div class="h4">ما الذي نجهزه</div>
       <ul class="list-plain" style="margin-top:.4rem">
-        <li><span class="ic">•</span><span>لا شهادة معتمدة من telc: تلك لا تُؤخذ إلا من مركز امتحان رسمي.</span></li>
-        <li><span class="ic">•</span><span>لا يوجد أساتذة الآن: المحتوى مكتوب، والتصحيح ذاتي مقابل نموذج.</span></li>
-        <li><span class="ic">•</span><span>لا أرقام طلبة مخترعة: المنصة جديدة، والأرقام التي تراها هي أرقام المحتوى.</span></li>
+        <li><span class="ic">•</span><span>دروس كاملة من A1 إلى C1 بالعربية.</span></li>
+        <li><span class="ic">•</span><span>تمارين ومراجعة مفردات وامتحانات تجريبية بمؤقت.</span></li>
+        <li><span class="ic">•</span><span>ملفات صوتية للتدرب على النطق والسمع.</span></li>
       </ul>
+      <div class="note" style="margin-top:.8rem">الأسعار مقترحة الآن. لن يبدأ تحصيل المال أو قفل المحتوى قبل ربط الدفع والتحقق الآمن من العضوية.</div>
     </div>
   </div>`,{active:'me'});
   return {html,mount(el){
-    const btn=el.querySelector('[data-sup-other]');
-    const box=el.querySelector('[data-sup-box]');
-    const inp=el.querySelector('[data-sup-amt]');
-    const go=el.querySelector('[data-sup-go]');
-    const hint=el.querySelector('[data-sup-hint]');
-    if(!btn||!box||!inp||!go||!hint)return;
-    const sync=()=>{
-      const n=parseInt(inp.value,10);
-      const ok=Number.isFinite(n)&&n>0;
-      go.href=ok?waSupport(site.whatsapp,n):wa;
-      go.classList.toggle('is-off',!ok);
-      go.setAttribute('aria-disabled',ok?'false':'true');
-      hint.textContent=ok?`ستفتح رسالة واتساب فيها المبلغ: ${n} درهم.`:'اكتب المبلغ أولاً.';
+    const form=el.querySelector('#premiumLoginForm');
+    const status=el.querySelector('[data-premium-status]');
+    if(!form||!status)return;
+    let alive=true;
+    const showMembership=async()=>{
+      if(!isPremiumConfigured())return;
+      try{
+        const state=await getMembershipState();
+        if(!alive)return;
+        if(!state.user)status.textContent='أدخل بريدك الإلكتروني لنرسل لك رابط دخول آمن.';
+        else if(state.member){
+          const expiry=state.membership.expires_at?` حتى ${fmtDate(state.membership.expires_at.slice(0,10))}`:'';
+          status.textContent=`أهلاً ${state.user.email}. عضويتك Premium فعّالة${expiry}.`;
+        }else status.textContent=`أهلاً ${state.user.email}. لا توجد عضوية Premium فعّالة لهذا الحساب حالياً.`;
+      }catch(e){if(alive)status.textContent='تعذّر الاتصال بخدمة العضوية. أعد المحاولة بعد قليل.';}
     };
-    btn.addEventListener('click',()=>{box.hidden=false;btn.hidden=true;inp.focus();});
-    inp.addEventListener('input',sync);
-    sync();
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const input=form.elements.email;
+      if(!input||!input.value)return;
+      const button=form.querySelector('button[type="submit"]');
+      if(button)button.disabled=true;
+      status.textContent='جارٍ إرسال رابط الدخول…';
+      try{
+        await requestPremiumLogin(input.value);
+        status.textContent='أرسلنا رابط دخول إلى بريدك. افتحه للعودة إلى DeutschSahla.';
+      }catch(err){status.textContent='لم نتمكن من إرسال الرابط. تأكد من البريد وإعداد خدمة العضوية.';}
+      finally{if(button&&alive)button.disabled=false;}
+    });
+    showMembership();
+    return ()=>{alive=false;};
   }};
 }
 

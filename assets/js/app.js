@@ -7,6 +7,7 @@ import {setLang,getLang,getSite,idLang} from './data.js';
 import {applyMeta} from './meta.js';
 import {syncChannelFloat} from './wafloat.js';
 import {shell} from './ui.js';
+import {isPremiumConfigured} from './premium.js';
 
 const P={
   home:      ()=>import('./pages/home.js').then(m=>m.default),
@@ -255,6 +256,14 @@ export async function render(){
     watchReveals(app);
   }catch(err){
     console.error(err);
+    if(err&&err.code==='PREMIUM_REQUIRED'&&isPremiumConfigured()){
+      app.innerHTML=`<div class="page page-narrow" style="padding-top:3rem">
+        <div class="kicker">DeutschSahla Premium</div>
+        <h1 class="h2">هذا المحتوى ضمن العضوية الكاملة</h1>
+        <p class="small">ابدأ بعينة A1 المجانية، أو سجّل الدخول إذا كانت لديك عضوية Premium.</p>
+        <a class="btn btn-primary" href="#/premium">تفاصيل العضوية وتسجيل الدخول</a></div>`;
+      return;
+    }
     /* a file this site does not carry is not a connection problem, and must not be
        reported as one: the learner would go and check their wifi for our gap. */
     if(err&&err.status===404){

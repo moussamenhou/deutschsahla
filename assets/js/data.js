@@ -2,6 +2,7 @@
    Level availability is derived from the module data, never hard-coded:
    a level is "ready" as soon as at least one of its modules is ready. */
 import {store,norm} from './core.js';
+import {isPremiumConfigured,downloadPremiumJSON} from './premium.js';
 /* Each language is now its own site: /de/, /en/, /fr/, each carrying only its own
    data/ next to its page. The page sets window.ALMANITI_SITE before the app loads,
    and from then on the language is fixed: it is not a stored setting any more, so a
@@ -27,7 +28,10 @@ export const media=path=>{
 };
 const root=()=>{if(SITE)return 'data/';const l=getLang();return l==='en'?'data/en/':l==='fr'?'data/fr/':'data/';};
 const cache=new Map();
+const PREMIUM_DATA_NAMES=new Set(['dict.json','exams.json','placement.json','vocab.json','trainer.json','listening.json','stories.json','reading.json','writing.json','trainer-new.json']);
+const isPremiumDataPath=path=>SITE==='de'&&isPremiumConfigured()&&/^data\/[^/]+\.json$/.test(path)&&PREMIUM_DATA_NAMES.has(path.slice(5));
 async function getJSON(path){
+  if(isPremiumDataPath(path))return downloadPremiumJSON(path.slice(5));
   if(cache.has(path))return cache.get(path);
   const p=fetch(path).then(r=>{if(!r.ok){const e=new Error(path+' '+r.status);e.status=r.status;e.path=path;throw e;}return r.json()});
   cache.set(path,p);return p;
@@ -51,7 +55,16 @@ function normalize(c){
   return c;
 }
 export const course=async()=>normalize(await getJSON(root()+'course.json'));
-export const lessons=(m)=>getJSON(root()+`lessons/${m}.json`);
+export const lessons=async(m)=>{
+  if(SITE==='de'&&isPremiumConfigured()){
+    const c=await course();
+    const mod=c.modules.find(x=>x.id===m);
+    if(mod&&(mod.level!=='a1'||Number(mod.n)>2)){
+      return downloadPremiumJSON(`lessons/${m}.json`);
+    }
+  }
+  return getJSON(root()+`lessons/${m}.json`);
+};
 export const dict=()=>getJSON(root()+'dict.json');
 export const exams=()=>getJSON(root()+'exams.json');
 export const placement=()=>getJSON(root()+'placement.json');

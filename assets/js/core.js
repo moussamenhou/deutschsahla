@@ -1,4 +1,5 @@
 /* DeutschSahla — state, storage, xp, badges, audio, helpers */
+import {isPremiumConfigured,downloadPremiumJSON,premiumSignedUrl} from './premium.js';
 const KEY='almaniti.v1';
 export const todayStr=()=>new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD local
 export const dayDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
@@ -263,12 +264,20 @@ export function toast(msg){
 }
 
 /* ---------- audio ---------- */
-let manifest=null,manifestLang=null,curAudio=null,curBtn=null;
-export async function loadAudioManifest(){
+let manifest=null,manifestLang=null,curAudio=null,curBtn=null,premiumAudioKeys=new Set();
+export async function loadAudioManifest(force=false){
   const want=(typeof window!=='undefined'&&window.ALMANITI_SITE)||((store.s&&store.s.lang)==='en'?'en':(store.s&&store.s.lang)==='fr'?'fr':'de');
-  if(manifest&&manifestLang===want)return manifest;
+  if(manifest&&manifestLang===want&&!force)return manifest;
   const src=(typeof window!=='undefined'&&window.ALMANITI_SITE)?'data/audio.json':(want==='en'?'data/en/audio.json':want==='fr'?'data/fr/audio.json':'data/audio.json');
   try{const r=await fetch(src);manifest=await r.json();manifestLang=want;}catch(e){manifest={};manifestLang=want;}
+  premiumAudioKeys=new Set();
+  if(want==='de'&&typeof window!=='undefined'&&window.ALMANITI_SITE==='de'&&isPremiumConfigured()){
+    try{
+      const paid=await downloadPremiumJSON('audio-premium.json');
+      premiumAudioKeys=new Set(Object.keys(paid||{}));
+      manifest={...manifest,...paid};
+    }catch(e){if(e&&e.code!=='PREMIUM_REQUIRED')console.warn('Premium audio index is not available yet.');}
+  }
   return manifest;
 }
 /* The clips live in one shared folder at the Pages root while the pages sit one level
@@ -277,13 +286,22 @@ export function audioUrl(text){
   if(!manifest||!text)return null;
   const k=norm(text);const f=manifest[k];
   if(!f)return null;
+  if(premiumAudioKeys.has(k))return `premium-audio:${f}`;
   const site=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
   return (site?'../':'')+`assets/audio/v/${f}`;
 }
 export function norm(t){return String(t||'').toLowerCase().replace(/[.,!?;:„“"'’()\[\]]/g,'').replace(/\s+/g,' ').trim();}
+export async function resolveAudioUrl(text){
+  await loadAudioManifest();
+  const k=norm(text),f=manifest&&manifest[k];
+  if(!f)return null;
+  if(premiumAudioKeys.has(k))return premiumSignedUrl(`audio/v/${f}`,900);
+  const site=(typeof window!=='undefined'&&window.ALMANITI_SITE)||null;
+  return (site?'../':'')+`assets/audio/v/${f}`;
+}
 export async function playText(text,btn){
   await loadAudioManifest();
-  const url=audioUrl(text);
+  const url=await resolveAudioUrl(text);
   if(!url){toast('لم يُعثر على الملف الصوتي.');return;}
   if(curAudio){curAudio.pause();if(curBtn)curBtn.classList.remove('playing');}
   const a=new Audio(url);curAudio=a;curBtn=btn||null;

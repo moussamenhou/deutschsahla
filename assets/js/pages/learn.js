@@ -2,6 +2,7 @@ import {ICON,esc,mix,store,toast, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
 import {levelDone,nextLesson,resume,resumeVerb} from '../progress.js';
+import {isPremiumConfigured,getMembershipState} from '../premium.js';
 
 export async function learnIndex(landing){
   const [c,st]=await Promise.all([D.course(),D.statsFile().catch(()=>null)]);
@@ -79,6 +80,13 @@ export async function levelPage(level){
   const skills=(st&&st.skills)||null;
   const lv=c.levels.find(x=>x.id===level);
   if(!lv)return shell(`<div class="page"><h1 class="h2">لم نجد هذا المستوى</h1><a class="btn btn-navy" href="#/learn">ارجع</a></div>`,{active:'learn'});
+  if(isPremiumConfigured()&&level!=='a1'){
+    const state=await getMembershipState().catch(()=>({member:false}));
+    if(!state.member)return shell(`<div class="page page-narrow">
+      <div class="kicker">DeutschSahla Premium</div><h1 class="h2">مستوى ${esc(lv.name)} ضمن المسار الكامل</h1>
+      <p class="lead">ابدأ بعينة A1 المجانية، أو سجّل الدخول إذا كانت لديك عضوية Premium.</p>
+      <a class="btn btn-primary" href="#/premium">تفاصيل العضوية وتسجيل الدخول</a></div>`,{active:'learn'});
+  }
   const mods=c.modules.filter(m=>m.level===level);
   const d=levelDone(level,c.modules);
   const pct=d.total?Math.round(d.done/d.total*100):0;
@@ -116,18 +124,19 @@ export async function levelPage(level){
     <div class="module-list">
       ${mods.map(m=>{
         const done=m.lessons.filter(l=>store.s.lessons[l.id]).length;
+        const premiumModule=isPremiumConfigured()&&(m.level!=='a1'||Number(m.n)>2);
         return m.status==='ready'?`<div class="module">
         <button class="module-head" data-acc aria-expanded="false">
           <span class="module-n num">${String(m.n).padStart(2,'0')}</span>
           <span style="min-width:0"><b>${esc(m.title)}</b><span class="de">${esc(m.titleDe)}</span></span>
-          <span class="right"><span class="tiny num">${done}/${m.lessons.length}</span>${ICON.chev}</span>
+          <span class="right">${premiumModule?'<span class="chip chip-gold">Premium</span>':`<span class="tiny num">${done}/${m.lessons.length}</span>`}${ICON.chev}</span>
         </button>
         <div class="module-body" hidden>
           <p class="small" style="margin:.7rem 0">${esc(m.desc)}</p>
           ${m.lessons.map(l=>`<div class="lesson-row ${store.s.lessons[l.id]?'done':''}">
             <span class="st">${store.s.lessons[l.id]?ICON.check:''}</span>
             <span style="min-width:0"><b>${esc(l.title)}</b><small class="de">${esc(l.de)}</small><small class="lr-min">${arNP(l.minutes,'minute')}</small></span>
-            <a class="go" href="#/lesson/${l.id}">${store.s.lessons[l.id]?'أعد':'ادخل'}</a>
+            <a class="go" href="#/lesson/${l.id}">${premiumModule?'Premium':store.s.lessons[l.id]?'أعد':'ادخل'}</a>
           </div>`).join('')}
         </div>
       </div>`:`<div class="module"><div class="module-head">

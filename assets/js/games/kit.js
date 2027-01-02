@@ -1,6 +1,6 @@
 /* DeutschSahla — shared scaffolding for the practice games
    Storage, timers, round header and result card. No dependencies on a single game. */
-import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest,grp} from '../core.js';
+import {ICON,addXp,esc,todayStr,audioUrl,loadAudioManifest,resolveAudioUrl,grp} from '../core.js';
 import {getLang} from '../data.js';
 
 export const GKEY='almaniti.games.v1';
@@ -163,7 +163,7 @@ let cur=null;
    so a game can ask for a tap instead of firing a toast on every item. */
 export async function playClip(text,btn){
   await loadAudioManifest();
-  const url=audioUrl(text);
+  const url=await resolveAudioUrl(text);
   if(!url)return false;
   if(cur){try{cur.pause()}catch(e){}}
   const a=new Audio(url);cur=a;

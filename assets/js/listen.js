@@ -3,7 +3,7 @@
    queue and pace ladder. Pages live in pages/listen.js; this file holds the
    logic so it stays testable without the DOM. */
 import {store,norm,toast,todayStr} from './core.js';
-import {audioUrl,loadAudioManifest} from './core.js';
+import {audioUrl,loadAudioManifest,resolveAudioUrl} from './core.js';
 
 /* ---------- pace ---------- */
 export const PACES=[
@@ -195,7 +195,7 @@ export function stopAudio(){
    playback actually started, so callers never count a blocked or failed play. */
 export async function playItem(text,btn,rate){
   await loadAudioManifest();
-  const url=audioUrl(text);
+  const url=await resolveAudioUrl(text);
   if(!url){toast('لم نجد صوت هذه الجملة.');return null;}
   stopAudio();
   const a=new Audio(url);

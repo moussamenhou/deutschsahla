@@ -1,6 +1,6 @@
 /* DeutschSahla — reading lab: the site's own story texts, read paragraph by
    paragraph, with the Arabic translation opened one paragraph at a time. */
-import {ICON,esc,store,audioUrl,arCount, arN, arNP, grp} from '../core.js';
+import {ICON,esc,store,audioUrl,playText,arCount, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -158,11 +158,7 @@ export async function readText(id){
       if(allOpen){opened=el.querySelectorAll('.rd-para').length;note.textContent='الترجمة كلها مفتوحة: هذه قراءة مترجمة، وهي طريقة صحيحة للتعلّم، لكنها لا تقيس قراءتك للألمانية.';}
       else note.textContent='الترجمة مغلقة. افتحها فقرة فقرة حين تحتاجها.';
     });
-    el.querySelectorAll('[data-say]').forEach(b=>b.addEventListener('click',()=>{
-      const t=b.dataset.say;
-      if(!audioUrl(t))return;
-      const a=new Audio(audioUrl(t));a.play().catch(()=>{});
-    }));
+    el.querySelectorAll('[data-say]').forEach(b=>b.addEventListener('click',()=>playText(b.dataset.say,b)));
     /* the check */
     const out=el.querySelector('#rd-out');
     let right=0,answered=0;

@@ -9,7 +9,7 @@
    Every failure below (no mic, blocked mic, insecure origin, silence, no
    recognition, recognition that failed) leaves the page working and says what
    happened in Darija — never an English error. */
-import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest, arN, grp} from '../core.js';
+import {ICON,esc,store,toast,addXp,checkBadges,todayStr,audioUrl,loadAudioManifest,resolveAudioUrl, arN, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import * as SPK from '../speak.js';
@@ -50,7 +50,7 @@ let ref=null;
 function stopRef(){if(ref){try{ref.pause();}catch(e){}ref=null;}}
 async function playRef(text,btn,rate=1){
   await loadAudioManifest();
-  const url=audioUrl(text);
+  const url=await resolveAudioUrl(text);
   if(!url){toast('لم نجد صوت هذه الجملة.');return null;}
   stopRef();
   const a=new Audio(url);a.playbackRate=rate;

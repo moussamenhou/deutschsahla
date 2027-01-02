@@ -795,6 +795,7 @@ SHELL_FILES = [
     'index.html', 'manifest.webmanifest', 'assets/css/base.css', 'assets/css/app.css',
     'assets/css/landing.css', 'assets/css/prerender.css', 'assets/fonts/fonts.css',
     'assets/js/app.js', 'assets/js/core.js', 'assets/js/ui.js', 'assets/js/data.js',
+    'assets/js/premium-config.js', 'assets/js/premium.js',
     'assets/js/meta.js', 'assets/js/srs.js', 'assets/js/pages/home.js', 'assets/js/pages/learn.js',
     'assets/js/pages/lesson.js', 'assets/js/pages/study.js', 'assets/js/pages/exam.js',
     'assets/js/pages/me.js',

@@ -35,7 +35,7 @@ const GROUPS=[
   ]},
   {title:'عن المنصة',items:[
     {href:'#/contact',label:'تواصل مع المطوّر',icon:'pen',note:'رأيك في الموقع، أو خطأ، أو اقتراح — يصل إلى من يبنيه'},
-    {href:'#/premium',label:'الدعم والشكر',icon:'star',note:'الموقع مجاني، والدعم اختياري'},
+    {href:'#/premium',label:'DeutschSahla Premium',icon:'star',note:'المسار الكامل A1–C1 والتمارين والصوت'},
     {href:'#/download',label:'ثبّت التطبيق',icon:'download',note:'أيقونة على الشاشة الرئيسية، وتفتح بلا إنترنت لما فتحته'},
     {href:'#/sources',label:'المصادر والتراخيص',icon:'book',note:'ما استعملناه كمرجع ورخصة كل عنصر'}
   ]}

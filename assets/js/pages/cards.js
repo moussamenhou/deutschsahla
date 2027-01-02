@@ -1,5 +1,5 @@
 /* DeutschSahla — vocabulary trainer: today's queue, the review card, progress */
-import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest, arN,grp} from '../core.js';
+import {ICON,esc,store,toast,todayStr,audioUrl,loadAudioManifest,resolveAudioUrl, arN,grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 import {srs,cfg,setCfg,dayState,session,answer,cardStats,coverage,leeches,wordState,KNOWN_BOX,setSrsLang,allCards} from '../srs.js';
@@ -21,8 +21,8 @@ const tomorrowDue=()=>{const t=new Date();t.setDate(t.getDate()+1);
 
 /* one small player for this page: silent when the browser blocks autoplay */
 let curAudio=null;
-function say(text,btn){
-  const url=audioUrl(text);
+async function say(text,btn){
+  const url=await resolveAudioUrl(text);
   if(!url)return false;
   if(curAudio)curAudio.pause();
   const a=new Audio(url);curAudio=a;

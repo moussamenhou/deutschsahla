@@ -20,7 +20,7 @@ export const ICON_ART = {
   '#/download':  {src:'../assets/img/icons/download.webp',  alt:'صورة تثبيت التطبيق'},
   '#/plan':      {src:'../assets/img/icons/plan.webp',      alt:'صورة خطة الدراسة'},
   '#/me':        {src:'../assets/img/icons/me.webp',        alt:'صورة لوحة التحكم'},
-  '#/premium':   {src:'../assets/img/icons/premium.webp',   alt:'صورة الدعم والشكر'},
+  '#/premium':   {src:'../assets/img/icons/premium.webp',   alt:'DeutschSahla Premium'},
   '#/sources':   {src:'../assets/img/icons/sources.webp',   alt:'صورة المصادر والتراخيص'},
   '#/work':      {src:'../assets/img/icons/work.webp',      alt:'صورة قسم العمل'},
   '#/work/ausbildung':{src:'../assets/img/icons/ausbildung.webp',alt:'صورة التدريب المهني'},

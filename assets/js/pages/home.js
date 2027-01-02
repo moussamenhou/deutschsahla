@@ -1,7 +1,7 @@
 import {ICON,esc,mix,store,quoted, arN, arNP, grp, todayStr, dailyGoal, minutesOn} from '../core.js';
 import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
-import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
+import {PREMIUM_PLANS,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
 import {resume} from '../progress.js';
 import {quickStartHTML,mountQuickStart} from '../quickstart.js';
@@ -109,7 +109,7 @@ export default async function home(){
         <a href="#/download" class="hero-dl">${ICON.download} ثبّت التطبيق</a>
         <span>${ICON.check} بلا تسجيل</span>
         <span>${ICON.check} بلا بطاقة بنكية</span>
-        <span>${ICON.check} كل المحتوى مفتوح الآن</span>
+        <span>${ICON.check} المواد المنشورة مفتوحة حالياً</span>
       </div>
       <!-- the four skills named the way telc names them, each one a direct way in -->
       ${skillStrip()}
@@ -202,25 +202,22 @@ export default async function home(){
 </div></section>
 
 <section class="sect sect-alt" id="pricing"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">الدعم</div><h2 class="h2">كل شيء مفتوح. ومن أراد أن يدعمه، فله ذلك.</h2>
-    <p>لا اشتراك، ولا بوابة دفع، ولا محتوى مقفل: كل ما على الموقع مفتوح بلا مقابل. والدعم اختياري، ويُتفق عليه في واتساب.</p></div>
+  <div class="sect-head rv"><div class="kicker">DeutschSahla Premium</div><h2 class="h2">بداية مجانية بسيطة، ومسار كامل مع Premium</h2>
+    <p>نجهّز عضوية تجمع دروس A1–C1 والتمارين والامتحانات والتدرب على السمع في اشتراك واحد. المواد المنشورة حالياً تظل مفتوحة حتى يكتمل نظام العضوية الآمن.</p></div>
   <div class="plans rv">
     <div class="plan">
-      <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">مفتوح الآن</span></div>
+      <div class="row-between"><div class="h3">المجاني</div><span class="chip chip-ok">خطة البداية</span></div>
       <div class="price">0 <small>درهم</small></div>
-      <ul><li>كل الدروس المتوفرة (<span data-st="lessons">${st.lessons}</span> درساً في ${ready.length} مستويات)</li><li>القاموس كامل (<span data-st="words">${grp(st.words)}</span> كلمة)</li><li>بطاقات المفردات بلا حدود</li><li><span><span data-st="exams">${st.exams}</span> <span data-st="examsLabel">${examsLabel(st.exams)}</span> بمؤقت <span class="lv-nowrap" data-st="examLevels">${levelsLabel()}</span></span></li><li>خطة دراسة وشهادة إتمام داخلية</li></ul>
-      <a class="btn btn-navy btn-block" href="#/learn">ابدأ الآن</a>
-      <div class="note">بلا تسجيل: يُحفظ تقدمك في متصفحك.</div>
+      <ul><li>بداية مختصرة من A1</li><li>عينة من الدروس والتمارين</li><li>جرّب طريقة التعلّم قبل الاشتراك</li></ul>
+      <a class="btn btn-navy btn-block" href="#/learn">استكشف المنصة الآن</a>
+      <div class="note">في الوقت الحالي، كل ما نُشر على الموقع ما زال متاحاً للجميع.</div>
     </div>
     <div class="plan hot">
-      <div class="row-between"><div class="h3" style="color:#F8F6EF">دعم الموقع</div><span class="chip chip-gold">اختياري</span></div>
-      <p class="small" style="color:rgba(247,244,236,.75);margin:.55rem 0 .8rem">${SUPPORT_AMOUNTS.join(' أو ')} درهم، أو مبلغ آخر تكتبه. والدعم لا يفتح شيئاً مقفلاً: الموقع يبقى مفتوحاً للجميع.</p>
-      <div class="sup-amts">
-        ${SUPPORT_AMOUNTS.map(n=>`<a class="sup-amt" href="${waSupport(site.whatsapp,n)}" target="_blank" rel="noopener"><b>${n}</b><small>درهم</small></a>`).join('')}
-        <a class="sup-amt sup-amt-other" href="#/premium">مبلغ آخر</a>
-      </div>
-      <a class="btn btn-primary btn-block" style="margin-top:.8rem" href="${wa}" target="_blank" rel="noopener">تواصل على واتساب</a>
-      <div class="note">الدفع يُتفق عليه في واتساب: تحويل بنكي إلى CIH أو بطاقة Mastercard. ولا يُخصم أي مبلغ على الموقع.</div>
+      <div class="row-between"><div class="h3" style="color:#F8F6EF">Premium</div><span class="chip chip-gold">قيد التجهيز</span></div>
+      <div class="price">${PREMIUM_PLANS[0].amount} <small>درهم / شهر</small></div>
+      <ul><li>المسار الكامل من A1 إلى C1</li><li>كل التمارين والامتحانات التجريبية</li><li>ملفات صوتية للسمع والنطق</li><li>خطة سنوية بـ ${PREMIUM_PLANS[1].amount} درهم</li></ul>
+      <a class="btn btn-primary btn-block" style="margin-top:.8rem" href="#/premium">تفاصيل العضوية</a>
+      <div class="note">الأسعار مقترحة. الدفع والتفعيل لن يبدأا قبل ربط بوابة الدفع ونظام العضوية.</div>
     </div>
   </div>
 </div></section>
@@ -231,7 +228,7 @@ export default async function home(){
     ${[
       ['هل المحتوى كامل من A1 إلى C1؟',`${ready.length?`${lvNames(ready)} مكتوبة كاملة ومفتوحة الآن: ${ready.reduce((n,x)=>n+x.readyLessons,0)} ${arN(ready.reduce((n,x)=>n+x.readyLessons,0),'lesson')}اً في ${ready.reduce((n,x)=>n+x.readyModules,0)} ${arN(ready.reduce((n,x)=>n+x.readyModules,0),'module')}.`:'لم نفتح أي محتوى بعد.'}${soon.length?` ${lvNames(soon)}: وحداتها مبنية، لكن الدروس تُضاف تدريجياً.`:''} ولن نقول لك إن لدينا 600 درس ونحن لا نملكها.`],
       ['هل الشهادة معتمدة؟','لا. الشهادة التي تمنحها DeutschSahla هي شهادة إتمام داخلية تُظهر تقدمك، وليست شهادة telc رسمية. والشهادة الرسمية لا تُؤخذ إلا من امتحان telc في مركز معتمد.'],
-      ['هل يجب أن أدفع لأبدأ؟','لا. كل ما على الموقع مفتوح ومجاني: الدروس، القاموس، البطاقات، والامتحانات التجريبية. ولا يوجد اشتراك ولا محتوى مقفل.'],
+      ['هل يجب أن أدفع لأبدأ؟','المواد المنشورة حالياً مفتوحة. بعد إطلاق العضوية، ستكون هناك بداية مجانية مختصرة من A1، وPremium للمسار الكامل والتمارين والصوت.'],
       ['هل يعمل بلا إنترنت؟','إذا حمّلت الصفحة مرة، يعمل بلا إنترنت: الدروس والقواعد والتمارين محفوظة. والملفات الصوتية تُحفظ بعد أول استماع.'],
       ['هل يوجد أستاذ يصحح لي؟','الآن لا. الكتابة والمحادثة لهما نموذج جواب ومعايير تصحيح تقارن بها إجابتك، ولا نبيع تصحيحاً بشرياً.'],
       ['كم من الوقت أحتاج؟','15 دقيقة في اليوم كافية. و24 درساً في A1 تُوزَّع على 6 أسابيع إذا درست درساً كل يومين.']
@@ -256,12 +253,12 @@ export default async function home(){
       <li><a href="${wa}" target="_blank" rel="noopener">واتساب</a></li>
       <li><a href="#/placement">اختبار المستوى</a></li>
       <li><a href="#/plan">خطة الدراسة</a></li>
-      <li><a href="#/premium">الدعم والشكر</a></li>
+      <li><a href="#/premium">DeutschSahla Premium</a></li>
       <li><a href="#/download">ثبّت التطبيق</a></li>
       <li><a href="#/sources">المصادر والتراخيص</a></li>
     </ul></div>
   </div>
-  <p class="foot-support">الموقع مجاني: بلا تسجيل، وبلا إعلانات، وكل المحتوى مفتوح. ومن أراد أن يدعمه كان شريكاً في نفعه وأجره — <a href="${wa}" target="_blank" rel="noopener">واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>
+  <p class="foot-support">مواد الموقع المنشورة حالياً مفتوحة، وعضوية Premium قيد التجهيز. <a href="#/premium">تعرّف على الخطط والأسعار المقترحة</a> أو <a href="${wa}" target="_blank" rel="noopener">تواصل عبر واتساب <bdi dir="ltr">${NUM}</bdi></a>.</p>
   <div class="foot-bottom"><span>© ${new Date().getFullYear()} DeutschSahla</span>
     <span class="visits" data-visits hidden></span>
     <span>صُنع للمتعلمين العرب في ألمانيا</span></div>
