@@ -15,3 +15,20 @@ export function nextLesson(course){
   const m=ready[ready.length-1];
   return {module:m,lesson:m.lessons[m.lessons.length-1]};
 }
+
+/* One answer to "where is the reader", asked by the home card, the path page and the
+   dashboard. The dashboard's rule is the one that holds: the lesson touched most recently
+   wins, because a learner who opened lesson 5 is not at lesson 1 just because the earlier
+   ones are empty. nextLesson() is only the fallback for someone with no record at all.
+   `complete` says whether that lesson was finished, so every surface can use the same verb:
+   «أعد» when it is done, «تابع» when it is not. */
+export function resume(course){
+  const ready=course.modules.filter(m=>m.status==='ready');
+  const find=id=>{for(const m of ready)for(const l of m.lessons)if(l.id===id)return {module:m,lesson:l};return null;};
+  const rec=store.s.lessons||{};
+  const last=Object.entries(rec).sort((a,b)=>String(b[1].at||'').localeCompare(String(a[1].at||'')))[0];
+  const hit=last?find(last[0]):null;
+  const base=hit||nextLesson(course);
+  const r=rec[base.lesson.id]||null;
+  return {...base,complete:!!(r&&r.done),at:(r&&r.at)||'',anyDone:Object.keys(rec).length>0};
+}

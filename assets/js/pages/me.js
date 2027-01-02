@@ -1,6 +1,6 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
   minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP,grp} from '../core.js';
-import {nextLesson} from '../progress.js';
+import {nextLesson,resume} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
@@ -17,7 +17,7 @@ const DAYS_SHORT=['أحد','اثنين','ثلاثاء','أربعاء','خميس'
 const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE');};
 
 /* ---------- dashboard: today, the level, what to do next, and the calendar ---------- */
-function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods=[]}){
+function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods=[],rs}){
   const t=todayStr();
   const goalPct=Math.min(100,Math.round(todayMin/goal*100));
   const doneToday=(store.s.days[t]||{}).lessons||0;
@@ -67,7 +67,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
         <div class="row-between tiny"><span>${lvDone} من ${lvLessons.length} ${arN(lvLessons.length,'lesson')}اً</span><span class="num">${lvPct}%</span></div>
         <div class="row-between tiny" style="margin-top:.7rem;gap:.5rem;flex-wrap:wrap">
           <span>${lastLes?`آخر درس: ${esc(lastLes.lesson.title)} · ${fmtDate(String((store.s.lessons[lastLes.lesson.id]||{}).at||''))}`:'لم تدرس درساً بعد'}</span>
-          <a class="btn btn-primary btn-sm" href="#/lesson/${lastLes?lastLes.lesson.id:nextLes.lesson.id}">${lastLes?'تابع':'ابدأ'}</a>
+          <a class="btn btn-primary btn-sm" href="#/lesson/${rs.lesson.id}">${rs.complete?'أعد الدرس':'تابع الدرس'}</a>
         </div>
         ${(()=>{const at=Math.max(0,lvMods.findIndex(m=>m.id===nextLes.module.id));
           const near=lvMods.length?[...lvMods.slice(at,at+3),...lvMods.slice(0,Math.max(0,at+3-lvMods.length))]:[];
@@ -146,12 +146,13 @@ export async function progressPage(){
   const lvDone=lvLessons.filter(l=>store.s.lessons[l.id]).length;
   const lvPct=lvLessons.length?Math.round(lvDone/lvLessons.length*100):0;
   const allReady=c.modules.filter(m=>m.status==='ready');
-  const findLes=id=>{for(const m of allReady)for(const l of m.lessons)if(l.id===id)return {module:m,lesson:l};return null;};
-  const lastId=Object.entries(store.s.lessons).sort((a,b)=>String(b[1].at||'').localeCompare(String(a[1].at||'')))[0];
-  const lastLes=lastId?findLes(lastId[0]):null;
+  /* the one expression for "where the reader is": resume() in progress.js, shared with the
+     home card and the path page, so no surface can offer a different lesson again */
+  const rs=resume(c);
+  const lastLes=rs.complete?rs:null;
   const nextLes=nextLesson(c);
   const lvMods=curLv?c.modules.filter(m=>m.status==='ready'&&m.level===curLv.id):[];
-  const dash=dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods});
+  const dash=dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods,rs});
 
   const shellHtml=shell(`<div class="page">
     <div class="page-head">

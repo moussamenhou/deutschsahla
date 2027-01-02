@@ -798,6 +798,9 @@ SHELL_FILES = [
     'assets/js/meta.js', 'assets/js/srs.js', 'assets/js/pages/home.js', 'assets/js/pages/learn.js',
     'assets/js/pages/lesson.js', 'assets/js/pages/study.js', 'assets/js/pages/exam.js',
     'assets/js/pages/me.js',
+    # the shared "where is the reader" module and the first-screen start block: the home
+    # card reads both, so a deploy that changes only them has to move the stamp
+    'assets/js/progress.js', 'assets/js/quickstart.js',
     # pages and modules added by the workshop wave: without them a change to one of these
     # would not move the stamp, and a deploy would sit in the old cache
     'assets/js/pages/cards.js', 'assets/js/pages/trainer.js', 'assets/js/pages/games.js',

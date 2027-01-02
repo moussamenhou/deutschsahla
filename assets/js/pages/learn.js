@@ -1,7 +1,7 @@
 import {ICON,esc,mix,store,toast, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell,barRow,skillStrip,levelCards,skillCards} from '../ui.js';
-import {levelDone,nextLesson} from '../progress.js';
+import {levelDone,nextLesson,resume} from '../progress.js';
 
 export async function learnIndex(landing){
   const [c,st]=await Promise.all([D.course(),D.statsFile().catch(()=>null)]);
@@ -12,7 +12,7 @@ export async function learnIndex(landing){
   const site=isLanding?await D.site():null;
   const wa=isLanding?`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappText)}`:'';
   const NUM=isLanding?`+${site.whatsapp}`:'';
-  const nl=nextLesson(c);
+  const nl=resume(c);
   const readyLv=c.levels.filter(l=>l.status==='ready');
   const all=levelDone(readyLv.map(l=>l.id),c.modules);
   const pct=all.total?Math.round(all.done/all.total*100):0;
@@ -49,10 +49,10 @@ export async function learnIndex(landing){
     <div class="hero-app">
       <div class="row-between" style="flex-wrap:wrap;gap:.8rem">
         <div style="min-width:0">
-          <div class="ar-kicker" style="color:rgba(247,244,236,.5)">${all.done?'واصل من هنا':'ابدا من هنا'}</div>
+          <div class="ar-kicker" style="color:rgba(247,244,236,.5)">${nl.complete?'آخر درس':'من هنا'}</div>
           <div class="h3" style="color:#F8F6EF;margin-top:.25rem">${esc(nl.module.title)} · ${esc(nl.lesson.title)}</div>
         </div>
-        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${all.done?'أعد الدرس':'افتح الدرس'} ${ICON.arrow}</a>
+        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${nl.complete?'أعد':'تابع'} الدرس ${ICON.arrow}</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس مفتوحة</span></div>
@@ -97,7 +97,7 @@ export async function levelPage(level){
       </div>
     </div>
     ${lvNext?`<div class="lv-start">
-      <a class="btn btn-primary" href="#/lesson/${lvNext.l.id}">${d.done?'واصل':'ابدأ'} — ${esc(lvNext.l.title)} ${ICON.arrow}</a>
+      <a class="btn btn-primary" href="#/lesson/${lvNext.l.id}">${d.done?'تابع':'ابدأ'} — ${esc(lvNext.l.title)} ${ICON.arrow}</a>
       <span class="tiny">${d.done?`${grp(d.done)} من ${grp(d.total)} ${arN(d.total,'lesson')} مكتمل`:`أول درس في ${lv.name} · ${arNP(lvNext.l.minutes,'minute')}`}</span>
     </div>`:''}
     <div class="secx-head"><div class="kicker">الأقسام</div><span class="tiny">${lv.name} — اختر مهارة</span></div>

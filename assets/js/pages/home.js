@@ -3,7 +3,7 @@ import {skillStrip,tabbar,levelCards} from '../ui.js';
 import * as D from '../data.js';
 import {SUPPORT_AMOUNTS,waSupport,CHANNEL_URL} from '../support.js';
 import {paintVisits} from '../counter.js';
-import {nextLesson} from '../progress.js';
+import {resume} from '../progress.js';
 import {quickStartHTML,mountQuickStart} from '../quickstart.js';
 
 const MARK=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 47 32 15l19 32" fill="none" stroke="#C99B2E" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22.5 47h19" stroke="#C99B2E" stroke-width="4.2" stroke-linecap="round"/></svg>`;
@@ -31,7 +31,7 @@ export default async function home(){
   const les=l1.lessons[0];
   /* the front door opens the lesson the reader is actually on, not a level picker:
      a stranger should not have to decide what level they are before they see one */
-  const nl=nextLesson(c);
+  const nl=resume(c);
   /* the thirteenth lesson of A1 is the second door in: someone who already has a few words */
   const a1=c.modules.filter(m=>m.status==='ready'&&m.level==='a1').flatMap(m=>m.lessons);
   const lesson13=a1[12]||nl.lesson;
@@ -60,7 +60,7 @@ export default async function home(){
   </nav>
   <div class="lp-nav-cta">
     <a class="btn btn-sm btn-ghost" href="#/me">تقدمي</a>
-    <a class="btn btn-sm btn-primary" href="${startHref}">${anyDone?'واصل':'ابدأ الدرس'}</a>
+    <a class="btn btn-sm btn-primary" href="${startHref}">${nl.complete?'أعد الدرس':(anyDone?'تابع الدرس':'ابدأ الدرس')}</a>
   </div>
 </div></header>
 
@@ -73,6 +73,7 @@ export default async function home(){
       ${quickStartHTML({lesson:nl.lesson,lesson13,done:anyDone?{
         id:nl.lesson.id,title:nl.lesson.title,module:nl.module.title,minutes:nl.lesson.minutes,
         solved:((store.s.exProgress&&store.s.exProgress[nl.lesson.id]||{}).ids||[]).length,
+        complete:nl.complete,
         todayMin:Math.floor(minutesOn(todayStr())),goal:dailyGoal(),streak:store.s.streak.count
       }:null})}
       ${anyDone?'':`<p class="lead qs-lead">دروس مكتوبة كاملة، قاموس بالنطق الألماني، بطاقات مفردات، وامتحانات تجريبية بمؤقت — كل ذلك في مكان واحد، ويعمل على الهاتف حتى بلا إنترنت.</p>`}
