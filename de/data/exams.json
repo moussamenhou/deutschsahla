@@ -14865,13 +14865,13 @@
       {
        "q": "أي جملة تناسب المكان ▢3؟",
        "opts": [
-        "Dort arbeitet das Gehirn am wenigsten.",
-        "Dort misst man die Körpertemperatur.",
-        "Dort entstehen die meisten Träume.",
-        "Dort werden die Eindrücke des Tages geordnet und gespeichert."
+        "Der Unterschied zeigt sich vor allem bei älteren Menschen.",
+        "Die Menge des Schlafs ist dabei wichtiger als seine Qualität.",
+        "Der Grund dafür liegt in einer bestimmten Schlafphase.",
+        "Betroffen sind vor allem Menschen, die in Schichten arbeiten."
        ],
-       "a": 3,
-       "why": "„Dort werden die Eindrücke geordnet“ كتفسر علاش النوم مهم للذاكرة — نفس الموضوع.",
+       "a": 2,
+       "why": "„Im Tiefschlaf werden die Eindrücke des Tages geordnet und gespeichert“ كتسمي المرحلة اللي كيشير ليها الجواب، و«Die Menge … wichtiger als seine Qualität» كتناقضها الجملة الجاية.",
        "teil": 1,
        "teilTitle": "Textrekonstruktion",
        "id": "telc-c1-2-lesen-t1-3",
@@ -14910,13 +14910,13 @@
       {
        "q": "أي جملة تناسب المكان ▢6؟",
        "opts": [
-        "Wer das ignoriert, sollte zum Arzt gehen.",
-        "Ob das reicht, ist damit noch nicht gesagt.",
-        "Die Studie ist damit abgeschlossen.",
-        "Mehr Schlaf ist also keine Frage des Willens allein."
+        "Für Kinder und Jugendliche gelten andere Richtwerte als für Erwachsene.",
+        "Wer weniger als sechs Stunden schläft, verliert genau das, was er mit dem frühen Aufstehen gewinnen wollte.",
+        "Wie viel Schlaf jemand braucht, lässt sich pauschal nicht sagen.",
+        "Entscheidend ist, wann man zu Bett geht, nicht wie lange man schläft."
        ],
-       "a": 3,
-       "why": "„keine Frage des Willens allein“ كتخلص النص بفكرة عامة، ماشي بتفصيل جديد.",
+       "a": 1,
+       "why": "„der Nutzen des kurzen Schlafs verschwindet“ كتقرر أن التقصير ما كيربحش، والجواب كيخلص من هاد الجملة ماشي من اللي حداها.",
        "teil": 1,
        "teilTitle": "Textrekonstruktion",
        "id": "telc-c1-2-lesen-t1-6",
