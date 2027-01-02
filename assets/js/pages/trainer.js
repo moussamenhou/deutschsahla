@@ -1,6 +1,6 @@
 /* DeutschSahla — تدريب على الأجزاء: جزء واحد، تدريب قصير، وتصحيح فوري
    البنية بنية telc، والأسئلة كلها من عندنا. */
-import {ICON,esc,store,toast,addXp,checkBadges,playText, arN, arNP, grp} from '../core.js';
+import {ICON,esc,mix,store,toast,addXp,checkBadges,playText, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -464,7 +464,7 @@ function mountRun(el, ctx) {
         <b style="color:${ok ? 'var(--ok)' : 'var(--err)'}">${ok ? 'صحيح' : (a === null ? 'بلا جواب' : 'غلط')}</b>
         ${ok ? '' : `<span class="tiny">الصحيح: <b style="color:var(--ok)"><bdi>${esc(it.opts[it.a])}</bdi></b></span>`}
       </div>
-      <div>${esc(it.why)}</div>
+      <div>${mix(esc(it.why))}</div>
       ${it.say ? `<div class="de tr-say" style="margin-top:.45rem">${esc(it.say)}</div>` : ''}
     </div>`;
   };

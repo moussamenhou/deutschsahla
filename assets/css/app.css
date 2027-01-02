@@ -307,7 +307,10 @@ html[data-theme="dark"] .dline .who{color:var(--gold-2)}
 .ex-q .de{font-size:.9rem}
 .ex-opts{display:grid;gap:.4rem}
 .opt{display:flex;align-items:center;gap:.65rem;padding:.6rem .7rem;border:1px solid var(--line);border-radius:var(--r-sm);background:transparent;text-align:start;font-size:.88rem;transition:.15s;line-height:1.5;direction:ltr;unicode-bidi:plaintext}
-.opt>span:last-child{flex:1;text-align:start}
+/* one left edge for every option, right after its letter box. The label keeps its own
+   direction from dir=auto, so an Arabic option still reads right to left inside the box;
+   only the edge it hangs from is pinned, so a list no longer zig-zags between 60 and 323. */
+.opt>span:last-child{flex:1;text-align:left}
 .opt:hover{border-color:var(--muted-2)}
 .opt .k{font-family:var(--f-lat);font-size:.7rem;font-weight:600;width:20px;height:20px;border-radius:4px;background:transparent;border:1px solid var(--line);display:grid;place-items:center;flex:none;color:var(--muted-2)}
 .opt.sel{border-color:var(--navy-700);background:var(--line-2)}

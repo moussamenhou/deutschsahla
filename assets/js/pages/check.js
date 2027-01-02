@@ -110,12 +110,12 @@ function mount(el,c,rec){
         <p class="small" style="margin:.3rem 0 .8rem">${esc(p.intro||'')}</p>
         ${(p.tasks||[]).map(t=>`<div class="q-block">
           <div class="h4">${esc(t.title)}</div>
-          <p class="small">${esc(t.prompt)}</p>
+          <p class="small">${mix(esc(t.prompt))}</p>
           ${p.type==='write'
             ?`<textarea class="input" dir="ltr" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
             :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
           <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
-            <div class="ex-why" style="white-space:pre-line;margin-top:.4rem">${esc(t.model)}</div>
+            <div class="ex-why" style="margin-top:.4rem"><div class="de" style="white-space:pre-line">${esc(t.model)}</div></div>
           </details>
         </div>`).join('')}
         <button class="btn btn-navy" id="nextPart" style="margin-top:.6rem">${pi+1<c.parts.length?'الجزء التالي':'شاهد النتيجة'} ${ICON.arrow}</button>
