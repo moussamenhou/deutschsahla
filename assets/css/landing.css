@@ -81,7 +81,9 @@
 .dp-sentence .audio-btn.playing{background:var(--gold);border-color:var(--gold-text);color:#16120A}
 .dp-q{padding-top:.8rem}
 .demo-panel .chip{color:#242E41;border-color:rgba(12,21,38,.18)}
-.dp-q .q{font-size:.8rem;font-weight:700;margin-bottom:.5rem;color:#2A3448;unicode-bidi:plaintext}
+/* the demo question and its explanation sit in the same column as the rest of the panel:
+   an explicit right edge, plaintext kept so a German run inside them keeps its order */
+.dp-q .q{font-size:.8rem;font-weight:700;margin-bottom:.5rem;color:#2A3448;unicode-bidi:plaintext;text-align:right}
 .dp-q .opts{display:grid;gap:.35rem}
 .dp-opt{display:flex;align-items:center;gap:.5rem;font-size:.8rem;padding:.42rem .55rem;border-radius:7px;
   border:1px solid rgba(12,21,38,.1);background:#fff;font-family:var(--f-lat);direction:ltr;unicode-bidi:plaintext;
@@ -93,7 +95,7 @@
 .dp-opt.wrong{background:#FBEDEA;border-color:#B23A2A;color:#7E2418}
 .dp-opt.wrong .k{color:#B23A2A}
 .dp-opt svg{width:13px;height:13px;margin-inline-start:auto;color:#1C7A4E}
-.dp-why{margin-top:.5rem;font-size:.73rem;line-height:1.6;color:#3C4658;background:#F1EDE1;border-radius:var(--r-sm);padding:.4rem .55rem;unicode-bidi:plaintext}
+.dp-why{margin-top:.5rem;font-size:.73rem;line-height:1.6;color:#3C4658;background:#F1EDE1;border-radius:var(--r-sm);padding:.4rem .55rem;unicode-bidi:plaintext;text-align:right}
 .dp-foot{display:flex;align-items:center;gap:.4rem;margin-top:.8rem;padding-top:.65rem;border-top:1px solid rgba(12,21,38,.08);
   font-size:.66rem;color:#5C6679}
 .dp-foot .pip{width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}

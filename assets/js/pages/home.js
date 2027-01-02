@@ -103,7 +103,7 @@ export default async function home(){
       </div>
       ${heroQ?`<div class="dp-q" id="dpq" data-a="${heroQ.a}">
         <div class="q">${mix(esc(heroQ.q))}</div>
-        <div class="opts">${heroQ.opts.map((o,j)=>`<button class="dp-opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+        <div class="opts">${heroQ.opts.map((o,j)=>`<button class="dp-opt" data-pick="${j}"><span class="k">${'ABCD'[j]}</span><span>${mix(esc(o))}</span></button>`).join('')}</div>
         <div class="dp-why" id="dpwhy" hidden>${heroQ.why?mix(esc(heroQ.why)):''}</div>
       </div>`:''}
       <div class="dp-foot">
