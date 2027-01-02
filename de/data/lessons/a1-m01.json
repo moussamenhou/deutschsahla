@@ -167,15 +167,16 @@
    ],
    "exercises": [
     {
-     "type": "mcq",
-     "q": "ما الجواب الصحيح: „___ heiße Youssef.“",
+     "type": "listen",
+     "q": "سمع الجملة الأولى من الحوار، واختار الاسم اللي سمعت",
+     "say": "Hallo! Ich heiße Anna. Und du?",
      "opts": [
-      "Er",
-      "Ich",
-      "Du"
+      "Anna",
+      "Youssef",
+      "Sara"
      ],
-     "a": 1,
-     "why": "مع المتكلم نستعمل … + الفعل في المفرد."
+     "a": 0,
+     "why": "الجملة «Ich heiße Anna» معناها «سميتي آنا». heiße = كنسمّى، والاسم كيجي من بعدها."
     },
     {
      "type": "fill",
