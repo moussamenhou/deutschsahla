@@ -37,6 +37,17 @@
   background-image:linear-gradient(rgba(247,244,236,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(247,244,236,.045) 1px,transparent 1px);
   background-size:72px 72px;
   mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 72%)}
+/* the picture is desktop only. At 390 the hero has no quiet field: kicker, headline,
+   lead, three quick-start cards, the app card and the CTA fill it edge to edge, and a
+   picture behind them is a smudge (or a gold dome behind the card). A hero with no room
+   for a picture gets no picture, not a smaller one. From 760 the road rises to the
+   gateway under the headline, measured 16.6:1 for the h1 over it at 1024. */
+.hero-art{display:none}
+@media(min-width:760px){
+  .hero-art{display:block;position:absolute;inset:0;z-index:-1;
+    background:url(../img/page/home-hero.webp) center bottom/cover no-repeat;
+    mask-image:linear-gradient(180deg,transparent 0%,transparent 30%,#000 58%)}
+}
 .hero-in{display:grid;gap:2.6rem;align-items:center}
 @media(min-width:980px){.hero-in{grid-template-columns:1.02fr .98fr;gap:3.4rem}}
 .hero .kicker{color:var(--gold-2)}

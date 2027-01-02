@@ -28,6 +28,7 @@ export async function dictPage(){
   const lvCount=l=>d.filter(w=>w.level===l).length;
   const html=shell(`
   <div class="page">
+    <div class="page-band page-band--dict"><div class="band-art" aria-hidden="true"></div>
     <div class="page-head">
       <div class="kicker">القاموس</div>
       <h1 class="h2">${grp(d.length)} ${arN(d.length,'word')}${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
@@ -38,6 +39,7 @@ export async function dictPage(){
         <a class="btn btn-sm btn-ghost" href="#/cards">بطاقاتي (${cardStats().total})</a>
         <a class="btn btn-sm btn-ghost" href="#/cards/progress">إحصاء المفردات</a>
       </div>
+    </div>
     </div>
     <div class="searchbar">${ICON.search}<input id="q" placeholder="${D.getLang()==='en'?'قلّب بالإنجليزية ولا بالعربية…':D.getLang()==='fr'?'قلّب بالفرنسية ولا بالعربية…':'قلّب بالألمانية ولا بالعربية…'}" autocomplete="off"></div>
     <div class="filters wrap" id="flv">${LEVELS.map((l,i)=>{

@@ -18,7 +18,17 @@ export const ICON_ART = {
   '#/play':      {src:'../assets/img/icons/games.webp',     alt:'صورة الألعاب'},
   '#/placement': {src:'../assets/img/icons/placement.webp', alt:'صورة اختبار المستوى'},
   '#/download':  {src:'../assets/img/icons/download.webp',  alt:'صورة تثبيت التطبيق'},
-  '#/plan':      {src:'../assets/img/icons/plan.webp',      alt:'صورة خطة الدراسة'}
+  '#/plan':      {src:'../assets/img/icons/plan.webp',      alt:'صورة خطة الدراسة'},
+  '#/me':        {src:'../assets/img/icons/me.webp',        alt:'صورة لوحة التحكم'},
+  '#/premium':   {src:'../assets/img/icons/premium.webp',   alt:'صورة الدعم والشكر'},
+  '#/sources':   {src:'../assets/img/icons/sources.webp',   alt:'صورة المصادر والتراخيص'},
+  '#/work':      {src:'../assets/img/icons/work.webp',      alt:'صورة قسم العمل'},
+  '#/work/ausbildung':{src:'../assets/img/icons/ausbildung.webp',alt:'صورة التدريب المهني'},
+  '#/work/wege': {src:'../assets/img/icons/wege.webp',      alt:'صورة طرق الوصول'},
+  '#/work/firmen':{src:'../assets/img/icons/firmen.webp',   alt:'صورة المشغلين'},
+  '#/work/leben':{src:'../assets/img/icons/leben.webp',     alt:'صورة أحوال ألمانيا'},
+  '#/work/araa2':{src:'../assets/img/icons/araa2.webp',     alt:'صورة آراء الزوار'},
+  '#/contact':   {src:'../assets/img/icons/contact.webp',   alt:'صورة التواصل'}
 };
 
 export const iconArt = href => ICON_ART[String(href || '')] || null;

@@ -174,9 +174,11 @@ export async function examIndex(){
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   const html=shell(`<div class="page">
+    <div class="page-band page-band--exam"><div class="band-art" aria-hidden="true"></div>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
+    </div>
     <div class="card ex-honest">
       <div class="ex-honest-top">
         <b>ما هذه الصفحة وما ليست</b>

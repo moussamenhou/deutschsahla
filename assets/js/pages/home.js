@@ -65,6 +65,7 @@ export default async function home(){
 </div></header>
 
 <section class="hero">
+  <div class="hero-art" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div>
       <div class="flagline"></div>
