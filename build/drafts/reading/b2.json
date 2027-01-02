@@ -370,5 +370,91 @@
     "exAr": "النظام يعتمد على المسؤولية الفردية."
    }
   ]
+ },
+ {
+  "id": "b2-neu-im-betrieb",
+  "level": "B2",
+  "title_de": "Neu im Betrieb",
+  "title_ar": "جديد في المؤسسة",
+  "beats": [
+   {
+    "de": "Wer aus dem Ausland nach Deutschland kommt, um eine Ausbildung zu beginnen, merkt meistens schnell, dass gute Noten allein nicht ausreichen. Natürlich muss man die Fachbegriffe lernen und die Berufsschule ernst nehmen. Mindestens genauso wichtig ist jedoch, wie man im Betrieb miteinander spricht. Viele Missverständnisse entstehen nicht, weil jemandem ein Wort fehlt, sondern weil die Erwartungen nie ausgesprochen wurden.",
+    "ar": "من يأتي من الخارج إلى ألمانيا ليبدأ تكويناً مهنياً يلاحظ غالباً بسرعة أن النقاط الجيدة وحدها لا تكفي. بالطبع يجب تعلم المصطلحات المهنية وأخذ المدرسة المهنية بجدية. لكن ما لا يقل أهمية هو طريقة التواصل داخل المؤسسة. كثير من سوء التفاهم لا ينشأ لأن كلمة تنقص شخصاً ما، بل لأن التوقعات لم يُصرَّح بها أبداً."
+   },
+   {
+    "de": "Ein typisches Beispiel ist die Rückfrage. In manchen Ländern gilt es als unhöflich oder sogar als peinlich, mehrmals nachzufragen. In vielen deutschen Betrieben ist eher das Gegenteil der Fall: Wer nachfragt, zeigt, dass er die Aufgabe richtig erledigen möchte. Wer dagegen nickt, obwohl er nur die Hälfte verstanden hat, riskiert Fehler, die später viel Zeit und Geld kosten. Hilfreich ist es, die Anweisung mit eigenen Worten zu wiederholen.",
+    "ar": "مثال نموذجي هو طرح سؤال للاستيضاح. في بعض البلدان يُعتبر السؤال عدة مرات قلة أدب أو حتى أمراً محرجاً. أما في كثير من المؤسسات الألمانية فالعكس هو الصحيح تقريباً: من يسأل يُظهر أنه يريد إنجاز المهمة بشكل صحيح. ومن يومئ برأسه مع أنه لم يفهم سوى النصف يخاطر بأخطاء تكلف لاحقاً وقتاً ومالاً كثيرين. ومن المفيد أن تعيد التعليمات بكلماتك الخاصة."
+   },
+   {
+    "de": "Auch mit Kritik muss man umgehen lernen. Sie wird oft sehr direkt formuliert, was zunächst verletzend wirken kann. Meistens ist damit aber die Arbeit gemeint und nicht die Person. Es lohnt sich deshalb, erst einmal ruhig zuzuhören und dann konkret zu fragen, was man beim nächsten Mal anders machen soll.",
+    "ar": "يجب أيضاً تعلم التعامل مع النقد. فهو يُصاغ غالباً بشكل مباشر جداً، وقد يبدو في البداية جارحاً. لكن المقصود به في الغالب هو العمل لا الشخص. لذلك يستحق الأمر أن تستمع أولاً بهدوء ثم تسأل بشكل محدد عما يجب فعله بطريقة مختلفة في المرة القادمة."
+   },
+   {
+    "de": "Schließlich sollte niemand unterschätzen, wie viel in den Pausen passiert. Dort werden Kontakte geknüpft, Witze erklärt und kleine Regeln weitergegeben, die in keinem Vertrag stehen. Wer sich regelmäßig dazusetzt, auch wenn er anfangs wenig sagt, gehört nach einigen Monaten ganz selbstverständlich zum Team. Fachwissen öffnet also die Tür zum Betrieb. Ob man sich dort auch wohlfühlt, entscheidet sich aber oft im Gespräch, beim Zuhören und durch den Mut, eine Frage lieber einmal zu viel zu stellen.",
+    "ar": "أخيراً، لا ينبغي لأحد أن يستهين بما يحدث في فترات الاستراحة. فهناك تُبنى العلاقات، وتُشرح النكات، وتُنقل قواعد صغيرة لا توجد في أي عقد. من يجلس مع الآخرين بانتظام، حتى لو تكلم قليلاً في البداية، يصبح بعد أشهر جزءاً طبيعياً من الفريق. المعرفة المهنية تفتح إذن باب المؤسسة. أما شعورك بالارتياح فيها فيتحدد غالباً في الحديث، وفي الإصغاء، وبشجاعتك على طرح سؤال مرة زائدة بدل مرة ناقصة."
+   }
+  ],
+  "vocab": [
+   {
+    "de": "die Ausbildung",
+    "ar": "التكوين المهني",
+    "ex": "Sie beginnt eine Ausbildung.",
+    "exAr": "هي تبدأ تكويناً مهنياً."
+   },
+   {
+    "de": "die Berufsschule",
+    "ar": "المدرسة المهنية",
+    "ex": "Die Berufsschule ist wichtig.",
+    "exAr": "المدرسة المهنية مهمة."
+   },
+   {
+    "de": "der Betrieb",
+    "ar": "المؤسسة",
+    "ex": "Der Betrieb sucht Azubis.",
+    "exAr": "المؤسسة تبحث عن متدربين."
+   },
+   {
+    "de": "die Rückfrage",
+    "ar": "سؤال الاستيضاح",
+    "ex": "Eine Rückfrage ist erlaubt.",
+    "exAr": "سؤال الاستيضاح مسموح."
+   },
+   {
+    "de": "nachfragt",
+    "ar": "يستفسر (من nachfragen)",
+    "ex": "Ich frage lieber nach.",
+    "exAr": "أفضل أن أستفسر."
+   },
+   {
+    "de": "die Anweisung",
+    "ar": "التعليمات",
+    "ex": "Die Anweisung war klar.",
+    "exAr": "كانت التعليمات واضحة."
+   },
+   {
+    "de": "verletzend",
+    "ar": "جارح",
+    "ex": "Das klang verletzend.",
+    "exAr": "بدا ذلك جارحاً."
+   },
+   {
+    "de": "unterschätzen",
+    "ar": "يستهين بـ",
+    "ex": "Man darf das nicht unterschätzen.",
+    "exAr": "لا يجب الاستهانة بهذا."
+   },
+   {
+    "de": "Kontakte geknüpft",
+    "ar": "تُبنى العلاقات",
+    "ex": "Hier werden Kontakte geknüpft.",
+    "exAr": "هنا تُبنى العلاقات."
+   },
+   {
+    "de": "selbstverständlich",
+    "ar": "طبيعي، بديهي",
+    "ex": "Das ist selbstverständlich.",
+    "exAr": "هذا بديهي."
+   }
+  ]
  }
 ]
