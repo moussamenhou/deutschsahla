@@ -1,0 +1,27 @@
+/* DeutschSahla — stories section styles.
+   Owner: the story workshop (stories data, covers, films, and how a story
+   appears on the shelf and on its own page). No other workshop adds rules here
+   and this workshop adds none anywhere else, so two patches can never fight
+   over one file. Loaded after app.css by de/, en/ and fr/index.html. */
+
+/* a story added in the last two weeks carries this mark, top-inline-end */
+.story-chip.is-new{inset-inline-start:auto;inset-inline-end:.5rem;background:var(--gold-2);color:#3A2A05}
+
+/* the poster a story without a film shows in place of the player.
+   The 270px cap is not ours: the live app.css carries it, and the rule moves
+   here unchanged when the delta strips it out of app.css, so the cap survives
+   the move instead of being quietly reverted to the older 62vh. */
+.story-cover{display:block;margin:0 auto;width:min(100%,320px);height:auto;max-height:min(62vh,270px);
+  object-fit:contain;border-radius:var(--r-lg);background:var(--navy-950)}
+
+/* One title per card, but only where the art carries it. A story flagged
+   posterTitle in the data gets has-poster on its tile from the site, and then
+   the caption keeps just the duration: the poster already has the Arabic
+   title, the German line and a quote from the story. Every other tile keeps its
+   full caption, because for those covers the caption is the only title there
+   is. Never hide the caption without the flag: that leaves blank tiles. */
+.story-tile.has-poster .story-scrim b,
+.story-tile.has-poster .story-scrim .lat,
+.story-tile.has-poster .story-scrim .story-ex{display:none}
+.story-tile.has-poster .story-scrim{padding:1.5rem .55rem .45rem}
+.story-tile.has-poster .story-scrim em{font:600 .72rem var(--f-lat);opacity:.9}

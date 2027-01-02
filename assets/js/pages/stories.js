@@ -1,5 +1,5 @@
 /* DeutschSahla — stories: the shelf and the film page (data/stories.json) */
-import {ICON,esc,loadAudioManifest,audioUrl,arCount} from '../core.js';
+import {ICON,esc,loadAudioManifest,audioUrl,arCount,grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -24,7 +24,7 @@ export async function storiesShelf(){
   const films=d.films||[];
   const voiced=films.filter(isFilm).length;
   const lead=voiced===films.length
-    ? `${films.length} قصص قصيرة بالألمانية. سمع، قرا، وتعلّم: كل قصة معاها الترجمة بالعربية، المفردات، والنص الألماني كامل.`
+    ? `${grp(films.length)} ${arCount(films.length,{one:'قصة قصيرة',two:'قصتان قصيرتان',few:'قصص قصيرة',many:'قصة قصيرة'})} بالألمانية. سمع، قرا، وتعلّم: كل قصة معاها الترجمة بالعربية، المفردات، والنص الألماني كامل.`
     : `${films.length} ${arCount(films.length,{one:'قصة قصيرة',two:'قصتان قصيرتان',few:'قصص قصيرة',many:'قصة قصيرة'})} بالألمانية: ${voiced} ${arCount(voiced,{one:'فيلم',two:'فيلمان',few:'أفلام',many:'فيلماً'})} بصوت، و${films.length-voiced} للقراءة. وكلها معاها الترجمة بالعربية، المفردات، والنص الألماني كامل.`;
   const html=shell(`
   <div class="page">
@@ -34,7 +34,7 @@ export async function storiesShelf(){
       <p class="lead" style="margin:0">${lead}</p>
     </div>
     <div class="story-grid">
-      ${films.map(f=>{const film=isFilm(f);return `<a class="story-tile" href="#/${film?'stories':'read'}/${esc(f.id)}" aria-label="${esc(f.title_ar)} — ${film?'قصة صوتية بالألمانية':'قصة للقراءة بالألمانية'}">
+      ${films.map(f=>{const film=isFilm(f);return `<a class="story-tile${f.posterTitle?' has-poster':''}" href="#/${film?'stories':'read'}/${esc(f.id)}" aria-label="${esc(f.title_ar)} — ${film?'قصة صوتية بالألمانية':'قصة للقراءة بالألمانية'}">
         <img src="${esc(D.media(f.cover))}" alt="" loading="lazy" width="720" height="1280">
         <span class="story-chip">${esc(f.level)}</span>
         ${isNew(f)?'<span class="story-chip is-new">جديد</span>':''}

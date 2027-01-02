@@ -1,11 +1,1695 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "level": "A2–B1",
- "count": 25,
+ "count": 35,
  "aspect_ratio": "9:16",
  "resolution": "720x1280",
  "films": [
+  {
+   "id": "das-fenster-gegenueber",
+   "title_de": "Das Fenster gegenüber",
+   "title_ar": "النافذة المقابلة",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "added": "2027-01-02",
+   "posterTitle": true,
+   "duration_s": 93.88,
+   "video": "assets/film/das-fenster-gegenueber.mp4",
+   "cover": "assets/img/stories/das-fenster-gegenueber.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Seit drei Wochen steht das Fenster gegenüber jeden Abend offen. In dem Haus wohnte früher eine Familie mit zwei Kindern. Im Winter sind sie ausgezogen, und seitdem ist es still. Nur die Gardine bewegt sich. Aber das Licht brennt, und niemand schließt das Fenster. Am Anfang dachte ich, ich hätte mich getäuscht. Vielleicht war es nur der Wind. Dann sehe ich eines Abends einen Schatten an der Wand. Ich rufe die Hausverwaltung an. Die Frau am Telefon seufzt: Die Wohnung gehört einer alten Dame. Sie wohnt jetzt bei ihrer Tochter, aber sie kommt jeden Abend her. Das hat mir niemand gesagt. Sie stellt sich ans Fenster und schaut auf die Straße, wo ihr Mann früher die Zeitung verkauft hat. Am nächsten Abend gehe ich mit einer Kanne Tee hinüber. Ich kenne ihren Namen nicht. Sie öffnet langsam und lässt mich herein. Wir trinken Tee am Fenster und schauen auf die Straße. Dann erzählt sie von ihm. Sie spricht zwei Stunden. Seitdem bleibt das Fenster abends offen, und das ist gut so.",
+   "translation_ar": "منذ ثلاثة أسابيع تُترك النافذة المقابلة مفتوحة كل مساء. في ذلك البيت كانت تسكن سابقاً أسرة لها طفلان. في الشتاء انتقلوا، ومنذ ذلك الحين يسود الهدوء. الستارة وحدها تتحرك. لكن الضوء مشتعل، ولا أحد يغلق النافذة. في البداية ظننت أنني أخطأت. ربما كانت الريح فقط. ثم أرى في إحدى الأمسيات ظلاً على الحائط. أتصل بإدارة العقار. تتنهد المرأة على الهاتف: الشقة ملك سيدة مسنّة. تسكن الآن عند ابنتها، لكنها تأتي إلى هنا كل مساء. لم يخبرني أحد بذلك. تقف عند النافذة وتنظر إلى الشارع، حيث كان زوجها يبيع الصحيفة في الماضي. في المساء التالي أعبر الشارع مع إبريق شاي. لا أعرف اسمها. تفتح ببطء وتسمح لي بالدخول. نشرب الشاي عند النافذة وننظر إلى الشارع. ثم تحكي عنه. تتحدث ساعتين. منذ ذلك الحين تبقى النافذة مفتوحة في المساء، وهذا حسن.",
+   "vocab": [
+    {
+     "de": "gegenüber",
+     "ar": "مقابل",
+     "pl": "—",
+     "ex": "Das Fenster gegenüber ist offen.",
+     "exAr": "النافذة المقابلة مفتوحة."
+    },
+    {
+     "de": "ausziehen",
+     "ar": "ينتقل",
+     "pl": "zieht aus, zog aus, ist ausgezogen",
+     "ex": "Die Familie ist im Winter ausgezogen.",
+     "exAr": "الأسرة انتقلت في الشتاء."
+    },
+    {
+     "de": "der Schatten",
+     "ar": "الظل",
+     "pl": "die Schatten",
+     "ex": "An der Wand ist ein Schatten.",
+     "exAr": "على الحائط ظل."
+    },
+    {
+     "de": "die Hausverwaltung",
+     "ar": "إدارة العقار",
+     "pl": "die Hausverwaltungen",
+     "ex": "Ich rufe die Hausverwaltung an.",
+     "exAr": "أتصل بإدارة العقار."
+    },
+    {
+     "de": "seufzen",
+     "ar": "يتنهد",
+     "pl": "seufzt, seufzte, hat geseufzt",
+     "ex": "Sie seufzt am Telefon.",
+     "exAr": "هي تتنهد على الهاتف."
+    },
+    {
+     "de": "hereinlassen",
+     "ar": "يسمح بالدخول",
+     "pl": "lässt herein, ließ herein, hat hereingelassen",
+     "ex": "Sie lässt mich herein.",
+     "exAr": "هي تسمح لي بالدخول."
+    },
+    {
+     "de": "still",
+     "ar": "هادئ",
+     "pl": "—",
+     "ex": "Seitdem ist es still.",
+     "exAr": "منذ ذلك الحين كل شيء هادئ."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 8.12,
+     "de": "Seit drei Wochen steht das Fenster gegenüber jeden Abend offen.",
+     "ar": "منذ ثلاثة أسابيع تُترك النافذة المقابلة مفتوحة كل مساء."
+    },
+    {
+     "start": 8.07,
+     "end": 13.08,
+     "de": "In dem Haus wohnte früher eine Familie mit zwei Kindern.",
+     "ar": "في ذلك البيت كانت تسكن سابقاً أسرة لها طفلان."
+    },
+    {
+     "start": 13.08,
+     "end": 21.53,
+     "de": "Im Winter sind sie ausgezogen, und seitdem ist es still. Nur die Gardine bewegt sich.",
+     "ar": "في الشتاء انتقلوا، ومنذ ذلك الحين يسود الهدوء. الستارة وحدها تتحرك."
+    },
+    {
+     "start": 21.53,
+     "end": 26.45,
+     "de": "Aber das Licht brennt, und niemand schließt das Fenster.",
+     "ar": "لكن الضوء مشتعل، ولا أحد يغلق النافذة."
+    },
+    {
+     "start": 26.45,
+     "end": 33.56,
+     "de": "Am Anfang dachte ich, ich hätte mich getäuscht. Vielleicht war es nur der Wind.",
+     "ar": "في البداية ظننت أنني أخطأت. ربما كانت الريح فقط."
+    },
+    {
+     "start": 33.56,
+     "end": 37.89,
+     "de": "Dann sehe ich eines Abends einen Schatten an der Wand.",
+     "ar": "ثم أرى في إحدى الأمسيات ظلاً على الحائط."
+    },
+    {
+     "start": 37.89,
+     "end": 41.15,
+     "de": "Ich rufe die Hausverwaltung an.",
+     "ar": "أتصل بإدارة العقار."
+    },
+    {
+     "start": 41.15,
+     "end": 46.87,
+     "de": "Die Frau am Telefon seufzt: Die Wohnung gehört einer alten Dame.",
+     "ar": "تتنهد المرأة على الهاتف: الشقة ملك سيدة مسنّة."
+    },
+    {
+     "start": 46.87,
+     "end": 55.15,
+     "de": "Sie wohnt jetzt bei ihrer Tochter, aber sie kommt jeden Abend her. Das hat mir niemand gesagt.",
+     "ar": "تسكن الآن عند ابنتها، لكنها تأتي إلى هنا كل مساء. لم يخبرني أحد بذلك."
+    },
+    {
+     "start": 55.15,
+     "end": 62.18,
+     "de": "Sie stellt sich ans Fenster und schaut auf die Straße, wo ihr Mann früher die Zeitung verkauft hat.",
+     "ar": "تقف عند النافذة وتنظر إلى الشارع، حيث كان زوجها يبيع الصحيفة في الماضي."
+    },
+    {
+     "start": 62.18,
+     "end": 69.63,
+     "de": "Am nächsten Abend gehe ich mit einer Kanne Tee hinüber. Ich kenne ihren Namen nicht.",
+     "ar": "في المساء التالي أعبر الشارع مع إبريق شاي. لا أعرف اسمها."
+    },
+    {
+     "start": 69.63,
+     "end": 73.52,
+     "de": "Sie öffnet langsam und lässt mich herein.",
+     "ar": "تفتح ببطء وتسمح لي بالدخول."
+    },
+    {
+     "start": 73.52,
+     "end": 77.73,
+     "de": "Wir trinken Tee am Fenster und schauen auf die Straße.",
+     "ar": "نشرب الشاي عند النافذة وننظر إلى الشارع."
+    },
+    {
+     "start": 77.73,
+     "end": 83.41,
+     "de": "Dann erzählt sie von ihm. Sie spricht zwei Stunden.",
+     "ar": "ثم تحكي عنه. تتحدث ساعتين."
+    },
+    {
+     "start": 83.41,
+     "end": 88.75,
+     "de": "Seitdem bleibt das Fenster abends offen, und das ist gut so.",
+     "ar": "منذ ذلك الحين تبقى النافذة مفتوحة في المساء، وهذا حسن."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "das-paket-fuer-frau-behrens",
+   "title_de": "Das Paket für Frau Behrens",
+   "title_ar": "الطرد للسيدة بيرنس",
+   "kicker_ar": "قصة قصيرة · A1",
+   "level": "A1",
+   "added": "2027-01-02",
+   "posterTitle": true,
+   "duration_s": 67.88,
+   "video": "assets/film/das-paket-fuer-frau-behrens.mp4",
+   "cover": "assets/img/stories/das-paket-fuer-frau-behrens.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Herr Yilmaz wohnt im Erdgeschoss. Frau Behrens wohnt über ihm, im ersten Stock. Am Dienstag klingelt der Bote. Frau Behrens ist nicht zu Hause. Der Bote gibt das Paket Herrn Yilmaz. Das Paket ist klein und schwer. Herr Yilmaz trägt es in seine Wohnung. Er stellt es auf den Tisch und wartet. Um sieben Uhr hört er Schritte im Treppenhaus. Am Abend kommt Frau Behrens nach Hause. Sie trägt einen schweren Einkaufsbeutel. Herr Yilmaz bringt ihr das Paket. Sie öffnet es im Flur. Im Paket ist eine Kaffeemaschine. Morgen trinken wir zusammen Kaffee, sagt sie. Herr Yilmaz lacht. Er trinkt keinen Kaffee. Aber er kommt.",
+   "translation_ar": "السيد يلماز يسكن في الطابق الأرضي. السيدة بيرنس تسكن فوقه، في الطابق الأول. يوم الثلاثاء يقرع عامل التوصيل الجرس. السيدة بيرنس ليست في البيت. يعطي عامل التوصيل الطرد للسيد يلماز. الطرد صغير وثقيل. يحملها السيد يلماز إلى شقته. يضعها على الطاولة وينتظر. في السابعة يسمع خطوات في بئر السلم. في المساء تعود السيدة بيرنس إلى البيت. تحمل كيس تسوق ثقيلاً. يحمل لها السيد يلماز الطرد. تفتحه في المدخل. داخل الطرد آلة قهوة. تقول: غداً نشرب القهوة معاً. يضحك السيد يلماز. هو لا يشرب القهوة. لكنه سيأتي.",
+   "vocab": [
+    {
+     "de": "das Paket",
+     "ar": "الطرد",
+     "pl": "die Pakete",
+     "ex": "Das Paket ist klein und schwer.",
+     "exAr": "الطرد صغير وثقيل."
+    },
+    {
+     "de": "der Bote",
+     "ar": "عامل التوصيل",
+     "pl": "die Boten",
+     "ex": "Der Bote klingelt an der Tür.",
+     "exAr": "عامل التوصيل يقرع جرس الباب."
+    },
+    {
+     "de": "das Erdgeschoss",
+     "ar": "الطابق الأرضي",
+     "pl": "die Erdgeschosse",
+     "ex": "Herr Yilmaz wohnt im Erdgeschoss.",
+     "exAr": "السيد يلماز يسكن في الطابق الأرضي."
+    },
+    {
+     "de": "bringen",
+     "ar": "يحمل",
+     "pl": "bringt, brachte, hat gebracht",
+     "ex": "Ich bringe dir das Paket.",
+     "exAr": "أحمل لك الطرد."
+    },
+    {
+     "de": "öffnen",
+     "ar": "يفتح",
+     "pl": "öffnet, öffnete, hat geöffnet",
+     "ex": "Sie öffnet das Paket im Flur.",
+     "exAr": "هي تفتح الطرد في المدخل."
+    },
+    {
+     "de": "schwer",
+     "ar": "ثقيل",
+     "pl": "—",
+     "ex": "Das Paket ist schwer.",
+     "exAr": "الطرد ثقيل."
+    },
+    {
+     "de": "zusammen",
+     "ar": "معاً",
+     "pl": "—",
+     "ex": "Wir trinken zusammen Kaffee.",
+     "exAr": "نشرب القهوة معاً."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 6.49,
+     "de": "Herr Yilmaz wohnt im Erdgeschoss.",
+     "ar": "السيد يلماز يسكن في الطابق الأرضي."
+    },
+    {
+     "start": 6.44,
+     "end": 10.81,
+     "de": "Frau Behrens wohnt über ihm, im ersten Stock.",
+     "ar": "السيدة بيرنس تسكن فوقه، في الطابق الأول."
+    },
+    {
+     "start": 10.81,
+     "end": 14.01,
+     "de": "Am Dienstag klingelt der Bote.",
+     "ar": "يوم الثلاثاء يقرع عامل التوصيل الجرس."
+    },
+    {
+     "start": 14.01,
+     "end": 17.35,
+     "de": "Frau Behrens ist nicht zu Hause.",
+     "ar": "السيدة بيرنس ليست في البيت."
+    },
+    {
+     "start": 17.35,
+     "end": 20.87,
+     "de": "Der Bote gibt das Paket Herrn Yilmaz.",
+     "ar": "يعطي عامل التوصيل الطرد للسيد يلماز."
+    },
+    {
+     "start": 20.87,
+     "end": 24.1,
+     "de": "Das Paket ist klein und schwer.",
+     "ar": "الطرد صغير وثقيل."
+    },
+    {
+     "start": 24.1,
+     "end": 27.54,
+     "de": "Herr Yilmaz trägt es in seine Wohnung.",
+     "ar": "يحملها السيد يلماز إلى شقته."
+    },
+    {
+     "start": 27.54,
+     "end": 31.12,
+     "de": "Er stellt es auf den Tisch und wartet.",
+     "ar": "يضعها على الطاولة وينتظر."
+    },
+    {
+     "start": 31.12,
+     "end": 35.17,
+     "de": "Um sieben Uhr hört er Schritte im Treppenhaus.",
+     "ar": "في السابعة يسمع خطوات في بئر السلم."
+    },
+    {
+     "start": 35.17,
+     "end": 38.95,
+     "de": "Am Abend kommt Frau Behrens nach Hause.",
+     "ar": "في المساء تعود السيدة بيرنس إلى البيت."
+    },
+    {
+     "start": 38.95,
+     "end": 42.5,
+     "de": "Sie trägt einen schweren Einkaufsbeutel.",
+     "ar": "تحمل كيس تسوق ثقيلاً."
+    },
+    {
+     "start": 42.5,
+     "end": 45.65,
+     "de": "Herr Yilmaz bringt ihr das Paket.",
+     "ar": "يحمل لها السيد يلماز الطرد."
+    },
+    {
+     "start": 45.65,
+     "end": 48.24,
+     "de": "Sie öffnet es im Flur.",
+     "ar": "تفتحه في المدخل."
+    },
+    {
+     "start": 48.24,
+     "end": 51.42,
+     "de": "Im Paket ist eine Kaffeemaschine.",
+     "ar": "داخل الطرد آلة قهوة."
+    },
+    {
+     "start": 51.42,
+     "end": 55.77,
+     "de": "Morgen trinken wir zusammen Kaffee, sagt sie.",
+     "ar": "تقول: غداً نشرب القهوة معاً."
+    },
+    {
+     "start": 55.77,
+     "end": 62.74,
+     "de": "Herr Yilmaz lacht. Er trinkt keinen Kaffee. Aber er kommt.",
+     "ar": "يضحك السيد يلماز. هو لا يشرب القهوة. لكنه سيأتي."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "der-besuch-am-sonntag",
+   "title_de": "Der Besuch am Sonntag",
+   "title_ar": "الزيارة يوم الأحد",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "added": "2027-01-02",
+   "posterTitle": true,
+   "duration_s": 78.16,
+   "video": "assets/film/der-besuch-am-sonntag.mp4",
+   "cover": "assets/img/stories/der-besuch-am-sonntag.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Meine Tante kommt jeden Sonntag zu Besuch. Sie ist zweiundachtzig und wohnt allein. Heute will ich einen Kuchen für sie backen. Das Rezept habe ich von meiner Mutter. Ich stelle alles auf den Tisch: Mehl, Eier, Zucker, Butter. Zuerst wiege ich das Mehl ab. Dann schlage ich die Eier in eine Schüssel. Der Teig ist zu fest, und ich gebe Milch dazu. Der Ofen in meiner Küche ist kaputt. Mein Nachbar leiht mir seinen Ofen. Um zwei Uhr klingelt es. Meine Tante steht in der Tür. Der Kuchen ist noch im Ofen, und er ist schwarz. Meine Tante riecht es sofort. Sie sagt: Früher habe ich auch oft verbrannt. Wir gehen zusammen zur Bäckerei an der Ecke. Sie sucht lange aus und nimmt eine Torte mit Erdbeeren. Zu Hause esse ich drei Stücke. Sie isst vier.",
+   "translation_ar": "عمتي تأتي للزيارة كل يوم أحد. عمرها اثنان وثمانون عاماً وتسكن وحدها. اليوم أريد أن أخبز كعكة لها. الوصفة لديّ من أمي. أضع كل شيء على الطاولة: الطحين، البيض، السكر، الزبدة. أولاً أزن الطحين. ثم أكسر البيض في وعاء. العجين جامد جداً، فأضيف إليه الحليب. الفرن في مطبخي معطّل. يعيرني جاري فرنه. في الساعة الثانية يرن الجرس. عمتي واقفة عند الباب. الكعكة لا تزال في الفرن، وهي سوداء. تشتم عمتي الرائحة فوراً. تقول: في الماضي كنت أحرقها أنا أيضاً كثيراً. نذهب معاً إلى المخبز عند الزاوية. تختار طويلاً وتأخذ كعكة بالفراولة. في البيت آكل ثلاث قطع. وهي تأكل أربعاً.",
+   "vocab": [
+    {
+     "de": "backen",
+     "ar": "يخبز",
+     "pl": "bäckt, backte, hat gebacken",
+     "ex": "Ich backe einen Kuchen.",
+     "exAr": "أخبز كعكة."
+    },
+    {
+     "de": "der Ofen",
+     "ar": "الفرن",
+     "pl": "die Öfen",
+     "ex": "Der Ofen ist kaputt.",
+     "exAr": "الفرن معطّل."
+    },
+    {
+     "de": "kaputt",
+     "ar": "معطّل",
+     "pl": "—",
+     "ex": "Mein Handy ist kaputt.",
+     "exAr": "هاتفي معطّل."
+    },
+    {
+     "de": "leihen",
+     "ar": "يعير",
+     "pl": "leiht, lieh, hat geliehen",
+     "ex": "Er leiht mir sein Fahrrad.",
+     "exAr": "هو يعيرني دراجته."
+    },
+    {
+     "de": "riechen",
+     "ar": "يشتم",
+     "pl": "riecht, roch, hat gerochen",
+     "ex": "Ich rieche den Kuchen.",
+     "exAr": "أشتم رائحة الكعكة."
+    },
+    {
+     "de": "die Bäckerei",
+     "ar": "المخبز",
+     "pl": "die Bäckereien",
+     "ex": "Die Bäckerei ist an der Ecke.",
+     "exAr": "المخبز عند الزاوية."
+    },
+    {
+     "de": "verbrennen",
+     "ar": "يحرق",
+     "pl": "verbrennt, verbrannte, ist verbrannt",
+     "ex": "Der Kuchen ist verbrannt.",
+     "exAr": "الكعكة احترقت."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.22,
+     "de": "Meine Tante kommt jeden Sonntag zu Besuch.",
+     "ar": "عمتي تأتي للزيارة كل يوم أحد."
+    },
+    {
+     "start": 7.17,
+     "end": 10.88,
+     "de": "Sie ist zweiundachtzig und wohnt allein.",
+     "ar": "عمرها اثنان وثمانون عاماً وتسكن وحدها."
+    },
+    {
+     "start": 10.88,
+     "end": 14.47,
+     "de": "Heute will ich einen Kuchen für sie backen.",
+     "ar": "اليوم أريد أن أخبز كعكة لها."
+    },
+    {
+     "start": 14.47,
+     "end": 18.08,
+     "de": "Das Rezept habe ich von meiner Mutter.",
+     "ar": "الوصفة لديّ من أمي."
+    },
+    {
+     "start": 18.08,
+     "end": 23.92,
+     "de": "Ich stelle alles auf den Tisch: Mehl, Eier, Zucker, Butter.",
+     "ar": "أضع كل شيء على الطاولة: الطحين، البيض، السكر، الزبدة."
+    },
+    {
+     "start": 23.92,
+     "end": 30.55,
+     "de": "Zuerst wiege ich das Mehl ab. Dann schlage ich die Eier in eine Schüssel.",
+     "ar": "أولاً أزن الطحين. ثم أكسر البيض في وعاء."
+    },
+    {
+     "start": 30.55,
+     "end": 35.05,
+     "de": "Der Teig ist zu fest, und ich gebe Milch dazu.",
+     "ar": "العجين جامد جداً، فأضيف إليه الحليب."
+    },
+    {
+     "start": 35.05,
+     "end": 38.75,
+     "de": "Der Ofen in meiner Küche ist kaputt.",
+     "ar": "الفرن في مطبخي معطّل."
+    },
+    {
+     "start": 38.75,
+     "end": 42.02,
+     "de": "Mein Nachbar leiht mir seinen Ofen.",
+     "ar": "يعيرني جاري فرنه."
+    },
+    {
+     "start": 42.02,
+     "end": 47.84,
+     "de": "Um zwei Uhr klingelt es. Meine Tante steht in der Tür.",
+     "ar": "في الساعة الثانية يرن الجرس. عمتي واقفة عند الباب."
+    },
+    {
+     "start": 47.84,
+     "end": 52.29,
+     "de": "Der Kuchen ist noch im Ofen, und er ist schwarz.",
+     "ar": "الكعكة لا تزال في الفرن، وهي سوداء."
+    },
+    {
+     "start": 52.29,
+     "end": 55.24,
+     "de": "Meine Tante riecht es sofort.",
+     "ar": "تشتم عمتي الرائحة فوراً."
+    },
+    {
+     "start": 55.24,
+     "end": 59.52,
+     "de": "Sie sagt: Früher habe ich auch oft verbrannt.",
+     "ar": "تقول: في الماضي كنت أحرقها أنا أيضاً كثيراً."
+    },
+    {
+     "start": 59.52,
+     "end": 63.34,
+     "de": "Wir gehen zusammen zur Bäckerei an der Ecke.",
+     "ar": "نذهب معاً إلى المخبز عند الزاوية."
+    },
+    {
+     "start": 63.34,
+     "end": 67.81,
+     "de": "Sie sucht lange aus und nimmt eine Torte mit Erdbeeren.",
+     "ar": "تختار طويلاً وتأخذ كعكة بالفراولة."
+    },
+    {
+     "start": 67.81,
+     "end": 73.03,
+     "de": "Zu Hause esse ich drei Stücke. Sie isst vier.",
+     "ar": "في البيت آكل ثلاث قطع. وهي تأكل أربعاً."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "der-tag-ohne-strom",
+   "title_de": "Der Tag ohne Strom",
+   "title_ar": "اليوم الذي انقطعت فيه الكهرباء",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "added": "2027-01-02",
+   "posterTitle": true,
+   "duration_s": 91.64,
+   "video": "assets/film/der-tag-ohne-strom.mp4",
+   "cover": "assets/img/stories/der-tag-ohne-strom.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Am Montagmorgen um halb acht fällt in der ganzen Straße der Strom aus. Kein Licht, kein Kaffee, kein Aufzug. Mein Handy hat noch zwanzig Prozent. Ich wohne im siebten Stock und gehe zu Fuß nach unten. Unten stehen die Nachbarn auf der Straße und reden miteinander. Den Mann aus dem dritten Stock kenne ich seit einem Jahr, aber wir haben nie gesprochen. Er fragt: Haben Sie eine Taschenlampe? Ich habe zwei, und ich gebe ihm eine. Er sagt danke und schaut mich zum ersten Mal an. Um zehn Uhr öffnet die Bäckerei an der Ecke ohne Licht. Die Frau hinter der Theke verkauft Brot und sagt jedem ein Wort. Bis zum Mittag ist der Strom immer noch weg. Dann kommt jemand mit einem Gaskocher, und die Straße trinkt Kaffee. Am Abend wissen alle auf der Straße, wer oben wohnt und wer unten. Um acht Uhr kommt der Strom zurück, und die Lichter gehen an. Im Treppenhaus summt der Aufzug. Niemand geht hinein. Wir bleiben noch eine Stunde auf der Straße.",
+   "translation_ar": "صباح الاثنين في السابعة والنصف ينقطع التيار في الشارع كله. لا ضوء، لا قهوة، لا مصعد. بطارية هاتفي عشرون بالمئة. أسكن في الطابق السابع وأنزل على قدميّ. في الأسفل يقف الجيران في الشارع ويتحدثون مع بعضهم. أعرف الرجل من الطابق الثالث منذ عام، لكننا لم نتحدث قط. يسأل: هل لديك مصباح جيب؟ لديّ اثنان، وأعطيه واحداً. يقول شكراً وينظر إليّ للمرة الأولى. في العاشرة يفتح المخبز عند الزاوية بدون ضوء. المرأة خلف الطاولة تبيع الخبز وتقول لكل واحد كلمة. حتى الظهر لا يزال التيار منقطعاً. ثم يأتي أحدهم بموقد غاز، ويشرب الشارع القهوة. في المساء يعرف الجميع في الشارع من يسكن فوق ومن يسكن تحت. في الثامنة يعود التيار، وتضيء الأنوار. في بئر السلم يطنّ المصعد. لا أحد يدخل. نبقى ساعة أخرى في الشارع.",
+   "vocab": [
+    {
+     "de": "der Strom",
+     "ar": "التيار الكهربائي",
+     "pl": "die Ströme",
+     "ex": "Der Strom ist ausgefallen.",
+     "exAr": "انقطع التيار."
+    },
+    {
+     "de": "der Aufzug",
+     "ar": "المصعد",
+     "pl": "die Aufzüge",
+     "ex": "Der Aufzug ist kaputt.",
+     "exAr": "المصعد معطّل."
+    },
+    {
+     "de": "die Taschenlampe",
+     "ar": "مصباح الجيب",
+     "pl": "die Taschenlampen",
+     "ex": "Haben Sie eine Taschenlampe?",
+     "exAr": "هل لديك مصباح جيب؟"
+    },
+    {
+     "de": "die Theke",
+     "ar": "الطاولة",
+     "pl": "die Theken",
+     "ex": "Die Frau steht hinter der Theke.",
+     "exAr": "المرأة تقف خلف الطاولة."
+    },
+    {
+     "de": "ausfallen",
+     "ar": "ينقطع",
+     "pl": "fällt aus, fiel aus, ist ausgefallen",
+     "ex": "Der Strom fällt oft aus.",
+     "exAr": "التيار ينقطع كثيراً."
+    },
+    {
+     "de": "miteinander",
+     "ar": "مع بعضهم",
+     "pl": "—",
+     "ex": "Die Nachbarn reden miteinander.",
+     "exAr": "الجيران يتحدثون مع بعضهم."
+    },
+    {
+     "de": "zurückkommen",
+     "ar": "يعود",
+     "pl": "kommt zurück, kam zurück, ist zurückgekommen",
+     "ex": "Der Strom kommt um acht zurück.",
+     "exAr": "يعود التيار في الثامنة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 9.08,
+     "de": "Am Montagmorgen um halb acht fällt in der ganzen Straße der Strom aus.",
+     "ar": "صباح الاثنين في السابعة والنصف ينقطع التيار في الشارع كله."
+    },
+    {
+     "start": 9.03,
+     "end": 16.93,
+     "de": "Kein Licht, kein Kaffee, kein Aufzug. Mein Handy hat noch zwanzig Prozent.",
+     "ar": "لا ضوء، لا قهوة، لا مصعد. بطارية هاتفي عشرون بالمئة."
+    },
+    {
+     "start": 16.93,
+     "end": 21.7,
+     "de": "Ich wohne im siebten Stock und gehe zu Fuß nach unten.",
+     "ar": "أسكن في الطابق السابع وأنزل على قدميّ."
+    },
+    {
+     "start": 21.7,
+     "end": 26.99,
+     "de": "Unten stehen die Nachbarn auf der Straße und reden miteinander.",
+     "ar": "في الأسفل يقف الجيران في الشارع ويتحدثون مع بعضهم."
+    },
+    {
+     "start": 26.99,
+     "end": 33.38,
+     "de": "Den Mann aus dem dritten Stock kenne ich seit einem Jahr, aber wir haben nie gesprochen.",
+     "ar": "أعرف الرجل من الطابق الثالث منذ عام، لكننا لم نتحدث قط."
+    },
+    {
+     "start": 33.38,
+     "end": 37.32,
+     "de": "Er fragt: Haben Sie eine Taschenlampe?",
+     "ar": "يسأل: هل لديك مصباح جيب؟"
+    },
+    {
+     "start": 37.32,
+     "end": 45.74,
+     "de": "Ich habe zwei, und ich gebe ihm eine. Er sagt danke und schaut mich zum ersten Mal an.",
+     "ar": "لديّ اثنان، وأعطيه واحداً. يقول شكراً وينظر إليّ للمرة الأولى."
+    },
+    {
+     "start": 45.74,
+     "end": 50.7,
+     "de": "Um zehn Uhr öffnet die Bäckerei an der Ecke ohne Licht.",
+     "ar": "في العاشرة يفتح المخبز عند الزاوية بدون ضوء."
+    },
+    {
+     "start": 50.7,
+     "end": 56.04,
+     "de": "Die Frau hinter der Theke verkauft Brot und sagt jedem ein Wort.",
+     "ar": "المرأة خلف الطاولة تبيع الخبز وتقول لكل واحد كلمة."
+    },
+    {
+     "start": 56.04,
+     "end": 59.87,
+     "de": "Bis zum Mittag ist der Strom immer noch weg.",
+     "ar": "حتى الظهر لا يزال التيار منقطعاً."
+    },
+    {
+     "start": 59.87,
+     "end": 65.53,
+     "de": "Dann kommt jemand mit einem Gaskocher, und die Straße trinkt Kaffee.",
+     "ar": "ثم يأتي أحدهم بموقد غاز، ويشرب الشارع القهوة."
+    },
+    {
+     "start": 65.53,
+     "end": 71.78,
+     "de": "Am Abend wissen alle auf der Straße, wer oben wohnt und wer unten.",
+     "ar": "في المساء يعرف الجميع في الشارع من يسكن فوق ومن يسكن تحت."
+    },
+    {
+     "start": 71.78,
+     "end": 80.46,
+     "de": "Um acht Uhr kommt der Strom zurück, und die Lichter gehen an. Im Treppenhaus summt der Aufzug.",
+     "ar": "في الثامنة يعود التيار، وتضيء الأنوار. في بئر السلم يطنّ المصعد."
+    },
+    {
+     "start": 80.46,
+     "end": 82.8,
+     "de": "Niemand geht hinein.",
+     "ar": "لا أحد يدخل."
+    },
+    {
+     "start": 82.8,
+     "end": 86.49,
+     "de": "Wir bleiben noch eine Stunde auf der Straße.",
+     "ar": "نبقى ساعة أخرى في الشارع."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "der-zug-nach-hamburg",
+   "title_de": "Der Zug nach Hamburg",
+   "title_ar": "القطار إلى هامبورغ",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "added": "2027-01-02",
+   "posterTitle": true,
+   "duration_s": 75.2,
+   "video": "assets/film/der-zug-nach-hamburg.mp4",
+   "cover": "assets/img/stories/der-zug-nach-hamburg.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Als Kind wollte Anna immer nach Hamburg fahren. Mit dreißig Jahren kauft sie endlich die Fahrkarte. Am Bahnhof ist es voll, und sie hat nur fünf Minuten. Sie steigt in den Zug und setzt sich ans Fenster. Neben ihr sitzt ein alter Mann mit einer Mütze. Er fragt: Fahren Sie auch nach Hamburg? Anna sagt ja und zeigt ihm ihre Fahrkarte. Der Mann schaut lange auf die Karte. Dann sagt er leise: Das ist der Zug nach Bremen. Anna springt auf. Der Zug hält gerade in Hannover. Der Mann nimmt ihren Koffer und trägt ihn zur Tür. Auf dem Bahnsteig sagt er: Der nächste Zug fährt in zehn Minuten. Anna bedankt sich und gibt ihm ihre Fahrkarte nach Hamburg. Er lacht: Ich wollte sowieso nach Hamburg. Zwei Stunden später trinken die beiden Kaffee am Hafen.",
+   "translation_ar": "عندما كانت طفلة، أرادت آنا دائماً أن تسافر إلى هامبورغ. في الثلاثين من عمرها تشتري التذكرة أخيراً. المحطة مزدحمة، ولديها خمس دقائق فقط. تصعد إلى القطار وتجلس عند النافذة. بجانبها يجلس رجل مسنّ بقبعة. يسأل: هل تسافرين إلى هامبورغ أيضاً؟ تقول آنا نعم وتريه تذكرتها. ينظر الرجل إلى التذكرة طويلاً. ثم يقول بهدوء: هذا القطار إلى بريمن. تنهض آنا بسرعة. القطار يتوقف الآن في هانوفر. يأخذ الرجل حقيبتها ويحملها إلى الباب. على الرصيف يقول: القطار التالي يمر بعد عشر دقائق. تشكره آنا وتعطيه تذكرتها إلى هامبورغ. يضحك ويقول: كنت أريد الذهاب إلى هامبورغ على أي حال. بعد ساعتين يشرب الاثنان القهوة عند الميناء.",
+   "vocab": [
+    {
+     "de": "die Fahrkarte",
+     "ar": "التذكرة",
+     "pl": "die Fahrkarten",
+     "ex": "Sie kauft die Fahrkarte am Schalter.",
+     "exAr": "تشتري التذكرة من الشباك."
+    },
+    {
+     "de": "einsteigen",
+     "ar": "يصعد",
+     "pl": "steigt ein, stieg ein, ist eingestiegen",
+     "ex": "Sie steigt in den Zug ein.",
+     "exAr": "هي تصعد إلى القطار."
+    },
+    {
+     "de": "der Bahnsteig",
+     "ar": "الرصيف",
+     "pl": "die Bahnsteige",
+     "ex": "Der Zug hält am Bahnsteig.",
+     "exAr": "القطار يتوقف عند الرصيف."
+    },
+    {
+     "de": "der Koffer",
+     "ar": "الحقيبة",
+     "pl": "die Koffer",
+     "ex": "Er trägt ihren Koffer zur Tür.",
+     "exAr": "هو يحمل حقيبتها إلى الباب."
+    },
+    {
+     "de": "leise",
+     "ar": "بهدوء",
+     "pl": "—",
+     "ex": "Er sagt es leise.",
+     "exAr": "يقولها بهدوء."
+    },
+    {
+     "de": "sich bedanken",
+     "ar": "يشكر",
+     "pl": "bedankt sich, bedankte sich, hat sich bedankt",
+     "ex": "Anna bedankt sich bei dem Mann.",
+     "exAr": "تشكر آنا الرجل."
+    },
+    {
+     "de": "sowieso",
+     "ar": "على أي حال",
+     "pl": "—",
+     "ex": "Ich wollte sowieso dorthin.",
+     "exAr": "كنت أريد الذهاب إلى هناك على أي حال."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.29,
+     "de": "Als Kind wollte Anna immer nach Hamburg fahren.",
+     "ar": "عندما كانت طفلة، أرادت آنا دائماً أن تسافر إلى هامبورغ."
+    },
+    {
+     "start": 7.24,
+     "end": 11.65,
+     "de": "Mit dreißig Jahren kauft sie endlich die Fahrkarte.",
+     "ar": "في الثلاثين من عمرها تشتري التذكرة أخيراً."
+    },
+    {
+     "start": 11.65,
+     "end": 16.64,
+     "de": "Am Bahnhof ist es voll, und sie hat nur fünf Minuten.",
+     "ar": "المحطة مزدحمة، ولديها خمس دقائق فقط."
+    },
+    {
+     "start": 16.64,
+     "end": 20.93,
+     "de": "Sie steigt in den Zug und setzt sich ans Fenster.",
+     "ar": "تصعد إلى القطار وتجلس عند النافذة."
+    },
+    {
+     "start": 20.93,
+     "end": 25.01,
+     "de": "Neben ihr sitzt ein alter Mann mit einer Mütze.",
+     "ar": "بجانبها يجلس رجل مسنّ بقبعة."
+    },
+    {
+     "start": 25.01,
+     "end": 28.69,
+     "de": "Er fragt: Fahren Sie auch nach Hamburg?",
+     "ar": "يسأل: هل تسافرين إلى هامبورغ أيضاً؟"
+    },
+    {
+     "start": 28.69,
+     "end": 32.67,
+     "de": "Anna sagt ja und zeigt ihm ihre Fahrkarte.",
+     "ar": "تقول آنا نعم وتريه تذكرتها."
+    },
+    {
+     "start": 32.67,
+     "end": 40.11,
+     "de": "Der Mann schaut lange auf die Karte. Dann sagt er leise: Das ist der Zug nach Bremen.",
+     "ar": "ينظر الرجل إلى التذكرة طويلاً. ثم يقول بهدوء: هذا القطار إلى بريمن."
+    },
+    {
+     "start": 40.11,
+     "end": 45.85,
+     "de": "Anna springt auf. Der Zug hält gerade in Hannover.",
+     "ar": "تنهض آنا بسرعة. القطار يتوقف الآن في هانوفر."
+    },
+    {
+     "start": 45.85,
+     "end": 50.15,
+     "de": "Der Mann nimmt ihren Koffer und trägt ihn zur Tür.",
+     "ar": "يأخذ الرجل حقيبتها ويحملها إلى الباب."
+    },
+    {
+     "start": 50.15,
+     "end": 56.04,
+     "de": "Auf dem Bahnsteig sagt er: Der nächste Zug fährt in zehn Minuten.",
+     "ar": "على الرصيف يقول: القطار التالي يمر بعد عشر دقائق."
+    },
+    {
+     "start": 56.04,
+     "end": 60.85,
+     "de": "Anna bedankt sich und gibt ihm ihre Fahrkarte nach Hamburg.",
+     "ar": "تشكره آنا وتعطيه تذكرتها إلى هامبورغ."
+    },
+    {
+     "start": 60.85,
+     "end": 64.89,
+     "de": "Er lacht: Ich wollte sowieso nach Hamburg.",
+     "ar": "يضحك ويقول: كنت أريد الذهاب إلى هامبورغ على أي حال."
+    },
+    {
+     "start": 64.89,
+     "end": 70.05,
+     "de": "Zwei Stunden später trinken die beiden Kaffee am Hafen.",
+     "ar": "بعد ساعتين يشرب الاثنان القهوة عند الميناء."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "das-fahrrad-im-keller",
+   "title_de": "Das Fahrrad im Keller",
+   "title_ar": "الدراجة في القبو",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "added": "2027-01-01",
+   "posterTitle": true,
+   "duration_s": 80.84,
+   "video": "assets/film/das-fahrrad-im-keller.mp4",
+   "cover": "assets/img/stories/das-fahrrad-im-keller.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Jonas wollte am Sonntag mit dem Fahrrad fahren. Er holte sein Fahrrad aus dem Keller. Der Keller war dunkel und roch nach Staub. Der Reifen war platt. Jonas hatte keine Pumpe. Er klingelte bei der Nachbarin im Erdgeschoss. Frau Beck wohnte seit vierzig Jahren im Haus. Sie öffnete und sagte: Ich habe eine Pumpe, aber sie ist alt. Sie holten die Pumpe zusammen. Nach zehn Minuten war der Reifen wieder hart. Jonas sagte: Danke. Wollen Sie mitkommen? Frau Beck lachte. Ich bin achtzig, sagte sie. Aber mein Enkel hat auch ein Fahrrad. Am Nachmittag fuhr Jonas mit dem Enkel an den See. Am Abend brachte er Frau Beck ein Stück Kuchen. Sie sagte: Die Pumpe können Sie behalten. Ich fahre nicht mehr. Aber wenn Sie wieder einen platten Reifen haben, kommen Sie einfach.",
+   "translation_ar": "أراد يونس أن يركب دراجته يوم الأحد. أخرج دراجته من القبو. كان القبو مظلماً ورائحته غبار. كان الإطار فارغاً. لم يكن عند يونس منفاخ. قرع جرس الجارة في الطابق الأرضي. كانت السيدة بيك تسكن في البيت منذ أربعين سنة. فتحت وقالت: عندي منفاخ، لكنه قديم. أخرجا المنفاخ معاً. بعد عشر دقائق صار الإطار صلباً من جديد. قال يونس: شكراً. هل تريدين أن تأتي معي؟ ضحكت السيدة بيك. قالت: عمري ثمانون سنة. لكن عند حفيدي دراجة أيضاً. بعد الظهر ركب يونس مع الحفيد إلى البحيرة. في المساء أحضر للسيدة بيك قطعة كعكة. قالت: يمكنك الاحتفاظ بالمنفاخ. أنا لم أعد أركب. لكن إن كان إطارك فارغاً مرة أخرى، تعال ببساطة.",
+   "vocab": [
+    {
+     "de": "das Fahrrad",
+     "ar": "الدراجة",
+     "pl": "die Fahrräder",
+     "ex": "Mein Fahrrad ist alt.",
+     "exAr": "دراجتي قديمة."
+    },
+    {
+     "de": "der Reifen",
+     "ar": "الإطار",
+     "pl": "die Reifen",
+     "ex": "Der Reifen ist platt.",
+     "exAr": "الإطار فارغ."
+    },
+    {
+     "de": "die Pumpe",
+     "ar": "المنفاخ",
+     "pl": "die Pumpen",
+     "ex": "Hast du eine Pumpe?",
+     "exAr": "هل عندك منفاخ؟"
+    },
+    {
+     "de": "platt",
+     "ar": "فارغ",
+     "pl": "—",
+     "ex": "Der Reifen ist platt.",
+     "exAr": "الإطار فارغ."
+    },
+    {
+     "de": "der Keller",
+     "ar": "القبو",
+     "pl": "die Keller",
+     "ex": "Das Fahrrad steht im Keller.",
+     "exAr": "الدراجة في القبو."
+    },
+    {
+     "de": "behalten",
+     "ar": "يحتفظ",
+     "pl": "behält, behielt, hat behalten",
+     "ex": "Du kannst die Pumpe behalten.",
+     "exAr": "يمكنك الاحتفاظ بالمنفاخ."
+    },
+    {
+     "de": "der Enkel",
+     "ar": "الحفيد",
+     "pl": "die Enkel",
+     "ex": "Mein Enkel ist zehn.",
+     "exAr": "حفيدي عمره عشر سنوات."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.59,
+     "de": "Jonas wollte am Sonntag mit dem Fahrrad fahren.",
+     "ar": "أراد يونس أن يركب دراجته يوم الأحد."
+    },
+    {
+     "start": 7.54,
+     "end": 10.92,
+     "de": "Er holte sein Fahrrad aus dem Keller.",
+     "ar": "أخرج دراجته من القبو."
+    },
+    {
+     "start": 10.92,
+     "end": 14.6,
+     "de": "Der Keller war dunkel und roch nach Staub.",
+     "ar": "كان القبو مظلماً ورائحته غبار."
+    },
+    {
+     "start": 14.6,
+     "end": 17.06,
+     "de": "Der Reifen war platt.",
+     "ar": "كان الإطار فارغاً."
+    },
+    {
+     "start": 17.06,
+     "end": 19.87,
+     "de": "Jonas hatte keine Pumpe.",
+     "ar": "لم يكن عند يونس منفاخ."
+    },
+    {
+     "start": 19.87,
+     "end": 23.8,
+     "de": "Er klingelte bei der Nachbarin im Erdgeschoss.",
+     "ar": "قرع جرس الجارة في الطابق الأرضي."
+    },
+    {
+     "start": 23.8,
+     "end": 27.95,
+     "de": "Frau Beck wohnte seit vierzig Jahren im Haus.",
+     "ar": "كانت السيدة بيك تسكن في البيت منذ أربعين سنة."
+    },
+    {
+     "start": 27.95,
+     "end": 33.79,
+     "de": "Sie öffnete und sagte: Ich habe eine Pumpe, aber sie ist alt.",
+     "ar": "فتحت وقالت: عندي منفاخ، لكنه قديم."
+    },
+    {
+     "start": 33.79,
+     "end": 36.8,
+     "de": "Sie holten die Pumpe zusammen.",
+     "ar": "أخرجا المنفاخ معاً."
+    },
+    {
+     "start": 36.8,
+     "end": 41.18,
+     "de": "Nach zehn Minuten war der Reifen wieder hart.",
+     "ar": "بعد عشر دقائق صار الإطار صلباً من جديد."
+    },
+    {
+     "start": 41.18,
+     "end": 46.4,
+     "de": "Jonas sagte: Danke. Wollen Sie mitkommen?",
+     "ar": "قال يونس: شكراً. هل تريدين أن تأتي معي؟"
+    },
+    {
+     "start": 46.4,
+     "end": 55.45,
+     "de": "Frau Beck lachte. Ich bin achtzig, sagte sie. Aber mein Enkel hat auch ein Fahrrad.",
+     "ar": "ضحكت السيدة بيك. قالت: عمري ثمانون سنة. لكن عند حفيدي دراجة أيضاً."
+    },
+    {
+     "start": 55.45,
+     "end": 59.9,
+     "de": "Am Nachmittag fuhr Jonas mit dem Enkel an den See.",
+     "ar": "بعد الظهر ركب يونس مع الحفيد إلى البحيرة."
+    },
+    {
+     "start": 59.9,
+     "end": 64.1,
+     "de": "Am Abend brachte er Frau Beck ein Stück Kuchen.",
+     "ar": "في المساء أحضر للسيدة بيك قطعة كعكة."
+    },
+    {
+     "start": 64.1,
+     "end": 70.38,
+     "de": "Sie sagte: Die Pumpe können Sie behalten. Ich fahre nicht mehr.",
+     "ar": "قالت: يمكنك الاحتفاظ بالمنفاخ. أنا لم أعد أركب."
+    },
+    {
+     "start": 70.38,
+     "end": 75.69,
+     "de": "Aber wenn Sie wieder einen platten Reifen haben, kommen Sie einfach.",
+     "ar": "لكن إن كان إطارك فارغاً مرة أخرى، تعال ببساطة."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "das-vorstellungsgespraech",
+   "title_de": "Das Vorstellungsgespräch",
+   "title_ar": "مقابلة العمل",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "added": "2027-01-01",
+   "posterTitle": true,
+   "duration_s": 90.52,
+   "video": "assets/film/das-vorstellungsgespraech.mp4",
+   "cover": "assets/img/stories/das-vorstellungsgespraech.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Selma hatte drei Jahre lang nicht gearbeitet. Als ihre Mutter krank wurde, kündigte sie ihren Job und zog in die Wohnung ihrer Mutter. Jetzt saß sie in einem kleinen Büro und wartete auf die erste Frage. Der Stuhl war hart, und das Fenster war offen. Die Frau am Tisch hieß Frau Roth und hatte ihre Bewerbung vor sich. Sie fragte freundlich, aber direkt: Was haben Sie in den letzten drei Jahren gemacht? Selma hatte eine Antwort vorbereitet, die gut klingt. Sie hatte ihn zu Hause dreimal geübt. Dann dachte sie an ihre Mutter, an die Nächte im Krankenhaus und an den Tag, an dem sie zum ersten Mal wieder gelacht hatte. Sie sagte die Wahrheit. Frau Roth hörte zu und schrieb nichts. Als Selma fertig war, war es still im Zimmer. Dann sagte Frau Roth: Viele Bewerber erzählen mir, dass sie eine Pause gebraucht haben. Sie sind die erste, die sagt, was sie getan hat. Ich glaube, Sie können hier arbeiten. Selma sah aus dem Fenster und atmete langsam aus.",
+   "translation_ar": "لم تكن سلمى تعمل منذ ثلاث سنوات. عندما مرضت أمها، تركت عملها وانتقلت إلى شقة أمها. الآن كانت جالسة في مكتب صغير تنتظر السؤال الأول. كان الكرسي صلباً والنافذة مفتوحة. المرأة عند الطاولة اسمها السيدة روث، وأمامها طلب التوظيف. سألت بودّ، لكن مباشرة: ماذا فعلتِ في السنوات الثلاث الأخيرة؟ كانت سلمى قد حضّرت جواباً يبدو جيداً. كانت قد تدربت عليه في البيت ثلاث مرات. ثم فكرت في أمها، في الليالي في المستشفى، وفي اليوم الذي ضحكت فيه من جديد لأول مرة. قالت الحقيقة. استمعت السيدة روث ولم تكتب شيئاً. عندما انتهت سلمى، كان الصمت في الغرفة. ثم قالت السيدة روث: كثير من المتقدمين يقولون لي إنهم احتاجوا إلى توقف. أنتِ الأولى التي تقول ما فعلته فعلاً. أعتقد أنك تستطيعين العمل هنا. نظرت سلمى من النافذة وتنفست ببطء.",
+   "vocab": [
+    {
+     "de": "die Bewerbung",
+     "ar": "طلب التوظيف",
+     "pl": "die Bewerbungen",
+     "ex": "Ich habe meine Bewerbung geschickt.",
+     "exAr": "أرسلت طلب التوظيف."
+    },
+    {
+     "de": "kündigen",
+     "ar": "يترك العمل",
+     "pl": "kündigt, kündigte, hat gekündigt",
+     "ex": "Sie hat ihren Job gekündigt.",
+     "exAr": "هي تركت عملها."
+    },
+    {
+     "de": "die Wahrheit",
+     "ar": "الحقيقة",
+     "pl": "die Wahrheiten",
+     "ex": "Er sagt immer die Wahrheit.",
+     "exAr": "هو يقول الحقيقة دائماً."
+    },
+    {
+     "de": "zuhören",
+     "ar": "يستمع",
+     "pl": "hört zu, hörte zu, hat zugehört",
+     "ex": "Bitte hören Sie mir zu.",
+     "exAr": "من فضلك استمع إليّ."
+    },
+    {
+     "de": "die Pause",
+     "ar": "التوقف",
+     "pl": "die Pausen",
+     "ex": "Ich brauche eine Pause.",
+     "exAr": "أحتاج إلى توقف."
+    },
+    {
+     "de": "atmen",
+     "ar": "يتنفس",
+     "pl": "atmet, atmete, hat geatmet",
+     "ex": "Atmen Sie langsam.",
+     "exAr": "تنفس ببطء."
+    },
+    {
+     "de": "der Bewerber",
+     "ar": "المتقدم للعمل",
+     "pl": "die Bewerber",
+     "ex": "Der Bewerber wartet draußen.",
+     "exAr": "المتقدم ينتظر في الخارج."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.42,
+     "de": "Selma hatte drei Jahre lang nicht gearbeitet.",
+     "ar": "لم تكن سلمى تعمل منذ ثلاث سنوات."
+    },
+    {
+     "start": 7.37,
+     "end": 14.17,
+     "de": "Als ihre Mutter krank wurde, kündigte sie ihren Job und zog in die Wohnung ihrer Mutter.",
+     "ar": "عندما مرضت أمها، تركت عملها وانتقلت إلى شقة أمها."
+    },
+    {
+     "start": 14.17,
+     "end": 19.63,
+     "de": "Jetzt saß sie in einem kleinen Büro und wartete auf die erste Frage.",
+     "ar": "الآن كانت جالسة في مكتب صغير تنتظر السؤال الأول."
+    },
+    {
+     "start": 19.63,
+     "end": 24.1,
+     "de": "Der Stuhl war hart, und das Fenster war offen.",
+     "ar": "كان الكرسي صلباً والنافذة مفتوحة."
+    },
+    {
+     "start": 24.1,
+     "end": 29.49,
+     "de": "Die Frau am Tisch hieß Frau Roth und hatte ihre Bewerbung vor sich.",
+     "ar": "المرأة عند الطاولة اسمها السيدة روث، وأمامها طلب التوظيف."
+    },
+    {
+     "start": 29.49,
+     "end": 36.52,
+     "de": "Sie fragte freundlich, aber direkt: Was haben Sie in den letzten drei Jahren gemacht?",
+     "ar": "سألت بودّ، لكن مباشرة: ماذا فعلتِ في السنوات الثلاث الأخيرة؟"
+    },
+    {
+     "start": 36.52,
+     "end": 41.72,
+     "de": "Selma hatte eine Antwort vorbereitet, die gut klingt.",
+     "ar": "كانت سلمى قد حضّرت جواباً يبدو جيداً."
+    },
+    {
+     "start": 41.72,
+     "end": 45.49,
+     "de": "Sie hatte ihn zu Hause dreimal geübt.",
+     "ar": "كانت قد تدربت عليه في البيت ثلاث مرات."
+    },
+    {
+     "start": 45.49,
+     "end": 54.54,
+     "de": "Dann dachte sie an ihre Mutter, an die Nächte im Krankenhaus und an den Tag, an dem sie zum ersten Mal wieder gelacht hatte.",
+     "ar": "ثم فكرت في أمها، في الليالي في المستشفى، وفي اليوم الذي ضحكت فيه من جديد لأول مرة."
+    },
+    {
+     "start": 54.54,
+     "end": 57.29,
+     "de": "Sie sagte die Wahrheit.",
+     "ar": "قالت الحقيقة."
+    },
+    {
+     "start": 57.29,
+     "end": 60.87,
+     "de": "Frau Roth hörte zu und schrieb nichts.",
+     "ar": "استمعت السيدة روث ولم تكتب شيئاً."
+    },
+    {
+     "start": 60.87,
+     "end": 65.17,
+     "de": "Als Selma fertig war, war es still im Zimmer.",
+     "ar": "عندما انتهت سلمى، كان الصمت في الغرفة."
+    },
+    {
+     "start": 65.17,
+     "end": 72.39,
+     "de": "Dann sagte Frau Roth: Viele Bewerber erzählen mir, dass sie eine Pause gebraucht haben.",
+     "ar": "ثم قالت السيدة روث: كثير من المتقدمين يقولون لي إنهم احتاجوا إلى توقف."
+    },
+    {
+     "start": 72.39,
+     "end": 76.98,
+     "de": "Sie sind die erste, die sagt, was sie getan hat.",
+     "ar": "أنتِ الأولى التي تقول ما فعلته فعلاً."
+    },
+    {
+     "start": 76.98,
+     "end": 80.65,
+     "de": "Ich glaube, Sie können hier arbeiten.",
+     "ar": "أعتقد أنك تستطيعين العمل هنا."
+    },
+    {
+     "start": 80.65,
+     "end": 85.36,
+     "de": "Selma sah aus dem Fenster und atmete langsam aus.",
+     "ar": "نظرت سلمى من النافذة وتنفست ببطء."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "der-termin-beim-arzt",
+   "title_de": "Der Termin beim Arzt",
+   "title_ar": "الموعد عند الطبيب",
+   "kicker_ar": "قصة قصيرة · A2",
+   "level": "A2",
+   "added": "2027-01-01",
+   "posterTitle": true,
+   "duration_s": 87.16,
+   "video": "assets/film/der-termin-beim-arzt.mp4",
+   "cover": "assets/img/stories/der-termin-beim-arzt.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Am Montag hatte Yasmin einen Termin beim Arzt. Sie war nervös, weil sie nicht gern zum Arzt geht. Im Wartezimmer saßen viele Menschen. Yasmin wartete vierzig Minuten. Sie saß zwischen einem alten Mann und einem Kind. Das Kind hustete die ganze Zeit. Dann sagte die Frau am Schalter: Zimmer drei. Der Arzt hieß Doktor Neumann. Er sprach sehr schnell. Yasmin verstand nur die Hälfte. Sie sagte: Entschuldigung, können Sie das bitte wiederholen? Der Arzt lächelte und sprach langsamer. Er fragte: Wo tut es weh? Yasmin zeigte auf ihren Rücken. Seit drei Wochen, sagte sie. Der Arzt schrieb etwas auf und erklärte die Behandlung. Diesmal verstand Yasmin jedes Wort. Am Ende sagte sie: Danke, dass Sie langsam gesprochen haben. Der Arzt sagte: Deutsch ist schwer, aber Sie machen das gut. Yasmin ging nach Hause und war nicht mehr nervös.",
+   "translation_ar": "يوم الاثنين كان عند ياسمين موعد عند الطبيب. كانت متوترة، لأنها لا تحب الذهاب إلى الطبيب. في غرفة الانتظار كان يجلس كثير من الناس. انتظرت ياسمين أربعين دقيقة. كانت تجلس بين رجل عجوز وطفل. كان الطفل يسعل طوال الوقت. ثم قالت المرأة عند الشباك: الغرفة الثالثة. كان اسم الطبيب الدكتور نويمان. كان يتكلم بسرعة كبيرة. لم تفهم ياسمين إلا النصف. قالت: عفواً، هل يمكن أن تعيد ذلك من فضلك؟ ابتسم الطبيب وتكلم أبطأ. سأل: أين يؤلمك؟ فأشارت ياسمين إلى ظهرها. قالت: منذ ثلاثة أسابيع. كتب الطبيب شيئاً وشرح العلاج. هذه المرة فهمت ياسمين كل كلمة. في النهاية قالت: شكراً لأنك تكلمت ببطء. قال الطبيب: الألمانية صعبة، لكنك تفعلين ذلك جيداً. عادت ياسمين إلى البيت ولم تكن متوترة بعد الآن.",
+   "vocab": [
+    {
+     "de": "der Termin",
+     "ar": "الموعد",
+     "pl": "die Termine",
+     "ex": "Ich habe morgen einen Termin.",
+     "exAr": "عندي موعد غداً."
+    },
+    {
+     "de": "nervös",
+     "ar": "متوتر",
+     "pl": "—",
+     "ex": "Vor der Prüfung bin ich nervös.",
+     "exAr": "قبل الامتحان أكون متوتراً."
+    },
+    {
+     "de": "wiederholen",
+     "ar": "يعيد",
+     "pl": "wiederholt, wiederholte, hat wiederholt",
+     "ex": "Können Sie das wiederholen?",
+     "exAr": "هل يمكن أن تعيد ذلك؟"
+    },
+    {
+     "de": "der Rücken",
+     "ar": "الظهر",
+     "pl": "die Rücken",
+     "ex": "Mein Rücken tut weh.",
+     "exAr": "ظهري يؤلمني."
+    },
+    {
+     "de": "verstehen",
+     "ar": "يفهم",
+     "pl": "versteht, verstand, hat verstanden",
+     "ex": "Ich verstehe jedes Wort.",
+     "exAr": "أفهم كل كلمة."
+    },
+    {
+     "de": "die Behandlung",
+     "ar": "العلاج",
+     "pl": "die Behandlungen",
+     "ex": "Die Behandlung dauert vier Wochen.",
+     "exAr": "العلاج يستمر أربعة أسابيع."
+    },
+    {
+     "de": "der Schalter",
+     "ar": "الشباك",
+     "pl": "die Schalter",
+     "ex": "Die Frau am Schalter war freundlich.",
+     "exAr": "المرأة عند الشباك كانت ودودة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.55,
+     "de": "Am Montag hatte Yasmin einen Termin beim Arzt.",
+     "ar": "يوم الاثنين كان عند ياسمين موعد عند الطبيب."
+    },
+    {
+     "start": 7.5,
+     "end": 12.2,
+     "de": "Sie war nervös, weil sie nicht gern zum Arzt geht.",
+     "ar": "كانت متوترة، لأنها لا تحب الذهاب إلى الطبيب."
+    },
+    {
+     "start": 12.2,
+     "end": 15.64,
+     "de": "Im Wartezimmer saßen viele Menschen.",
+     "ar": "في غرفة الانتظار كان يجلس كثير من الناس."
+    },
+    {
+     "start": 15.64,
+     "end": 19.64,
+     "de": "Yasmin wartete vierzig Minuten.",
+     "ar": "انتظرت ياسمين أربعين دقيقة."
+    },
+    {
+     "start": 19.64,
+     "end": 27.2,
+     "de": "Sie saß zwischen einem alten Mann und einem Kind. Das Kind hustete die ganze Zeit.",
+     "ar": "كانت تجلس بين رجل عجوز وطفل. كان الطفل يسعل طوال الوقت."
+    },
+    {
+     "start": 27.2,
+     "end": 31.4,
+     "de": "Dann sagte die Frau am Schalter: Zimmer drei.",
+     "ar": "ثم قالت المرأة عند الشباك: الغرفة الثالثة."
+    },
+    {
+     "start": 31.4,
+     "end": 37.01,
+     "de": "Der Arzt hieß Doktor Neumann. Er sprach sehr schnell.",
+     "ar": "كان اسم الطبيب الدكتور نويمان. كان يتكلم بسرعة كبيرة."
+    },
+    {
+     "start": 37.01,
+     "end": 40.15,
+     "de": "Yasmin verstand nur die Hälfte.",
+     "ar": "لم تفهم ياسمين إلا النصف."
+    },
+    {
+     "start": 40.15,
+     "end": 45.36,
+     "de": "Sie sagte: Entschuldigung, können Sie das bitte wiederholen?",
+     "ar": "قالت: عفواً، هل يمكن أن تعيد ذلك من فضلك؟"
+    },
+    {
+     "start": 45.36,
+     "end": 49.2,
+     "de": "Der Arzt lächelte und sprach langsamer.",
+     "ar": "ابتسم الطبيب وتكلم أبطأ."
+    },
+    {
+     "start": 49.2,
+     "end": 55.6,
+     "de": "Er fragte: Wo tut es weh? Yasmin zeigte auf ihren Rücken.",
+     "ar": "سأل: أين يؤلمك؟ فأشارت ياسمين إلى ظهرها."
+    },
+    {
+     "start": 55.6,
+     "end": 58.82,
+     "de": "Seit drei Wochen, sagte sie.",
+     "ar": "قالت: منذ ثلاثة أسابيع."
+    },
+    {
+     "start": 58.82,
+     "end": 66.91,
+     "de": "Der Arzt schrieb etwas auf und erklärte die Behandlung. Diesmal verstand Yasmin jedes Wort.",
+     "ar": "كتب الطبيب شيئاً وشرح العلاج. هذه المرة فهمت ياسمين كل كلمة."
+    },
+    {
+     "start": 66.91,
+     "end": 72.17,
+     "de": "Am Ende sagte sie: Danke, dass Sie langsam gesprochen haben.",
+     "ar": "في النهاية قالت: شكراً لأنك تكلمت ببطء."
+    },
+    {
+     "start": 72.17,
+     "end": 77.81,
+     "de": "Der Arzt sagte: Deutsch ist schwer, aber Sie machen das gut.",
+     "ar": "قال الطبيب: الألمانية صعبة، لكنك تفعلين ذلك جيداً."
+    },
+    {
+     "start": 77.81,
+     "end": 82.01,
+     "de": "Yasmin ging nach Hause und war nicht mehr nervös.",
+     "ar": "عادت ياسمين إلى البيت ولم تكن متوترة بعد الآن."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "die-nachricht-um-mitternacht",
+   "title_de": "Die Nachricht um Mitternacht",
+   "title_ar": "الرسالة في منتصف الليل",
+   "kicker_ar": "قصة قصيرة · B1",
+   "level": "B1",
+   "added": "2027-01-01",
+   "posterTitle": true,
+   "duration_s": 102.28,
+   "video": "assets/film/die-nachricht-um-mitternacht.mp4",
+   "cover": "assets/img/stories/die-nachricht-um-mitternacht.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Um zwölf Uhr nachts leuchtete Karims Handy. Es war eine Nachricht von Yasmin. Sie hatten sich vor zwei Jahren gestritten und seitdem nicht mehr gesprochen. Die Nachricht war kurz: Ich denke oft an unseren Streit. Ich weiß, es ist spät. Karim las sie dreimal. Er schrieb eine Antwort, löschte sie und schrieb wieder eine. Um halb eins legte er das Handy weg. Am Morgen antwortete er: Es ist nicht zu spät. Wollen wir Kaffee trinken? Yasmin schrieb sofort zurück: Ja, heute? Sie trafen sich am Nachmittag in einem Café, in dem sie früher oft gewesen waren. Sie hatte eine Jacke an, die er kannte. Der Kellner brachte zwei Kaffee, ohne zu fragen. Am Anfang war es schwierig. Sie wussten nicht, was sie sagen sollten. Dann fragte Karim: Warum hast du geschrieben? Yasmin sagte: Weil ich müde war, immer zu warten, wer zuerst schreibt. Karim lachte und sagte: Das kenne ich. Sie blieben drei Stunden. Als sie gingen, war es dunkel und es regnete leicht. Keiner von ihnen hatte einen Schirm. Es machte nichts.",
+   "translation_ar": "في منتصف الليل أضاء هاتف كريم. كانت رسالة من ياسمين. كانا قد تخاصما قبل سنتين ولم يتكلما بعدها. كانت الرسالة قصيرة: أفكر كثيراً في خلافنا. أعرف أن الوقت متأخر. قرأها كريم ثلاث مرات. كتب جواباً، ثم حذفه، ثم كتب جواباً آخر. في الثانية عشرة والنصف وضع الهاتف جانباً. في الصباح أجاب: لم يفت الوقت. هل نشرب قهوة؟ كتبت ياسمين فوراً: نعم، اليوم؟ التقيا بعد الظهر في مقهى كانا يجلسان فيه كثيراً من قبل. كانت ترتدي معطفاً يعرفه. أحضر النادل فنجاني قهوة دون أن يسأل. في البداية كان الأمر صعباً. لم يعرفا ماذا يقولان. ثم سأل كريم: لماذا كتبتِ؟ قالت ياسمين: لأنني تعبت من انتظار من يكتب أولاً. ضحك كريم وقال: أنا أعرف ذلك. بقيا ثلاث ساعات. عندما خرجا كان الجو مظلماً وتمطر قليلاً. لم يكن مع أي منهما مظلة. ولم يهم ذلك.",
+   "vocab": [
+    {
+     "de": "die Nachricht",
+     "ar": "الرسالة",
+     "pl": "die Nachrichten",
+     "ex": "Ich habe deine Nachricht gelesen.",
+     "exAr": "قرأت رسالتك."
+    },
+    {
+     "de": "sich streiten",
+     "ar": "يتخاصم",
+     "pl": "streitet sich, stritt sich, hat sich gestritten",
+     "ex": "Wir streiten uns selten.",
+     "exAr": "نحن نتخاصم نادراً."
+    },
+    {
+     "de": "löschen",
+     "ar": "يحذف",
+     "pl": "löscht, löschte, hat gelöscht",
+     "ex": "Er hat die Nachricht gelöscht.",
+     "exAr": "هو حذف الرسالة."
+    },
+    {
+     "de": "antworten",
+     "ar": "يجيب",
+     "pl": "antwortet, antwortete, hat geantwortet",
+     "ex": "Sie antwortet nicht.",
+     "exAr": "هي لا تجيب."
+    },
+    {
+     "de": "der Schirm",
+     "ar": "المظلة",
+     "pl": "die Schirme",
+     "ex": "Ich habe keinen Schirm.",
+     "exAr": "ليس عندي مظلة."
+    },
+    {
+     "de": "zuerst",
+     "ar": "أولاً",
+     "pl": "—",
+     "ex": "Wer schreibt zuerst?",
+     "exAr": "من يكتب أولاً؟"
+    },
+    {
+     "de": "leicht",
+     "ar": "قليلاً",
+     "pl": "—",
+     "ex": "Es regnet leicht.",
+     "exAr": "تمطر قليلاً."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 7.22,
+     "de": "Um zwölf Uhr nachts leuchtete Karims Handy.",
+     "ar": "في منتصف الليل أضاء هاتف كريم."
+    },
+    {
+     "start": 7.17,
+     "end": 10.54,
+     "de": "Es war eine Nachricht von Yasmin.",
+     "ar": "كانت رسالة من ياسمين."
+    },
+    {
+     "start": 10.54,
+     "end": 16.07,
+     "de": "Sie hatten sich vor zwei Jahren gestritten und seitdem nicht mehr gesprochen.",
+     "ar": "كانا قد تخاصما قبل سنتين ولم يتكلما بعدها."
+    },
+    {
+     "start": 16.07,
+     "end": 24.11,
+     "de": "Die Nachricht war kurz: Ich denke oft an unseren Streit. Ich weiß, es ist spät.",
+     "ar": "كانت الرسالة قصيرة: أفكر كثيراً في خلافنا. أعرف أن الوقت متأخر."
+    },
+    {
+     "start": 24.11,
+     "end": 26.79,
+     "de": "Karim las sie dreimal.",
+     "ar": "قرأها كريم ثلاث مرات."
+    },
+    {
+     "start": 26.79,
+     "end": 32.01,
+     "de": "Er schrieb eine Antwort, löschte sie und schrieb wieder eine.",
+     "ar": "كتب جواباً، ثم حذفه، ثم كتب جواباً آخر."
+    },
+    {
+     "start": 32.01,
+     "end": 35.62,
+     "de": "Um halb eins legte er das Handy weg.",
+     "ar": "في الثانية عشرة والنصف وضع الهاتف جانباً."
+    },
+    {
+     "start": 35.62,
+     "end": 43.04,
+     "de": "Am Morgen antwortete er: Es ist nicht zu spät. Wollen wir Kaffee trinken?",
+     "ar": "في الصباح أجاب: لم يفت الوقت. هل نشرب قهوة؟"
+    },
+    {
+     "start": 43.04,
+     "end": 47.59,
+     "de": "Yasmin schrieb sofort zurück: Ja, heute?",
+     "ar": "كتبت ياسمين فوراً: نعم، اليوم؟"
+    },
+    {
+     "start": 47.59,
+     "end": 54.48,
+     "de": "Sie trafen sich am Nachmittag in einem Café, in dem sie früher oft gewesen waren.",
+     "ar": "التقيا بعد الظهر في مقهى كانا يجلسان فيه كثيراً من قبل."
+    },
+    {
+     "start": 54.48,
+     "end": 58.14,
+     "de": "Sie hatte eine Jacke an, die er kannte.",
+     "ar": "كانت ترتدي معطفاً يعرفه."
+    },
+    {
+     "start": 58.14,
+     "end": 62.62,
+     "de": "Der Kellner brachte zwei Kaffee, ohne zu fragen.",
+     "ar": "أحضر النادل فنجاني قهوة دون أن يسأل."
+    },
+    {
+     "start": 62.62,
+     "end": 69.4,
+     "de": "Am Anfang war es schwierig. Sie wussten nicht, was sie sagen sollten.",
+     "ar": "في البداية كان الأمر صعباً. لم يعرفا ماذا يقولان."
+    },
+    {
+     "start": 69.4,
+     "end": 73.68,
+     "de": "Dann fragte Karim: Warum hast du geschrieben?",
+     "ar": "ثم سأل كريم: لماذا كتبتِ؟"
+    },
+    {
+     "start": 73.68,
+     "end": 80.46,
+     "de": "Yasmin sagte: Weil ich müde war, immer zu warten, wer zuerst schreibt.",
+     "ar": "قالت ياسمين: لأنني تعبت من انتظار من يكتب أولاً."
+    },
+    {
+     "start": 80.46,
+     "end": 84.44,
+     "de": "Karim lachte und sagte: Das kenne ich.",
+     "ar": "ضحك كريم وقال: أنا أعرف ذلك."
+    },
+    {
+     "start": 84.44,
+     "end": 91.75,
+     "de": "Sie blieben drei Stunden. Als sie gingen, war es dunkel und es regnete leicht.",
+     "ar": "بقيا ثلاث ساعات. عندما خرجا كان الجو مظلماً وتمطر قليلاً."
+    },
+    {
+     "start": 91.75,
+     "end": 97.12,
+     "de": "Keiner von ihnen hatte einen Schirm. Es machte nichts.",
+     "ar": "لم يكن مع أي منهما مظلة. ولم يهم ذلك."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
+  {
+   "id": "die-pflanze-von-frau-roth",
+   "title_de": "Die Pflanze von Frau Roth",
+   "title_ar": "نبتة السيدة روث",
+   "kicker_ar": "قصة قصيرة · A1",
+   "level": "A1",
+   "added": "2027-01-01",
+   "posterTitle": true,
+   "duration_s": 64.04,
+   "video": "assets/film/die-pflanze-von-frau-roth.mp4",
+   "cover": "assets/img/stories/die-pflanze-von-frau-roth.jpg",
+   "aspect": "9:16",
+   "size": "720x1280",
+   "lang_audio": "de-DE",
+   "lang_subtitles": "ar",
+   "subtitles": "burned-in",
+   "voice": "de-DE-KatjaNeural (rate -8%), same pipeline as data/audio.json",
+   "transcript_de": "Frau Roth wohnt im dritten Stock. Sie fährt morgen für zwei Wochen weg. Am Abend klingelt sie bei Tom. Sie gibt ihm einen Schlüssel. Bitte gieß meine Pflanze, sagt sie. Die Pflanze steht am Fenster. Am ersten Tag gießt Tom die Pflanze. Am zweiten Tag auch. Am dritten Tag vergisst er es. Die Sonne ist heiß, und die Blätter werden gelb. Tom kauft eine neue Pflanze. Sie sieht fast gleich aus. Zwei Wochen später kommt Frau Roth zurück. Sie sieht die neue Pflanze und sagt nichts. Dann sagt sie: Danke, Tom. Die alte war schon krank. Aber du hast sie nicht vergessen.",
+   "translation_ar": "السيدة روث تسكن في الطابق الثالث. هي تسافر غداً لأسبوعين. في المساء تقرع جرس توم. تعطيه مفتاحاً. تقول: من فضلك اسقِ نبتتي. النبتة واقفة عند النافذة. في اليوم الأول يسقي توم النبتة. وفي اليوم الثاني أيضاً. في اليوم الثالث ينساها. الشمس حارة، والأوراق تصفرّ. يشتري توم نبتة جديدة. تبدو مثلها تقريباً. بعد أسبوعين تعود السيدة روث. تنظر إلى النبتة الجديدة ولا تقول شيئاً. ثم تقول: شكراً يا توم. القديمة كانت مريضة أصلاً. لكنك لم تنسها.",
+   "vocab": [
+    {
+     "de": "die Pflanze",
+     "ar": "النبتة",
+     "pl": "die Pflanzen",
+     "ex": "Die Pflanze steht am Fenster.",
+     "exAr": "النبتة عند النافذة."
+    },
+    {
+     "de": "gießen",
+     "ar": "يسقي",
+     "pl": "gießt, goss, hat gegossen",
+     "ex": "Ich gieße die Blumen jeden Tag.",
+     "exAr": "أسقي الزهور كل يوم."
+    },
+    {
+     "de": "vergessen",
+     "ar": "ينسى",
+     "pl": "vergisst, vergaß, hat vergessen",
+     "ex": "Er hat es vergessen.",
+     "exAr": "هو نسي ذلك."
+    },
+    {
+     "de": "das Blatt",
+     "ar": "الورقة",
+     "pl": "die Blätter",
+     "ex": "Die Blätter sind gelb.",
+     "exAr": "الأوراق صفراء."
+    },
+    {
+     "de": "wegfahren",
+     "ar": "يسافر",
+     "pl": "fährt weg, fuhr weg, ist weggefahren",
+     "ex": "Sie fährt morgen weg.",
+     "exAr": "هي تسافر غداً."
+    },
+    {
+     "de": "gleich",
+     "ar": "مثل",
+     "pl": "—",
+     "ex": "Die zwei Pflanzen sehen gleich aus.",
+     "exAr": "النبتتان تبدوان متشابهتين."
+    },
+    {
+     "de": "krank",
+     "ar": "مريض",
+     "pl": "—",
+     "ex": "Die alte Pflanze war krank.",
+     "exAr": "النبتة القديمة كانت مريضة."
+    }
+   ],
+   "beats": [
+    {
+     "start": 3.1,
+     "end": 6.38,
+     "de": "Frau Roth wohnt im dritten Stock.",
+     "ar": "السيدة روث تسكن في الطابق الثالث."
+    },
+    {
+     "start": 6.33,
+     "end": 10.12,
+     "de": "Sie fährt morgen für zwei Wochen weg.",
+     "ar": "هي تسافر غداً لأسبوعين."
+    },
+    {
+     "start": 10.12,
+     "end": 15.99,
+     "de": "Am Abend klingelt sie bei Tom. Sie gibt ihm einen Schlüssel.",
+     "ar": "في المساء تقرع جرس توم. تعطيه مفتاحاً."
+    },
+    {
+     "start": 15.99,
+     "end": 19.51,
+     "de": "Bitte gieß meine Pflanze, sagt sie.",
+     "ar": "تقول: من فضلك اسقِ نبتتي."
+    },
+    {
+     "start": 19.51,
+     "end": 22.44,
+     "de": "Die Pflanze steht am Fenster.",
+     "ar": "النبتة واقفة عند النافذة."
+    },
+    {
+     "start": 22.44,
+     "end": 28.69,
+     "de": "Am ersten Tag gießt Tom die Pflanze. Am zweiten Tag auch.",
+     "ar": "في اليوم الأول يسقي توم النبتة. وفي اليوم الثاني أيضاً."
+    },
+    {
+     "start": 28.69,
+     "end": 31.76,
+     "de": "Am dritten Tag vergisst er es.",
+     "ar": "في اليوم الثالث ينساها."
+    },
+    {
+     "start": 31.76,
+     "end": 36.18,
+     "de": "Die Sonne ist heiß, und die Blätter werden gelb.",
+     "ar": "الشمس حارة، والأوراق تصفرّ."
+    },
+    {
+     "start": 36.18,
+     "end": 41.94,
+     "de": "Tom kauft eine neue Pflanze. Sie sieht fast gleich aus.",
+     "ar": "يشتري توم نبتة جديدة. تبدو مثلها تقريباً."
+    },
+    {
+     "start": 41.94,
+     "end": 46.14,
+     "de": "Zwei Wochen später kommt Frau Roth zurück.",
+     "ar": "بعد أسبوعين تعود السيدة روث."
+    },
+    {
+     "start": 46.14,
+     "end": 49.82,
+     "de": "Sie sieht die neue Pflanze und sagt nichts.",
+     "ar": "تنظر إلى النبتة الجديدة ولا تقول شيئاً."
+    },
+    {
+     "start": 49.82,
+     "end": 58.9,
+     "de": "Dann sagt sie: Danke, Tom. Die alte war schon krank. Aber du hast sie nicht vergessen.",
+     "ar": "ثم تقول: شكراً يا توم. القديمة كانت مريضة أصلاً. لكنك لم تنسها."
+    }
+   ],
+   "credits": {
+    "story": "DeutschSahla (original)"
+   }
+  },
   {
    "id": "der-kiosk-am-bahnhof",
    "title_de": "Der Kiosk am Bahnhof",
@@ -1456,7 +3140,7 @@
     },
     {
      "de": "der Becher",
-     "ar": "الكأس",
+     "ar": "الكاس",
      "pl": "die Becher",
      "ex": "Sie gibt ihm den Becher mit einem Strohhalm.",
      "exAr": "تعطيه الكأس بمصاصة."
