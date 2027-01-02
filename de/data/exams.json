@@ -5109,10 +5109,10 @@
        "opts": [
         "für",
         "obwohl",
-        "zu"
+        "von"
        ],
        "a": 2,
-       "why": "zu Hause يعني في البيت.",
+       "why": "von zu Hause arbeiten يعني يخدم من الدار. «zu zu Hause» ما كايناش فالألمانية.",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-11",
@@ -5149,12 +5149,12 @@
       {
        "q": "",
        "opts": [
-        "Aber",
+        "Doch",
         "Weil",
         "Einen"
        ],
        "a": 0,
-       "why": "تناقض في بداية الجملة → Aber.",
+       "why": "Doch فالأول كتقلب الفعل: Doch gibt es … — وAber كتحتاج الترتيب العادي: Aber es gibt …. ",
        "teil": 2,
        "teilTitle": "Lexik",
        "id": "telc-b1-sprachbausteine-t2-13",
