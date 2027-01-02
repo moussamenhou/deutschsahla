@@ -13789,7 +13789,7 @@
         "anpassend"
        ],
        "a": 0,
-       "why": "نفس التركيب: ... und die Zwischenberichte anzupassen.",
+       "why": "بعد „zu überprüfen und“ كتجيب „anzupassen“ — و„anpassen/angepasst/anpassend“ ما كيمشيوش مع „zu“.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-sprachbausteine-t1-13",
@@ -13797,7 +13797,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "und die Zwischenberichte ___"
+         "text": "Ich bitte Sie, den Zeitplan zu überprüfen und die Zwischenberichte ___."
         }
        ]
       },
@@ -15427,11 +15427,11 @@
        "opts": [
         "Nachdem",
         "Nach",
-        "Wegen",
-        "Trotz"
+        "Wegen dem",
+        "Trotzdem"
        ],
        "a": 1,
-       "why": "„nach der Rücksprache“ يعني من بعد المشاورة.",
+       "why": "„nach der Rücksprache“ — و„Nachdem“ كتحتاج جملة كاملة، و„Wegen dem/Trotzdem“ ما كيدخلوش مع الـGenitiv هنا.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-2-sprachbausteine-t1-6",
@@ -15554,10 +15554,10 @@
         "fälschlichweise",
         "falschlicherweise",
         "fälschlicherweise",
-        "fälschlich"
+        "fälschlicherweis"
        ],
        "a": 2,
-       "why": "„fälschlicherweise“ يعني بالغلط، وهي الصيغة الصحيحة.",
+       "why": "„fälschlicherweise“ هي الصيغة الصحيحة — والباقي كتابة غالطة.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-2-sprachbausteine-t1-12",
@@ -15704,7 +15704,7 @@
         "Unannehmlich"
        ],
        "a": 1,
-       "why": "„sich für die Unannehmlichkeiten entschuldigen“ يعني يعتذر على الإزعاج (جمع).",
+       "why": "„die entstandenen …“ جمع، إذن „Unannehmlichkeiten“ — والمفرد ما كيمشيش مع „die entstanden sind“.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-2-sprachbausteine-t1-19",
@@ -15712,7 +15712,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "Ich möchte mich für die ___ entschuldigen."
+         "text": "Ich möchte mich für die ___ entschuldigen, die entstanden sind."
         }
        ]
       },
@@ -17182,11 +17182,11 @@
        "opts": [
         "Nachdem",
         "Nach",
-        "Wegen",
-        "Trotz"
+        "Wegen dem",
+        "Trotzdem"
        ],
        "a": 1,
-       "why": "„nach der Rücksprache“ يعني من بعد المشاورة.",
+       "why": "„nach der Rücksprache“ — و„Nachdem“ كتحتاج جملة كاملة، و„Wegen dem/Trotzdem“ ما كيدخلوش مع الـGenitiv هنا.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-3-sprachbausteine-t1-5",
@@ -17309,10 +17309,10 @@
         "fälschlichweise",
         "falschlicherweise",
         "fälschlicherweise",
-        "fälschlich"
+        "fälschlicherweis"
        ],
        "a": 2,
-       "why": "„fälschlicherweise“ يعني بالغلط، وهي الصيغة الصحيحة.",
+       "why": "„fälschlicherweise“ هي الصيغة الصحيحة — والباقي كتابة غالطة.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-3-sprachbausteine-t1-11",
@@ -17459,7 +17459,7 @@
         "Unannehmlich"
        ],
        "a": 1,
-       "why": "„sich für die Unannehmlichkeiten entschuldigen“ يعني يعتذر على الإزعاج.",
+       "why": "„die entstandenen …“ جمع، إذن „Unannehmlichkeiten“ — والمفرد ما كيمشيش مع „die entstanden sind“.",
        "teil": 1,
        "teilTitle": "Grammatik und Lexik",
        "id": "telc-c1-3-sprachbausteine-t1-18",
@@ -17467,7 +17467,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "Ich möchte mich für die ___ entschuldigen."
+         "text": "Ich möchte mich für die ___ entschuldigen, die entstanden sind."
         }
        ]
       },
