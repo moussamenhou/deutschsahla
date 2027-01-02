@@ -1,7 +1,7 @@
 /* DeutschSahla — English A1 check (تقييم)
    A short skills check, not a telc-style exam: no timer, no pass mark,
    immediate feedback, and a self-check for writing and speaking. */
-import {ICON,esc,store,toast,addXp,todayStr, arN, arNP} from '../core.js';
+import {ICON,esc,store,toast,addXp,todayStr, arN, arNP, grp} from '../core.js';
 import * as D from '../data.js';
 import {shell} from '../ui.js';
 
@@ -114,7 +114,7 @@ function mount(el,c,rec){
           ${p.type==='write'
             ?`<textarea class="input" dir="ltr" data-write="${esc(t.id)}" placeholder="اكتب هنا…">${esc(answers['w:'+t.id]||'')}</textarea>`
             :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}" aria-label="اسمع">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
-          <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
+          <details style="margin-top:.5rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب${(m=>{const w=(m||'').trim().split(/\s+/).filter(Boolean).length;return w?` · ${grp(w)} ${arN(w,'word')}`:'';})(t.model)}</summary>
             <div class="ex-why" style="margin-top:.4rem"><div class="de" style="white-space:pre-line">${esc(t.model)}</div></div>
           </details>
         </div>`).join('')}

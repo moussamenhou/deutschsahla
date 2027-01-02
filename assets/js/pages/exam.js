@@ -359,7 +359,7 @@ function mountExam(el,ex,run){
         <p class="small">${mix(esc(t.prompt))}</p>
         ${p.type==='write'?`<textarea class="input" dir="ltr" data-write="${t.id}" placeholder="اكتب هنا…" ${isLocked?'disabled':''}>${esc((answers['w:'+t.id])||'')}</textarea>`
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
-        <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
+        <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب${(m=>{const w=(m||'').trim().split(/\s+/).filter(Boolean).length;return w?` · ${grp(w)} ${arN(w,'word')}`:'';})(t.model)}</summary>
           <div class="ex-why" style="margin-top:.4rem"><div class="de" style="white-space:pre-line">${esc(t.model)}</div></div>
           ${t.redemittel?`<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${t.redemittel.map(r=>`<span class="chip redem">${esc(r)}</span>`).join('')}</div>`:''}
         </details>
