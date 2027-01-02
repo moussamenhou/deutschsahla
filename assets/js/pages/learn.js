@@ -37,11 +37,14 @@ export async function learnIndex(landing){
       </div>
       ${skillStrip({schreibenSoon:!(skills&&skills.write),onLight:true})}
     </div>`;
-  const head=`<div class="page-head">
-      <div class="row-between"><div class="kicker">المسار</div><a class="chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
+  const head=`<div class="page-band page-band--learn">
+    <div class="band-art" aria-hidden="true"></div>
+    <div class="page-head">
+      <div class="row-between"><div class="kicker">المسار</div><a class="chip band-chip" href="#/placement" style="text-decoration:none">اختبار تحديد المستوى</a></div>
       <h1 class="h2">${c.levels.length>1?`من ${c.levels[0].name} إلى ${lastLv}`:`مستوى ${c.levels[0].name} كامل`}</h1>
       <p class="lead" style="margin:0">اختر المستوى، وادخل إلى الوحدات. كل درس فيه مفردات، وقاعدة، وحوار، وتمارين تصحح نفسها.</p>
-    </div>`;
+    </div>
+  </div>`;
   return shell(`
   <div class="page">
     ${isLanding?intro:head}
@@ -87,6 +90,7 @@ export async function levelPage(level){
   const html=shell(`
   <div class="page">
     <div class="crumb"><a href="#/learn">المسار</a><span class="sep">/</span><span>${lv.name}</span></div>
+    <div class="page-band page-band--skills"><div class="band-art" aria-hidden="true"></div>
     <div class="page-head">
       <div class="kicker">${mix(esc(`${lv.name} · ${lv.modules} ${arN(lv.modules,'module')}`))}</div>
       <h1 class="h2">${esc(lv.title)} — ${esc(lv.desc)}</h1>
@@ -95,6 +99,7 @@ export async function levelPage(level){
         <span class="chip ${d.done===d.total&&d.total?'chip-ok':''}">${d.done}/${d.total} مكمل</span>
         ${d.total?`<span class="chip chip-gold">${pct}%</span>`:''}
       </div>
+    </div>
     </div>
     ${lvNext?`<div class="lv-start">
       <a class="btn btn-primary" href="#/lesson/${lvNext.l.id}">${d.done?'واصل':'ابدأ'} — ${esc(lvNext.l.title)} ${ICON.arrow}</a>

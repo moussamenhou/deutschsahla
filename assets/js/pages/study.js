@@ -28,10 +28,13 @@ export async function dictPage(){
   const lvCount=l=>d.filter(w=>w.level===l).length;
   const html=shell(`
   <div class="page">
+    <div class="page-band page-band--dict"><div class="band-art" aria-hidden="true"></div>
     <div class="page-head">
       <div class="kicker">القاموس</div>
       <h1 class="h2">${grp(d.length)} ${arN(d.length,'word')}${D.getLang()==='en'?' بالإنجليزية':D.getLang()==='fr'?'، بالنطق الفرنسي':'، بالنطق الألماني'}</h1>
       <p class="lead" style="margin:0">${D.getLang()==='en'?'كل كلمة معها الترجمة والجمع، والنطق بالإنجليزية. اضغط 🔊 لتسمع.':D.getLang()==='fr'?'كل كلمة معها جنسها (le / la)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.':'كل كلمة معها جنسها (der/die/das)، والجمع، والترجمة. اضغط 🔊 لتسمع، و + لتضيفها إلى البطاقات.'}</p>
+    </div>
+    </div>
       <div class="row" style="gap:.4rem;flex-wrap:wrap;margin-top:.6rem">
         <a class="btn btn-sm btn-ghost" href="#/match">${ICON.cards||ICON.target||''} مطابقة الكلمات</a>
         <a class="btn btn-sm btn-ghost" href="#/dict/quiz">${ICON.target||''} اختبار من العربية إلى ${langAr()}</a>

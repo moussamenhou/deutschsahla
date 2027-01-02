@@ -77,9 +77,11 @@ export async function examIndex(){
       <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p></div>
       <span class="btn btn-sm btn-ghost">افتح التدريب ${ICON.arrow}</span>
     </a>
+    <div class="page-band page-band--exam"><div class="band-art" aria-hidden="true"></div>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
+    </div>
     <div class="card ex-honest">
       <div class="ex-honest-top">
         <b>ما هذه الصفحة وما ليست</b>
