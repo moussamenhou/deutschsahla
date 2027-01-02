@@ -174,11 +174,6 @@ export async function examIndex(){
   const missing=c.levels.filter(l=>l.status==='ready'&&!have.has(l.id));
   const soonLv=c.levels.filter(l=>l.status!=='ready'&&!have.has(l.id));
   const html=shell(`<div class="page">
-    <a class="ex-trainer-link" href="#/trainer">
-      <div style="min-width:0"><b>تدريب على جزء واحد</b>
-      <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p></div>
-      <span class="btn btn-sm btn-ghost">افتح التدريب ${ICON.arrow}</span>
-    </a>
     <div class="page-head"><div class="kicker">مركز الامتحانات</div>
       <h1 class="h2">امتحانات تجريبية بمؤقت</h1>
       <p class="lead" style="margin:0">أربعة إلى خمسة أجزاء على شكل telc: قراءة، سمع، قواعد، كتابة، ومحادثة، ولكل جزء وقته. الأجزاء الموضوعية تُصحَّح آلياً بنقاط، والكتابة والمحادثة بلا رقم: نموذج جواب تقارن به.</p></div>
@@ -198,6 +193,14 @@ export async function examIndex(){
         <p>الأجزاء الموضوعية (السمع، القراءة، القواعد) تُصحَّح آلياً بنقاط. والكتابة والمحادثة لا يُعطى لهما رقم، لأن إعطاء رقم بلا مصحح كذب.</p>
       </div>
     </div>
+    <!-- the shorter route is a second door, so it comes after the page has said what it
+         is and what it is not: it used to sit above the title, where the first thing a
+         learner met on the exam shelf was an offer to leave it -->
+    <a class="ex-trainer-link" href="#/trainer">
+      <div style="min-width:0"><b>تدريب على جزء واحد</b>
+      <p>ليس شرطاً أن تخوض الامتحان كاملاً لتتدرّب. اختر جزءاً واحداً وأنجز تدريباً قصيراً بتصحيح فوري وسبب الجواب.</p></div>
+      <span class="btn btn-sm btn-ghost">افتح التدريب ${ICON.arrow}</span>
+    </a>
     <div class="exam-grid">
       ${listed.map(x=>{
         const r=done[x.id];

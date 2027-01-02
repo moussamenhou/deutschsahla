@@ -626,7 +626,7 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
   background:rgba(5,12,27,.72);color:var(--gold-2);border:1px solid rgba(235,203,116,.42);
   box-shadow:0 .1rem .4rem rgba(5,12,27,.35)}
 .story-chip.is-new{inset-inline-start:auto;inset-inline-end:.5rem;background:var(--gold-2);color:#3A2A05}
-.story-cover{display:block;margin:0 auto;width:min(100%,320px);height:auto;max-height:62vh;
+.story-cover{display:block;margin:0 auto;width:min(100%,320px);height:auto;max-height:min(62vh,270px);
   object-fit:contain;border-radius:var(--r-lg);background:var(--navy-950)}
 .story-scrim{position:absolute;inset-inline:0;bottom:0;display:flex;flex-direction:column;gap:.1rem;
   padding:3rem .65rem .7rem;background:linear-gradient(to top,rgba(5,12,27,.97) 0%,rgba(5,12,27,.95) 42%,
@@ -637,7 +637,11 @@ html[data-theme="dark"] .ls-stepup b,html[data-theme="dark"] .ls-stepup span{col
 .story-scrim .story-ex{color:rgba(247,244,236,.86);font-size:var(--fs-floor);line-height:1.45;
   font-family:var(--f-lat);direction:ltr;text-align:start;display:-webkit-box;-webkit-line-clamp:2;
   -webkit-box-orient:vertical;overflow:hidden;margin:.15rem 0 .1rem}
-.story-video{width:100%;aspect-ratio:9/16;max-height:74vh;border-radius:var(--r-lg);background:var(--navy-950);display:block;margin:0 auto;object-fit:contain}
+/* the film used to take the whole first screen: at 390 its 9:16 panel ran to 861px under a
+   237px head, so a reader who tapped a story saw art and no story. The cap leaves the first
+   German line of the translation above the fold at 390; the film keeps its 9:16 shape and
+   is letterboxed, never cropped. */
+.story-video{width:100%;aspect-ratio:9/16;max-height:min(74vh,270px);border-radius:var(--r-lg);background:var(--navy-950);display:block;margin:0 auto;object-fit:contain}
 .story-beat{margin:0 0 .7rem;display:flex;flex-direction:column;gap:.15rem}
 .story-beat span{font-size:.9rem;line-height:1.75}
 .story-beat i{color:var(--muted);font-style:normal;font-size:var(--fs-floor);line-height:1.6;direction:ltr;text-align:start}
