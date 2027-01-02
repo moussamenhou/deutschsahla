@@ -146,8 +146,8 @@ export default async function home(){
 </div></section>
 
 <section class="sect"><div class="wrap">
-  <div class="sect-head rv"><div class="kicker">جرّب الآن</div><h2 class="h2">سمع جملة من الدرس الأول</h2>
-    <p>هذه جمل حقيقية من الوحدة الأولى، بصوت ألماني مسجّل. اضغط على الزر واستمع.</p></div>
+  <div class="sect-head rv"><div class="kicker">جرّب الآن</div><h2 class="h2">${anyDone?'اسمع ألماني حقيقي':'سمع جملة من الدرس الأول'}</h2>
+    <p>${anyDone?'جمل حقيقية بصوت ألماني مسجّل. اضغط على الزر واستمع.':'هذه جمل حقيقية من الوحدة الأولى، بصوت ألماني مسجّل. اضغط على الزر واستمع.'}</p></div>
   <div class="demo rv">
     ${demo.map((d,i)=>`<div class="demo-row">
       <button class="audio-btn" data-say="${esc(d.de)}" aria-label="اسمع">${ICON.speaker}</button>
