@@ -40,6 +40,11 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
     {href:'#/listen',label:'جلسة سمع قصيرة',sub:'خمس دقائق تكفي',state:itemsToday?`${itemsToday} ${arN(itemsToday,'item')} اليوم`:'لم تبدأ',done:itemsToday>0},
     {href:'#/exam',label:'نموذج امتحان',sub:lvPct>=40?'مستواك يسمح بتجربة نموذج':'بعد إتمام جزء أكبر من المستوى',state:exams.length?`${exams.length} نموذج سابق`:'لم تجرّب',done:exams.length>0}
   ];
+  /* the tile is a value with a small label under it, and the dual takes no numeral:
+     «يومان» over «متتاليان», not «2» over «أيام متتالية» */
+  const sc=store.s.streak.count||0;
+  const scV=sc===1?'يوم':sc===2?'يومان':`${sc}`;
+  const scL=sc===1?'واحد متتالٍ':sc===2?'متتاليان':sc>=11?'يوماً متتالياً':'أيام متتالية';
   return `<div class="dash">
     <div class="dash-today">
       <div class="dash-goal">
@@ -53,7 +58,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
         </div>
       </div>
       <div class="dash-side">
-        <div><b class="num">${store.s.streak.count}</b><span>أيام متتالية</span></div>
+        <div><b class="num">${scV}</b><span>${scL}</span></div>
         <div><b class="num">${(store.s.days[t]||{}).xp||0}</b><span>نقطة اليوم</span></div>
         <div><b class="num">${cs.known}</b><span>كلمة متمكنة</span></div>
       </div>
