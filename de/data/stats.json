@@ -2,12 +2,12 @@
  "lessons": 130,
  "modules": 61,
  "vocab": 1307,
- "exercises": 1460,
+ "exercises": 1968,
  "words": 1307,
- "examMinutes": 645,
- "examItems": 254,
- "exams": 5,
- "questions": 288,
+ "examMinutes": 1935,
+ "examItems": 762,
+ "exams": 15,
+ "questions": 796,
  "minutes": 2316,
  "levels": 5,
  "readyLevels": [
@@ -25,30 +25,30 @@
   "B2",
   "C1"
  ],
- "audioFiles": 3423,
+ "audioFiles": 3438,
  "skills": {
   "listen": 1917,
   "speak": 1917,
-  "read": 50,
+  "read": 60,
   "write": 50
  },
  "byLevel": {
   "A1": {
    "listen": 377,
    "speak": 377,
-   "read": 10,
+   "read": 12,
    "write": 10
   },
   "A2": {
    "listen": 380,
    "speak": 380,
-   "read": 19,
+   "read": 23,
    "write": 10
   },
   "B1": {
    "listen": 369,
    "speak": 369,
-   "read": 16,
+   "read": 20,
    "write": 10
   },
   "B2": {

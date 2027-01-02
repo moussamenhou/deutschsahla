@@ -26,7 +26,7 @@ export default async function home(){
   const soon=lv.filter(x=>x.status!=='ready');
   const lvNames=a=>a.map(x=>x.name).join(' · ');
   /* the exam count and its level list are filled after the first paint */
-  const examsLabel=n=>n==='…'?'…':(n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
+  const examsLabel=n=>n==='…'?'…':arN(n,'exam');
   const levelsLabel=()=>examLevels.length?' ('+examLevels.join(' · ')+')':'';
   const les=l1.lessons[0];
   /* the front door opens the lesson the reader is actually on, not a level picker:
@@ -281,7 +281,7 @@ export default async function home(){
         set('hours',Math.floor(s2.minutes/60));set('words',s2.words);
         const n=s2.exams||0;
         set('exams',n);
-        set('examsLabel',n===1?'امتحان تجريبي':(n===2?'امتحانين تجريبيين':'امتحانات تجريبية'));
+        set('examsLabel',arN(n,'exam'));
         set('audio',s2.audioFiles||0);
         const lvls=s2.examLevels||[];
         set('examLevels',lvls.length?' ('+lvls.join(' · ')+')':'');

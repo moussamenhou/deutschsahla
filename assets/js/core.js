@@ -67,6 +67,7 @@ export const NOUN={
   module:{one:'وحدة',two:'وحدتان',few:'وحدات',many:'وحدة'},
   exercise:{one:'تمرين',two:'تمرينان',few:'تمارين',many:'تمرين'},
   question:{one:'سؤال',two:'سؤالان',few:'أسئلة',many:'سؤالاً'},
+  exam:{one:'امتحان تجريبي',two:'امتحانان تجريبيان',few:'امتحانات تجريبية',many:'امتحاناً تجريبياً'},
   sentence:{one:'جملة',two:'جملتان',few:'جمل',many:'جملة'},
   minute:{one:'دقيقة',two:'دقيقتان',few:'دقائق',many:'دقيقة'},
   hour:{one:'ساعة',two:'ساعتان',few:'ساعات',many:'ساعة'},
