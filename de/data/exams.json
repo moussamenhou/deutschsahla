@@ -2395,7 +2395,7 @@
       {
        "teil": 2,
        "teilTitle": "Text: richtig (+) oder falsch (–)",
-       "q": "»",
+       "q": "",
        "opts": [
         "richtig (+)",
         "falsch (–)"
@@ -2408,7 +2408,7 @@
        "quote": [
         {
          "kind": "p",
-         "text": "In Bayern sagt man «Brezel"
+         "text": "In Bayern sagt man «Brezel»."
         }
        ]
       },
@@ -4320,7 +4320,7 @@
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-1",
        "src": "exam",
-       "text": "Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß"
+       "text": "Ab Montag bleibt unsere Filiale in der Bahnhofstraße wegen Umbau geschlossen. Die nächste Filiale finden Sie in der Kaiserstraße 12, fünf Minuten zu Fuß."
       },
       {
        "q": "أي عنوان يناسب النص؟",
@@ -4342,7 +4342,7 @@
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-2",
        "src": "exam",
-       "text": "Sie möchten Ihre Deutschkenntnisse verbessern? Unser Sprachcafé trifft sich jeden Mittwoch um 18 Uhr in der Stadtbibliothek. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig"
+       "text": "Sie möchten Ihre Deutschkenntnisse verbessern? Unser Sprachcafé trifft sich jeden Mittwoch um 18 Uhr in der Stadtbibliothek. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig."
       },
       {
        "q": "أي عنوان يناسب النص؟",
@@ -4386,7 +4386,7 @@
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-4",
        "src": "exam",
-       "text": "Wegen der Bauarbeiten fährt die Linie 4 in dieser Woche nur bis zur Haltestelle Marktplatz. Zwischen Marktplatz und Hauptbahnhof fahren Busse"
+       "text": "Wegen der Bauarbeiten fährt die Linie 4 in dieser Woche nur bis zur Haltestelle Marktplatz. Zwischen Marktplatz und Hauptbahnhof fahren Busse."
       },
       {
        "q": "أي عنوان يناسب النص؟",
@@ -4408,7 +4408,7 @@
        "teilTitle": "Globalverstehen",
        "id": "telc-b1-lesen-t1-5",
        "src": "exam",
-       "text": "Für unser Sommerfest suchen wir Helferinnen und Helfer: Kuchen backen, Getränke ausgeben, Tische aufbauen. Wer zwei Stunden Zeit hat, meldet sich bitte bei Frau Yilmaz im Büro"
+       "text": "Für unser Sommerfest suchen wir Helferinnen und Helfer: Kuchen backen, Getränke ausgeben, Tische aufbauen. Wer zwei Stunden Zeit hat, meldet sich bitte bei Frau Yilmaz im Büro."
       },
       {
        "q": "لماذا باعت العائلة السيارة الثانية؟",
