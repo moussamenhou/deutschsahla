@@ -1,6 +1,6 @@
 import {ICON,esc,store,toast,todayStr,dayDiff,fmtDate,addXp,checkBadges,download,RANKS,rank,nextRank,
-  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP,grp} from '../core.js';
-import {nextLesson,resume} from '../progress.js';
+  minutesOn,minutesBetween,dailyGoal,setDailyGoal, arN, arNP,grp,streakPhrase} from '../core.js';
+import {nextLesson,resume,lastCompleted,resumeVerb} from '../progress.js';
 import * as D from '../data.js';
 import {langAr} from '../data.js';
 import {shell,barRow} from '../ui.js';
@@ -32,10 +32,10 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
     const lsn=e.lessons?`${e.lessons} ${arN(e.lessons,'lesson')}`:'';
     return `<i class="cal-c l${lvl}${d===t?' today':''}" title="${[d,mins,lsn].filter(Boolean).join(' · ')}"></i>`};
   const tasks=[
-    {href:`#/lesson/${(lastLes&&!doneToday?lastLes.lesson.id:nextLes.lesson.id)}`,
-     label:lastLes&&!doneToday?'كمّل الدرس الذي بدأته':'الدرس التالي',
-     sub:`${esc((lastLes&&!doneToday?lastLes.module:nextLes.module).title)} · ${esc((lastLes&&!doneToday?lastLes.lesson:nextLes.lesson).title)}`,
-     state:doneToday?`أنجزت ${doneToday} اليوم`:'لم تبدأ', done:false},
+    {href:`#/lesson/${rs.lesson.id}`,
+     label:resumeVerb(rs),
+     sub:`${esc(rs.module.title)} · ${esc(rs.lesson.title)}`,
+     state:rs.complete?'مكتمل':'لم يبدأ', done:rs.complete},
     {href:'#/cards/review',label:'راجع الكلمات المستحقة',sub:cs.due?`${cs.due} ${arN(cs.due,'card')} حان موعدها`:'لا شيء مستحق الآن',state:cs.due?'':'مؤجّل',done:!cs.due},
     {href:'#/listen',label:'جلسة سمع قصيرة',sub:'خمس دقائق تكفي',state:itemsToday?`${itemsToday} ${arN(itemsToday,'item')} اليوم`:'لم تبدأ',done:itemsToday>0},
     {href:'#/exam',label:'نموذج امتحان',sub:lvPct>=40?'مستواك يسمح بتجربة نموذج':'بعد إتمام جزء أكبر من المستوى',state:exams.length?`${exams.length} نموذج سابق`:'لم تجرّب',done:exams.length>0}
@@ -67,7 +67,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
         <div class="row-between tiny"><span>${lvDone} من ${lvLessons.length} ${arN(lvLessons.length,'lesson')}اً</span><span class="num">${lvPct}%</span></div>
         <div class="row-between tiny" style="margin-top:.7rem;gap:.5rem;flex-wrap:wrap">
           <span>${lastLes?`آخر درس: ${esc(lastLes.lesson.title)} · ${fmtDate(String((store.s.lessons[lastLes.lesson.id]||{}).at||''))}`:'لم تدرس درساً بعد'}</span>
-          <a class="btn btn-primary btn-sm" href="#/lesson/${rs.lesson.id}">${rs.complete?'أعد الدرس':(rs.anyDone?'تابع الدرس':'ابدأ الدرس')}</a>
+          <a class="btn btn-primary btn-sm" href="#/lesson/${rs.lesson.id}">${resumeVerb(rs)}</a>
         </div>
         ${(()=>{const at=Math.max(0,lvMods.findIndex(m=>m.id===nextLes.module.id));
           const near=lvMods.length?[...lvMods.slice(at,at+3),...lvMods.slice(0,Math.max(0,at+3-lvMods.length))]:[];
@@ -149,7 +149,7 @@ export async function progressPage(){
   /* the one expression for "where the reader is": resume() in progress.js, shared with the
      home card and the path page, so no surface can offer a different lesson again */
   const rs=resume(c);
-  const lastLes=rs.complete?rs:null;
+  const lastLes=lastCompleted(c);
   const nextLes=nextLesson(c);
   const lvMods=curLv?c.modules.filter(m=>m.status==='ready'&&m.level===curLv.id):[];
   const dash=dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,lvLessons,lvPct,lastLes,nextLes,exams,lvMods,rs});
@@ -161,7 +161,7 @@ export async function progressPage(){
       <div class="row" style="gap:.4rem;flex-wrap:wrap">
         <span class="chip chip-gold">${ICON[r.icon]||ICON.star} ${r.name}</span>
         <span class="chip">${store.s.xp} ${arN(store.s.xp,'point')}</span>
-        <span class="chip">${ICON.flame} ${store.s.streak.count} أيام متتالية</span>
+        <span class="chip">${ICON.flame} ${streakPhrase(store.s.streak.count)}</span>
         <a class="chip" href="#/plan" style="text-decoration:none">${ICON.target||''} خطة الدراسة</a>
         <a class="chip" href="#/read" style="text-decoration:none">القراءة</a>
         <a class="chip" href="#/write" style="text-decoration:none">الكتابة</a>

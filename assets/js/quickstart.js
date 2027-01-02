@@ -8,7 +8,8 @@
 
    No account, no cookie: the two answers live in the same local store as the XP and the
    streak, and the minutes become the daily goal in the top bar. */
-import {esc,store,ICON,arNP,arN,grp} from './core.js';
+import {esc,store,ICON,arNP,arN,grp,streakPhrase} from './core.js';
+import {resumeVerb} from './progress.js';
 
 const LEVELS=[
   {id:'new', t:'والو، كنبدا من الصفر', s:'A1 من أول درس'},
@@ -48,15 +49,15 @@ export function quickStartHTML({lesson,lesson13,done}){
 function resumeHTML(r){
   const p=r.solved?` · ${grp(r.solved)} ${arN(r.solved,'exercise')} محلول`:'';
   return `<div class="qs qs-resume" id="qs">
-    <div class="qs-k">آخر درس · ${esc(r.module)}</div>
+    <div class="qs-k">${r.complete?'آخر درس':'الدرس التالي'} · ${esc(r.module)}</div>
     <div class="qs-resume-t">${esc(r.title)}</div>
     <div class="qs-resume-s">${esc(r.minutes)} دقيقة${p}</div>
     <div class="qs-resume-goal">
       <span class="qs-goal-n" dir="ltr"><b>${r.todayMin}</b> / ${r.goal}</span><span class="qs-goal-l">دقيقة اليوم</span>
-      ${r.streak?`<span class="qs-dot"></span><span class="qs-streak">${r.streak===1?'يوم واحد':`${r.streak} أيام`} متتالية</span>`:''}
+      ${r.streak?`<span class="qs-dot"></span><span class="qs-streak">${streakPhrase(r.streak)}</span>`:''}
     </div>
     <div class="qs-go">
-      <a class="btn btn-primary btn-lg" href="#/lesson/${esc(r.id)}">${r.complete?'أعد':'تابع'} الدرس ${ICON.arrow}</a>
+      <a class="btn btn-primary btn-lg" href="#/lesson/${esc(r.id)}">${resumeVerb(r)} ${ICON.arrow}</a>
       <a class="btn btn-ghost btn-lg" href="#/quick/${esc(r.id)}">خمس تمارين سريعة</a>
     </div>
   </div>`;

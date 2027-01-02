@@ -42,6 +42,16 @@ export const arN=(n,key)=>arCount(n,NOUN[key]||NOUN.word);
 /* the dual already carries «two»: «دقيقتان», never «2 دقيقتان» */
 export const arNP=(n,key)=>Number(n)===2?arN(2,key):`${n} ${arN(n,key)}`;
 export const arNGen=(n,key)=>{const t=arN(n,key);return n===2?t.replace(/ان$/,'ين'):t;};
+/* the streak is a number with its own adjective, and the dual drops the numeral:
+   «يوم واحد», «يومان متتاليان», «4 أيام متتالية», «11 يوماً متتالياً» */
+export const streakPhrase=n=>{
+  const v=Math.abs(Math.round(Number(n)||0));
+  if(v===0)return '0 أيام متتالية';
+  if(v===1)return 'يوم واحد';
+  if(v===2)return 'يومان متتاليان';
+  if(v>=3&&v<=10)return `${v} أيام متتالية`;
+  return `${v} يوماً متتالياً`;
+};
 export function arCount(n,{one,two,few,many}){
   const v=Math.abs(Math.round(Number(n)||0));
   if(v===1)return one;

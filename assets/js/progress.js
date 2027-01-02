@@ -16,19 +16,35 @@ export function nextLesson(course){
   return {module:m,lesson:m.lessons[m.lessons.length-1]};
 }
 
-/* One answer to "where is the reader", asked by the home card, the path page and the
-   dashboard. The dashboard's rule is the one that holds: the lesson touched most recently
-   wins, because a learner who opened lesson 5 is not at lesson 1 just because the earlier
-   ones are empty. nextLesson() is only the fallback for someone with no record at all.
-   `complete` says whether that lesson was finished, so every surface can use the same verb:
-   «أعد» when it is done, «تابع» when it is not. */
-export function resume(course){
+/* the last lesson that has a record, i.e. the most recently finished one: this is
+   history, and only the dashboard's «آخر درس» line asks for it */
+export function lastCompleted(course){
   const ready=course.modules.filter(m=>m.status==='ready');
   const find=id=>{for(const m of ready)for(const l of m.lessons)if(l.id===id)return {module:m,lesson:l};return null;};
   const rec=store.s.lessons||{};
   const last=Object.entries(rec).sort((a,b)=>String(b[1].at||'').localeCompare(String(a[1].at||'')))[0];
   const hit=last?find(last[0]):null;
-  const base=hit||nextLesson(course);
+  return hit?{...hit,at:last[1].at||''}:null;
+}
+
+/* One answer to "where is the reader going next", asked by the home card, the path page
+   and the dashboard. In this order: a lesson that has a record and is not finished; then
+   the next lesson with no record; then, when everything is done, the last finished one.
+   A record is only written on completion today, so the first branch is the one that will
+   matter the day a lesson starts keeping one when it is opened. */
+export function resume(course){
+  const rec=store.s.lessons||{};
+  const ready=course.modules.filter(m=>m.status==='ready');
+  const last=lastCompleted(course);
+  const lastRec=last?rec[last.lesson.id]:null;
+  const allDone=ready.length>0&&ready.every(m=>m.lessons.every(l=>rec[l.id]));
+  let base;
+  if(lastRec&&!lastRec.done)base=last;
+  else if(allDone&&last)base=last;
+  else base=nextLesson(course);
   const r=rec[base.lesson.id]||null;
   return {...base,complete:!!(r&&r.done),at:(r&&r.at)||'',anyDone:Object.keys(rec).length>0};
 }
+
+/* the one verb: أعد only when the target is complete, ابدأ when there is no record at all */
+export const resumeVerb=r=>r.complete?'أعد الدرس':(r.anyDone?'تابع الدرس':'ابدأ الدرس');
