@@ -69,7 +69,7 @@ export async function workHub(){
       <p class="lead" style="margin:0">أخبار سوق العمل والتدريب، مسارات الوصول، المشغلون، وأحوال العمل. كل خبر وكل رقم معه مصدره وتاريخه، وكل قصة هي قصة شخص حقيقي نشرتها جهة معروفة باسمها.</p></div>
 
     <div class="stat-grid wk-strip">
-      <div class="stat"><div class="k">الحد الأدنى للأجر في الساعة</div><b class="num">13,90 €</b><div class="sub">حتى 31 ديسمبر 2026</div><div class="sub wk-next"><span class="wk-rate">14,60 €</span> من 1 يناير 2027</div></div>
+      <div class="stat"><div class="k">الحد الأدنى للأجر في الساعة</div><b class="num">14,60 €</b><div class="sub">من 1 يناير 2027</div><div class="sub wk-next"><span class="wk-rate">13,90 €</span> حتى 31 ديسمبر 2026</div></div>
       <div class="stat"><div class="k">متوسط أجر التدريب</div><b class="num">1.209 €</b><div class="sub">في الشهر، بروتو، 2025</div></div>
       <div class="stat"><div class="k">Chancenkarte</div><b class="num">1.091 €</b><div class="sub">في الشهر، إثبات المعيشة 2026</div></div>
     </div>
@@ -305,7 +305,7 @@ export async function workLeben(){
 
     <div class="wk-box">
       <h2 class="h4">الأجر الأدنى</h2>
-      <p>الحد الأدنى القانوني للأجر: <b>13,90 يورو في الساعة</b> من 1 يناير 2026، ويصل <b>14,60 يورو</b> من 1 يناير 2027. هذه زيادة إجمالية بـ13,88% على مرحلتين.</p>
+      <p>الحد الأدنى القانوني للأجر: <b>14,60 يورو في الساعة</b> من 1 يناير 2027، وكان <b>13,90 يورو</b> من 1 يناير 2026. هذه زيادة إجمالية بـ13,88% على مرحلتين.</p>
       ${REF('وزارة العمل والشؤون الاجتماعية (BMAS)','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/mindestlohn-steigt-zum-ersten-januar-2026.html','2025-10-29')}
       ${REF('BMAS، بيان 29.12.2026: 14,60 يورو من 1 يناير 2027','https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html')}
     </div>

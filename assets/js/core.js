@@ -30,11 +30,22 @@ export const mix=s=>String(s??'').replace(LATIN_RUN,(m,off,src)=>{
        so it stays outside the island on either side: «Guten Abend = مساء الخير» */
     if(t&&(AR_ONE.test(next.charAt(0))||(AR_ONE.test(before)&&!/[A-Za-z\u00C0-\u024F\u0600-\u06FF]/.test(after)))){tail=t[0];core=core.slice(0,-tail.length);}
   }
-  const prev=String(src).slice(0,off).replace(/[\s\u00A0]+$/,'');
-  /* …and a separator that opens the Arabic sentence's quote belongs there too: in
-     «الجملة الصحيحة: «Ich wohne in Berlin.»» the colon must sit next to the Arabic, not
-     at the far end of the island. */
-  if(AR_ONE.test(prev.charAt(prev.length-1))){const h=core.match(/^[:=]+|^[)\]}>»›]+/);if(h){head=h[0];core=core.slice(head.length);}}
+  /* Look back past closing quotes and brackets: «سميتي آنا». heiße = … puts a full stop
+     between the Arabic quote and the German run, and that stop is the Arabic sentence's,
+     not the island's. */
+  const prev=String(src).slice(0,off).replace(/[\s\u00A0]+$/,'').replace(/[)\]}>»›"'’”]+$/,'');
+  /* …and a separator or a stop that opens the Arabic sentence's quote belongs there too:
+     in «الجملة الصحيحة: «Ich wohne in Berlin.»» the colon must sit next to the Arabic, and
+     a stop that ends the sentence before a German example must stay outside the island,
+     or it renders at the island's far end («= . heiße»). An ellipsis is German and stays. */
+  if(AR_ONE.test(prev.charAt(prev.length-1))){
+    for(;;){
+      let h=core.match(/^[:=]+|^[)\]}>»›]+/);
+      if(!h&&!/^\.{2,}/.test(core))h=core.match(/^[.!?\u061F]+/);
+      if(!h)break;
+      head+=h[0];core=core.slice(h[0].length);
+    }
+  }
   return head+(/[A-Za-z\u00C0-\u024F]/.test(core)?`<bdi class="lat">${core}</bdi>`:core)+tail;
 }).replace(/(<\/bdi>)([\u060C\u061B])/g,'$1\u2060$2');
 /* A quoted sentence closes itself. An answer that already ends in . ! or ؟ keeps its
