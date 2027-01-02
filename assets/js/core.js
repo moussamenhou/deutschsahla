@@ -10,8 +10,19 @@ const LATIN_RUN=/[\u0021-\u007E\u00A0-\u024F\u00AB\u00BB\u00B7\u2013-\u201F\u203
 /* An Arabic comma straight after a Latin run is allowed to break away and start the
    next line, so a paragraph can open with «،». A word joiner keeps the separator on
    the line its Latin run is on. It is invisible and ignored by reordering. */
-export const mix=s=>String(s??'').replace(LATIN_RUN,m=>/[A-Za-z\u00C0-\u024F]/.test(m)?`<bdi class="lat">${m}</bdi>`:m)
-  .replace(/(<\/bdi>)([\u060C\u061B])/g,'$1\u2060$2');
+const AR_ONE=/[\u0600-\u06FF]/;
+export const mix=s=>String(s??'').replace(LATIN_RUN,(m,off,src)=>{
+  if(!/[A-Za-z\u00C0-\u024F]/.test(m))return m;
+  let core=m,head='',tail='';
+  /* A bracket that opens something on the Arabic side is not part of the German run:
+     inside the island it travels to the far end of the line, away from the word it
+     belongs to, so «Er ist ___. (عازب)» keeps its pair around عازب. */
+  const next=String(src).slice(off+m.length).replace(/^[\s\u00A0]+/,'').charAt(0);
+  if(AR_ONE.test(next)){const t=core.match(/[({\[«‹]+$/);if(t){tail=t[0];core=core.slice(0,-tail.length);}}
+  const prev=String(src).slice(0,off).replace(/[\s\u00A0]+$/,'');
+  if(AR_ONE.test(prev.charAt(prev.length-1))){const h=core.match(/^[)\]}>»›]+/);if(h){head=h[0];core=core.slice(head.length);}}
+  return head+(/[A-Za-z\u00C0-\u024F]/.test(core)?`<bdi class="lat">${core}</bdi>`:core)+tail;
+}).replace(/(<\/bdi>)([\u060C\u061B])/g,'$1\u2060$2');
 /* one way to print a count: 1307 -> 1.307. Every count on the site goes through
    this, so a new figure is grouped without anyone remembering to group it. */
 export const grp=n=>String(Math.round(Number(n)||0)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
