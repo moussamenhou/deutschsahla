@@ -361,7 +361,7 @@ function mountExam(el,ex,run){
           :`<div class="listen-box"><button class="audio-btn" data-say="${esc(t.model)}">${ICON.speaker}</button><div class="txt">اسمع النموذج ثم أعد بصوتك</div></div>`}
         <details style="margin-top:.6rem"><summary class="small" style="cursor:pointer;color:var(--gold);font-weight:700">شاهد نموذج الجواب</summary>
           <div class="ex-why" style="margin-top:.4rem"><div class="de" style="white-space:pre-line">${esc(t.model)}</div></div>
-          ${t.redemittel?`<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${t.redemittel.map(r=>`<span class="chip">${esc(r)}</span>`).join('')}</div>`:''}
+          ${t.redemittel?`<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${t.redemittel.map(r=>`<span class="chip redem">${esc(r)}</span>`).join('')}</div>`:''}
         </details>
       </div>`).join('');
     }

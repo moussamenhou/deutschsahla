@@ -56,6 +56,9 @@
 /* a level list inside a sentence is one unit: it moves to the next line whole rather
    than breaking after «B2 ·» */
 .lv-nowrap{white-space:nowrap}
+/* a redemittel phrase is a whole German sentence: it wraps inside its chip instead of
+   running past the left edge of a nowrap RTL chip */
+.chip.redem{white-space:normal;direction:ltr;text-align:left;max-width:100%}
 .tabbar a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.2}
 .tabbar a.on{color:var(--ink)}
 .tabbar a.on::before{content:"";position:absolute;top:0;inset-inline:30%;height:2px;background:var(--gold);border-radius:0 0 2px 2px}

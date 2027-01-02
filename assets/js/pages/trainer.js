@@ -507,7 +507,7 @@ function mountRun(el, ctx) {
       </div>
       <div class="h4" style="margin-top:.5rem">${esc(it.title || '')}</div>
       <div class="small tr-prompt" style="white-space:pre-line;margin-top:.35rem">${esc(it.prompt || '')}</div>
-      ${(it.redemittel && it.redemittel.length) ? `<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${it.redemittel.map(r => `<span class="chip">${esc(r)}</span>`).join('')}</div>` : ''}
+      ${(it.redemittel && it.redemittel.length) ? `<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.5rem">${it.redemittel.map(r => `<span class="chip redem">${esc(r)}</span>`).join('')}</div>` : ''}
       ${isWrite ? `<textarea class="input tr-write" dir="ltr" data-write="${it.id}" placeholder="اكتب هنا… (${it.points ? it.points + ' نقطة' : ''})">${esc(val)}</textarea>
         <div class="row-between tiny" style="margin-top:.3rem;gap:.5rem;flex-wrap:wrap">
           <span>الكلمات: <b class="num" id="tr-wc">${words}</b>
