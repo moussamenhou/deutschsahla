@@ -52,7 +52,7 @@ export async function learnIndex(landing){
           <div class="ar-kicker" style="color:rgba(247,244,236,.5)">${nl.complete?'آخر درس':'من هنا'}</div>
           <div class="h3" style="color:#F8F6EF;margin-top:.25rem">${esc(nl.module.title)} · ${esc(nl.lesson.title)}</div>
         </div>
-        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${nl.complete?'أعد':'تابع'} الدرس ${ICON.arrow}</a>
+        <a class="btn btn-primary" href="#/lesson/${nl.lesson.id}">${nl.complete?'أعد':(nl.anyDone?'تابع':'ابدأ')} الدرس ${ICON.arrow}</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><b>${all.done}/${all.total}</b><span>دروس مفتوحة</span></div>

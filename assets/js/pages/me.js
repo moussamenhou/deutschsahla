@@ -67,7 +67,7 @@ function dashBlock({c,readyLv,cs,goal,todayMin,weekStat,monthStat,curLv,lvDone,l
         <div class="row-between tiny"><span>${lvDone} من ${lvLessons.length} ${arN(lvLessons.length,'lesson')}اً</span><span class="num">${lvPct}%</span></div>
         <div class="row-between tiny" style="margin-top:.7rem;gap:.5rem;flex-wrap:wrap">
           <span>${lastLes?`آخر درس: ${esc(lastLes.lesson.title)} · ${fmtDate(String((store.s.lessons[lastLes.lesson.id]||{}).at||''))}`:'لم تدرس درساً بعد'}</span>
-          <a class="btn btn-primary btn-sm" href="#/lesson/${rs.lesson.id}">${rs.complete?'أعد الدرس':'تابع الدرس'}</a>
+          <a class="btn btn-primary btn-sm" href="#/lesson/${rs.lesson.id}">${rs.complete?'أعد الدرس':(rs.anyDone?'تابع الدرس':'ابدأ الدرس')}</a>
         </div>
         ${(()=>{const at=Math.max(0,lvMods.findIndex(m=>m.id===nextLes.module.id));
           const near=lvMods.length?[...lvMods.slice(at,at+3),...lvMods.slice(0,Math.max(0,at+3-lvMods.length))]:[];
